@@ -60444,19 +60444,171 @@ Medidas: 38 x 32 cm
     <item>
       <g:id>2549-0</g:id>
       <g:title>Juego de Lógica y Habilidad Maze Escape</g:title>
-      <g:description>🧩 Diversión que desafía tu mente.
+      <g:description>@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800;900&amp;display=swap');
 
-👉🏼 Poné a prueba tu lógica, concentración y creatividad.
+/* Contenedor principal */
 
-✨ El Juego Maze Escape es un reto 3D donde deberás construir el recorrido correcto para que la bolita llegue a la meta.
+.mg-maze {
 
-¿Por qué elegirlo?.
+--mg-green: #0D8B48;
 
-✅ Estimula la concentración, el pensamiento lógico y la resolución de problemas. ✅ Incluye bloques de colores para armar distintos laberintos en 3D. ✅ Ideal para niños (+3) y adultos que buscan entrenar la mente jugando.
+--mg-dark: #202020;
 
-Medidas: 19x19 cm
+--mg-text: #454545;
 
-✨ Aprendé, divertite y superá nuevos niveles de desafío. Pedilo hoy y convertí cada partida en una experiencia única.</g:description>
+--mg-light: #f5f7f5; font-family: 'Nunito', sans-serif; color: var(--mg-dark); max-width: 850px; margin: 0 auto; padding: 42px 24px 48px; box-sizing: border-box; font-size: 16px; line-height: 1.65;
+
+}
+
+.mg-maze *,
+
+/* Tipografía */
+
+.mg-maze h2 { font-family: inherit; font-size: 28px; font-weight: 900; line-height: 1.2; letter-spacing: -0.5px; color: var(--mg-dark); margin: 0 0 14px;
+
+.mg-maze p { font-family: inherit; font-size: 16px; font-weight: 500; line-height: 1.65; color: var(--mg-text); margin: 0 0 12px;
+
+/* Secciones */
+
+/* Reset de listas del tema */
+
+.mg-maze ul,
+
+/* Beneficios */
+
+.mg-maze.mg-benefits li { display: flex; align-items: flex-start; gap: 10px; font-size: 16px; font-weight: 600; line-height: 1.5; color: var(--mg-text);
+
+/* Instrucciones */
+
+.mg-maze.mg-step-number { display: flex; align-items: center; justify-content: center; width: 30px; height: 30px; flex: 0 0 30px; background: var(--mg-green); color: #ffffff; font-size: 15px; font-weight: 900; border-radius: 50%;
+
+/* Demostración visual */
+
+.mg-maze.mg-media { width: 100%; max-width: 540px; margin: 24px auto 0; overflow: hidden; border-radius: 12px; background: #f5f5f5;
+
+.mg-maze.mg-media img,
+
+/* Bloque emocional */
+
+/* Características */
+
+.mg-maze.mg-spec-row { display: flex; align-items: flex-start; justify-content: space-between; gap: 16px; padding: 12px 0; border-bottom: 1px solid #e7e7e7; font-size: 15px; line-height: 1.5;
+
+/* Preguntas frecuentes */
+
+.mg-maze.mg-faq summary { display: flex; justify-content: space-between; align-items: center; gap: 14px; padding: 17px 0; cursor: pointer; color: var(--mg-dark); font-family: inherit; font-size: 16px; line-height: 1.45; font-weight: 800; list-style: none!important;
+
+.mg-maze.mg-faq-icon { display: block; flex: 0 0 20px; width: 20px; height: 20px; color: var(--mg-green); transition: transform 0.2s ease;
+
+.mg-maze details[open].mg-faq-icon { transform: rotate(180deg);
+
+/* Responsive */
+
+.mg-maze.mg-benefits li,
+
+La emoción de descubrir que sí puede resolverlo
+
+Hay algo especial en ver a un niño concentrado, probando distintas soluciones hasta que finalmente lo consigue.
+
+Con Maze Escape, cada bloque es una decisión y cada recorrido es un nuevo desafío. Tendrá que pensar, experimentar y construir el camino correcto para que la canica llegue a su destino.
+
+Menos tiempo frente a una pantalla.
+
+Más tiempo descubriendo.
+
+Una forma de entretenerse mientras pone en práctica su ingenio, sin depender de un celular o una tablet.
+
+Ejercita el pensamiento lógico.
+
+Favorece la concentración y la paciencia.
+
+Estimula la creatividad.
+
+Permite aprender mediante el ensayo y error.
+
+Invita a compartir desafíos en familia.
+
+¿Cómo se juega?
+
+Construí, probá y encontrá la manera de llevar la canica hasta su destino.
+
+1
+
+Organizá los bloques de colores sobre el tablero.
+
+2
+
+Construí un recorrido tridimensional.
+
+3
+
+Soltá la canica y comprobá si llega a la meta.
+
+4
+
+Modificá el recorrido y volvé a intentarlo.
+
+Un regalo que va más allá de la diversión
+
+No se trata solamente de completar un laberinto. Se trata de descubrir soluciones por su cuenta, aprender de los errores y disfrutar de la satisfacción de haberlo conseguido.
+
+Un juego que también invita a padres y abuelos a participar.
+
+Producto
+
+Maze Escape
+
+Tipo de juego
+
+Lógica, construcción y habilidad
+
+Medidas del tablero
+
+19 × 19 cm
+
+Recorrido
+
+Tridimensional y modificable
+
+Modalidad
+
+Individual o en familia
+
+Preguntas frecuentes
+
+¿Se puede construir más de un recorrido?
+
+Sí. Los bloques se pueden reorganizar para crear distintos recorridos y probar nuevas soluciones.
+
+¿Es únicamente para niños?
+
+No. Los adultos también pueden participar, resolver desafíos y compartir momentos de juego en familia.
+
+¿Qué pasa si la canica no llega a la meta?
+
+Podés modificar la posición de los bloques y volver a intentarlo. Encontrar la solución es parte de la diversión.
+
+¿Requiere supervisión de un adulto?
+
+Se recomienda la supervisión de un adulto.
+
+Contiene canicas y piezas pequeñas.
+
+No apto para menores de 3 años por riesgo de asfixia.
+
+Características:
+- .mg-maze *: :before
+- .mg-maze h2 span { color: var(--mg-green)
+- .mg-maze p: last-child { margin-bottom: 0
+- .mg-maze strong { font-weight: 800
+- .mg-maze.mg-section { margin-bottom: 32px
+- .mg-maze.mg-section: last-child { margin-bottom: 0
+- .mg-maze.mg-intro { text-align: center; max-width: 700px; margin: 0 auto 30px
+- .mg-maze.mg-intro h2 { font-size: 34px; margin-bottom: 16px
+- .mg-maze ol { list-style: none!important; padding: 0!important; margin: 0!important
+- .mg-maze li { list-style: none!important; padding: 0!important; margin: 0!important
+- .mg-maze li: :marker { content: ''!important; font-size: 0!important
+- .mg-maze.mg-benefits { display: flex; flex-direction: column; gap: 11px; margin-to</g:description>
       <g:link>https://milgenialuruguay.com/products/juego-de-logica-con-canicas-gravity-maze?variant=51979119165754</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/port-2_b318fe28-2fa2-41b7-87ae-80e2db837c89.jpg?v=1762534767</g:image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/3_3_11zon_cc24fda6-c1a9-4891-9bb7-e01047a3c534.webp?v=1762534767</g:additional_image_link>
@@ -60471,6 +60623,37 @@ Medidas: 19x19 cm
       <g:mpn>2549-0</g:mpn>
       <g:condition>new</g:condition>
       <g:product_type>Didácticos</g:product_type>
+      <g:color>var(--mg-green)</g:color>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-maze *</g:attribute_name><g:attribute_value>:before</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-maze h2 span { color</g:attribute_name><g:attribute_value>var(--mg-green)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-maze p</g:attribute_name><g:attribute_value>last-child { margin-bottom: 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-maze strong { font-weight</g:attribute_name><g:attribute_value>800</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-maze.mg-section { margin-bottom</g:attribute_name><g:attribute_value>32px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-maze.mg-section</g:attribute_name><g:attribute_value>last-child { margin-bottom: 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-maze.mg-intro { text-align</g:attribute_name><g:attribute_value>center; max-width: 700px; margin: 0 auto 30px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-maze.mg-intro h2 { font-size</g:attribute_name><g:attribute_value>34px; margin-bottom: 16px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-maze ol { list-style</g:attribute_name><g:attribute_value>none!important; padding: 0!important; margin: 0!important</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-maze li { list-style</g:attribute_name><g:attribute_value>none!important; padding: 0!important; margin: 0!important</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-maze li</g:attribute_name><g:attribute_value>:marker { content: ''!important; font-size: 0!important</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-maze.mg-benefits { display</g:attribute_name><g:attribute_value>flex; flex-direction: column; gap: 11px; margin-top: 18px!important</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-maze.mg-check { width</g:attribute_name><g:attribute_value>22px; height: 22px; flex: 0 0 22px; color: var(--mg-green); margin-top: 1px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-maze.mg-steps { display</g:attribute_name><g:attribute_value>flex; flex-direction: column; gap: 15px; margin-top: 18px!important</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-maze.mg-step { display</g:attribute_name><g:attribute_value>flex; align-items: flex-start; gap: 12px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-maze.mg-step-text { font-size</g:attribute_name><g:attribute_value>16px; line-height: 1.55; color: var(--mg-text); padding-top: 2px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-maze.mg-media video { display</g:attribute_name><g:attribute_value>block; width: 100%; height: auto; margin: 0; border: 0; object-fit: contain</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-maze.mg-emotional { background</g:attribute_name><g:attribute_value>var(--mg-light); border-radius: 12px; padding: 26px; text-align: center</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-maze.mg-emotional h2 { font-size</g:attribute_name><g:attribute_value>26px; margin-bottom: 12px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-maze.mg-specs { border-top</g:attribute_name><g:attribute_value>1px solid #e7e7e7; margin-top: 16px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-maze.mg-spec-label { color</g:attribute_name><g:attribute_value>var(--mg-dark); font-weight: 800; flex: 0 0 40%</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-maze.mg-spec-value { color</g:attribute_name><g:attribute_value>var(--mg-text); text-align: right; font-weight: 600</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-maze.mg-faq { margin-top</g:attribute_name><g:attribute_value>16px; border-top: 1px solid #e7e7e7</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-maze.mg-faq details { border-bottom</g:attribute_name><g:attribute_value>1px solid #e7e7e7; margin: 0; padding: 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-maze.mg-faq summary</g:attribute_name><g:attribute_value>:-webkit-details-marker { display: none!important</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-maze.mg-faq-answer { padding</g:attribute_name><g:attribute_value>0 28px 16px 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-maze.mg-faq-answer p { font-size</g:attribute_name><g:attribute_value>15px; line-height: 1.65</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>@media (max-width</g:attribute_name><g:attribute_value>600px) {</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-maze { padding</g:attribute_name><g:attribute_value>38px 16px 48px; font-size: 15px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-maze h2 { font-size</g:attribute_name><g:attribute_value>24px; margin-bottom: 11px; letter-spacing: -0.35px</g:attribute_value></g:product_detail>
     </item>
     <item>
       <g:id>2557-0</g:id>
@@ -118112,13 +118295,13 @@ No. Se maneja mediante la pulsera con sensor de movimiento o el control remoto t
 
 ) || '/'; fetch(root + '</g:description>
       <g:link>https://milgenialuruguay.com/products/auto-acrobatico-con-induccion-de-gestos-con-luces-led?variant=45937342382394</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/6_2552e700-f68c-4996-aba0-9963eadbdfd0.jpg?v=1734632306</g:image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/1_079c8f8a-c297-4883-bc24-aaa62eb62885.jpg?v=1734632306</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/2_e17108f4-ed02-465f-89d0-d8c181f0bd4c.jpg?v=1734632306</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/3_5527c2db-47bd-4cfc-b951-f998a9370a21.jpg?v=1734632306</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/4_fdbcebbd-3c99-43e0-9043-dc6dc1755b21.jpg?v=1734632306</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/5_a5a6b252-eff5-41bd-aba1-09d07e6d0132.jpg?v=1734632306</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/7_b27544a7-f1df-45da-aad5-a090e2d72c56.jpg?v=1731087090</g:additional_image_link>
+      <g:image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/portada_870611ec-5b88-4752-9814-0ca6306dc54c.png?v=1795880686</g:image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo2_45365c0d-81c7-4c20-8542-5a5ed57762a7.png?v=1795880686</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo1_addf621a-3b87-44aa-8d75-81ba0d947795.png?v=1795880686</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo3_822d9ebf-55ee-47d2-a998-9cf14dd73729.png?v=1795880686</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo5_0a3121de-dc27-4adf-b1ce-1a8ca667c9a2.png?v=1795880686</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo6_5fb98717-2f44-446a-935b-762ade73131a.png?v=1795880686</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo4_4addf9dc-9bd7-4a78-849b-2a8ffd67fedd.png?v=1795880686</g:additional_image_link>
       <g:availability>in_stock</g:availability>
       <g:price>2990.00 UYU</g:price>
       <g:sale_price>2490.00 UYU</g:sale_price>
@@ -118306,13 +118489,13 @@ No. Se maneja mediante la pulsera con sensor de movimiento o el control remoto t
 
 ) || '/'; fetch(root + '</g:description>
       <g:link>https://milgenialuruguay.com/products/auto-acrobatico-con-induccion-de-gestos-con-luces-led?variant=45937355784506</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/6_2552e700-f68c-4996-aba0-9963eadbdfd0.jpg?v=1734632306</g:image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/1_079c8f8a-c297-4883-bc24-aaa62eb62885.jpg?v=1734632306</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/2_e17108f4-ed02-465f-89d0-d8c181f0bd4c.jpg?v=1734632306</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/3_5527c2db-47bd-4cfc-b951-f998a9370a21.jpg?v=1734632306</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/4_fdbcebbd-3c99-43e0-9043-dc6dc1755b21.jpg?v=1734632306</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/5_a5a6b252-eff5-41bd-aba1-09d07e6d0132.jpg?v=1734632306</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/7_b27544a7-f1df-45da-aad5-a090e2d72c56.jpg?v=1731087090</g:additional_image_link>
+      <g:image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/portada_870611ec-5b88-4752-9814-0ca6306dc54c.png?v=1795880686</g:image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo2_45365c0d-81c7-4c20-8542-5a5ed57762a7.png?v=1795880686</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo1_addf621a-3b87-44aa-8d75-81ba0d947795.png?v=1795880686</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo3_822d9ebf-55ee-47d2-a998-9cf14dd73729.png?v=1795880686</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo5_0a3121de-dc27-4adf-b1ce-1a8ca667c9a2.png?v=1795880686</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo6_5fb98717-2f44-446a-935b-762ade73131a.png?v=1795880686</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo4_4addf9dc-9bd7-4a78-849b-2a8ffd67fedd.png?v=1795880686</g:additional_image_link>
       <g:availability>out_of_stock</g:availability>
       <g:price>2990.00 UYU</g:price>
       <g:sale_price>2490.00 UYU</g:sale_price>
@@ -118499,13 +118682,13 @@ No. Se maneja mediante la pulsera con sensor de movimiento o el control remoto t
 
 ) || '/'; fetch(root + '</g:description>
       <g:link>https://milgenialuruguay.com/products/auto-acrobatico-con-induccion-de-gestos-con-luces-led?variant=45937359880506</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/6_2552e700-f68c-4996-aba0-9963eadbdfd0.jpg?v=1734632306</g:image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/1_079c8f8a-c297-4883-bc24-aaa62eb62885.jpg?v=1734632306</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/2_e17108f4-ed02-465f-89d0-d8c181f0bd4c.jpg?v=1734632306</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/3_5527c2db-47bd-4cfc-b951-f998a9370a21.jpg?v=1734632306</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/4_fdbcebbd-3c99-43e0-9043-dc6dc1755b21.jpg?v=1734632306</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/5_a5a6b252-eff5-41bd-aba1-09d07e6d0132.jpg?v=1734632306</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/7_b27544a7-f1df-45da-aad5-a090e2d72c56.jpg?v=1731087090</g:additional_image_link>
+      <g:image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/portada_870611ec-5b88-4752-9814-0ca6306dc54c.png?v=1795880686</g:image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo2_45365c0d-81c7-4c20-8542-5a5ed57762a7.png?v=1795880686</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo1_addf621a-3b87-44aa-8d75-81ba0d947795.png?v=1795880686</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo3_822d9ebf-55ee-47d2-a998-9cf14dd73729.png?v=1795880686</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo5_0a3121de-dc27-4adf-b1ce-1a8ca667c9a2.png?v=1795880686</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo6_5fb98717-2f44-446a-935b-762ade73131a.png?v=1795880686</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo4_4addf9dc-9bd7-4a78-849b-2a8ffd67fedd.png?v=1795880686</g:additional_image_link>
       <g:availability>out_of_stock</g:availability>
       <g:price>2990.00 UYU</g:price>
       <g:sale_price>2490.00 UYU</g:sale_price>

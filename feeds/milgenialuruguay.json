@@ -1,7 +1,7 @@
 {
  "tienda": "Milgenialuruguay",
  "url": "https://milgenialuruguay.com",
- "generado": "2026-11-28T15:14:49+00:00",
+ "generado": "2026-11-28T16:07:56+00:00",
  "total": 1604,
  "productos": [
   {
@@ -24726,8 +24726,48 @@
    "categorias": [
     "Didácticos"
    ],
-   "descripcion": "🧩 Diversión que desafía tu mente.\n\n👉🏼 Poné a prueba tu lógica, concentración y creatividad.\n\n✨ El Juego Maze Escape es un reto 3D donde deberás construir el recorrido correcto para que la bolita llegue a la meta.\n\n¿Por qué elegirlo?.\n\n✅ Estimula la concentración, el pensamiento lógico y la resolución de problemas. ✅ Incluye bloques de colores para armar distintos laberintos en 3D. ✅ Ideal para niños (+3) y adultos que buscan entrenar la mente jugando.\n\nMedidas: 19x19 cm\n\n✨ Aprendé, divertite y superá nuevos niveles de desafío. Pedilo hoy y convertí cada partida en una experiencia única.",
-   "caracteristicas": {},
+   "descripcion": "@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800;900&display=swap');\n\n/* Contenedor principal */\n\n.mg-maze {\n\n--mg-green: #0D8B48;\n\n--mg-dark: #202020;\n\n--mg-text: #454545;\n\n--mg-light: #f5f7f5; font-family: 'Nunito', sans-serif; color: var(--mg-dark); max-width: 850px; margin: 0 auto; padding: 42px 24px 48px; box-sizing: border-box; font-size: 16px; line-height: 1.65;\n\n}\n\n.mg-maze *,\n\n/* Tipografía */\n\n.mg-maze h2 { font-family: inherit; font-size: 28px; font-weight: 900; line-height: 1.2; letter-spacing: -0.5px; color: var(--mg-dark); margin: 0 0 14px;\n\n.mg-maze p { font-family: inherit; font-size: 16px; font-weight: 500; line-height: 1.65; color: var(--mg-text); margin: 0 0 12px;\n\n/* Secciones */\n\n/* Reset de listas del tema */\n\n.mg-maze ul,\n\n/* Beneficios */\n\n.mg-maze.mg-benefits li { display: flex; align-items: flex-start; gap: 10px; font-size: 16px; font-weight: 600; line-height: 1.5; color: var(--mg-text);\n\n/* Instrucciones */\n\n.mg-maze.mg-step-number { display: flex; align-items: center; justify-content: center; width: 30px; height: 30px; flex: 0 0 30px; background: var(--mg-green); color: #ffffff; font-size: 15px; font-weight: 900; border-radius: 50%;\n\n/* Demostración visual */\n\n.mg-maze.mg-media { width: 100%; max-width: 540px; margin: 24px auto 0; overflow: hidden; border-radius: 12px; background: #f5f5f5;\n\n.mg-maze.mg-media img,\n\n/* Bloque emocional */\n\n/* Características */\n\n.mg-maze.mg-spec-row { display: flex; align-items: flex-start; justify-content: space-between; gap: 16px; padding: 12px 0; border-bottom: 1px solid #e7e7e7; font-size: 15px; line-height: 1.5;\n\n/* Preguntas frecuentes */\n\n.mg-maze.mg-faq summary { display: flex; justify-content: space-between; align-items: center; gap: 14px; padding: 17px 0; cursor: pointer; color: var(--mg-dark); font-family: inherit; font-size: 16px; line-height: 1.45; font-weight: 800; list-style: none!important;\n\n.mg-maze.mg-faq-icon { display: block; flex: 0 0 20px; width: 20px; height: 20px; color: var(--mg-green); transition: transform 0.2s ease;\n\n.mg-maze details[open].mg-faq-icon { transform: rotate(180deg);\n\n/* Responsive */\n\n.mg-maze.mg-benefits li,\n\nLa emoción de descubrir que sí puede resolverlo\n\nHay algo especial en ver a un niño concentrado, probando distintas soluciones hasta que finalmente lo consigue.\n\nCon Maze Escape, cada bloque es una decisión y cada recorrido es un nuevo desafío. Tendrá que pensar, experimentar y construir el camino correcto para que la canica llegue a su destino.\n\nMenos tiempo frente a una pantalla.\n\nMás tiempo descubriendo.\n\nUna forma de entretenerse mientras pone en práctica su ingenio, sin depender de un celular o una tablet.\n\nEjercita el pensamiento lógico.\n\nFavorece la concentración y la paciencia.\n\nEstimula la creatividad.\n\nPermite aprender mediante el ensayo y error.\n\nInvita a compartir desafíos en familia.\n\n¿Cómo se juega?\n\nConstruí, probá y encontrá la manera de llevar la canica hasta su destino.\n\n1\n\nOrganizá los bloques de colores sobre el tablero.\n\n2\n\nConstruí un recorrido tridimensional.\n\n3\n\nSoltá la canica y comprobá si llega a la meta.\n\n4\n\nModificá el recorrido y volvé a intentarlo.\n\nUn regalo que va más allá de la diversión\n\nNo se trata solamente de completar un laberinto. Se trata de descubrir soluciones por su cuenta, aprender de los errores y disfrutar de la satisfacción de haberlo conseguido.\n\nUn juego que también invita a padres y abuelos a participar.\n\nProducto\n\nMaze Escape\n\nTipo de juego\n\nLógica, construcción y habilidad\n\nMedidas del tablero\n\n19 × 19 cm\n\nRecorrido\n\nTridimensional y modificable\n\nModalidad\n\nIndividual o en familia\n\nPreguntas frecuentes\n\n¿Se puede construir más de un recorrido?\n\nSí. Los bloques se pueden reorganizar para crear distintos recorridos y probar nuevas soluciones.\n\n¿Es únicamente para niños?\n\nNo. Los adultos también pueden participar, resolver desafíos y compartir momentos de juego en familia.\n\n¿Qué pasa si la canica no llega a la meta?\n\nPodés modificar la posición de los bloques y volver a intentarlo. Encontrar la solución es parte de la diversión.\n\n¿Requiere supervisión de un adulto?\n\nSe recomienda la supervisión de un adulto.\n\nContiene canicas y piezas pequeñas.\n\nNo apto para menores de 3 años por riesgo de asfixia.",
+   "caracteristicas": {
+    ".mg-maze *": ":before,",
+    ".mg-maze h2 span { color": "var(--mg-green);",
+    ".mg-maze p": "last-child { margin-bottom: 0;",
+    ".mg-maze strong { font-weight": "800;",
+    ".mg-maze.mg-section { margin-bottom": "32px;",
+    ".mg-maze.mg-section": "last-child { margin-bottom: 0;",
+    ".mg-maze.mg-intro { text-align": "center; max-width: 700px; margin: 0 auto 30px;",
+    ".mg-maze.mg-intro h2 { font-size": "34px; margin-bottom: 16px;",
+    ".mg-maze ol { list-style": "none!important; padding: 0!important; margin: 0!important;",
+    ".mg-maze li { list-style": "none!important; padding: 0!important; margin: 0!important;",
+    ".mg-maze li": ":marker { content: ''!important; font-size: 0!important;",
+    ".mg-maze.mg-benefits { display": "flex; flex-direction: column; gap: 11px; margin-top: 18px!important;",
+    ".mg-maze.mg-check { width": "22px; height: 22px; flex: 0 0 22px; color: var(--mg-green); margin-top: 1px;",
+    ".mg-maze.mg-steps { display": "flex; flex-direction: column; gap: 15px; margin-top: 18px!important;",
+    ".mg-maze.mg-step { display": "flex; align-items: flex-start; gap: 12px;",
+    ".mg-maze.mg-step-text { font-size": "16px; line-height: 1.55; color: var(--mg-text); padding-top: 2px;",
+    ".mg-maze.mg-media video { display": "block; width: 100%; height: auto; margin: 0; border: 0; object-fit: contain;",
+    ".mg-maze.mg-emotional { background": "var(--mg-light); border-radius: 12px; padding: 26px; text-align: center;",
+    ".mg-maze.mg-emotional h2 { font-size": "26px; margin-bottom: 12px;",
+    ".mg-maze.mg-specs { border-top": "1px solid #e7e7e7; margin-top: 16px;",
+    ".mg-maze.mg-spec-label { color": "var(--mg-dark); font-weight: 800; flex: 0 0 40%;",
+    ".mg-maze.mg-spec-value { color": "var(--mg-text); text-align: right; font-weight: 600;",
+    ".mg-maze.mg-faq { margin-top": "16px; border-top: 1px solid #e7e7e7;",
+    ".mg-maze.mg-faq details { border-bottom": "1px solid #e7e7e7; margin: 0; padding: 0;",
+    ".mg-maze.mg-faq summary": ":-webkit-details-marker { display: none!important;",
+    ".mg-maze.mg-faq-answer { padding": "0 28px 16px 0;",
+    ".mg-maze.mg-faq-answer p { font-size": "15px; line-height: 1.65;",
+    "@media (max-width": "600px) {",
+    ".mg-maze { padding": "38px 16px 48px; font-size: 15px;",
+    ".mg-maze h2 { font-size": "24px; margin-bottom: 11px; letter-spacing: -0.35px;",
+    ".mg-maze p { font-size": "15px; line-height: 1.6;",
+    ".mg-maze.mg-intro { margin-bottom": "26px;",
+    ".mg-maze.mg-benefits { gap": "10px; margin-top: 15px!important;",
+    ".mg-maze.mg-steps { gap": "13px; margin-top: 15px!important;",
+    ".mg-maze.mg-step-number { width": "28px; height: 28px; flex-basis: 28px; font-size: 14px;",
+    ".mg-maze.mg-media { margin-top": "20px; border-radius: 10px;",
+    ".mg-maze.mg-emotional { padding": "22px 16px;",
+    ".mg-maze.mg-spec-row { font-size": "14px; gap: 10px; padding: 11px 0;",
+    ".mg-maze.mg-faq summary { font-size": "15px; padding: 15px 0;"
+   },
    "precio_desde": 1390.0,
    "moneda": "UYU",
    "disponible": true,
@@ -50000,9 +50040,9 @@
    "moneda": "UYU",
    "disponible": true,
    "imagenes": [
-    "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/6_2552e700-f68c-4996-aba0-9963eadbdfd0.jpg?v=1734632306",
-    "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/1_079c8f8a-c297-4883-bc24-aaa62eb62885.jpg?v=1734632306",
-    "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/2_e17108f4-ed02-465f-89d0-d8c181f0bd4c.jpg?v=1734632306"
+    "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/portada_870611ec-5b88-4752-9814-0ca6306dc54c.png?v=1795880686",
+    "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo2_45365c0d-81c7-4c20-8542-5a5ed57762a7.png?v=1795880686",
+    "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo1_addf621a-3b87-44aa-8d75-81ba0d947795.png?v=1795880686"
    ],
    "variantes": [
     {
