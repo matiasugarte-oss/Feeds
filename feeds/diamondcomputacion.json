@@ -1,8 +1,8 @@
 {
  "tienda": "Diamond Computacion",
  "url": "https://www.diamondcomputacion.com.ar",
- "generado": "2026-11-28T13:24:37+00:00",
- "total": 1382,
+ "generado": "2026-11-28T14:24:56+00:00",
+ "total": 1380,
  "productos": [
   {
    "titulo": "Carry Disk Netmak NM-CASEAL 2.5\" SATA",
@@ -439,7 +439,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/joystick-redragon-darkflame-g820-wireless/p?skuId=3435"
     }
    ]
@@ -1981,7 +1981,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/toner-alternativo-gtc-150a-w1500a-con-chip-para-impresora-hp-m111a-m141a-negro/p?skuId=2671"
     }
    ]
@@ -3433,7 +3433,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/mouse-gamer-netmak-nm-expert/p?skuId=2892"
     }
    ]
@@ -13916,7 +13916,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/impresora-canon-pixma-g3110-multifuncion-sistema-continuo/p?skuId=3351"
     }
    ]
@@ -16475,51 +16475,6 @@
    ]
   },
   {
-   "titulo": "Fuente MSI MAG 750W A750BN 80+ Bronze",
-   "url": "https://www.diamondcomputacion.com.ar/fuente-msi-mag-750w-a750bn-80-bronze/p",
-   "marca": "MSI",
-   "categorias": [
-    "Componentes de PC",
-    "Fuentes"
-   ],
-   "descripcion": "La Fuente MSI MAG 750W A750BN 80+ Bronze es una fuente de alimentación para computadoras de escritorio, pensada para armado o actualización de PC. Su potencia y certificación ofrecen una opción adecuada para configuraciones compatibles.",
-   "caracteristicas": {
-    "Watts": "750 W",
-    "Certificación": "80 PLUS Bronze",
-    "Color": "Negro",
-    "Atx Versión": "ATX 3.1 / PCIe 5.1",
-    "Dimensiones": "150 x 140 x 86 mm",
-    "IVA": "21%",
-    "Tamaño del ventilador": "120 mm",
-    "Salida máxima": "750 W",
-    "Protecciones": "OCP, OVP, OPP, OTP, SCP, UVP",
-    "Regulaciones": "PFC activo, entrada 100-240 V, frecuencia 50-60 Hz",
-    "Conectores": "1 x ATX 24 pines, 2 x EPS 4+4 pines, 1 x PCIe 5.1 16 pines (12V-2x6), 3 x PCIe 6+2 pines, 5 x SATA, 2 x Molex"
-   },
-   "precio_desde": 128700.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169005/MSI_MAG_A750BN_03_1000x1000.webp?v=639233513664830000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169006/MSI_MAG_A750BN_04_1000x1000.webp?v=639233513665000000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169007/MSI_MAG_A750BN_01_1000x1000.webp?v=639233513665000000"
-   ],
-   "variantes": [
-    {
-     "sku": "418507",
-     "opciones": {
-      "stockensucursal": "0"
-     },
-     "precio": 128700.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://www.diamondcomputacion.com.ar/fuente-msi-mag-750w-a750bn-80-bronze/p?skuId=3255"
-    }
-   ]
-  },
-  {
    "titulo": "Fuente Sentey 500W EPP500-GT",
    "url": "https://www.diamondcomputacion.com.ar/fuente-sentey-500w-epp500-gt/p",
    "marca": "Sentey",
@@ -16845,6 +16800,51 @@
    ]
   },
   {
+   "titulo": "Fuente MSI MAG 750W A750BN 80+ Bronze",
+   "url": "https://www.diamondcomputacion.com.ar/fuente-msi-mag-750w-a750bn-80-bronze/p",
+   "marca": "MSI",
+   "categorias": [
+    "Componentes de PC",
+    "Fuentes"
+   ],
+   "descripcion": "La Fuente MSI MAG 750W A750BN 80+ Bronze es una fuente de alimentación para computadoras de escritorio, pensada para armado o actualización de PC. Su potencia y certificación ofrecen una opción adecuada para configuraciones compatibles.",
+   "caracteristicas": {
+    "Watts": "750 W",
+    "Certificación": "80 PLUS Bronze",
+    "Color": "Negro",
+    "Atx Versión": "ATX 3.1 / PCIe 5.1",
+    "Dimensiones": "150 x 140 x 86 mm",
+    "IVA": "21%",
+    "Tamaño del ventilador": "120 mm",
+    "Salida máxima": "750 W",
+    "Protecciones": "OCP, OVP, OPP, OTP, SCP, UVP",
+    "Regulaciones": "PFC activo, entrada 100-240 V, frecuencia 50-60 Hz",
+    "Conectores": "1 x ATX 24 pines, 2 x EPS 4+4 pines, 1 x PCIe 5.1 16 pines (12V-2x6), 3 x PCIe 6+2 pines, 5 x SATA, 2 x Molex"
+   },
+   "precio_desde": 128700.0,
+   "moneda": "ARS",
+   "disponible": false,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169005/MSI_MAG_A750BN_03_1000x1000.webp?v=639233513664830000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169006/MSI_MAG_A750BN_04_1000x1000.webp?v=639233513665000000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169007/MSI_MAG_A750BN_01_1000x1000.webp?v=639233513665000000"
+   ],
+   "variantes": [
+    {
+     "sku": "418507",
+     "opciones": {
+      "stockensucursal": "0"
+     },
+     "precio": 128700.0,
+     "precio_anterior": null,
+     "disponible": false,
+     "preorden": false,
+     "stock": 0,
+     "url": "https://www.diamondcomputacion.com.ar/fuente-msi-mag-750w-a750bn-80-bronze/p?skuId=3255"
+    }
+   ]
+  },
+  {
    "titulo": "Impresora HP LaserJet M236SDW Multifunción",
    "url": "https://www.diamondcomputacion.com.ar/impresora-hp-laserjet-m236sdw-multifuncion/p",
    "marca": "HP",
@@ -16913,7 +16913,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/impresora-3d-flashforge-adventurer-5m-pro/p?skuId=3240"
     }
    ]
@@ -22859,7 +22859,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/auricular-jbl-quantum-250/p?skuId=2932"
     },
     {
@@ -24922,6 +24922,52 @@
    ]
   },
   {
+   "titulo": "Escritorio Gamer Raptor Glow Station SE RGB",
+   "url": "https://www.diamondcomputacion.com.ar/escritorio-gamer-raptor-glow-station-se-rgb/p",
+   "marca": "Raptor",
+   "categorias": [
+    "Sillas y Escritorios",
+    "Escritorios"
+   ],
+   "descripcion": "El Escritorio Gamer Raptor Glow Station SE RGB ofrece una superficie dedicada para organizar una computadora, monitor, teclado, mouse y otros accesorios de uso diario. Su estructura está pensada para brindar estabilidad durante sesiones de gaming, estudio, streaming o trabajo. La iluminación RGB integrada aporta una estética gamer y acompaña visualmente el resto del setup. La superficie amplia permite distribuir periféricos y equipos sin concentrar todo en un espacio reducido. La estructura robusta ayuda a mantener el escritorio firme durante el uso cotidiano.",
+   "caracteristicas": {
+    "Tipo de escritorio": "Gamer",
+    "Material de la tapa": "Madera MDF",
+    "Material de la estructura": "Metal",
+    "Color": "Negro",
+    "Medidas": "120 x 60 x 75 cm",
+    "Peso": "15 kg",
+    "IVA": "21%",
+    "Pasacables": "Sí",
+    "Soporte para monitor": "No",
+    "Soporte para CPU": "No",
+    "Gancho para auriculares": "Sí",
+    "Iluminación RGB": "Sí",
+    "Regulación de altura": "No",
+    "stockensucursal": "0"
+   },
+   "precio_desde": 158900.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167076/0000000000418176000351252RAP-ESC-SE-RGB-005---1-.jpg?v=639172308177670000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167077/0000000000418176000251252RAP-ESC-SE-RGB-005---2-.jpg?v=639172308178030000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167078/0000000000418176000151251RAP-ESC-SE-RGB-005---3-.jpg?v=639172308178070000"
+   ],
+   "variantes": [
+    {
+     "sku": "418176",
+     "opciones": {},
+     "precio": 158900.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 10,
+     "url": "https://www.diamondcomputacion.com.ar/escritorio-gamer-raptor-glow-station-se-rgb/p?skuId=2812"
+    }
+   ]
+  },
+  {
    "titulo": "Placa de video MSI GeForce RTX 5050 Ventus 2X OC 8GB",
    "url": "https://www.diamondcomputacion.com.ar/placa-de-video-msi-rtx-5050-ventus-2x-oc-8g/p",
    "marca": "MSI",
@@ -25087,6 +25133,52 @@
      "preorden": false,
      "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/placa-de-video-msi-gt1030-4g-lp-ddr4-oc/p?skuId=2804"
+    }
+   ]
+  },
+  {
+   "titulo": "Escritorio Gamer Raptor Glow Station RGB",
+   "url": "https://www.diamondcomputacion.com.ar/escritorio-gamer-raptor-glow-station-rgb/p",
+   "marca": "Raptor",
+   "categorias": [
+    "Sillas y Escritorios",
+    "Escritorios"
+   ],
+   "descripcion": "El Escritorio Gamer Raptor Glow Station RGB ofrece una superficie dedicada para organizar una computadora, monitor, teclado, mouse y otros accesorios de uso diario. Su estructura está pensada para brindar estabilidad durante sesiones de gaming, estudio, streaming o trabajo. La iluminación RGB integrada aporta una estética gamer y acompaña visualmente el resto del setup. La superficie amplia permite distribuir periféricos y equipos sin concentrar todo en un espacio reducido. La estructura robusta ayuda a mantener el escritorio firme durante el uso cotidiano.",
+   "caracteristicas": {
+    "Tipo de escritorio": "Gamer",
+    "Material de la tapa": "Madera MDF",
+    "Material de la estructura": "Metal",
+    "Color": "Negro",
+    "Medidas": "120 x 60 x 75 cm",
+    "Peso": "15 kg",
+    "IVA": "21%",
+    "Pasacables": "Sí",
+    "Soporte para monitor": "No",
+    "Soporte para CPU": "No",
+    "Gancho para auriculares": "Sí",
+    "Iluminación RGB": "Sí",
+    "Regulación de altura": "No",
+    "stockensucursal": "0"
+   },
+   "precio_desde": 425500.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167079/000000000041817753015RAP-ESC-SE-RGB-005---1-.jpg?v=639172309276970000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167080/0000000000418177000253100RAP-ESC-SE-RGB-005---3-.jpg?v=639172309276970000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167081/0000000000418177000353100RAP-ESC-SE-RGB-005---2-.jpg?v=639172309276970000"
+   ],
+   "variantes": [
+    {
+     "sku": "418177",
+     "opciones": {},
+     "precio": 425500.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 10,
+     "url": "https://www.diamondcomputacion.com.ar/escritorio-gamer-raptor-glow-station-rgb/p?skuId=2803"
     }
    ]
   },
@@ -29094,7 +29186,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/procesador-amd-ryzen-9-9950x3d-am5-16n-y-32h-57ghz/p?skuId=2602"
     }
    ]
@@ -44443,102 +44535,6 @@
    ]
   },
   {
-   "titulo": "Gabinete Sentey H12 6120-SF Black",
-   "url": "https://www.diamondcomputacion.com.ar/gabinete-sentey-h12-black-6120-sf/p",
-   "marca": "Sentey",
-   "categorias": [
-    "Componentes de PC",
-    "Gabinetes"
-   ],
-   "descripcion": "El Gabinete Sentey H12 6120-SF Black permite montar y organizar los componentes de una computadora de escritorio dentro de una estructura diseñada para esa configuración. El Sentey H12 Black 6120-SF es un gabinete Mid Tower sobrio y funcional, ideal para armados de oficina o PCs de uso general que requieren buena capacidad de expansión y ventilación básica. Una opción confiable para quienes priorizan la practicidad y economía sin resignar compatibilidad. Su diseño clásico y compacto permite montar placas madre Micro-ATX y Mini-ITX, almacenamiento múltiple y tarjetas gráficas de tamaño considerable. Antes de instalarlo o utilizarlo, conviene verificar medidas, conexiones, alimentación y compatibilidad con el resto del equipo.",
-   "caracteristicas": {
-    "Ventiladores admitidos": "Hasta 6 x 120 mm",
-    "Color": "Negro",
-    "Puertos de expansión": "7",
-    "Material": "Acero SPCC / ABS",
-    "Dimensiones": "380 x 195 x 285 mm",
-    "IVA": "10.5",
-    "Tamaño de mother": "Micro ATX / Mini ITX",
-    "Espacio de GPU": "300 mm",
-    "Espacio de CPU": "150 mm",
-    "Cooler de aire": "Hasta 6 ventiladores de 120 mm",
-    "Fuente": "No",
-    "Bahía 3.5\"": "2",
-    "Bahía 2.5\"": "2",
-    "Puertos I/O": "1 x USB 3.0, 2 x USB 2.0, 1 x HD Audio, 1 x Mic"
-   },
-   "precio_desde": 58000.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/163270/IMG_3_H12_550x1620.jpg?v=638846435147130000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/163271/IMG_1_H12_2550x1620.jpg?v=638846435147470000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/163272/IMG_2_H12_2550x1620.jpg?v=638846435147600000"
-   ],
-   "variantes": [
-    {
-     "sku": "812366022110",
-     "opciones": {
-      "stockensucursal": "0"
-     },
-     "precio": 58000.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 100,
-     "url": "https://www.diamondcomputacion.com.ar/gabinete-sentey-h12-black-6120-sf/p?skuId=1779"
-    }
-   ]
-  },
-  {
-   "titulo": "Gabinete Sentey FS10 F10",
-   "url": "https://www.diamondcomputacion.com.ar/gabinete-sentey-fs10-panel-transparente-f10/p",
-   "marca": "Sentey",
-   "categorias": [
-    "Componentes de PC",
-    "Gabinetes"
-   ],
-   "descripcion": "El Gabinete Sentey FS10 F10 permite montar y organizar los componentes de una computadora de escritorio dentro de una estructura diseñada para esa configuración. El Sentey FS10 F10 es un gabinete Mid Tower con panel lateral transparente, diseñado para ofrecer una estructura funcional y un diseño moderno, ideal para armados gamer o de uso general. Su interior espacioso permite montar placas madre Micro-ATX y Mini-ITX, fuentes estándar, y placas de video de gran tamaño, mientras que el panel lateral acrílico permite lucir los componentes internos. Antes de instalarlo o utilizarlo, conviene verificar medidas, conexiones, alimentación y compatibilidad con el resto del equipo.",
-   "caracteristicas": {
-    "Ventiladores admitidos": "Hasta 2 x 120 mm",
-    "Color": "Negro",
-    "Puertos de expansión": "7",
-    "Material": "Acero SPCC / ABS / Acrílico",
-    "Dimensiones": "430 x 180 x 410 mm",
-    "IVA": "10.5",
-    "Tamaño de mother": "Micro ATX / Mini ITX",
-    "Espacio de GPU": "320 mm",
-    "Espacio de CPU": "150 mm",
-    "Cooler de aire": "Hasta 2 ventiladores de 120 mm",
-    "Fuente": "No",
-    "Bahía 3.5\"": "2",
-    "Bahía 2.5\"": "2",
-    "Puertos I/O": "1 x USB 3.0, 1 x USB 2.0, 1 x HD Audio, 1 x Mic"
-   },
-   "precio_desde": 62400.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/163282/img_1-28880x1620--1-.jpg?v=638907828141200000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/163283/img_3_28880x1620.jpg?v=638846439378870000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/163284/img_5_28880x1620.jpg?v=638846439378870000"
-   ],
-   "variantes": [
-    {
-     "sku": "510554",
-     "opciones": {
-      "stockensucursal": "0"
-     },
-     "precio": 62400.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 10,
-     "url": "https://www.diamondcomputacion.com.ar/gabinete-sentey-fs10-panel-transparente-f10/p?skuId=1777"
-    }
-   ]
-  },
-  {
    "titulo": "Gabinete LNZ M11 3F RGB",
    "url": "https://www.diamondcomputacion.com.ar/gabinete-lnz-m11-3f-rgb/p",
    "marca": "LNZ",
@@ -53098,7 +53094,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/auricular-redragon-ire-pro-inalambrico/p?skuId=1181"
     }
    ]
@@ -56609,7 +56605,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/cartucho-alternativo-hp-662-xl/p?skuId=821"
     },
     {
@@ -58716,7 +58712,7 @@
       "Capacidad": "32GB Negro",
       "stockensucursal": "0"
      },
-     "precio": 11300.0,
+     "precio": 12300.0,
      "precio_anterior": null,
      "disponible": false,
      "preorden": false,
@@ -58742,7 +58738,7 @@
       "Capacidad": "64GB Verde neón",
       "stockensucursal": "0"
      },
-     "precio": 10400.0,
+     "precio": 11300.0,
      "precio_anterior": null,
      "disponible": false,
      "preorden": false,
@@ -58768,7 +58764,7 @@
       "Capacidad": "128GB Negro/Rojo",
       "stockensucursal": "0"
      },
-     "precio": 27400.0,
+     "precio": 29800.0,
      "precio_anterior": null,
      "disponible": false,
      "preorden": false,
@@ -58971,7 +58967,7 @@
     "Cantidad de botones": "3",
     "Peso": "85 g"
    },
-   "precio_desde": 5700.0,
+   "precio_desde": 6100.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -59025,7 +59021,7 @@
       "Color": "Negro",
       "stockensucursal": "0"
      },
-     "precio": 5700.0,
+     "precio": 6100.0,
      "precio_anterior": null,
      "disponible": false,
      "preorden": false,
@@ -59584,7 +59580,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/adaptador-hdmi-a-microhdmi/p?skuId=578"
     }
    ]
@@ -60800,102 +60796,6 @@
    ]
   },
   {
-   "titulo": "Monitor Hikvision DS-D5022QE-B 22\" FHD",
-   "url": "https://www.diamondcomputacion.com.ar/monitor-hikvision-dsd5022qeb-22-led-full-hd-60hz-5ms/p",
-   "marca": "Hikvision",
-   "categorias": [
-    "Monitores",
-    "Monitores de Oficina"
-   ],
-   "descripcion": "El Monitor Hikvision DS-D5022QE-B 22\" FHD ofrece una pantalla de 22 pulgadas con resolución Full HD, pensada para trabajo, estudio, entretenimiento o gaming según la configuración del modelo. La resolución Full HD entrega una imagen nítida para documentos, streaming, navegación y entretenimiento. Su diseño Hikvision se integra con facilidad a escritorios domésticos, oficinas y setups de entretenimiento. Su combinación de tamaño, definición y frecuencia permite adaptar la pantalla a distintas actividades sin ocupar más espacio del necesario.",
-   "caracteristicas": {
-    "Tipo": "Plano",
-    "Relación de aspecto": "16:9",
-    "Panel": "LED",
-    "Tiempo de respuesta": "5 ms",
-    "Resolución": "Full HD",
-    "Tasa de refresco": "60 Hz",
-    "Parlantes": "No",
-    "Pulgadas": "22 pulgadas",
-    "IVA": "21%",
-    "HDMI": "1",
-    "VGA": "1",
-    "Jack 3.5mm": "No",
-    "Ethernet": "No",
-    "Montaje VESA": "100 x 100 mm (M4 x 10 mm)"
-   },
-   "precio_desde": 174900.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/156953/502222520_1.jpg?v=638069061773230000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/156954/502222520_4.jpg?v=639168753724600000"
-   ],
-   "variantes": [
-    {
-     "sku": "502222520",
-     "opciones": {
-      "stockensucursal": "0"
-     },
-     "precio": 174900.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 10,
-     "url": "https://www.diamondcomputacion.com.ar/monitor-hikvision-dsd5022qeb-22-led-full-hd-60hz-5ms/p?skuId=385"
-    }
-   ]
-  },
-  {
-   "titulo": "Monitor Asus VA24EHE 24\" FHD 75Hz IPS",
-   "url": "https://www.diamondcomputacion.com.ar/monitor-asus-va24ehe-24-ips-full-hd-75hz-5ms/p",
-   "marca": "ASUS",
-   "categorias": [
-    "Monitores",
-    "Monitores Gamer"
-   ],
-   "descripcion": "El Monitor ASUS VA24EHE 24\" FHD 75Hz IPS ofrece una pantalla de 24 pulgadas con resolución Full HD y panel IPS, pensada para trabajo, estudio, entretenimiento o gaming según la configuración del modelo. La frecuencia de 75Hz resulta adecuada para oficina, estudio, navegación y reproducción multimedia. El panel IPS ofrece colores consistentes y buenos ángulos de visión, útil para productividad, contenido multimedia y tareas visuales. La resolución Full HD entrega una imagen nítida para documentos, streaming, navegación y entretenimiento. El monitor ASUS VA24EHE Eye Care presenta un panel IPS de 23.8 pulgadas con resolución Full HD (1920 x 1080), que proporciona un panel de ángulo de visión de 178 ° de ancho y una calidad de imagen vívida",
-   "caracteristicas": {
-    "Tipo": "Plano",
-    "Relación de aspecto": "16:9",
-    "Panel": "IPS",
-    "Tiempo de respuesta": "5 ms",
-    "Resolución": "Full HD",
-    "Tasa de refresco": "75 Hz",
-    "Parlantes": "No",
-    "IVA": "21%",
-    "Pulgadas": "24 pulgadas",
-    "HDMI": "1",
-    "VGA": "1",
-    "Jack 3.5mm": "No",
-    "Ethernet": "No",
-    "Montaje VESA": "100 x 100 mm (M4 x 10 mm)",
-    "DVI": "1"
-   },
-   "precio_desde": 200500.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/156913/2475159_2.jpg?v=638069061559870000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/156914/2475159_3.jpg?v=638854206347070000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/156915/2475159_4.jpg?v=638854206347070000"
-   ],
-   "variantes": [
-    {
-     "sku": "2475159",
-     "opciones": {
-      "stockensucursal": "0"
-     },
-     "precio": 200500.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://www.diamondcomputacion.com.ar/monitor-asus-va24ehe-24-ips-full-hd-75hz-5ms/p?skuId=377"
-    }
-   ]
-  },
-  {
    "titulo": "Monitor Philips 193V5LHSB2/55 19\" HD",
    "url": "https://www.diamondcomputacion.com.ar/monitor-philips-193v5lhsb255-19-lcd-hd-60hz-5ms/p",
    "marca": "Philips",
@@ -61853,7 +61753,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 99999,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/mother-msi-h610m-g-pro/p?skuId=269"
     }
    ]
