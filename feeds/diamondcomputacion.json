@@ -1,8 +1,8 @@
 {
  "tienda": "Diamond Computacion",
  "url": "https://www.diamondcomputacion.com.ar",
- "generado": "2026-11-28T18:04:09+00:00",
- "total": 1380,
+ "generado": "2026-11-28T19:17:41+00:00",
+ "total": 1382,
  "productos": [
   {
    "titulo": "Carry Disk Netmak NM-CASEAL 2.5\" SATA",
@@ -1419,7 +1419,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/filamento-elegoo-pla-plus-rapido-1-75mm-1kg/p?skuId=3314"
     },
     {
@@ -12839,7 +12839,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/fuente-msi-a550bn-550w-80-bronze/p?skuId=3395"
     }
    ]
@@ -28932,6 +28932,54 @@
    ]
   },
   {
+   "titulo": "Cartucho HP 662 XL",
+   "url": "https://www.diamondcomputacion.com.ar/cartucho-hp-662-xl/p",
+   "marca": "HP",
+   "categorias": [
+    "Insumos Originales",
+    "Cartuchos Originales"
+   ],
+   "descripcion": "Cartucho HP 662XL. Elegí la variante correspondiente en el selector del producto.\n\nVariantes: Negro, Tricolor.",
+   "caracteristicas": {
+    "IVA": "10.5%"
+   },
+   "precio_desde": 58100.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/159104/6624_1.jpg?v=638179420996770000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167423/hp-662-xl-original-ink-cartridge-negro-cz105al.jpg?v=639150551503830000"
+   ],
+   "variantes": [
+    {
+     "sku": "6624",
+     "opciones": {
+      "Color": "Tricolor",
+      "stockensucursal": "0"
+     },
+     "precio": 69700.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 100,
+     "url": "https://www.diamondcomputacion.com.ar/cartucho-hp-662-xl/p?skuId=852"
+    },
+    {
+     "sku": "886112670139",
+     "opciones": {
+      "Color": "Negro",
+      "stockensucursal": "0"
+     },
+     "precio": 58100.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 100,
+     "url": "https://www.diamondcomputacion.com.ar/cartucho-hp-662-xl/p?skuId=2608"
+    }
+   ]
+  },
+  {
    "titulo": "Cartucho HP 667 XL",
    "url": "https://www.diamondcomputacion.com.ar/cartucho-hp-667-xl/p",
    "marca": "HP",
@@ -34484,7 +34532,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 99999,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/aire-comprimido-gtc-adg-001/p?skuId=2341"
     }
    ]
@@ -37529,6 +37577,42 @@
    ]
   },
   {
+   "titulo": "Placa de red TP-Link TG-3468 PCI-E PCI 10/100/1000",
+   "url": "https://www.diamondcomputacion.com.ar/placa-pci-e-101001000-tp-link-tg-3468/p",
+   "marca": "TP Link",
+   "categorias": [
+    "Conectividad",
+    "Placas de red"
+   ],
+   "descripcion": "La Placa pci e 10/100/1000 tp-link tg-3468 permite incorporar conectividad de red a una computadora compatible. Este modelo de TP Link se instala en una ranura interna compatible y resulta útil para acceder a internet, redes locales, impresoras y otros dispositivos sin depender de una conexión integrada. La tarjeta TP-Link TG-3468 es una solución eficiente y económica para dotar a tu PC de conectividad de alta velocidad vía cable. Con soporte para velocidades de 10/100/1000 Mbps, interfaz PCI Express x1 y función Wake-on-LAN, es ideal para actualizar equipos sin ranura de red moderna o mejorar la conectividad Gigabit en escritorios o estaciones de trabajo.",
+   "caracteristicas": {
+    "Tecnología de conectividad": "Ethernet",
+    "Tasa de transferencia de datos": "10/100/1000 Mbps Auto-Negociación",
+    "Interfaz": "PCI Express",
+    "stockensucursal": "0",
+    "IVA": "21%"
+   },
+   "precio_desde": 19600.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/164903/placa-de-red-pcie-tplink-tg3468-ethernet-gigabit-1.jpg?v=638967552892870000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/164904/placa-de-red-pcie-tplink-tg3468-ethernet-gigabit-0.jpg?v=638967552893170000"
+   ],
+   "variantes": [
+    {
+     "sku": "3468",
+     "opciones": {},
+     "precio": 19600.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 100,
+     "url": "https://www.diamondcomputacion.com.ar/placa-pci-e-101001000-tp-link-tg-3468/p?skuId=2197"
+    }
+   ]
+  },
+  {
    "titulo": "Adaptador Placa de sonido USB 7.1",
    "url": "https://www.diamondcomputacion.com.ar/placa-de-sonido-usb-71/p",
    "marca": "Genérico",
@@ -37664,7 +37748,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/placa-de-red-tp-link-de-usb-20-a-rj45-ue200/p?skuId=2189"
     }
    ]
@@ -55969,7 +56053,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/cartucho-alternativo-epson-t062-t063/p?skuId=862"
     }
    ]
