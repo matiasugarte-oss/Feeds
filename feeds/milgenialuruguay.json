@@ -1,7 +1,7 @@
 {
  "tienda": "Milgenialuruguay",
  "url": "https://milgenialuruguay.com",
- "generado": "2026-11-28T14:24:30+00:00",
+ "generado": "2026-11-28T15:14:49+00:00",
  "total": 1604,
  "productos": [
   {
@@ -16646,7 +16646,7 @@
    },
    "precio_desde": 3290.0,
    "moneda": "UYU",
-   "disponible": true,
+   "disponible": false,
    "imagenes": [
     "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/1_1_11zon_2bc89c82-fc1b-4a3c-9e66-c2162ed43694.webp?v=1766410468",
     "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/1_66032c06-430b-49e4-a21d-65eb166e8ce3.jpg?v=1787834361",
@@ -16658,7 +16658,7 @@
      "opciones": {},
      "precio": 3290.0,
      "precio_anterior": 3990.0,
-     "disponible": true,
+     "disponible": false,
      "preorden": false,
      "stock": null,
      "url": "https://milgenialuruguay.com/products/piscina-familiar-rectangular-grande-plegable?variant=52144632529210"
@@ -22091,15 +22091,41 @@
    "categorias": [
     "Juguetes"
    ],
-   "descripcion": "🔫 Acción y risas en cada disparo.\n\n🎯 Convertí cualquier espacio al aire libre en una experiencia de juego dinámica y compartida.\n\n👉🏼 La Pistola de Balas de Gel Energy Recargable dispara bolas de gel blandas y reutilizables, inspiradas en los clásicos gel blasters, pero en una versión más práctica y fácil de usar.\n\n➡️ ¿Por qué elegirla?.\n\nEl juego es simple: cargás la pistola, hidratás las balas de gel y salís al patio, la plaza o donde haya espacio. Los chicos se mueven, se esconden, compiten. Es el formato clásico de los gel blasters pero en una versión más práctica, directa y fácil de manejar.\n\n✅ Recargable: batería interna para jugar sin pilas ni complicaciones. ✅ Balas de gel blandas: menos desorden, más diversión y fácil limpieza.\n\nDudas frecuentes\n\nLas balas de gel son reutilizables? Sí. Las bolas de gel se pueden hidratar y volver a usar, lo que extiende la vida útil del juego sin costo extra continuo.\n\nEs seguro para chicos? Las balas son blandas y están diseñadas para impactos de baja intensidad. Igual, como todo juguete de acción, recomendamos supervisión adulta y uso en exteriores con espacio suficiente.\n\nNecesita pilas? No. La pistola tiene batería interna recargable, sin necesidad de pilas AA ni nada por el estilo.",
-   "caracteristicas": {},
+   "descripcion": "/* Estilos generales */\n\n.mg-energy {\n\n--mg-green: #0D8B48;\n\n--mg-text: #252525;\n\n--mg-muted: #525252;\n\n--mg-light: #F5F7F6; max-width: 850px; margin: 0 auto; padding: 38px 24px 48px; font-family: 'Nunito', sans-serif; color: var(--mg-text); font-size: 16px; line-height: 1.6; box-sizing: border-box;\n\n}\n\n.mg-energy h2,\n\n.mg-energy h3,\n\n/* Encabezado */\n\n/* Recurso visual */\n\n/* Características */\n\n.mg-energy.mg-list li { display: flex; align-items: flex-start; gap: 11px; padding: 10px 0!important; margin: 0!important; list-style: none!important; color: var(--mg-text); font-size: 16px; line-height: 1.5; border-bottom: 1px solid #E9EDEB;\n\n/* Seguridad */\n\n.mg-energy.mg-safety p + p { margin-top: 10px;\n\n/* Preguntas frecuentes */\n\n.mg-energy.mg-faq details { border-bottom: 1px solid #E3E9E5;\n\n.mg-energy.mg-faq summary { display: flex; align-items: center; justify-content: space-between; gap: 15px; padding: 16px 0; cursor: pointer; list-style: none!important; font-size: 16px; font-weight: 700; line-height: 1.4; color: var(--mg-text);\n\n.mg-energy.mg-faq summary svg { width: 20px; height: 20px; flex-shrink: 0; color: var(--mg-green); transition: transform 0.2s ease;\n\n.mg-energy.mg-faq details[open] summary svg { transform: rotate(180deg);\n\n.mg-energy.mg-faq details p { padding-bottom: 16px; font-size: 15px;\n\n/* Adaptación móvil */\n\n.mg-energy.mg-safety-title h3 { font-size: 18px;\n\nPistola de Balas de Gel\n\nEnergy Recargable\n\nLanzador eléctrico de bolas de hidrogel con batería recargable.\n\nCaracterísticas principales\n\nBatería recargable.\n\nFuncionamiento eléctrico.\n\nCompatible con bolas de hidrogel de la medida indicada por el fabricante.\n\nRecomendaciones de seguridad\n\nUtilizá siempre protección ocular adecuada.\n\nNo apuntes hacia personas ni animales.\n\nRespetá la edad mínima y las instrucciones del fabricante.\n\nMantené las bolas de hidrogel fuera del alcance de niños pequeños y mascotas. Su ingestión puede provocar lesiones graves.\n\nNo utilices el producto en espacios públicos ni en lugares donde pueda confundirse con un arma real.\n\nPreguntas frecuentes\n\n¿Necesita pilas?\n\nNo. Funciona mediante una batería recargable.\n\n¿Las bolas de gel se pueden reutilizar?\n\nNo se recomienda reutilizar las bolas que ya fueron disparadas.\n\n¿Se debe utilizar protección ocular?\n\nSí. Los impactos pueden provocar lesiones oculares. No apuntes hacia otras personas ni animales.",
+   "caracteristicas": {
+    ".mg-energy * { box-sizing": "border-box;",
+    ".mg-energy p { font-family": "inherit; margin: 0;",
+    ".mg-energy h2 { font-size": "28px; font-weight: 800; line-height: 1.2; letter-spacing: -0.5px;",
+    ".mg-energy h3 { font-size": "23px; font-weight: 800; line-height: 1.3; margin-bottom: 14px;",
+    ".mg-energy p { font-size": "16px; line-height: 1.6; color: var(--mg-muted);",
+    ".mg-energy.mg-section { margin-top": "28px;",
+    ".mg-energy.mg-hero { text-align": "center;",
+    ".mg-energy.mg-hero p { margin-top": "12px;",
+    ".mg-energy.mg-green { color": "var(--mg-green);",
+    ".mg-energy.mg-media { margin-top": "22px; overflow: hidden; border-radius: 12px; background: var(--mg-light);",
+    ".mg-energy.mg-media img { display": "block; width: 100%; height: auto; margin: 0; border-radius: 12px;",
+    ".mg-energy.mg-list { list-style": "none!important; padding: 0!important; margin: 0!important;",
+    ".mg-energy.mg-list li": "last-child { border-bottom: none;",
+    ".mg-energy.mg-check { width": "21px; height: 21px; flex: 0 0 21px; margin-top: 2px; color: var(--mg-green);",
+    ".mg-energy.mg-safety { background": "var(--mg-light); padding: 20px; border-radius: 12px; border: 1px solid #E3E9E5;",
+    ".mg-energy.mg-safety-title { display": "flex; align-items: center; gap: 10px; margin-bottom: 10px;",
+    ".mg-energy.mg-safety-title svg { width": "23px; height: 23px; flex-shrink: 0; color: var(--mg-green);",
+    ".mg-energy.mg-safety-title h3 { margin": "0; font-size: 20px;",
+    ".mg-energy.mg-safety p { font-size": "15px;",
+    ".mg-energy.mg-faq summary": ":-webkit-details-marker { display: none;",
+    "@media screen and (max-width": "749px) {",
+    ".mg-energy { padding": "38px 16px 48px;",
+    ".mg-energy.mg-list li { font-size": "15px;",
+    ".mg-energy.mg-safety { padding": "16px;",
+    ".mg-energy.mg-faq summary { font-size": "15px; padding: 14px 0;"
+   },
    "precio_desde": 1690.0,
    "moneda": "UYU",
    "disponible": true,
    "imagenes": [
-    "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/1_1_11zon_6b940bf3-2e58-4743-9e14-891d0e7668a3.webp?v=1767630946",
-    "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/uso_persona-f6569ae5-191b-4b22-ac9e-1e41bce443f9.png?v=1785181734",
-    "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/resultado-ae77c495-4ddd-46a6-b4eb-144c720c556d.png?v=1785181734"
+    "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/portada_10e1553e-1900-4a43-804c-af54ef515698.png?v=1795875983",
+    "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo2_c8a0ed1c-88bc-467e-89dc-f222339e2a1b.png?v=1795875983",
+    "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo4_c0655347-bff0-4d1c-ac86-124438a26c85.png?v=1795875983"
    ],
    "variantes": [
     {
@@ -38916,7 +38942,7 @@
      },
      "precio": 375.0,
      "precio_anterior": null,
-     "disponible": false,
+     "disponible": true,
      "preorden": false,
      "stock": null,
      "url": "https://milgenialuruguay.com/products/removedor-de-pelusas?variant=53318102876474"
@@ -38928,7 +38954,7 @@
      },
      "precio": 590.0,
      "precio_anterior": null,
-     "disponible": true,
+     "disponible": false,
      "preorden": false,
      "stock": null,
      "url": "https://milgenialuruguay.com/products/removedor-de-pelusas?variant=53318101827898"
@@ -49928,10 +49954,47 @@
    "categorias": [
     "Autos a control remoto"
    ],
-   "descripcion": "Quién no soñó de niño con algo así 🥹.\n\n¡Cumple los sueños! Regala este increíble Auto Acrobático a hijos, sobrinos o nietos y los harás muy felices. Su diseño es ideal para exteriores como interiores.\n\n✅ Seguro, sin bordes filosos\n\n✅ Fácil de manejar\n\n✅ Resistente a caídas e impactos\n\nUn Regalo Perfecto 🤩 🎁.\n\nTodos los niños aman los autos a control, pero este en particular con su pulsera que dirige con gestos el vehículo, es único ¡Es mucho mas fácil dirigir y maniobrar!\n\n☑️ Equipado con luces LED\n\n☑️ Incentiva la creatividad de los niños\n\n☑️ Alejo a los niños de las pantallas",
+   "descripcion": "@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800;900&display=swap');\n\n/* Contenedor principal */\n\n.mg-auto {\n\n--mg-green: #0D8B48;\n\n--mg-dark: #222222;\n\n--mg-gray: #555555;\n\n--mg-light: #f5f7f6; font-family: 'Nunito', sans-serif; color: var(--mg-dark); max-width: 760px; margin: 0 auto; padding: 42px 24px 48px; box-sizing: border-box; line-height: 1.6; font-size: 16px;\n\n}\n\n.mg-auto h2,\n\n.mg-auto h3,\n\n.mg-auto h2 { font-size: 30px; font-weight: 900; line-height: 1.2; margin: 0 0 14px; color: var(--mg-dark);\n\n.mg-auto h3 { font-size: 23px; font-weight: 800; line-height: 1.3; margin: 0 0 12px; color: var(--mg-dark);\n\n.mg-auto p { font-size: 16px; font-weight: 500; line-height: 1.6; color: var(--mg-gray); margin: 0 0 12px;\n\n/* Encabezado */\n\n/* Video demostrativo */\n\n.mg-auto.mg-video-container { width: 100%; overflow: hidden; border-radius: 12px; background: #f3f3f3; margin: 20px 0 30px;\n\n.mg-auto.mg-video-container video { width: 100%; height: auto; display: block; margin: 0; padding: 0; border: 0; object-fit: contain; pointer-events: none;\n\n/* Listado de beneficios */\n\n.mg-auto ul.mg-benefits li { list-style: none!important; display: flex; align-items: flex-start; gap: 11px; margin: 0 0 13px!important; padding: 0!important; font-size: 16px; font-weight: 600; line-height: 1.5; color: var(--mg-gray);\n\n/* Imagen representativa del producto */\n\n.mg-auto.mg-product-image[hidden] { display: none!important;\n\n/* Bloque emocional */\n\n.mg-auto.mg-emotional.mg-final-phrase { font-weight: 800; color: var(--mg-dark); margin-top: 14px;\n\n/* Separador */\n\n/* Preguntas frecuentes */\n\n.mg-auto.mg-faq summary { display: flex; align-items: center; justify-content: space-between; gap: 16px; list-style: none!important; cursor: pointer; padding: 16px 0; font-size: 15px; font-weight: 800; line-height: 1.4; color: var(--mg-dark);\n\n.mg-auto.mg-faq summary svg { flex: 0 0 18px; width: 18px; height: 18px; color: var(--mg-green); transition: transform 0.2s ease;\n\n.mg-auto.mg-faq details[open] summary svg { transform: rotate(180deg);\n\n/* Adaptación a celulares */\n\nUn movimiento de su mano.\n\nUna nueva aventura.\n\nImaginá su cara cuando descubra que puede controlar un auto con solo mover la mano.\n\nUn auto acrobático que transforma cualquier espacio en una pista llena de desafíos, maniobras y diversión.\n\nNo necesita tocar un botón para hacerlo avanzar\n\nGracias a su pulsera con sensor de movimiento, puede dirigir el auto mediante gestos de su mano y descubrir una forma completamente diferente de jugar.\n\nDos formas de jugar, muchas formas de divertirse\n\nControl por gestos dirigilo con los movimientos de tu mano.\n\nControl remoto tradicional elegí otra forma de manejarlo cuando quieras.\n\nLuces LED acompañan cada movimiento del auto.\n\nDiseño acrobático descubrí diferentes maniobras y creá tus propios desafíos.\n\nDiversión dentro y fuera de casa utilizalo sobre superficies adecuadas.\n\nMenos pantallas.\n\nMás momentos que recordar.\n\nDesafiar a sus hermanos, inventar circuitos por toda la casa o competir con papá para ver quién consigue la mejor maniobra.\n\nPorque los mejores recuerdos de la infancia no necesitan una pantalla.\n\nUn regalo que también vas a querer probar\n\nDe esos juguetes que los niños reciben y los adultos terminan queriendo manejar.\n\nIdeal para compartir tardes de juegos, cumpleaños y momentos en familia.\n\nPreguntas frecuentes\n\n¿Se puede manejar sin la pulsera?\n\nSí. También dispone de un control remoto tradicional para manejarlo.\n\n¿Tiene luces?\n\nSí, cuenta con luces LED integradas que acompañan sus movimientos.\n\n¿Se puede utilizar dentro de casa?\n\nSí. Puede utilizarse tanto en interiores como en exteriores, sobre superficies adecuadas.\n\n¿Necesita un celular para funcionar?\n\nNo. Se maneja mediante la pulsera con sensor de movimiento o el control remoto tradicional.\n\n(function () { const landings = document.querySelectorAll('.mg-auto'); landings.forEach(function (landing) {\n\n/* Reproducción automática del video */ const video = landing.querySelector('video'); if (video) { video.muted = true; video.defaultMuted = true; video.loop = true; video.playsInline = true; video.controls = false; const reducedMotion = window.matchMedia(\n\n).matches; if (reducedMotion) { video.autoplay = false; video.pause(); video.controls = true; video.style.pointerEvents = 'auto';\n\n} else { video.play().catch(function () {}); if ('IntersectionObserver' in window) { const observer = new IntersectionObserver( function (entries) { entries.forEach(function (entry) { if (entry.isIntersecting) { video.play().catch(function () {});\n\n} else { video.pause();\n\n});\n\n},\n\n); observer.observe(video);\n\n/* Imagen representativa desde Shopify */ const image = landing.querySelector(\n\n'[data-mg-product-image]'\n\n); if (image &&!image.getAttribute('src')) { const match = window.location.pathname.match(\n\n/\\/products\\/([^/]+)/\n\n); if (match) { const root = ( window.Shopify && window.Shopify.routes && window.Shopify.routes.root\n\n) || '/'; fetch(root + 'products/' + match[1] + '.js')\n\n.then(function (response) { if (!response.ok) { throw new Error('Producto no disponible');\n\n} return response.json();\n\n})\n\n.then(function (product) { const source = product.featured_image ||\n\n(product.images && product.images[0]); if (!source) return; image.addEventListener('load', function () { image.closest('.mg-product-image').hidden = false;\n\n.catch(function () {});\n\n/* Apertura individual de preguntas frecuentes */ const questions = landing.querySelectorAll(\n\n'.mg-faq details'\n\n); questions.forEach(function (question) { question.addEventListener('toggle', function () { if (question.open) { questions.forEach(function (other) { if (other!== question) { other.open = false;\n\n})();",
    "caracteristicas": {
-    "Beneficios": ".",
-    "☑️ Modos de manejo": "Gestos y control"
+    ".mg-auto * { box-sizing": "border-box;",
+    ".mg-auto.mg-section { margin": "0 0 30px;",
+    ".mg-auto.mg-section": "last-child { margin-bottom: 0;",
+    ".mg-auto p { font-family": "'Nunito', sans-serif; padding: 0; letter-spacing: normal;",
+    ".mg-auto p": "last-child { margin-bottom: 0;",
+    ".mg-auto strong { font-weight": "800; color: var(--mg-dark);",
+    ".mg-auto.mg-highlight { color": "var(--mg-green);",
+    ".mg-auto.mg-hero { text-align": "center; margin-bottom: 22px;",
+    ".mg-auto.mg-hero p { max-width": "620px; margin-left: auto; margin-right: auto;",
+    ".mg-auto ul.mg-benefits { list-style": "none!important; margin: 16px 0 0!important; padding: 0!important;",
+    ".mg-auto ul.mg-benefits li": "last-child { margin-bottom: 0!important;",
+    ".mg-auto.mg-check { flex": "0 0 21px; width: 21px; height: 21px; margin-top: 2px; color: var(--mg-green);",
+    ".mg-auto.mg-product-image { width": "100%; margin: 18px 0 0; overflow: hidden; border-radius: 12px;",
+    ".mg-auto.mg-product-image img { display": "block; width: 100%; height: auto; object-fit: contain;",
+    ".mg-auto.mg-emotional { background": "var(--mg-light); border-radius: 12px; padding: 24px; text-align: center;",
+    ".mg-auto.mg-emotional h3 { color": "var(--mg-green);",
+    ".mg-auto.mg-divider { border": "0; border-top: 1px solid #e4e8e5; margin: 26px 0;",
+    ".mg-auto.mg-faq h3 { text-align": "center; margin-bottom: 18px;",
+    ".mg-auto.mg-faq details { border-bottom": "1px solid #e1e5e2; margin: 0; padding: 0; background: transparent;",
+    ".mg-auto.mg-faq summary": ":-webkit-details-marker { display: none;",
+    ".mg-auto.mg-faq-answer { padding": "0 25px 16px 0;",
+    ".mg-auto.mg-faq-answer p { font-size": "15px; line-height: 1.6;",
+    "@media screen and (max-width": "749px) {",
+    ".mg-auto { padding": "38px 16px 48px; font-size: 15px;",
+    ".mg-auto h2 { font-size": "27px; margin-bottom: 12px;",
+    ".mg-auto h3 { font-size": "21px; margin-bottom: 10px;",
+    ".mg-auto p { font-size": "15px; line-height: 1.55;",
+    ".mg-auto.mg-section { margin-bottom": "26px;",
+    ".mg-auto.mg-hero { margin-bottom": "18px;",
+    ".mg-auto.mg-video-container { margin": "18px 0 26px; border-radius: 10px;",
+    ".mg-auto ul.mg-benefits li { font-size": "15px; gap: 9px; margin-bottom: 12px!important;",
+    ".mg-auto.mg-emotional { padding": "20px 16px;",
+    ".mg-auto.mg-faq summary { padding": "15px 0;",
+    ".mg-auto.mg-divider { margin": "22px 0;",
+    "@media (prefers-reduced-motion": "reduce) {",
+    ".mg-auto.mg-faq summary svg { transition": "none;",
+    "'(prefers-reduced-motion": "reduce)'",
+    "{ threshold": "0.15 }",
+    "}, { once": "true }); image.src = source;"
    },
    "precio_desde": 2490.0,
    "moneda": "UYU",

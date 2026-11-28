@@ -39661,7 +39661,7 @@ Características:
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/3_144ae02e-b5d0-4c2c-ae6c-5eca4fc21b59.jpg?v=1787834717</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/4_55dd48d0-315b-4df2-96eb-a5d5ff1f3616.jpg?v=1787834717</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/6_df0efa91-6d89-432a-9e5e-e016c864d924.jpg?v=1787834942</g:additional_image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>3990.00 UYU</g:price>
       <g:sale_price>3290.00 UYU</g:sale_price>
       <g:brand>MilGenial Uruguay</g:brand>
@@ -55034,42 +55034,157 @@ El Set de Mate con Termo y Yerbera 1300 ml es ideal para quienes aman llevar su 
     <item>
       <g:id>1482-0</g:id>
       <g:title>Pistola de Balas de Gel Energy Recargable</g:title>
-      <g:description>🔫 Acción y risas en cada disparo.
+      <g:description>/* Estilos generales */
 
-🎯 Convertí cualquier espacio al aire libre en una experiencia de juego dinámica y compartida.
+.mg-energy {
 
-👉🏼 La Pistola de Balas de Gel Energy Recargable dispara bolas de gel blandas y reutilizables, inspiradas en los clásicos gel blasters, pero en una versión más práctica y fácil de usar.
+--mg-green: #0D8B48;
 
-➡️ ¿Por qué elegirla?.
+--mg-text: #252525;
 
-El juego es simple: cargás la pistola, hidratás las balas de gel y salís al patio, la plaza o donde haya espacio. Los chicos se mueven, se esconden, compiten. Es el formato clásico de los gel blasters pero en una versión más práctica, directa y fácil de manejar.
+--mg-muted: #525252;
 
-✅ Recargable: batería interna para jugar sin pilas ni complicaciones. ✅ Balas de gel blandas: menos desorden, más diversión y fácil limpieza.
+--mg-light: #F5F7F6; max-width: 850px; margin: 0 auto; padding: 38px 24px 48px; font-family: 'Nunito', sans-serif; color: var(--mg-text); font-size: 16px; line-height: 1.6; box-sizing: border-box;
 
-Dudas frecuentes
+}
 
-Las balas de gel son reutilizables? Sí. Las bolas de gel se pueden hidratar y volver a usar, lo que extiende la vida útil del juego sin costo extra continuo.
+.mg-energy h2,
 
-Es seguro para chicos? Las balas son blandas y están diseñadas para impactos de baja intensidad. Igual, como todo juguete de acción, recomendamos supervisión adulta y uso en exteriores con espacio suficiente.
+.mg-energy h3,
 
-Necesita pilas? No. La pistola tiene batería interna recargable, sin necesidad de pilas AA ni nada por el estilo.</g:description>
+/* Encabezado */
+
+/* Recurso visual */
+
+/* Características */
+
+.mg-energy.mg-list li { display: flex; align-items: flex-start; gap: 11px; padding: 10px 0!important; margin: 0!important; list-style: none!important; color: var(--mg-text); font-size: 16px; line-height: 1.5; border-bottom: 1px solid #E9EDEB;
+
+/* Seguridad */
+
+.mg-energy.mg-safety p + p { margin-top: 10px;
+
+/* Preguntas frecuentes */
+
+.mg-energy.mg-faq details { border-bottom: 1px solid #E3E9E5;
+
+.mg-energy.mg-faq summary { display: flex; align-items: center; justify-content: space-between; gap: 15px; padding: 16px 0; cursor: pointer; list-style: none!important; font-size: 16px; font-weight: 700; line-height: 1.4; color: var(--mg-text);
+
+.mg-energy.mg-faq summary svg { width: 20px; height: 20px; flex-shrink: 0; color: var(--mg-green); transition: transform 0.2s ease;
+
+.mg-energy.mg-faq details[open] summary svg { transform: rotate(180deg);
+
+.mg-energy.mg-faq details p { padding-bottom: 16px; font-size: 15px;
+
+/* Adaptación móvil */
+
+.mg-energy.mg-safety-title h3 { font-size: 18px;
+
+Pistola de Balas de Gel
+
+Energy Recargable
+
+Lanzador eléctrico de bolas de hidrogel con batería recargable.
+
+Características principales
+
+Batería recargable.
+
+Funcionamiento eléctrico.
+
+Compatible con bolas de hidrogel de la medida indicada por el fabricante.
+
+Recomendaciones de seguridad
+
+Utilizá siempre protección ocular adecuada.
+
+No apuntes hacia personas ni animales.
+
+Respetá la edad mínima y las instrucciones del fabricante.
+
+Mantené las bolas de hidrogel fuera del alcance de niños pequeños y mascotas. Su ingestión puede provocar lesiones graves.
+
+No utilices el producto en espacios públicos ni en lugares donde pueda confundirse con un arma real.
+
+Preguntas frecuentes
+
+¿Necesita pilas?
+
+No. Funciona mediante una batería recargable.
+
+¿Las bolas de gel se pueden reutilizar?
+
+No se recomienda reutilizar las bolas que ya fueron disparadas.
+
+¿Se debe utilizar protección ocular?
+
+Sí. Los impactos pueden provocar lesiones oculares. No apuntes hacia otras personas ni animales.
+
+Características:
+- .mg-energy * { box-sizing: border-box
+- .mg-energy p { font-family: inherit; margin: 0
+- .mg-energy h2 { font-size: 28px; font-weight: 800; line-height: 1.2; letter-spacing: -0.5px
+- .mg-energy h3 { font-size: 23px; font-weight: 800; line-height: 1.3; margin-bottom: 14px
+- .mg-energy p { font-size: 16px; line-height: 1.6; color: var(--mg-muted)
+- .mg-energy.mg-section { margin-top: 28px
+- .mg-energy.mg-hero { text-align: center
+- .mg-energy.mg-hero p { margin-top: 12px
+- .mg-energy.mg-green { color: var(--mg-green)
+- .mg-energy.mg-media { margin-top: 22px; overflow: hidden; border-radius: 12px; background: var(--mg-light)
+- .mg-energy.mg-media img { display: block; width: 100%; height: auto; margin: 0; border-radius: 12px
+- .mg-energy.mg-list { list-style: none!important; padding: 0!important; margin: 0!important
+- .mg-energy.mg-list li: last-child { border-bottom: none
+- .mg-energy.mg-check { width: 21px; height: 21px; flex: 0 0 21px; margin-top: 2px; color: var(--mg-green)
+- .mg-energy.mg-safety { background: var(--mg-light); padding: 20px; border-radius: 12px; border: 1px solid #E3E9E5
+- .mg-energy.mg-safety-title { display: flex; align-items: center; gap: 10px; margin-bottom: 10px
+- .mg-energy.mg-safety-title svg { width: 23px; height: 23px; flex-shrink: 0; color: var(--mg-green)
+- .mg-energy.mg-safety-title h3 { margin: 0; font-size: 20px
+- .mg-energy.mg-safety p { font-size: 15px
+- .mg-energy.mg-faq summary: :-webkit-details-marker { display: none
+- @media screen and (max-width: 749px) {
+- .mg-energy { padding: 38px 16px 48px
+- .mg-energy.mg-list li { font-size: 15px
+- .mg-energy.mg-safety { padding: 16px
+- .mg-energy.mg-faq summary { font-size: 15px; padding: 14px 0</g:description>
       <g:link>https://milgenialuruguay.com/products/pistola-de-balas-de-gel-energy-recargable?variant=52078659338554</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/1_1_11zon_6b940bf3-2e58-4743-9e14-891d0e7668a3.webp?v=1767630946</g:image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/uso_persona-f6569ae5-191b-4b22-ac9e-1e41bce443f9.png?v=1785181734</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/resultado-ae77c495-4ddd-46a6-b4eb-144c720c556d.png?v=1785181734</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/demostracion-e4c6089a-7e98-45ad-a7de-f26d8e4d732d.png?v=1785181734</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/infografia-241a3038-3f3d-43bb-838c-10adb0475af1.png?v=1785181733</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/4_4_11zon_a6e4a703-bf1d-4d1d-a8e6-1da0bff7295d.webp?v=1767631286</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/manos-fb0c3e94-3941-470e-88ed-8219f230ccac.png?v=1785181733</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/combinada-e86d183e-27e8-4fac-971e-4729306f9085.png?v=1785181734</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/contexto-3e788a0d-f7bb-4e2d-b768-b56d3abb40dc.png?v=1785181733</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/angulo-28a9dee3-ab38-47c2-bbf7-3de04fd3cabb.png?v=1785181733</g:additional_image_link>
+      <g:image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/portada_10e1553e-1900-4a43-804c-af54ef515698.png?v=1795875983</g:image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo2_c8a0ed1c-88bc-467e-89dc-f222339e2a1b.png?v=1795875983</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo4_c0655347-bff0-4d1c-ac86-124438a26c85.png?v=1795875983</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo5_4ed48da1-cf49-40b4-8044-9a431bcf2e59.png?v=1795875983</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo3_83288126-4bdd-4dcd-a5cc-155d4f2cad2d.png?v=1795875983</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo1_d41671c0-e4cc-4ac7-a87b-a2ac3ee5885d.png?v=1795875983</g:additional_image_link>
       <g:availability>in_stock</g:availability>
       <g:price>1690.00 UYU</g:price>
       <g:brand>MilGenial Uruguay</g:brand>
       <g:mpn>1482-0</g:mpn>
       <g:condition>new</g:condition>
       <g:product_type>Juguetes</g:product_type>
+      <g:color>var(--mg-green)</g:color>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-energy * { box-sizing</g:attribute_name><g:attribute_value>border-box</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-energy p { font-family</g:attribute_name><g:attribute_value>inherit; margin: 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-energy h2 { font-size</g:attribute_name><g:attribute_value>28px; font-weight: 800; line-height: 1.2; letter-spacing: -0.5px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-energy h3 { font-size</g:attribute_name><g:attribute_value>23px; font-weight: 800; line-height: 1.3; margin-bottom: 14px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-energy p { font-size</g:attribute_name><g:attribute_value>16px; line-height: 1.6; color: var(--mg-muted)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-energy.mg-section { margin-top</g:attribute_name><g:attribute_value>28px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-energy.mg-hero { text-align</g:attribute_name><g:attribute_value>center</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-energy.mg-hero p { margin-top</g:attribute_name><g:attribute_value>12px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-energy.mg-green { color</g:attribute_name><g:attribute_value>var(--mg-green)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-energy.mg-media { margin-top</g:attribute_name><g:attribute_value>22px; overflow: hidden; border-radius: 12px; background: var(--mg-light)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-energy.mg-media img { display</g:attribute_name><g:attribute_value>block; width: 100%; height: auto; margin: 0; border-radius: 12px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-energy.mg-list { list-style</g:attribute_name><g:attribute_value>none!important; padding: 0!important; margin: 0!important</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-energy.mg-list li</g:attribute_name><g:attribute_value>last-child { border-bottom: none</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-energy.mg-check { width</g:attribute_name><g:attribute_value>21px; height: 21px; flex: 0 0 21px; margin-top: 2px; color: var(--mg-green)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-energy.mg-safety { background</g:attribute_name><g:attribute_value>var(--mg-light); padding: 20px; border-radius: 12px; border: 1px solid #E3E9E5</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-energy.mg-safety-title { display</g:attribute_name><g:attribute_value>flex; align-items: center; gap: 10px; margin-bottom: 10px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-energy.mg-safety-title svg { width</g:attribute_name><g:attribute_value>23px; height: 23px; flex-shrink: 0; color: var(--mg-green)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-energy.mg-safety-title h3 { margin</g:attribute_name><g:attribute_value>0; font-size: 20px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-energy.mg-safety p { font-size</g:attribute_name><g:attribute_value>15px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-energy.mg-faq summary</g:attribute_name><g:attribute_value>:-webkit-details-marker { display: none</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>@media screen and (max-width</g:attribute_name><g:attribute_value>749px) {</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-energy { padding</g:attribute_name><g:attribute_value>38px 16px 48px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-energy.mg-list li { font-size</g:attribute_name><g:attribute_value>15px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-energy.mg-safety { padding</g:attribute_name><g:attribute_value>16px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-energy.mg-faq summary { font-size</g:attribute_name><g:attribute_value>15px; padding: 14px 0</g:attribute_value></g:product_detail>
     </item>
     <item>
       <g:id>2866-0</g:id>
@@ -88356,7 +88471,7 @@ Porque es muy práctico para llevar a todos lados, tanto en la valija cuando via
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/5_163ca85e-3c43-4a45-9ca5-b618adcea1f0.jpg?v=1731103981</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/8_b5a15354-5627-481a-806b-31528449a465.jpg?v=1731103984</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/9_aa169ee5-2976-4c26-a40f-fdac5a003c35.jpg?v=1731103986</g:additional_image_link>
-      <g:availability>out_of_stock</g:availability>
+      <g:availability>in_stock</g:availability>
       <g:price>375.00 UYU</g:price>
       <g:brand>MilGenial Uruguay</g:brand>
       <g:mpn>407-1</g:mpn>
@@ -88392,7 +88507,7 @@ Porque es muy práctico para llevar a todos lados, tanto en la valija cuando via
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/5_163ca85e-3c43-4a45-9ca5-b618adcea1f0.jpg?v=1731103981</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/8_b5a15354-5627-481a-806b-31528449a465.jpg?v=1731103984</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/9_aa169ee5-2976-4c26-a40f-fdac5a003c35.jpg?v=1731103986</g:additional_image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>590.00 UYU</g:price>
       <g:brand>MilGenial Uruguay</g:brand>
       <g:mpn>407-2</g:mpn>
@@ -117855,29 +117970,147 @@ Características:
       <g:id>1480-1</g:id>
       <g:item_group_id>8472720605498</g:item_group_id>
       <g:title>Auto Acrobático con Inducción de Gestos con Luces Led - Celeste</g:title>
-      <g:description>Quién no soñó de niño con algo así 🥹.
+      <g:description>@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800;900&amp;display=swap');
 
-¡Cumple los sueños! Regala este increíble Auto Acrobático a hijos, sobrinos o nietos y los harás muy felices. Su diseño es ideal para exteriores como interiores.
+/* Contenedor principal */
 
-✅ Seguro, sin bordes filosos
+.mg-auto {
 
-✅ Fácil de manejar
+--mg-green: #0D8B48;
 
-✅ Resistente a caídas e impactos
+--mg-dark: #222222;
 
-Un Regalo Perfecto 🤩 🎁.
+--mg-gray: #555555;
 
-Todos los niños aman los autos a control, pero este en particular con su pulsera que dirige con gestos el vehículo, es único ¡Es mucho mas fácil dirigir y maniobrar!
+--mg-light: #f5f7f6; font-family: 'Nunito', sans-serif; color: var(--mg-dark); max-width: 760px; margin: 0 auto; padding: 42px 24px 48px; box-sizing: border-box; line-height: 1.6; font-size: 16px;
 
-☑️ Equipado con luces LED
+}
 
-☑️ Incentiva la creatividad de los niños
+.mg-auto h2,
 
-☑️ Alejo a los niños de las pantallas
+.mg-auto h3,
 
-Características:
-- Beneficios: 
-- ☑️ Modos de manejo: Gestos y control</g:description>
+.mg-auto h2 { font-size: 30px; font-weight: 900; line-height: 1.2; margin: 0 0 14px; color: var(--mg-dark);
+
+.mg-auto h3 { font-size: 23px; font-weight: 800; line-height: 1.3; margin: 0 0 12px; color: var(--mg-dark);
+
+.mg-auto p { font-size: 16px; font-weight: 500; line-height: 1.6; color: var(--mg-gray); margin: 0 0 12px;
+
+/* Encabezado */
+
+/* Video demostrativo */
+
+.mg-auto.mg-video-container { width: 100%; overflow: hidden; border-radius: 12px; background: #f3f3f3; margin: 20px 0 30px;
+
+.mg-auto.mg-video-container video { width: 100%; height: auto; display: block; margin: 0; padding: 0; border: 0; object-fit: contain; pointer-events: none;
+
+/* Listado de beneficios */
+
+.mg-auto ul.mg-benefits li { list-style: none!important; display: flex; align-items: flex-start; gap: 11px; margin: 0 0 13px!important; padding: 0!important; font-size: 16px; font-weight: 600; line-height: 1.5; color: var(--mg-gray);
+
+/* Imagen representativa del producto */
+
+.mg-auto.mg-product-image[hidden] { display: none!important;
+
+/* Bloque emocional */
+
+.mg-auto.mg-emotional.mg-final-phrase { font-weight: 800; color: var(--mg-dark); margin-top: 14px;
+
+/* Separador */
+
+/* Preguntas frecuentes */
+
+.mg-auto.mg-faq summary { display: flex; align-items: center; justify-content: space-between; gap: 16px; list-style: none!important; cursor: pointer; padding: 16px 0; font-size: 15px; font-weight: 800; line-height: 1.4; color: var(--mg-dark);
+
+.mg-auto.mg-faq summary svg { flex: 0 0 18px; width: 18px; height: 18px; color: var(--mg-green); transition: transform 0.2s ease;
+
+.mg-auto.mg-faq details[open] summary svg { transform: rotate(180deg);
+
+/* Adaptación a celulares */
+
+Un movimiento de su mano.
+
+Una nueva aventura.
+
+Imaginá su cara cuando descubra que puede controlar un auto con solo mover la mano.
+
+Un auto acrobático que transforma cualquier espacio en una pista llena de desafíos, maniobras y diversión.
+
+No necesita tocar un botón para hacerlo avanzar
+
+Gracias a su pulsera con sensor de movimiento, puede dirigir el auto mediante gestos de su mano y descubrir una forma completamente diferente de jugar.
+
+Dos formas de jugar, muchas formas de divertirse
+
+Control por gestos dirigilo con los movimientos de tu mano.
+
+Control remoto tradicional elegí otra forma de manejarlo cuando quieras.
+
+Luces LED acompañan cada movimiento del auto.
+
+Diseño acrobático descubrí diferentes maniobras y creá tus propios desafíos.
+
+Diversión dentro y fuera de casa utilizalo sobre superficies adecuadas.
+
+Menos pantallas.
+
+Más momentos que recordar.
+
+Desafiar a sus hermanos, inventar circuitos por toda la casa o competir con papá para ver quién consigue la mejor maniobra.
+
+Porque los mejores recuerdos de la infancia no necesitan una pantalla.
+
+Un regalo que también vas a querer probar
+
+De esos juguetes que los niños reciben y los adultos terminan queriendo manejar.
+
+Ideal para compartir tardes de juegos, cumpleaños y momentos en familia.
+
+Preguntas frecuentes
+
+¿Se puede manejar sin la pulsera?
+
+Sí. También dispone de un control remoto tradicional para manejarlo.
+
+¿Tiene luces?
+
+Sí, cuenta con luces LED integradas que acompañan sus movimientos.
+
+¿Se puede utilizar dentro de casa?
+
+Sí. Puede utilizarse tanto en interiores como en exteriores, sobre superficies adecuadas.
+
+¿Necesita un celular para funcionar?
+
+No. Se maneja mediante la pulsera con sensor de movimiento o el control remoto tradicional.
+
+(function () { const landings = document.querySelectorAll('.mg-auto'); landings.forEach(function (landing) {
+
+/* Reproducción automática del video */ const video = landing.querySelector('video'); if (video) { video.muted = true; video.defaultMuted = true; video.loop = true; video.playsInline = true; video.controls = false; const reducedMotion = window.matchMedia(
+
+).matches; if (reducedMotion) { video.autoplay = false; video.pause(); video.controls = true; video.style.pointerEvents = 'auto';
+
+} else { video.play().catch(function () {}); if ('IntersectionObserver' in window) { const observer = new IntersectionObserver( function (entries) { entries.forEach(function (entry) { if (entry.isIntersecting) { video.play().catch(function () {});
+
+} else { video.pause();
+
+});
+
+},
+
+); observer.observe(video);
+
+/* Imagen representativa desde Shopify */ const image = landing.querySelector(
+
+'[data-mg-product-image]'
+
+); if (image &amp;&amp;!image.getAttribute('src')) { const match = window.location.pathname.match(
+
+/\/products\/([^/]+)/
+
+); if (match) { const root = ( window.Shopify &amp;&amp; window.Shopify.routes &amp;&amp; window.Shopify.routes.root
+
+) || '/'; fetch(root + '</g:description>
       <g:link>https://milgenialuruguay.com/products/auto-acrobatico-con-induccion-de-gestos-con-luces-led?variant=45937342382394</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/6_2552e700-f68c-4996-aba0-9963eadbdfd0.jpg?v=1734632306</g:image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/1_079c8f8a-c297-4883-bc24-aaa62eb62885.jpg?v=1734632306</g:additional_image_link>
@@ -117896,36 +118129,182 @@ Características:
       <g:product_type>Autos a control remoto</g:product_type>
       <g:age_group>kids</g:age_group>
       <g:color>Celeste</g:color>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>Beneficios</g:attribute_name><g:attribute_value></g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>☑️ Modos de manejo</g:attribute_name><g:attribute_value>Gestos y control</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-auto * { box-sizing</g:attribute_name><g:attribute_value>border-box</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-auto.mg-section { margin</g:attribute_name><g:attribute_value>0 0 30px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-auto.mg-section</g:attribute_name><g:attribute_value>last-child { margin-bottom: 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-auto p { font-family</g:attribute_name><g:attribute_value>'Nunito', sans-serif; padding: 0; letter-spacing: normal</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-auto p</g:attribute_name><g:attribute_value>last-child { margin-bottom: 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-auto strong { font-weight</g:attribute_name><g:attribute_value>800; color: var(--mg-dark)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-auto.mg-highlight { color</g:attribute_name><g:attribute_value>var(--mg-green)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-auto.mg-hero { text-align</g:attribute_name><g:attribute_value>center; margin-bottom: 22px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-auto.mg-hero p { max-width</g:attribute_name><g:attribute_value>620px; margin-left: auto; margin-right: auto</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-auto ul.mg-benefits { list-style</g:attribute_name><g:attribute_value>none!important; margin: 16px 0 0!important; padding: 0!important</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-auto ul.mg-benefits li</g:attribute_name><g:attribute_value>last-child { margin-bottom: 0!important</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-auto.mg-check { flex</g:attribute_name><g:attribute_value>0 0 21px; width: 21px; height: 21px; margin-top: 2px; color: var(--mg-green)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-auto.mg-product-image { width</g:attribute_name><g:attribute_value>100%; margin: 18px 0 0; overflow: hidden; border-radius: 12px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-auto.mg-product-image img { display</g:attribute_name><g:attribute_value>block; width: 100%; height: auto; object-fit: contain</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-auto.mg-emotional { background</g:attribute_name><g:attribute_value>var(--mg-light); border-radius: 12px; padding: 24px; text-align: center</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-auto.mg-emotional h3 { color</g:attribute_name><g:attribute_value>var(--mg-green)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-auto.mg-divider { border</g:attribute_name><g:attribute_value>0; border-top: 1px solid #e4e8e5; margin: 26px 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-auto.mg-faq h3 { text-align</g:attribute_name><g:attribute_value>center; margin-bottom: 18px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-auto.mg-faq details { border-bottom</g:attribute_name><g:attribute_value>1px solid #e1e5e2; margin: 0; padding: 0; background: transparent</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-auto.mg-faq summary</g:attribute_name><g:attribute_value>:-webkit-details-marker { display: none</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-auto.mg-faq-answer { padding</g:attribute_name><g:attribute_value>0 25px 16px 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-auto.mg-faq-answer p { font-size</g:attribute_name><g:attribute_value>15px; line-height: 1.6</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>@media screen and (max-width</g:attribute_name><g:attribute_value>749px) {</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-auto { padding</g:attribute_name><g:attribute_value>38px 16px 48px; font-size: 15px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-auto h2 { font-size</g:attribute_name><g:attribute_value>27px; margin-bottom: 12px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-auto h3 { font-size</g:attribute_name><g:attribute_value>21px; margin-bottom: 10px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-auto p { font-size</g:attribute_name><g:attribute_value>15px; line-height: 1.55</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-auto.mg-section { margin-bottom</g:attribute_name><g:attribute_value>26px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-auto.mg-hero { margin-bottom</g:attribute_name><g:attribute_value>18px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-auto.mg-video-container { margin</g:attribute_name><g:attribute_value>18px 0 26px; border-radius: 10px</g:attribute_value></g:product_detail>
     </item>
     <item>
       <g:id>1480-2</g:id>
       <g:item_group_id>8472720605498</g:item_group_id>
       <g:title>Auto Acrobático con Inducción de Gestos con Luces Led - Gris</g:title>
-      <g:description>Quién no soñó de niño con algo así 🥹.
+      <g:description>@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800;900&amp;display=swap');
 
-¡Cumple los sueños! Regala este increíble Auto Acrobático a hijos, sobrinos o nietos y los harás muy felices. Su diseño es ideal para exteriores como interiores.
+/* Contenedor principal */
 
-✅ Seguro, sin bordes filosos
+.mg-auto {
 
-✅ Fácil de manejar
+--mg-green: #0D8B48;
 
-✅ Resistente a caídas e impactos
+--mg-dark: #222222;
 
-Un Regalo Perfecto 🤩 🎁.
+--mg-gray: #555555;
 
-Todos los niños aman los autos a control, pero este en particular con su pulsera que dirige con gestos el vehículo, es único ¡Es mucho mas fácil dirigir y maniobrar!
+--mg-light: #f5f7f6; font-family: 'Nunito', sans-serif; color: var(--mg-dark); max-width: 760px; margin: 0 auto; padding: 42px 24px 48px; box-sizing: border-box; line-height: 1.6; font-size: 16px;
 
-☑️ Equipado con luces LED
+}
 
-☑️ Incentiva la creatividad de los niños
+.mg-auto h2,
 
-☑️ Alejo a los niños de las pantallas
+.mg-auto h3,
 
-Características:
-- Beneficios: 
-- ☑️ Modos de manejo: Gestos y control</g:description>
+.mg-auto h2 { font-size: 30px; font-weight: 900; line-height: 1.2; margin: 0 0 14px; color: var(--mg-dark);
+
+.mg-auto h3 { font-size: 23px; font-weight: 800; line-height: 1.3; margin: 0 0 12px; color: var(--mg-dark);
+
+.mg-auto p { font-size: 16px; font-weight: 500; line-height: 1.6; color: var(--mg-gray); margin: 0 0 12px;
+
+/* Encabezado */
+
+/* Video demostrativo */
+
+.mg-auto.mg-video-container { width: 100%; overflow: hidden; border-radius: 12px; background: #f3f3f3; margin: 20px 0 30px;
+
+.mg-auto.mg-video-container video { width: 100%; height: auto; display: block; margin: 0; padding: 0; border: 0; object-fit: contain; pointer-events: none;
+
+/* Listado de beneficios */
+
+.mg-auto ul.mg-benefits li { list-style: none!important; display: flex; align-items: flex-start; gap: 11px; margin: 0 0 13px!important; padding: 0!important; font-size: 16px; font-weight: 600; line-height: 1.5; color: var(--mg-gray);
+
+/* Imagen representativa del producto */
+
+.mg-auto.mg-product-image[hidden] { display: none!important;
+
+/* Bloque emocional */
+
+.mg-auto.mg-emotional.mg-final-phrase { font-weight: 800; color: var(--mg-dark); margin-top: 14px;
+
+/* Separador */
+
+/* Preguntas frecuentes */
+
+.mg-auto.mg-faq summary { display: flex; align-items: center; justify-content: space-between; gap: 16px; list-style: none!important; cursor: pointer; padding: 16px 0; font-size: 15px; font-weight: 800; line-height: 1.4; color: var(--mg-dark);
+
+.mg-auto.mg-faq summary svg { flex: 0 0 18px; width: 18px; height: 18px; color: var(--mg-green); transition: transform 0.2s ease;
+
+.mg-auto.mg-faq details[open] summary svg { transform: rotate(180deg);
+
+/* Adaptación a celulares */
+
+Un movimiento de su mano.
+
+Una nueva aventura.
+
+Imaginá su cara cuando descubra que puede controlar un auto con solo mover la mano.
+
+Un auto acrobático que transforma cualquier espacio en una pista llena de desafíos, maniobras y diversión.
+
+No necesita tocar un botón para hacerlo avanzar
+
+Gracias a su pulsera con sensor de movimiento, puede dirigir el auto mediante gestos de su mano y descubrir una forma completamente diferente de jugar.
+
+Dos formas de jugar, muchas formas de divertirse
+
+Control por gestos dirigilo con los movimientos de tu mano.
+
+Control remoto tradicional elegí otra forma de manejarlo cuando quieras.
+
+Luces LED acompañan cada movimiento del auto.
+
+Diseño acrobático descubrí diferentes maniobras y creá tus propios desafíos.
+
+Diversión dentro y fuera de casa utilizalo sobre superficies adecuadas.
+
+Menos pantallas.
+
+Más momentos que recordar.
+
+Desafiar a sus hermanos, inventar circuitos por toda la casa o competir con papá para ver quién consigue la mejor maniobra.
+
+Porque los mejores recuerdos de la infancia no necesitan una pantalla.
+
+Un regalo que también vas a querer probar
+
+De esos juguetes que los niños reciben y los adultos terminan queriendo manejar.
+
+Ideal para compartir tardes de juegos, cumpleaños y momentos en familia.
+
+Preguntas frecuentes
+
+¿Se puede manejar sin la pulsera?
+
+Sí. También dispone de un control remoto tradicional para manejarlo.
+
+¿Tiene luces?
+
+Sí, cuenta con luces LED integradas que acompañan sus movimientos.
+
+¿Se puede utilizar dentro de casa?
+
+Sí. Puede utilizarse tanto en interiores como en exteriores, sobre superficies adecuadas.
+
+¿Necesita un celular para funcionar?
+
+No. Se maneja mediante la pulsera con sensor de movimiento o el control remoto tradicional.
+
+(function () { const landings = document.querySelectorAll('.mg-auto'); landings.forEach(function (landing) {
+
+/* Reproducción automática del video */ const video = landing.querySelector('video'); if (video) { video.muted = true; video.defaultMuted = true; video.loop = true; video.playsInline = true; video.controls = false; const reducedMotion = window.matchMedia(
+
+).matches; if (reducedMotion) { video.autoplay = false; video.pause(); video.controls = true; video.style.pointerEvents = 'auto';
+
+} else { video.play().catch(function () {}); if ('IntersectionObserver' in window) { const observer = new IntersectionObserver( function (entries) { entries.forEach(function (entry) { if (entry.isIntersecting) { video.play().catch(function () {});
+
+} else { video.pause();
+
+});
+
+},
+
+); observer.observe(video);
+
+/* Imagen representativa desde Shopify */ const image = landing.querySelector(
+
+'[data-mg-product-image]'
+
+); if (image &amp;&amp;!image.getAttribute('src')) { const match = window.location.pathname.match(
+
+/\/products\/([^/]+)/
+
+); if (match) { const root = ( window.Shopify &amp;&amp; window.Shopify.routes &amp;&amp; window.Shopify.routes.root
+
+) || '/'; fetch(root + '</g:description>
       <g:link>https://milgenialuruguay.com/products/auto-acrobatico-con-induccion-de-gestos-con-luces-led?variant=45937355784506</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/6_2552e700-f68c-4996-aba0-9963eadbdfd0.jpg?v=1734632306</g:image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/1_079c8f8a-c297-4883-bc24-aaa62eb62885.jpg?v=1734632306</g:additional_image_link>
@@ -117943,36 +118322,182 @@ Características:
       <g:product_type>Autos a control remoto</g:product_type>
       <g:age_group>kids</g:age_group>
       <g:color>Gris</g:color>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>Beneficios</g:attribute_name><g:attribute_value></g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>☑️ Modos de manejo</g:attribute_name><g:attribute_value>Gestos y control</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-auto * { box-sizing</g:attribute_name><g:attribute_value>border-box</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-auto.mg-section { margin</g:attribute_name><g:attribute_value>0 0 30px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-auto.mg-section</g:attribute_name><g:attribute_value>last-child { margin-bottom: 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-auto p { font-family</g:attribute_name><g:attribute_value>'Nunito', sans-serif; padding: 0; letter-spacing: normal</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-auto p</g:attribute_name><g:attribute_value>last-child { margin-bottom: 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-auto strong { font-weight</g:attribute_name><g:attribute_value>800; color: var(--mg-dark)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-auto.mg-highlight { color</g:attribute_name><g:attribute_value>var(--mg-green)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-auto.mg-hero { text-align</g:attribute_name><g:attribute_value>center; margin-bottom: 22px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-auto.mg-hero p { max-width</g:attribute_name><g:attribute_value>620px; margin-left: auto; margin-right: auto</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-auto ul.mg-benefits { list-style</g:attribute_name><g:attribute_value>none!important; margin: 16px 0 0!important; padding: 0!important</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-auto ul.mg-benefits li</g:attribute_name><g:attribute_value>last-child { margin-bottom: 0!important</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-auto.mg-check { flex</g:attribute_name><g:attribute_value>0 0 21px; width: 21px; height: 21px; margin-top: 2px; color: var(--mg-green)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-auto.mg-product-image { width</g:attribute_name><g:attribute_value>100%; margin: 18px 0 0; overflow: hidden; border-radius: 12px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-auto.mg-product-image img { display</g:attribute_name><g:attribute_value>block; width: 100%; height: auto; object-fit: contain</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-auto.mg-emotional { background</g:attribute_name><g:attribute_value>var(--mg-light); border-radius: 12px; padding: 24px; text-align: center</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-auto.mg-emotional h3 { color</g:attribute_name><g:attribute_value>var(--mg-green)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-auto.mg-divider { border</g:attribute_name><g:attribute_value>0; border-top: 1px solid #e4e8e5; margin: 26px 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-auto.mg-faq h3 { text-align</g:attribute_name><g:attribute_value>center; margin-bottom: 18px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-auto.mg-faq details { border-bottom</g:attribute_name><g:attribute_value>1px solid #e1e5e2; margin: 0; padding: 0; background: transparent</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-auto.mg-faq summary</g:attribute_name><g:attribute_value>:-webkit-details-marker { display: none</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-auto.mg-faq-answer { padding</g:attribute_name><g:attribute_value>0 25px 16px 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-auto.mg-faq-answer p { font-size</g:attribute_name><g:attribute_value>15px; line-height: 1.6</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>@media screen and (max-width</g:attribute_name><g:attribute_value>749px) {</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-auto { padding</g:attribute_name><g:attribute_value>38px 16px 48px; font-size: 15px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-auto h2 { font-size</g:attribute_name><g:attribute_value>27px; margin-bottom: 12px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-auto h3 { font-size</g:attribute_name><g:attribute_value>21px; margin-bottom: 10px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-auto p { font-size</g:attribute_name><g:attribute_value>15px; line-height: 1.55</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-auto.mg-section { margin-bottom</g:attribute_name><g:attribute_value>26px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-auto.mg-hero { margin-bottom</g:attribute_name><g:attribute_value>18px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-auto.mg-video-container { margin</g:attribute_name><g:attribute_value>18px 0 26px; border-radius: 10px</g:attribute_value></g:product_detail>
     </item>
     <item>
       <g:id>1480-3</g:id>
       <g:item_group_id>8472720605498</g:item_group_id>
       <g:title>Auto Acrobático con Inducción de Gestos con Luces Led - Rojo</g:title>
-      <g:description>Quién no soñó de niño con algo así 🥹.
+      <g:description>@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800;900&amp;display=swap');
 
-¡Cumple los sueños! Regala este increíble Auto Acrobático a hijos, sobrinos o nietos y los harás muy felices. Su diseño es ideal para exteriores como interiores.
+/* Contenedor principal */
 
-✅ Seguro, sin bordes filosos
+.mg-auto {
 
-✅ Fácil de manejar
+--mg-green: #0D8B48;
 
-✅ Resistente a caídas e impactos
+--mg-dark: #222222;
 
-Un Regalo Perfecto 🤩 🎁.
+--mg-gray: #555555;
 
-Todos los niños aman los autos a control, pero este en particular con su pulsera que dirige con gestos el vehículo, es único ¡Es mucho mas fácil dirigir y maniobrar!
+--mg-light: #f5f7f6; font-family: 'Nunito', sans-serif; color: var(--mg-dark); max-width: 760px; margin: 0 auto; padding: 42px 24px 48px; box-sizing: border-box; line-height: 1.6; font-size: 16px;
 
-☑️ Equipado con luces LED
+}
 
-☑️ Incentiva la creatividad de los niños
+.mg-auto h2,
 
-☑️ Alejo a los niños de las pantallas
+.mg-auto h3,
 
-Características:
-- Beneficios: 
-- ☑️ Modos de manejo: Gestos y control</g:description>
+.mg-auto h2 { font-size: 30px; font-weight: 900; line-height: 1.2; margin: 0 0 14px; color: var(--mg-dark);
+
+.mg-auto h3 { font-size: 23px; font-weight: 800; line-height: 1.3; margin: 0 0 12px; color: var(--mg-dark);
+
+.mg-auto p { font-size: 16px; font-weight: 500; line-height: 1.6; color: var(--mg-gray); margin: 0 0 12px;
+
+/* Encabezado */
+
+/* Video demostrativo */
+
+.mg-auto.mg-video-container { width: 100%; overflow: hidden; border-radius: 12px; background: #f3f3f3; margin: 20px 0 30px;
+
+.mg-auto.mg-video-container video { width: 100%; height: auto; display: block; margin: 0; padding: 0; border: 0; object-fit: contain; pointer-events: none;
+
+/* Listado de beneficios */
+
+.mg-auto ul.mg-benefits li { list-style: none!important; display: flex; align-items: flex-start; gap: 11px; margin: 0 0 13px!important; padding: 0!important; font-size: 16px; font-weight: 600; line-height: 1.5; color: var(--mg-gray);
+
+/* Imagen representativa del producto */
+
+.mg-auto.mg-product-image[hidden] { display: none!important;
+
+/* Bloque emocional */
+
+.mg-auto.mg-emotional.mg-final-phrase { font-weight: 800; color: var(--mg-dark); margin-top: 14px;
+
+/* Separador */
+
+/* Preguntas frecuentes */
+
+.mg-auto.mg-faq summary { display: flex; align-items: center; justify-content: space-between; gap: 16px; list-style: none!important; cursor: pointer; padding: 16px 0; font-size: 15px; font-weight: 800; line-height: 1.4; color: var(--mg-dark);
+
+.mg-auto.mg-faq summary svg { flex: 0 0 18px; width: 18px; height: 18px; color: var(--mg-green); transition: transform 0.2s ease;
+
+.mg-auto.mg-faq details[open] summary svg { transform: rotate(180deg);
+
+/* Adaptación a celulares */
+
+Un movimiento de su mano.
+
+Una nueva aventura.
+
+Imaginá su cara cuando descubra que puede controlar un auto con solo mover la mano.
+
+Un auto acrobático que transforma cualquier espacio en una pista llena de desafíos, maniobras y diversión.
+
+No necesita tocar un botón para hacerlo avanzar
+
+Gracias a su pulsera con sensor de movimiento, puede dirigir el auto mediante gestos de su mano y descubrir una forma completamente diferente de jugar.
+
+Dos formas de jugar, muchas formas de divertirse
+
+Control por gestos dirigilo con los movimientos de tu mano.
+
+Control remoto tradicional elegí otra forma de manejarlo cuando quieras.
+
+Luces LED acompañan cada movimiento del auto.
+
+Diseño acrobático descubrí diferentes maniobras y creá tus propios desafíos.
+
+Diversión dentro y fuera de casa utilizalo sobre superficies adecuadas.
+
+Menos pantallas.
+
+Más momentos que recordar.
+
+Desafiar a sus hermanos, inventar circuitos por toda la casa o competir con papá para ver quién consigue la mejor maniobra.
+
+Porque los mejores recuerdos de la infancia no necesitan una pantalla.
+
+Un regalo que también vas a querer probar
+
+De esos juguetes que los niños reciben y los adultos terminan queriendo manejar.
+
+Ideal para compartir tardes de juegos, cumpleaños y momentos en familia.
+
+Preguntas frecuentes
+
+¿Se puede manejar sin la pulsera?
+
+Sí. También dispone de un control remoto tradicional para manejarlo.
+
+¿Tiene luces?
+
+Sí, cuenta con luces LED integradas que acompañan sus movimientos.
+
+¿Se puede utilizar dentro de casa?
+
+Sí. Puede utilizarse tanto en interiores como en exteriores, sobre superficies adecuadas.
+
+¿Necesita un celular para funcionar?
+
+No. Se maneja mediante la pulsera con sensor de movimiento o el control remoto tradicional.
+
+(function () { const landings = document.querySelectorAll('.mg-auto'); landings.forEach(function (landing) {
+
+/* Reproducción automática del video */ const video = landing.querySelector('video'); if (video) { video.muted = true; video.defaultMuted = true; video.loop = true; video.playsInline = true; video.controls = false; const reducedMotion = window.matchMedia(
+
+).matches; if (reducedMotion) { video.autoplay = false; video.pause(); video.controls = true; video.style.pointerEvents = 'auto';
+
+} else { video.play().catch(function () {}); if ('IntersectionObserver' in window) { const observer = new IntersectionObserver( function (entries) { entries.forEach(function (entry) { if (entry.isIntersecting) { video.play().catch(function () {});
+
+} else { video.pause();
+
+});
+
+},
+
+); observer.observe(video);
+
+/* Imagen representativa desde Shopify */ const image = landing.querySelector(
+
+'[data-mg-product-image]'
+
+); if (image &amp;&amp;!image.getAttribute('src')) { const match = window.location.pathname.match(
+
+/\/products\/([^/]+)/
+
+); if (match) { const root = ( window.Shopify &amp;&amp; window.Shopify.routes &amp;&amp; window.Shopify.routes.root
+
+) || '/'; fetch(root + '</g:description>
       <g:link>https://milgenialuruguay.com/products/auto-acrobatico-con-induccion-de-gestos-con-luces-led?variant=45937359880506</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/6_2552e700-f68c-4996-aba0-9963eadbdfd0.jpg?v=1734632306</g:image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/1_079c8f8a-c297-4883-bc24-aaa62eb62885.jpg?v=1734632306</g:additional_image_link>
@@ -117990,8 +118515,36 @@ Características:
       <g:product_type>Autos a control remoto</g:product_type>
       <g:age_group>kids</g:age_group>
       <g:color>Rojo</g:color>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>Beneficios</g:attribute_name><g:attribute_value></g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>☑️ Modos de manejo</g:attribute_name><g:attribute_value>Gestos y control</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-auto * { box-sizing</g:attribute_name><g:attribute_value>border-box</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-auto.mg-section { margin</g:attribute_name><g:attribute_value>0 0 30px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-auto.mg-section</g:attribute_name><g:attribute_value>last-child { margin-bottom: 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-auto p { font-family</g:attribute_name><g:attribute_value>'Nunito', sans-serif; padding: 0; letter-spacing: normal</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-auto p</g:attribute_name><g:attribute_value>last-child { margin-bottom: 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-auto strong { font-weight</g:attribute_name><g:attribute_value>800; color: var(--mg-dark)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-auto.mg-highlight { color</g:attribute_name><g:attribute_value>var(--mg-green)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-auto.mg-hero { text-align</g:attribute_name><g:attribute_value>center; margin-bottom: 22px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-auto.mg-hero p { max-width</g:attribute_name><g:attribute_value>620px; margin-left: auto; margin-right: auto</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-auto ul.mg-benefits { list-style</g:attribute_name><g:attribute_value>none!important; margin: 16px 0 0!important; padding: 0!important</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-auto ul.mg-benefits li</g:attribute_name><g:attribute_value>last-child { margin-bottom: 0!important</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-auto.mg-check { flex</g:attribute_name><g:attribute_value>0 0 21px; width: 21px; height: 21px; margin-top: 2px; color: var(--mg-green)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-auto.mg-product-image { width</g:attribute_name><g:attribute_value>100%; margin: 18px 0 0; overflow: hidden; border-radius: 12px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-auto.mg-product-image img { display</g:attribute_name><g:attribute_value>block; width: 100%; height: auto; object-fit: contain</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-auto.mg-emotional { background</g:attribute_name><g:attribute_value>var(--mg-light); border-radius: 12px; padding: 24px; text-align: center</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-auto.mg-emotional h3 { color</g:attribute_name><g:attribute_value>var(--mg-green)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-auto.mg-divider { border</g:attribute_name><g:attribute_value>0; border-top: 1px solid #e4e8e5; margin: 26px 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-auto.mg-faq h3 { text-align</g:attribute_name><g:attribute_value>center; margin-bottom: 18px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-auto.mg-faq details { border-bottom</g:attribute_name><g:attribute_value>1px solid #e1e5e2; margin: 0; padding: 0; background: transparent</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-auto.mg-faq summary</g:attribute_name><g:attribute_value>:-webkit-details-marker { display: none</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-auto.mg-faq-answer { padding</g:attribute_name><g:attribute_value>0 25px 16px 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-auto.mg-faq-answer p { font-size</g:attribute_name><g:attribute_value>15px; line-height: 1.6</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>@media screen and (max-width</g:attribute_name><g:attribute_value>749px) {</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-auto { padding</g:attribute_name><g:attribute_value>38px 16px 48px; font-size: 15px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-auto h2 { font-size</g:attribute_name><g:attribute_value>27px; margin-bottom: 12px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-auto h3 { font-size</g:attribute_name><g:attribute_value>21px; margin-bottom: 10px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-auto p { font-size</g:attribute_name><g:attribute_value>15px; line-height: 1.55</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-auto.mg-section { margin-bottom</g:attribute_name><g:attribute_value>26px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-auto.mg-hero { margin-bottom</g:attribute_name><g:attribute_value>18px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-auto.mg-video-container { margin</g:attribute_name><g:attribute_value>18px 0 26px; border-radius: 10px</g:attribute_value></g:product_detail>
     </item>
     <item>
       <g:id>1910-0</g:id>
