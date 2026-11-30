@@ -1,8 +1,8 @@
 {
  "tienda": "Diamond Computacion",
  "url": "https://www.diamondcomputacion.com.ar",
- "generado": "2026-11-30T06:42:55+00:00",
- "total": 1379,
+ "generado": "2026-11-30T09:06:11+00:00",
+ "total": 1369,
  "productos": [
   {
    "titulo": "Carry Disk Netmak NM-CASEAL 2.5\" SATA",
@@ -8896,7 +8896,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/joystick-raptor-apex-pc-ps3-switch-wireless-white/p?skuId=3505"
     }
    ]
@@ -14544,7 +14544,7 @@
     "Acabado": "Silk",
     "IVA": "21%"
    },
-   "precio_desde": 24200.0,
+   "precio_desde": 26300.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -14559,7 +14559,7 @@
       "Color": "Cobre Rojo",
       "stockensucursal": "0"
      },
-     "precio": 24200.0,
+     "precio": 26300.0,
      "precio_anterior": null,
      "disponible": false,
      "preorden": false,
@@ -25046,75 +25046,94 @@
    ]
   },
   {
-   "titulo": "Parlante Genius Soundbar 200BT 5.1 Bluetooth USB RGB",
-   "url": "https://www.diamondcomputacion.com.ar/parlante-genius-soundbar-200bt-rgb-bluetooth-51-us/p",
-   "marca": "Genius",
+   "titulo": "Escritorio Gamer Raptor Glow Station SE RGB",
+   "url": "https://www.diamondcomputacion.com.ar/escritorio-gamer-raptor-glow-station-se-rgb/p",
+   "marca": "Raptor",
    "categorias": [
-    "Accesorios Celulares",
-    "Parlantes"
+    "Sillas y Escritorios",
+    "Escritorios"
    ],
-   "descripcion": "El Parlante Genius Soundbar 200BT RGB Bluetooth 5.1 USB permite reproducir música y otros contenidos de audio desde dispositivos compatibles. Este modelo de Genius incorpora conectividad Bluetooth, iluminación integrada, por lo que puede utilizarse en reuniones, momentos de entretenimiento, habitaciones, escritorios o actividades al aire libre según el entorno. Su formato facilita ubicarlo en distintos espacios y trasladarlo cuando sea necesario. Las funciones adicionales propias de esta versión amplían sus posibilidades de uso sin requerir una instalación compleja. Una alternativa práctica para quienes buscan un parlante versátil para el uso cotidiano.",
+   "descripcion": "El Escritorio Gamer Raptor Glow Station SE RGB ofrece una superficie dedicada para organizar una computadora, monitor, teclado, mouse y otros accesorios de uso diario. Su estructura está pensada para brindar estabilidad durante sesiones de gaming, estudio, streaming o trabajo. La iluminación RGB integrada aporta una estética gamer y acompaña visualmente el resto del setup. La superficie amplia permite distribuir periféricos y equipos sin concentrar todo en un espacio reducido. La estructura robusta ayuda a mantener el escritorio firme durante el uso cotidiano.",
    "caracteristicas": {
-    "Canales de audio": "2.0",
-    "Potencia RMS (W)": "4",
-    "stockensucursal": "0",
-    "IVA": "21%"
+    "Tipo de escritorio": "Gamer",
+    "Material de la tapa": "Madera MDF",
+    "Material de la estructura": "Metal",
+    "Color": "Negro",
+    "Medidas": "120 x 60 x 75 cm",
+    "Peso": "15 kg",
+    "IVA": "21%",
+    "Pasacables": "Sí",
+    "Soporte para monitor": "No",
+    "Soporte para CPU": "No",
+    "Gancho para auriculares": "Sí",
+    "Iluminación RGB": "Sí",
+    "Regulación de altura": "No",
+    "stockensucursal": "0"
    },
-   "precio_desde": 53700.0,
+   "precio_desde": 149100.0,
    "moneda": "ARS",
-   "disponible": true,
+   "disponible": false,
    "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/166914/Image-2.jpg?v=639093654854200000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/166915/Image-1.jpg?v=639093654854200000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/166916/Image-3.jpg?v=639093654854370000"
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167076/0000000000418176000351252RAP-ESC-SE-RGB-005---1-.jpg?v=639172308177670000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167077/0000000000418176000251252RAP-ESC-SE-RGB-005---2-.jpg?v=639172308178030000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167078/0000000000418176000151251RAP-ESC-SE-RGB-005---3-.jpg?v=639172308178070000"
    ],
    "variantes": [
     {
-     "sku": "4710268259695",
+     "sku": "418176",
      "opciones": {},
-     "precio": 53700.0,
+     "precio": 149100.0,
      "precio_anterior": null,
-     "disponible": true,
+     "disponible": false,
      "preorden": false,
-     "stock": 100,
-     "url": "https://www.diamondcomputacion.com.ar/parlante-genius-soundbar-200bt-rgb-bluetooth-51-us/p?skuId=2781"
+     "stock": 0,
+     "url": "https://www.diamondcomputacion.com.ar/escritorio-gamer-raptor-glow-station-se-rgb/p?skuId=2812"
     }
    ]
   },
   {
-   "titulo": "Gabinete Kelyx KIT LC727-08A Slim + Fuente 500W",
-   "url": "https://www.diamondcomputacion.com.ar/kit-de-pc-gabinete-slim-fuente-500w-kelyx-teclado-/p",
-   "marca": "Kelyx",
+   "titulo": "Escritorio Gamer Raptor Glow Station RGB",
+   "url": "https://www.diamondcomputacion.com.ar/escritorio-gamer-raptor-glow-station-rgb/p",
+   "marca": "Raptor",
    "categorias": [
-    "Componentes de PC",
-    "Gabinetes"
+    "Sillas y Escritorios",
+    "Escritorios"
    ],
-   "descripcion": "El Gabinete KIT Kelyx LC727-08A Slim + Fuente 500w permite montar y organizar los componentes de una computadora de escritorio dentro de una estructura diseñada para esa configuración. Este producto mantiene las características identificadas en el nombre exacto del modelo. Resulta adecuado para usuarios que necesitan incorporar, reemplazar o ampliar un componente sin sumar funciones que no estén confirmadas. Antes de instalarlo o utilizarlo, conviene verificar medidas, conexiones, alimentación y compatibilidad con el resto del equipo.",
+   "descripcion": "El Escritorio Gamer Raptor Glow Station RGB ofrece una superficie dedicada para organizar una computadora, monitor, teclado, mouse y otros accesorios de uso diario. Su estructura está pensada para brindar estabilidad durante sesiones de gaming, estudio, streaming o trabajo. La iluminación RGB integrada aporta una estética gamer y acompaña visualmente el resto del setup. La superficie amplia permite distribuir periféricos y equipos sin concentrar todo en un espacio reducido. La estructura robusta ayuda a mantener el escritorio firme durante el uso cotidiano.",
    "caracteristicas": {
-    "IVA": "10.5",
-    "Tamaño de mother": "Micro ATX / Mini ITX",
-    "Fuente": "Si"
+    "Tipo de escritorio": "Gamer",
+    "Material de la tapa": "Madera MDF",
+    "Material de la estructura": "Metal",
+    "Color": "Negro",
+    "Medidas": "120 x 60 x 75 cm",
+    "Peso": "15 kg",
+    "IVA": "21%",
+    "Pasacables": "Sí",
+    "Soporte para monitor": "No",
+    "Soporte para CPU": "No",
+    "Gancho para auriculares": "Sí",
+    "Iluminación RGB": "Sí",
+    "Regulación de altura": "No",
+    "stockensucursal": "0"
    },
-   "precio_desde": 90400.0,
+   "precio_desde": 418600.0,
    "moneda": "ARS",
-   "disponible": true,
+   "disponible": false,
    "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/166883/Image-1.jpg?v=639093658092830000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/166884/Image-2.jpg?v=639093658093000000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/166885/Image-3.jpg?v=639093658093000000"
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167079/000000000041817753015RAP-ESC-SE-RGB-005---1-.jpg?v=639172309276970000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167080/0000000000418177000253100RAP-ESC-SE-RGB-005---3-.jpg?v=639172309276970000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167081/0000000000418177000353100RAP-ESC-SE-RGB-005---2-.jpg?v=639172309276970000"
    ],
    "variantes": [
     {
-     "sku": "409206",
-     "opciones": {
-      "stockensucursal": "0"
-     },
-     "precio": 90400.0,
+     "sku": "418177",
+     "opciones": {},
+     "precio": 418600.0,
      "precio_anterior": null,
-     "disponible": true,
+     "disponible": false,
      "preorden": false,
-     "stock": 1,
-     "url": "https://www.diamondcomputacion.com.ar/kit-de-pc-gabinete-slim-fuente-500w-kelyx-teclado-/p?skuId=2780"
+     "stock": 0,
+     "url": "https://www.diamondcomputacion.com.ar/escritorio-gamer-raptor-glow-station-rgb/p?skuId=2803"
     }
    ]
   },
@@ -28874,89 +28893,6 @@
    ]
   },
   {
-   "titulo": "Auricular GTC HSG-198 BT Negro",
-   "url": "https://www.diamondcomputacion.com.ar/auricular-gtc-bluetooth-vincha-hsg-198-negro/p",
-   "marca": "GTC",
-   "categorias": [
-    "Accesorios Celulares",
-    "Auriculares"
-   ],
-   "descripcion": "El Auricular GTC HSG-198 Bluetooth Vincha Negro permite escuchar música, podcasts y llamadas desde celulares, tablets y otros dispositivos compatibles. Este modelo de GTC incorpora conectividad inalámbrica para utilizarlo sin depender de cables. Su funcionamiento resulta práctico para viajes, estudio, trabajo o actividades cotidianas, ya que permite moverse con mayor libertad y mantener el audio disponible sin una conexión física permanente. Por su formato, puede transportarse fácilmente junto con otros accesorios personales. Una alternativa funcional para quienes buscan un auricular de uso diario con las características específicas de esta versión.",
-   "caracteristicas": {
-    "IVA": "21%",
-    "Inalámbrico": "Sí"
-   },
-   "precio_desde": 21100.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/166177/981981578198_1.jpg?v=639044306168470000"
-   ],
-   "variantes": [
-    {
-     "sku": "981981578198",
-     "opciones": {
-      "stockensucursal": "0"
-     },
-     "precio": 21100.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 10,
-     "url": "https://www.diamondcomputacion.com.ar/auricular-gtc-bluetooth-vincha-hsg-198-negro/p?skuId=2587"
-    }
-   ]
-  },
-  {
-   "titulo": "Auricular GTC HSG-195 BT",
-   "url": "https://www.diamondcomputacion.com.ar/auricular-gtc-hsg-195-bt/p",
-   "marca": "GTC",
-   "categorias": [
-    "Accesorios Celulares",
-    "Auriculares"
-   ],
-   "descripcion": "El Auricular GTC HSG-195B Earbuds Bluetooth Blanco permite escuchar música, podcasts y llamadas desde celulares, tablets y otros dispositivos compatibles. Este modelo de GTC incorpora un formato compacto para escuchar música, podcasts y llamadas, estuche de carga. Su funcionamiento resulta práctico para viajes, estudio, trabajo o actividades cotidianas, ya que permite moverse con mayor libertad y mantener el audio disponible sin una conexión física permanente. Por su formato, puede transportarse fácilmente junto con otros accesorios personales. Una alternativa funcional para quienes buscan un auricular de uso diario con las características específicas de esta versión.",
-   "caracteristicas": {
-    "IVA": "21%",
-    "Inalámbrico": "Sí"
-   },
-   "precio_desde": 16900.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/166178/951591548_1.png?v=639044308266430000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/166176/9578784195_1.jpg?v=639044303917300000"
-   ],
-   "variantes": [
-    {
-     "sku": "951591548",
-     "opciones": {
-      "Color": "Blanco",
-      "stockensucursal": "0"
-     },
-     "precio": 16900.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 10,
-     "url": "https://www.diamondcomputacion.com.ar/auricular-gtc-hsg-195-bt/p?skuId=2586"
-    },
-    {
-     "sku": "9578784195",
-     "opciones": {
-      "Color": "Verde",
-      "stockensucursal": "0"
-     },
-     "precio": 20000.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://www.diamondcomputacion.com.ar/auricular-gtc-hsg-195-bt/p?skuId=2588"
-    }
-   ]
-  },
-  {
    "titulo": "Auricular Netmak NM-B21 Urbano BT",
    "url": "https://www.diamondcomputacion.com.ar/auricular-netmak-bt-urbano-nm-b21/p",
    "marca": "Netmak",
@@ -29441,7 +29377,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/teclado-redragon-bk-8345-ofimatica/p?skuId=2567"
     }
    ]
@@ -33373,74 +33309,6 @@
      "preorden": false,
      "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/mochila-redragon-traveller-gaming-gb-93/p?skuId=2384"
-    }
-   ]
-  },
-  {
-   "titulo": "Mochila Notebook Redragon GB-76 Aeneas",
-   "url": "https://www.diamondcomputacion.com.ar/mochila-redragon-aeneas-gb-76/p",
-   "marca": "Redragon",
-   "categorias": [
-    "Accesorios Notebooks",
-    "Mochilas"
-   ],
-   "descripcion": "La Mochila Redragon Aeneas GB-76 está pensada para transportar una notebook y sus accesorios de manera organizada durante traslados cotidianos. Su formato permite reunir el equipo, cargadores, cables, documentos y otros elementos de uso frecuente en una misma solución de transporte. Resulta adecuada para estudiantes, profesionales y usuarios que llevan su computadora entre el hogar, la oficina, la facultad o distintos espacios de trabajo. Gracias a las características identificadas en este modelo, ofrece una alternativa funcional para proteger y ordenar los dispositivos durante viajes cortos o desplazamientos diarios.",
-   "caracteristicas": {
-    "IVA": "21%"
-   },
-   "precio_desde": 49100.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/165470/1753791562_3.jpg?v=639033103440970000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/165471/1753791562_1.jpg?v=639033103441300000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/165472/1753791562_2.jpg?v=639033103441300000"
-   ],
-   "variantes": [
-    {
-     "sku": "695037670476",
-     "opciones": {
-      "stockensucursal": "0"
-     },
-     "precio": 49100.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 10,
-     "url": "https://www.diamondcomputacion.com.ar/mochila-redragon-aeneas-gb-76/p?skuId=2383"
-    }
-   ]
-  },
-  {
-   "titulo": "Mochila Notebook Raptor USB Gris",
-   "url": "https://www.diamondcomputacion.com.ar/mochila-raptor-cusb-gris/p",
-   "marca": "Raptor",
-   "categorias": [
-    "Accesorios Notebooks",
-    "Mochilas"
-   ],
-   "descripcion": "La Mochila Raptor con USB Gris fue desarrollada para acompañar el traslado de notebooks y accesorios en actividades de estudio, trabajo o uso personal. Su configuración permite guardar el equipo y complementar el espacio con cables, cargadores, documentos y otros artículos habituales. Es una alternativa apropiada para quienes necesitan transportar su computadora con frecuencia y prefieren mantener cada elemento organizado dentro de una mochila destinada a tecnología. El modelo combina una presentación práctica con las características indicadas en su versión, facilitando los desplazamientos cotidianos.",
-   "caracteristicas": {
-    "IVA": "21%"
-   },
-   "precio_desde": 30500.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/165469/0000000000417610000177918417610-2--2-.png?v=639148904766430000"
-   ],
-   "variantes": [
-    {
-     "sku": "417610",
-     "opciones": {
-      "stockensucursal": "0"
-     },
-     "precio": 30500.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 100,
-     "url": "https://www.diamondcomputacion.com.ar/mochila-raptor-cusb-gris/p?skuId=2382"
     }
    ]
   },
@@ -44482,117 +44350,6 @@
    ]
   },
   {
-   "titulo": "Gabinete Formula V Timberline T1 4F FRGB Black",
-   "url": "https://www.diamondcomputacion.com.ar/gabinete-formula-v-timberline-t1-black-4f-frgb/p",
-   "marca": "Formula  V",
-   "categorias": [
-    "Componentes de PC",
-    "Gabinetes"
-   ],
-   "descripcion": "El Gabinete Formula V Timberline T1 4F FRGB Black permite montar y organizar los componentes de una computadora de escritorio dentro de una estructura diseñada para esa configuración. Viene equipado con 4 ventiladores RGB fijos, lo que permite mantener temperaturas óptimas desde el primer armado. Su estructura interna ofrece gran compatibilidad con componentes de alto rendimiento, espacio para tarjetas gráficas largas y soporte para refrigeración líquida, todo en un diseño sobrio con panel lateral transparente. Antes de instalarlo o utilizarlo, conviene verificar medidas, conexiones, alimentación y compatibilidad con el resto del equipo.",
-   "caracteristicas": {
-    "Ventiladores incluidos": "4 x 120 mm RGB fijos",
-    "Ventiladores admitidos": "Hasta 6 x 120 mm",
-    "Color": "Negro",
-    "Puertos de expansión": "7",
-    "Material": "Acero SPCC / Acrílico / Malla",
-    "Dimensiones": "440 x 210 x 460 mm",
-    "IVA": "10.5",
-    "Tamaño de mother": "ATX / Micro-ATX / Mini-ITX",
-    "Espacio de GPU": "330 mm",
-    "Espacio de CPU": "160 mm",
-    "Cooler de aire": "Hasta 6 ventiladores de 120 mm (4 incluidos RGB fijos)",
-    "Refrigeración Liquida": "Frontal: hasta 240 mm / Trasero: 120 mm",
-    "Fuente": "No",
-    "Bahía 3.5\"": "2",
-    "Bahía 2.5\"": "2",
-    "Puertos I/O": "1 x USB 3.0, 2 x USB 2.0, 1 x HD Audio, 1 x Mic"
-   },
-   "precio_desde": 99500.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/163304/gabinete-gamer-formula-v-timberline-t1-black-4-fan-rgb-0.jpg?v=638846452888900000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/163305/14-02-2025-05-02-49_TimberLine-T1-Black-6.png?v=638846452889200000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/163306/gabinete-gamer-formula-v-timberline-t1-black-4-fan-rgb-1.jpg?v=638846452889200000"
-   ],
-   "variantes": [
-    {
-     "sku": "4711401661481",
-     "opciones": {
-      "stockensucursal": "0"
-     },
-     "precio": 99500.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://www.diamondcomputacion.com.ar/gabinete-formula-v-timberline-t1-black-4f-frgb/p?skuId=1771"
-    }
-   ]
-  },
-  {
-   "titulo": "Gabinete Formula V Mana 4F FRGB",
-   "url": "https://www.diamondcomputacion.com.ar/gabinete-formula-v-mana-4f-frgb/p",
-   "marca": "Formula  V",
-   "categorias": [
-    "Componentes de PC",
-    "Gabinetes"
-   ],
-   "descripcion": "El Gabinete Formula V Mana Black 4F FRGB permite montar y organizar los componentes de una computadora de escritorio dentro de una estructura diseñada para esa configuración. Con 4 ventiladores RGB fijos preinstalados y un panel lateral acrílico, es una opción excelente para armar un setup moderno y bien ventilado desde el primer momento. El Formula V Mana Black es un gabinete Mid Tower con diseño sobrio y elegante, ideal para quienes buscan un equilibrio entre rendimiento térmico, estética RGB y compatibilidad. Antes de instalarlo o utilizarlo, conviene verificar medidas, conexiones, alimentación y compatibilidad con el resto del equipo.",
-   "caracteristicas": {
-    "Puertos de expansión": "7",
-    "Material": "Acero SPCC / ABS / Acrílico",
-    "Dimensiones": "365 x 200 x 450mm",
-    "IVA": "10.5",
-    "Tamaño de mother": "ATX / Micro-ATX / Mini-ITX",
-    "Espacio de GPU": "310 mm",
-    "Espacio de CPU": "160 mm",
-    "Cooler de aire": "Hasta 160 mm de altura para cooler",
-    "Refrigeración Liquida": "Hasta 280 mm",
-    "Fuente": "No",
-    "Bahía 3.5\"": "2",
-    "Bahía 2.5\"": "1",
-    "Puertos I/O": "1 x Usb tipo-c1 x USB 3.0, 1 x USB 2.0, 1 x HD Audio, 1 x Mic"
-   },
-   "precio_desde": 69100.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/163311/gabinete-formula-v-mana-black-4fan-frgb-0.jpg?v=638846456768870000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/163312/gabinete-formula-v-mana-black-4fan-frgb-1.jpg?v=638846456769330000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/163313/gabinete-formula-v-mana-black-4fan-frgb-2.jpg?v=638846456769470000"
-   ],
-   "variantes": [
-    {
-     "sku": "693873",
-     "opciones": {
-      "Color": "Negro",
-      "stockensucursal": "0"
-     },
-     "precio": 69100.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 100,
-     "url": "https://www.diamondcomputacion.com.ar/gabinete-formula-v-mana-4f-frgb/p?skuId=1769"
-    },
-    {
-     "sku": "4711401660774",
-     "opciones": {
-      "Color": "Blanco",
-      "stockensucursal": "0"
-     },
-     "precio": 73600.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 10,
-     "url": "https://www.diamondcomputacion.com.ar/gabinete-formula-v-mana-4f-frgb/p?skuId=1770"
-    }
-   ]
-  },
-  {
    "titulo": "Gabinete Formula V Crystal Z9M FLOE 5F ARGB",
    "url": "https://www.diamondcomputacion.com.ar/gabinete-formula-v-crystal-z9m-floe-5f-argb/p",
    "marca": "Formula  V",
@@ -48215,7 +47972,7 @@
     "Garantía": "5 años (limitada)",
     "IVA": "21"
    },
-   "precio_desde": 13900.0,
+   "precio_desde": 12800.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -48230,7 +47987,7 @@
       "Capacidad": "32GB",
       "stockensucursal": "0"
      },
-     "precio": 13900.0,
+     "precio": 12800.0,
      "precio_anterior": null,
      "disponible": false,
      "preorden": false,
@@ -51639,103 +51396,6 @@
      "preorden": false,
      "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/teclado-bluetooth-l-ogitech-k380s-multidispositivo/p?skuId=1261"
-    }
-   ]
-  },
-  {
-   "titulo": "Teclado Logitech K270 Wireless USB",
-   "url": "https://www.diamondcomputacion.com.ar/teclado-inalambrico-logitech-k270-usb-wireless/p",
-   "marca": "Logitech",
-   "categorias": [
-    "Perifericos",
-    "Teclados"
-   ],
-   "descripcion": "El Teclado Inalámbrico Logitech K270 USB Wireless está pensado para escritura, estudio, trabajo o gaming, según el formato y las funciones de esta versión. Su sistema de teclas acompaña el uso diario con una respuesta cómoda para documentos, navegación y tareas de oficina. La conectividad inalámbrica permite utilizarlo con mayor libertad y mantener el escritorio con menos cables. Completamente inalámbrico, y listo para conectarse a tu equipo, K270 es un teclado Plug and Play que hace que el trabajo sea sencillo y fácil El diseño de Logitech mantiene una presentación coherente con la línea y facilita integrarlo a distintos tipos de setups.",
-   "caracteristicas": {
-    "Garantía": "3 años",
-    "Compatibilidad": "Windows 10 o superior",
-    "IVA": "10.5%",
-    "Inalámbrico": "Sí",
-    "Color del teclado": "Negro",
-    "Color de la retroiluminación": "No",
-    "Tipo de conector": "USB",
-    "Peso": "498 g",
-    "Dimensiones": "441.5 x 149 x 22 mm",
-    "Tipo de teclado": "Membrana",
-    "Idioma": "Español",
-    "Tamaño": "100%",
-    "Reposa muñecas": "No",
-    "Resistente a salpicaduras": "Sí"
-   },
-   "precio_desde": 33000.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/161148/97855088789_1.jpg?v=638646136506370000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/161149/97855088789_2.jpg?v=638646136567700000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/161150/97855088789_3.jpg?v=638646136635730000"
-   ],
-   "variantes": [
-    {
-     "sku": "97855088789",
-     "opciones": {
-      "stockensucursal": "0"
-     },
-     "precio": 33000.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 10,
-     "url": "https://www.diamondcomputacion.com.ar/teclado-inalambrico-logitech-k270-usb-wireless/p?skuId=1260"
-    }
-   ]
-  },
-  {
-   "titulo": "Teclado Genius Numpad 110 USB",
-   "url": "https://www.diamondcomputacion.com.ar/teclado-numerico-genius-numpad-110-usb/p",
-   "marca": "Genius",
-   "categorias": [
-    "Perifericos",
-    "Teclados"
-   ],
-   "descripcion": "El Teclado Numérico Genius NumPad 110 USB está pensado para escritura, estudio, trabajo o gaming, según el formato y las funciones de esta versión. Su sistema de teclas acompaña el uso diario con una respuesta cómoda para documentos, navegación y tareas de oficina. Conéctelo al puerto USB y estará listo para comenzar 2 teclas adicionales: La tecla de retroceso y la tecla 00 aumentan la eficiencia El diseño de Genius mantiene una presentación coherente con la línea y facilita integrarlo a distintos tipos de setups.",
-   "caracteristicas": {
-    "Garantía": "1 año",
-    "Compatibilidad": "Windows 7 o posterior",
-    "Tipo de switch": "Membrana",
-    "IVA": "10.5",
-    "Inalámbrico": "No",
-    "Color del teclado": "Negro",
-    "Color de la retroiluminación": "No",
-    "Tipo de conector": "USB",
-    "Peso": "119 g",
-    "Dimensiones": "91.9 x 20 x 131.9 mm",
-    "Largo del Cable": "1.8 m",
-    "Tipo de teclado": "Membrana",
-    "Idioma": "Español",
-    "Reposa muñecas": "No",
-    "Resistente a salpicaduras": "Sí"
-   },
-   "precio_desde": 13400.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/161142/4710268259251_1.jpg?v=638641843250700000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/161143/4710268259251_2.jpg?v=638641843331300000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/161144/4710268259251_3.jpg?v=638641843615830000"
-   ],
-   "variantes": [
-    {
-     "sku": "4710268259251",
-     "opciones": {
-      "stockensucursal": "0"
-     },
-     "precio": 13400.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 100,
-     "url": "https://www.diamondcomputacion.com.ar/teclado-numerico-genius-numpad-110-usb/p?skuId=1259"
     }
    ]
   },
@@ -55345,6 +55005,51 @@
    ]
   },
   {
+   "titulo": "SSD 120GB Netac SA500",
+   "url": "https://www.diamondcomputacion.com.ar/disco-solido-ssd-netac-sa500-120gb/p",
+   "marca": "Netac",
+   "categorias": [
+    "Componentes de PC",
+    "Discos Rígidos",
+    "Sólidos"
+   ],
+   "descripcion": "El Disco Sólido SSD Netac SA500 120 GB es una unidad de estado sólido pensada para mejorar el almacenamiento y la respuesta de una computadora compatible. Con interfaz de alta velocidad SATA III 6 Gb/s, que puede reducir drásticamente el tiempo de arranque. Puede actualizar fácilmente la máquina con amplia compatibilidad para portátiles, ordenadores de sobremesa y ordenadores integrados. Solución SSD rentable y de alto rendimiento. Antes de instalarlo o utilizarlo, conviene verificar medidas, conexiones, alimentación y compatibilidad con el resto del equipo.",
+   "caracteristicas": {
+    "Marca": "Netac",
+    "Interfaz": "SATA III",
+    "Garantía": "3 años",
+    "IVA": "10.5",
+    "Dimensiones": "100 x 69.85 x 7 mm",
+    "Factor de forma": "2.5 pulgadas",
+    "Máxima velocidad de lectura": "500MB/s",
+    "Máxima velocidad de escritura": "400MB/s",
+    "MTTF": "1.500.000 horas"
+   },
+   "precio_desde": 56300.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/159587/50025120_1.jpg?v=638300437533130000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/159588/50025120_2.jpg?v=639294073957600000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/159589/50025120_3.jpg?v=639294073957670000"
+   ],
+   "variantes": [
+    {
+     "sku": "81101",
+     "opciones": {
+      "Capacidad": "120GB",
+      "stockensucursal": "0"
+     },
+     "precio": 56300.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 100,
+     "url": "https://www.diamondcomputacion.com.ar/disco-solido-ssd-netac-sa500-120gb/p?skuId=953"
+    }
+   ]
+  },
+  {
    "titulo": "Router TP-Link Archer C80 AC1900",
    "url": "https://www.diamondcomputacion.com.ar/router-wifi-tp-link-archer-c80/p",
    "marca": "TP Link",
@@ -55883,7 +55588,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/cartucho-alternativo-epson-t062-t063/p?skuId=862"
     }
    ]
@@ -56189,104 +55894,6 @@
      "preorden": false,
      "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/cartucho-alternativo-hp-950-951-xl/p?skuId=840"
-    }
-   ]
-  },
-  {
-   "titulo": "Cartucho alternativo HP 93 / 95",
-   "url": "https://www.diamondcomputacion.com.ar/cartucho-alternativo-hp-93-95/p",
-   "marca": "Genérico",
-   "categorias": [
-    "Insumos Alternativos",
-    "Cartuchos Alternativos"
-   ],
-   "descripcion": "Cartucho alternativo HP 93 / 95. Elegí la variante correspondiente en el selector del producto.\n\nVariantes: HP 93 Tricolor, HP 95 Tricolor.",
-   "caracteristicas": {
-    "IVA": "10.5%",
-    "Compatible con": "HP"
-   },
-   "precio_desde": 11200.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/168720/04_cartucho_tricolor_transparente.png?v=639203381332400000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/168719/04_cartucho_tricolor_transparente.png?v=639203381221100000"
-   ],
-   "variantes": [
-    {
-     "sku": "11193",
-     "opciones": {
-      "Color": "Tricolor",
-      "stockensucursal": "0"
-     },
-     "precio": 37800.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 10,
-     "url": "https://www.diamondcomputacion.com.ar/cartucho-alternativo-hp-93-95/p?skuId=835"
-    },
-    {
-     "sku": "11195",
-     "opciones": {
-      "Color": "Tricolor (XL)",
-      "stockensucursal": "0"
-     },
-     "precio": 11200.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 10,
-     "url": "https://www.diamondcomputacion.com.ar/cartucho-alternativo-hp-93-95/p?skuId=836"
-    }
-   ]
-  },
-  {
-   "titulo": "Cartucho Alternativo HP 920 XL",
-   "url": "https://www.diamondcomputacion.com.ar/cartucho-alternativo-hp-920-xl/p",
-   "marca": "Genérico",
-   "categorias": [
-    "Insumos Alternativos",
-    "Cartuchos Alternativos"
-   ],
-   "descripcion": "El Cartucho Alt. HP 920 XL Amarillo es un cartucho alternativo para impresoras compatibles con la referencia HP 920. Su contenido amarillo permite imprimir textos, gráficos e imágenes según el tipo de cartucho. La versión XL está orientada a usuarios que buscan una mayor cantidad de impresiones entre reemplazos. Puede utilizarse en equipos compatibles de las líneas 6500. Su formato permite realizar el reemplazo directo del consumible y continuar con trabajos escolares, documentos administrativos, impresiones domésticas o material comercial.",
-   "caracteristicas": {
-    "IVA": "10.5%",
-    "Compatible con": "HP"
-   },
-   "precio_desde": 4000.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/168722/cartucho_amarillo_transparente.png?v=639203381617500000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/168721/cartucho_magenta_transparente.png?v=639203381477900000"
-   ],
-   "variantes": [
-    {
-     "sku": "898512222",
-     "opciones": {
-      "Color": "Amarillo",
-      "stockensucursal": "0"
-     },
-     "precio": 4100.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://www.diamondcomputacion.com.ar/cartucho-alternativo-hp-920-xl/p?skuId=833"
-    },
-    {
-     "sku": "212321544441",
-     "opciones": {
-      "Color": "Magenta",
-      "stockensucursal": "0"
-     },
-     "precio": 4000.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://www.diamondcomputacion.com.ar/cartucho-alternativo-hp-920-xl/p?skuId=834"
     }
    ]
   },
@@ -57875,7 +57482,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/placa-de-red-wifi-usb-tplink-tpwn8200nd/p?skuId=703"
     }
    ]
@@ -58587,7 +58194,7 @@
       "Capacidad": "64GB Verde neón",
       "stockensucursal": "0"
      },
-     "precio": 10400.0,
+     "precio": 11300.0,
      "precio_anterior": null,
      "disponible": false,
      "preorden": false,
@@ -60770,53 +60377,6 @@
      "preorden": false,
      "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/monitor-asus-va24ehe-24-ips-full-hd-75hz-5ms/p?skuId=377"
-    }
-   ]
-  },
-  {
-   "titulo": "Monitor Philips 193V5LHSB2/55 19\" HD",
-   "url": "https://www.diamondcomputacion.com.ar/monitor-philips-193v5lhsb255-19-lcd-hd-60hz-5ms/p",
-   "marca": "Philips",
-   "categorias": [
-    "Monitores",
-    "Monitores de Oficina"
-   ],
-   "descripcion": "El Monitor Philips 193V5LHSB2/55 19\" HD ofrece una pantalla de 19 pulgadas con resolución HD, pensada para trabajo, estudio, entretenimiento o gaming según la configuración del modelo. La resolución HD cubre tareas básicas de oficina, estudio y reproducción de contenido. » HDMI Ready para el entretenimiento en Full HD Un dispositivo HDMI Ready tiene todo el hardware necesario para admitir una entrada de interfaz multimedia de alta definición (HDMI) » Pantalla ecológica sin mercurio Los monitores de Philips con retroiluminación LED no contienen mercurio, una de las sustancias naturales más tóxicas que afectan a los seres humanos y a los animales Su diseño Philips se integra con facilidad a escritorios domésticos, oficinas y setups de entretenimiento.",
-   "caracteristicas": {
-    "Tipo": "Plano",
-    "Relación de aspecto": "16:9",
-    "Panel": "LCD",
-    "Tiempo de respuesta": "1 ms",
-    "Resolución": "HD",
-    "Tasa de refresco": "60 Hz",
-    "Pulgadas": "19 pulgadas",
-    "IVA": "21%",
-    "HDMI": "1",
-    "VGA": "1",
-    "Jack 3.5mm": "No",
-    "Ethernet": "No",
-    "Montaje VESA": "100 x 100 mm (M4 x 10 mm)"
-   },
-   "precio_desde": 159900.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/156863/27341_2.jpg?v=638069061305000000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/156864/27341_3.jpg?v=639168753878700000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/156865/27341_4.jpg?v=639168753878870000"
-   ],
-   "variantes": [
-    {
-     "sku": "27341",
-     "opciones": {
-      "stockensucursal": "0"
-     },
-     "precio": 159900.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://www.diamondcomputacion.com.ar/monitor-philips-193v5lhsb255-19-lcd-hd-60hz-5ms/p?skuId=368"
     }
    ]
   },
