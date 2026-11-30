@@ -1,7 +1,7 @@
 {
  "tienda": "Diamond Computacion",
  "url": "https://www.diamondcomputacion.com.ar",
- "generado": "2026-11-30T00:06:42+00:00",
+ "generado": "2026-11-30T01:45:32+00:00",
  "total": 1381,
  "productos": [
   {
@@ -2184,7 +2184,7 @@
       "Capacidad": "2TB",
       "stockensucursal": "0"
      },
-     "precio": 629900.0,
+     "precio": 670500.0,
      "precio_anterior": null,
      "disponible": false,
      "preorden": false,
@@ -2486,6 +2486,49 @@
      "preorden": false,
      "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/fuente-asus-prime-ap-750g-750w-80-plus-gold/p?skuId=3700"
+    }
+   ]
+  },
+  {
+   "titulo": "Memoria RAM 8GB DDR4 3200MHz Aimerican Telekinesis",
+   "url": "https://www.diamondcomputacion.com.ar/memoria-ram-8gb-ddr4-3200mhz-aimerican-telekinesis/p",
+   "marca": "Genérico",
+   "categorias": [
+    "Componentes de PC",
+    "Memorias Ram",
+    "PC"
+   ],
+   "descripcion": "La Aimerican Telekinesis AIU8GD432 es una memoria DDR4 de 8 GB para ampliar o reemplazar la memoria de una PC de escritorio.\n\nUtiliza el formato UDIMM y está especificada a 3200 MHz. Verificá que la placa madre tenga una ranura DDR4 para módulos UDIMM.",
+   "caracteristicas": {
+    "Marca": "Aimerican",
+    "Modelo": "Telekinesis",
+    "IVA": "10.5%",
+    "Tipo": "DDR4",
+    "Velocidad": "3200MHz",
+    "RGB": "No"
+   },
+   "precio_desde": 113800.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169906/832004820_1.png?v=639301910761670000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169915/sku3646foto01.png?v=639301989902070000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169916/sku3646foto02.png?v=639301990722370000"
+   ],
+   "variantes": [
+    {
+     "sku": "832004820",
+     "opciones": {
+      "Capacidad": "8GB",
+      "Iluminación": "Sin RGB",
+      "stockensucursal": "0"
+     },
+     "precio": 113800.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 100,
+     "url": "https://www.diamondcomputacion.com.ar/memoria-ram-8gb-ddr4-3200mhz-aimerican-telekinesis/p?skuId=3646"
     }
    ]
   },
@@ -3347,6 +3390,53 @@
      "preorden": false,
      "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/gabinete-sentey-h30-gs-6130sf/p?skuId=2018"
+    }
+   ]
+  },
+  {
+   "titulo": "Gabinete DS Storm 2",
+   "url": "https://www.diamondcomputacion.com.ar/gabinete-ds-storm-2/p",
+   "marca": "DS",
+   "categorias": [
+    "Componentes de PC",
+    "Gabinetes"
+   ],
+   "descripcion": "El Gabinete DS Storm 2 permite montar y organizar los componentes de una computadora de escritorio dentro de una estructura diseñada para esa configuración. GABINETE DS STORM 2 está optimizado para alto rendimiento y confiabilidad. Este producto mantiene las características identificadas en el nombre exacto del modelo. Resulta adecuado para usuarios que necesitan incorporar, reemplazar o ampliar un componente sin sumar funciones que no estén confirmadas. Antes de instalarlo o utilizarlo, conviene verificar medidas, conexiones, alimentación y compatibilidad con el resto del equipo.",
+   "caracteristicas": {
+    "Color": "Negro",
+    "Puertos de expansión": "7",
+    "Material": "Acero",
+    "Dimensiones": "320 x 195 x 395 mm",
+    "IVA": "10.5",
+    "Tamaño de mother": "ATX / Micro ATX / Mini ITX",
+    "Espacio de GPU": "320 mm",
+    "Espacio de CPU": "160 mm",
+    "Refrigeración Liquida": "Hasta 240 mm (según configuración)",
+    "Fuente": "No",
+    "Bahía 3.5\"": "2",
+    "Bahía 2.5\"": "2",
+    "Puertos I/O": "USB 3.0 x1, USB 2.0 x2, Audio HD"
+   },
+   "precio_desde": 40100.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/166595/230720_1.png?v=639053927059130000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/166596/230720_2.png?v=639053927059470000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/166597/230720_3.png?v=639053927059470000"
+   ],
+   "variantes": [
+    {
+     "sku": "230720",
+     "opciones": {
+      "stockensucursal": "0"
+     },
+     "precio": 40100.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 99999,
+     "url": "https://www.diamondcomputacion.com.ar/gabinete-ds-storm-2/p?skuId=2017"
     }
    ]
   },
@@ -6783,49 +6873,6 @@
    ]
   },
   {
-   "titulo": "Memoria RAM 8GB DDR4 3200MHz Aimerican Telekinesis",
-   "url": "https://www.diamondcomputacion.com.ar/memoria-ram-8gb-ddr4-3200mhz-aimerican-telekinesis/p",
-   "marca": "Genérico",
-   "categorias": [
-    "Componentes de PC",
-    "Memorias Ram",
-    "PC"
-   ],
-   "descripcion": "La Aimerican Telekinesis AIU8GD432 es una memoria DDR4 de 8 GB para ampliar o reemplazar la memoria de una PC de escritorio.\n\nUtiliza el formato UDIMM y está especificada a 3200 MHz. Verificá que la placa madre tenga una ranura DDR4 para módulos UDIMM.",
-   "caracteristicas": {
-    "Marca": "Aimerican",
-    "Modelo": "Telekinesis",
-    "IVA": "10.5%",
-    "Tipo": "DDR4",
-    "Velocidad": "3200MHz",
-    "RGB": "No"
-   },
-   "precio_desde": 113800.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169906/832004820_1.png?v=639301910761670000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169915/sku3646foto01.png?v=639301989902070000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169916/sku3646foto02.png?v=639301990722370000"
-   ],
-   "variantes": [
-    {
-     "sku": "832004820",
-     "opciones": {
-      "Capacidad": "8GB",
-      "Iluminación": "Sin RGB",
-      "stockensucursal": "0"
-     },
-     "precio": 113800.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 100,
-     "url": "https://www.diamondcomputacion.com.ar/memoria-ram-8gb-ddr4-3200mhz-aimerican-telekinesis/p?skuId=3646"
-    }
-   ]
-  },
-  {
    "titulo": "Mouse Gamer Raptor Storm Grip Wireless 9 Botones",
    "url": "https://www.diamondcomputacion.com.ar/mouse-gamer-raptor-storm-grip-wireless-9-botones/p",
    "marca": "Raptor",
@@ -8849,7 +8896,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/joystick-raptor-apex-pc-ps3-switch-wireless-white/p?skuId=3505"
     }
    ]
@@ -12388,7 +12435,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/fuente-msi-a550bn-550w-80-bronze/p?skuId=3395"
     }
    ]
@@ -18335,6 +18382,43 @@
      "preorden": false,
      "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/pila-recargable-aa-2700mah-noga-x2/p?skuId=3133"
+    }
+   ]
+  },
+  {
+   "titulo": "Pasta térmica Arctic MX-4 8g con espátula",
+   "url": "https://www.diamondcomputacion.com.ar/pasta-t-rmica-arctic-mx-4-8g-con-esp-tula/p",
+   "marca": "Arctic",
+   "categorias": [
+    "Mantenimiento",
+    "Pastas Termicas"
+   ],
+   "descripcion": "Pasta térmica Arctic MX-4 8g con espátula. Pasta térmica diseñada para mantenimiento de computadoras y sistemas de refrigeración compatibles. Ofrece una solución práctica para mejorar la transferencia térmica entre procesador, disipador y componentes.",
+   "caracteristicas": {
+    "Conductividad eléctrica": "No conductora",
+    "Contenido neto (g)": "8",
+    "Tipo de compuesto": "Pasta térmica",
+    "stockensucursal": "0",
+    "IVA": "21%"
+   },
+   "precio_desde": 14900.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/168581/Arctic Pasta Termica 8g Metalica MX-4 Espatula 3.jpg?v=639195583376730000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/168582/Arctic Pasta Termica 8g Metalica MX-4 Espatula 2.jpg?v=639195583376900000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/168583/Arctic Pasta Termica 8g Metalica MX-4 Espatula.jpg?v=639195583377070000"
+   ],
+   "variantes": [
+    {
+     "sku": "4895213701662",
+     "opciones": {},
+     "precio": 14900.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 1,
+     "url": "https://www.diamondcomputacion.com.ar/pasta-t-rmica-arctic-mx-4-8g-con-esp-tula/p?skuId=3132"
     }
    ]
   },
@@ -36151,7 +36235,7 @@
     "Garantía": "5 años (limitada)",
     "IVA": "21"
    },
-   "precio_desde": 20600.0,
+   "precio_desde": 21900.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -36166,7 +36250,7 @@
       "Capacidad": "64GB",
       "stockensucursal": "0"
      },
-     "precio": 20600.0,
+     "precio": 21900.0,
      "precio_anterior": null,
      "disponible": false,
      "preorden": false,
@@ -38883,7 +38967,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/webcam-genius-qcam-6000-1080p-360º/p?skuId=2129"
     }
    ]
@@ -40437,53 +40521,6 @@
      "preorden": false,
      "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/monitor-27-teros-te-2753g-ips-qhd-180hz-1ms/p?skuId=2020"
-    }
-   ]
-  },
-  {
-   "titulo": "Gabinete DS Storm 2",
-   "url": "https://www.diamondcomputacion.com.ar/gabinete-ds-storm-2/p",
-   "marca": "DS",
-   "categorias": [
-    "Componentes de PC",
-    "Gabinetes"
-   ],
-   "descripcion": "El Gabinete DS Storm 2 permite montar y organizar los componentes de una computadora de escritorio dentro de una estructura diseñada para esa configuración. GABINETE DS STORM 2 está optimizado para alto rendimiento y confiabilidad. Este producto mantiene las características identificadas en el nombre exacto del modelo. Resulta adecuado para usuarios que necesitan incorporar, reemplazar o ampliar un componente sin sumar funciones que no estén confirmadas. Antes de instalarlo o utilizarlo, conviene verificar medidas, conexiones, alimentación y compatibilidad con el resto del equipo.",
-   "caracteristicas": {
-    "Color": "Negro",
-    "Puertos de expansión": "7",
-    "Material": "Acero",
-    "Dimensiones": "320 x 195 x 395 mm",
-    "IVA": "10.5",
-    "Tamaño de mother": "ATX / Micro ATX / Mini ITX",
-    "Espacio de GPU": "320 mm",
-    "Espacio de CPU": "160 mm",
-    "Refrigeración Liquida": "Hasta 240 mm (según configuración)",
-    "Fuente": "No",
-    "Bahía 3.5\"": "2",
-    "Bahía 2.5\"": "2",
-    "Puertos I/O": "USB 3.0 x1, USB 2.0 x2, Audio HD"
-   },
-   "precio_desde": 40100.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/166595/230720_1.png?v=639053927059130000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/166596/230720_2.png?v=639053927059470000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/166597/230720_3.png?v=639053927059470000"
-   ],
-   "variantes": [
-    {
-     "sku": "230720",
-     "opciones": {
-      "stockensucursal": "0"
-     },
-     "precio": 40100.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 99999,
-     "url": "https://www.diamondcomputacion.com.ar/gabinete-ds-storm-2/p?skuId=2017"
     }
    ]
   },
@@ -46219,7 +46256,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/teclado-gtc-kbg-207-usb/p?skuId=1670"
     }
    ]
@@ -46676,7 +46713,7 @@
     "Elemento": "Condensador desmontable",
     "Patron Polar": "Omnidireccional con cancelación de ruido"
    },
-   "precio_desde": 122700.0,
+   "precio_desde": 113000.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -46691,7 +46728,7 @@
       "Color": "Blanco",
       "stockensucursal": "0"
      },
-     "precio": 122700.0,
+     "precio": 113000.0,
      "precio_anterior": null,
      "disponible": false,
      "preorden": false,
@@ -55983,7 +56020,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/cartucho-alternativo-epson-t062-t063/p?skuId=862"
     }
    ]
@@ -58661,7 +58698,7 @@
       "Capacidad": "32GB Negro",
       "stockensucursal": "0"
      },
-     "precio": 11300.0,
+     "precio": 12300.0,
      "precio_anterior": null,
      "disponible": false,
      "preorden": false,
@@ -60870,53 +60907,6 @@
      "preorden": false,
      "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/monitor-asus-va24ehe-24-ips-full-hd-75hz-5ms/p?skuId=377"
-    }
-   ]
-  },
-  {
-   "titulo": "Monitor Philips 193V5LHSB2/55 19\" HD",
-   "url": "https://www.diamondcomputacion.com.ar/monitor-philips-193v5lhsb255-19-lcd-hd-60hz-5ms/p",
-   "marca": "Philips",
-   "categorias": [
-    "Monitores",
-    "Monitores de Oficina"
-   ],
-   "descripcion": "El Monitor Philips 193V5LHSB2/55 19\" HD ofrece una pantalla de 19 pulgadas con resolución HD, pensada para trabajo, estudio, entretenimiento o gaming según la configuración del modelo. La resolución HD cubre tareas básicas de oficina, estudio y reproducción de contenido. » HDMI Ready para el entretenimiento en Full HD Un dispositivo HDMI Ready tiene todo el hardware necesario para admitir una entrada de interfaz multimedia de alta definición (HDMI) » Pantalla ecológica sin mercurio Los monitores de Philips con retroiluminación LED no contienen mercurio, una de las sustancias naturales más tóxicas que afectan a los seres humanos y a los animales Su diseño Philips se integra con facilidad a escritorios domésticos, oficinas y setups de entretenimiento.",
-   "caracteristicas": {
-    "Tipo": "Plano",
-    "Relación de aspecto": "16:9",
-    "Panel": "LCD",
-    "Tiempo de respuesta": "1 ms",
-    "Resolución": "HD",
-    "Tasa de refresco": "60 Hz",
-    "Pulgadas": "19 pulgadas",
-    "IVA": "21%",
-    "HDMI": "1",
-    "VGA": "1",
-    "Jack 3.5mm": "No",
-    "Ethernet": "No",
-    "Montaje VESA": "100 x 100 mm (M4 x 10 mm)"
-   },
-   "precio_desde": 159900.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/156863/27341_2.jpg?v=638069061305000000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/156864/27341_3.jpg?v=639168753878700000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/156865/27341_4.jpg?v=639168753878870000"
-   ],
-   "variantes": [
-    {
-     "sku": "27341",
-     "opciones": {
-      "stockensucursal": "0"
-     },
-     "precio": 159900.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://www.diamondcomputacion.com.ar/monitor-philips-193v5lhsb255-19-lcd-hd-60hz-5ms/p?skuId=368"
     }
    ]
   },
