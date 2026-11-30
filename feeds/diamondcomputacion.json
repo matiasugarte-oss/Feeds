@@ -1,7 +1,7 @@
 {
  "tienda": "Diamond Computacion",
  "url": "https://www.diamondcomputacion.com.ar",
- "generado": "2026-11-30T22:25:30+00:00",
+ "generado": "2026-11-30T23:38:00+00:00",
  "total": 1380,
  "productos": [
   {
@@ -4343,7 +4343,7 @@
      "sku": "97855155986",
      "opciones": {
       "Color": "Blanco",
-      "stockensucursal": "0"
+      "stockensucursal": "1"
      },
      "precio": 35400.0,
      "precio_anterior": null,
@@ -4502,7 +4502,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 99999,
      "url": "https://www.diamondcomputacion.com.ar/memoria-ram-ddr4-3200mhz-kingston/p?skuId=560"
     },
     {
@@ -12304,7 +12304,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/fuente-msi-a550bn-550w-80-bronze/p?skuId=3395"
     }
    ]
@@ -17522,7 +17522,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/tp-link-deco-x10-mesh-ax1500-gigabit-pack-1/p?skuId=3187"
     }
    ]
@@ -36146,7 +36146,7 @@
     "Garantía": "5 años (limitada)",
     "IVA": "21"
    },
-   "precio_desde": 20600.0,
+   "precio_desde": 21900.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -36161,7 +36161,7 @@
       "Capacidad": "64GB",
       "stockensucursal": "0"
      },
-     "precio": 20600.0,
+     "precio": 21900.0,
      "precio_anterior": null,
      "disponible": false,
      "preorden": false,
@@ -59493,7 +59493,7 @@
    "descripcion": "Displayport (M) a VGA (H) resuelve una conexión DisplayPort.\n\nModelo Displayport (M) a VGA (H)\n\nConexión indicada DisplayPort",
    "caracteristicas": {
     "IVA": "21%",
-    "stockensucursal": "0"
+    "stockensucursal": "1"
    },
    "precio_desde": 6100.0,
    "moneda": "ARS",
@@ -60026,7 +60026,7 @@
     "stockensucursal": "0",
     "IVA": "21"
    },
-   "precio_desde": 384481.0,
+   "precio_desde": 405585.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -60038,7 +60038,7 @@
     {
      "sku": "6936358016995",
      "opciones": {},
-     "precio": 384481.0,
+     "precio": 405585.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
