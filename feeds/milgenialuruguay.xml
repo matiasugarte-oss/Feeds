@@ -58224,20 +58224,118 @@ Características:
     <item>
       <g:id>2546-0</g:id>
       <g:title>Alfombra Coloreable con Marcadores Base Agua 100x70</g:title>
-      <g:description>🎨 Creá, jugá y borrá sin líos.
+      <g:description>/* ========================================
 
-Dejá que los niños desarrollen su creatividad sin preocuparte por manchas. La Alfombra Coloreable de 100 × 70 cm con Marcadores a Base de Agua les ofrece un espacio grande y seguro para dibujar, pintar y expresarse.
+CONFIGURACIÓN GENERAL MILGENIAL
 
-➡️ ¿Por qué elegirla?
+======================================== */
 
-✅ Marcadores con tinta a base de agua: sin riesgos y fáciles de limpiar. ✅ Alfombra lavable y reutilizable: borrás y empezás de nuevo. ✅ Gran tamaño (100 × 70 cm): amplia para compartir entre varios niños. ✅ Superficie suave, segura y cómoda para el piso.
+.mg-alfombra {
 
-✨ Jugá sin límite, creá sin ensuciar. Pedila hoy y transformá el momento del dibujo en diversión con tranquilidad.</g:description>
+--mg-green: #18a558;
+
+--mg-green-dark: #117c40;
+
+--mg-text: #252525;
+
+--mg-secondary: #555555;
+
+--mg-background: #f6f7f6;
+
+--mg-border: #e5e9e6; width: 100%; max-width: 760px; margin: 0 auto; padding: 42px 24px 48px; box-sizing: border-box; font-family: 'Nunito', sans-serif; color: var(--mg-text); line-height: 1.6; background: #ffffff;
+
+}
+
+.mg-alfombra *,
+
+.mg-alfombra h2,
+
+.mg-alfombra h3,
+
+.mg-alfombra p { margin: 0; padding: 0; font-family: 'Nunito', sans-serif; letter-spacing: normal; text-transform: none;
+
+ENCABEZADO PRINCIPAL
+
+.mg-alfombra.mg-eyebrow { display: inline-block; margin-bottom: 10px; font-size: 11px; font-weight: 900; letter-spacing: 1.5px; text-transform: uppercase; color: var(--mg-green);
+
+.mg-alfombra.mg-hero h2 { max-width: 620px; margin: 0 auto 14px; font-size: clamp(27px, 4vw, 36px); font-weight: 900; line-height: 1.18; color: var(--mg-text);
+
+VIDEO DEMOSTRATIVO
+
+.mg-alfombra.mg-video-section { margin-bottom: 30px;
+
+.mg-alfombra.mg-video-wrapper { position: relative; width: 100%; max-width: 380px; margin: 0 auto; overflow: hidden; border-radius: 14px; background: var(--mg-background); aspect-ratio: 9 / 16;
+
+.mg-alfombra.mg-video-wrapper video { display: block; width: 100%; height: 100%; margin: 0; padding: 0; border: 0; object-fit: cover; pointer-events: none;
+
+.mg-alfombra.mg-video-caption { margin-top: 10px; text-align: center; font-size: 13px; font-weight: 700; color: var(--mg-secondary);
+
+TÍTULOS DE SECCIONES
+
+.mg-alfombra.mg-section-title { margin-bottom: 12px; font-size: clamp(22px, 3vw, 27px); font-weight: 900; line-height: 1.25; text-align: center; color: var(--mg-text);
+
+.mg-alfombra.mg-section-title span { color: var(--mg-green);
+
+.mg-alfombra.mg-section-description { max-width: 610px; margin: 0 auto; text-align: center;
+
+BENEFICIOS DESTACADOS
+
+.mg-alfombra.mg-benefits-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; margin-top: 20px;
+
+.mg-alfombra.mg-benefit-card { min-width: 0; padding: 20px 12px; border: 1px solid var(--mg-border); border-radius: 12px; background: var(--mg-background); text-align: center;
+
+.mg-alfombra.mg-benefit-icon { display: flex; align-items: center; justify-content: center; width: 42px; height: 42px; margin: 0 auto 10px; color: var(--mg-green);
+
+.mg-alfombra.mg-benefit-icon svg { width: 32px; height: 32px; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round;
+
+.mg-alfombra.mg-benefit-card h3 { margin-bottom: 6px; font-size: 16px; line-height: 1.3; font-weight: 900;
+
+.mg-alfombra.mg-benefit-card p { font-size: 13px; line-height: 1.5;
+
+BLOQUE EMOCIONAL
+
+.mg-alfombra.mg-emotional { padding: 24px 20px; border: 1px solid #dcece2; border-radius: 12px; background: #f3f8f5; text-align: center;
+
+.mg-alfombra.mg-emotional h2 { margin-bottom: 10px; font-size: clamp(22px, 3vw, 28px); font-weight: 900; line-height: 1.25;
+
+.mg-alfombra.mg-emotional h2 span { color: var(--mg-green);
+
+LISTA DE BENEFICIOS
+
+RESET DE ESTILOS NATIVOS SHOPIFY
+
+.mg-alfombra ul.mg-checklist { display: grid; grid-template-columns: 1fr; gap: 0; width: 100%; margin: 16px 0 0!important; padding: 0!important; list-style: none!important;
+
+.mg-alfombra ul.mg-checklist li { display: flex!important; align-items: center; gap: 12px; position: relative; margin: 0!important; padding: 12px 0!important; border-bottom: 1px solid var(--mg-border); list-style: none!important; list-style-type: none!important; background: none!important; font-size: 15px; font-weight: 700; line-height: 1.5;
+
+.mg-alfombra.mg-check { display: flex; align-items: center; justify-content: center; flex: 0 0 23px; width: 23px; height: 23px; border-radius: 50%; background: #e8f5ed; color: var(--mg-green);
+
+.mg-alfombra.mg-check svg { width: 14px; height: 14px; fill: none; stroke: currentColor; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round;
+
+MEDIDAS DEL PRODUCTO
+
+.mg-alfombra.mg-dimensions { display: flex; flex-direction: column; align-items: center; padding: 24px 16px; border: 1px solid var(--mg-border); border-radius: 12px; background: var(--mg-background); text-align: center;
+
+.mg-alfombra.mg-dimension-illustration { position: relative; width: 100%; max-width: 250px; margin: 4px auto 15px; color: var(--mg-green);
+
+.mg-alfombra.mg-dimension-illustration svg { display: block; width: 100%; height: auto;
+
+.mg-alfombra.mg-dimension-value { margin-bottom: 5px; font-size: 30px; font-weight: 900; line-height: 1.2; color: var(--mg-green);
+
+CARACTERÍSTICAS TÉCNICAS
+
+.mg-alfombra.mg-specifications { overflow: hidden; margin-top: 16px; border: 1px solid var(--mg-border); border-radius: 12px;
+
+.mg-alfombra.mg-spec-row { display: grid; grid-template-columns: 44% 56%; align-items: center; gap: 0; padding: 13px 16px; border-bottom: 1px solid var(--mg-border); font-size: 14px; line-height: 1.5;
+
+.mg-alfombra.mg-sp</g:description>
       <g:link>https://milgenialuruguay.com/products/alfombra-coloreable-con-marcadores-base-agua-100x70-1?variant=51979201675578</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/port-2_a2c40cc8-2b13-441c-bd42-19688c2f2be2.webp?v=1759972778</g:image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/port-3_21c7336a-a152-49da-8067-d2516aec3144.webp?v=1759972778</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/PORT-5_1286a694-06f9-4a35-9a46-e255766f4553.webp?v=1759972778</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/port-1_41310c86-07ed-496b-aabe-3f8e89ceb06d.webp?v=1759972778</g:additional_image_link>
+      <g:image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/portada_b7ee8b88-84d2-4bb6-a70f-80badc4f077d.png?v=1796044304</g:image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo1_906df587-b299-411e-8360-868c535b89f9.png?v=1796044305</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo2_eae7b916-9e16-4093-b3ad-ee7d09ee127a.png?v=1796044305</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo3_5f86b804-6d1e-4f5f-9ce1-28a7de1cb7d6.png?v=1796044305</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo4_61a71707-9626-4611-af8b-725f4e19a6c1.png?v=1796044305</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/medidas_b174fbb8-adcb-49ea-b77a-20ff48174865.png?v=1796044305</g:additional_image_link>
       <g:availability>in_stock</g:availability>
       <g:price>1590.00 UYU</g:price>
       <g:sale_price>1290.00 UYU</g:sale_price>
@@ -58246,6 +58344,37 @@ Dejá que los niños desarrollen su creatividad sin preocuparte por manchas. La 
       <g:mpn>2546-0</g:mpn>
       <g:condition>new</g:condition>
       <g:product_type>Pinturas</g:product_type>
+      <g:color>var(--mg-green)</g:color>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-alfombra *</g:attribute_name><g:attribute_value>:before</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-alfombra p { font-size</g:attribute_name><g:attribute_value>16px; font-weight: 500; line-height: 1.65; color: var(--mg-secondary)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-alfombra strong { font-weight</g:attribute_name><g:attribute_value>800; color: var(--mg-text)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-alfombra section { margin</g:attribute_name><g:attribute_value>0 0 32px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-alfombra section</g:attribute_name><g:attribute_value>last-child { margin-bottom: 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-alfombra.mg-hero { text-align</g:attribute_name><g:attribute_value>center; margin-bottom: 22px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-alfombra.mg-hero h2 span { display</g:attribute_name><g:attribute_value>block; color: var(--mg-green)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-alfombra.mg-hero p { max-width</g:attribute_name><g:attribute_value>590px; margin: 0 auto</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-alfombra.mg-emotional p { max-width</g:attribute_name><g:attribute_value>570px; margin: 0 auto</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-alfombra ul.mg-checklist li</g:attribute_name><g:attribute_value>:before</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-alfombra.mg-dimensions p { max-width</g:attribute_name><g:attribute_value>460px; font-size: 14px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-alfombra.mg-spec-row</g:attribute_name><g:attribute_value>nth-child(odd) { background: var(--mg-background)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-alfombra.mg-spec-value { font-weight</g:attribute_name><g:attribute_value>600; color: var(--mg-secondary)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-alfombra.mg-faq-container { display</g:attribute_name><g:attribute_value>grid; gap: 8px; margin-top: 16px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-alfombra.mg-faq-item summary</g:attribute_name><g:attribute_value>:-webkit-details-marker { display: none</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-alfombra.mg-faq-answer { padding</g:attribute_name><g:attribute_value>12px 16px 16px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-alfombra.mg-faq-answer p { font-size</g:attribute_name><g:attribute_value>14px; line-height: 1.65</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-alfombra.mg-closing { padding-top</g:attribute_name><g:attribute_value>22px; border-top: 1px solid var(--mg-border); text-align: center</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-alfombra.mg-closing h2 span { color</g:attribute_name><g:attribute_value>var(--mg-green)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-alfombra.mg-closing p { max-width</g:attribute_name><g:attribute_value>510px; margin: 0 auto; font-size: 15px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>@media screen and (max-width</g:attribute_name><g:attribute_value>600px) {</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-alfombra { padding</g:attribute_name><g:attribute_value>38px 16px 48px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-alfombra section { margin-bottom</g:attribute_name><g:attribute_value>26px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-alfombra.mg-hero { margin-bottom</g:attribute_name><g:attribute_value>20px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-alfombra.mg-hero h2 { font-size</g:attribute_name><g:attribute_value>27px; margin-bottom: 12px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-alfombra.mg-eyebrow { font-size</g:attribute_name><g:attribute_value>10px; letter-spacing: 1.2px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-alfombra.mg-benefit-card { display</g:attribute_name><g:attribute_value>flex; flex-direction: column; align-items: center; padding: 16px 14px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-alfombra.mg-benefit-icon { width</g:attribute_name><g:attribute_value>34px; height: 34px; margin-bottom: 7px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-alfombra.mg-benefit-icon svg { width</g:attribute_name><g:attribute_value>28px; height: 28px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-alfombra.mg-emotional { padding</g:attribute_name><g:attribute_value>20px 16px</g:attribute_value></g:product_detail>
     </item>
     <item>
       <g:id>2554-1</g:id>
@@ -59210,17 +59339,115 @@ Características:
     <item>
       <g:id>2544-0</g:id>
       <g:title>Juego Educativo de Combinación de Colores</g:title>
-      <g:description>🌈 Aprender jugando es más divertido.
+      <g:description>@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800;900&amp;display=swap');
 
-✨ Desarrollá la creatividad y el pensamiento lógico de los más chicos.
+/* =========================================
 
-👉🏼 El Juego Educativo de Combinación de Colores es ideal para que los niños aprendan mientras se divierten.
+MILGENIAL - JUEGO DE COMBINACIÓN DE COLORES
 
-¿Por qué elegirlo?.
+========================================= */
 
-✅ Estimula la memoria visual, la lógica y la coordinación. ✅ Piezas de colores llamativos que atraen la atención de los niños. ✅ Favorece el aprendizaje temprano de patrones y combinaciones.v
+.mg-color-game {
 
-✨ Convertí el juego en una herramienta de aprendizaje. Pedilo hoy y acompañá el desarrollo de los más pequeños.</g:description>
+--mg-green: #0D8B48;
+
+--mg-dark: #202522;
+
+--mg-text: #525B55;
+
+--mg-light: #F3F8F4;
+
+--mg-border: #DFE9E2; width: 100%; max-width: 820px; margin: 0 auto; padding: 38px 24px 48px; box-sizing: border-box; font-family: 'Nunito', sans-serif; color: var(--mg-dark); line-height: 1.5;
+
+}
+
+.mg-color-game *,
+
+.mg-color-game h2,
+
+.mg-color-game h3,
+
+.mg-color-game h4,
+
+.mg-color-game.mg-section { margin-bottom: 30px;
+
+HERO PRINCIPAL
+
+.mg-color-game.mg-eyebrow { display: inline-flex; align-items: center; justify-content: center; gap: 8px; background: #EAF5ED; color: var(--mg-green); padding: 7px 13px; border-radius: 6px; font-size: 11px; font-weight: 900; letter-spacing: 1px; line-height: 1.4; margin-bottom: 15px;
+
+.mg-color-game.mg-eyebrow::before { content: ''; width: 7px; height: 7px; border-radius: 50%; background: var(--mg-green);
+
+.mg-color-game.mg-hero h2 { font-size: clamp(32px, 5vw, 46px); font-weight: 900; line-height: 1.12; letter-spacing: -1.4px; color: var(--mg-dark); margin-bottom: 15px;
+
+VIDEO PROTAGONISTA
+
+.mg-color-game.mg-video-card { margin-top: 23px; border: 1px solid var(--mg-border); border-radius: 16px; overflow: hidden; background: #FFFFFF; box-shadow: 0 6px 24px rgba(22, 60, 36, 0.07);
+
+.mg-color-game.mg-video-wrapper { position: relative; width: 100%; background: #F0F3F0; line-height: 0; overflow: hidden; aspect-ratio: 6 / 5;
+
+.mg-color-game.mg-video-wrapper video { display: block; width: 100%; height: 100%; object-fit: contain; margin: 0; padding: 0; border: 0; pointer-events: none;
+
+.mg-color-game.mg-video-caption { display: flex; align-items: center; justify-content: center; gap: 9px; padding: 14px 16px; background: #FFFFFF; border-top: 1px solid var(--mg-border); color: var(--mg-green); font-weight: 800; font-size: 14px; line-height: 1.4;
+
+.mg-color-game.mg-video-caption svg { width: 21px; height: 21px; flex-shrink: 0;
+
+BLOQUE DE DESAFÍO
+
+.mg-color-game.mg-challenge { position: relative; padding: 23px 22px; border-left: 4px solid var(--mg-green); background: var(--mg-light); border-radius: 0 12px 12px 0; text-align: left;
+
+.mg-color-game.mg-challenge h3 { color: var(--mg-dark); font-size: 25px; font-weight: 900; line-height: 1.2; margin-bottom: 10px; letter-spacing: -0.5px;
+
+.mg-color-game.mg-challenge h3 span { color: var(--mg-green);
+
+.mg-color-game.mg-challenge p { font-size: 15px;
+
+ENCABEZADOS DE SECCIÓN
+
+.mg-color-game.mg-section-heading { text-align: center; margin-bottom: 19px;
+
+.mg-color-game.mg-section-heading h3 { font-size: 29px; font-weight: 900; line-height: 1.2; color: var(--mg-dark); letter-spacing: -0.7px;
+
+.mg-color-game.mg-section-heading h3 span { color: var(--mg-green);
+
+.mg-color-game.mg-heading-line { display: block; width: 38px; height: 3px; border-radius: 4px; background: var(--mg-green); margin: 11px auto 0;
+
+TARJETAS DE BENEFICIOS
+
+.mg-color-game.mg-benefit-card { position: relative; background: #FFFFFF; border: 1px solid var(--mg-border); border-radius: 12px; padding: 18px; text-align: left;
+
+.mg-color-game.mg-benefit-icon { display: flex; align-items: center; justify-content: center; width: 43px; height: 43px; border-radius: 10px; color: var(--mg-green); background: #EAF5ED; margin-bottom: 11px;
+
+.mg-color-game.mg-benefit-icon svg { display: block; width: 25px; height: 25px;
+
+.mg-color-game.mg-benefit-card h4 { font-size: 17px; font-weight: 900; color: var(--mg-dark); line-height: 1.25; margin-bottom: 5px;
+
+.mg-color-game.mg-benefit-card p { font-size: 14px; line-height: 1.5;
+
+/* Tarjeta destacada de autonomía */
+
+.mg-color-game.mg-benefit-card.mg-wide { grid-column: 1 / -1; display: flex; align-items: center; gap: 14px; background: var(--mg-light);
+
+.mg-color-game.mg-wide.mg-benefit-icon { flex-shrink: 0; margin-bottom: 0; background: #FFFFFF;
+
+APRENDIZAJE MEDIANTE LA PRÁCTICA
+
+.mg-color-game.mg-learning &gt; p { max-width: 550px; margin: 0 auto;
+
+.mg-color-game.mg-process { display: flex; align-items: flex-start; justify-content: center; gap: 8px; margin-top: 23px; padding: 20px 10px; background: var(--mg-light); border-radius: 14px;
+
+.mg-color-game.mg-process-icon { display: flex; justify-content: center; align-items: center; width: 52px; height: 52px; border-radius: 50%; margin: 0 auto 8px; background: #FFFFFF; color: var(--mg-green); border: 1px solid #D9E9DD;
+
+.mg-color-game.mg-process-icon svg { width: 27px; height: 27px;
+
+.mg-color-game.mg-process-step strong { display: block; color: var(--mg-green); font-size: 15px; font-weight: 900; line-height: 1.3;
+
+.mg-color-game.mg-process-arrow { display: flex; align-items: center; height: 52px; color: #81AB8D; flex-shrink: 0;
+
+.mg-color-game.mg-process-arrow svg { width: 18px; height: 18px;
+
+CIERRE EMOCIONAL
+
+.mg-color-game.mg-closing { position: relative; </g:description>
       <g:link>https://milgenialuruguay.com/products/juego-educativo-de-combinacion-de-colores-1?variant=51979354865978</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/nla_4_11zon_86a491d9-f496-45ba-bff2-9aa11a95c083.webp?v=1759974934</g:image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/3_3_11zon_8113cd07-4930-4351-bdd3-48abe9730c76.webp?v=1759974934</g:additional_image_link>
@@ -59234,6 +59461,33 @@ Características:
       <g:mpn>2544-0</g:mpn>
       <g:condition>new</g:condition>
       <g:product_type>Didácticos</g:product_type>
+      <g:color>:before</g:color>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-color-game *</g:attribute_name><g:attribute_value>:before</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-color-game p { font-family</g:attribute_name><g:attribute_value>'Nunito', sans-serif; margin: 0; letter-spacing: normal; text-transform: none</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-color-game p { font-size</g:attribute_name><g:attribute_value>16px; font-weight: 500; line-height: 1.65; color: var(--mg-text)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-color-game.mg-section</g:attribute_name><g:attribute_value>last-child { margin-bottom: 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-color-game.mg-hero { text-align</g:attribute_name><g:attribute_value>center</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-color-game.mg-hero h2 span { display</g:attribute_name><g:attribute_value>block; color: var(--mg-green)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-color-game.mg-hero &gt; p { max-width</g:attribute_name><g:attribute_value>570px; margin: 0 auto</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-color-game.mg-benefit-grid { display</g:attribute_name><g:attribute_value>grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-color-game.mg-learning { text-align</g:attribute_name><g:attribute_value>center; border-top: 1px solid var(--mg-border); padding-top: 26px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-color-game.mg-process-step { flex</g:attribute_name><g:attribute_value>1; min-width: 0; text-align: center</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-color-game.mg-closing</g:attribute_name><g:attribute_value>:before</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>@media screen and (max-width</g:attribute_name><g:attribute_value>749px) {</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-color-game { padding</g:attribute_name><g:attribute_value>38px 16px 48px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-color-game.mg-eyebrow { font-size</g:attribute_name><g:attribute_value>10px; letter-spacing: 0.8px; margin-bottom: 13px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-color-game.mg-hero h2 { font-size</g:attribute_name><g:attribute_value>clamp(28px, 7.5vw, 36px); letter-spacing: -0.9px; margin-bottom: 13px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-color-game.mg-challenge { padding</g:attribute_name><g:attribute_value>19px 16px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-color-game.mg-benefit-card { display</g:attribute_name><g:attribute_value>flex; align-items: center; gap: 12px; padding: 13px; border-radius: 10px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-color-game.mg-benefit-icon { width</g:attribute_name><g:attribute_value>41px; height: 41px; min-width: 41px; margin-bottom: 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-color-game.mg-learning { padding-top</g:attribute_name><g:attribute_value>23px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-color-game.mg-process { margin-top</g:attribute_name><g:attribute_value>18px; padding: 17px 7px; gap: 4px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-color-game.mg-process-icon { width</g:attribute_name><g:attribute_value>45px; height: 45px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-color-game.mg-process-arrow { height</g:attribute_name><g:attribute_value>45px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-color-game.mg-closing { padding</g:attribute_name><g:attribute_value>25px 18px; border-radius: 12px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-color-game.mg-closing h3 { font-size</g:attribute_name><g:attribute_value>25px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-color-game.mg-closing p { font-size</g:attribute_name><g:attribute_value>14px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>{ threshold</g:attribute_name><g:attribute_value>0.15</g:attribute_value></g:product_detail>
     </item>
     <item>
       <g:id>2550-0</g:id>
@@ -60610,11 +60864,11 @@ Características:
 - .mg-maze li: :marker { content: ''!important; font-size: 0!important
 - .mg-maze.mg-benefits { display: flex; flex-direction: column; gap: 11px; margin-to</g:description>
       <g:link>https://milgenialuruguay.com/products/juego-de-logica-con-canicas-gravity-maze?variant=51979119165754</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/port-2_b318fe28-2fa2-41b7-87ae-80e2db837c89.jpg?v=1762534767</g:image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/3_3_11zon_cc24fda6-c1a9-4891-9bb7-e01047a3c534.webp?v=1762534767</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/port-1_13cff760-da39-4cc0-b745-b44f3ce880be.jpg?v=1762534767</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/2_2_11zon_9177a38f-27e3-46c0-b9a1-6eb60a465c1f.webp?v=1762534767</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/1_1_11zon_fd3fabd4-957e-4809-8b1e-4193b9b18ab4.webp?v=1762534767</g:additional_image_link>
+      <g:image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/portada_00bd5454-9111-4065-9d77-0a5e6cf7516a.png?v=1796042935</g:image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo1_b4b2f238-4391-4337-916b-a342af4bc379.png?v=1796042935</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo4_fef86551-90b0-4a35-a81f-cfa34bc402c3.png?v=1796042935</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo3_ffd611c8-b5b2-4d14-a70d-952cfafc50b2.png?v=1796042935</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo2_dff7e4ff-2b7e-4c15-9e08-fe9cf39a8464.png?v=1796042935</g:additional_image_link>
       <g:availability>in_stock</g:availability>
       <g:price>1690.00 UYU</g:price>
       <g:sale_price>1390.00 UYU</g:sale_price>
@@ -80544,113 +80798,119 @@ Características:
       <g:id>2411-1</g:id>
       <g:item_group_id>9915279376698</g:item_group_id>
       <g:title>Conjunto Pijama Coloreable - 5T</g:title>
-      <g:description>🎨 Hora de dormir con creatividad incluida..
+      <g:description>@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800;900&amp;display=swap');
 
-¿Y si tu hijo pudiera diseñar su propio pijama?
+/* 01 | ESTILOS GENERALES */
 
-Con este Set de Pijama para Colorear, la rutina de la noche se convierte en el momento favorito del día.
+#mg-pijama {
 
-✔️ Pueden diseñar su propio pijama, lavarlo, ¡y volver a empezar!
+--mg-green: #18a558;
 
-✔️ Una actividad creativa, relajante y sin pantallas, ideal para compartir antes de dormir.
+--mg-dark: #202020;
 
-♥️ Comparte un momento Padres-hijos de forma especial.
+--mg-gray: #555555;
 
-👉 Es tiempo de calidad, para bajar los decibeles
+--mg-light: #f6f7f6; width: 100%; max-width: 780px; margin: 0 auto; padding: 42px 24px 48px; box-sizing: border-box; font-family: 'Nunito', sans-serif; color: var(--mg-dark); line-height: 1.55;
 
-👉 Es una pequeña acción que puede cambiar cómo tu hijo recuerda la hora de dormir.
+}
 
-Para obtener los mejores resultados
+#mg-pijama h2,
 
-Coloca un papel o cartón debajo del área de dibujo para colorear mejor.
+#mg-pijama h3,
 
-Espera 24 horas antes de lavar.
+#mg-pijama h2 { font-size: clamp(25px, 4vw, 34px); font-weight: 900; line-height: 1.18; text-align: center; margin-bottom: 12px;
 
-Incluye
+#mg-pijama h3 { font-size: clamp(21px, 3vw, 26px); font-weight: 800; line-height: 1.25; text-align: center; margin-bottom: 12px;
 
-☑️ 1 conjunto de pijama (superior + pantalón) con dibujos para colorear
+/* 02 | VIDEO PRINCIPAL */
 
-☑️ Talla para niños (consultar disponibilidad)
+#mg-pijama.mg-video { width: 100%; max-width: 340px; margin: 18px auto 0; overflow: hidden; border-radius: 12px; background: var(--mg-light);
 
-☑️ No incluye marcadores o pinturas textiles, recomendamos utilizar marcadores a base agua si desea volver a pintar la prenda.
+#mg-pijama.mg-video video { display: block; width: 100%; height: auto; max-width: 100%; object-fit: contain; pointer-events: none;
 
-Guía de Talles (cm).
+/* 03 | LISTA DE BENEFICIOS */
 
-Talle
+#mg-pijama.mg-checklist { display: flex; flex-direction: column; gap: 13px; list-style: none!important; margin: 20px 0 0!important; padding: 0!important;
 
-Largo del Top
+#mg-pijama.mg-checklist li { display: flex; align-items: flex-start; gap: 11px; list-style: none!important; margin: 0!important; padding: 0!important; font-size: 15px; color: var(--mg-dark); font-weight: 600; line-height: 1.5;
 
-Pecho
+/* 04 | IMAGEN REPRESENTATIVA */
 
-Largo de Manga
+#mg-pijama.mg-image { display: block; width: 100%; max-width: 620px; height: auto; margin: 18px auto 0; border-radius: 14px;
 
-Largo del Pantalón
+/* 05 | BLOQUE EMOCIONAL */
 
-Cintura
+/* 06 | INSTRUCCIONES */
 
-5T
+#mg-pijama.mg-number { display: flex; align-items: center; justify-content: center; width: 30px; height: 30px; min-width: 30px; border-radius: 50%; background: var(--mg-green); color: #ffffff; font-weight: 800; font-size: 14px;
 
-45 cm
+#mg-pijama.mg-step-content strong { display: block; font-size: 15px; font-weight: 800; margin-bottom: 3px;
 
-30.5 cm
+/* 07 | CARACTERÍSTICAS */
 
-38 cm
+#mg-pijama.mg-spec-row { display: flex; flex-direction: column; gap: 3px; padding: 12px 0; border-bottom: 1px solid #e1e5e1;
 
-63 cm
+#mg-pijama.mg-spec-row strong { font-size: 14px; font-weight: 800;
 
-24 cm
+/* 08 | ACLARACIÓN */
 
-6T
+#mg-pijama.mg-note { margin-top: 14px; padding: 12px 15px; border-left: 3px solid var(--mg-green); background: #f3f8f4; border-radius: 0 8px 8px 0;
 
-47 cm
+/* 09 | TABLA DE TALLES CORREGIDA */
 
-32 cm
+#mg-pijama.mg-table-wrap { display: block!important; width: 100%!important; max-width: 100%!important; min-width: 0!important; overflow-x: auto; border: 1px solid #e3e7e3; border-radius: 10px; margin: 16px 0 0!important; padding: 0!important; box-sizing: border-box!important;
 
-40 cm
+#mg-pijama table.mg-table { display: table!important; width: 100%!important; min-width: 100%!important; max-width: 100%!important; table-layout: fixed!important; border-collapse: collapse!important; border-spacing: 0!important; margin: 0!important; padding: 0!important; border: 0!important; box-shadow: none!important; font-family: inherit!important; overflow: visible!important;
 
-68 cm
+#mg-pijama.mg-table thead { display: table-header-group!important; width: auto!important; background: var(--mg-green)!important;
 
-25 cm
+#mg-pijama.mg-table th,
 
-7T
+#mg-pijama.mg-table td { display: table-cell!important; width: auto!important; min-width: 0!important; max-width: none!important; text-align: center!important; vertical-align: middle!important; padding: 13px 5px!important; font-size: 13px!important; border: none!important; line-height: 1.4!important; white-space: normal!important; box-shadow: none!important;
 
-49 cm
+#mg-pijama.mg-table thead th { background: var(--mg-green)!important; color: #ffffff!important; font-weight: 800!important;
 
-33 cm
+/* 10 | PREGUNTAS FRECUENTES */
 
-41.5 cm
+#mg-pijama.mg-faq details { border-bottom: 1px solid #e2e5e2; margin: 0; padding: 0;
 
-71 cm
+#mg-pijama.mg-faq summary { display: flex; align-items: center; justify-content: space-between; gap: 12px; cursor: pointer; padding: 16px 0; font-family: inherit; font-size: 15px; font-weight: 800; color: var(--mg-dark); list-style: none!important;
 
-26 cm
+#mg-pijama.mg-faq-icon::after { content: ''; position: absolute; top: 50%; left: 50%; background: currentColor; border-radius: 2px; transform: translate(-50%, -50%);
 
-8T
+/* 11 | RESPONSIVE */
 
-33.5 cm
+No es un pijama más.
 
-42 cm
+Es uno diseñado por ellos.
 
-73 cm
+Transformá la hora de dormir en una actividad creativa. Un pijama que pueden colorear, personalizar y vestir con sus propias creaciones.
 
-27 cm
+Menos pantallas, más imaginación
 
-💡 Que la creatividad los acompañe hasta el último bostezo. ¡Pedilo hoy y creá junto a ellos un pijama único!
+Una alternativa entretenida al celular y la televisión, donde ellos deciden cómo quieren que se vea su propio pijama.
 
-Características:
-- No solo se relajan: se expresan, se conectan con vos y terminan el día con una sonrisa
-- ☑️ Material: poliéster cómodo, liviano y respirable</g:description>
+Estimula la creatividad y la imaginación.
+
+Les permite personalizar su propia ropa.
+
+Favorece la concentración mientras colorean.
+
+Una actividad para disfrutar en familia.
+
+Conjunto liviano y cómodo para descansar.
+
+Hoy de un color, mañana de otro
+
+Con marcadores lavables adecuados para tela, pueden lavar el pijama y volver a colorearlo.
+
+Una misma prenda, distintas posibilidades para cre</g:description>
       <g:link>https://milgenialuruguay.com/products/conjunto-pijama-coloreable-con-marcadores?variant=51352048697658</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/PORT-1_ad237efd-2f32-4e00-ac4a-3a90ea2741ae.jpg?v=1752092262</g:image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/port-2_374864c5-b5c3-487a-974f-c991c218f9e2.jpg?v=1752092262</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/port-4_4b8367f7-5353-44b4-a31a-ee60f21a9f66.jpg?v=1752092262</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/port-5_3f32dbea-c9aa-4ff9-a9dd-3be0de2266aa.jpg?v=1752092262</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/port-3_5f724892-de60-4a97-a66b-c27f937ef81e.jpg?v=1752092262</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/PORT-1_0d9f4eb9-ec36-4126-b681-1721ac1f1ae1.jpg?v=1752165121</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/port-2_c4e5709a-50cc-4a23-b2ca-764e9ca0eb7e.jpg?v=1752165121</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/port-4_5882cab4-4928-40c4-b15b-9b04ce412fd2.jpg?v=1752165121</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/port-5_b8434ff4-9a64-4bc6-bdad-b59ba1dc772f.jpg?v=1752165121</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/port-3_d7e67247-5a1e-45a3-8daa-72b430c587c9.jpg?v=1752165121</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/PORT-1_f3f4339e-916e-4812-ae65-bf2ad5102c6f.jpg?v=1752171795</g:additional_image_link>
+      <g:image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/Portada_b906fb62-804b-4ec2-8473-bfb2fcaf0e0f.png?v=1796046925</g:image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo2_14674786-ac44-476a-997c-90367735c971.png?v=1796046926</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo1_896257cd-8e44-4ff5-9602-ceb08f1e30e5.png?v=1796046925</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo3_a72a042e-2b18-48a9-ba91-75a7f580bacc.png?v=1796046926</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo4_0e651125-5912-4b22-bc65-0be1356f7bbf.png?v=1796046925</g:additional_image_link>
       <g:availability>in_stock</g:availability>
       <g:price>1490.00 UYU</g:price>
       <g:sale_price>1090.00 UYU</g:sale_price>
@@ -80659,122 +80919,156 @@ Características:
       <g:mpn>2411-1</g:mpn>
       <g:condition>new</g:condition>
       <g:product_type>Ropa y Accesorios</g:product_type>
+      <g:color>var(--mg-green)</g:color>
       <g:size>5T</g:size>
-      <g:material>poliéster cómodo, liviano y respirable</g:material>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>No solo se relajan</g:attribute_name><g:attribute_value>se expresan, se conectan con vos y terminan el día con una sonrisa</g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>☑️ Material</g:attribute_name><g:attribute_value>poliéster cómodo, liviano y respirable</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-pijama * { box-sizing</g:attribute_name><g:attribute_value>border-box</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-pijama p { font-family</g:attribute_name><g:attribute_value>inherit; letter-spacing: normal; text-transform: none; margin: 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-pijama p { font-size</g:attribute_name><g:attribute_value>16px; font-weight: 500; color: var(--mg-gray); line-height: 1.6</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-pijama.mg-green { color</g:attribute_name><g:attribute_value>var(--mg-green)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-pijama.mg-section { margin-bottom</g:attribute_name><g:attribute_value>30px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-pijama.mg-center { text-align</g:attribute_name><g:attribute_value>center</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-pijama.mg-checklist li</g:attribute_name><g:attribute_value>:before</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-pijama.mg-check { width</g:attribute_name><g:attribute_value>21px; height: 21px; min-width: 21px; margin-top: 1px; color: var(--mg-green)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-pijama.mg-emotional { padding</g:attribute_name><g:attribute_value>24px 20px; background: var(--mg-light); border-radius: 14px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-pijama.mg-steps { display</g:attribute_name><g:attribute_value>flex; flex-direction: column; gap: 16px; margin-top: 18px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-pijama.mg-step { display</g:attribute_name><g:attribute_value>flex; align-items: flex-start; gap: 12px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-pijama.mg-step-content { flex</g:attribute_name><g:attribute_value>1; min-width: 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-pijama.mg-step-content p { font-size</g:attribute_name><g:attribute_value>14px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-pijama.mg-specs { padding</g:attribute_name><g:attribute_value>5px 18px; background: var(--mg-light); border-radius: 12px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-pijama.mg-spec-row</g:attribute_name><g:attribute_value>last-child { border-bottom: 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-pijama.mg-spec-row span { font-size</g:attribute_name><g:attribute_value>15px; color: var(--mg-gray)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-pijama.mg-note p { font-size</g:attribute_name><g:attribute_value>13px; line-height: 1.5</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-pijama.mg-table tbody { display</g:attribute_name><g:attribute_value>table-row-group!important; width: auto!important</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-pijama.mg-table tr { display</g:attribute_name><g:attribute_value>table-row!important; width: auto!important</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-pijama.mg-table th</g:attribute_name><g:attribute_value>nth-child(1) { width: 12%!important</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-pijama.mg-table tbody td { color</g:attribute_name><g:attribute_value>var(--mg-dark)!important; font-weight: 600; background: transparent!important</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-pijama.mg-table tbody td</g:attribute_name><g:attribute_value>first-child { font-weight: 900</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-pijama.mg-table tbody tr</g:attribute_name><g:attribute_value>nth-child(odd) { background: #ffffff!important</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-pijama.mg-table-caption { font-size</g:attribute_name><g:attribute_value>12px; text-align: center; color: var(--mg-gray); margin-top: 10px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-pijama.mg-faq { border-top</g:attribute_name><g:attribute_value>1px solid #e2e5e2</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-pijama.mg-faq summary</g:attribute_name><g:attribute_value>:-webkit-details-marker { display: none</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-pijama.mg-faq-icon { position</g:attribute_name><g:attribute_value>relative; width: 17px; height: 17px; min-width: 17px; color: var(--mg-green)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-pijama.mg-faq-icon</g:attribute_name><g:attribute_value>:before</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-pijama details[open].mg-faq-icon</g:attribute_name><g:attribute_value>:after { transform: translate(-50%, -50%) rotate(90deg)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-pijama.mg-faq-answer { padding</g:attribute_name><g:attribute_value>0 24px 16px 0</g:attribute_value></g:product_detail>
     </item>
     <item>
       <g:id>2411-2</g:id>
       <g:item_group_id>9915279376698</g:item_group_id>
       <g:title>Conjunto Pijama Coloreable - 6T</g:title>
-      <g:description>🎨 Hora de dormir con creatividad incluida..
+      <g:description>@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800;900&amp;display=swap');
 
-¿Y si tu hijo pudiera diseñar su propio pijama?
+/* 01 | ESTILOS GENERALES */
 
-Con este Set de Pijama para Colorear, la rutina de la noche se convierte en el momento favorito del día.
+#mg-pijama {
 
-✔️ Pueden diseñar su propio pijama, lavarlo, ¡y volver a empezar!
+--mg-green: #18a558;
 
-✔️ Una actividad creativa, relajante y sin pantallas, ideal para compartir antes de dormir.
+--mg-dark: #202020;
 
-♥️ Comparte un momento Padres-hijos de forma especial.
+--mg-gray: #555555;
 
-👉 Es tiempo de calidad, para bajar los decibeles
+--mg-light: #f6f7f6; width: 100%; max-width: 780px; margin: 0 auto; padding: 42px 24px 48px; box-sizing: border-box; font-family: 'Nunito', sans-serif; color: var(--mg-dark); line-height: 1.55;
 
-👉 Es una pequeña acción que puede cambiar cómo tu hijo recuerda la hora de dormir.
+}
 
-Para obtener los mejores resultados
+#mg-pijama h2,
 
-Coloca un papel o cartón debajo del área de dibujo para colorear mejor.
+#mg-pijama h3,
 
-Espera 24 horas antes de lavar.
+#mg-pijama h2 { font-size: clamp(25px, 4vw, 34px); font-weight: 900; line-height: 1.18; text-align: center; margin-bottom: 12px;
 
-Incluye
+#mg-pijama h3 { font-size: clamp(21px, 3vw, 26px); font-weight: 800; line-height: 1.25; text-align: center; margin-bottom: 12px;
 
-☑️ 1 conjunto de pijama (superior + pantalón) con dibujos para colorear
+/* 02 | VIDEO PRINCIPAL */
 
-☑️ Talla para niños (consultar disponibilidad)
+#mg-pijama.mg-video { width: 100%; max-width: 340px; margin: 18px auto 0; overflow: hidden; border-radius: 12px; background: var(--mg-light);
 
-☑️ No incluye marcadores o pinturas textiles, recomendamos utilizar marcadores a base agua si desea volver a pintar la prenda.
+#mg-pijama.mg-video video { display: block; width: 100%; height: auto; max-width: 100%; object-fit: contain; pointer-events: none;
 
-Guía de Talles (cm).
+/* 03 | LISTA DE BENEFICIOS */
 
-Talle
+#mg-pijama.mg-checklist { display: flex; flex-direction: column; gap: 13px; list-style: none!important; margin: 20px 0 0!important; padding: 0!important;
 
-Largo del Top
+#mg-pijama.mg-checklist li { display: flex; align-items: flex-start; gap: 11px; list-style: none!important; margin: 0!important; padding: 0!important; font-size: 15px; color: var(--mg-dark); font-weight: 600; line-height: 1.5;
 
-Pecho
+/* 04 | IMAGEN REPRESENTATIVA */
 
-Largo de Manga
+#mg-pijama.mg-image { display: block; width: 100%; max-width: 620px; height: auto; margin: 18px auto 0; border-radius: 14px;
 
-Largo del Pantalón
+/* 05 | BLOQUE EMOCIONAL */
 
-Cintura
+/* 06 | INSTRUCCIONES */
 
-5T
+#mg-pijama.mg-number { display: flex; align-items: center; justify-content: center; width: 30px; height: 30px; min-width: 30px; border-radius: 50%; background: var(--mg-green); color: #ffffff; font-weight: 800; font-size: 14px;
 
-45 cm
+#mg-pijama.mg-step-content strong { display: block; font-size: 15px; font-weight: 800; margin-bottom: 3px;
 
-30.5 cm
+/* 07 | CARACTERÍSTICAS */
 
-38 cm
+#mg-pijama.mg-spec-row { display: flex; flex-direction: column; gap: 3px; padding: 12px 0; border-bottom: 1px solid #e1e5e1;
 
-63 cm
+#mg-pijama.mg-spec-row strong { font-size: 14px; font-weight: 800;
 
-24 cm
+/* 08 | ACLARACIÓN */
 
-6T
+#mg-pijama.mg-note { margin-top: 14px; padding: 12px 15px; border-left: 3px solid var(--mg-green); background: #f3f8f4; border-radius: 0 8px 8px 0;
 
-47 cm
+/* 09 | TABLA DE TALLES CORREGIDA */
 
-32 cm
+#mg-pijama.mg-table-wrap { display: block!important; width: 100%!important; max-width: 100%!important; min-width: 0!important; overflow-x: auto; border: 1px solid #e3e7e3; border-radius: 10px; margin: 16px 0 0!important; padding: 0!important; box-sizing: border-box!important;
 
-40 cm
+#mg-pijama table.mg-table { display: table!important; width: 100%!important; min-width: 100%!important; max-width: 100%!important; table-layout: fixed!important; border-collapse: collapse!important; border-spacing: 0!important; margin: 0!important; padding: 0!important; border: 0!important; box-shadow: none!important; font-family: inherit!important; overflow: visible!important;
 
-68 cm
+#mg-pijama.mg-table thead { display: table-header-group!important; width: auto!important; background: var(--mg-green)!important;
 
-25 cm
+#mg-pijama.mg-table th,
 
-7T
+#mg-pijama.mg-table td { display: table-cell!important; width: auto!important; min-width: 0!important; max-width: none!important; text-align: center!important; vertical-align: middle!important; padding: 13px 5px!important; font-size: 13px!important; border: none!important; line-height: 1.4!important; white-space: normal!important; box-shadow: none!important;
 
-49 cm
+#mg-pijama.mg-table thead th { background: var(--mg-green)!important; color: #ffffff!important; font-weight: 800!important;
 
-33 cm
+/* 10 | PREGUNTAS FRECUENTES */
 
-41.5 cm
+#mg-pijama.mg-faq details { border-bottom: 1px solid #e2e5e2; margin: 0; padding: 0;
 
-71 cm
+#mg-pijama.mg-faq summary { display: flex; align-items: center; justify-content: space-between; gap: 12px; cursor: pointer; padding: 16px 0; font-family: inherit; font-size: 15px; font-weight: 800; color: var(--mg-dark); list-style: none!important;
 
-26 cm
+#mg-pijama.mg-faq-icon::after { content: ''; position: absolute; top: 50%; left: 50%; background: currentColor; border-radius: 2px; transform: translate(-50%, -50%);
 
-8T
+/* 11 | RESPONSIVE */
 
-33.5 cm
+No es un pijama más.
 
-42 cm
+Es uno diseñado por ellos.
 
-73 cm
+Transformá la hora de dormir en una actividad creativa. Un pijama que pueden colorear, personalizar y vestir con sus propias creaciones.
 
-27 cm
+Menos pantallas, más imaginación
 
-💡 Que la creatividad los acompañe hasta el último bostezo. ¡Pedilo hoy y creá junto a ellos un pijama único!
+Una alternativa entretenida al celular y la televisión, donde ellos deciden cómo quieren que se vea su propio pijama.
 
-Características:
-- No solo se relajan: se expresan, se conectan con vos y terminan el día con una sonrisa
-- ☑️ Material: poliéster cómodo, liviano y respirable</g:description>
+Estimula la creatividad y la imaginación.
+
+Les permite personalizar su propia ropa.
+
+Favorece la concentración mientras colorean.
+
+Una actividad para disfrutar en familia.
+
+Conjunto liviano y cómodo para descansar.
+
+Hoy de un color, mañana de otro
+
+Con marcadores lavables adecuados para tela, pueden lavar el pijama y volver a colorearlo.
+
+Una misma prenda, distintas posibilidades para cre</g:description>
       <g:link>https://milgenialuruguay.com/products/conjunto-pijama-coloreable-con-marcadores?variant=51352049254714</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/PORT-1_ad237efd-2f32-4e00-ac4a-3a90ea2741ae.jpg?v=1752092262</g:image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/port-2_374864c5-b5c3-487a-974f-c991c218f9e2.jpg?v=1752092262</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/port-4_4b8367f7-5353-44b4-a31a-ee60f21a9f66.jpg?v=1752092262</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/port-5_3f32dbea-c9aa-4ff9-a9dd-3be0de2266aa.jpg?v=1752092262</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/port-3_5f724892-de60-4a97-a66b-c27f937ef81e.jpg?v=1752092262</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/PORT-1_0d9f4eb9-ec36-4126-b681-1721ac1f1ae1.jpg?v=1752165121</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/port-2_c4e5709a-50cc-4a23-b2ca-764e9ca0eb7e.jpg?v=1752165121</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/port-4_5882cab4-4928-40c4-b15b-9b04ce412fd2.jpg?v=1752165121</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/port-5_b8434ff4-9a64-4bc6-bdad-b59ba1dc772f.jpg?v=1752165121</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/port-3_d7e67247-5a1e-45a3-8daa-72b430c587c9.jpg?v=1752165121</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/PORT-1_f3f4339e-916e-4812-ae65-bf2ad5102c6f.jpg?v=1752171795</g:additional_image_link>
+      <g:image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/Portada_b906fb62-804b-4ec2-8473-bfb2fcaf0e0f.png?v=1796046925</g:image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo2_14674786-ac44-476a-997c-90367735c971.png?v=1796046926</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo1_896257cd-8e44-4ff5-9602-ceb08f1e30e5.png?v=1796046925</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo3_a72a042e-2b18-48a9-ba91-75a7f580bacc.png?v=1796046926</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo4_0e651125-5912-4b22-bc65-0be1356f7bbf.png?v=1796046925</g:additional_image_link>
       <g:availability>in_stock</g:availability>
       <g:price>1490.00 UYU</g:price>
       <g:sale_price>1090.00 UYU</g:sale_price>
@@ -80783,122 +81077,156 @@ Características:
       <g:mpn>2411-2</g:mpn>
       <g:condition>new</g:condition>
       <g:product_type>Ropa y Accesorios</g:product_type>
+      <g:color>var(--mg-green)</g:color>
       <g:size>6T</g:size>
-      <g:material>poliéster cómodo, liviano y respirable</g:material>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>No solo se relajan</g:attribute_name><g:attribute_value>se expresan, se conectan con vos y terminan el día con una sonrisa</g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>☑️ Material</g:attribute_name><g:attribute_value>poliéster cómodo, liviano y respirable</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-pijama * { box-sizing</g:attribute_name><g:attribute_value>border-box</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-pijama p { font-family</g:attribute_name><g:attribute_value>inherit; letter-spacing: normal; text-transform: none; margin: 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-pijama p { font-size</g:attribute_name><g:attribute_value>16px; font-weight: 500; color: var(--mg-gray); line-height: 1.6</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-pijama.mg-green { color</g:attribute_name><g:attribute_value>var(--mg-green)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-pijama.mg-section { margin-bottom</g:attribute_name><g:attribute_value>30px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-pijama.mg-center { text-align</g:attribute_name><g:attribute_value>center</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-pijama.mg-checklist li</g:attribute_name><g:attribute_value>:before</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-pijama.mg-check { width</g:attribute_name><g:attribute_value>21px; height: 21px; min-width: 21px; margin-top: 1px; color: var(--mg-green)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-pijama.mg-emotional { padding</g:attribute_name><g:attribute_value>24px 20px; background: var(--mg-light); border-radius: 14px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-pijama.mg-steps { display</g:attribute_name><g:attribute_value>flex; flex-direction: column; gap: 16px; margin-top: 18px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-pijama.mg-step { display</g:attribute_name><g:attribute_value>flex; align-items: flex-start; gap: 12px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-pijama.mg-step-content { flex</g:attribute_name><g:attribute_value>1; min-width: 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-pijama.mg-step-content p { font-size</g:attribute_name><g:attribute_value>14px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-pijama.mg-specs { padding</g:attribute_name><g:attribute_value>5px 18px; background: var(--mg-light); border-radius: 12px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-pijama.mg-spec-row</g:attribute_name><g:attribute_value>last-child { border-bottom: 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-pijama.mg-spec-row span { font-size</g:attribute_name><g:attribute_value>15px; color: var(--mg-gray)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-pijama.mg-note p { font-size</g:attribute_name><g:attribute_value>13px; line-height: 1.5</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-pijama.mg-table tbody { display</g:attribute_name><g:attribute_value>table-row-group!important; width: auto!important</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-pijama.mg-table tr { display</g:attribute_name><g:attribute_value>table-row!important; width: auto!important</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-pijama.mg-table th</g:attribute_name><g:attribute_value>nth-child(1) { width: 12%!important</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-pijama.mg-table tbody td { color</g:attribute_name><g:attribute_value>var(--mg-dark)!important; font-weight: 600; background: transparent!important</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-pijama.mg-table tbody td</g:attribute_name><g:attribute_value>first-child { font-weight: 900</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-pijama.mg-table tbody tr</g:attribute_name><g:attribute_value>nth-child(odd) { background: #ffffff!important</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-pijama.mg-table-caption { font-size</g:attribute_name><g:attribute_value>12px; text-align: center; color: var(--mg-gray); margin-top: 10px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-pijama.mg-faq { border-top</g:attribute_name><g:attribute_value>1px solid #e2e5e2</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-pijama.mg-faq summary</g:attribute_name><g:attribute_value>:-webkit-details-marker { display: none</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-pijama.mg-faq-icon { position</g:attribute_name><g:attribute_value>relative; width: 17px; height: 17px; min-width: 17px; color: var(--mg-green)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-pijama.mg-faq-icon</g:attribute_name><g:attribute_value>:before</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-pijama details[open].mg-faq-icon</g:attribute_name><g:attribute_value>:after { transform: translate(-50%, -50%) rotate(90deg)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-pijama.mg-faq-answer { padding</g:attribute_name><g:attribute_value>0 24px 16px 0</g:attribute_value></g:product_detail>
     </item>
     <item>
       <g:id>2411-3</g:id>
       <g:item_group_id>9915279376698</g:item_group_id>
       <g:title>Conjunto Pijama Coloreable - 7T</g:title>
-      <g:description>🎨 Hora de dormir con creatividad incluida..
+      <g:description>@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800;900&amp;display=swap');
 
-¿Y si tu hijo pudiera diseñar su propio pijama?
+/* 01 | ESTILOS GENERALES */
 
-Con este Set de Pijama para Colorear, la rutina de la noche se convierte en el momento favorito del día.
+#mg-pijama {
 
-✔️ Pueden diseñar su propio pijama, lavarlo, ¡y volver a empezar!
+--mg-green: #18a558;
 
-✔️ Una actividad creativa, relajante y sin pantallas, ideal para compartir antes de dormir.
+--mg-dark: #202020;
 
-♥️ Comparte un momento Padres-hijos de forma especial.
+--mg-gray: #555555;
 
-👉 Es tiempo de calidad, para bajar los decibeles
+--mg-light: #f6f7f6; width: 100%; max-width: 780px; margin: 0 auto; padding: 42px 24px 48px; box-sizing: border-box; font-family: 'Nunito', sans-serif; color: var(--mg-dark); line-height: 1.55;
 
-👉 Es una pequeña acción que puede cambiar cómo tu hijo recuerda la hora de dormir.
+}
 
-Para obtener los mejores resultados
+#mg-pijama h2,
 
-Coloca un papel o cartón debajo del área de dibujo para colorear mejor.
+#mg-pijama h3,
 
-Espera 24 horas antes de lavar.
+#mg-pijama h2 { font-size: clamp(25px, 4vw, 34px); font-weight: 900; line-height: 1.18; text-align: center; margin-bottom: 12px;
 
-Incluye
+#mg-pijama h3 { font-size: clamp(21px, 3vw, 26px); font-weight: 800; line-height: 1.25; text-align: center; margin-bottom: 12px;
 
-☑️ 1 conjunto de pijama (superior + pantalón) con dibujos para colorear
+/* 02 | VIDEO PRINCIPAL */
 
-☑️ Talla para niños (consultar disponibilidad)
+#mg-pijama.mg-video { width: 100%; max-width: 340px; margin: 18px auto 0; overflow: hidden; border-radius: 12px; background: var(--mg-light);
 
-☑️ No incluye marcadores o pinturas textiles, recomendamos utilizar marcadores a base agua si desea volver a pintar la prenda.
+#mg-pijama.mg-video video { display: block; width: 100%; height: auto; max-width: 100%; object-fit: contain; pointer-events: none;
 
-Guía de Talles (cm).
+/* 03 | LISTA DE BENEFICIOS */
 
-Talle
+#mg-pijama.mg-checklist { display: flex; flex-direction: column; gap: 13px; list-style: none!important; margin: 20px 0 0!important; padding: 0!important;
 
-Largo del Top
+#mg-pijama.mg-checklist li { display: flex; align-items: flex-start; gap: 11px; list-style: none!important; margin: 0!important; padding: 0!important; font-size: 15px; color: var(--mg-dark); font-weight: 600; line-height: 1.5;
 
-Pecho
+/* 04 | IMAGEN REPRESENTATIVA */
 
-Largo de Manga
+#mg-pijama.mg-image { display: block; width: 100%; max-width: 620px; height: auto; margin: 18px auto 0; border-radius: 14px;
 
-Largo del Pantalón
+/* 05 | BLOQUE EMOCIONAL */
 
-Cintura
+/* 06 | INSTRUCCIONES */
 
-5T
+#mg-pijama.mg-number { display: flex; align-items: center; justify-content: center; width: 30px; height: 30px; min-width: 30px; border-radius: 50%; background: var(--mg-green); color: #ffffff; font-weight: 800; font-size: 14px;
 
-45 cm
+#mg-pijama.mg-step-content strong { display: block; font-size: 15px; font-weight: 800; margin-bottom: 3px;
 
-30.5 cm
+/* 07 | CARACTERÍSTICAS */
 
-38 cm
+#mg-pijama.mg-spec-row { display: flex; flex-direction: column; gap: 3px; padding: 12px 0; border-bottom: 1px solid #e1e5e1;
 
-63 cm
+#mg-pijama.mg-spec-row strong { font-size: 14px; font-weight: 800;
 
-24 cm
+/* 08 | ACLARACIÓN */
 
-6T
+#mg-pijama.mg-note { margin-top: 14px; padding: 12px 15px; border-left: 3px solid var(--mg-green); background: #f3f8f4; border-radius: 0 8px 8px 0;
 
-47 cm
+/* 09 | TABLA DE TALLES CORREGIDA */
 
-32 cm
+#mg-pijama.mg-table-wrap { display: block!important; width: 100%!important; max-width: 100%!important; min-width: 0!important; overflow-x: auto; border: 1px solid #e3e7e3; border-radius: 10px; margin: 16px 0 0!important; padding: 0!important; box-sizing: border-box!important;
 
-40 cm
+#mg-pijama table.mg-table { display: table!important; width: 100%!important; min-width: 100%!important; max-width: 100%!important; table-layout: fixed!important; border-collapse: collapse!important; border-spacing: 0!important; margin: 0!important; padding: 0!important; border: 0!important; box-shadow: none!important; font-family: inherit!important; overflow: visible!important;
 
-68 cm
+#mg-pijama.mg-table thead { display: table-header-group!important; width: auto!important; background: var(--mg-green)!important;
 
-25 cm
+#mg-pijama.mg-table th,
 
-7T
+#mg-pijama.mg-table td { display: table-cell!important; width: auto!important; min-width: 0!important; max-width: none!important; text-align: center!important; vertical-align: middle!important; padding: 13px 5px!important; font-size: 13px!important; border: none!important; line-height: 1.4!important; white-space: normal!important; box-shadow: none!important;
 
-49 cm
+#mg-pijama.mg-table thead th { background: var(--mg-green)!important; color: #ffffff!important; font-weight: 800!important;
 
-33 cm
+/* 10 | PREGUNTAS FRECUENTES */
 
-41.5 cm
+#mg-pijama.mg-faq details { border-bottom: 1px solid #e2e5e2; margin: 0; padding: 0;
 
-71 cm
+#mg-pijama.mg-faq summary { display: flex; align-items: center; justify-content: space-between; gap: 12px; cursor: pointer; padding: 16px 0; font-family: inherit; font-size: 15px; font-weight: 800; color: var(--mg-dark); list-style: none!important;
 
-26 cm
+#mg-pijama.mg-faq-icon::after { content: ''; position: absolute; top: 50%; left: 50%; background: currentColor; border-radius: 2px; transform: translate(-50%, -50%);
 
-8T
+/* 11 | RESPONSIVE */
 
-33.5 cm
+No es un pijama más.
 
-42 cm
+Es uno diseñado por ellos.
 
-73 cm
+Transformá la hora de dormir en una actividad creativa. Un pijama que pueden colorear, personalizar y vestir con sus propias creaciones.
 
-27 cm
+Menos pantallas, más imaginación
 
-💡 Que la creatividad los acompañe hasta el último bostezo. ¡Pedilo hoy y creá junto a ellos un pijama único!
+Una alternativa entretenida al celular y la televisión, donde ellos deciden cómo quieren que se vea su propio pijama.
 
-Características:
-- No solo se relajan: se expresan, se conectan con vos y terminan el día con una sonrisa
-- ☑️ Material: poliéster cómodo, liviano y respirable</g:description>
+Estimula la creatividad y la imaginación.
+
+Les permite personalizar su propia ropa.
+
+Favorece la concentración mientras colorean.
+
+Una actividad para disfrutar en familia.
+
+Conjunto liviano y cómodo para descansar.
+
+Hoy de un color, mañana de otro
+
+Con marcadores lavables adecuados para tela, pueden lavar el pijama y volver a colorearlo.
+
+Una misma prenda, distintas posibilidades para cre</g:description>
       <g:link>https://milgenialuruguay.com/products/conjunto-pijama-coloreable-con-marcadores?variant=51352049746234</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/PORT-1_ad237efd-2f32-4e00-ac4a-3a90ea2741ae.jpg?v=1752092262</g:image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/port-2_374864c5-b5c3-487a-974f-c991c218f9e2.jpg?v=1752092262</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/port-4_4b8367f7-5353-44b4-a31a-ee60f21a9f66.jpg?v=1752092262</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/port-5_3f32dbea-c9aa-4ff9-a9dd-3be0de2266aa.jpg?v=1752092262</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/port-3_5f724892-de60-4a97-a66b-c27f937ef81e.jpg?v=1752092262</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/PORT-1_0d9f4eb9-ec36-4126-b681-1721ac1f1ae1.jpg?v=1752165121</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/port-2_c4e5709a-50cc-4a23-b2ca-764e9ca0eb7e.jpg?v=1752165121</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/port-4_5882cab4-4928-40c4-b15b-9b04ce412fd2.jpg?v=1752165121</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/port-5_b8434ff4-9a64-4bc6-bdad-b59ba1dc772f.jpg?v=1752165121</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/port-3_d7e67247-5a1e-45a3-8daa-72b430c587c9.jpg?v=1752165121</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/PORT-1_f3f4339e-916e-4812-ae65-bf2ad5102c6f.jpg?v=1752171795</g:additional_image_link>
+      <g:image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/Portada_b906fb62-804b-4ec2-8473-bfb2fcaf0e0f.png?v=1796046925</g:image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo2_14674786-ac44-476a-997c-90367735c971.png?v=1796046926</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo1_896257cd-8e44-4ff5-9602-ceb08f1e30e5.png?v=1796046925</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo3_a72a042e-2b18-48a9-ba91-75a7f580bacc.png?v=1796046926</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo4_0e651125-5912-4b22-bc65-0be1356f7bbf.png?v=1796046925</g:additional_image_link>
       <g:availability>in_stock</g:availability>
       <g:price>1490.00 UYU</g:price>
       <g:sale_price>1090.00 UYU</g:sale_price>
@@ -80907,122 +81235,156 @@ Características:
       <g:mpn>2411-3</g:mpn>
       <g:condition>new</g:condition>
       <g:product_type>Ropa y Accesorios</g:product_type>
+      <g:color>var(--mg-green)</g:color>
       <g:size>7T</g:size>
-      <g:material>poliéster cómodo, liviano y respirable</g:material>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>No solo se relajan</g:attribute_name><g:attribute_value>se expresan, se conectan con vos y terminan el día con una sonrisa</g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>☑️ Material</g:attribute_name><g:attribute_value>poliéster cómodo, liviano y respirable</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-pijama * { box-sizing</g:attribute_name><g:attribute_value>border-box</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-pijama p { font-family</g:attribute_name><g:attribute_value>inherit; letter-spacing: normal; text-transform: none; margin: 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-pijama p { font-size</g:attribute_name><g:attribute_value>16px; font-weight: 500; color: var(--mg-gray); line-height: 1.6</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-pijama.mg-green { color</g:attribute_name><g:attribute_value>var(--mg-green)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-pijama.mg-section { margin-bottom</g:attribute_name><g:attribute_value>30px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-pijama.mg-center { text-align</g:attribute_name><g:attribute_value>center</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-pijama.mg-checklist li</g:attribute_name><g:attribute_value>:before</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-pijama.mg-check { width</g:attribute_name><g:attribute_value>21px; height: 21px; min-width: 21px; margin-top: 1px; color: var(--mg-green)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-pijama.mg-emotional { padding</g:attribute_name><g:attribute_value>24px 20px; background: var(--mg-light); border-radius: 14px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-pijama.mg-steps { display</g:attribute_name><g:attribute_value>flex; flex-direction: column; gap: 16px; margin-top: 18px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-pijama.mg-step { display</g:attribute_name><g:attribute_value>flex; align-items: flex-start; gap: 12px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-pijama.mg-step-content { flex</g:attribute_name><g:attribute_value>1; min-width: 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-pijama.mg-step-content p { font-size</g:attribute_name><g:attribute_value>14px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-pijama.mg-specs { padding</g:attribute_name><g:attribute_value>5px 18px; background: var(--mg-light); border-radius: 12px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-pijama.mg-spec-row</g:attribute_name><g:attribute_value>last-child { border-bottom: 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-pijama.mg-spec-row span { font-size</g:attribute_name><g:attribute_value>15px; color: var(--mg-gray)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-pijama.mg-note p { font-size</g:attribute_name><g:attribute_value>13px; line-height: 1.5</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-pijama.mg-table tbody { display</g:attribute_name><g:attribute_value>table-row-group!important; width: auto!important</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-pijama.mg-table tr { display</g:attribute_name><g:attribute_value>table-row!important; width: auto!important</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-pijama.mg-table th</g:attribute_name><g:attribute_value>nth-child(1) { width: 12%!important</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-pijama.mg-table tbody td { color</g:attribute_name><g:attribute_value>var(--mg-dark)!important; font-weight: 600; background: transparent!important</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-pijama.mg-table tbody td</g:attribute_name><g:attribute_value>first-child { font-weight: 900</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-pijama.mg-table tbody tr</g:attribute_name><g:attribute_value>nth-child(odd) { background: #ffffff!important</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-pijama.mg-table-caption { font-size</g:attribute_name><g:attribute_value>12px; text-align: center; color: var(--mg-gray); margin-top: 10px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-pijama.mg-faq { border-top</g:attribute_name><g:attribute_value>1px solid #e2e5e2</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-pijama.mg-faq summary</g:attribute_name><g:attribute_value>:-webkit-details-marker { display: none</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-pijama.mg-faq-icon { position</g:attribute_name><g:attribute_value>relative; width: 17px; height: 17px; min-width: 17px; color: var(--mg-green)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-pijama.mg-faq-icon</g:attribute_name><g:attribute_value>:before</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-pijama details[open].mg-faq-icon</g:attribute_name><g:attribute_value>:after { transform: translate(-50%, -50%) rotate(90deg)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-pijama.mg-faq-answer { padding</g:attribute_name><g:attribute_value>0 24px 16px 0</g:attribute_value></g:product_detail>
     </item>
     <item>
       <g:id>2411-4</g:id>
       <g:item_group_id>9915279376698</g:item_group_id>
       <g:title>Conjunto Pijama Coloreable - 8T</g:title>
-      <g:description>🎨 Hora de dormir con creatividad incluida..
+      <g:description>@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800;900&amp;display=swap');
 
-¿Y si tu hijo pudiera diseñar su propio pijama?
+/* 01 | ESTILOS GENERALES */
 
-Con este Set de Pijama para Colorear, la rutina de la noche se convierte en el momento favorito del día.
+#mg-pijama {
 
-✔️ Pueden diseñar su propio pijama, lavarlo, ¡y volver a empezar!
+--mg-green: #18a558;
 
-✔️ Una actividad creativa, relajante y sin pantallas, ideal para compartir antes de dormir.
+--mg-dark: #202020;
 
-♥️ Comparte un momento Padres-hijos de forma especial.
+--mg-gray: #555555;
 
-👉 Es tiempo de calidad, para bajar los decibeles
+--mg-light: #f6f7f6; width: 100%; max-width: 780px; margin: 0 auto; padding: 42px 24px 48px; box-sizing: border-box; font-family: 'Nunito', sans-serif; color: var(--mg-dark); line-height: 1.55;
 
-👉 Es una pequeña acción que puede cambiar cómo tu hijo recuerda la hora de dormir.
+}
 
-Para obtener los mejores resultados
+#mg-pijama h2,
 
-Coloca un papel o cartón debajo del área de dibujo para colorear mejor.
+#mg-pijama h3,
 
-Espera 24 horas antes de lavar.
+#mg-pijama h2 { font-size: clamp(25px, 4vw, 34px); font-weight: 900; line-height: 1.18; text-align: center; margin-bottom: 12px;
 
-Incluye
+#mg-pijama h3 { font-size: clamp(21px, 3vw, 26px); font-weight: 800; line-height: 1.25; text-align: center; margin-bottom: 12px;
 
-☑️ 1 conjunto de pijama (superior + pantalón) con dibujos para colorear
+/* 02 | VIDEO PRINCIPAL */
 
-☑️ Talla para niños (consultar disponibilidad)
+#mg-pijama.mg-video { width: 100%; max-width: 340px; margin: 18px auto 0; overflow: hidden; border-radius: 12px; background: var(--mg-light);
 
-☑️ No incluye marcadores o pinturas textiles, recomendamos utilizar marcadores a base agua si desea volver a pintar la prenda.
+#mg-pijama.mg-video video { display: block; width: 100%; height: auto; max-width: 100%; object-fit: contain; pointer-events: none;
 
-Guía de Talles (cm).
+/* 03 | LISTA DE BENEFICIOS */
 
-Talle
+#mg-pijama.mg-checklist { display: flex; flex-direction: column; gap: 13px; list-style: none!important; margin: 20px 0 0!important; padding: 0!important;
 
-Largo del Top
+#mg-pijama.mg-checklist li { display: flex; align-items: flex-start; gap: 11px; list-style: none!important; margin: 0!important; padding: 0!important; font-size: 15px; color: var(--mg-dark); font-weight: 600; line-height: 1.5;
 
-Pecho
+/* 04 | IMAGEN REPRESENTATIVA */
 
-Largo de Manga
+#mg-pijama.mg-image { display: block; width: 100%; max-width: 620px; height: auto; margin: 18px auto 0; border-radius: 14px;
 
-Largo del Pantalón
+/* 05 | BLOQUE EMOCIONAL */
 
-Cintura
+/* 06 | INSTRUCCIONES */
 
-5T
+#mg-pijama.mg-number { display: flex; align-items: center; justify-content: center; width: 30px; height: 30px; min-width: 30px; border-radius: 50%; background: var(--mg-green); color: #ffffff; font-weight: 800; font-size: 14px;
 
-45 cm
+#mg-pijama.mg-step-content strong { display: block; font-size: 15px; font-weight: 800; margin-bottom: 3px;
 
-30.5 cm
+/* 07 | CARACTERÍSTICAS */
 
-38 cm
+#mg-pijama.mg-spec-row { display: flex; flex-direction: column; gap: 3px; padding: 12px 0; border-bottom: 1px solid #e1e5e1;
 
-63 cm
+#mg-pijama.mg-spec-row strong { font-size: 14px; font-weight: 800;
 
-24 cm
+/* 08 | ACLARACIÓN */
 
-6T
+#mg-pijama.mg-note { margin-top: 14px; padding: 12px 15px; border-left: 3px solid var(--mg-green); background: #f3f8f4; border-radius: 0 8px 8px 0;
 
-47 cm
+/* 09 | TABLA DE TALLES CORREGIDA */
 
-32 cm
+#mg-pijama.mg-table-wrap { display: block!important; width: 100%!important; max-width: 100%!important; min-width: 0!important; overflow-x: auto; border: 1px solid #e3e7e3; border-radius: 10px; margin: 16px 0 0!important; padding: 0!important; box-sizing: border-box!important;
 
-40 cm
+#mg-pijama table.mg-table { display: table!important; width: 100%!important; min-width: 100%!important; max-width: 100%!important; table-layout: fixed!important; border-collapse: collapse!important; border-spacing: 0!important; margin: 0!important; padding: 0!important; border: 0!important; box-shadow: none!important; font-family: inherit!important; overflow: visible!important;
 
-68 cm
+#mg-pijama.mg-table thead { display: table-header-group!important; width: auto!important; background: var(--mg-green)!important;
 
-25 cm
+#mg-pijama.mg-table th,
 
-7T
+#mg-pijama.mg-table td { display: table-cell!important; width: auto!important; min-width: 0!important; max-width: none!important; text-align: center!important; vertical-align: middle!important; padding: 13px 5px!important; font-size: 13px!important; border: none!important; line-height: 1.4!important; white-space: normal!important; box-shadow: none!important;
 
-49 cm
+#mg-pijama.mg-table thead th { background: var(--mg-green)!important; color: #ffffff!important; font-weight: 800!important;
 
-33 cm
+/* 10 | PREGUNTAS FRECUENTES */
 
-41.5 cm
+#mg-pijama.mg-faq details { border-bottom: 1px solid #e2e5e2; margin: 0; padding: 0;
 
-71 cm
+#mg-pijama.mg-faq summary { display: flex; align-items: center; justify-content: space-between; gap: 12px; cursor: pointer; padding: 16px 0; font-family: inherit; font-size: 15px; font-weight: 800; color: var(--mg-dark); list-style: none!important;
 
-26 cm
+#mg-pijama.mg-faq-icon::after { content: ''; position: absolute; top: 50%; left: 50%; background: currentColor; border-radius: 2px; transform: translate(-50%, -50%);
 
-8T
+/* 11 | RESPONSIVE */
 
-33.5 cm
+No es un pijama más.
 
-42 cm
+Es uno diseñado por ellos.
 
-73 cm
+Transformá la hora de dormir en una actividad creativa. Un pijama que pueden colorear, personalizar y vestir con sus propias creaciones.
 
-27 cm
+Menos pantallas, más imaginación
 
-💡 Que la creatividad los acompañe hasta el último bostezo. ¡Pedilo hoy y creá junto a ellos un pijama único!
+Una alternativa entretenida al celular y la televisión, donde ellos deciden cómo quieren que se vea su propio pijama.
 
-Características:
-- No solo se relajan: se expresan, se conectan con vos y terminan el día con una sonrisa
-- ☑️ Material: poliéster cómodo, liviano y respirable</g:description>
+Estimula la creatividad y la imaginación.
+
+Les permite personalizar su propia ropa.
+
+Favorece la concentración mientras colorean.
+
+Una actividad para disfrutar en familia.
+
+Conjunto liviano y cómodo para descansar.
+
+Hoy de un color, mañana de otro
+
+Con marcadores lavables adecuados para tela, pueden lavar el pijama y volver a colorearlo.
+
+Una misma prenda, distintas posibilidades para cre</g:description>
       <g:link>https://milgenialuruguay.com/products/conjunto-pijama-coloreable-con-marcadores?variant=51352050139450</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/PORT-1_ad237efd-2f32-4e00-ac4a-3a90ea2741ae.jpg?v=1752092262</g:image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/port-2_374864c5-b5c3-487a-974f-c991c218f9e2.jpg?v=1752092262</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/port-4_4b8367f7-5353-44b4-a31a-ee60f21a9f66.jpg?v=1752092262</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/port-5_3f32dbea-c9aa-4ff9-a9dd-3be0de2266aa.jpg?v=1752092262</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/port-3_5f724892-de60-4a97-a66b-c27f937ef81e.jpg?v=1752092262</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/PORT-1_0d9f4eb9-ec36-4126-b681-1721ac1f1ae1.jpg?v=1752165121</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/port-2_c4e5709a-50cc-4a23-b2ca-764e9ca0eb7e.jpg?v=1752165121</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/port-4_5882cab4-4928-40c4-b15b-9b04ce412fd2.jpg?v=1752165121</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/port-5_b8434ff4-9a64-4bc6-bdad-b59ba1dc772f.jpg?v=1752165121</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/port-3_d7e67247-5a1e-45a3-8daa-72b430c587c9.jpg?v=1752165121</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/PORT-1_f3f4339e-916e-4812-ae65-bf2ad5102c6f.jpg?v=1752171795</g:additional_image_link>
+      <g:image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/Portada_b906fb62-804b-4ec2-8473-bfb2fcaf0e0f.png?v=1796046925</g:image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo2_14674786-ac44-476a-997c-90367735c971.png?v=1796046926</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo1_896257cd-8e44-4ff5-9602-ceb08f1e30e5.png?v=1796046925</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo3_a72a042e-2b18-48a9-ba91-75a7f580bacc.png?v=1796046926</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo4_0e651125-5912-4b22-bc65-0be1356f7bbf.png?v=1796046925</g:additional_image_link>
       <g:availability>in_stock</g:availability>
       <g:price>1490.00 UYU</g:price>
       <g:sale_price>1090.00 UYU</g:sale_price>
@@ -81031,10 +81393,38 @@ Características:
       <g:mpn>2411-4</g:mpn>
       <g:condition>new</g:condition>
       <g:product_type>Ropa y Accesorios</g:product_type>
+      <g:color>var(--mg-green)</g:color>
       <g:size>8T</g:size>
-      <g:material>poliéster cómodo, liviano y respirable</g:material>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>No solo se relajan</g:attribute_name><g:attribute_value>se expresan, se conectan con vos y terminan el día con una sonrisa</g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>☑️ Material</g:attribute_name><g:attribute_value>poliéster cómodo, liviano y respirable</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-pijama * { box-sizing</g:attribute_name><g:attribute_value>border-box</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-pijama p { font-family</g:attribute_name><g:attribute_value>inherit; letter-spacing: normal; text-transform: none; margin: 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-pijama p { font-size</g:attribute_name><g:attribute_value>16px; font-weight: 500; color: var(--mg-gray); line-height: 1.6</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-pijama.mg-green { color</g:attribute_name><g:attribute_value>var(--mg-green)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-pijama.mg-section { margin-bottom</g:attribute_name><g:attribute_value>30px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-pijama.mg-center { text-align</g:attribute_name><g:attribute_value>center</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-pijama.mg-checklist li</g:attribute_name><g:attribute_value>:before</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-pijama.mg-check { width</g:attribute_name><g:attribute_value>21px; height: 21px; min-width: 21px; margin-top: 1px; color: var(--mg-green)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-pijama.mg-emotional { padding</g:attribute_name><g:attribute_value>24px 20px; background: var(--mg-light); border-radius: 14px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-pijama.mg-steps { display</g:attribute_name><g:attribute_value>flex; flex-direction: column; gap: 16px; margin-top: 18px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-pijama.mg-step { display</g:attribute_name><g:attribute_value>flex; align-items: flex-start; gap: 12px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-pijama.mg-step-content { flex</g:attribute_name><g:attribute_value>1; min-width: 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-pijama.mg-step-content p { font-size</g:attribute_name><g:attribute_value>14px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-pijama.mg-specs { padding</g:attribute_name><g:attribute_value>5px 18px; background: var(--mg-light); border-radius: 12px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-pijama.mg-spec-row</g:attribute_name><g:attribute_value>last-child { border-bottom: 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-pijama.mg-spec-row span { font-size</g:attribute_name><g:attribute_value>15px; color: var(--mg-gray)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-pijama.mg-note p { font-size</g:attribute_name><g:attribute_value>13px; line-height: 1.5</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-pijama.mg-table tbody { display</g:attribute_name><g:attribute_value>table-row-group!important; width: auto!important</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-pijama.mg-table tr { display</g:attribute_name><g:attribute_value>table-row!important; width: auto!important</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-pijama.mg-table th</g:attribute_name><g:attribute_value>nth-child(1) { width: 12%!important</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-pijama.mg-table tbody td { color</g:attribute_name><g:attribute_value>var(--mg-dark)!important; font-weight: 600; background: transparent!important</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-pijama.mg-table tbody td</g:attribute_name><g:attribute_value>first-child { font-weight: 900</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-pijama.mg-table tbody tr</g:attribute_name><g:attribute_value>nth-child(odd) { background: #ffffff!important</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-pijama.mg-table-caption { font-size</g:attribute_name><g:attribute_value>12px; text-align: center; color: var(--mg-gray); margin-top: 10px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-pijama.mg-faq { border-top</g:attribute_name><g:attribute_value>1px solid #e2e5e2</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-pijama.mg-faq summary</g:attribute_name><g:attribute_value>:-webkit-details-marker { display: none</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-pijama.mg-faq-icon { position</g:attribute_name><g:attribute_value>relative; width: 17px; height: 17px; min-width: 17px; color: var(--mg-green)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-pijama.mg-faq-icon</g:attribute_name><g:attribute_value>:before</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-pijama details[open].mg-faq-icon</g:attribute_name><g:attribute_value>:after { transform: translate(-50%, -50%) rotate(90deg)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-pijama.mg-faq-answer { padding</g:attribute_name><g:attribute_value>0 24px 16px 0</g:attribute_value></g:product_detail>
     </item>
     <item>
       <g:id>2413-0</g:id>
@@ -93108,7 +93498,7 @@ Características:
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/b3_e855b38a-5b6b-4b6a-9e6b-a515ab0c6f78.jpg?v=1739449360</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/l2.jpg?v=1738675980</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/med_e682daec-7801-413e-99a1-a0a8ab70b79f.jpg?v=1738675980</g:additional_image_link>
-      <g:availability>out_of_stock</g:availability>
+      <g:availability>in_stock</g:availability>
       <g:price>1990.00 UYU</g:price>
       <g:sale_price>1290.00 UYU</g:sale_price>
       <g:brand>MilGenial Uruguay</g:brand>
@@ -116636,29 +117026,134 @@ Incluye 13 piezas para cortar, pelar, dar forma y preparar diferentes alimentos.
     <item>
       <g:id>2074-0</g:id>
       <g:title>Pizarra de Dibujo Magica Crabs con Accesorios</g:title>
-      <g:description>Estimula las habilidades de dibujo en los niños.
+      <g:description>/* =========================================
 
-La pizarra es ideal como medio de entretenimiento para los niños, cuenta con múltiples modos para utilizarla de forma cómoda.
+ESTILOS GENERALES - MILGENIAL
 
-Ventajas:.
+========================================= */
 
-✅ Liviana y transportable
+.mg-crabs {
 
-✅ Estimula la creatividad
+--mg-green: #0D8B48;
 
-✅ Estimula la motricidad fina
+--mg-text: #222222;
 
-✅ Es reutilizable
+--mg-secondary: #555555;
 
-Excelente regalo 🎁.
+--mg-background: #f5f6f5;
 
-La pizarra es un gran regalo para hijos, sobrinos o nietos. No solo cuenta con materiales de primera calidad sino que estimula la creatividad en los niños y habilidades de motricidad fina.</g:description>
+--mg-icon-background: #e3f2e8; width: 100%; max-width: 750px; margin: 0 auto; padding: 38px 20px 48px; font-family: 'Nunito', sans-serif; color: var(--mg-text); box-sizing: border-box;
+
+}
+
+.mg-crabs *,
+
+.mg-crabs h2,
+
+.mg-crabs h3,
+
+.mg-crabs h2 { font-size: 25px; font-weight: 800; line-height: 1.22; letter-spacing: -0.5px; color: var(--mg-text)!important; margin: 0 0 10px;
+
+HERO - ÁNGULO PRINCIPAL DE VENTA
+
+.mg-crabs.mg-hero h2 { max-width: 620px; margin: 0 auto 12px; font-size: 30px; font-weight: 900; line-height: 1.2; letter-spacing: -0.7px; text-wrap: balance;
+
+VIDEO - DEMOSTRACIÓN DEL PRODUCTO
+
+.mg-crabs.mg-video-container { width: 100%; max-width: 550px; margin: 18px auto 0; border-radius: 12px; overflow: hidden; background: #f5f6f5; line-height: 0;
+
+.mg-crabs.mg-video { display: block; width: 100%; height: auto; padding: 0; margin: 0; border: none; object-fit: contain; pointer-events: none;
+
+REFUERZO DE LA DEMOSTRACIÓN
+
+BENEFICIOS CON ICONOS PERSONALIZADOS
+
+.mg-crabs.mg-benefit { display: flex; align-items: center; gap: 15px; padding: 16px 0; border-bottom: 1px solid #e2e6e3;
+
+.mg-crabs.mg-benefit-icon { display: flex; align-items: center; justify-content: center; width: 49px; height: 49px; min-width: 49px; flex-shrink: 0; border-radius: 11px; background: var(--mg-icon-background); color: var(--mg-green);
+
+.mg-crabs.mg-benefit-content h3 { font-size: 17px; font-weight: 800; line-height: 1.3; color: var(--mg-text)!important; margin: 0 0 4px;
+
+.mg-crabs.mg-benefit-content p { font-size: 14px; line-height: 1.45; color: var(--mg-secondary); margin: 0;
+
+CIERRE EMOCIONAL - ÁNGULO DE REGALO
+
+.mg-crabs.mg-gift { position: relative; overflow: hidden; background: var(--mg-green)!important; border-radius: 12px; padding: 28px 24px; text-align: center;
+
+.mg-crabs.mg-gift-icon { display: flex; align-items: center; justify-content: center; width: 45px; height: 45px; margin: 0 auto 13px; border-radius: 50%; background: rgba(255, 255, 255, 0.15); color: #ffffff;
+
+.mg-crabs.mg-gift h2 { max-width: 480px; margin: 0 auto 10px; font-size: 25px; font-weight: 900; line-height: 1.22; color: #ffffff!important; text-wrap: balance;
+
+.mg-crabs.mg-gift p { max-width: 420px; margin: 0 auto; font-size: 15px; line-height: 1.5; color: #ffffff!important;
+
+ADAPTACIÓN PARA CELULARES
+
+.mg-crabs.mg-video-container { margin-top: 15px; border-radius: 10px;
+
+.mg-crabs.mg-benefit-content h3 { font-size: 15px; margin-bottom: 3px;
+
+.mg-crabs.mg-benefit-content p { font-size: 13px; line-height: 1.45;
+
+Que su próxima diversión no dependa de una pantalla
+
+Una pizarra mágica para dibujar, inventar y descubrir nuevas formas de jugar.
+
+¡Cada dibujo es una nueva aventura!
+
+Dibujar, crear figuras con los sellos, borrar y volver a empezar. Sin gastar hojas.
+
+Libertad para crear
+
+Que dibujen lo que imaginan, a su manera.
+
+Más que dibujar
+
+Sellos con figuras para descubrir nuevas posibilidades de juego.
+
+Diversión que vuelve a empezar
+
+Borran sus dibujos y tienen una superficie lista para seguir creando.
+
+Un regalo que despierta su imaginación, no una pantalla.
+
+Sorprendelos con una forma diferente de jugar, aprender y divertirse.
+
+REPRODUCCIÓN AUTOMÁTICA DEL VIDEO
+
+(function () { var landings = document.querySelectorAll('.mg-crabs'); landings.forEach(function (landing) { var video = landing.querySelector('.mg-video'); if (!video || video.dataset.mgInitialized) return; video.dataset.mgInitialized = 'true'; video.muted = true; video.defaultMuted = true; video.loop = true; video.playsInline = true; video.controls = false; video.setAttribute('muted', ''); video.setAttribute('playsinline', ''); video.removeAttribute('controls'); function playVideo() { var playback = video.play(); if (playback &amp;&amp; typeof playback.catch === 'function') { playback.catch(function () {});
+
+/* Pausar el video cuando no sea visible */ if ('IntersectionObserver' in window) { var observer = new IntersectionObserver( function (entries) { entries.forEach(function (entry) { if (entry.isIntersecting) { playVideo();
+
+} else { video.pause();
+
+});
+
+},
+
+); observer.observe(video);
+
+} else { playVideo();
+
+})();
+
+Características:
+- .mg-crabs *: :before
+- .mg-crabs p { font-family: inherit; text-transform: none; letter-spacing: normal
+- .mg-crabs p { font-size: 16px; line-height: 1.5; color: var(--mg-secondary); margin: 0
+- .mg-crabs.mg-highlight { color: var(--mg-green)!important
+- .mg-crabs.mg-section { margin: 0 0 24px
+- .mg-crabs.mg-section: last-child { margin-bottom: 0
+- .mg-crabs.mg-hero { text-align: center
+- .mg-crabs.mg-hero p { max-width: 480px; margin: 0 auto
+- .mg-crabs.mg-demo-copy { text-align: center; padding: 0 8px
+- .mg-crabs.mg-demo-copy h2 { font-size: 25px; margin-bottom: 8px; text-wrap: balance
+- .mg-crabs.mg-demo-copy p { max-width: 490px; margi</g:description>
       <g:link>https://milgenialuruguay.com/products/pizarra-de-dibujo-magica-crabs-con-accesorios?variant=49146011484474</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/1_bef50bda-ec01-4334-a9e7-11b7ab692f94.jpg?v=1731100894</g:image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/2_349c2c1f-3795-4c38-ad6f-56cafa6e6065.jpg?v=1731100897</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/3_4e5ade50-1f84-4f24-a1c0-78e236882fbb.jpg?v=1731100899</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/4_6e055e4b-dde0-4729-b2ac-2a1cdd3e0222.jpg?v=1731100902</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/5_5d1fd96d-6989-4165-b69e-2a828730fc48.jpg?v=1731100905</g:additional_image_link>
+      <g:image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/portada_f3b9c833-7f05-4f7e-bd65-6d91c2fe1d37.png?v=1796049670</g:image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo1_b8fadec1-753f-4358-ae51-4f76c9c4efef.png?v=1796049670</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo2_c6ff41c2-76ca-49de-959a-772d37465215.png?v=1796049670</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo3_61a806cb-c4f6-478f-850a-3a6433f34e0d.png?v=1796049670</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo4_3349436d-1f1d-48d1-9143-5796b2400180.png?v=1796049670</g:additional_image_link>
       <g:availability>in_stock</g:availability>
       <g:price>1890.00 UYU</g:price>
       <g:sale_price>1161.00 UYU</g:sale_price>
@@ -116668,6 +117163,37 @@ La pizarra es un gran regalo para hijos, sobrinos o nietos. No solo cuenta con m
       <g:condition>new</g:condition>
       <g:product_type>Didácticos</g:product_type>
       <g:age_group>kids</g:age_group>
+      <g:color>var(--mg-green)!important</g:color>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-crabs *</g:attribute_name><g:attribute_value>:before</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-crabs p { font-family</g:attribute_name><g:attribute_value>inherit; text-transform: none; letter-spacing: normal</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-crabs p { font-size</g:attribute_name><g:attribute_value>16px; line-height: 1.5; color: var(--mg-secondary); margin: 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-crabs.mg-highlight { color</g:attribute_name><g:attribute_value>var(--mg-green)!important</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-crabs.mg-section { margin</g:attribute_name><g:attribute_value>0 0 24px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-crabs.mg-section</g:attribute_name><g:attribute_value>last-child { margin-bottom: 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-crabs.mg-hero { text-align</g:attribute_name><g:attribute_value>center</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-crabs.mg-hero p { max-width</g:attribute_name><g:attribute_value>480px; margin: 0 auto</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-crabs.mg-demo-copy { text-align</g:attribute_name><g:attribute_value>center; padding: 0 8px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-crabs.mg-demo-copy h2 { font-size</g:attribute_name><g:attribute_value>25px; margin-bottom: 8px; text-wrap: balance</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-crabs.mg-demo-copy p { max-width</g:attribute_name><g:attribute_value>490px; margin: 0 auto</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-crabs.mg-benefits { background</g:attribute_name><g:attribute_value>var(--mg-background); border-radius: 12px; padding: 24px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-crabs.mg-benefit</g:attribute_name><g:attribute_value>first-child { padding-top: 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-crabs.mg-benefit-icon svg { display</g:attribute_name><g:attribute_value>block; width: 25px; height: 25px; color: var(--mg-green); stroke: currentColor</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-crabs.mg-benefit-content { flex</g:attribute_name><g:attribute_value>1; min-width: 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-crabs.mg-gift-icon svg { width</g:attribute_name><g:attribute_value>24px; height: 24px; stroke: #ffffff</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>@media screen and (max-width</g:attribute_name><g:attribute_value>749px) {</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-crabs { padding</g:attribute_name><g:attribute_value>38px 16px 48px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-crabs h2 { font-size</g:attribute_name><g:attribute_value>22px; line-height: 1.23</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-crabs.mg-section { margin-bottom</g:attribute_name><g:attribute_value>21px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-crabs.mg-hero h2 { font-size</g:attribute_name><g:attribute_value>26px; line-height: 1.18; letter-spacing: -0.6px; margin-bottom: 10px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-crabs.mg-demo-copy { padding</g:attribute_name><g:attribute_value>0 3px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-crabs.mg-benefits { padding</g:attribute_name><g:attribute_value>18px 15px; border-radius: 10px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-crabs.mg-benefit { gap</g:attribute_name><g:attribute_value>12px; padding: 13px 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-crabs.mg-benefit-icon { width</g:attribute_name><g:attribute_value>43px; height: 43px; min-width: 43px; border-radius: 9px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-crabs.mg-benefit-icon svg { width</g:attribute_name><g:attribute_value>23px; height: 23px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-crabs.mg-gift { padding</g:attribute_name><g:attribute_value>22px 17px; border-radius: 10px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-crabs.mg-gift-icon { width</g:attribute_name><g:attribute_value>39px; height: 39px; margin-bottom: 10px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-crabs.mg-gift h2 { font-size</g:attribute_name><g:attribute_value>22px; margin-bottom: 8px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-crabs.mg-gift p { font-size</g:attribute_name><g:attribute_value>14px</g:attribute_value></g:product_detail>
     </item>
     <item>
       <g:id>2084-1</g:id>
@@ -117178,31 +117704,117 @@ Inlcuye
     <item>
       <g:id>2090-0</g:id>
       <g:title>Juego Didactico de Construcción Apilable en Madera</g:title>
-      <g:description>Crea un mundo nuevo con piezas de madera.
+      <g:description>/* =========================================
 
-Este set de construcción permite a los niños explorar y divertirse. Con estas piezas de madera apilables podrán ingeniar maneras para que las pilas no caigan.
+MILGENIAL | JUEGO DE CONSTRUCCIÓN
 
-✅ Estimula la creatividad
+========================================= */
 
-✅ Estimula el equilibrio
+@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&amp;family=Nunito:wght@400;500;600;700;800;900&amp;display=swap');
 
-✅ Estimula la coordinación mano-ojo
+.mg-build {
 
-¿Por qué eligen tanto este set?.
+--mg-green: #0D8B48;
 
-Porque es amigable con el medio ambiente, son fáciles de transportar, no son peligrosas y son muy estimulantes para la etapa de desarrollo creativo de los niños.
+--mg-dark: #222222;
 
-Características:
-- Beneficios: 
-- El juego incluye: 36 piezas (los colores podrían variar)</g:description>
+--mg-text: #555555;
+
+--mg-light: #F1F6F2;
+
+--mg-white: #FFFFFF; width: 100%; max-width: 760px; margin: 0 auto; padding: 40px 24px 48px; box-sizing: border-box; font-family: 'Nunito', sans-serif; color: var(--mg-dark); line-height: 1.5;
+
+}
+
+.mg-build h2,
+
+.mg-build h3,
+
+.mg-build h4,
+
+HERO
+
+.mg-build.mg-eyebrow { display: inline-block; font-size: 10px; font-weight: 900; letter-spacing: 1.6px; color: var(--mg-green); margin-bottom: 14px;
+
+.mg-build.mg-hero h2 { position: relative; z-index: 1; max-width: 600px; margin: 0 auto 12px; font-size: clamp(30px, 5vw, 44px); line-height: 1.08; font-weight: 600; color: var(--mg-dark);
+
+.mg-build.mg-hero p { position: relative; z-index: 1; max-width: 440px; margin: 0 auto; color: var(--mg-text); font-size: 16px; font-weight: 600; line-height: 1.5;
+
+/* Figuras decorativas */
+
+.mg-build.mg-shape-one { width: 52px; height: 52px; border-radius: 12px; transform: rotate(24deg); left: 0; top: 22px;
+
+50% 0%, 100% 38%, 81% 100%,
+
+19% 100%, 0% 38%
+
+VIDEO
+
+.mg-build.mg-video { position: relative; width: 100%; max-width: 480px; margin: 0 auto 16px; background: var(--mg-light); border-radius: 20px; overflow: hidden;
+
+.mg-build.mg-video video { display: block; width: 100%; height: auto; border: none; margin: 0; padding: 0; pointer-events: none;
+
+NÚMEROS DESTACADOS
+
+.mg-build.mg-stats { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; max-width: 480px; margin: 0 auto 32px;
+
+.mg-build.mg-stat { background: var(--mg-light); border: 1px solid #E4EEE6; border-radius: 16px; padding: 16px 10px; text-align: center;
+
+.mg-build.mg-stat-number { display: block; font-family: 'Fredoka', sans-serif; font-size: 44px; font-weight: 600; line-height: 1; color: var(--mg-green); margin-bottom: 5px;
+
+.mg-build.mg-stat-label { display: block; font-size: 13px; color: var(--mg-dark); font-weight: 800; line-height: 1.25;
+
+BENEFICIOS
+
+.mg-build.mg-section-heading { font-size: 28px; line-height: 1.15; font-weight: 600; text-align: center; color: var(--mg-dark); margin-bottom: 8px;
+
+.mg-build.mg-section-heading span { color: var(--mg-green);
+
+.mg-build.mg-section-intro { text-align: center; font-size: 15px; color: var(--mg-text); font-weight: 600; margin: 0 auto 20px; max-width: 420px;
+
+.mg-build.mg-benefit { min-width: 0; padding: 20px 12px; border: 1px solid #E5EBE6; border-radius: 16px; background: #FFFFFF; text-align: center;
+
+.mg-build.mg-icon { display: flex; align-items: center; justify-content: center; width: 50px; height: 50px; border-radius: 15px; background: #EAF5ED; margin: 0 auto 10px; color: var(--mg-green);
+
+.mg-build.mg-icon svg { display: block; width: 27px; height: 27px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round;
+
+.mg-build.mg-benefit h4 { color: var(--mg-dark); font-size: 19px; font-weight: 500; line-height: 1.2; margin-bottom: 5px;
+
+DESAFÍO FAMILIAR
+
+.mg-build.mg-challenge { position: relative; background: var(--mg-green); border-radius: 20px; padding: 30px 22px; margin-bottom: 28px; text-align: center; overflow: hidden;
+
+.mg-build.mg-tower { position: relative; z-index: 1; width: 68px; height: 80px; margin: 0 auto 12px; display: block;
+
+.mg-build.mg-challenge h3 { position: relative; z-index: 1; font-size: 30px; font-weight: 600; color: #FFFFFF; line-height: 1.1; margin: 0 auto 10px; max-width: 420px;
+
+.mg-build.mg-challenge p { position: relative; z-index: 1; font-size: 15px; font-weight: 600; line-height: 1.5; color: #FFFFFF; max-width: 380px; margin: 0 auto;
+
+.mg-build.mg-challenge-decoration { position: absolute; width: 110px; height: 110px; border: 14px solid rgba(255,255,255,0.08); border-radius: 25px; transform: rotate(30deg); pointer-events: none;
+
+CONTENIDO DEL PRODUCTO
+
+.mg-build.mg-includes { background: var(--mg-light); border: 1px solid #E4EEE6; border-radius: 18px; padding: 22px 20px;
+
+.mg-build.mg-includes h3 { text-align: center; color: var(--mg-green); font-size: 25px; font-weight: 600; margin-bottom: 16px;
+
+.mg-build.mg-package { width: 64px; height: 64px; flex: 0 0 64px; border-radius: 16px; background: #FFFFFF; color: var(--mg-green); display: flex; align-items: center; justify-content: center;
+
+.mg-build.mg-package svg { width: 34px; height: 34px; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round;
+
+.mg-build.mg-includes-content h4 { color: var(--mg-dark); font-size: 20px; font-weight: 500; line-height: 1.2; margin-bottom: 4px;
+
+.mg-build.mg-note { text-align: center; color: #747474; font-size: 11px; margin-top: 16px; padding-top: 12px; border-top: 1px solid #DAE5DC;
+
+ADAPTACIÓN MOBILE
+
+.mg-build.mg-includes-content h4 { </g:description>
       <g:link>https://milgenialuruguay.com/products/juego-didactico-de-construccion-apilable-en-madera?variant=49151354175802</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/portada_8583e774-de78-4351-808a-87c85623fe07.jpg?v=1731104313</g:image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/2_7137980f-1577-4d1e-9114-8b784a3c0f44.jpg?v=1731104325</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/4_41c4c1fc-a3ae-4034-b00f-514425284b00.webp?v=1731104328</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/5_e75e4b71-a7fb-4c03-a9c7-655eafe624c5.webp?v=1731104330</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/1_af653e88-5292-4e99-9fb2-d0feb43cb537.webp?v=1731104333</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/MEDIDAS_2dcc6b23-af43-4f38-b723-2750ce50c122.jpg?v=1731104336</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/referencia-2.jpg?v=1731104339</g:additional_image_link>
+      <g:image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/portada_f6865b27-18a1-4c63-b55a-10a247a78ca6.png?v=1796048855</g:image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo2_00ccfb3d-e10b-4d35-bb19-67df1637d092.png?v=1796048855</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo1_3a117e0b-f515-4f06-aed1-867be7d0dc54.png?v=1796048855</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo3_1324eb59-9e7c-4611-9f69-95e0db35a7b5.png?v=1796048855</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo4_3b568b2b-1516-4d53-9d1d-18baf43eb41a.png?v=1796048855</g:additional_image_link>
       <g:availability>in_stock</g:availability>
       <g:price>1890.00 UYU</g:price>
       <g:sale_price>1251.00 UYU</g:sale_price>
@@ -117212,8 +117824,37 @@ Características:
       <g:condition>new</g:condition>
       <g:product_type>Bloques y construcción</g:product_type>
       <g:age_group>kids</g:age_group>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>Beneficios</g:attribute_name><g:attribute_value></g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>El juego incluye</g:attribute_name><g:attribute_value>36 piezas (los colores podrían variar)</g:attribute_value></g:product_detail>
+      <g:color>var(--mg-green)</g:color>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-build * { box-sizing</g:attribute_name><g:attribute_value>border-box</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-build p { margin</g:attribute_name><g:attribute_value>0; padding: 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-build h4 { font-family</g:attribute_name><g:attribute_value>'Fredoka', sans-serif; letter-spacing: -0.4px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-build p { font-family</g:attribute_name><g:attribute_value>'Nunito', sans-serif</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-build.mg-hero { position</g:attribute_name><g:attribute_value>relative; text-align: center; padding: 18px 8px 24px; overflow: hidden</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-build.mg-hero h2 span { color</g:attribute_name><g:attribute_value>var(--mg-green)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-build.mg-shape { position</g:attribute_name><g:attribute_value>absolute; pointer-events: none; opacity: 0.08; background: var(--mg-green)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-build.mg-shape-two { width</g:attribute_name><g:attribute_value>55px; height: 55px; clip-path: polygon(</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>); transform</g:attribute_name><g:attribute_value>rotate(-18deg); right: 0; bottom: 12px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-build.mg-benefits { margin</g:attribute_name><g:attribute_value>0 auto 30px; max-width: 600px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-build.mg-benefit-grid { display</g:attribute_name><g:attribute_value>grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-build.mg-benefit p { color</g:attribute_name><g:attribute_value>var(--mg-text); font-size: 13px; font-weight: 600; line-height: 1.4</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-build.mg-decoration-left { bottom</g:attribute_name><g:attribute_value>-45px; left: -35px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-build.mg-decoration-right { top</g:attribute_name><g:attribute_value>-40px; right: -40px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-build.mg-includes-content { display</g:attribute_name><g:attribute_value>flex; align-items: center; gap: 16px; max-width: 380px; margin: 0 auto</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-build.mg-includes-content p { color</g:attribute_name><g:attribute_value>var(--mg-text); font-size: 14px; font-weight: 600; line-height: 1.4</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>@media screen and (max-width</g:attribute_name><g:attribute_value>600px) {</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-build { padding</g:attribute_name><g:attribute_value>38px 16px 48px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-build.mg-hero { padding</g:attribute_name><g:attribute_value>6px 0 20px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-build.mg-eyebrow { font-size</g:attribute_name><g:attribute_value>9px; letter-spacing: 1px; margin-bottom: 11px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-build.mg-hero h2 { font-size</g:attribute_name><g:attribute_value>32px; line-height: 1.08; margin-bottom: 10px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-build.mg-hero p { font-size</g:attribute_name><g:attribute_value>14px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-build.mg-video { border-radius</g:attribute_name><g:attribute_value>15px; margin-bottom: 12px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-build.mg-stats { gap</g:attribute_name><g:attribute_value>9px; margin-bottom: 26px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-build.mg-stat { padding</g:attribute_name><g:attribute_value>14px 6px; border-radius: 13px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-build.mg-stat-number { font-size</g:attribute_name><g:attribute_value>38px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-build.mg-stat-label { font-size</g:attribute_name><g:attribute_value>12px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-build.mg-section-heading { font-size</g:attribute_name><g:attribute_value>25px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-build.mg-section-intro { font-size</g:attribute_name><g:attribute_value>14px; margin-bottom: 16px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-build.mg-benefit-grid { gap</g:attribute_name><g:attribute_value>9px</g:attribute_value></g:product_detail>
     </item>
     <item>
       <g:id>2096-0</g:id>
