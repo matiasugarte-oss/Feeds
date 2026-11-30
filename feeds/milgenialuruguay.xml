@@ -6147,7 +6147,7 @@ Características:
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo2_8516fd53-cd02-4bb6-a312-1695710420e5.png?v=1794251356</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo4_31876f9f-724e-46ac-a3a4-ddad4a5c048a.png?v=1794252756</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo3_36414158-3844-444e-86f5-bb9dd8fdaa14.png?v=1794251925</g:additional_image_link>
-      <g:availability>out_of_stock</g:availability>
+      <g:availability>in_stock</g:availability>
       <g:price>1190.00 UYU</g:price>
       <g:sale_price>990.00 UYU</g:sale_price>
       <g:brand>Clara (Yiwu Mayhome Import&amp;export Co.,ltd) (0.0 Unidades - 119,38 $)</g:brand>
@@ -25724,7 +25724,8 @@ Tenés 60 días para notar la diferencia en tu piel, en tu cabello y en cómo te
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/infografia_beneficios-dd4a47f4-1976-40ee-bf02-66296814b71a.jpg?v=1783288108</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/H7f60d728a83e40d6a77b220602cd0a69X.jpg?v=1772550250</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>2990.00 UYU</g:price>
+      <g:price>3490.00 UYU</g:price>
+      <g:sale_price>2990.00 UYU</g:sale_price>
       <g:brand>MilGenial Uruguay</g:brand>
       <g:mpn>2888-0</g:mpn>
       <g:condition>new</g:condition>
@@ -54612,35 +54613,126 @@ El Juego de Alfarería con Torno Infantil es una experiencia única para que ni�
     <item>
       <g:id>1656-0</g:id>
       <g:title>Ducha Masajeadora con 3 Modos</g:title>
-      <g:description>💆♀️ Tu momento, tu refugio, tu ducha.
+      <g:description>@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800;900&amp;display=swap');
 
-volvés del trabajo y no das más. A veces no hay tiempo para spa, ni masajes, ni pausas largas. Pero hay algo que sí tenés: ese momento a solas bajo el agua. Y eso puede ser suficiente.
+/* =========================================
 
-Con la Ducha Masajeadora de 3 Modos, cada baño es un ritual. El agua cae justo como lo necesitás, te masajea la espalda, la cabeza… y el cuerpo empieza a aflojar. El filtro suaviza el agua. El diseño liviano se adapta a vos.
+01. CONFIGURACIÓN GENERAL
 
-¿Por qué elegirla?.
+========================================= */
 
-✅ Modo masaje relajante, lluvia suave o presión intensa
+#ducha-premium {
 
-✅ Filtro para una piel más cuidada y un agua más limpia
+--dp-green: #0D8B48;
 
-✅ Cabezal ergonómico, cómodo, liviano
+--dp-dark-green: #086536;
 
-✅ Fácil instalación sin herramientas
+--dp-light-green: #EAF4EE;
 
-Incluye
+--dp-dark: #202823;
 
-1 Ducha Masajeadora con filtro
+--dp-gray: #626B65;
 
-📐 Medidas estándar – Compatible con casi todas las instalaciones
+--dp-border: #E0E8E2;
 
-💡 No hace falta salir de casa para sentirte mejor. Pedila hoy y convertí tu baño en tu refugio.
+--dp-soft: #F5F7F5;
 
-.</g:description>
+--dp-white: #FFFFFF;
+
+--dp-red: #B75C50; width: 100%; max-width: 860px; margin: 0 auto; padding: 38px 20px 48px; font-family: 'Nunito', sans-serif; color: var(--dp-dark); line-height: 1.6; box-sizing: border-box; overflow: hidden;
+
+-webkit-font-smoothing: antialiased;
+
+}
+
+#ducha-premium *,
+
+#ducha-premium h2,
+
+#ducha-premium h3,
+
+#ducha-premium img,
+
+#ducha-premium.dp-heading { font-size: clamp(26px, 4.8vw, 38px); font-weight: 800; line-height: 1.16; letter-spacing: -1px; text-align: center; margin-bottom: 14px; color: var(--dp-dark);
+
+#ducha-premium.dp-text { font-size: 16px; line-height: 1.65; text-align: center; color: var(--dp-gray); max-width: 620px; margin: 0 auto;
+
+#ducha-premium.dp-eyebrow { display: block; color: var(--dp-green); font-size: 10px; font-weight: 800; letter-spacing: 2px; text-transform: uppercase; text-align: center; margin-bottom: 14px;
+
+#ducha-premium.dp-line { width: 38px; height: 2px; background: var(--dp-green); margin: 0 auto 18px; border-radius: 20px;
+
+02. PRESENTACIÓN PRINCIPAL
+
+#ducha-premium.dp-hero-title { font-size: clamp(31px, 6vw, 48px); line-height: 1.09; font-weight: 800; letter-spacing: -1.8px; max-width: 700px; margin: 0 auto 18px;
+
+#ducha-premium.dp-hero-title span { display: block; color: var(--dp-green);
+
+#ducha-premium.dp-signature { display: flex; justify-content: center; align-items: center; flex-wrap: wrap; gap: 8px; color: var(--dp-green); font-size: 12px; font-weight: 800; margin-top: 20px;
+
+03. VIDEO DEL PRODUCTO
+
+#ducha-premium.dp-video-frame { position: relative; overflow: hidden; border-radius: 19px; background: var(--dp-soft); max-width: 520px; margin: 0 auto; isolation: isolate;
+
+#ducha-premium.dp-video-frame video { width: 100%; height: auto; object-fit: contain;
+
+#ducha-premium.dp-video-caption { display: flex; align-items: center; justify-content: center; gap: 8px; font-size: 12px; font-weight: 700; color: var(--dp-gray); margin-top: 13px;
+
+#ducha-premium.dp-live-dot { position: relative; width: 7px; height: 7px; background: var(--dp-green); border-radius: 50%;
+
+#ducha-premium.dp-live-dot::after { content: ""; position: absolute; inset: -4px; border: 1px solid var(--dp-green); border-radius: 50%; animation: dpPulse 2.8s ease-out infinite;
+
+@keyframes dpPulse {
+
+04. BENEFICIOS PRINCIPALES
+
+#ducha-premium.dp-benefits { padding: 24px 0; border-top: 1px solid var(--dp-border); border-bottom: 1px solid var(--dp-border);
+
+#ducha-premium.dp-benefit +.dp-benefit { border-left: 1px solid var(--dp-border);
+
+#ducha-premium.dp-benefit-icon { display: flex; align-items: center; justify-content: center; height: 35px; margin: 0 auto 12px; color: var(--dp-green); transition: transform.4s ease;
+
+05. BIENESTAR Y CONFORT
+
+#ducha-premium.dp-comfort { padding: 32px 22px; background: var(--dp-soft); border-radius: 20px; overflow: hidden; isolation: isolate;
+
+#ducha-premium.dp-comfort::after { content: ""; position: absolute; z-index: -1; width: 230px; height: 230px; border: 1px solid rgba(13,139,72,.09); border-radius: 45% 55% 60% 40%; pointer-events: none; animation: dpWaterShape 12s ease-in-out infinite alternate;
+
+#ducha-premium.dp-comfort::after { bottom: -145px; left: -90px; width: 300px; height: 300px; animation-delay: -6s;
+
+@keyframes dpWaterShape { from { transform: rotate(0deg); border-radius: 45% 55% 60% 40%;
+
+06. SELECTOR INTERACTIVO DE MODOS
+
+#ducha-premium.dp-mode-panel { margin-top: 22px; border: 1px solid var(--dp-border); border-radius: 20px; overflow: hidden; background: var(--dp-white);
+
+#ducha-premium.dp-mode-visual svg { position: absolute; inset: 0; width: 100%; height: 100%;
+
+#ducha-premium.dp-mode-label { position: absolute; top: 13px; left: 15px; z-index: 2; font-size: 10px; font-weight: 700; color: var(--dp-gray); letter-spacing: 1px; text-transform: uppercase;
+
+#ducha-premium [data-mode="rain"].dp-rain,
+
+#ducha-premium [data-mode="massage"].dp-massage,
+
+#ducha-premium [data-mode="intense"].dp-intense { opacity: 1;
+
+#ducha-premium.dp-stream { fill: none; stroke: #6DAE9B; stroke-linecap: round; stroke-dasharray: 5 13; animation: dpWaterFlow.85s linear infinite;
+
+#ducha-premium.dp-rain.dp-stream { stroke-width: 1.5;
+
+#ducha-premium.dp-massage.dp-stream { stroke-width: 2.5; animation-duration:.65s;
+
+#ducha-premium.dp-intense.dp-stream { stroke-width: 3; animation-duration:.4s;
+
+@keyframes dpWaterFlow { to { stroke-dashoffset: -36;
+
+#ducha-premium.dp-mode-controls { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; padding: 12px 12px 0;
+
+#ducha-premium.dp-mode-button { appearance: none;
+
+-webkit-appearance: none; display: bloc</g:description>
       <g:link>https://milgenialuruguay.com/products/ducha-masajeadora-con-3-modos-y-filtro?variant=47195839430970</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/Generated_Image_March_12_2026_-_12_24PM.jpg?v=1773330107</g:image_link>
+      <g:image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/fEl5Cabezal-de-ducha-de-alta-presi-n-de-3-modos-filtro-port-til-grifo-de-lluvia.jpg?v=1773329029</g:image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/XqA3Cabezal-de-ducha-de-alta-presi-n-de-3-modos-filtro-port-til-grifo-de-lluvia.jpg?v=1773330107</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/fEl5Cabezal-de-ducha-de-alta-presi-n-de-3-modos-filtro-port-til-grifo-de-lluvia.jpg?v=1773329029</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/QEBgCabezal-de-ducha-de-alta-presi-n-de-3-modos-filtro-port-til-grifo-de-lluvia.jpg?v=1773329029</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/1bLPCabezal-de-ducha-de-alta-presi-n-de-3-modos-filtro-port-til-grifo-de-lluvia.jpg?v=1773329029</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/NbGcCabezal-de-ducha-de-alta-presi-n-de-3-modos-filtro-port-til-grifo-de-lluvia.jpg?v=1773329029</g:additional_image_link>
@@ -54653,6 +54745,37 @@ Incluye
       <g:mpn>1656-0</g:mpn>
       <g:condition>new</g:condition>
       <g:product_type>Ducha</g:product_type>
+      <g:color>var(--dp-green)</g:color>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#ducha-premium *</g:attribute_name><g:attribute_value>:before</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#ducha-premium p { font-family</g:attribute_name><g:attribute_value>'Nunito', sans-serif; margin: 0; padding: 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#ducha-premium section { position</g:attribute_name><g:attribute_value>relative; margin: 0 0 38px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#ducha-premium section</g:attribute_name><g:attribute_value>last-child { margin-bottom: 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#ducha-premium video { display</g:attribute_name><g:attribute_value>block; width: 100%; max-width: 100%; margin: 0; border: 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#ducha-premium svg { display</g:attribute_name><g:attribute_value>block; flex-shrink: 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#ducha-premium.dp-heading span { color</g:attribute_name><g:attribute_value>var(--dp-green)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#ducha-premium.dp-hero { text-align</g:attribute_name><g:attribute_value>center; padding-top: 12px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#ducha-premium.dp-dot { width</g:attribute_name><g:attribute_value>4px; height: 4px; background: var(--dp-green); border-radius: 50%; opacity:.6</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>0% { transform</g:attribute_name><g:attribute_value>scale(.65); opacity:.8</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>80%, 100% { transform</g:attribute_name><g:attribute_value>scale(1.65); opacity: 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#ducha-premium.dp-benefit-grid { display</g:attribute_name><g:attribute_value>grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#ducha-premium.dp-benefit { text-align</g:attribute_name><g:attribute_value>center; padding: 8px 5px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#ducha-premium.dp-benefit</g:attribute_name><g:attribute_value>hover.dp-benefit-icon { transform: translateY(-4px)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#ducha-premium.dp-benefit h3 { font-size</g:attribute_name><g:attribute_value>14px; font-weight: 800; line-height: 1.3; margin-bottom: 5px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#ducha-premium.dp-benefit p { font-size</g:attribute_name><g:attribute_value>12px; line-height: 1.4; color: var(--dp-gray)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#ducha-premium.dp-comfort</g:attribute_name><g:attribute_value>:before</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>} to { transform</g:attribute_name><g:attribute_value>rotate(35deg); border-radius: 65% 35% 40% 60%</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#ducha-premium.dp-mode-visual { position</g:attribute_name><g:attribute_value>relative; height: 225px; overflow: hidden; background: #F1F6F3</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#ducha-premium.dp-water-mode { opacity</g:attribute_name><g:attribute_value>0; transition: opacity.45s ease</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>} to { opacity</g:attribute_name><g:attribute_value>1; transform: translateY(0)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>0%, 100% { transform</g:attribute_name><g:attribute_value>translate(-50%, -50%) scale(.95); opacity:.65</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>50% { transform</g:attribute_name><g:attribute_value>translate(-50%, -50%) scale(1.05); opacity: 1</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#ducha-premium.dp-system-media</g:attribute_name><g:attribute_value>hover.dp-system-photo { transform: translateY(-4px)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#ducha-premium.dp-system-question</g:attribute_name><g:attribute_value>:-webkit-details-marker { display: none</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#ducha-premium.dp-toggle-icon { position</g:attribute_name><g:attribute_value>relative; width: 16px; height: 16px; flex-shrink: 0; color: var(--dp-green)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#ducha-premium.dp-toggle-icon</g:attribute_name><g:attribute_value>:before</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#ducha-premium.dp-system-body { overflow</g:attribute_name><g:attribute_value>hidden</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#ducha-premium.dp-system-inner { padding</g:attribute_name><g:attribute_value>0 18px 18px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#ducha-premium.dp-compare-cell</g:attribute_name><g:attribute_value>nth-child(3) { background: #FAFAFA</g:attribute_value></g:product_detail>
     </item>
     <item>
       <g:id>2251-0</g:id>
@@ -57181,10 +57304,11 @@ PREGUNTAS FRECUENTES
 
 .mg-construction.mg-faq summary { display: flex; justify-content: space-between; align-items: center; gap: 15px; cursor: pointer; padding: 15px 0; font-size: 15px; font-weight: 800; list</g:description>
       <g:link>https://milgenialuruguay.com/products/kit-de-autos-y-camiones-bloques-de-construccion?variant=51975759331642</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/port-1_356aa7c6-c638-4504-b2d0-5041b71516b6.jpg?v=1761063321</g:image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/S341fdf1d6af7496c89e422f73b661857g_jpg_960x960q75_jpg.avif?v=1761063389</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/D_NQ_NP_2X_836553-MLU88139588497_072025-F.webp?v=1761063389</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/port-2_a71daed2-6bf4-420e-856e-3b4996d56f38.jpg?v=1761063389</g:additional_image_link>
+      <g:image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/portada_2ab0dde8-93f8-4221-843c-485a30c6da71.png?v=1796058094</g:image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo1_f704f41a-49af-4c94-987c-ebc7bee4a370.png?v=1796058094</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo2_7a5d1895-5b54-41a9-8736-0be77e13f20a.png?v=1796058094</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo3_5c784a38-0aa3-40cb-bfb9-6a84067be51b.png?v=1796058094</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo4_6755e3e5-7955-4426-839c-37b6160c7706.png?v=1796058094</g:additional_image_link>
       <g:availability>in_stock</g:availability>
       <g:price>2190.00 UYU</g:price>
       <g:sale_price>1790.00 UYU</g:sale_price>
@@ -65026,7 +65150,7 @@ Elegí el tamañ</g:description>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/detalle-rattan-6305eeb3-991d-4b78-9f7b-27c2b23fb45c.jpg?v=1795095371</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo3_0625a586-4f05-4dd9-b3f9-49fcba686621.png?v=1795100536</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/medidas_420932bf-2a01-4fde-8943-e9b01660a218.png?v=1795100551</g:additional_image_link>
-      <g:availability>out_of_stock</g:availability>
+      <g:availability>in_stock</g:availability>
       <g:price>2290.00 UYU</g:price>
       <g:sale_price>1990.00 UYU</g:sale_price>
       <g:brand>MilGenial Uruguay</g:brand>
@@ -65215,7 +65339,7 @@ Elegí el tamañ</g:description>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/detalle-rattan-6305eeb3-991d-4b78-9f7b-27c2b23fb45c.jpg?v=1795095371</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo3_0625a586-4f05-4dd9-b3f9-49fcba686621.png?v=1795100536</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/medidas_420932bf-2a01-4fde-8943-e9b01660a218.png?v=1795100551</g:additional_image_link>
-      <g:availability>out_of_stock</g:availability>
+      <g:availability>in_stock</g:availability>
       <g:price>2490.00 UYU</g:price>
       <g:sale_price>2190.00 UYU</g:sale_price>
       <g:brand>MilGenial Uruguay</g:brand>
@@ -127700,16 +127824,11 @@ Pequeñas manos, grandes descubrimientos.
 
 Lo que para vos es </g:description>
       <g:link>https://milgenialuruguay.com/products/juguete-educativo-sensorial-rompecabezas?variant=48101915296058</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/81-04ZeH4ZL._AC_SL1500_3555635b-5516-4ae3-9732-61ad68bb88b8.jpg?v=1752512076</g:image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/71qUvXRznQL._AC_SL1500_e97bca4d-a6cd-4e11-b011-bb30c7713e78.jpg?v=1752512076</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/813-Rj8rKaL._AC_SL1500_30daba13-e7ee-40ea-8b35-7b79fa56b34d.jpg?v=1752512076</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/81WHWicEXKL._AC_SL1500_ea15207b-7c55-4226-be80-f2ef7b06c477.jpg?v=1752512076</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/71OKVMKkGvL._AC_SL1500_64886f09-3859-42d8-a9c3-8b00dc131bc2.jpg?v=1752512076</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/81-04ZeH4ZL._AC_SL1500.jpg?v=1731097070</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/71qUvXRznQL._AC_SL1500.jpg?v=1731097073</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/813-Rj8rKaL._AC_SL1500.jpg?v=1731097076</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/81WHWicEXKL._AC_SL1500.jpg?v=1731097081</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/71OKVMKkGvL._AC_SL1500.jpg?v=1731097084</g:additional_image_link>
+      <g:image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/portada_4fe8ad90-79a0-43df-8e76-609390f0eb05.png?v=1796056024</g:image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo1_383ce972-220b-4e79-8766-01e28e14f26d.png?v=1796056024</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo3_bcdfb9f1-c781-47ea-a81e-baaa37e66619.png?v=1796056024</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo4_6d091a8e-f649-4ac4-b465-1c6f2623bd0e.png?v=1796056024</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo2_f482d303-0377-46f2-b4fe-90e9873d1d3d.png?v=1796056024</g:additional_image_link>
       <g:availability>in_stock</g:availability>
       <g:price>1090.00 UYU</g:price>
       <g:sale_price>690.00 UYU</g:sale_price>
