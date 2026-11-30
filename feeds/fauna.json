@@ -1,7 +1,7 @@
 {
  "tienda": "Fauna Deco",
  "url": "https://fauna.com.uy",
- "generado": "2026-11-30T14:41:35+00:00",
+ "generado": "2026-11-30T16:23:11+00:00",
  "total": 90,
  "productos": [
   {
@@ -16,7 +16,7 @@
    "caracteristicas": {},
    "precio_desde": 290.0,
    "moneda": "USD",
-   "disponible": true,
+   "disponible": false,
    "imagenes": [
     "https://cfluna.com/fauna.com.uy/cdn/files/tmp/compressed/normal/fc7nrsxb6ooyrzirfkn4.jpg",
     "https://cfluna.com/fauna.com.uy/cdn/files/tmp/compressed/normal/9dkcbz918pirtkdj87zi.jpg",
@@ -30,9 +30,9 @@
      },
      "precio": 290.0,
      "precio_anterior": 0.0,
-     "disponible": true,
+     "disponible": false,
      "preorden": false,
-     "stock": 1,
+     "stock": 0,
      "url": "https://fauna.com.uy/p/gallito-colores/337/428"
     }
    ]
@@ -2263,7 +2263,7 @@
    "caracteristicas": {},
    "precio_desde": 230.0,
    "moneda": "USD",
-   "disponible": true,
+   "disponible": false,
    "imagenes": [
     "https://cfluna.com/fauna.com.uy/cdn/files/tmp/compressed/normal/8z4diiml2xstmyt21mfk.jpg"
    ],
@@ -2275,9 +2275,9 @@
      },
      "precio": 230.0,
      "precio_anterior": 0.0,
-     "disponible": true,
+     "disponible": false,
      "preorden": false,
-     "stock": 1,
+     "stock": 0,
      "url": "https://fauna.com.uy/p/tero-grande-verde-y-plata-/326/417"
     }
    ]
@@ -2386,7 +2386,7 @@
    "caracteristicas": {},
    "precio_desde": 230.0,
    "moneda": "USD",
-   "disponible": true,
+   "disponible": false,
    "imagenes": [
     "https://cfluna.com/fauna.com.uy/cdn/files/tmp/compressed/normal/6lygdbh0afounqyvgsv0.jpg"
    ],
@@ -2396,9 +2396,9 @@
      "opciones": {},
      "precio": 230.0,
      "precio_anterior": 0.0,
-     "disponible": true,
+     "disponible": false,
      "preorden": false,
-     "stock": 1,
+     "stock": 0,
      "url": "https://fauna.com.uy/p/tero-grande-azul/327/418"
     }
    ]

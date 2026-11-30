@@ -9180,24 +9180,144 @@ Medidas de cada cinta
     <item>
       <g:id>2867-0</g:id>
       <g:title>Pack de 5 Rollos de Dibujo Coloreable 5 Diseños</g:title>
-      <g:description>🖍️ 15 metros de pura imaginación.
+      <g:description>@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800;900&amp;display=swap');
 
-Dejá que los más chicos exploren su creatividad sin límites. El Pack de 5 Rollos de Dibujo Coloreable 5 Diseños transforma cualquier espacio en una aventura llena de color.
+.mg-drawpack {
 
-➡️ ¿Por qué elegirlo? ✅ Estimula la creatividad, concentración y aprendizaje. ✅ Papel resistente y seguro para niños.
+--green: #0D8B48;
 
-Incluye 5 rollos de 3mts cada rollo
+--dark: #252525;
 
-✨ Colorear nunca fue tan divertido y sin fin. Pedilo hoy y regalales un mundo de dibujo a lo grande.</g:description>
+--gray: #626262;
+
+--light: #f6f8f6; font-family: 'Nunito', sans-serif; color: var(--dark); width: 100%; max-width: 850px; margin: 0 auto; padding: 38px 24px 48px; box-sizing: border-box; overflow: hidden; line-height: 1.6;
+
+}
+
+.mg-drawpack *,
+
+.mg-drawpack h2,
+
+.mg-drawpack h3,
+
+/* HERO PRINCIPAL */
+
+.mg-drawpack.mg-eyebrow { display: inline-block; color: var(--green); font-size: 11px; font-weight: 900; letter-spacing: 1.6px; text-transform: uppercase; margin-bottom: 13px;
+
+/* SUBRAYADO ANIMADO */
+
+.mg-drawpack.mg-handline path { fill: none; stroke: var(--green); stroke-width: 3; stroke-linecap: round; stroke-dasharray: 220; stroke-dashoffset: 220; animation: mgDrawLine 1.8s ease forwards;
+
+@keyframes mgDrawLine { to { stroke-dashoffset: 0;
+
+/* ILUSTRACIONES ANIMADAS */
+
+.mg-drawpack.mg-doodle-world { display: flex; justify-content: space-between; align-items: center; gap: 10px; max-width: 550px; margin: 22px auto 5px; padding: 5px 0;
+
+.mg-drawpack.mg-doodle svg,
+
+.mg-drawpack.mg-theme-icon svg { display: block; width: 100%; height: auto; overflow: visible; stroke: #343b36; stroke-width: 2.1; stroke-linecap: round; stroke-linejoin: round;
+
+/* EFECTO DE COLOREADO */
+
+.mg-drawpack.mg-motion.mg-paint { animation: mgPaintDrawing 1.8s ease both; animation-delay: var(--delay, 0s);
+
+@keyframes mgPaintDrawing { from { fill: #ffffff;
+
+/* CONEJO */
+
+.mg-drawpack.mg-bunny-ear-left { transform-box: fill-box; transform-origin: center bottom; animation: mgEarLeft 4.8s ease-in-out infinite;
+
+.mg-drawpack.mg-bunny-ear-right { transform-box: fill-box; transform-origin: center bottom; animation: mgEarRight 4.8s ease-in-out infinite;
+
+@keyframes mgEarLeft {
+
+@keyframes mgEarRight {
+
+/* AVION */
+
+.mg-drawpack.mg-plane-motion { transform-box: fill-box; transform-origin: center; animation: mgPlaneFlight 5.5s ease-in-out infinite;
+
+@keyframes mgPlaneFlight {
+
+.mg-drawpack.mg-flight-trail { stroke-dasharray: 4 6; animation: mgFlightTrail 2s linear infinite;
+
+@keyframes mgFlightTrail { to { stroke-dashoffset: -20;
+
+/* PEZ Y BURBUJAS */
+
+.mg-drawpack.mg-fish-motion { transform-box: fill-box; transform-origin: center; animation: mgFishSwim 5s ease-in-out infinite;
+
+.mg-drawpack.mg-fish-tail { transform-box: fill-box; transform-origin: right center; animation: mgFishTail 1.7s ease-in-out infinite;
+
+@keyframes mgFishSwim {
+
+@keyframes mgFishTail {
+
+.mg-drawpack.mg-bubble { animation: mgBubbleRise 3s ease-in-out infinite; fill: none; stroke: #83aa9c; stroke-width: 1.5;
+
+.mg-drawpack.mg-bubble-two { animation-delay: -1s;
+
+.mg-drawpack.mg-bubble-three { animation-delay: -2s;
+
+@keyframes mgBubbleRise {
+
+/* COHETE */
+
+.mg-drawpack.mg-rocket-motion { transform-box: fill-box; transform-origin: center; animation: mgRocketLaunch 5s ease-in-out infinite;
+
+@keyframes mgRocketLaunch {
+
+.mg-drawpack.mg-rocket-flame { transform-box: fill-box; transform-origin: center top; animation: mgRocketFlame.8s ease-in-out infinite alternate;
+
+@keyframes mgRocketFlame { from { transform: scale(.95,.8);
+
+/* ESTRELLAS */
+
+.mg-drawpack.mg-star { transform-box: fill-box; transform-origin: center; animation: mgStarShine 3.5s ease-in-out infinite;
+
+.mg-drawpack.mg-star-two { animation-delay: -1.7s;
+
+@keyframes mgStarShine {
+
+/* DINOSAURIO */
+
+.mg-drawpack.mg-dino-tail { transform-box: fill-box; transform-origin: left center; animation: mgDinoTail 2.8s ease-in-out infinite;
+
+@keyframes mgDinoTail {
+
+/* VIDEO PRINCIPAL */
+
+.mg-drawpack.mg-video { width: 100%; margin: 18px auto 0; border-radius: 14px; overflow: hidden; background: var(--light); line-height: 0;
+
+.mg-drawpack.mg-video video { display: block; width: 100%; height: auto; max-width: 100%; margin: 0; padding: 0; border: none; outline: none; object-fit: contain; pointer-events: none;
+
+/* INFORMACION PRINCIPAL DEL PACK */
+
+.mg-drawpack.mg-stats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); padding: 19px 6px; margin-top: 15px; background: var(--light); border: 1px solid #e3eae4; border-radius: 13px;
+
+.mg-drawpack.mg-stat +.mg-stat { border-left: 1px solid #dce5de;
+
+/* BENEFICIOS */
+
+.mg-drawpack.mg-benefits li { display: flex; align-items: flex-start; gap: 12px; list-style: none!important; border-bottom: 1px solid #e8ece8; margin: 0!important; padding: 14px 0!important;
+
+.mg-drawpack.mg-check { flex: 0 0 26px; width: 26px; height: 26px; display: flex; align-items: center; justify-content: center; border-radius: 50%; background: #e6f3eb; color: var(--green); margin-top: 2px;
+
+.mg-drawpack.mg-check svg { width: 15px; height: 15px; fill: none; stroke: currentColor; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round;
+
+/* PRESENTACION DE LAS TEMATICAS */
+
+.mg-drawpack.mg-themes { text-align: center; background: var(--light); border: 1px solid #e5ebe5; border-radius: 15px; padding: 24px 18px;
+
+.mg-drawpack.mg-theme { display: f</g:description>
       <g:link>https://milgenialuruguay.com/products/pack-de-5-rollos-de-dibujo-coloreable-5-disenos?variant=52470614229306</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/s-l1600_30f80c47-9534-4cf3-a306-18fa013b7276.webp?v=1765978980</g:image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/port-2_42dd0b1f-1455-404b-96d3-5846a0eab57c.webp?v=1765978980</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/port-1_585a431b-d084-4d9e-a954-09ab75c676f9.webp?v=1765978980</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/port-6_2c31d7e5-9f3c-42da-ac99-ecdff15e2faf.webp?v=1765978980</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/port-7_baddf8db-05ba-46b1-b200-4f5e3f8339cc.webp?v=1765978980</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/port-3_f37fa847-238d-448e-b1b9-918085d54c35.webp?v=1765978980</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/port-2_6f644feb-d761-4590-8748-69ce8e8d89fd.webp?v=1765978980</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/port-4_3e975bab-f07c-46a3-92d2-aa18321177d4.webp?v=1765978980</g:additional_image_link>
+      <g:image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/Portada_e3a74ac1-98b1-4566-afda-7e69279c4aa4.png?v=1796051425</g:image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo1_61a2f537-bb79-48f9-98db-1e2fc3e1f65f.png?v=1796051425</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo2_ec476b11-de69-40cf-b49e-70d3a5ddba2c.png?v=1796051425</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo3_47622b92-17d0-4f7e-a3a5-549543a67457.png?v=1796051425</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo4_79b264fe-bafc-48e8-8bac-9cac8bf0a7b2.png?v=1796051425</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo5_d24a0355-1da4-4afd-86bd-e90e0387cae7.png?v=1796051425</g:additional_image_link>
       <g:availability>in_stock</g:availability>
       <g:price>1590.00 UYU</g:price>
       <g:sale_price>1290.00 UYU</g:sale_price>
@@ -9205,6 +9325,37 @@ Incluye 5 rollos de 3mts cada rollo
       <g:mpn>2867-0</g:mpn>
       <g:condition>new</g:condition>
       <g:product_type>Gravado Tasa Básica</g:product_type>
+      <g:color>var(--gray); font-size: 16px; line-height: 1.65</g:color>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-drawpack *</g:attribute_name><g:attribute_value>:before</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-drawpack p { font-family</g:attribute_name><g:attribute_value>'Nunito', sans-serif; margin: 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-drawpack h2 { font-size</g:attribute_name><g:attribute_value>34px; line-height: 1.18; font-weight: 900; letter-spacing: -.8px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-drawpack h3 { font-size</g:attribute_name><g:attribute_value>23px; font-weight: 900; line-height: 1.3; margin-bottom: 12px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-drawpack p { color</g:attribute_name><g:attribute_value>var(--gray); font-size: 16px; line-height: 1.65</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-drawpack strong { color</g:attribute_name><g:attribute_value>var(--dark); font-weight: 800</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-drawpack.mg-green { color</g:attribute_name><g:attribute_value>var(--green)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-drawpack.mg-section { margin-top</g:attribute_name><g:attribute_value>30px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-drawpack.mg-hero { text-align</g:attribute_name><g:attribute_value>center</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-drawpack.mg-hero p { max-width</g:attribute_name><g:attribute_value>620px; margin: 15px auto 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-drawpack.mg-handline { width</g:attribute_name><g:attribute_value>190px; height: 15px; display: block; margin: 8px auto 0; overflow: visible</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-drawpack.mg-doodle { width</g:attribute_name><g:attribute_value>19%; min-width: 0; position: relative</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-drawpack.mg-outline { fill</g:attribute_name><g:attribute_value>none</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-drawpack.mg-ink { fill</g:attribute_name><g:attribute_value>#343b36; stroke: none</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-drawpack.mg-paint { fill</g:attribute_name><g:attribute_value>var(--paint, #dbeade)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>} to { fill</g:attribute_name><g:attribute_value>var(--paint, #dbeade)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>0%, 65%, 100% { transform</g:attribute_name><g:attribute_value>rotate(0)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>73% { transform</g:attribute_name><g:attribute_value>rotate(-13deg)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>82% { transform</g:attribute_name><g:attribute_value>rotate(7deg)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>0%, 100% { transform</g:attribute_name><g:attribute_value>translate(-4px, 3px) rotate(-4deg)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>50% { transform</g:attribute_name><g:attribute_value>translate(5px, -6px) rotate(4deg)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>0% { transform</g:attribute_name><g:attribute_value>translateY(5px); opacity: 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>30% { opacity</g:attribute_name><g:attribute_value>.8</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>100% { transform</g:attribute_name><g:attribute_value>translateY(-13px); opacity: 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>45% { transform</g:attribute_name><g:attribute_value>translate(4px, -7px)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>65% { transform</g:attribute_name><g:attribute_value>translate(2px, -4px)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>} to { transform</g:attribute_name><g:attribute_value>scale(1, 1.12)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>0%, 100% { opacity</g:attribute_name><g:attribute_value>.45; transform: scale(.85)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>50% { opacity</g:attribute_name><g:attribute_value>1; transform: scale(1.1)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-drawpack.mg-video video</g:attribute_name><g:attribute_value>:-webkit-media-controls { display: none!important</g:attribute_value></g:product_detail>
     </item>
     <item>
       <g:id>905-0</g:id>
@@ -54506,34 +54657,164 @@ Incluye
     <item>
       <g:id>2251-0</g:id>
       <g:title>Set de Respuesto de 20 filamentos PLA para Lapiz 3d</g:title>
-      <g:description>😱 ¡Da vida a tus creaciones tridimensionales con nuestro Set de Rollos de 20 metros para Lápiz 3D!.
+      <g:description>/* =========================================
 
-Con Filamento PLA en 20 vibrantes colores.
+MILGENIAL | REPUESTOS FILAMENTOS PLA
 
-Este kit es la paleta perfecta para dar rienda suelta a tu imaginación y convertir tus ideas en arte tangible. Con una amplia gama de colores, desde tonos clásicos hasta tonalidades vibrantes, cada rollo garantiza una experiencia de dibujo envolvente y creativa.
+========================================= */
 
-Caracteristicas:.
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800;900&amp;display=swap');
 
-✅ Variedad de colores
+#mg-filamentos {
 
-✅ Filamento PLA de alta calidad
+--mg-green: #0D8B48;
 
-✅ Compatibilidad con lápices 3D
+--mg-text: #242424;
 
-✅ Fácil de cargar y utilizar
+--mg-secondary: #555555;
 
-✅ Ideal para proyectos creativos
+--mg-background: #f6f7f6; font-family: 'Nunito', sans-serif; max-width: 850px; margin: 0 auto; padding: 38px 24px 48px; box-sizing: border-box; color: var(--mg-text); overflow: hidden; line-height: 1.6;
 
-✅ No tóxico y respetuoso con el medio ambiente: ♻️
+}
 
-✅ Colores vibrantes y duraderos
+#mg-filamentos h2,
 
-Ya sea que seas un principiante o un experto, este set te ofrece la libertad de explorar y plasmar tus ideas en 3D con facilidad. ¡Eleva tus proyectos al siguiente nivel con nuestra colección de colores!
+#mg-filamentos h3,
 
-Importante: este articulo es un complemento para utilizar con el Lapiz 3D (no incluído en la Oferta)</g:description>
+#mg-filamentos h2 { font-size: clamp(25px, 4vw, 34px); font-weight: 900; line-height: 1.2; color: var(--mg-green);
+
+PRESENTACIÓN
+
+/* Decoración inspirada en filamentos */
+
+#mg-filamentos.mg-colors { display: flex; justify-content: center; align-items: center; gap: 7px; margin: 0 auto 18px; height: 32px;
+
+#mg-filamentos.mg-color { display: block; width: 6px; height: 28px; border-radius: 10px; transform: rotate(25deg); animation: mgFilamentoFloat 3.5s ease-in-out infinite; animation-delay: var(--delay); background: var(--color);
+
+@keyframes mgFilamentoFloat {
+
+IMAGEN REPRESENTATIVA
+
+#mg-filamentos.mg-product-image { max-width: 460px; margin: 24px auto 0; border-radius: 14px; overflow: hidden; background: #ffffff;
+
+#mg-filamentos.mg-product-image[hidden] { display: none!important;
+
+#mg-filamentos.mg-product-image img { display: block; width: 100%; height: auto; object-fit: contain; margin: 0; border: 0;
+
+BENEFICIOS
+
+#mg-filamentos.mg-benefits h3 { text-align: center; margin-bottom: 18px;
+
+#mg-filamentos.mg-benefits-list { display: grid; grid-template-columns: 1fr; gap: 10px; max-width: 580px; padding: 0!important; margin: 0 auto!important; list-style: none!important;
+
+#mg-filamentos.mg-benefits-list li { display: flex; align-items: center; gap: 12px; padding: 12px 15px!important; margin: 0!important; background: var(--mg-background); border-radius: 9px; list-style: none!important; font-size: 15px; font-weight: 600; line-height: 1.45; color: var(--mg-text); transition: transform.25s ease, background.25s ease;
+
+CONTENIDO DEL SET
+
+#mg-filamentos.mg-includes { text-align: center; margin-top: 28px; padding: 22px 16px; border: 1px solid #e3e9e4; border-radius: 12px;
+
+#mg-filamentos.mg-includes h3 { margin-bottom: 6px;
+
+#mg-filamentos.mg-quantity { display: block; font-size: 58px; line-height: 1.1; font-weight: 900; color: var(--mg-green); margin: 8px 0;
+
+#mg-filamentos.mg-includes p { font-weight: 700; font-size: 16px;
+
+#mg-filamentos.mg-color-line { width: 105px; height: 4px; margin: 15px auto 0; border-radius: 10px; background: linear-gradient(
+
+90deg,
+
+#e76b68 0%,
+
+#e76b68 16%,
+
+#efa34e 16%,
+
+#efa34e 32%,
+
+#eacb52 32%,
+
+#eacb52 48%,
+
+#65ae70 48%,
+
+#65ae70 65%,
+
+#589dd8 65%,
+
+#589dd8 82%,
+
+#9b77ce 82%,
+
+#9b77ce 100%
+
+);
+
+ACLARACIÓN IMPORTANTE
+
+#mg-filamentos.mg-notice { display: flex; align-items: flex-start; gap: 11px; margin-top: 18px; padding: 14px; background: #f5f5f5; border-left: 3px solid var(--mg-green); border-radius: 0 8px 8px 0;
+
+ANIMACIONES DE ENTRADA
+
+#mg-filamentos.mg-animated.mg-reveal { opacity: 0; transform: translateY(14px); transition: opacity.55s ease, transform.55s ease;
+
+#mg-filamentos.mg-animated.mg-reveal.mg-visible { opacity: 1; transform: translateY(0);
+
+ADAPTACIÓN MOBILE
+
+#mg-filamentos.mg-product-image { margin-top: 20px;
+
+#mg-filamentos.mg-benefits-list li { font-size: 14px; padding: 11px 12px!important;
+
+/* Accesibilidad */
+
+#mg-filamentos *,
+
+#mg-filamentos.mg-animated.mg-reveal { opacity: 1; transform: none;
+
+Que la creatividad no se quede sin material
+
+Seguí creando figuras, dibujos y estructuras en 3D con este set de 20 filamentos PLA de diferentes colores.
+
+Más colores, más posibilidades
+
+Combiná colores en una misma creación.
+
+Reponé el material de tu lápiz 3D.
+
+Experimentá con nuevos diseños y figuras.
+
+Tené filamentos de reserva para seguir creando.
+
+¿Qué incluye?
+
+20
+
+Filamentos PLA de colores variados
+
+Importante este producto contiene únicamente los filamentos de repuesto. No incluye el lápiz 3D.
+
+Verificá la compatibilidad con tu modelo antes de comprar.
+
+(function () { const landing = document.getElementById('mg-filamentos'); if (!landing || landing.dataset.initialized) return; landing.dataset.initialized = 'true';
+
+OBTENER IMAGEN ORIGINAL DESDE SHOPIFY
+
+========================================= */ const imageContainer = landing.querySelector('.mg-product-image'); const productImage = landing.querySelector('.mg-auto-image'); function showProductImage(url) { if (!url ||!productImage ||!imageContainer) return; productImage.addEventListener('load', function () { imageContainer.hidden = false;
+
+}, { once: true }); productImage.addEventListener('error', function () { imageContainer.hidden = true;
+
+} function fallbackImage() { const ogImage = document.querySelector(
+
+); if (ogImage &amp;&amp; ogImage.content) { showProductImage(ogImage.content);
+
+} const productMatch = window.location.pathname.match(
+
+/\/products\/([^/]+)/
+
+)</g:description>
       <g:link>https://milgenialuruguay.com/products/set-de-respuesto-de-20-filamentos-pla-para-lapiz-3d?variant=50493655646522</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/JTHOG771.jpg?v=1736445603</g:image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/JTHOG77120a.jpg?v=1736445603</g:additional_image_link>
+      <g:image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/portada_acf3724d-3b3d-42b6-a062-3068c06c50ea.png?v=1796052492</g:image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/mdoelo1_d2ab8c9a-5ddd-46b6-a923-a11563946270.png?v=1796052492</g:additional_image_link>
       <g:availability>in_stock</g:availability>
       <g:price>590.00 UYU</g:price>
       <g:sale_price>490.00 UYU</g:sale_price>
@@ -54543,6 +54824,34 @@ Importante: este articulo es un complemento para utilizar con el Lapiz 3D (no in
       <g:condition>new</g:condition>
       <g:product_type>Pinturas</g:product_type>
       <g:age_group>kids</g:age_group>
+      <g:color>var(--mg-text); font-weight: 800</g:color>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-filamentos * { box-sizing</g:attribute_name><g:attribute_value>border-box</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-filamentos p { font-family</g:attribute_name><g:attribute_value>inherit; margin: 0; letter-spacing: normal; text-transform: none</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-filamentos h3 { font-size</g:attribute_name><g:attribute_value>23px; font-weight: 800; line-height: 1.3; color: var(--mg-green)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-filamentos p { font-size</g:attribute_name><g:attribute_value>16px; color: var(--mg-secondary); line-height: 1.65</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-filamentos.mg-hero { text-align</g:attribute_name><g:attribute_value>center</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-filamentos.mg-hero p { max-width</g:attribute_name><g:attribute_value>570px; margin: 14px auto 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>0%, 100% { transform</g:attribute_name><g:attribute_value>translateY(0) rotate(25deg)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>50% { transform</g:attribute_name><g:attribute_value>translateY(-5px) rotate(18deg)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-filamentos.mg-benefits { margin-top</g:attribute_name><g:attribute_value>30px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-filamentos.mg-benefits-list li</g:attribute_name><g:attribute_value>:before</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-filamentos.mg-check { width</g:attribute_name><g:attribute_value>20px; height: 20px; flex: 0 0 20px; color: var(--mg-green)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>@media (hover</g:attribute_name><g:attribute_value>hover) {</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-filamentos.mg-notice svg { width</g:attribute_name><g:attribute_value>20px; height: 20px; flex: 0 0 20px; margin-top: 2px; color: var(--mg-green)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-filamentos.mg-notice p { font-size</g:attribute_name><g:attribute_value>13px; line-height: 1.6; color: #555</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-filamentos.mg-notice strong { color</g:attribute_name><g:attribute_value>var(--mg-text); font-weight: 800</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>@media (max-width</g:attribute_name><g:attribute_value>600px) {</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-filamentos { padding</g:attribute_name><g:attribute_value>38px 16px 48px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-filamentos h2 { font-size</g:attribute_name><g:attribute_value>26px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-filamentos.mg-benefits-list { gap</g:attribute_name><g:attribute_value>8px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-filamentos.mg-includes { margin-top</g:attribute_name><g:attribute_value>23px; padding: 18px 12px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-filamentos.mg-quantity { font-size</g:attribute_name><g:attribute_value>52px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>@media (prefers-reduced-motion</g:attribute_name><g:attribute_value>reduce) {</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-filamentos *</g:attribute_name><g:attribute_value>:before</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>}, { once</g:attribute_name><g:attribute_value>true }); productImage.src = url</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>'meta[property="og</g:attribute_name><g:attribute_value>image"]'</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>'(prefers-reduced-motion</g:attribute_name><g:attribute_value>reduce)'</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>{ threshold</g:attribute_name><g:attribute_value>0.08</g:attribute_value></g:product_detail>
     </item>
     <item>
       <g:id>2869-0</g:id>
@@ -56758,17 +57067,119 @@ Medida: 30x28cm
     <item>
       <g:id>2593-0</g:id>
       <g:title>Kit de Autos y Camiones Bloques de Construccion</g:title>
-      <g:description>🚧 Desatá la imaginación y construí aventuras sobre ruedas
+      <g:description>/* ========================================
 
-.
+MILGENIAL - BLOQUES DE CONSTRUCCIÓN
 
-Imaginá a tus hijos piezas en mano, montando sus propias obras, mientras vehículos listos para entrar en acción los esperan. El Kit de Autos y Camiones Bloques de Construcción combina la diversión de los bloques con la emoción de los vehículos, estimulando su creatividad, la coordinación y esa necesidad esencial de explorar.
+======================================== */
 
-➡️ ¿Por qué elegirlo?
+@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&amp;family=Nunito:wght@400;500;600;700;800;900&amp;display=swap');
 
-✅ Incluye autos y camiones para construir: variedad que amplía el juego. ✅ Bloques que permiten montar, desmontar y reconstruir: fomentan habilidades motrices y lógica. ✅ Ideal para varias edades: desde que puedan manipular bloques hasta que se convierta en un juego colaborativo. ✅ Un regalo que entretiene y enseña: diversión con propósito.
+.mg-construction {
 
-✨ Regalales momentos de juego que suman: construcción, carreras, imaginación… todo en uno. Pedí hoy y convertí cada tarde en un escenario de acción y creación.</g:description>
+--mg-green: #0D8B48;
+
+--mg-dark: #202420;
+
+--mg-gray: #555955;
+
+--mg-light: #f5f7f5; width: 100%; max-width: 850px; margin: 0 auto; padding: 38px 16px 48px; box-sizing: border-box; font-family: 'Nunito', sans-serif; color: var(--mg-dark); line-height: 1.6; overflow: hidden;
+
+}
+
+.mg-construction *,
+
+.mg-construction h2,
+
+.mg-construction h3 { font-family: 'Fredoka', sans-serif; line-height: 1.2; font-weight: 600; letter-spacing: -0.5px; margin: 0 0 14px; color: var(--mg-dark);
+
+.mg-construction.mg-section { margin-bottom: 32px;
+
+HERO
+
+.mg-construction.mg-block-decoration { display: flex; justify-content: center; align-items: flex-end; gap: 5px; height: 38px; margin-bottom: 18px;
+
+.mg-construction.mg-block { display: block; position: relative; width: 40px; height: 22px; border-radius: 4px; background: var(--mg-green); animation: mgBlockBuild 4s infinite ease-in-out;
+
+.mg-construction.mg-block::after { content: ""; position: absolute; top: -6px; width: 10px; height: 7px; background: inherit; border-radius: 3px 3px 0 0;
+
+@keyframes mgBlockBuild {
+
+VIDEO
+
+.mg-construction.mg-video-container { width: 100%; max-width: 460px; margin: 22px auto 32px; border-radius: 16px; overflow: hidden; background: var(--mg-light); line-height: 0; isolation: isolate;
+
+.mg-construction.mg-video-container video { display: block; width: 100%; height: auto; aspect-ratio: 3 / 4; object-fit: contain; margin: 0; padding: 0; border: 0; pointer-events: none;
+
+BENEFICIOS
+
+.mg-construction.mg-benefits { background: var(--mg-light); padding: 24px 20px; border-radius: 18px;
+
+.mg-construction.mg-benefits-intro { text-align: center; margin-bottom: 20px;
+
+.mg-construction.mg-benefit-list { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; list-style: none!important; padding: 0!important; margin: 0!important;
+
+.mg-construction.mg-benefit-list li { display: flex; align-items: flex-start; gap: 11px; background: #ffffff; padding: 16px; border-radius: 12px; list-style: none!important; margin: 0!important;
+
+.mg-construction.mg-icon { width: 34px; height: 34px; min-width: 34px; display: flex; justify-content: center; align-items: center; border-radius: 9px; color: var(--mg-green); background: #e8f4ec;
+
+.mg-construction.mg-icon svg { width: 21px; height: 21px; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round;
+
+.mg-construction.mg-benefit-list strong { display: block; font-size: 16px; margin-bottom: 3px;
+
+.mg-construction.mg-benefit-list p { font-size: 14px; line-height: 1.5; margin: 0;
+
+CONSTRUIR Y VOLVER A EMPEZAR
+
+.mg-construction.mg-building-section { text-align: center;
+
+.mg-construction.mg-building-steps { display: flex; align-items: center; justify-content: center; gap: 14px; margin: 22px auto;
+
+.mg-construction.mg-step { display: flex; flex-direction: column; align-items: center; flex: 1; max-width: 125px; gap: 10px;
+
+.mg-construction.mg-step-icon { width: 70px; height: 70px; display: flex; justify-content: center; align-items: center; border-radius: 16px; background: #edf6ef; color: var(--mg-green); animation: mgStepFloat 4.5s ease-in-out infinite;
+
+.mg-construction.mg-step-icon svg { width: 36px; height: 36px; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round;
+
+.mg-construction.mg-step span { font-weight: 800; font-size: 14px;
+
+@keyframes mgStepFloat {
+
+VEHÍCULO ANIMADO
+
+.mg-construction.mg-road-line { position: absolute; bottom: 9px; width: 100%; height: 2px; background: repeating-linear-gradient(
+
+90deg,
+
+#bad2c2 0px,
+
+#bad2c2 15px, transparent 15px, transparent 24px
+
+);
+
+.mg-construction.mg-moving-truck { position: absolute; bottom: 14px; left: -76px; width: 70px; height: 43px; animation: mgDrive 8s linear infinite;
+
+.mg-construction.mg-wheel { transform-box: fill-box; transform-origin: center; animation: mgWheelSpin.8s linear infinite;
+
+@keyframes mgDrive {
+
+@keyframes mgWheelSpin { from { transform: rotate(0deg);
+
+ENTRETENIMIENTO SIN PANTALLAS
+
+.mg-construction.mg-screen-free { text-align: center; padding: 24px 18px; border-radius: 16px; background: #f0f7f1;
+
+.mg-construction.mg-screen-free p { max-width: 580px; margin-left: auto; margin-right: auto; margin-bottom: 0;
+
+CIERRE EMOCIONAL
+
+.mg-construction.mg-ending-quote { font-family: 'Fredoka', sans-serif; font-size: clamp(25px, 5vw, 35px); font-weight: 500; color: var(--mg-green); margin: 17px 0 0; line-height: 1.2;
+
+PREGUNTAS FRECUENTES
+
+.mg-construction.mg-faq details { border-bottom: 1px solid #e3e8e3; margin: 0;
+
+.mg-construction.mg-faq summary { display: flex; justify-content: space-between; align-items: center; gap: 15px; cursor: pointer; padding: 15px 0; font-size: 15px; font-weight: 800; list</g:description>
       <g:link>https://milgenialuruguay.com/products/kit-de-autos-y-camiones-bloques-de-construccion?variant=51975759331642</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/port-1_356aa7c6-c638-4504-b2d0-5041b71516b6.jpg?v=1761063321</g:image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/S341fdf1d6af7496c89e422f73b661857g_jpg_960x960q75_jpg.avif?v=1761063389</g:additional_image_link>
@@ -56782,6 +57193,37 @@ Imaginá a tus hijos piezas en mano, montando sus propias obras, mientras vehíc
       <g:mpn>2593-0</g:mpn>
       <g:condition>new</g:condition>
       <g:product_type>Didácticos</g:product_type>
+      <g:color>var(--mg-dark); font-weight: 800</g:color>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-construction *</g:attribute_name><g:attribute_value>:before</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-construction h2 { font-size</g:attribute_name><g:attribute_value>clamp(27px, 5vw, 40px)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-construction h3 { font-size</g:attribute_name><g:attribute_value>clamp(23px, 4vw, 30px)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-construction p { font-size</g:attribute_name><g:attribute_value>16px; line-height: 1.65; margin: 0 0 12px; color: var(--mg-gray)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-construction strong { color</g:attribute_name><g:attribute_value>var(--mg-dark); font-weight: 800</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-construction.mg-green { color</g:attribute_name><g:attribute_value>var(--mg-green)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-construction.mg-center { text-align</g:attribute_name><g:attribute_value>center</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-construction.mg-hero { text-align</g:attribute_name><g:attribute_value>center; position: relative</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-construction.mg-hero p { max-width</g:attribute_name><g:attribute_value>650px; margin-left: auto; margin-right: auto</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-construction.mg-block</g:attribute_name><g:attribute_value>:before</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>0%, 65%, 100% { transform</g:attribute_name><g:attribute_value>translateY(0)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>15% { transform</g:attribute_name><g:attribute_value>translateY(-10px) rotate(-5deg)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>35% { transform</g:attribute_name><g:attribute_value>translateY(0)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>42% { transform</g:attribute_name><g:attribute_value>translateY(-3px)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-construction.mg-benefit-list li</g:attribute_name><g:attribute_value>:before</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-construction.mg-step</g:attribute_name><g:attribute_value>nth-child(3).mg-step-icon { animation-delay:.5s</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-construction.mg-arrow { color</g:attribute_name><g:attribute_value>#8ba992; font-size: 22px; line-height: 1; margin-bottom: 25px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>25% { transform</g:attribute_name><g:attribute_value>translateY(-5px)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>45% { transform</g:attribute_name><g:attribute_value>translateY(0)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-construction.mg-road { position</g:attribute_name><g:attribute_value>relative; height: 66px; max-width: 480px; margin: 20px auto; overflow: hidden</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-construction.mg-truck-svg { display</g:attribute_name><g:attribute_value>block; width: 100%; height: 100%</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>0% { left</g:attribute_name><g:attribute_value>-76px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>85%, 100% { left</g:attribute_name><g:attribute_value>100%</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>} to { transform</g:attribute_name><g:attribute_value>rotate(360deg)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-construction.mg-ending { text-align</g:attribute_name><g:attribute_value>center; max-width: 620px; margin: 0 auto</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-construction.mg-faq { margin-top</g:attribute_name><g:attribute_value>32px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-construction.mg-faq h3 { text-align</g:attribute_name><g:attribute_value>center; margin-bottom: 18px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-construction.mg-faq summary</g:attribute_name><g:attribute_value>:-webkit-details-marker { display: none</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>@media (max-width</g:attribute_name><g:attribute_value>600px) {</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-construction { padding</g:attribute_name><g:attribute_value>38px 16px 48px</g:attribute_value></g:product_detail>
     </item>
     <item>
       <g:id>1586-0</g:id>
@@ -59449,10 +59891,11 @@ CIERRE EMOCIONAL
 
 .mg-color-game.mg-closing { position: relative; </g:description>
       <g:link>https://milgenialuruguay.com/products/juego-educativo-de-combinacion-de-colores-1?variant=51979354865978</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/nla_4_11zon_86a491d9-f496-45ba-bff2-9aa11a95c083.webp?v=1759974934</g:image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/3_3_11zon_8113cd07-4930-4351-bdd3-48abe9730c76.webp?v=1759974934</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/1_1_11zon_4e0782e9-9e2b-47e1-abe6-a7a3501d5e81.webp?v=1759974934</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/2_2_11zon_c30613d7-66d6-4c3f-be2c-51205ee17bcc.webp?v=1759974934</g:additional_image_link>
+      <g:image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/portada_72e9720b-9b5b-4869-a293-f632993c4400.png?v=1796051892</g:image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo2_6e9e3cb9-dde8-436f-a51e-7d45d9070bed.png?v=1796051892</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo3_952813bc-b081-4e97-8366-f23659d0bfd4.png?v=1796051892</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo4_092056d9-6551-4ad4-9a33-2d9fa192637a.png?v=1796051892</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo1_47b2e8fb-ac26-4a30-9205-ed553d7359d5.png?v=1796051892</g:additional_image_link>
       <g:availability>in_stock</g:availability>
       <g:price>1290.00 UYU</g:price>
       <g:sale_price>390.00 UYU</g:sale_price>
@@ -65511,51 +65954,163 @@ Características:
     <item>
       <g:id>668-1</g:id>
       <g:title>Juego Didáctico en Madera Ajedrez para la Memoria - Juego Memoria</g:title>
-      <g:description>🧠 Juego de Memoria y Ajedrez de Madera — Estimula la Mente de tus Hijos
+      <g:description>@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800;900&amp;display=swap');
 
-Un clásico juego de mesa que combina memoria + estrategia, hecho 100% en madera natural. Perfecto para desconectar a los chicos de las pantallas y sumar diversión en familia.
+/* ==========================================
 
-¿Cómo se juega?
+1. CONFIGURACIÓN GENERAL
 
-Cada jugador tira el dado y debe encontrar, sin ver, la fichita del color correspondiente escondida entre las 24 piezas del tablero. ¡Gana quien junte más piezas o complete su set de colores!
+=========================================== */
 
-Beneficios
+.mg-memoria {
 
-🧩 Mejora la memoria y la concentración
+--mg-green: #0D8B48;
 
-🎯 Estimula el pensamiento lógico
+--mg-dark: #222222;
 
-👨👩👧 Ideal para jugar en familia
+--mg-gray: #626262;
 
-🌳 Madera natural, pintura no tóxica
+--mg-light: #F5F7F5;
 
-🎁 Perfecto para regalar
+--mg-border: #E5EAE6;
 
-Contenido del set
+--mg-red: #E96561;
 
-✔️ 1 tablero base
+--mg-yellow: #F2C449;
 
-✔️ 24 fichas de colores
+--mg-blue: #5B9BD8;
 
-✔️ 1 dado
+--mg-purple: #9874C9; width: 100%; max-width: 880px; margin: 0 auto; padding: 44px 24px 54px; font-family: 'Nunito', sans-serif; color: var(--mg-dark); font-size: 16px; line-height: 1.65; overflow: hidden; text-align: left;
 
-Medidas
+}
 
-Tablero 16.8 cm de diámetro x 2 cm de altura | Piezas 4.7 cm de altura.
+.mg-memoria,
 
-Edad recomendada: +3 años
+.mg-memoria h2,
 
-📦 Envío a todo el país
+.mg-memoria h3,
 
-✨ Conseguilo en Milgenial</g:description>
+.mg-memoria p { font-family: 'Nunito', sans-serif; margin: 0; padding: 0; letter-spacing: normal; text-transform: none;
+
+.mg-memoria h2 { font-size: clamp(25px, 4vw, 34px); font-weight: 900; line-height: 1.2; color: var(--mg-green);
+
+/* Reset de listas del tema Shopify */
+
+.mg-memoria ul,
+
+2. HERO PRINCIPAL
+
+.mg-memoria.mg-hero { text-align: center; position: relative; padding: 30px 24px 28px; background: #F5F8F5; border: 1px solid var(--mg-border); border-radius: 22px;
+
+.mg-memoria.mg-category { display: inline-block; padding: 6px 13px; margin-bottom: 17px; border-radius: 30px; background: #E5F2E9; color: var(--mg-green); font-size: 10px; font-weight: 900; letter-spacing: 1.3px; text-transform: uppercase;
+
+.mg-memoria.mg-hero h2 { font-size: clamp(32px, 5.5vw, 48px); line-height: 1.08; letter-spacing: -1.3px; color: var(--mg-dark);
+
+/* Fichas decorativas animadas */
+
+.mg-memoria.mg-game-pieces { display: flex; justify-content: center; align-items: center; gap: 13px; margin: 24px auto 4px; height: 58px;
+
+.mg-memoria.mg-piece { position: relative; display: block; width: 27px; height: 46px; background: #DCC5A5; border: 1px solid #CBB18D; border-radius: 12px 12px 7px 7px; box-shadow: 0 4px 0 #CBB18D; transform-origin: center bottom;
+
+.mg-memoria.mg-piece::before { content: ""; position: absolute; top: 4px; left: 4px; right: 4px; height: 8px; border-radius: 50%; background: rgba(255,255,255,.3);
+
+.mg-memoria.mg-piece::after { content: ""; position: absolute; bottom: 0; left: -1px; right: -1px; height: 12px; background: var(--piece-color); border-radius: 0 0 7px 7px;
+
+--piece-color: var(--mg-red); transform: rotate(-13deg);
+
+--piece-color: var(--mg-yellow); transform: rotate(-6deg);
+
+--piece-color: var(--mg-green);
+
+--piece-color: var(--mg-blue); transform: rotate(6deg);
+
+--piece-color: var(--mg-purple); transform: rotate(13deg);
+
+.mg-memoria.mg-enhanced.mg-piece { animation: mgPieceBounce 4.8s ease-in-out 3; animation-delay: var(--delay, 0s);
+
+--delay:.14s;
+
+--delay:.28s;
+
+--delay:.42s;
+
+--delay:.56s;
+
+@keyframes mgPieceBounce {
+
+3. VIDEO DEL PRODUCTO
+
+.mg-memoria.mg-video-section { margin-top: 22px;
+
+.mg-memoria.mg-video-container { position: relative; overflow: hidden; border-radius: 19px; background: #F1F2F0; border: 1px solid var(--mg-border);
+
+.mg-memoria.mg-video-container video { display: block; width: 100%; height: auto; margin: 0; padding: 0; object-fit: contain; border: none;
+
+.mg-memoria.mg-video-caption { margin-top: 10px; text-align: center; font-size: 13px; font-weight: 700; color: var(--mg-gray);
+
+4. CÓMO SE JUEGA
+
+.mg-memoria.mg-step { display: flex; align-items: center; gap: 15px; padding: 17px; background: #FFFFFF; border: 1px solid var(--mg-border); border-radius: 15px; transition: transform.25s ease, border-color.25s ease;
+
+.mg-memoria.mg-step-number { width: 43px; height: 43px; min-width: 43px; display: flex; align-items: center; justify-content: center; border-radius: 13px; font-size: 21px; font-weight: 900; color: var(--step-color); background: var(--step-bg);
+
+--step-color: #B98617;
+
+--step-bg: #FFF5D9;
+
+--step-color: #377FBF;
+
+--step-bg: #E9F3FC;
+
+--step-color: #C95050;
+
+--step-bg: #FCEAEA;
+
+--step-color: #8056B5;
+
+--step-bg: #F2EBFA;
+
+.mg-memoria.mg-winner { display: flex; align-items: center; justify-content: center; gap: 11px; margin-top: 13px; padding: 15px; border-radius: 13px; background: #EAF5ED; color: var(--mg-green); text-align: center; font-size: 15px; font-weight: 800;
+
+5. BENEFICIOS EDUCATIVOS
+
+.mg-memoria.mg-benefits { padding: 27px 20px; border: 1px solid var(--mg-border); border-radius: 20px; background: var(--mg-light);
+
+.mg-memoria.mg-benefit { padding: 17px 13px; text-align: center; border-radius: 14px; background: #FFFFFF; border: 1px solid #E8EDE8;
+
+.mg-memoria.mg-benefit-icon { width: 48px; height: 48px; display: flex; align-items: center; justify-content: center; margin: 0 auto 10px; border-radius: 15px; color: var(--icon-color); background: var(--icon-bg); transition: transform.3s ease;
+
+--icon-color: #8056B5;
+
+--icon-bg: #F2EBFA;
+
+--icon-color: #377FBF;
+
+--icon-bg: #E9F3FC;
+
+--icon-color: #C95050;
+
+--icon-bg: #FCEAEA;
+
+--icon-color: #B98617;
+
+--icon-bg: #FFF5D9;
+
+--icon-color: var(--mg-green);
+
+--icon-bg: #E5F2E9;
+
+6. BLOQUE EMOCIONAL
+
+.mg-memoria.mg-family { position: relative; over</g:description>
       <g:link>https://milgenialuruguay.com/products/juego-de-memoria-en-madera?variant=50232307548474</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/3_8f89242b-f6ca-4af1-b58c-19e392b58dac.jpg?v=1785869484</g:image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/6_1116f8e5-9d73-4681-a244-873caf59b02f.jpg?v=1785869484</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/7_c10f0df6-a5d4-4d54-a1a1-a5ffb4dff234.jpg?v=1785869485</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/2_e64d36b2-1957-446e-a3d5-e25794068b9c.jpg?v=1785869484</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/1_4a96721a-c75f-4191-aad1-1def50ecd4e3.jpg?v=1785869484</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/5_1f376ba7-9206-4580-bf32-375df801b7fc.jpg?v=1785869484</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/6_1116f8e5-9d73-4681-a244-873caf59b02f.jpg?v=1785869484</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/4_4bde349e-5476-4400-b65e-fbcb448a675f.jpg?v=1785869484</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/1_4a96721a-c75f-4191-aad1-1def50ecd4e3.jpg?v=1785869484</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/2_e64d36b2-1957-446e-a3d5-e25794068b9c.jpg?v=1785869484</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/5_1f376ba7-9206-4580-bf32-375df801b7fc.jpg?v=1785869484</g:additional_image_link>
       <g:availability>in_stock</g:availability>
       <g:price>990.00 UYU</g:price>
       <g:sale_price>790.00 UYU</g:sale_price>
@@ -65565,6 +66120,38 @@ Edad recomendada: +3 años
       <g:condition>new</g:condition>
       <g:product_type>De mesa</g:product_type>
       <g:age_group>kids</g:age_group>
+      <g:color>var(--mg-green); display: block</g:color>
+      <g:material>center; padding: 4px 8px</g:material>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-memoria * { box-sizing</g:attribute_name><g:attribute_value>border-box</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-memoria h3 { font-size</g:attribute_name><g:attribute_value>17px; font-weight: 800; line-height: 1.35; color: var(--mg-dark)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-memoria p { font-size</g:attribute_name><g:attribute_value>16px; font-weight: 500; line-height: 1.65; color: var(--mg-gray)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-memoria.mg-section { margin-top</g:attribute_name><g:attribute_value>36px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-memoria.mg-heading { text-align</g:attribute_name><g:attribute_value>center; max-width: 650px; margin: 0 auto 20px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-memoria.mg-heading p { margin-top</g:attribute_name><g:attribute_value>10px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-memoria svg { display</g:attribute_name><g:attribute_value>block; flex-shrink: 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-memoria li { list-style</g:attribute_name><g:attribute_value>none!important; margin: 0; padding: 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-memoria li</g:attribute_name><g:attribute_value>:before</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-memoria.mg-hero h2 span { color</g:attribute_name><g:attribute_value>var(--mg-green); display: block</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-memoria.mg-hero p { max-width</g:attribute_name><g:attribute_value>560px; margin: 14px auto 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-memoria.mg-hero strong { font-weight</g:attribute_name><g:attribute_value>800; color: var(--mg-dark)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-memoria.mg-piece</g:attribute_name><g:attribute_value>nth-child(1) {</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>0%, 75%, 100% { translate</g:attribute_name><g:attribute_value>0 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>83% { translate</g:attribute_name><g:attribute_value>0 -9px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>92% { translate</g:attribute_name><g:attribute_value>0 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-memoria.mg-steps { display</g:attribute_name><g:attribute_value>grid; grid-template-columns: 1fr; gap: 10px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-memoria.mg-step</g:attribute_name><g:attribute_value>nth-child(1) {</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-memoria.mg-step p { font-size</g:attribute_name><g:attribute_value>14px; line-height: 1.5; margin-top: 3px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-memoria.mg-winner svg { width</g:attribute_name><g:attribute_value>25px; height: 25px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-memoria.mg-benefit-grid { display</g:attribute_name><g:attribute_value>grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 11px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-memoria.mg-benefit-icon svg { width</g:attribute_name><g:attribute_value>26px; height: 26px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-memoria.mg-benefit h3 { font-size</g:attribute_name><g:attribute_value>15px; margin-bottom: 5px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-memoria.mg-benefit p { font-size</g:attribute_name><g:attribute_value>13px; line-height: 1.5</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-memoria.mg-benefit</g:attribute_name><g:attribute_value>nth-child(1) {</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-memoria.mg-family h2 { max-width</g:attribute_name><g:attribute_value>510px; margin: auto; color: var(--mg-dark)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-memoria.mg-family h2 span { color</g:attribute_name><g:attribute_value>var(--mg-green)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-memoria.mg-family p { max-width</g:attribute_name><g:attribute_value>530px; margin: 13px auto 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-memoria.mg-family-icon svg { width</g:attribute_name><g:attribute_value>31px; height: 31px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-memoria.mg-color-line { display</g:attribute_name><g:attribute_value>flex; justify-content: center; gap: 7px; margin-top: 22px</g:attribute_value></g:product_detail>
     </item>
     <item>
       <g:id>51942808289594</g:id>
@@ -126987,23 +127574,131 @@ Características:
     <item>
       <g:id>1920-0</g:id>
       <g:title>Juguete Educativo Sensorial Rompecabezas Oso</g:title>
-      <g:description>Estimula el desarrollo temprano de los niños ✅.
+      <g:description>/* ========================================
 
-Con este juego los niños podrán no solo se divertirán sino que podrán identificar con facilidad formas geométricas ¡Desarrollarán diversas habilidades cognitivas y motoras!
+MILGENIAL - ROMPECABEZAS SENSORIAL
 
-Beneficios:.
+======================================== */
 
-✅ Diseño atractivo
+@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&amp;family=Nunito:wght@400;500;600;700;800;900&amp;display=swap');
 
-✅ Estimulación sensorial
+#mg-sensorial {
 
-✅ Desarrolla coordinación mano-ojo
+--mg-green: #0D8B48;
 
-✅ Desarrolla destreza manual
+--mg-dark: #242424;
 
-¿Por qué eligen tanto este juego?.
+--mg-text: #505050;
 
-Porque incentiva la concentración para un mejor desempeño en espacios escolares. Prepara a los niños generando u n pensamiento racional y lógico en un ambiente divertido y familiar.</g:description>
+--mg-light: #f5f8f5;
+
+--mg-yellow: #f4cf68;
+
+--mg-blue: #a8d9e9;
+
+--mg-pink: #efb3b3; width: 100%; max-width: 780px; margin: 0 auto; padding: 38px 24px 48px; box-sizing: border-box; font-family: 'Nunito', sans-serif; color: var(--mg-dark); text-align: center; overflow: hidden; isolation: isolate;
+
+}
+
+#mg-sensorial *,
+
+#mg-sensorial h2,
+
+#mg-sensorial h3 { font-family: 'Fredoka', 'Nunito', sans-serif; color: var(--mg-green); line-height: 1.15; letter-spacing: -0.5px; margin: 0 0 14px; font-weight: 600;
+
+01. ENCABEZADO
+
+#mg-sensorial.mg-eyebrow { display: inline-block; margin-bottom: 14px; font-size: 11px; font-weight: 900; letter-spacing: 2px; text-transform: uppercase; color: var(--mg-green);
+
+02. FIGURAS DECORATIVAS ANIMADAS
+
+#mg-sensorial.mg-shapes { position: relative; display: flex; justify-content: center; align-items: center; gap: 22px; height: 58px; margin: 0 auto 12px; pointer-events: none;
+
+#mg-sensorial.mg-shape { display: flex; align-items: center; justify-content: center; width: 36px; height: 36px; animation: mgShapeFloat 4s ease-in-out infinite;
+
+@keyframes mgShapeFloat {
+
+03. VIDEO DEMOSTRATIVO
+
+#mg-sensorial.mg-video-container { width: 100%; max-width: 590px; margin: 0 auto; border-radius: 18px; overflow: hidden; background: #f4f4f4; position: relative;
+
+#mg-sensorial.mg-video-container video { display: block; width: 100%; height: auto; aspect-ratio: 1 / 1; object-fit: contain; margin: 0; border: none; pointer-events: none;
+
+#mg-sensorial.mg-video-caption { display: flex; align-items: center; justify-content: center; gap: 7px; margin-top: 11px; font-size: 13px; font-weight: 700; color: #777;
+
+#mg-sensorial.mg-video-caption svg { width: 15px; height: 15px; color: var(--mg-green); flex-shrink: 0;
+
+04. BENEFICIOS EDUCATIVOS
+
+#mg-sensorial.mg-benefits { padding: 26px 22px; background: var(--mg-light); border: 1px solid #e5eee7; border-radius: 20px;
+
+#mg-sensorial.mg-benefits-intro { margin-bottom: 22px;
+
+#mg-sensorial.mg-benefit-icon { display: flex; align-items: center; justify-content: center; width: 43px; height: 43px; flex-shrink: 0; border-radius: 12px; color: var(--mg-green); background: #e1efe4; transition: transform 0.3s ease;
+
+#mg-sensorial.mg-benefit-icon svg { width: 23px; height: 23px; stroke-width: 1.7;
+
+#mg-sensorial.mg-benefit-content strong { display: block; font-size: 15px; margin-bottom: 3px;
+
+#mg-sensorial.mg-benefit-content p { font-size: 14px; line-height: 1.5; margin: 0;
+
+05. ANIMACIÓN DE PIEZA ENCAJANDO
+
+#mg-sensorial.mg-puzzle-animation { display: flex; align-items: center; justify-content: center; height: 92px; margin-bottom: 10px;
+
+#mg-sensorial.mg-puzzle-animation svg { width: 175px; height: 92px; overflow: visible;
+
+#mg-sensorial.mg-moving-piece { animation: mgFitPiece 4.5s ease-in-out infinite; transform-box: fill-box; transform-origin: center;
+
+@keyframes mgFitPiece {
+
+06. MENOS PANTALLAS
+
+07. REGALO EDUCATIVO
+
+#mg-sensorial.mg-gift { position: relative; padding: 25px 18px; background: #f0f7f1; border-radius: 18px; overflow: hidden;
+
+#mg-sensorial.mg-gift svg.mg-gift-icon { display: block; width: 42px; height: 42px; margin: 0 auto 13px; color: var(--mg-green); animation: mgGiftMovement 5s ease-in-out infinite;
+
+@keyframes mgGiftMovement {
+
+08. PREGUNTAS FRECUENTES
+
+#mg-sensorial.mg-faq details { text-align: left; border-bottom: 1px solid #e5e5e5; padding: 0; margin: 0; background: transparent;
+
+#mg-sensorial.mg-faq summary { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 16px 2px; cursor: pointer; font-family: 'Nunito', sans-serif; font-weight: 800; font-size: 15px; line-height: 1.4; list-style: none; color: var(--mg-dark);
+
+#mg-sensorial.mg-faq-chevron { display: block; width: 18px; height: 18px; flex-shrink: 0; color: var(--mg-green); transition: transform 0.25s ease;
+
+#mg-sensorial details[open].mg-faq-chevron { transform: rotate(180deg);
+
+#mg-sensorial.mg-faq-answer p { font-size: 14px; line-height: 1.65;
+
+09. ANIMACIONES AL HACER SCROLL
+
+#mg-sensorial.mg-animation-ready.mg-reveal { opacity: 0; transform: translateY(14px); transition opacity 0.65s ease, transform 0.65s ease;
+
+#mg-sensorial.mg-animation-ready.mg-reveal.mg-visible { opacity: 1; transform: translateY(0);
+
+10. RESPONSIVE
+
+#mg-sensorial.mg-benefit-icon svg { width: 21px; height: 21px;
+
+#mg-sensorial.mg-benefit-content p { font-size: 14px;
+
+#mg-sensorial.mg-video-container { border-radius: 14px;
+
+#mg-sensorial.mg-screen-free,
+
+/* Accesibilidad */
+
+#mg-sensorial.mg-animation-ready.mg-reveal { opacity: 1!important; transform: none!important;
+
+Aprender jugando
+
+Pequeñas manos, grandes descubrimientos.
+
+Lo que para vos es </g:description>
       <g:link>https://milgenialuruguay.com/products/juguete-educativo-sensorial-rompecabezas?variant=48101915296058</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/81-04ZeH4ZL._AC_SL1500_3555635b-5516-4ae3-9732-61ad68bb88b8.jpg?v=1752512076</g:image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/71qUvXRznQL._AC_SL1500_e97bca4d-a6cd-4e11-b011-bb30c7713e78.jpg?v=1752512076</g:additional_image_link>
@@ -127024,6 +127719,36 @@ Porque incentiva la concentración para un mejor desempeño en espacios escolare
       <g:condition>new</g:condition>
       <g:product_type>Didácticos</g:product_type>
       <g:age_group>kids</g:age_group>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-sensorial *</g:attribute_name><g:attribute_value>:before</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-sensorial h2 { font-size</g:attribute_name><g:attribute_value>clamp(29px, 5vw, 40px)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-sensorial h3 { font-size</g:attribute_name><g:attribute_value>clamp(24px, 4vw, 30px)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-sensorial p { font-size</g:attribute_name><g:attribute_value>16px; line-height: 1.65; color: var(--mg-text); margin: 0 0 12px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-sensorial p</g:attribute_name><g:attribute_value>last-child { margin-bottom: 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-sensorial strong { font-weight</g:attribute_name><g:attribute_value>800; color: var(--mg-dark)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-sensorial.mg-section { margin-top</g:attribute_name><g:attribute_value>34px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-sensorial.mg-hero { position</g:attribute_name><g:attribute_value>relative; padding: 8px 0 22px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-sensorial.mg-hero p { max-width</g:attribute_name><g:attribute_value>570px; margin-left: auto; margin-right: auto</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-sensorial.mg-shape svg { width</g:attribute_name><g:attribute_value>100%; height: 100%; overflow: visible</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-sensorial.mg-shape</g:attribute_name><g:attribute_value>nth-child(2) { animation-delay: -0.8s</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>0%, 100% { transform</g:attribute_name><g:attribute_value>translateY(0) rotate(-4deg)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>50% { transform</g:attribute_name><g:attribute_value>translateY(-6px) rotate(4deg)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-sensorial.mg-benefit-list { display</g:attribute_name><g:attribute_value>flex; flex-direction: column; gap: 17px; text-align: left</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-sensorial.mg-benefit { display</g:attribute_name><g:attribute_value>flex; align-items: flex-start; gap: 13px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-sensorial.mg-benefit</g:attribute_name><g:attribute_value>nth-child(2)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-benefit-icon { background</g:attribute_name><g:attribute_value>#fcf0cb; color: #99721d</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-sensorial.mg-benefit-content { flex</g:attribute_name><g:attribute_value>1; padding-top: 1px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>@media (hover</g:attribute_name><g:attribute_value>hover) {</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-benefit-icon { transform</g:attribute_name><g:attribute_value>rotate(-7deg) scale(1.08)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-sensorial.mg-discovery { position</g:attribute_name><g:attribute_value>relative; padding: 4px 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>0%, 12% { transform</g:attribute_name><g:attribute_value>translate(55px, -13px) rotate(12deg)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>40%, 68% { transform</g:attribute_name><g:attribute_value>translate(0, 0) rotate(0deg)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>95%, 100% { transform</g:attribute_name><g:attribute_value>translate(55px, -13px) rotate(12deg)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-sensorial.mg-screen-free { padding</g:attribute_name><g:attribute_value>26px 20px; border-radius: 18px; border: 1px solid #e7e7e7; background: #fafafa</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-sensorial.mg-screen-icon { width</g:attribute_name><g:attribute_value>48px; height: 48px; margin: 0 auto 12px; color: var(--mg-green)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-sensorial.mg-screen-icon svg { width</g:attribute_name><g:attribute_value>100%; height: 100%</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>0%, 75%, 100% { transform</g:attribute_name><g:attribute_value>rotate(0)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>80% { transform</g:attribute_name><g:attribute_value>rotate(-6deg)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>85% { transform</g:attribute_name><g:attribute_value>rotate(6deg)</g:attribute_value></g:product_detail>
     </item>
     <item>
       <g:id>1943-0</g:id>
@@ -131719,7 +132444,7 @@ Medidas:.
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/S68fe82742b664c07b634127c83910a0fb.jpg?v=1731093302</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/S803618a05c0741ea860f6266ad69458f8.jpg?v=1731093305</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/H7092e1db74fc407ca74a593b81a79571t.jpg?v=1731093308</g:additional_image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>427.00 UYU</g:price>
       <g:sale_price>315.00 UYU</g:sale_price>
       <g:brand>MilGenial Uruguay</g:brand>
