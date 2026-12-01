@@ -1,7 +1,7 @@
 {
  "tienda": "Milgenialuruguay",
  "url": "https://milgenialuruguay.com",
- "generado": "2026-12-01T12:39:36+00:00",
+ "generado": "2026-12-01T15:38:29+00:00",
  "total": 1604,
  "productos": [
   {
@@ -2280,7 +2280,7 @@
      },
      "precio": 990.0,
      "precio_anterior": 1190.0,
-     "disponible": true,
+     "disponible": false,
      "preorden": false,
      "stock": null,
      "url": "https://milgenialuruguay.com/products/canilleras-de-futbol-largas?variant=67951835644218"
@@ -4925,7 +4925,7 @@
     ".measuring-landing.ml-hero { padding": "26px 22px; border-radius: 14px;",
     ".measuring-landing.ml-hero p { font-size": "16px;"
    },
-   "precio_desde": 990.0,
+   "precio_desde": 490.0,
    "moneda": "UYU",
    "disponible": true,
    "imagenes": [
@@ -4937,7 +4937,7 @@
     {
      "sku": "3090-0",
      "opciones": {},
-     "precio": 990.0,
+     "precio": 490.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
@@ -8506,7 +8506,7 @@
     "Cuidá la pintura de verdad": "la espuma envuelve la suciedad y la arrastra sin rayaduras",
     "5 niveles de concentración ajustables": "de suciedad leve a mugre acumulada, vos decidís la potencia"
    },
-   "precio_desde": 1490.0,
+   "precio_desde": 790.0,
    "moneda": "UYU",
    "disponible": true,
    "imagenes": [
@@ -8518,7 +8518,7 @@
     {
      "sku": "1173-0",
      "opciones": {},
-     "precio": 1490.0,
+     "precio": 790.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
@@ -11084,7 +11084,7 @@
     "} return { x": "x, y: y, width: element.offsetWidth, height: element.offsetHeight",
     "{ passive": "true"
    },
-   "precio_desde": 2990.0,
+   "precio_desde": 2490.0,
    "moneda": "UYU",
    "disponible": true,
    "imagenes": [
@@ -11096,7 +11096,7 @@
     {
      "sku": "2888-0",
      "opciones": {},
-     "precio": 2990.0,
+     "precio": 2490.0,
      "precio_anterior": 3490.0,
      "disponible": true,
      "preorden": false,
@@ -22030,7 +22030,7 @@
     "{ once": "true }",
     "'shopify": "section:load', initDuchaPremium"
    },
-   "precio_desde": 490.0,
+   "precio_desde": 1190.0,
    "moneda": "UYU",
    "disponible": true,
    "imagenes": [
@@ -22042,7 +22042,7 @@
     {
      "sku": "1656-0",
      "opciones": {},
-     "precio": 490.0,
+     "precio": 1190.0,
      "precio_anterior": 1290.0,
      "disponible": true,
      "preorden": false,
@@ -39016,7 +39016,7 @@
     "☑️ Materiales de alta calidad": "Tablero de melamina 1,18 mm + estructura metálica.",
     "Medidas": "120cm x 60cm x ( 73cm a 118cm de altura)"
    },
-   "precio_desde": 11900.0,
+   "precio_desde": 9990.0,
    "moneda": "UYU",
    "disponible": true,
    "imagenes": [
@@ -39028,7 +39028,7 @@
     {
      "sku": "2310-0",
      "opciones": {},
-     "precio": 11900.0,
+     "precio": 9990.0,
      "precio_anterior": 14900.0,
      "disponible": true,
      "preorden": false,
@@ -46628,7 +46628,7 @@
    "caracteristicas": {},
    "precio_desde": 116.0,
    "moneda": "UYU",
-   "disponible": false,
+   "disponible": true,
    "imagenes": [
     "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/1_dacabf58-e6e2-4ef6-8e5a-7211eefe81b8.jpg?v=1733858394",
     "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/2_f83233c6-9563-4cb2-8aa7-35f597e7dc6f.jpg?v=1733858394",
@@ -46640,7 +46640,7 @@
      "opciones": {},
      "precio": 116.0,
      "precio_anterior": 337.0,
-     "disponible": false,
+     "disponible": true,
      "preorden": false,
      "stock": null,
      "url": "https://milgenialuruguay.com/products/luces-multifuncion-x140-con-control?variant=50242725380410"
@@ -47570,7 +47570,7 @@
    "caracteristicas": {},
    "precio_desde": 580.0,
    "moneda": "UYU",
-   "disponible": true,
+   "disponible": false,
    "imagenes": [
     "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/1_cc0b5ca7-d8f6-45a0-b8a1-c2183442070b.jpg?v=1732284053",
     "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/2_6917aa75-3f2f-48d3-9ae3-cd0224a8bb15.jpg?v=1732284053"
@@ -47581,7 +47581,7 @@
      "opciones": {},
      "precio": 580.0,
      "precio_anterior": null,
-     "disponible": true,
+     "disponible": false,
      "preorden": false,
      "stock": null,
      "url": "https://milgenialuruguay.com/products/juego-de-cartas-futbol-golazo-7-anos?variant=50268611150138"
