@@ -1,8 +1,8 @@
 {
  "tienda": "Diamond Computacion",
  "url": "https://www.diamondcomputacion.com.ar",
- "generado": "2026-12-01T18:22:10+00:00",
- "total": 1377,
+ "generado": "2026-12-01T20:26:28+00:00",
+ "total": 1376,
  "productos": [
   {
    "titulo": "Carry Disk Netmak NM-CASEAL 2.5\" SATA",
@@ -1871,7 +1871,7 @@
     "Alimentación": "Adaptador 12 V CC, entrada 100-240 V 50/60 Hz, salida 12 V 1.0 A",
     "Tipo de montaje": "Sobremesa o techo",
     "IVA": "21%",
-    "stockensucursal": "1"
+    "stockensucursal": "0"
    },
    "precio_desde": 86900.0,
    "moneda": "ARS",
@@ -2438,7 +2438,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 99999,
      "url": "https://www.diamondcomputacion.com.ar/memoria-ram-ddr4-3200mhz-kingston/p?skuId=560"
     },
     {
@@ -2734,6 +2734,58 @@
      "preorden": false,
      "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/cinta-gtc-erc-18/p?skuId=3412"
+    }
+   ]
+  },
+  {
+   "titulo": "Impresora Epson EcoTank L4360 WiFi Sistema Continuo",
+   "url": "https://www.diamondcomputacion.com.ar/impresora-epson-ecotank-l4360-wifi-sistema-continuo/p",
+   "marca": "Epson",
+   "categorias": [
+    "Impresoras",
+    "Sistema continuo"
+   ],
+   "descripcion": "Epson EcoTank L4360 WiFi Sistema Continuo imprime mediante tecnología inyección de tinta micropiezo® de 4 colores (cmyk), con tecnología de inyección bajo demanda y cabezal de impresión precisioncore® 1s.\n\nLa conexión Wi-Fi permite enviar trabajos de impresión de forma inalámbrica.\n\nMarca Epson\n\nModelo EcoTank L4360 WiFi Sistema Continuo\n\nTecnología Inyección de tinta MicroPiezo® de 4 colores (CMYK), con tecnología de inyección bajo demanda y cabezal de impresión PrecisionCore® 1S\n\nVelocidad ISO 15,0 ISO ppm (negro), 8,0 ISO ppm (color), 11 ISO (negro), 5,5 ISO cpm (color)\n\nConexión WiFi",
+   "caracteristicas": {
+    "Tecnología": "Inyección de tinta MicroPiezo® de 4 colores (CMYK), con tecnología de inyección bajo demanda y cabezal de impresión PrecisionCore® 1S",
+    "Resolución": "4800 x 1200 (Maxima)",
+    "Velocidad ISO": "15,0 ISO ppm (negro), 8,0 ISO ppm (color)",
+    "stockensucursal": "0",
+    "IVA": "21%",
+    "Sistemas": "Windows® 11 (64-bit), Windows 10 (64-bit), Windows 8, 8.1 (32-bit, 64-bit), Windows 7 (32-bit, 64-bit), Mac® OS X®¹¹ 10.9.5 – macOS®¹² 14.x, ChromeOS",
+    "Dimensiones": "375 x 580 x 265 mm",
+    "Peso": "5.2 kg",
+    "País": "Filipinas",
+    "Tamaño maximo": "8.5\" x 11\"",
+    "Tipo": "Cama plana / sensor CIS color",
+    "Resolución Óptica": "2400 dpi",
+    "Profundidad bit de color": "Entrada: 48 bits / salida: 24 bits (RGB total)",
+    "Tamaños": "88.9 x 127 mm, 101.6 x 152.4 mm, 127 x 177.8 mm, 203.2 x 254 mm, 215.9 x 279.4 mm, 215.9 x 355.6 mm, A4, A6, media carta, legal, ejecutivo",
+    "Tamaño Máximo": "215.9 x 355.6 mm",
+    "Tipos": "Papel Normal, Blanco Brillante, Papel Fotográfico Brillante, Papel Fotográfico Premium Brillante, Papel Fotográfico Premium Semi-Brillante, Papel Fotográfico Ultra Premium Brillante, Papel para Presentaciones Mate, Papel Premium para Presentaciones Mate, Papel Premium para Presentaciones Mate a Doble Cara, Sobre",
+    "Capacidad": "Alimentación Trasera: 100 hojas de papel normal, 20 hojas de papel fotográfico, 10 sobres",
+    "Voltaje Nominal": "AC 100 V – 240 V",
+    "Frecuencia Nominal": "50 Hz – 60 Hz",
+    "Consumo de Energía": "Aprox. 13 W ISO 24712 (impresión de copia independiente), Aprox. 0.1 W (apagada)"
+   },
+   "precio_desde": 756833.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/168886/198390000981_1.jpg?v=639209348607030000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/168887/198390000981_2.jpg?v=639209348607200000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/168888/198390000981_3.jpg?v=639209348607370000"
+   ],
+   "variantes": [
+    {
+     "sku": "198390000981",
+     "opciones": {},
+     "precio": 756833.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 100,
+     "url": "https://www.diamondcomputacion.com.ar/impresora-epson-ecotank-l4360-wifi-sistema-continuo/p?skuId=3199"
     }
    ]
   },
@@ -17234,7 +17286,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/tp-link-deco-x10-mesh-ax1500-gigabit-pack-1/p?skuId=3187"
     }
    ]
@@ -18753,7 +18805,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/fuente-raptor-volt-80-plus-bronze/p?skuId=3090"
     },
     {
@@ -35098,7 +35150,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/cable-displayport-4k/p?skuId=2427"
     }
    ]
@@ -36027,11 +36079,11 @@
       "Capacidad": "64GB",
       "stockensucursal": "0"
      },
-     "precio": 10700.0,
+     "precio": 21940.0,
      "precio_anterior": null,
-     "disponible": false,
+     "disponible": true,
      "preorden": false,
-     "stock": 0,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/pendrive-kingston-dt70/p?skuId=2240"
     },
     {
@@ -37258,7 +37310,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/placa-de-red-tp-link-de-usb-20-a-rj45-ue200/p?skuId=2189"
     }
    ]
@@ -39423,6 +39475,54 @@
      "preorden": false,
      "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/auricular-hyperx-cloud-mini-blanco-wir-7g8f2aa/p?skuId=2051"
+    }
+   ]
+  },
+  {
+   "titulo": "Impresora Epson EcoTank L5590 Multifunción",
+   "url": "https://www.diamondcomputacion.com.ar/impresora-epson-mf-l5590/p",
+   "marca": "Epson",
+   "categorias": [
+    "Impresoras",
+    "Sistema continuo"
+   ],
+   "descripcion": "Imprimí un trabajo, escaneá un comprobante o sacá una copia desde el mismo equipo. La Epson EcoTank L5590 reúne esas tres funciones.\n\nEpson EcoTank L5590 imprime con tanques recargables y permite digitalizar, copiar o enviar por fax un juego de hojas desde el alimentador de 30 páginas.\n\nLa conexión Wi-Fi o Ethernet permite compartir la multifunción entre varios puestos de trabajo.\n\nMarca Epson\n\nModelo EcoTank L5590\n\nTecnología Inyección de tinta\n\nVelocidad ISO 15 ppm monocromo / 8 ppm color\n\nFunciones Impresión, copia, escaneo y fax\n\nAlimentador automático 30 páginas\n\nConexión Wi-Fi, Ethernet y USB",
+   "caracteristicas": {
+    "Tecnología": "Inyección de tinta",
+    "Resolución": "Hasta 4,800 × 1,200 dpi",
+    "Velocidad": "Hasta 33 ppm",
+    "Velocidad ISO": "15 ppm monocromo / 8 ppm color",
+    "stockensucursal": "0",
+    "IVA": "21",
+    "Sistemas": "Windows 11 / 10 / 8 / 7, macOS v10.9 o superior",
+    "Dimensiones": "37.5 x 34.7 x 23.1 cm",
+    "Peso": "6.4 kg",
+    "garantía": "1 año o 30.000 páginas con el fabricante",
+    "Tipo": "Cama plana / ADF",
+    "Resolución Óptica": "1200 × 2400 dpi",
+    "Profundidad bit de color": "Entrada: 48 bits / salida: 24 bits",
+    "Superficie de Digitalización": "Hasta carta/A4",
+    "Tamaños": "Carta, A4, A5, A6, Oficio, Sobres, Personalizados",
+    "Capacidad": "250 hojas bandeja principal + 30 hojas ADF"
+   },
+   "precio_desde": 866300.0,
+   "moneda": "ARS",
+   "disponible": false,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/164770/Impresora-Epson-L5590-Continua-Multifuncion_46854_1.jpg?v=638951025097830000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/164771/Impresora-Epson-L5590-Continua-Multifuncion_46854_3.jpg?v=638951025098130000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/164772/Impresora-Epson-L5590-Continua-Multifuncion_46854_2.jpg?v=638951025098130000"
+   ],
+   "variantes": [
+    {
+     "sku": "10343973404",
+     "opciones": {},
+     "precio": 866300.0,
+     "precio_anterior": null,
+     "disponible": false,
+     "preorden": false,
+     "stock": 0,
+     "url": "https://www.diamondcomputacion.com.ar/impresora-epson-mf-l5590/p?skuId=2145"
     }
    ]
   },
@@ -42331,7 +42431,7 @@
      "sku": "97855183439",
      "opciones": {
       "Color": "Blanco",
-      "stockensucursal": "0"
+      "stockensucursal": "1"
      },
      "precio": 14400.0,
      "precio_anterior": null,
@@ -46086,7 +46186,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/teclado-gtc-kbg-207-usb/p?skuId=1670"
     }
    ]
@@ -46543,7 +46643,7 @@
     "Elemento": "Condensador desmontable",
     "Patron Polar": "Omnidireccional con cancelación de ruido"
    },
-   "precio_desde": 113000.0,
+   "precio_desde": 122700.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -46558,7 +46658,7 @@
       "Color": "Blanco",
       "stockensucursal": "0"
      },
-     "precio": 113000.0,
+     "precio": 122700.0,
      "precio_anterior": null,
      "disponible": false,
      "preorden": false,
@@ -46575,7 +46675,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/auricular-redragon-zeus-pro-h510-wireless/p?skuId=2568"
     }
    ]
@@ -48137,7 +48237,7 @@
     "Garantía": "5 años (limitada)",
     "IVA": "21"
    },
-   "precio_desde": 13900.0,
+   "precio_desde": 12800.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -48152,7 +48252,7 @@
       "Capacidad": "32GB",
       "stockensucursal": "0"
      },
-     "precio": 13900.0,
+     "precio": 12800.0,
      "precio_anterior": null,
      "disponible": false,
      "preorden": false,
@@ -52308,51 +52408,6 @@
    ]
   },
   {
-   "titulo": "SSD 1.92TB Kingston DC600M SATA",
-   "url": "https://www.diamondcomputacion.com.ar/disco-solido-ssd-kingston-dc600m-1-92tb-sata/p",
-   "marca": "Kingston",
-   "categorias": [
-    "Componentes de PC",
-    "Discos Rígidos",
-    "Sólidos"
-   ],
-   "descripcion": "Renová tu PC o notebook con el Kingston DC600 M. Este SSD se instala en una bahía de 2,5 pulgadas y usa una conexión SATA III.\n\nKingston DC600M es un SSD interno en formato 2.5 pulgadas con interfaz SATA III de 1920 GB.\n\nAlcanza hasta 560 MB/s en lectura y 530 MB/s en escritura. Puede alojar el sistema, programas o archivos.\n\nMarca Kingston\n\nModelo DC600M\n\nInterfaz SATA III\n\nFactor de forma 2.5 pulgadas\n\nCapacidad 1920 GB\n\nMáxima velocidad de lectura 560 MB/s\n\nMáxima velocidad de escritura 530 MB/s\n\nDimensiones 6,99 x 10 x 0,7 cm",
-   "caracteristicas": {
-    "Marca": "Kingston",
-    "Capacidad": "1920 GB",
-    "Interfaz": "SATA III",
-    "Garantía": "3 años",
-    "IVA": "10.5",
-    "Dimensiones": "6,99 x 10 x 0,7 cm",
-    "Factor de forma": "2.5 pulgadas",
-    "Máxima velocidad de lectura": "560MB/s",
-    "Máxima velocidad de escritura": "530MB/s",
-    "MTTF": "2.000.000 horas"
-   },
-   "precio_desde": 3322775.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/160916/354561311233_1.jpg?v=638636537974530000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/160917/354561311233_2.jpg?v=638986459336300000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/160918/354561311233_3.jpg?v=638986459336300000"
-   ],
-   "variantes": [
-    {
-     "sku": "354561311233",
-     "opciones": {
-      "stockensucursal": "0"
-     },
-     "precio": 3322775.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 100,
-     "url": "https://www.diamondcomputacion.com.ar/disco-solido-ssd-kingston-dc600m-1-92tb-sata/p?skuId=1211"
-    }
-   ]
-  },
-  {
    "titulo": "Memoria RAM SODIMM DDR4 3200MHz Hiksemi Hiker",
    "url": "https://www.diamondcomputacion.com.ar/memoria-ram-sodimm-ddr4-3200mhz-hiksemi-hiker/p",
    "marca": "Hiksemi",
@@ -54767,7 +54822,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/toner-alternativo-hp-cf279a/p?skuId=1024"
     }
    ]
@@ -55948,7 +56003,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/cartucho-alternativo-epson-t062-t063/p?skuId=862"
     }
    ]
@@ -59438,7 +59493,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/adaptador-hdmi-a-microhdmi/p?skuId=578"
     }
    ]
@@ -60777,92 +60832,6 @@
      "preorden": false,
      "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/monitor-philips-193v5lhsb255-19-lcd-hd-60hz-5ms/p?skuId=368"
-    }
-   ]
-  },
-  {
-   "titulo": "Monitor Philips 221V8 22\" FHD 75Hz VA",
-   "url": "https://www.diamondcomputacion.com.ar/monitor-philips-221v8-22-va-full-hd-75hz-4ms/p",
-   "marca": "Philips",
-   "categorias": [
-    "Monitores",
-    "Monitores de Oficina"
-   ],
-   "descripcion": "Trabajá con documentos y mirá videos en el Philips 221V8. Tiene una pantalla VA de 22 pulgadas con resolución 1920 x 1080.\n\nPhilips 221V8 combina una pantalla VA de 22 pulgadas con resolución 1920 x 1080.\n\nLa frecuencia de actualización es de 75 Hz.\n\nMarca Philips\n\nModelo 221V8\n\nPulgadas 22 pulgadas\n\nResolución 1920 x 1080\n\nPanel VA\n\nTasa de refresco 75 Hz\n\nTiempo de respuesta 4 ms",
-   "caracteristicas": {
-    "Tipo": "Plano",
-    "Relación de aspecto": "16:9",
-    "Panel": "VA",
-    "Tiempo de respuesta": "4 ms",
-    "Resolución": "1920 x 1080",
-    "Tasa de refresco": "75 Hz",
-    "Pulgadas": "22 pulgadas",
-    "IVA": "21%"
-   },
-   "precio_desde": 176600.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/156851/2222_1.jpg?v=638069061229870000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/156852/2222_2.jpg?v=638852441288100000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/156853/2222_3.jpg?v=638852441288570000"
-   ],
-   "variantes": [
-    {
-     "sku": "2222",
-     "opciones": {
-      "stockensucursal": "0"
-     },
-     "precio": 176600.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://www.diamondcomputacion.com.ar/monitor-philips-221v8-22-va-full-hd-75hz-4ms/p?skuId=365"
-    }
-   ]
-  },
-  {
-   "titulo": "Cooler Gabinete Corsair ICUE QL120 120mm RGB",
-   "url": "https://www.diamondcomputacion.com.ar/cooler-corsair-icue-ql120-rgb-120mm-pwm/p",
-   "marca": "Corsair",
-   "categorias": [
-    "Componentes de PC",
-    "Coolers",
-    "Gabinete"
-   ],
-   "descripcion": "Sumá ventilación e iluminación RGB al gabinete con el Corsair ICUE QL120 120 mm RGB. El ventilador mide 120 x 120 x 25 mm.\n\nLa medida del ventilador es 120 x 120 x 25 mm. El ventilador gira a 525 - 1500 ±10% RPM.\n\nMarca Corsair\n\nModelo ICUE QL120 120mm RGB\n\nDimensión del ventilador 120 x 120 x 25 mm\n\nConexión 4 pines PWM + conector LED 3 pines\n\nVelocidad del ventilador 525 - 1500 ±10% RPM\n\nFlujo de aire máximo 41.8 CFM\n\nNivel de ruido 26 dBA\n\nIluminación RGB\n\nMedida 120mm",
-   "caracteristicas": {
-    "Flujo de aire máximo": "41.8 CFM",
-    "Voltaje de funcionamiento del ventilador": "12V DC",
-    "Dimensión del ventilador": "120 x 120 x 25mm",
-    "Nivel de ruido": "26 dBA",
-    "IVA": "21%",
-    "Conexión": "4 pines PWM + conector LED 3 pines",
-    "Disipación de potencia": "No especificado",
-    "Velocidad del ventilador": "525 - 1500 ±10% RPM",
-    "Iluminación": "RGB"
-   },
-   "precio_desde": 44600.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/156782/413589_1.jpg?v=638024400192630000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/156783/413589_2.jpg?v=639168621454200000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/156784/413589_3.jpg?v=639168621454530000"
-   ],
-   "variantes": [
-    {
-     "sku": "413589",
-     "opciones": {
-      "stockensucursal": "0"
-     },
-     "precio": 44600.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://www.diamondcomputacion.com.ar/cooler-corsair-icue-ql120-rgb-120mm-pwm/p?skuId=349"
     }
    ]
   },
