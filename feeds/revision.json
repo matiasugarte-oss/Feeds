@@ -55,15 +55,15 @@
     }
   },
   "zenseiuy": {
-    "graves": {
-      "Cambio brusco de precio respecto de la corrida anterior": {
+    "graves": {},
+    "avisos": {
+      "Precio cambiado y confirmado (se mantuvo 3 corridas)": {
         "cantidad": 1,
         "ejemplos": [
-          "ACC-ORG-6R · Caja Organizadora para 6 relojes: 1 -> 1500 (se acepta si se mantiene 3 corridas)"
+          "ACC-ORG-6R · Caja Organizadora para 6 relojes: 1 -> 1500"
         ]
       }
-    },
-    "avisos": {}
+    }
   },
   "viaaqua": {
     "graves": {},

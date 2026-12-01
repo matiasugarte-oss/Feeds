@@ -1,53 +1,198 @@
 {
  "tienda": "Viaaqua",
  "url": "https://viaaqua.com",
- "generado": "2026-12-01T15:38:17+00:00",
- "total": 55,
+ "generado": "2026-12-01T18:21:34+00:00",
+ "total": 49,
  "productos": [
   {
-   "titulo": "Facial relajante",
-   "url": "https://viaaqua.com/producto/facial-relajante-gift-card-fisica/",
+   "titulo": "Experiencia ritual de oriente",
+   "url": "https://viaaqua.com/producto/experiencia-ritual-de-oriente-gift-card/",
    "marca": "Viaaqua",
    "categorias": [
-    "Gift Card - Física",
-    "Faciales"
+    "Experiencias",
+    "Experiencias"
    ],
-   "descripcion": "Un facial hidratante que combina el cuidado de la piel, con un profundo momento de relajación.\n\nIncluye un delicado masaje cérvico craneal que ayuda a liberar tensiones y aporta una agradable sensación de bienestar.\n\nLa piel queda hidratada, suave y luminosa, mientras disfrutas de una experiencia pensada para desconectar y relajarte.\n\nServicio exclusivo de VIAAQUA Spa – Víctor Soliño 375, VIAAQUA Punta Carretas",
+   "descripcion": "Una experiencia inspirada en el bienestar oriental que combina cuidado corporal y facial para alcanzar un profundo estado de relajación y armonía.\n\nIncluye Masaje Equilibrio Oriental + Facial Zen, con acceso a nuestra exclusiva Zona de Aguas durante 1 hora previa a la hora del servicio.\n\nServicio exclusivo de VIAAQUA Spa – Víctor Soliño 375, VIAAQUA Punta Carretas",
    "caracteristicas": {},
-   "precio_desde": 2800.0,
+   "precio_desde": 5900.0,
    "moneda": "UYU",
    "disponible": true,
    "imagenes": [
-    "https://viaaqua.com/wp-content/uploads/2026/09/prod.png"
+    "https://viaaqua.com/wp-content/uploads/2026/12/ritual_prod.png"
    ],
    "variantes": [
     {
      "sku": "",
      "opciones": {},
-     "precio": 2800.0,
+     "precio": 5900.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
      "stock": null,
-     "url": "https://viaaqua.com/producto/facial-relajante-gift-card-fisica/"
+     "url": "https://viaaqua.com/producto/experiencia-ritual-de-oriente-gift-card/"
     }
    ]
   },
   {
-   "titulo": "Facial relajante",
-   "url": "https://viaaqua.com/producto/facial-relajante-gift-card/",
+   "titulo": "Experiencia ritual de oriente",
+   "url": "https://viaaqua.com/producto/experiencia-ritual-de-oriente-gift-card-fisica/",
+   "marca": "Viaaqua",
+   "categorias": [
+    "Gift Card - Física",
+    "Experiencias"
+   ],
+   "descripcion": "Una experiencia inspirada en el bienestar oriental que combina cuidado corporal y facial para alcanzar un profundo estado de relajación y armonía.\n\nIncluye Masaje Equilibrio Oriental + Facial Zen, con acceso a nuestra exclusiva Zona de Aguas durante 1 hora previa a la hora del servicio.\n\nServicio exclusivo de VIAAQUA Spa – Víctor Soliño 375, VIAAQUA Punta Carretas",
+   "caracteristicas": {},
+   "precio_desde": 5900.0,
+   "moneda": "UYU",
+   "disponible": true,
+   "imagenes": [
+    "https://viaaqua.com/wp-content/uploads/2026/12/ritual_prod.png"
+   ],
+   "variantes": [
+    {
+     "sku": "",
+     "opciones": {},
+     "precio": 5900.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": null,
+     "url": "https://viaaqua.com/producto/experiencia-ritual-de-oriente-gift-card-fisica/"
+    }
+   ]
+  },
+  {
+   "titulo": "Pies de oriente",
+   "url": "https://viaaqua.com/producto/pies-de-oriente-gift-card/",
+   "marca": "Viaaqua",
+   "categorias": [
+    "Experiencias",
+    "Podología"
+   ],
+   "descripcion": "El momento perfecto para el cuidado y bienestar de tus pies. El spa de pies comienza con un hidromasaje de agua tibia, sales minerales y aromas orientales de sándalo y pimienta. Continúa con un masaje en pies y pantorrillas para aliviar el cansancio y devolverles ligereza. Finaliza con una estética de pies y esmaltado simple o semipermanente.\n\nServicio exclusivo de VIAAQUA Spa – Víctor Soliño 375, VIAAQUA Punta Carretas",
+   "caracteristicas": {},
+   "precio_desde": 2500.0,
+   "moneda": "UYU",
+   "disponible": true,
+   "imagenes": [
+    "https://viaaqua.com/wp-content/uploads/2026/12/pies_prod.png"
+   ],
+   "variantes": [
+    {
+     "sku": "",
+     "opciones": {},
+     "precio": 2500.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": null,
+     "url": "https://viaaqua.com/producto/pies-de-oriente-gift-card/"
+    }
+   ]
+  },
+  {
+   "titulo": "Pies de oriente",
+   "url": "https://viaaqua.com/producto/pies-de-oriente-gift-card-fisica/",
+   "marca": "Viaaqua",
+   "categorias": [
+    "Gift Card - Física",
+    "Spa de pies"
+   ],
+   "descripcion": "El momento perfecto para el cuidado y bienestar de tus pies. El spa de pies comienza con un hidromasaje de agua tibia, sales minerales y aromas orientales de sándalo y pimienta. Continúa con un masaje en pies y pantorrillas para aliviar el cansancio y devolverles ligereza. Finaliza con una estética de pies y esmaltado simple o semipermanente.\n\nServicio exclusivo de VIAAQUA Spa – Víctor Soliño 375, VIAAQUA Punta Carretas",
+   "caracteristicas": {},
+   "precio_desde": 2500.0,
+   "moneda": "UYU",
+   "disponible": true,
+   "imagenes": [
+    "https://viaaqua.com/wp-content/uploads/2026/12/pies_prod.png"
+   ],
+   "variantes": [
+    {
+     "sku": "",
+     "opciones": {},
+     "precio": 2500.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": null,
+     "url": "https://viaaqua.com/producto/pies-de-oriente-gift-card-fisica/"
+    }
+   ]
+  },
+  {
+   "titulo": "Facial Zen",
+   "url": "https://viaaqua.com/producto/facial-zen-gift-card/",
    "marca": "Viaaqua",
    "categorias": [
     "Experiencias",
     "Faciales"
    ],
-   "descripcion": "Un facial hidratante que combina el cuidado de la piel, con un profundo momento de relajación.\n\nIncluye un delicado masaje cérvico craneal que ayuda a liberar tensiones y aporta una agradable sensación de bienestar.\n\nLa piel queda hidratada, suave y luminosa, mientras disfrutas de una experiencia pensada para desconectar y relajarte.\n\nServicio exclusivo de VIAAQUA Spa – Víctor Soliño 375, VIAAQUA Punta Carretas",
+   "descripcion": "Un facial inspirado en técnicas orientales para revitalizar la piel y relajar los sentidos.\n\nUn facial que combina doble limpieza, masaje facial y delicadas maniobras para liberar tensiones y revitalizar la piel.\n\nDurante el servicio, se incorpora un cepillo de drenaje linfático facial que, integrado suavemente al masaje, ayuda a estimular el drenaje y aporta una agradable sensación de bienestar.\n\nUn facial que invita a renovar la piel, recuperar su luminosidad y disfrutar de un profundo momento de relajación.\n\nServicio exclusivo de VIAAQUA Spa – Víctor Soliño 375, VIAAQUA Punta Carretas",
+   "caracteristicas": {},
+   "precio_desde": 3100.0,
+   "moneda": "UYU",
+   "disponible": true,
+   "imagenes": [
+    "https://viaaqua.com/wp-content/uploads/2026/12/facial_prod.png"
+   ],
+   "variantes": [
+    {
+     "sku": "",
+     "opciones": {},
+     "precio": 3100.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": null,
+     "url": "https://viaaqua.com/producto/facial-zen-gift-card/"
+    }
+   ]
+  },
+  {
+   "titulo": "Facial Zen",
+   "url": "https://viaaqua.com/producto/facial-zen-gift-card-fisica/",
+   "marca": "Viaaqua",
+   "categorias": [
+    "Gift Card - Física",
+    "Faciales"
+   ],
+   "descripcion": "Un facial inspirado en técnicas orientales para revitalizar la piel y relajar los sentidos.\n\nUn facial que combina doble limpieza, masaje facial y delicadas maniobras para liberar tensiones y revitalizar la piel.\n\nDurante el servicio, se incorpora un cepillo de drenaje linfático facial que, integrado suavemente al masaje, ayuda a estimular el drenaje y aporta una agradable sensación de bienestar.\n\nUn facial que invita a renovar la piel, recuperar su luminosidad y disfrutar de un profundo momento de relajación.\n\nServicio exclusivo de VIAAQUA Spa – Víctor Soliño 375, VIAAQUA Punta Carretas",
+   "caracteristicas": {},
+   "precio_desde": 3100.0,
+   "moneda": "UYU",
+   "disponible": true,
+   "imagenes": [
+    "https://viaaqua.com/wp-content/uploads/2026/12/facial_prod.png"
+   ],
+   "variantes": [
+    {
+     "sku": "",
+     "opciones": {},
+     "precio": 3100.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": null,
+     "url": "https://viaaqua.com/producto/facial-zen-gift-card-fisica/"
+    }
+   ]
+  },
+  {
+   "titulo": "Masaje equilibrio oriental",
+   "url": "https://viaaqua.com/producto/masaje-equilibrio-oriental-gift-card/",
+   "marca": "Viaaqua",
+   "categorias": [
+    "Experiencias",
+    "Masajes"
+   ],
+   "descripcion": "Una pausa para desconectar y renovar la energía.\n\nUn masaje inspirado en técnicas orientales que combina movimientos suaves y envolventes, estiramientos y maniobras que ayudan a liberar tensiones y relajar profundamente la musculatura.\n\nLas toallas calientes sobre la espalda, las esferas chinas y los aromas orientales de sándalo y pimienta complementan este masaje, creando una sensación cálida y reconfortante que invita a desconectar y disfrutar de un profundo estado de calma y bienestar.\n\nServicio exclusivo de VIAAQUA Spa – Víctor Soliño 375, VIAAQUA Punta Carretas",
    "caracteristicas": {},
    "precio_desde": 2800.0,
    "moneda": "UYU",
    "disponible": true,
    "imagenes": [
-    "https://viaaqua.com/wp-content/uploads/2026/09/prod.png"
+    "https://viaaqua.com/wp-content/uploads/2026/12/masaje_prod.png"
    ],
    "variantes": [
     {
@@ -58,7 +203,36 @@
      "disponible": true,
      "preorden": false,
      "stock": null,
-     "url": "https://viaaqua.com/producto/facial-relajante-gift-card/"
+     "url": "https://viaaqua.com/producto/masaje-equilibrio-oriental-gift-card/"
+    }
+   ]
+  },
+  {
+   "titulo": "Masaje equilibrio oriental",
+   "url": "https://viaaqua.com/producto/masaje-equilibrio-oriental-gift-card-fisica/",
+   "marca": "Viaaqua",
+   "categorias": [
+    "Gift Card - Física",
+    "Masajes"
+   ],
+   "descripcion": "Una pausa para desconectar y renovar la energía.\n\nUn masaje inspirado en técnicas orientales que combina movimientos suaves y envolventes, estiramientos y maniobras que ayudan a liberar tensiones y relajar profundamente la musculatura.\n\nLas toallas calientes sobre la espalda, las esferas chinas y los aromas orientales de sándalo y pimienta complementan este masaje, creando una sensación cálida y reconfortante que invita a desconectar y disfrutar de un profundo estado de calma y bienestar.\n\nServicio exclusivo de VIAAQUA Spa – Víctor Soliño 375, VIAAQUA Punta Carretas",
+   "caracteristicas": {},
+   "precio_desde": 2800.0,
+   "moneda": "UYU",
+   "disponible": true,
+   "imagenes": [
+    "https://viaaqua.com/wp-content/uploads/2026/12/masaje_prod.png"
+   ],
+   "variantes": [
+    {
+     "sku": "",
+     "opciones": {},
+     "precio": 2800.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": null,
+     "url": "https://viaaqua.com/producto/masaje-equilibrio-oriental-gift-card-fisica/"
     }
    ]
   },
@@ -179,238 +353,6 @@
    ]
   },
   {
-   "titulo": "Experiencia Renovación",
-   "url": "https://viaaqua.com/producto/experiencia-renovacion-gift-card/",
-   "marca": "Viaaqua",
-   "categorias": [
-    "Experiencias",
-    "Experiencias"
-   ],
-   "descripcion": "Una combinación perfecta de bienestar: Masaje Manto de calma + Facial de seda, dos experiencias diseñadas para relajar profundamente, revitalizar la piel y reconectar con el cuerpo.\n\nIncluye uso de la zona de aguas y sauna\n\nServicio exclusivo de VIAAQUA Spa – Víctor Soliño 375, VIAAQUA Punta Carretas",
-   "caracteristicas": {},
-   "precio_desde": 4800.0,
-   "moneda": "UYU",
-   "disponible": true,
-   "imagenes": [
-    "https://viaaqua.com/wp-content/uploads/2026/04/experiencia-renovacion.png"
-   ],
-   "variantes": [
-    {
-     "sku": "",
-     "opciones": {},
-     "precio": 4800.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": null,
-     "url": "https://viaaqua.com/producto/experiencia-renovacion-gift-card/"
-    }
-   ]
-  },
-  {
-   "titulo": "Experiencia Renovación",
-   "url": "https://viaaqua.com/producto/experiencia-renovacion-gift-card-fisica/",
-   "marca": "Viaaqua",
-   "categorias": [
-    "Gift Card - Física",
-    "Experiencias"
-   ],
-   "descripcion": "Una combinación perfecta de bienestar: Masaje Manto de calma + Facial de seda, dos experiencias diseñadas para relajar profundamente, revitalizar la piel y reconectar con el cuerpo.\n\nIncluye uso de la zona de aguas y sauna\n\nServicio exclusivo de VIAAQUA Spa – Víctor Soliño 375, VIAAQUA Punta Carretas",
-   "caracteristicas": {},
-   "precio_desde": 4800.0,
-   "moneda": "UYU",
-   "disponible": true,
-   "imagenes": [
-    "https://viaaqua.com/wp-content/uploads/2026/04/experiencia-renovacion.png"
-   ],
-   "variantes": [
-    {
-     "sku": "",
-     "opciones": {},
-     "precio": 4800.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": null,
-     "url": "https://viaaqua.com/producto/experiencia-renovacion-gift-card-fisica/"
-    }
-   ]
-  },
-  {
-   "titulo": "Spa de pies Zen",
-   "url": "https://viaaqua.com/producto/spa-de-pies-zen-gift-card/",
-   "marca": "Viaaqua",
-   "categorias": [
-    "Experiencias",
-    "Podología"
-   ],
-   "descripcion": "El momento perfecto para la salud y belleza de tus pies. El ritual se desarrolla sobre nuestro majestuoso sillón masajeador, iniciando con un baño de pies con hierbas y sales minerales. Seguido de un masaje con aceites esenciales inspirado en técnicas de reflexología. Y finaliza con una estética de pies, con esmaltado simple o semi permanente.\n\nServicio exclusivo de VIAAQUA Spa – Víctor Soliño 375, VIAAQUA Punta Carretas",
-   "caracteristicas": {},
-   "precio_desde": 2000.0,
-   "moneda": "UYU",
-   "disponible": true,
-   "imagenes": [
-    "https://viaaqua.com/wp-content/uploads/2026/04/spa-de-pies-zen.png"
-   ],
-   "variantes": [
-    {
-     "sku": "",
-     "opciones": {},
-     "precio": 2000.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": null,
-     "url": "https://viaaqua.com/producto/spa-de-pies-zen-gift-card/"
-    }
-   ]
-  },
-  {
-   "titulo": "Spa de pies Zen",
-   "url": "https://viaaqua.com/producto/spa-de-pies-zen-gift-card-fisica/",
-   "marca": "Viaaqua",
-   "categorias": [
-    "Gift Card - Física",
-    "Spa de pies"
-   ],
-   "descripcion": "El momento perfecto para la salud y belleza de tus pies. El ritual se desarrolla sobre nuestro majestuoso sillón masajeador, iniciando con un baño de pies con hierbas y sales minerales. Seguido de un masaje con aceites esenciales inspirado en técnicas de reflexología. Y finaliza con una estética de pies, con esmaltado simple o semi permanente.\n\nServicio exclusivo de VIAAQUA Spa – Víctor Soliño 375, VIAAQUA Punta Carretas",
-   "caracteristicas": {},
-   "precio_desde": 2000.0,
-   "moneda": "UYU",
-   "disponible": true,
-   "imagenes": [
-    "https://viaaqua.com/wp-content/uploads/2026/04/spa-de-pies-zen.png"
-   ],
-   "variantes": [
-    {
-     "sku": "",
-     "opciones": {},
-     "precio": 2000.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": null,
-     "url": "https://viaaqua.com/producto/spa-de-pies-zen-gift-card-fisica/"
-    }
-   ]
-  },
-  {
-   "titulo": "Facial de seda",
-   "url": "https://viaaqua.com/producto/facial-de-seda-gift-card/",
-   "marca": "Viaaqua",
-   "categorias": [
-    "Experiencias",
-    "Faciales"
-   ],
-   "descripcion": "Luminosidad, hidratación y una experiencia de relax total para vos.\n\nUn tratamiento que combina técnicas ancestrales con movimientos fluidos para armonizar piel, mente y energía.\n\nDesde el primer momento, la experiencia envuelve con aromaterapia de jazmín, preparando cuerpo y mente para un cuidado profundo.\n\nLa sesión incluye limpieza, masaje drenante con técnica guasha, mascarilla revitalizante y un cierre hidratante con relajación cervical.\n\nEs ideal para pieles con signos de cansancio y fatiga que buscan recuperar luz y vitalidad.\n\nServicio exclusivo de VIAAQUA Spa – Víctor Soliño 375, VIAAQUA Punta Carretas",
-   "caracteristicas": {},
-   "precio_desde": 2590.0,
-   "moneda": "UYU",
-   "disponible": true,
-   "imagenes": [
-    "https://viaaqua.com/wp-content/uploads/2026/04/facial-de-seda.png"
-   ],
-   "variantes": [
-    {
-     "sku": "",
-     "opciones": {},
-     "precio": 2590.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": null,
-     "url": "https://viaaqua.com/producto/facial-de-seda-gift-card/"
-    }
-   ]
-  },
-  {
-   "titulo": "Facial de seda",
-   "url": "https://viaaqua.com/producto/facial-de-seda-gift-card-fisica/",
-   "marca": "Viaaqua",
-   "categorias": [
-    "Gift Card - Física",
-    "Faciales"
-   ],
-   "descripcion": "Luminosidad, hidratación y una experiencia de relax total para vos.\n\nUn tratamiento que combina técnicas ancestrales con movimientos fluidos para armonizar piel, mente y energía.\n\nDesde el primer momento, la experiencia envuelve con aromaterapia de jazmín, preparando cuerpo y mente para un cuidado profundo.\n\nLa sesión incluye limpieza, masaje drenante con técnica guasha, mascarilla revitalizante y un cierre hidratante con relajación cervical.\n\nEs ideal para pieles con signos de cansancio y fatiga que buscan recuperar luz y vitalidad.\n\nServicio exclusivo de VIAAQUA Spa – Víctor Soliño 375, VIAAQUA Punta Carretas",
-   "caracteristicas": {},
-   "precio_desde": 2590.0,
-   "moneda": "UYU",
-   "disponible": true,
-   "imagenes": [
-    "https://viaaqua.com/wp-content/uploads/2026/04/facial-de-seda.png"
-   ],
-   "variantes": [
-    {
-     "sku": "",
-     "opciones": {},
-     "precio": 2590.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": null,
-     "url": "https://viaaqua.com/producto/facial-de-seda-gift-card-fisica/"
-    }
-   ]
-  },
-  {
-   "titulo": "Masaje Manto de calma",
-   "url": "https://viaaqua.com/producto/masaje-manto-de-calma-gift-card/",
-   "marca": "Viaaqua",
-   "categorias": [
-    "Experiencias",
-    "Masajes"
-   ],
-   "descripcion": "Masaje sensorial para soltar, desconectar y volver a vos.\n\nEste masaje consiste en un ritual relajante que combina aromaterapia, movimientos lentos y estímulos sensoriales para llevarte a un estado de serenidad total.\n\nA través de técnicas suaves, cambios sutils de temperatura y el uso de elementos como pinceles y toallas tibias, este masaje invita a bajar el ritmo y reconectar con tu mejor versión.\n\nIdeal para reducir el estrés, calmar la mente y regalarse una pausa real.\n\nServicio exclusivo de VIAAQUA Spa – Víctor Soliño 375, VIAAQUA Punta Carretas",
-   "caracteristicas": {},
-   "precio_desde": 2490.0,
-   "moneda": "UYU",
-   "disponible": true,
-   "imagenes": [
-    "https://viaaqua.com/wp-content/uploads/2026/04/masaje-manto-de-calma.png"
-   ],
-   "variantes": [
-    {
-     "sku": "",
-     "opciones": {},
-     "precio": 2490.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": null,
-     "url": "https://viaaqua.com/producto/masaje-manto-de-calma-gift-card/"
-    }
-   ]
-  },
-  {
-   "titulo": "Masaje Manto de calma",
-   "url": "https://viaaqua.com/producto/masaje-manto-de-calma-gift-card-fisica/",
-   "marca": "Viaaqua",
-   "categorias": [
-    "Gift Card - Física",
-    "Masajes"
-   ],
-   "descripcion": "Masaje sensorial para soltar, desconectar y volver a vos.\n\nEste masaje consiste en un ritual relajante que combina aromaterapia, movimientos lentos y estímulos sensoriales para llevarte a un estado de serenidad total.\n\nA través de técnicas suaves, cambios sutils de temperatura y el uso de elementos como pinceles y toallas tibias, este masaje invita a bajar el ritmo y reconectar con tu mejor versión.\n\nIdeal para reducir el estrés, calmar la mente y regalarse una pausa real.\n\nServicio exclusivo de VIAAQUA Spa – Víctor Soliño 375, VIAAQUA Punta Carretas",
-   "caracteristicas": {},
-   "precio_desde": 2490.0,
-   "moneda": "UYU",
-   "disponible": true,
-   "imagenes": [
-    "https://viaaqua.com/wp-content/uploads/2026/04/masaje-manto-de-calma.png"
-   ],
-   "variantes": [
-    {
-     "sku": "",
-     "opciones": {},
-     "precio": 2490.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": null,
-     "url": "https://viaaqua.com/producto/masaje-manto-de-calma-gift-card-fisica/"
-    }
-   ]
-  },
-  {
    "titulo": "Masaje Recovery",
    "url": "https://viaaqua.com/producto/masaje-recovery-gift-card/",
    "marca": "Viaaqua",
@@ -465,64 +407,6 @@
      "preorden": false,
      "stock": null,
      "url": "https://viaaqua.com/producto/masaje-recovery-gift-card-fisica/"
-    }
-   ]
-  },
-  {
-   "titulo": "Facial Power Lift",
-   "url": "https://viaaqua.com/producto/facial-power-lift-gift-card/",
-   "marca": "Viaaqua",
-   "categorias": [
-    "Experiencias",
-    "Tratamientos"
-   ],
-   "descripcion": "Llega a VIAAQUA Spa el nuevo FACIAL Power Lift con Exosomas\n\nEl facial que tu piel estaba esperando.\n\nPower Lift con Exosomas es un tratamiento avanzado que activa la regeneración natural de tu piel desde la primera sesión.\n\nEs ideal para hombres y mujeres que quieren una piel más firme, luminosa y rejuvenecida, sin procedimientos invasivos.\n\nLos exosomas trabajan como mensajeros celulares que reparan, fortalecen y revitalizan la piel en profundidad, mientras el Dermapen potencia la absorción de los activos y acelera los resultados.\n\nServicio exclusivo de VIAAQUA Spa (ubicado en Victor Soliño 375, VIAAQUA Punta Carretas)",
-   "caracteristicas": {},
-   "precio_desde": 14200.0,
-   "moneda": "UYU",
-   "disponible": true,
-   "imagenes": [
-    "https://viaaqua.com/wp-content/uploads/2025/12/imagen-de-producto.png"
-   ],
-   "variantes": [
-    {
-     "sku": "",
-     "opciones": {},
-     "precio": 14200.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": null,
-     "url": "https://viaaqua.com/producto/facial-power-lift-gift-card/"
-    }
-   ]
-  },
-  {
-   "titulo": "Facial Power Lift",
-   "url": "https://viaaqua.com/producto/facial-power-lift-gift-card-fisica/",
-   "marca": "Viaaqua",
-   "categorias": [
-    "Gift Card - Física",
-    "Tratamientos"
-   ],
-   "descripcion": "Llega a VIAAQUA Spa el nuevo FACIAL Power Lift con Exosomas\n\nEl facial que tu piel estaba esperando.\n\nPower Lift con Exosomas es un tratamiento avanzado que activa la regeneración natural de tu piel desde la primera sesión.\n\nEs ideal para hombres y mujeres que quieren una piel más firme, luminosa y rejuvenecida, sin procedimientos invasivos.\n\nLos exosomas trabajan como mensajeros celulares que reparan, fortalecen y revitalizan la piel en profundidad, mientras el Dermapen potencia la absorción de los activos y acelera los resultados.\n\nServicio exclusivo de VIAAQUA Spa (ubicado en Victor Soliño 375, VIAAQUA Punta Carretas)",
-   "caracteristicas": {},
-   "precio_desde": 14200.0,
-   "moneda": "UYU",
-   "disponible": true,
-   "imagenes": [
-    "https://viaaqua.com/wp-content/uploads/2025/12/imagen-de-producto.png"
-   ],
-   "variantes": [
-    {
-     "sku": "",
-     "opciones": {},
-     "precio": 14200.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": null,
-     "url": "https://viaaqua.com/producto/facial-power-lift-gift-card-fisica/"
     }
    ]
   },
@@ -1161,64 +1045,6 @@
      "preorden": false,
      "stock": null,
      "url": "https://viaaqua.com/producto/masaje-relax-gift-card/"
-    }
-   ]
-  },
-  {
-   "titulo": "Tratamiento Adipo Out",
-   "url": "https://viaaqua.com/producto/tratamiento-adipo-out-gift-card/",
-   "marca": "Viaaqua",
-   "categorias": [
-    "Experiencias",
-    "Tratamientos"
-   ],
-   "descripcion": "Nuevo tratamiento corporal que combina la aplicación de productos con potente acción modeladora y anticelulítica que actúa sobre la adiposidad localizada mejorando la circulación y elasticidad de la piel, devolviendo la firmeza e hidratación.\n\nTratamiento de 12 sesiones, apto tanto para hombres como para mujeres.\n\nServicio exclusivo de VIAAQUA Spa (ubicado en Victor Soliño 375, VIAAQUA Punta Carretas)",
-   "caracteristicas": {},
-   "precio_desde": 37450.0,
-   "moneda": "UYU",
-   "disponible": true,
-   "imagenes": [
-    "https://viaaqua.com/wp-content/uploads/2025/01/producto_adipo.jpg"
-   ],
-   "variantes": [
-    {
-     "sku": "",
-     "opciones": {},
-     "precio": 37450.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": null,
-     "url": "https://viaaqua.com/producto/tratamiento-adipo-out-gift-card/"
-    }
-   ]
-  },
-  {
-   "titulo": "Tratamiento Adipo Out",
-   "url": "https://viaaqua.com/producto/tratamiento-adipo-out-gift-card-fisica/",
-   "marca": "Viaaqua",
-   "categorias": [
-    "Gift Card - Física",
-    "Tratamientos"
-   ],
-   "descripcion": "Nuevo tratamiento corporal que combina la aplicación de productos con potente acción modeladora y anticelulítica que actúa sobre la adiposidad localizada mejorando la circulación y elasticidad de la piel, devolviendo la firmeza e hidratación.\n\nTratamiento de 12 sesiones, apto tanto para hombres como para mujeres.\n\nServicio exclusivo de VIAAQUA Spa (ubicado en Victor Soliño 375, VIAAQUA Punta Carretas)",
-   "caracteristicas": {},
-   "precio_desde": 37450.0,
-   "moneda": "UYU",
-   "disponible": true,
-   "imagenes": [
-    "https://viaaqua.com/wp-content/uploads/2025/01/producto_adipo.jpg"
-   ],
-   "variantes": [
-    {
-     "sku": "",
-     "opciones": {},
-     "precio": 37450.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": null,
-     "url": "https://viaaqua.com/producto/tratamiento-adipo-out-gift-card-fisica/"
     }
    ]
   },

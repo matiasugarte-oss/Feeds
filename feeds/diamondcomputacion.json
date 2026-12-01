@@ -1,8 +1,8 @@
 {
  "tienda": "Diamond Computacion",
  "url": "https://www.diamondcomputacion.com.ar",
- "generado": "2026-12-01T15:39:05+00:00",
- "total": 1379,
+ "generado": "2026-12-01T18:22:10+00:00",
+ "total": 1377,
  "productos": [
   {
    "titulo": "Carry Disk Netmak NM-CASEAL 2.5\" SATA",
@@ -1114,7 +1114,7 @@
      "sku": "4713218465405",
      "opciones": {
       "Capacidad": "64GB Negro",
-      "stockensucursal": "0"
+      "stockensucursal": "1"
      },
      "precio": 19100.0,
      "precio_anterior": null,
@@ -2438,7 +2438,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 99999,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/memoria-ram-ddr4-3200mhz-kingston/p?skuId=560"
     },
     {
@@ -8186,61 +8186,6 @@
    ]
   },
   {
-   "titulo": "Notebook Lenovo ThinkBook 16 Intel Core 5 210H 8GB 512GB",
-   "url": "https://www.diamondcomputacion.com.ar/notebook-lenovo-thinkbook-16-intel-core-5-210h-8gb-512gb/p",
-   "marca": "Lenovo",
-   "categorias": [
-    "Notebooks",
-    "Intel"
-   ],
-   "descripcion": "Notebook Lenovo ThinkBook 16 Intel Core 5 210H 8GB 512 GB combina 8 GB de RAM y un SSD de 512 GB.\n\nLa configuración incluye una pantalla de 16 pulgadas.\n\nMarca Lenovo\n\nMarca del procesador Intel\n\nMemoria RAM 8 GB\n\nAlmacenamiento SSD 512 GB\n\nTamaño 16 pulgadas\n\nResolución 1920 x 1200",
-   "caracteristicas": {
-    "Tamaño": "16 pulgadas",
-    "Tipo": "IPS",
-    "Tasa de refresco": "60 Hz",
-    "Resolución": "1920 x 1200",
-    "IVA": "10.5%",
-    "stockensucursal": "0",
-    "Capacidad SSD": "512 GB",
-    "Capacidad": "8 GB",
-    "Marca Procesador": "Intel",
-    "Modelo": "Core 5 210H",
-    "Núcleos": "8 (4 P-core + 4 E-core)",
-    "Integrados": "Sí",
-    "Marca": "Intel",
-    "HDMI": "1 x HDMI, hasta 4096 x 2160 a 60 Hz",
-    "USB Tipo A": "2 x USB-A de 5 Gbps; uno Always On",
-    "USB Tipo C": "1 x USB-C de 10 Gbps con PD 45 - 65 W y DisplayPort 1.4\n1 x Thunderbolt 4",
-    "Tarjeta SD": "Lector SD",
-    "Ethernet": "1 x RJ45",
-    "Jack 3.5mm": "1 x combinado de auriculares y micrófono de 3.5 mm",
-    "Wifi": "Sí",
-    "Bluetooth": "Sí",
-    "Cámara Web": "Full HD 1080p con obturador de privacidad",
-    "Micrófono": "Sí, doble micrófono"
-   },
-   "precio_desde": 1787804.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169704/sku3515foto01.png?v=639281929498900000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169705/sku3515foto02.png?v=639281929500630000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169706/sku3515foto03.png?v=639281929502970000"
-   ],
-   "variantes": [
-    {
-     "sku": "198155963377",
-     "opciones": {},
-     "precio": 1787804.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 100,
-     "url": "https://www.diamondcomputacion.com.ar/notebook-lenovo-thinkbook-16-intel-core-5-210h-8gb-512gb/p?skuId=3515"
-    }
-   ]
-  },
-  {
    "titulo": "Placa de video Arktek Radeon RX 550 4GB",
    "url": "https://www.diamondcomputacion.com.ar/placa-de-video-arktek-radeon-rx-550-4gb/p",
    "marca": "Genérico",
@@ -8525,7 +8470,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/joystick-raptor-apex-pc-ps3-switch-wireless-white/p?skuId=3505"
     }
    ]
@@ -14115,7 +14060,7 @@
       "Color": "Amarillo",
       "stockensucursal": "0"
      },
-     "precio": 27600.0,
+     "precio": 25900.0,
      "precio_anterior": null,
      "disponible": false,
      "preorden": false,
@@ -17289,7 +17234,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/tp-link-deco-x10-mesh-ax1500-gigabit-pack-1/p?skuId=3187"
     }
    ]
@@ -18179,7 +18124,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/mouse-pad-netmak-nm-foam-con-apoya-mu-eca/p?skuId=3128"
     }
    ]
@@ -21121,45 +21066,6 @@
      "preorden": false,
      "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/repetidor-tp-link-re305-dual-band-ac1200/p?skuId=2995"
-    }
-   ]
-  },
-  {
-   "titulo": "Memoria Ram Sodimm 16GB DDR5 5600MHZ Adata",
-   "url": "https://www.diamondcomputacion.com.ar/ram-16gb-ddr5-5600mhz-adata-sodimm/p",
-   "marca": "Adata",
-   "categorias": [
-    "Componentes de PC",
-    "Memorias Ram",
-    "Notebook"
-   ],
-   "descripcion": "Dale más espacio a tus aplicaciones con la ADATA AD5S560016G-S. Suma 16 GB DDR5 a tu notebook compatible y trabaja a 5.600 MT/s.\n\nADATA AD5S560016G-S ofrece 16 GB DDR5 a 5.600 MT/s en un módulo SO-DIMM compacto.\n\nLa referencia corresponde a la versión de 16 GB de la serie para notebooks y mini PC con ranura DDR5 SO-DIMM.\n\nMarca ADATA\n\nModelo AD5S560016G-S\n\nTipo de memoria DDR5\n\nCapacidad 16 GB\n\nVelocidad 5.600 MT/s\n\nFormato SO-DIMM",
-   "caracteristicas": {
-    "Marca": "ADATA",
-    "Capacidad": "16GB",
-    "IVA": "10.5%",
-    "Tipo": "DDR5",
-    "Velocidad": "5600MHz",
-    "RGB": "No"
-   },
-   "precio_desde": 642225.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167687/4711085941107_1.png?v=639162855186000000"
-   ],
-   "variantes": [
-    {
-     "sku": "4711085941107",
-     "opciones": {
-      "stockensucursal": "0"
-     },
-     "precio": 642225.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 99999,
-     "url": "https://www.diamondcomputacion.com.ar/ram-16gb-ddr5-5600mhz-adata-sodimm/p?skuId=2994"
     }
    ]
   },
@@ -24403,6 +24309,51 @@
      "preorden": false,
      "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/placa-de-video-msi-rtx-5050-gaming-oc-8g/p?skuId=2807"
+    }
+   ]
+  },
+  {
+   "titulo": "Placa de video MSI GeForce RTX 5060 Ti Gaming Trio OC 8GB",
+   "url": "https://www.diamondcomputacion.com.ar/placa-de-video-msi-rtx-5060ti-gaming-trio-oc-8g/p",
+   "marca": "MSI",
+   "categorias": [
+    "Componentes de PC",
+    "Placas de Video",
+    "Nvidia"
+   ],
+   "descripcion": "Sumá gráficos dedicados a tu PC con la MSI GeForce RTX 5060 Ti Gaming Trio OC. Tiene 8 GB de memoria de video para juegos y aplicaciones compatibles.\n\nMSI GeForce RTX 5060 Ti Gaming Trio OC lleva 8 GB GDDR7 de memoria de video para el procesamiento gráfico.\n\nLa alimentación de la placa usa 1 x 16 pines.\n\nMarca MSI\n\nModelo GeForce RTX 5060 Ti Gaming Trio OC\n\nMemoria de video 8 GB\n\nTipo de memoria GDDR7\n\nConectores de alimentación 1 x 16 pines\n\nFuente recomendada 600 W\n\nHDMI 1\n\nDisplayPort 3",
+   "caracteristicas": {
+    "Modelo": "MSI RTX 5060TI GAMING TRIO OC 8G",
+    "Memoria de video": "8GB",
+    "Tipo de memoria": "GDDR7",
+    "Velocidad de memoria": "28 Gbps",
+    "Interfaz de memoria": "PCI Express® Gen 5",
+    "IVA": "10.5%",
+    "Resolución máxima": "7680 x 4320",
+    "Fuente recomendada": "600 W",
+    "Conectores de alimentación": "1 x 16 pines",
+    "CUDA Cores": "4608",
+    "HDMI": "1",
+    "Displayport": "3"
+   },
+   "precio_desde": 1430903.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167112/4711377341394_1.png?v=639098884576430000"
+   ],
+   "variantes": [
+    {
+     "sku": "4711377341394",
+     "opciones": {
+      "stockensucursal": "0"
+     },
+     "precio": 1430903.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 100,
+     "url": "https://www.diamondcomputacion.com.ar/placa-de-video-msi-rtx-5060ti-gaming-trio-oc-8g/p?skuId=2805"
     }
    ]
   },
@@ -45887,50 +45838,6 @@
    ]
   },
   {
-   "titulo": "Procesador AMD Ryzen 5 7600X",
-   "url": "https://www.diamondcomputacion.com.ar/procesador-amd-ryzen5-7600x/p",
-   "marca": "AMD",
-   "categorias": [
-    "Componentes de PC",
-    "Procesadores",
-    "AMD"
-   ],
-   "descripcion": "Armá tu PC con el AMD Ryzen 5 7600X y sus 6 núcleos y 12 hilos. Es una base para navegar, trabajar con documentos y alternar entre aplicaciones.\n\nUsa el zócalo AM5 y alcanza hasta 5.3 GHz.\n\nMarca AMD\n\nModelo Ryzen 5 7600X\n\nZócalo AM5\n\nCantidad de núcleos 6\n\nCantidad de subprocesos 12\n\nVelocidad máxima 5.3 GHz\n\nGráficos integrados No\n\nCooler incluido No\n\nTDP 105 W",
-   "caracteristicas": {
-    "Modelo": "Ryzen 5 7600X",
-    "Velocidad mínima": "4.7 GHz",
-    "Velocidad máxima": "5.3 GHz",
-    "Cantidad de núcleos": "6",
-    "Cantidad de subprocesos": "12",
-    "Cooler Stock": "No",
-    "IVA": "10.5%",
-    "Graficos Integrados": "No",
-    "stockensucursal": "0",
-    "Caché": "32 MB",
-    "TDP": "105 W",
-    "Zocalo": "AM5"
-   },
-   "precio_desde": 583078.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/162795/76004_1.jpg?v=638839607446770000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/162796/76004_3.jpg?v=638839607446770000"
-   ],
-   "variantes": [
-    {
-     "sku": "76004",
-     "opciones": {},
-     "precio": 583078.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 10,
-     "url": "https://www.diamondcomputacion.com.ar/procesador-amd-ryzen5-7600x/p?skuId=1685"
-    }
-   ]
-  },
-  {
    "titulo": "Kit GTC CBG-025N Teclado y Mouse RGB Negro",
    "url": "https://www.diamondcomputacion.com.ar/teclado-y-mouse-gtc-gamer-cbg-025n-negro-rgb/p",
    "marca": "GTC",
@@ -46636,7 +46543,7 @@
     "Elemento": "Condensador desmontable",
     "Patron Polar": "Omnidireccional con cancelación de ruido"
    },
-   "precio_desde": 122700.0,
+   "precio_desde": 113000.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -46651,7 +46558,7 @@
       "Color": "Blanco",
       "stockensucursal": "0"
      },
-     "precio": 122700.0,
+     "precio": 113000.0,
      "precio_anterior": null,
      "disponible": false,
      "preorden": false,
@@ -48230,7 +48137,7 @@
     "Garantía": "5 años (limitada)",
     "IVA": "21"
    },
-   "precio_desde": 12800.0,
+   "precio_desde": 13900.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -48245,7 +48152,7 @@
       "Capacidad": "32GB",
       "stockensucursal": "0"
      },
-     "precio": 12800.0,
+     "precio": 13900.0,
      "precio_anterior": null,
      "disponible": false,
      "preorden": false,
@@ -58918,7 +58825,7 @@
     "Cantidad de botones": "3",
     "Peso": "85 g"
    },
-   "precio_desde": 6100.0,
+   "precio_desde": 5700.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -58972,7 +58879,7 @@
       "Color": "Negro",
       "stockensucursal": "0"
      },
-     "precio": 6100.0,
+     "precio": 5700.0,
      "precio_anterior": null,
      "disponible": false,
      "preorden": false,
@@ -62309,7 +62216,7 @@
      "sku": "484561",
      "opciones": {
       "Capacidad": "1TB",
-      "stockensucursal": "0"
+      "stockensucursal": "1"
      },
      "precio": 225000.0,
      "precio_anterior": null,
