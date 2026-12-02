@@ -5267,7 +5267,7 @@ Características:
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo2_2ce6fa74-0d15-4868-ab29-61c20d61dc87.png?v=1794251371</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo3_45e2a7d4-de1f-4f9f-a8ee-29f2d4b851d4.png?v=1794252277</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo4_a91336d6-3b4c-488f-8220-0a00fb728ba5.png?v=1794252365</g:additional_image_link>
-      <g:availability>out_of_stock</g:availability>
+      <g:availability>in_stock</g:availability>
       <g:price>1190.00 UYU</g:price>
       <g:sale_price>990.00 UYU</g:sale_price>
       <g:brand>Clara (Yiwu Mayhome Import&amp;export Co.,ltd) (0.0 Unidades - 153,34 $)</g:brand>
@@ -11917,7 +11917,7 @@ La colocación tiene dos pasos: colocá una pestaña a cada lado de la nariz y d
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo1_76cb13c7-b279-4544-8676-31eb7fae45af.png?v=1794581081</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo3_f5132243-2c31-47de-8bba-d7494b1a8e7e.png?v=1794581489</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo2_cfd6ae91-969b-4a6c-af53-89d7f1407215.png?v=1794581076</g:additional_image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>2690.00 UYU</g:price>
       <g:sale_price>1990.00 UYU</g:sale_price>
       <g:brand>MilGenial Uruguay</g:brand>
@@ -25688,8 +25688,6 @@ Comprar un calzado de invierno es confiar en él cuando el clima no perdona. Las
 
 --ap-stone: #F2F2F2;
 
---ap-white: #FFFFFF;
-
 --ap-dark: #202522;
 
 --ap-muted: #656B67;
@@ -25717,6 +25715,8 @@ Comprar un calzado de invierno es confiar en él cuando el clima no perdona. Las
 #aqua-pure h4 { font-family: 'Manrope', 'Nunito', sans-serif; color: var(--ap-dark); line-height: 1.2; letter-spacing: -.035em;
 
 #aqua-pure img { display: block; width: 100%; height: auto; max-width: 100%; object-fit: contain; background: transparent;
+
+#aqua-pure button,
 
 -webkit-tap-highlight-color: transparent;
 
@@ -25751,6 +25751,8 @@ Comprar un calzado de invierno es confiar en él cuando el clima no perdona. Las
 @keyframes apStatusEntrance {
 
 @keyframes apNumberPulse {
+
+@keyframes apResultsText { from { opacity: 0; transform: translateY(12px);
 
 03. PRESENTACIÓN PRINCIPAL
 
@@ -25788,21 +25790,13 @@ CONEXIONES SVG ANIMADAS
 
 #aqua-pure.ap-line-flow { fill: none; stroke: var(--ap-green); stroke-width: 1.9; stroke-linecap: round; stroke-dasharray: 16 84; animation: apLineFlow 2.8s linear infinite;
 
-#aqua-pure.ap-line-pulse { fill: none; stroke: var(--ap-green); stroke-width: 1.4; animation: apEndpointPulse 2.8s ease-out infinite;
-
-05. TOD</g:description>
+#aqua-pure.ap-line-pulse { fill: none; stroke: var(--ap-green); stro</g:description>
       <g:link>https://milgenialuruguay.com/products/cabezal-de-ducha-con-filtro-purificador-aqua-pure-milgenial?variant=52542128128314</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/Generated_Image_March_03_2026_-_11_56AM_jpg.jpg?v=1772550250</g:image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/002_06ced092-aa62-40e7-8832-2d124a3b4ca6.jpg?v=1783290195</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/0001.png?v=1783288528</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/002.png?v=1783288528</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/Generated_Image_March_03_2026_-_12_02PM_jpg.jpg?v=1772550250</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/001_deedc94f-bccb-449a-8e53-8cf358e17814.jpg?v=1783290196</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/003.jpg?v=1783290195</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/cabezal.png?v=1783360457</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/H2c44fe14824e46ba86ddc5d7a1c2228d1.jpg?v=1772550250</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/infografia_beneficios-dd4a47f4-1976-40ee-bf02-66296814b71a.jpg?v=1783288108</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/H7f60d728a83e40d6a77b220602cd0a69X.jpg?v=1772550250</g:additional_image_link>
+      <g:image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/portada_1a037845-0c84-4c46-b4ed-21badfb0e074.png?v=1796218497</g:image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo5_867562c7-793b-46f6-8233-4f25eb51906a.png?v=1796218497</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo6_eb144bf8-1baf-470c-9bc9-3491323c2e60.png?v=1796218498</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo7_17baace7-fab6-4930-b386-a38928433e37.png?v=1796220618</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/medidas_16a77c78-753f-4af8-8f93-c8855c108d36.png?v=1796220619</g:additional_image_link>
       <g:availability>in_stock</g:availability>
       <g:price>3490.00 UYU</g:price>
       <g:sale_price>2490.00 UYU</g:sale_price>
@@ -25815,7 +25809,7 @@ CONEXIONES SVG ANIMADAS
       <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#aqua-pure figure { margin</g:attribute_name><g:attribute_value>0</g:attribute_value></g:product_detail>
       <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#aqua-pure p { color</g:attribute_name><g:attribute_value>var(--ap-muted)</g:attribute_value></g:product_detail>
       <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#aqua-pure svg { display</g:attribute_name><g:attribute_value>block; flex-shrink: 0</g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#aqua-pure button { font-family</g:attribute_name><g:attribute_value>inherit</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#aqua-pure summary { font-family</g:attribute_name><g:attribute_value>inherit</g:attribute_value></g:product_detail>
       <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#aqua-pure strong { font-weight</g:attribute_name><g:attribute_value>800</g:attribute_value></g:product_detail>
       <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#aqua-pure.ap-green { color</g:attribute_name><g:attribute_value>var(--ap-green)</g:attribute_value></g:product_detail>
       <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#aqua-pure.ap-section { margin-top</g:attribute_name><g:attribute_value>64px; background: transparent</g:attribute_value></g:product_detail>
@@ -25835,12 +25829,12 @@ CONEXIONES SVG ANIMADAS
       <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>100% { transform</g:attribute_name><g:attribute_value>scale(1)</g:attribute_value></g:product_detail>
       <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>0%, 100% { box-shadow</g:attribute_name><g:attribute_value>0 0 0 0 rgba(13,139,72,0)</g:attribute_value></g:product_detail>
       <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>50% { box-shadow</g:attribute_name><g:attribute_value>0 0 0 6px rgba(13,139,72,.08)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>} to { opacity</g:attribute_name><g:attribute_value>1; transform: translateY(0)</g:attribute_value></g:product_detail>
       <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#aqua-pure.ap-hero { position</g:attribute_name><g:attribute_value>relative; text-align: center; background: transparent</g:attribute_value></g:product_detail>
       <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#aqua-pure.ap-hero-content { max-width</g:attribute_name><g:attribute_value>790px; margin: 0 auto</g:attribute_value></g:product_detail>
       <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#aqua-pure.ap-hero h2 strong { color</g:attribute_name><g:attribute_value>var(--ap-green); font-weight: 800</g:attribute_value></g:product_detail>
       <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#aqua-pure.ap-underlined { position</g:attribute_name><g:attribute_value>relative; display: inline-block</g:attribute_value></g:product_detail>
       <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#aqua-pure.ap-hero-visual { position</g:attribute_name><g:attribute_value>relative; max-width: 440px; margin: 24px auto 8px; padding: 15px 24px</g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#aqua-pure.ap-hero-caption span { color</g:attribute_name><g:attribute_value>var(--ap-green)</g:attribute_value></g:product_detail>
     </item>
     <item>
       <g:id>2881-1</g:id>
@@ -34788,7 +34782,7 @@ Tamaño del producto: 17 x 4 x 1,3 cm
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/D_NQ_NP_2X_922003-MLU73182367949_112023-F.webp?v=1770045328</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/port-4_32a0bbd4-d4a6-467d-afd5-6341b246333a.jpg?v=1770045319</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/port-5_68752102-125a-4d50-8f01-b30a54c7b346.jpg?v=1770045355</g:additional_image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>1690.00 UYU</g:price>
       <g:sale_price>1490.00 UYU</g:sale_price>
       <g:brand>MilGenial Uruguay</g:brand>
@@ -54812,37 +54806,37 @@ El Juego de Alfarería con Torno Infantil es una experiencia única para que ni�
 
 @keyframes dpWaterShape { from { transform: rotate(0deg); border-radius: 45% 55% 60% 40%;
 
-06. SELECTOR INTERACTIVO DE MODOS
+06. GALERÍA INFINITA PREMIUM
 
-#ducha-premium.dp-mode-panel { margin-top: 22px; border: 1px solid var(--dp-border); border-radius: 20px; overflow: hidden; background: var(--dp-white);
+SIN CONTROLADORES VISIBLES
 
-#ducha-premium.dp-mode-visual svg { position: absolute; inset: 0; width: 100%; height: 100%;
+#ducha-premium.dp-experience-title { font-size: clamp(26px, 4.8vw, 36px); font-weight: 700; line-height: 1.2; letter-spacing: -.9px; text-align: center; color: var(--dp-dark); margin-bottom: 24px;
 
-#ducha-premium.dp-mode-label { position: absolute; top: 13px; left: 15px; z-index: 2; font-size: 10px; font-weight: 700; color: var(--dp-gray); letter-spacing: 1px; text-transform: uppercase;
+#ducha-premium.dp-experience-title span { color: var(--dp-green); font-weight: 900;
 
-#ducha-premium [data-mode="rain"].dp-rain,
+/* Contenedor principal */
 
-#ducha-premium [data-mode="massage"].dp-massage,
+#ducha-premium.dp-gallery-shell { position: relative; width: 100%; isolation: isolate;
 
-#ducha-premium [data-mode="intense"].dp-intense { opacity: 1;
+#ducha-premium.dp-gallery-viewport { width: 100%; overflow-x: auto; overflow-y: hidden; scrollbar-width: none;
 
-#ducha-premium.dp-stream { fill: none; stroke: #6DAE9B; stroke-linecap: round; stroke-dasharray: 5 13; animation: dpWaterFlow.85s linear infinite;
+-ms-overflow-style: none; overscroll-behavior-x: contain; scroll-behavior: auto; border-radius: 11px; touch-action: pan-x pan-y; cursor: grab;
 
-#ducha-premium.dp-rain.dp-stream { stroke-width: 1.5;
+#ducha-premium.dp-gallery-viewport.dp-dragging { cursor: grabbing; user-select: none;
 
-#ducha-premium.dp-massage.dp-stream { stroke-width: 2.5; animation-duration:.65s;
+/* Pista horizontal */
 
-#ducha-premium.dp-intense.dp-stream { stroke-width: 3; animation-duration:.4s;
+#ducha-premium.dp-gallery-track { display: flex; align-items: stretch; gap: 12px; width: 100%; direction: ltr;
 
-@keyframes dpWaterFlow { to { stroke-dashoffset: -36;
+/* Tarjetas fotográficas */
 
-#ducha-premium.dp-mode-controls { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; padding: 12px 12px 0;
+#ducha-premium.dp-gallery-card { position: relative; flex: 0 0 calc((100% - 24px) / 3); min-width: 0; aspect-ratio: 2 / 3; border-radius: 10px; overflow: hidden; isolation: isolate; background: #555B57; user-select: none;
 
-#ducha-premium.dp-mode-button { appearance: none;
+-webkit-user-select: none;
 
--webkit-appearance: none; display: bloc</g:description>
+#ducha-premium.dp-gallery-card img { position: absolute; ins</g:description>
       <g:link>https://milgenialuruguay.com/products/ducha-masajeadora-con-3-modos-y-filtro?variant=47195839430970</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/portada_61d4ddcc-c98e-4bfa-9714-fa1091df1a0b.png?v=1796064449</g:image_link>
+      <g:image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/portada_1a1041c0-a464-448d-b204-5e7b7b077f60.png?v=1796216482</g:image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo1_09a107cb-3345-467e-ad4d-879d0a768dcc.png?v=1796064449</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo4_82f5a86b-0187-4487-8ff7-61c1ecaed275.png?v=1796064449</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo5_e3b96f0a-b7fe-43e7-8e08-3ecfe310743f.png?v=1796064449</g:additional_image_link>
@@ -54874,18 +54868,18 @@ El Juego de Alfarería con Torno Infantil es una experiencia única para que ni�
       <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#ducha-premium.dp-benefit p { font-size</g:attribute_name><g:attribute_value>12px; line-height: 1.4; color: var(--dp-gray)</g:attribute_value></g:product_detail>
       <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#ducha-premium.dp-comfort</g:attribute_name><g:attribute_value>:before</g:attribute_value></g:product_detail>
       <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>} to { transform</g:attribute_name><g:attribute_value>rotate(35deg); border-radius: 65% 35% 40% 60%</g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#ducha-premium.dp-mode-visual { position</g:attribute_name><g:attribute_value>relative; height: 225px; overflow: hidden; background: #F1F6F3</g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#ducha-premium.dp-water-mode { opacity</g:attribute_name><g:attribute_value>0; transition: opacity.45s ease</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#ducha-premium.dp-experience { position</g:attribute_name><g:attribute_value>relative; padding: 8px 0 0; background: transparent</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#ducha-premium.dp-gallery-viewport</g:attribute_name><g:attribute_value>:-webkit-scrollbar { display: none</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>@media (hover</g:attribute_name><g:attribute_value>hover) {</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#ducha-premium.dp-gallery-card</g:attribute_name><g:attribute_value>hover img { transform: scale(1.035)</g:attribute_value></g:product_detail>
       <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>} to { opacity</g:attribute_name><g:attribute_value>1; transform: translateY(0)</g:attribute_value></g:product_detail>
       <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>0%, 100% { transform</g:attribute_name><g:attribute_value>translate(-50%, -50%) scale(.95); opacity:.65</g:attribute_value></g:product_detail>
       <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>50% { transform</g:attribute_name><g:attribute_value>translate(-50%, -50%) scale(1.05); opacity: 1</g:attribute_value></g:product_detail>
       <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#ducha-premium.dp-system-media</g:attribute_name><g:attribute_value>hover.dp-system-photo { transform: translateY(-4px)</g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#ducha-premium.dp-system-question</g:attribute_name><g:attribute_value>:-webkit-details-marker { display: none</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#ducha-premium.dp-system-question</g:attribute_name><g:attribute_value>:-webkit-details-marker</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#ducha-premium.dp-faq-question</g:attribute_name><g:attribute_value>:-webkit-details-marker { display: none</g:attribute_value></g:product_detail>
       <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#ducha-premium.dp-toggle-icon { position</g:attribute_name><g:attribute_value>relative; width: 16px; height: 16px; flex-shrink: 0; color: var(--dp-green)</g:attribute_value></g:product_detail>
       <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#ducha-premium.dp-toggle-icon</g:attribute_name><g:attribute_value>:before</g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#ducha-premium.dp-system-body { overflow</g:attribute_name><g:attribute_value>hidden</g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#ducha-premium.dp-system-inner { padding</g:attribute_name><g:attribute_value>0 18px 18px</g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#ducha-premium.dp-compare-cell</g:attribute_name><g:attribute_value>nth-child(3) { background: #FAFAFA</g:attribute_value></g:product_detail>
     </item>
     <item>
       <g:id>2251-0</g:id>
@@ -67225,7 +67219,7 @@ Medidas: 21 x 16 cm
       <g:image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/BS112.jpg?v=1758638560</g:image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/port-1_9364f3d6-6d7e-4602-83da-bee780cfc5ba.jpg?v=1758638560</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/BS112_3.jpg?v=1758638560</g:additional_image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>1490.00 UYU</g:price>
       <g:sale_price>1090.00 UYU</g:sale_price>
       <g:brand>MilGenial Uruguay</g:brand>
@@ -95789,7 +95783,7 @@ Características:
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/8_1b63fa9c-711a-4d65-a9e8-e8b5150b5552.jpg?v=1739449002</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/9_ca68c757-7da2-4172-b801-14a244c916ea.jpg?v=1739449002</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/10_79d3eda0-7863-48d4-b15f-54ac56a52c15.jpg?v=1739449002</g:additional_image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>1590.00 UYU</g:price>
       <g:sale_price>1290.00 UYU</g:sale_price>
       <g:brand>MilGenial Uruguay</g:brand>
@@ -135769,7 +135763,7 @@ Salud, comodidad y potencia en un solo dispositivo.
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/800x800_C0012206A-1.webp?v=1731090588</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/56f2ba1a-862d-4487-adc7-dae2a9040e6a.webp?v=1731090592</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/mede_b9486ee7-f7c4-47a5-96d1-9b5718fb2c91.jpg?v=1731090594</g:additional_image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>2190.00 UYU</g:price>
       <g:sale_price>1490.00 UYU</g:sale_price>
       <g:brand>MilGenial Uruguay</g:brand>

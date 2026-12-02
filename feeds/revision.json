@@ -75,7 +75,14 @@
     }
   },
   "diamondcomputacion": {
-    "graves": {},
+    "graves": {
+      "Cambio brusco de precio respecto de la corrida anterior": {
+        "cantidad": 1,
+        "ejemplos": [
+          "58218 · Adaptador Aerocool Mirage Para Socket 1700: 6700 -> 2100 (se acepta si se mantiene 3 corridas)"
+        ]
+      }
+    },
     "avisos": {}
   }
 }
