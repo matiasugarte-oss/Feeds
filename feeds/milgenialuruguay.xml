@@ -13245,7 +13245,7 @@ Verificá la compatibilidad antes de comprar.
 
 "use strict"; function initVeladora(){ var root=document.getElementById("mg-veladora-v2"); if(!root || root.dataset.ready==="1")return; root.dataset.ready="1"; var button=root.querySelector(".mgv-add"); var status=root.querySelector(".status"); function message(text,error){ status.hidden=!text; status.textContent=text||""; status.style.color=error?"#b42318":"#117</g:description>
       <g:link>https://milgenialuruguay.com/products/luminaria-portatil-enchufable?variant=53618475827514</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/Portada_80370288-8f21-4747-80ba-f27d05ca6077.png?v=1793798891</g:image_link>
+      <g:image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/432cc331-361d-4dc8-b95d-f498023363ee.png?v=1796224233</g:image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo6_14593c74-1f07-4611-8719-34b464207afc.png?v=1793796272</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo7_8091996f-b832-49a7-98fd-e0e68f69f047.png?v=1793796819</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo8_709673a6-2b86-4804-985e-4131562d0ea6.png?v=1793797191</g:additional_image_link>
@@ -13457,7 +13457,7 @@ Dos niv</g:description>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo1_11f50eef-2daf-4cc9-87f4-b8b54eed2ef1.png?v=1791554466</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/materiales.png?v=1791554465</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/medidas_4e371c6f-63c1-409f-b5a9-207c22ec08fc.png?v=1791554465</g:additional_image_link>
-      <g:availability>out_of_stock</g:availability>
+      <g:availability>in_stock</g:availability>
       <g:price>1290.00 UYU</g:price>
       <g:brand>MilGenial Uruguay</g:brand>
       <g:gtin>6141215874124</g:gtin>
@@ -25670,23 +25670,19 @@ Comprar un calzado de invierno es confiar en él cuando el clima no perdona. Las
     <item>
       <g:id>2888-0</g:id>
       <g:title>Cabezal de Ducha con Filtro Purificador Aqua Pure Milgenial</g:title>
-      <g:description>@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800;900&amp;family=Manrope:wght@400;500;600;700;800&amp;display=swap');
+      <g:description>@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;family=Nunito:wght@400;500;600;700;800;900&amp;display=swap');
 
-/* ======================================================
+/* ==================================================
 
-01. CONFIGURACIÓN GENERAL
+AQUA PURE — SISTEMA DE DISEÑO
 
-======================================================= */
+================================================== */
 
 #aqua-pure {
 
 --ap-green: #0D8B48;
 
---ap-green-dark: #08723A;
-
 --ap-green-soft: #E5F0E8;
-
---ap-stone: #F2F2F2;
 
 --ap-dark: #202522;
 
@@ -25694,9 +25690,13 @@ Comprar un calzado de invierno es confiar en él cuando el clima no perdona. Las
 
 --ap-border: #DFE3DC;
 
+--ap-stone: #F2F2F2;
+
 --ap-red: #B96960;
 
---ap-radius: 20px; width: 100%; max-width: 1240px; margin: 0 auto; padding: 48px 24px 56px; font-family: 'Nunito', sans-serif; font-size: 16px; line-height: 1.6; color: var(--ap-dark); background: transparent!important; overflow: hidden; isolation: isolate; container-type: inline-size;
+--ap-radius: 18px;
+
+--ap-ease: cubic-bezier(.22, 1,.36, 1); width: 100%; max-width: 1240px; margin-inline: auto; padding: 38px 16px 48px; background: transparent; color: var(--ap-dark); font: 400 15px/1.6 'Nunito', sans-serif; container: aqua / inline-size; isolation: isolate; overflow: hidden;
 
 -webkit-font-smoothing: antialiased;
 
@@ -25704,93 +25704,95 @@ Comprar un calzado de invierno es confiar en él cuando el clima no perdona. Las
 
 #aqua-pure *,
 
-#aqua-pure h2,
+#aqua-pure:is(h2, h3, h4) { font-family: 'Manrope', 'Nunito', sans-serif; color: var(--ap-dark); line-height: 1.2; letter-spacing: -.035em;
 
-#aqua-pure h3,
+#aqua-pure.ap-section { margin-block-start: 44px;
 
-#aqua-pure h4,
+#aqua-pure.ap-heading p { max-width: 610px; margin: 12px auto 0; font-size: clamp(14px, 2.2cqw, 16px); line-height: 1.65;
 
-#aqua-pure p,
+#aqua-pure.ap-eyebrow { display: inline-flex; align-items: center; justify-content: center; gap: 9px; margin-bottom: 14px; color: var(--ap-green); font: 800 10px/1.4 'Manrope', sans-serif; letter-spacing:.19em; text-transform: uppercase;
 
-#aqua-pure h4 { font-family: 'Manrope', 'Nunito', sans-serif; color: var(--ap-dark); line-height: 1.2; letter-spacing: -.035em;
-
-#aqua-pure img { display: block; width: 100%; height: auto; max-width: 100%; object-fit: contain; background: transparent;
-
-#aqua-pure button,
-
--webkit-tap-highlight-color: transparent;
-
-#aqua-pure.ap-eyebrow { display: inline-flex; align-items: center; justify-content: center; gap: 9px; margin-bottom: 17px; color: var(--ap-green); font-family: 'Manrope', sans-serif; font-size: 10px; font-weight: 800; letter-spacing:.22em; text-transform: uppercase;
-
-#aqua-pure.ap-eyebrow::after { content: ''; width: 20px; height: 1px; background: currentColor; opacity:.65;
+#aqua-pure.ap-eyebrow::after { content: ''; width: 18px; height: 1px; background: currentColor; opacity:.6;
 
 90deg, transparent, var(--ap-border) 20%, var(--ap-border) 80%, transparent
 
 );
 
-02. ANIMACIONES GENERALES
+ANIMACIONES
 
-#aqua-pure.ap-motion [data-ap-reveal] { opacity: 0; transform: translateY(20px); transition opacity.75s cubic-bezier(.22,1,.36,1), transform.75s cubic-bezier(.22,1,.36,1); transition-delay: var(--ap-delay, 0ms);
+@keyframes apReveal { from { opacity: 0; transform: translate3d( var(--ap-x, 0), var(--ap-y, 18px),
 
-#aqua-pure.ap-motion [data-ap-reveal="left"] { transform: translateX(-22px);
-
-#aqua-pure.ap-motion [data-ap-reveal="right"] { transform: translateX(22px);
-
-#aqua-pure.ap-motion [data-ap-reveal="scale"] { transform: scale(.96);
-
-#aqua-pure.ap-motion [data-ap-reveal].ap-visible { opacity: 1; transform: translate(0,0) scale(1);
+0
 
 @keyframes apFloat {
 
 @keyframes apUnderline { from { transform: scaleX(0);
 
-@keyframes apLineFlow { from { stroke-dashoffset: 0;
+@keyframes apFlow { to { stroke-dashoffset: -100;
 
-@keyframes apEndpointPulse {
+@keyframes apPulse { from { opacity:.6; transform: scale(1);
 
-@keyframes apStatusEntrance {
+@keyframes apCheck {
 
-@keyframes apNumberPulse {
+@keyframes apTextIn { from { opacity: 0; transform: translateY(10px);
 
-@keyframes apResultsText { from { opacity: 0; transform: translateY(12px);
+#aqua-pure [data-ap-reveal="left"] {
 
-03. PRESENTACIÓN PRINCIPAL
+--ap-x: -20px;
 
-#aqua-pure.ap-hero h2 { font-size: clamp(34px,5.5vw,60px); font-weight: 500; line-height: 1.12; letter-spacing: -.055em;
+--ap-y: 0px;
 
-#aqua-pure.ap-underlined::after { content: ''; position: absolute; left: 0; bottom: -7px; width: 100%; height: 4px; background: var(--ap-green); border-radius: 100% 20% 100% 20%; transform-origin: left; animation: apUnderline 1.4s.4s both; opacity:.6;
+#aqua-pure [data-ap-reveal="right"] {
 
-#aqua-pure.ap-hero-description { max-width: 590px; margin: 25px auto 0; font-size: 17px; line-height: 1.7;
+--ap-x: 20px;
 
-#aqua-pure.ap-hero-image { position: relative; z-index: 1; filter: drop-shadow(0 18px 18px rgba(32,37,34,.11)); animation: apFloat 6s ease-in-out infinite;
+01. PRESENTACIÓN PRINCIPAL
 
-#aqua-pure.ap-hero-caption { display: flex; align-items: center; justify-content: center; gap: 8px; font-size: 11px; font-weight: 800; letter-spacing:.2em; color: var(--ap-muted); text-transform: uppercase;
+#aqua-pure.ap-hero h2 { font-size: clamp(32px, 7cqw, 60px); font-weight: 500; line-height: 1.12; letter-spacing: -.055em;
+
+#aqua-pure.ap-underlined::after { content: ''; position: absolute; inset: auto 0 -6px; height: 3px; border-radius: 100% 20% 100% 20%; background: var(--ap-green); opacity:.65; transform-origin: left; animation: apUnderline 1.2s.25s both;
+
+#aqua-pure.ap-hero.ap-hero-description { max-width: 590px; margin: 22px auto 0; font-size: clamp(15px, 2.3cqw, 17px); line-height: 1.7;
+
+#aqua-pure.ap-hero-image { width: 100%; filter: drop-shadow(0 16px 18px rgb(0 0 0 /.1)); animation: apFloat 6s ease-in-out infinite;
 
 /* Beneficios principales */
 
-#aqua-pure.ap-quick-benefits { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); max-width: 820px; margin: 28px auto 0; padding: 22px 10px; border-top: 1px solid var(--ap-border); border-bottom: 1px solid var(--ap-border);
+#aqua-pure.ap-quick-benefits { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); max-width: 820px; margin: 25px auto 0; padding-block: 18px; border-block: 1px solid var(--ap-border);
 
-#aqua-pure.ap-quick-item { display: flex; flex-direction: column; align-items: center; gap: 9px; padding: 4px 12px; text-align: center;
+#aqua-pure.ap-quick-item { display: flex; flex-direction: column; align-items: center; gap: 8px; padding-inline: 8px; text-align: center;
 
-#aqua-pure.ap-quick-item +.ap-quick-item { border-left: 1px solid var(--ap-border);
+#aqua-pure.ap-quick-item +.ap-quick-item { border-inline-start: 1px solid var(--ap-border);
 
-#aqua-pure.ap-quick-item svg { width: 28px; height: 28px; color: var(--ap-green); stroke-width: 1.45; transition: transform.35s ease;
+#aqua-pure.ap-quick-item strong { font-size: clamp(11px, 2.1cqw, 14px); line-height: 1.35;
 
-#aqua-pure.ap-quick-item strong { display: block; font-size: 14px; line-height: 1.3;
+02. TECNOLOGÍA Y CONEXIONES SVG
 
-04. TECNOLOGÍA DE FILTRACIÓN
+#aqua-pure.ap-tech-layout { position: relative; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); grid-template-rows: auto auto auto; align-items: center; gap: 22px 16px; max-width: 1100px; margin: 20px auto 0;
 
-CONEXIONES SVG ANIMADAS
+#aqua-pure.ap-tech-point h3 { margin-bottom: 8px; font-size: clamp(14px, 2.5cqw, 20px); font-weight: 700;
 
-#aqua-pure.ap-tech-layout { position: relative; display: grid; grid-template-columns minmax(0,1fr) minmax(145px,.85fr) minmax(0,1fr); grid-template-rows: repeat(2,minmax(135px,auto)); align-items: center; gap: 32px 10%; min-height: 330px; max-width: 1100px; margin: 20px auto 0; background: transparent;
+#aqua-pure.ap-filter-stage { position: relative; grid-area: 2 / 1 / 3 / 3; justify-self: center; width: min(43%, 170px); padding-block: 16px; z-index: 2;
 
-#aqua-pure.ap-tech-point h3 { font-size: clamp(16px,1.8vw,20px); font-weight: 700; letter-spacing: -.025em; margin-bottom: 10px;
+#aqua-pure.ap-tech-connections { position: absolute; inset: 0; width: 100%; height: 100%; z-index: 1; pointer-events: none; overflow: visible;
 
-#aqua-pure.ap-tech-connections { position: absolute; inset: 0; z-index: 1; width: 100%; height: 100%; pointer-events: none; overflow: visible;
+#aqua-pure.ap-line-flow { fill: none; stroke: var(--ap-green); stroke-width: 1.9; stroke-linecap: round; stroke-dasharray: 16 84; animation: apFlow 2.8s linear infinite; animation-delay: var(--ap-line-delay, 0ms); animation-play-state: paused;
 
-#aqua-pure.ap-line-flow { fill: none; stroke: var(--ap-green); stroke-width: 1.9; stroke-linecap: round; stroke-dasharray: 16 84; animation: apLineFlow 2.8s linear infinite;
+#aqua-pure.ap-line-pulse { fill: none; stroke: var(--ap-green); stroke-width: 1.3; transform-box: fill-box; transform-origin: center; animation: apPulse 2.8s ease-out infinite; animation-delay: var(--ap-line-delay, 0ms); animation-play-state: paused;
 
-#aqua-pure.ap-line-pulse { fill: none; stroke: var(--ap-green); stro</g:description>
+#aqua-pure.ap-tech-layout.ap-in-view is(.ap-line-flow,.ap-line-pulse) { animation-play-state: running;
+
+03. RESULTADOS — IMÁGENES Y COUNT UP
+
+Las fotografías determinan la altura de la tarjeta.
+
+Sin alturas forzadas ni recortes mediante object-fit.
+
+#aqua-pure.ap-results-section { max-width: 760px; margin-inline: auto;
+
+#aqua-pure.ap-results-grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: 16px; width: 100%; max-width: 340px; margin-inline: auto;
+
+#aqua-pure.ap-result-card { position: relative; display: grid; grid-template</g:description>
       <g:link>https://milgenialuruguay.com/products/cabezal-de-ducha-con-filtro-purificador-aqua-pure-milgenial?variant=52542128128314</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/portada_1a037845-0c84-4c46-b4ed-21badfb0e074.png?v=1796218497</g:image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo5_867562c7-793b-46f6-8233-4f25eb51906a.png?v=1796218497</g:additional_image_link>
@@ -25806,35 +25808,35 @@ CONEXIONES SVG ANIMADAS
       <g:product_type>Ducha</g:product_type>
       <g:color>var(--ap-muted)</g:color>
       <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#aqua-pure *</g:attribute_name><g:attribute_value>:before</g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#aqua-pure figure { margin</g:attribute_name><g:attribute_value>0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#aqua-pure</g:attribute_name><g:attribute_value>where(h2, h3, h4, p, figure) { margin: 0</g:attribute_value></g:product_detail>
       <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#aqua-pure p { color</g:attribute_name><g:attribute_value>var(--ap-muted)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#aqua-pure img { display</g:attribute_name><g:attribute_value>block; max-width: 100%; height: auto</g:attribute_value></g:product_detail>
       <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#aqua-pure svg { display</g:attribute_name><g:attribute_value>block; flex-shrink: 0</g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#aqua-pure summary { font-family</g:attribute_name><g:attribute_value>inherit</g:attribute_value></g:product_detail>
       <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#aqua-pure strong { font-weight</g:attribute_name><g:attribute_value>800</g:attribute_value></g:product_detail>
       <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#aqua-pure.ap-green { color</g:attribute_name><g:attribute_value>var(--ap-green)</g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#aqua-pure.ap-section { margin-top</g:attribute_name><g:attribute_value>64px; background: transparent</g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#aqua-pure.ap-heading { max-width</g:attribute_name><g:attribute_value>740px; margin: 0 auto 30px; text-align: center</g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#aqua-pure.ap-heading h2 { font-size</g:attribute_name><g:attribute_value>clamp(27px, 4vw, 44px); font-weight: 500</g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#aqua-pure.ap-heading p { max-width</g:attribute_name><g:attribute_value>610px; margin: 14px auto 0; font-size: 16px; line-height: 1.65</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#aqua-pure.ap-heading { max-width</g:attribute_name><g:attribute_value>740px; margin: 0 auto 24px; text-align: center</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#aqua-pure.ap-heading h2 { font-size</g:attribute_name><g:attribute_value>clamp(27px, 5cqw, 44px); font-weight: 500</g:attribute_value></g:product_detail>
       <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#aqua-pure.ap-eyebrow</g:attribute_name><g:attribute_value>:before</g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#aqua-pure.ap-divider { width</g:attribute_name><g:attribute_value>100%; height: 1px; margin: 48px 0 0; background: linear-gradient(</g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>0%, 100% { transform</g:attribute_name><g:attribute_value>translateY(0)</g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>50% { transform</g:attribute_name><g:attribute_value>translateY(-7px)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#aqua-pure.ap-divider { height</g:attribute_name><g:attribute_value>1px; margin-block-start: 42px; background: linear-gradient(</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>} to { opacity</g:attribute_name><g:attribute_value>1; transform: translate3d(0, 0, 0)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>50% { transform</g:attribute_name><g:attribute_value>translateY(-6px)</g:attribute_value></g:product_detail>
       <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>} to { transform</g:attribute_name><g:attribute_value>scaleX(1)</g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>} to { stroke-dashoffset</g:attribute_name><g:attribute_value>-100</g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>0% { opacity</g:attribute_name><g:attribute_value>.55; r: 3</g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>100% { opacity</g:attribute_name><g:attribute_value>0; r: 10</g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>0% { transform</g:attribute_name><g:attribute_value>scale(.82)</g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>60% { transform</g:attribute_name><g:attribute_value>scale(1.12)</g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>100% { transform</g:attribute_name><g:attribute_value>scale(1)</g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>0%, 100% { box-shadow</g:attribute_name><g:attribute_value>0 0 0 0 rgba(13,139,72,0)</g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>50% { box-shadow</g:attribute_name><g:attribute_value>0 0 0 6px rgba(13,139,72,.08)</g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>} to { opacity</g:attribute_name><g:attribute_value>1; transform: translateY(0)</g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#aqua-pure.ap-hero { position</g:attribute_name><g:attribute_value>relative; text-align: center; background: transparent</g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#aqua-pure.ap-hero-content { max-width</g:attribute_name><g:attribute_value>790px; margin: 0 auto</g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#aqua-pure.ap-hero h2 strong { color</g:attribute_name><g:attribute_value>var(--ap-green); font-weight: 800</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#aqua-pure.ap-visible { animation</g:attribute_name><g:attribute_value>apReveal.8s var(--ap-ease) both; animation-delay: var(--ap-delay, 0ms)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#aqua-pure.ap-hero { text-align</g:attribute_name><g:attribute_value>center</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#aqua-pure.ap-hero-content { max-width</g:attribute_name><g:attribute_value>790px; margin-inline: auto</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#aqua-pure.ap-hero h2 strong { color</g:attribute_name><g:attribute_value>var(--ap-green)</g:attribute_value></g:product_detail>
       <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#aqua-pure.ap-underlined { position</g:attribute_name><g:attribute_value>relative; display: inline-block</g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#aqua-pure.ap-hero-visual { position</g:attribute_name><g:attribute_value>relative; max-width: 440px; margin: 24px auto 8px; padding: 15px 24px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#aqua-pure.ap-hero-visual { width</g:attribute_name><g:attribute_value>min(100%, 380px); margin: 24px auto 12px; padding: 12px 18px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#aqua-pure.ap-hero-caption { color</g:attribute_name><g:attribute_value>var(--ap-muted); font-size: 11px; font-weight: 800; letter-spacing:.19em</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#aqua-pure.ap-hero-caption span { color</g:attribute_name><g:attribute_value>var(--ap-green)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#aqua-pure.ap-quick-item svg { width</g:attribute_name><g:attribute_value>26px; height: 26px; color: var(--ap-green); stroke-width: 1.5</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#aqua-pure.ap-quick-item small { color</g:attribute_name><g:attribute_value>var(--ap-muted); font-size: clamp(10px, 1.8cqw, 12px); line-height: 1.4</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#aqua-pure.ap-tech-point { position</g:attribute_name><g:attribute_value>relative; z-index: 3; align-self: stretch; padding: 8px 4px; text-align: center</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#aqua-pure.ap-tech-point p { font-size</g:attribute_name><g:attribute_value>clamp(12px, 1.9cqw, 14px); line-height: 1.55</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#aqua-pure.ap-point-1 { grid-area</g:attribute_name><g:attribute_value>1 / 1</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#aqua-pure.ap-point-2 { grid-area</g:attribute_name><g:attribute_value>1 / 2</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#aqua-pure.ap-point-3 { grid-area</g:attribute_name><g:attribute_value>3 / 1</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#aqua-pure.ap-point-4 { grid-area</g:attribute_name><g:attribute_value>3 / 2</g:attribute_value></g:product_detail>
     </item>
     <item>
       <g:id>2881-1</g:id>
@@ -37264,7 +37266,7 @@ Elegí el tamaño ideal y dale un espacio elevado, flexible y práctico para tod
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo3_46bacca2-c9e0-494a-a3e9-8181c342839c.png?v=1793207333</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modeloS1.png?v=1793208870</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modeloM1.png?v=1793208869</g:additional_image_link>
-      <g:availability>out_of_stock</g:availability>
+      <g:availability>in_stock</g:availability>
       <g:price>1893.00 UYU</g:price>
       <g:sale_price>1690.00 UYU</g:sale_price>
       <g:brand>MilGenial Uruguay</g:brand>
@@ -38589,7 +38591,7 @@ Cuando necesitás desconectar, nada mejor que un espacio cómodo y acogedor para
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/H04f9460273d04c45bff4275d6ea88adbj_dbd2a0f6-6b6f-4f9c-aed4-794146ee64fe.webp?v=1772127501</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/DSC_0080.png?v=1772127501</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/N1_11zon_5fad094e-1c9b-4be8-895c-5a931e6ff0fd.webp?v=1772127501</g:additional_image_link>
-      <g:availability>out_of_stock</g:availability>
+      <g:availability>in_stock</g:availability>
       <g:price>1490.00 UYU</g:price>
       <g:sale_price>1190.00 UYU</g:sale_price>
       <g:brand>MilGenial Uruguay</g:brand>
@@ -54744,7 +54746,7 @@ El Juego de Alfarería con Torno Infantil es una experiencia única para que ni�
 
 --dp-white: #FFFFFF;
 
---dp-red: #B75C50; width: 100%; max-width: 860px; margin: 0 auto; padding: 38px 20px 48px; font-family: 'Nunito', sans-serif; color: var(--dp-dark); line-height: 1.6; box-sizing: border-box; overflow: hidden;
+--dp-red: #B75C50; width: 100%; max-width: 860px; margin: 0 auto; padding: 38px 20px 48px; font-family: 'Nunito', sans-serif; color: var(--dp-dark); line-height: 1.6; box-sizing: border-box; overflow: visible;
 
 -webkit-font-smoothing: antialiased;
 
@@ -54806,35 +54808,33 @@ El Juego de Alfarería con Torno Infantil es una experiencia única para que ni�
 
 @keyframes dpWaterShape { from { transform: rotate(0deg); border-radius: 45% 55% 60% 40%;
 
-06. GALERÍA INFINITA PREMIUM
-
-SIN CONTROLADORES VISIBLES
+06. GALERÍA PREMIUM CORREGIDA
 
 #ducha-premium.dp-experience-title { font-size: clamp(26px, 4.8vw, 36px); font-weight: 700; line-height: 1.2; letter-spacing: -.9px; text-align: center; color: var(--dp-dark); margin-bottom: 24px;
 
 #ducha-premium.dp-experience-title span { color: var(--dp-green); font-weight: 900;
 
-/* Contenedor principal */
+/* Galería de escritorio más amplia */
 
 #ducha-premium.dp-gallery-shell { position: relative; width: 100%; isolation: isolate;
 
-#ducha-premium.dp-gallery-viewport { width: 100%; overflow-x: auto; overflow-y: hidden; scrollbar-width: none;
-
--ms-overflow-style: none; overscroll-behavior-x: contain; scroll-behavior: auto; border-radius: 11px; touch-action: pan-x pan-y; cursor: grab;
-
-#ducha-premium.dp-gallery-viewport.dp-dragging { cursor: grabbing; user-select: none;
-
-/* Pista horizontal */
+#ducha-premium.dp-gallery-viewport { width: 100%; overflow: hidden; border-radius: 12px;
 
 #ducha-premium.dp-gallery-track { display: flex; align-items: stretch; gap: 12px; width: 100%; direction: ltr;
-
-/* Tarjetas fotográficas */
 
 #ducha-premium.dp-gallery-card { position: relative; flex: 0 0 calc((100% - 24px) / 3); min-width: 0; aspect-ratio: 2 / 3; border-radius: 10px; overflow: hidden; isolation: isolate; background: #555B57; user-select: none;
 
 -webkit-user-select: none;
 
-#ducha-premium.dp-gallery-card img { position: absolute; ins</g:description>
+#ducha-premium.dp-gallery-card img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center; pointer-events: none; transition: transform.9s cubic-bezier(.22,1,.36,1);
+
+/* Mayor tamaño únicamente en escritorio */
+
+#ducha-premium.dp-gallery-card { flex-basis: calc((100% - 28px) / 3); aspect-ratio: 2 / 3;
+
+/* Degradado inferior */
+
+#duc</g:description>
       <g:link>https://milgenialuruguay.com/products/ducha-masajeadora-con-3-modos-y-filtro?variant=47195839430970</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/portada_1a1041c0-a464-448d-b204-5e7b7b077f60.png?v=1796216482</g:image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo1_09a107cb-3345-467e-ad4d-879d0a768dcc.png?v=1796064449</g:additional_image_link>
@@ -54868,18 +54868,18 @@ SIN CONTROLADORES VISIBLES
       <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#ducha-premium.dp-benefit p { font-size</g:attribute_name><g:attribute_value>12px; line-height: 1.4; color: var(--dp-gray)</g:attribute_value></g:product_detail>
       <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#ducha-premium.dp-comfort</g:attribute_name><g:attribute_value>:before</g:attribute_value></g:product_detail>
       <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>} to { transform</g:attribute_name><g:attribute_value>rotate(35deg); border-radius: 65% 35% 40% 60%</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>PC</g:attribute_name><g:attribute_value>tres fotografías fijas y más grandes</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>MOBILE</g:attribute_name><g:attribute_value>carrusel automático infinito</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>CONTADORES</g:attribute_name><g:attribute_value>una sola animación por página</g:attribute_value></g:product_detail>
       <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#ducha-premium.dp-experience { position</g:attribute_name><g:attribute_value>relative; padding: 8px 0 0; background: transparent</g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#ducha-premium.dp-gallery-viewport</g:attribute_name><g:attribute_value>:-webkit-scrollbar { display: none</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>@media (min-width</g:attribute_name><g:attribute_value>769px) {</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#ducha-premium.dp-gallery-shell { width</g:attribute_name><g:attribute_value>min(120%, calc(100vw - 48px)); margin-left: 50%; transform: translateX(-50%)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#ducha-premium.dp-gallery-track { gap</g:attribute_name><g:attribute_value>14px</g:attribute_value></g:product_detail>
       <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>@media (hover</g:attribute_name><g:attribute_value>hover) {</g:attribute_value></g:product_detail>
       <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#ducha-premium.dp-gallery-card</g:attribute_name><g:attribute_value>hover img { transform: scale(1.035)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>/* Aparición de estadísticas</g:attribute_name><g:attribute_value>una sola vez */</g:attribute_value></g:product_detail>
       <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>} to { opacity</g:attribute_name><g:attribute_value>1; transform: translateY(0)</g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>0%, 100% { transform</g:attribute_name><g:attribute_value>translate(-50%, -50%) scale(.95); opacity:.65</g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>50% { transform</g:attribute_name><g:attribute_value>translate(-50%, -50%) scale(1.05); opacity: 1</g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#ducha-premium.dp-system-media</g:attribute_name><g:attribute_value>hover.dp-system-photo { transform: translateY(-4px)</g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#ducha-premium.dp-system-question</g:attribute_name><g:attribute_value>:-webkit-details-marker</g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#ducha-premium.dp-faq-question</g:attribute_name><g:attribute_value>:-webkit-details-marker { display: none</g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#ducha-premium.dp-toggle-icon { position</g:attribute_name><g:attribute_value>relative; width: 16px; height: 16px; flex-shrink: 0; color: var(--dp-green)</g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#ducha-premium.dp-toggle-icon</g:attribute_name><g:attribute_value>:before</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>@media (max-width</g:attribute_name><g:attribute_value>768px) {</g:attribute_value></g:product_detail>
     </item>
     <item>
       <g:id>2251-0</g:id>
@@ -80455,7 +80455,7 @@ Esta promoción es exclusiva solo por hoy y no está disponible en la tienda.
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/2_2_11zon_fb00d6ff-e7bc-4b43-90ce-de238da0f4a9.webp?v=1751026851</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/3_3_11zon_6486f350-fc7d-4afb-8a79-bb5a9383c209.webp?v=1751026851</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/1_1_11zon_3f0a445c-0b3d-42b9-ba7f-bd635668515c.webp?v=1751026851</g:additional_image_link>
-      <g:availability>out_of_stock</g:availability>
+      <g:availability>in_stock</g:availability>
       <g:price>1390.00 UYU</g:price>
       <g:sale_price>1190.00 UYU</g:sale_price>
       <g:brand>MilGenial Uruguay</g:brand>
@@ -125117,7 +125117,7 @@ Porque es un juguete fácil de transportar que brinda horas de entretenimiento d
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/1_502fb5fa-66be-4558-a015-39bbf935ae2d.jpg?v=1731101969</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/61awwbhICkL._AC_SL1200.jpg?v=1731101972</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/1200-2.jpg?v=1731101975</g:additional_image_link>
-      <g:availability>out_of_stock</g:availability>
+      <g:availability>in_stock</g:availability>
       <g:price>1490.00 UYU</g:price>
       <g:sale_price>690.00 UYU</g:sale_price>
       <g:brand>MilGenial Uruguay</g:brand>
@@ -152998,7 +152998,7 @@ Características:
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/9a8616ca36c23a388838773757ef2b69.jpg?v=1731103774</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/992d6d3069037b805a75209777b4c1bd.jpg?v=1731103777</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/a8e3765cb6805bdd52de078262f70938.jpg?v=1731103800</g:additional_image_link>
-      <g:availability>out_of_stock</g:availability>
+      <g:availability>in_stock</g:availability>
       <g:price>2712.00 UYU</g:price>
       <g:brand>Mil Genial Uruguay</g:brand>
       <g:gtin>8535886100190</g:gtin>
