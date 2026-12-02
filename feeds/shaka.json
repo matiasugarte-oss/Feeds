@@ -1,7 +1,7 @@
 {
  "tienda": "Shaka Cmmnty",
  "url": "https://sh-aka.com.ar",
- "generado": "2026-12-02T00:53:11+00:00",
+ "generado": "2026-12-02T03:34:34+00:00",
  "total": 549,
  "productos": [
   {
@@ -2765,7 +2765,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 56,
+     "stock": 55,
      "url": "https://sh-aka.com.ar/productos/squared-boardshort-1q5h0/?variant=1645758143"
     },
     {
@@ -5189,9 +5189,7 @@
    "variantes": [
     {
      "sku": "",
-     "opciones": {
-      "Talle": "S"
-     },
+     "opciones": {},
      "precio": 17500.0,
      "precio_anterior": 35000.0,
      "disponible": false,
@@ -5201,9 +5199,7 @@
     },
     {
      "sku": "371",
-     "opciones": {
-      "Talle": "M"
-     },
+     "opciones": {},
      "precio": 17500.0,
      "precio_anterior": 35000.0,
      "disponible": false,
@@ -5213,9 +5209,7 @@
     },
     {
      "sku": "372",
-     "opciones": {
-      "Talle": "L"
-     },
+     "opciones": {},
      "precio": 17500.0,
      "precio_anterior": 35000.0,
      "disponible": false,
@@ -5757,9 +5751,9 @@
      },
      "precio": 135000.0,
      "precio_anterior": null,
-     "disponible": true,
+     "disponible": false,
      "preorden": false,
-     "stock": 1,
+     "stock": 0,
      "url": "https://sh-aka.com.ar/productos/bigger-cmmnty-knit-celeste/?variant=1251844547"
     },
     {
@@ -8011,7 +8005,9 @@
    "variantes": [
     {
      "sku": "",
-     "opciones": {},
+     "opciones": {
+      "Talle": "S"
+     },
      "precio": 36000.0,
      "precio_anterior": 45000.0,
      "disponible": false,
@@ -8021,7 +8017,9 @@
     },
     {
      "sku": "368",
-     "opciones": {},
+     "opciones": {
+      "Talle": "M"
+     },
      "precio": 36000.0,
      "precio_anterior": 45000.0,
      "disponible": false,
@@ -8031,7 +8029,9 @@
     },
     {
      "sku": "369",
-     "opciones": {},
+     "opciones": {
+      "Talle": "L"
+     },
      "precio": 36000.0,
      "precio_anterior": 45000.0,
      "disponible": false,
@@ -15103,7 +15103,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 4,
+     "stock": 3,
      "url": "https://sh-aka.com.ar/productos/bigger-cmmnty-knit-gris-oscuro-1hrnr/?variant=1520299332"
     },
     {
@@ -17777,7 +17777,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 4,
+     "stock": 3,
      "url": "https://sh-aka.com.ar/productos/the-vntg-boardshort-negro/?variant=1367948008"
     },
     {
@@ -18270,7 +18270,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 29,
+     "stock": 27,
      "url": "https://sh-aka.com.ar/productos/the-vntg-boardshort-azul/?variant=1367950155"
     }
    ]
@@ -19701,9 +19701,7 @@
    "variantes": [
     {
      "sku": "299",
-     "opciones": {
-      "Talle": "S"
-     },
+     "opciones": {},
      "precio": 15000.0,
      "precio_anterior": 30000.0,
      "disponible": false,
@@ -19713,9 +19711,7 @@
     },
     {
      "sku": "300",
-     "opciones": {
-      "Talle": "M"
-     },
+     "opciones": {},
      "precio": 15000.0,
      "precio_anterior": 30000.0,
      "disponible": false,
@@ -19725,9 +19721,7 @@
     },
     {
      "sku": "301",
-     "opciones": {
-      "Talle": "L"
-     },
+     "opciones": {},
      "precio": 15000.0,
      "precio_anterior": 30000.0,
      "disponible": false,
@@ -25840,7 +25834,7 @@
      "precio_anterior": 80000.0,
      "disponible": true,
      "preorden": false,
-     "stock": 14,
+     "stock": 13,
      "url": "https://sh-aka.com.ar/productos/sk8-waffle-tee-1p6am/?variant=1645757581"
     },
     {
@@ -27494,7 +27488,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 7,
+     "stock": 6,
      "url": "https://sh-aka.com.ar/productos/costa-rica-knit-1ym6e/?variant=1496270238"
     },
     {
@@ -28194,7 +28188,7 @@
      "precio_anterior": 105000.0,
      "disponible": true,
      "preorden": false,
-     "stock": 22,
+     "stock": 21,
      "url": "https://sh-aka.com.ar/productos/flame-jort-gris-ux3p0/?variant=1645757297"
     },
     {
@@ -29259,9 +29253,7 @@
    "variantes": [
     {
      "sku": "747",
-     "opciones": {
-      "Talle": "S"
-     },
+     "opciones": {},
      "precio": 15000.0,
      "precio_anterior": 30000.0,
      "disponible": false,
@@ -29271,9 +29263,7 @@
     },
     {
      "sku": "748",
-     "opciones": {
-      "Talle": "M"
-     },
+     "opciones": {},
      "precio": 15000.0,
      "precio_anterior": 30000.0,
      "disponible": false,
@@ -29283,9 +29273,7 @@
     },
     {
      "sku": "749",
-     "opciones": {
-      "Talle": "L"
-     },
+     "opciones": {},
      "precio": 15000.0,
      "precio_anterior": 30000.0,
      "disponible": true,
@@ -30949,7 +30937,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 77,
+     "stock": 76,
      "url": "https://sh-aka.com.ar/productos/shk-boxer/?variant=844275441"
     }
    ]
@@ -32027,7 +32015,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 8,
+     "stock": 7,
      "url": "https://sh-aka.com.ar/productos/90s-boardshort-azul-2jqmw/?variant=1645758084"
     },
     {
@@ -32051,7 +32039,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 20,
+     "stock": 19,
      "url": "https://sh-aka.com.ar/productos/90s-boardshort-azul-2jqmw/?variant=1645758093"
     },
     {
