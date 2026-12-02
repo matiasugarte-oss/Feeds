@@ -5,6 +5,279 @@
     <link>https://milgenialuruguay.com</link>
     <description>Catalogo completo de productos</description>
     <item>
+      <g:id>1638-0</g:id>
+      <g:title>Lapiz de Impresion 3D con Filamento PLA</g:title>
+      <g:description>@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&amp;family=Nunito:wght@400;500;600;700;800&amp;display=swap');
+
+.mg-pen3d {
+
+--mg-green: #0D8B48;
+
+--mg-dark: #202620;
+
+--mg-text: #505750;
+
+--mg-light: #f1f8f4; position: relative; width: 100%; max-width: 100%; overflow: hidden; padding: 48px 24px; background: #ffffff; color: var(--mg-dark); font-family: 'Nunito', sans-serif; box-sizing: border-box; isolation: isolate;
+
+}
+
+.mg-pen3d *,
+
+.mg-pen3d h2,
+
+.mg-pen3d h3,
+
+.mg-pen3d h3 { font-family: 'Fredoka', sans-serif; font-weight: 600; line-height: 1.15; letter-spacing: -0.025em; text-transform: none;
+
+/* ENCABEZADO */
+
+.mg-pen3d.mg-eyebrow { display: inline-flex; align-items: center; gap: 8px; padding: 7px 15px; margin-bottom: 19px; border-radius: 30px; background: var(--mg-light); color: var(--mg-green); font-size: 11px; font-weight: 800; letter-spacing: 1.4px;
+
+.mg-pen3d.mg-eyebrow-dot { width: 7px; height: 7px; border-radius: 50%; background: var(--mg-green); animation: mg3dPulse 2.8s ease-in-out infinite;
+
+.mg-pen3d.mg-highlight::after { content: ""; position: absolute; bottom: -5px; left: 4%; width: 92%; height: 5px; border-radius: 50%; background: #81d6a5; transform: scaleX(0) rotate(-1.5deg); transform-origin: left; animation: mg3dUnderline 0.9s 0.35s ease forwards;
+
+/* FIGURAS DECORATIVAS */
+
+.mg-pen3d.mg-doodle { position: absolute; width: 48px; height: 48px; pointer-events: none; opacity: 0.6; z-index: -1;
+
+.mg-pen3d.mg-doodle-cube { top: 65px; right: 2%; color: #58a9d9; animation: mg3dFloat 6s 0.7s ease-in-out infinite;
+
+/* VIDEO */
+
+.mg-pen3d.mg-video-wrapper { position: relative; max-width: 600px; margin: 30px auto 0; padding: 7px; background: #edf6f0; border: 1px solid #dcece2; border-radius: 22px;
+
+.mg-pen3d.mg-video { display: block; width: 100%; height: auto; border-radius: 16px; object-fit: contain; background: #ffffff;
+
+.mg-pen3d.mg-video-caption { display: flex; align-items: center; justify-content: center; gap: 8px; margin-top: 13px; color: var(--mg-green); font-size: 13px; font-weight: 800;
+
+/* BENEFICIOS */
+
+.mg-pen3d.mg-benefits { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; margin-top: 24px;
+
+.mg-pen3d.mg-benefit { display: flex; flex-direction: column; align-items: center; justify-content: flex-start; gap: 11px; padding: 23px 12px; background: #ffffff; border: 1px solid #e2ece5; border-radius: 17px; transition transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+
+.mg-pen3d.mg-benefit:hover { transform: translateY(-4px); border-color: #9bceae; box-shadow: 0 7px 20px rgba(13, 139, 72, 0.07);
+
+.mg-pen3d.mg-benefit-icon svg { width: 28px; height: 28px; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round;
+
+.mg-pen3d.mg-benefit strong { font-family: 'Fredoka', sans-serif; font-weight: 500; font-size: 17px; line-height: 1.25; color: var(--mg-dark);
+
+/* PROCESO CREATIVO */
+
+.mg-pen3d.mg-process { margin-top: 25px; padding: 28px 22px; background: #f7faf8; border: 1px solid #e8efe9; border-radius: 22px;
+
+.mg-pen3d.mg-process-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); align-items: start; gap: 20px;
+
+.mg-pen3d.mg-step-illustration svg { display: block; width: 100%; height: 100%; overflow: visible;
+
+.mg-pen3d.mg-step-title { display: block; font-family: 'Fredoka', sans-serif; font-weight: 500; font-size: 21px; color: var(--mg-green);
+
+.mg-pen3d.mg-draw-path { stroke-dasharray: 350; stroke-dashoffset: 350;
+
+.mg-pen3d.mg-visible.mg-draw-path { animation: mg3dDraw 2.2s ease forwards;
+
+/* CIERRE COMERCIAL */
+
+.mg-pen3d.mg-gift { position: relative; margin-top: 46px; padding: 36px 25px; overflow: hidden; border-radius: 24px; background: #eef8f1; text-align: center; isolation: isolate;
+
+.mg-pen3d.mg-gift::after { content: ""; position: absolute; z-index: -1; border: 2px solid #d3eadb; border-radius: 28px; width: 110px; height: 110px; transform: rotate(28deg);
+
+.mg-pen3d.mg-safety { margin: 20px auto 0; max-width: 650px; text-align: center; font-size: 12px; line-height: 1.5; color: #747d76;
+
+/* ANIMACIONES */
+
+@keyframes mg3dFloat {
+
+@keyframes mg3dPulse {
+
+@keyframes mg3dUnderline { to { transform: scaleX(1) rotate(-1.5deg);
+
+@keyframes mg3dDraw { to { stroke-dashoffset: 0;
+
+.mg-pen3d.mg-animated.mg-reveal { opacity: 0; transform: translateY(18px); transition opacity 0.65s ease, transform 0.65s ease;
+
+.mg-pen3d.mg-animated.mg-reveal.mg-visible { opacity: 1; transform: translateY(0);
+
+/* MOBILE */
+
+.mg-pen3d.mg-benefits { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 9px; margin-top: 18px;
+
+/* ACCESIBILIDAD */
+
+.mg-pen3d.mg-draw-path { stroke-dashoffset: 0;
+
+.mg-pen3d.mg-animated.mg-reveal { opacity: 1; transform: none;
+
+IMAGINACIÓN EN TRES DIMENSIONES
+
+Sus dibujos ya no tienen que quedarse en el papel
+
+Imaginá que eso que dibuja puede convertirse en algo que realmente puede tocar, sostener y utilizar para jugar.
+
+Con el lápiz de impresión 3D, sus</g:description>
+      <g:link>https://milgenialuruguay.com/products/lapiz-de-impresion-3d-con-filamento-pla-de-30-colores-con-ca?variant=47194870415674</g:link>
+      <g:image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/portada_30ca7cac-2aa7-4329-b088-f6ed198def94.png?v=1796238479</g:image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo1_731df261-d92a-4b32-9e20-e56c8aabef03.png?v=1796238479</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo2_19da21f6-7926-43bf-9c45-0e1fa86b0c58.png?v=1796238479</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo3_84e3e437-0ad7-4903-8c5f-58c405e59e16.png?v=1796238479</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo4_fb2e870d-474a-4b7b-9a93-09c21cb270e3.png?v=1796238479</g:additional_image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>1990.00 UYU</g:price>
+      <g:sale_price>1390.00 UYU</g:sale_price>
+      <g:brand>MilGenial Uruguay</g:brand>
+      <g:gtin>2024041556133</g:gtin>
+      <g:mpn>1638-0</g:mpn>
+      <g:condition>new</g:condition>
+      <g:product_type>Pinturas</g:product_type>
+      <g:age_group>kids</g:age_group>
+      <g:color>var(--mg-green)</g:color>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-pen3d *</g:attribute_name><g:attribute_value>:before</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-pen3d.mg-container { width</g:attribute_name><g:attribute_value>100%; max-width: 950px; margin: 0 auto</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-pen3d p { margin</g:attribute_name><g:attribute_value>0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-pen3d h2 { font-size</g:attribute_name><g:attribute_value>clamp(29px, 4vw, 44px)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-pen3d h3 { font-size</g:attribute_name><g:attribute_value>clamp(25px, 3vw, 34px)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-pen3d p { font-size</g:attribute_name><g:attribute_value>17px; line-height: 1.65; font-weight: 500; color: var(--mg-text)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-pen3d.mg-green { color</g:attribute_name><g:attribute_value>var(--mg-green)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-pen3d.mg-section { position</g:attribute_name><g:attribute_value>relative; margin-top: 46px; text-align: center</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-pen3d.mg-description { max-width</g:attribute_name><g:attribute_value>660px; margin: 16px auto 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-pen3d.mg-hero { position</g:attribute_name><g:attribute_value>relative; text-align: center</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-pen3d.mg-hero h2 { max-width</g:attribute_name><g:attribute_value>700px; margin: 0 auto</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-pen3d.mg-highlight { position</g:attribute_name><g:attribute_value>relative; display: inline-block; color: var(--mg-green)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-pen3d.mg-doodle svg { width</g:attribute_name><g:attribute_value>100%; height: 100%</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-pen3d.mg-doodle-star { top</g:attribute_name><g:attribute_value>36px; left: 2%; color: #e5b646; animation: mg3dFloat 5s ease-in-out infinite</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-pen3d.mg-video-caption svg { width</g:attribute_name><g:attribute_value>17px; height: 17px; flex-shrink: 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-pen3d.mg-benefit-icon { display</g:attribute_name><g:attribute_value>grid; place-items: center; width: 53px; height: 53px; border-radius: 15px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-pen3d.mg-benefit</g:attribute_name><g:attribute_value>nth-child(1).mg-benefit-icon { background: #fff3d9; color: #c08b24</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-pen3d.mg-step { position</g:attribute_name><g:attribute_value>relative</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-pen3d.mg-step-illustration { width</g:attribute_name><g:attribute_value>95px; height: 95px; margin: 0 auto 13px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-pen3d.mg-step p { max-width</g:attribute_name><g:attribute_value>200px; margin: 7px auto 0; font-size: 14px; line-height: 1.45</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-pen3d.mg-step-arrow { position</g:attribute_name><g:attribute_value>absolute; top: 38px; right: -21px; width: 23px; height: 23px; color: #a5bbad</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-pen3d.mg-visible.mg-step</g:attribute_name><g:attribute_value>nth-child(2).mg-draw-path { animation-delay: 0.35s</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-pen3d.mg-gift</g:attribute_name><g:attribute_value>:before</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-pen3d.mg-gift-icon { width</g:attribute_name><g:attribute_value>48px; height: 48px; margin: 0 auto 17px; color: var(--mg-green)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-pen3d.mg-gift-icon svg { width</g:attribute_name><g:attribute_value>100%; height: 100%</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-pen3d.mg-gift h3 { max-width</g:attribute_name><g:attribute_value>650px; margin: 0 auto</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>0%, 100% { transform</g:attribute_name><g:attribute_value>translateY(0) rotate(-5deg)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>50% { transform</g:attribute_name><g:attribute_value>translateY(-9px) rotate(7deg)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>0%, 100% { opacity</g:attribute_name><g:attribute_value>1; transform: scale(1)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>50% { opacity</g:attribute_name><g:attribute_value>0.55; transform: scale(0.8)</g:attribute_value></g:product_detail>
+    </item>
+    <item>
+      <g:id>2738-0</g:id>
+      <g:title>Juego Mini Pool Billar para Mesa</g:title>
+      <g:description>/* General */
+
+.mg-mini-pool {
+
+--mg-green: #0D8B48; max-width: 760px; width: 100%; margin: 0 auto; padding: 40px 24px 48px; box-sizing: border-box; font-family: 'Nunito', sans-serif; color: #202020; text-align: center;
+
+}
+
+.mg-mini-pool *,
+
+.mg-mini-pool h2,
+
+.mg-mini-pool h3 { font-family: inherit; font-weight: 800; line-height: 1.2; letter-spacing: -0.5px; color: #202020; margin: 0 0 12px;
+
+/* Listas */
+
+.mg-mini-pool ul,
+
+/* Demostración */
+
+/* Características */
+
+.mg-mini-pool ul.mg-features { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); align-items: stretch; gap: 10px; margin: 20px 0 0!important; padding: 0!important;
+
+.mg-mini-pool li.mg-feature { display: flex!important; flex-direction: column; justify-content: flex-start; align-items: center; gap: 8px; min-width: 0; width: 100%; margin: 0!important; padding: 16px 8px!important; background: #f4f7f5; border-radius: 9px; border: none; text-align: center;
+
+.mg-mini-pool.mg-feature svg { display: block; width: 25px; height: 25px; flex-shrink: 0; fill: none; stroke: var(--mg-green); stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; margin: 0;
+
+.mg-mini-pool.mg-feature span { display: block; width: 100%; font-size: 14px; font-weight: 800; line-height: 1.35; color: #202020; overflow-wrap: break-word;
+
+/* Contenido */
+
+/* Responsive */
+
+.mg-mini-pool.mg-feature span { font-size: 12px;
+
+Que el próximo desafío no sea detrás de una pantalla
+
+Desafiá a tu familia o amigos a una partida de billar llena de risas, competencia y revanchas.
+
+Pequeño de tamaño.
+
+Grande en diversión.
+
+Convertí cualquier mesa en un lugar de encuentro para grandes y chicos.
+
+19 × 27 cm
+
+Coordinación y precisión
+
+Diversión en familia
+
+Todo listo para jugar
+
+Incluye mesa de billar, tacos, bolas y triángulo.
+
+Contiene piezas pequeñas. No apto para menores de 3 años.
+
+Características:
+- .mg-mini-pool *: :before
+- .mg-mini-pool h2 { font-size: clamp(27px, 4vw, 34px)
+- .mg-mini-pool h3 { font-size: clamp(22px, 3vw, 27px)
+- .mg-mini-pool p { font-size: 17px; line-height: 1.55; color: #454545; margin: 0
+- .mg-mini-pool.mg-green { color: var(--mg-green)
+- .mg-mini-pool.mg-section { margin-top: 28px
+- .mg-mini-pool li { list-style: none!important; padding: 0; margin: 0; text-indent: 0
+- .mg-mini-pool li: :marker { content: none!important
+- .mg-mini-pool.mg-demo { max-width: 600px; margin: 22px auto 0; overflow: hidden; border-radius: 10px
+- .mg-mini-pool.mg-demo img { display: block; width: 100%; height: auto; margin: 0; border: 0
+- .mg-mini-pool.mg-includes { padding: 20px; background: #f5f6f5; border-radius: 10px
+- .mg-mini-pool.mg-includes h3 { font-size: 22px; margin-bottom: 8px
+- .mg-mini-pool.mg-includes p { font-size: 15px
+- .mg-mini-pool p.mg-warning { font-size: 12px; line-height: 1.5; color: #666666; margin-top: 12px
+- @media (max-width: 749px) {
+- .mg-mini-pool { padding: 38px 16px 48px
+- .mg-mini-pool ul.mg-features { gap: 7px; margin-top: 16px!important
+- .mg-mini-pool li.mg-feature { padding: 13px 6px!important</g:description>
+      <g:link>https://milgenialuruguay.com/products/juego-mini-pool-billar-para-mesa?variant=51975609712954</g:link>
+      <g:image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/Portada_961b979a-8815-400a-902d-b56b9738bb92.png?v=1795638772</g:image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo1_0d5fe09b-dd4c-4d45-8698-839b677b7b77.png?v=1795638772</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo2_1babdebd-7b99-46ae-bc0e-664c7845bd31.png?v=1795638772</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo3_514c9ea8-f5b0-4bdb-9887-0193c180d085.png?v=1795638772</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/medidas_8a0fdef1-5457-4c1f-96c7-1cf4719a252e.png?v=1795638772</g:additional_image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>990.00 UYU</g:price>
+      <g:sale_price>790.00 UYU</g:sale_price>
+      <g:brand>MilGenial Uruguay</g:brand>
+      <g:gtin>7548140288658</g:gtin>
+      <g:mpn>2738-0</g:mpn>
+      <g:condition>new</g:condition>
+      <g:product_type>Gravado Tasa Básica</g:product_type>
+      <g:color>var(--mg-green)</g:color>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-mini-pool *</g:attribute_name><g:attribute_value>:before</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-mini-pool h2 { font-size</g:attribute_name><g:attribute_value>clamp(27px, 4vw, 34px)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-mini-pool h3 { font-size</g:attribute_name><g:attribute_value>clamp(22px, 3vw, 27px)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-mini-pool p { font-size</g:attribute_name><g:attribute_value>17px; line-height: 1.55; color: #454545; margin: 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-mini-pool.mg-green { color</g:attribute_name><g:attribute_value>var(--mg-green)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-mini-pool.mg-section { margin-top</g:attribute_name><g:attribute_value>28px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-mini-pool li { list-style</g:attribute_name><g:attribute_value>none!important; padding: 0; margin: 0; text-indent: 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-mini-pool li</g:attribute_name><g:attribute_value>:marker { content: none!important</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-mini-pool.mg-demo { max-width</g:attribute_name><g:attribute_value>600px; margin: 22px auto 0; overflow: hidden; border-radius: 10px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-mini-pool.mg-demo img { display</g:attribute_name><g:attribute_value>block; width: 100%; height: auto; margin: 0; border: 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-mini-pool.mg-includes { padding</g:attribute_name><g:attribute_value>20px; background: #f5f6f5; border-radius: 10px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-mini-pool.mg-includes h3 { font-size</g:attribute_name><g:attribute_value>22px; margin-bottom: 8px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-mini-pool.mg-includes p { font-size</g:attribute_name><g:attribute_value>15px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-mini-pool p.mg-warning { font-size</g:attribute_name><g:attribute_value>12px; line-height: 1.5; color: #666666; margin-top: 12px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>@media (max-width</g:attribute_name><g:attribute_value>749px) {</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-mini-pool { padding</g:attribute_name><g:attribute_value>38px 16px 48px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-mini-pool ul.mg-features { gap</g:attribute_name><g:attribute_value>7px; margin-top: 16px!important</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-mini-pool li.mg-feature { padding</g:attribute_name><g:attribute_value>13px 6px!important</g:attribute_value></g:product_detail>
+    </item>
+    <item>
       <g:id>2558-0</g:id>
       <g:title>SpikeBall Juego de Rebote 3 Pelota mas Red</g:title>
       <g:description>/* General */
@@ -58016,20 +58289,125 @@ Características:
     <item>
       <g:id>2739-0</g:id>
       <g:title>Juego de Mesa Mini Basketball para Embocar</g:title>
-      <g:description>🏀 Diversión en casa para chicos y grandes
+      <g:description>@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&amp;family=Nunito:wght@400;500;600;700;800&amp;display=swap');
 
-.
+#mg-basket {
 
-Transformá cualquier mesa en una cancha de básquet. El Juego de Mesa Mini Basketball para Embocar es ideal para compartir risas, competir en familia y mejorar la puntería de los más chicos.
+--mg-green: #0D8B48;
 
-➡️ ¿Por qué elegirlo? ✅ Fácil de armar y jugar en cualquier lugar. ✅ Estimula la coordinación, la concentración y el espíritu competitivo. ✅ Compacto y portátil: perfecto para llevar a reuniones o viajes. ✅ Diversión asegurada para niños y adultos.
+--mg-orange: #E88B32;
 
-✨ Un juego simple que crea grandes momentos. Pedilo hoy y convertí cada tarde en un torneo familiar de básquet.</g:description>
+--mg-dark: #222222;
+
+--mg-text: #505050;
+
+--mg-light: #F5F7F5; width: 100%; max-width: 850px; margin: 0 auto; padding: 38px 16px 48px; font-family: 'Nunito', sans-serif; color: var(--mg-dark); line-height: 1.65; isolation: isolate; overflow: hidden; box-sizing: border-box;
+
+}
+
+#mg-basket *,
+
+#mg-basket h2,
+
+#mg-basket h3 { font-family: 'Fredoka', sans-serif; font-weight: 600; line-height: 1.2; letter-spacing: -.4px; color: var(--mg-green); margin: 0 0 14px; text-transform: none;
+
+#mg-basket p { margin: 0 auto; max-width: 640px; font-size: 16px; line-height: 1.7; color: var(--mg-text);
+
+/* HERO */
+
+#mg-basket.mg-accent { display: block; width: 54px; height: 5px; border-radius: 20px; background: var(--mg-orange); margin: 0 auto 20px;
+
+#mg-basket.mg-image { display: block; width: 100%; height: auto; margin: 22px auto 0; border-radius: 16px; object-fit: contain;
+
+/* SECCIÓN SIN PANTALLAS */
+
+#mg-basket.mg-screen-section { background: var(--mg-light); border-radius: 18px; padding: 28px 22px;
+
+/* ANIMACIÓN DE BASKETBALL */
+
+#mg-basket.mg-court.mg-playing.mg-ball { animation: mgBasketShot 3.2s cubic-bezier(.35,.15,.65,.85) infinite;
+
+#mg-basket.mg-court.mg-playing.mg-score { animation: mgBasketScore 3.2s ease infinite;
+
+@keyframes mgBasketShot {
+
+@keyframes mgBasketScore {
+
+/* BENEFICIOS */
+
+#mg-basket.mg-benefits { display: grid; gap: 10px; max-width: 580px; margin: 22px auto 0; padding: 0; list-style: none!important; text-align: left;
+
+#mg-basket.mg-benefits li { display: flex; align-items: center; gap: 13px; margin: 0!important; padding: 13px 15px!important; list-style: none!important; background: #F5F8F5; border: 1px solid #E6EEE8; border-radius: 11px; font-size: 15px; font-weight: 700; color: var(--mg-text);
+
+#mg-basket.mg-check { display: flex; align-items: center; justify-content: center; flex: 0 0 28px; width: 28px; height: 28px; border-radius: 50%; background: var(--mg-green);
+
+#mg-basket.mg-check svg { width: 16px; height: 16px; stroke: #fff; fill: none; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round;
+
+/* SECCIÓN COMPETITIVA */
+
+#mg-basket.mg-competition { position: relative; padding: 30px 22px; border: 1px solid #E5EAE5; border-radius: 18px; overflow: hidden;
+
+#mg-basket.mg-competition::before { content: ""; position: absolute; width: 160px; height: 160px; border: 2px solid rgba(13,139,72,.07); border-radius: 50%; top: -95px; right: -40px; pointer-events: none;
+
+#mg-basket.mg-competition::after { content: ""; position: absolute; width: 130px; height: 130px; border: 2px solid rgba(232,139,50,.12); border-radius: 50%; bottom: -80px; left: -35px; pointer-events: none;
+
+#mg-basket.mg-scoreboard { display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 15px; max-width: 290px; margin: 0 auto 23px; padding: 17px 20px; background: #F3F6F3; border: 1px solid #E0E9E1; border-radius: 13px;
+
+#mg-basket.mg-number { font-family: 'Fredoka', sans-serif; color: var(--mg-green); font-size: 43px; font-weight: 600; line-height: 1; font-variant-numeric: tabular-nums;
+
+@keyframes mgBasketPop {
+
+/* CARACTERÍSTICAS */
+
+#mg-basket.mg-features { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 10px; max-width: 580px; margin: 23px auto 0;
+
+#mg-basket.mg-feature { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 9px; min-height: 105px; padding: 15px 8px; border: 1px solid #E4EBE5; border-radius: 12px; background: #fff; font-size: 13px; line-height: 1.4; font-weight: 800;
+
+#mg-basket.mg-feature svg { width: 31px; height: 31px; stroke: var(--mg-green); stroke-width: 1.7; fill: none; stroke-linecap: round; stroke-linejoin: round;
+
+/* CIERRE EMOCIONAL */
+
+#mg-basket.mg-final { margin-bottom: 0; padding: 29px 22px; background: #EFF6F0; border-radius: 18px; border-bottom: 4px solid var(--mg-green);
+
+#mg-basket.mg-final-icon { display: block; width: 48px; height: 48px; margin: 0 auto 15px; stroke: var(--mg-green); stroke-width: 1.5; fill: none; stroke-linecap: round; stroke-linejoin: round;
+
+/* ANIMACIONES AL HACER SCROLL */
+
+#mg-basket.mg-reveal.mg-visible { opacity: 1; transform: translateY(0);
+
+/* MOBILE */
+
+#mg-basket.mg-screen-section,
+
+#mg-basket.mg-competition,
+
+/* ACCESIBILIDAD */
+
+Convertí la mesa de tu casa en una cancha de básquet
+
+Desafiá su puntería con un juego en el que cada lanzamiento cuenta. Apuntá, embocá y competí para conseguir la mayor cantidad de canastas.
+
++1
+
+Una forma de entretenerlos sin depender del celular
+
+Despertá sus ganas de jugar con un desafío que los motive a mejorar su puntería y superar sus propios récords.
+
+Desarrollá sus habilidades con cada lanzamiento
+
+Estimula la coordinación entre manos y ojos.
+
+Permite practicar la precisión y la puntería.
+
+Ejercita la concentración.
+
+Fomenta la perseverancia y la sa</g:description>
       <g:link>https://milgenialuruguay.com/products/juego-de-mesa-mini-basketball-para-embocar?variant=51975631241530</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/H9edbc66b1a0041b6868f3e38cbf5257aR.jpg?v=1760378289</g:image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/H8f6fa3e8c643416c8bdf84d8e645d7ffj.jpg?v=1760378289</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/Hbb38a07c7dcc40c58a4f91f8e03a6e82W.jpg?v=1760378289</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/Hba14b8ca291b460894df4b6909dc793cJ.jpg?v=1760378289</g:additional_image_link>
+      <g:image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/portada_88ce2c99-355f-449b-a0b7-312f2bc65145.png?v=1796238613</g:image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo1_dcc7d6d9-aafd-40d6-a30c-fc2a380c1c74.png?v=1796238614</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo3_ffdd9d1d-fa5e-4f06-8440-edc8f6f503af.png?v=1796238614</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo2_51fab5d7-e0b1-4019-a1db-42c68208ee22.png?v=1796238614</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo4_946c38bb-3c8e-46de-ad94-b50e216ff002.png?v=1796238614</g:additional_image_link>
       <g:availability>in_stock</g:availability>
       <g:price>690.00 UYU</g:price>
       <g:sale_price>590.00 UYU</g:sale_price>
@@ -58038,6 +58416,37 @@ Transformá cualquier mesa en una cancha de básquet. El Juego de Mesa Mini Bask
       <g:mpn>2739-0</g:mpn>
       <g:condition>new</g:condition>
       <g:product_type>Gravado Tasa Básica</g:product_type>
+      <g:color>var(--mg-dark); font-weight: 800</g:color>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-basket *</g:attribute_name><g:attribute_value>:before</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-basket h2 { font-size</g:attribute_name><g:attribute_value>clamp(29px, 5vw, 43px)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-basket h3 { font-size</g:attribute_name><g:attribute_value>clamp(25px, 4vw, 33px)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-basket strong { color</g:attribute_name><g:attribute_value>var(--mg-dark); font-weight: 800</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-basket.mg-section { margin</g:attribute_name><g:attribute_value>0 0 34px; text-align: center</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-basket.mg-hero { position</g:attribute_name><g:attribute_value>relative; padding: 10px 0 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-basket.mg-hero h2 { max-width</g:attribute_name><g:attribute_value>680px; margin-inline: auto</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-basket.mg-hero-image { max-width</g:attribute_name><g:attribute_value>750px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-basket.mg-product-image { max-width</g:attribute_name><g:attribute_value>520px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-basket.mg-court { position</g:attribute_name><g:attribute_value>relative; width: 100%; max-width: 320px; margin: 0 auto 20px; overflow: hidden</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-basket.mg-court svg { display</g:attribute_name><g:attribute_value>block; width: 100%; height: auto</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-basket.mg-ball { transform-box</g:attribute_name><g:attribute_value>view-box; transform-origin: 0 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>0%, 8% { transform</g:attribute_name><g:attribute_value>translate(0, 0); opacity: 1</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>22% { transform</g:attribute_name><g:attribute_value>translate(55px, -43px) rotate(35deg)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>38% { transform</g:attribute_name><g:attribute_value>translate(120px, -76px) rotate(75deg)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>52% { transform</g:attribute_name><g:attribute_value>translate(181px, -42px) rotate(110deg)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>65% { transform</g:attribute_name><g:attribute_value>translate(181px, 22px) rotate(110deg); opacity: 1</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>78%, 99% { transform</g:attribute_name><g:attribute_value>translate(181px, 52px) rotate(110deg); opacity: 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>100% { transform</g:attribute_name><g:attribute_value>translate(0, 0); opacity: 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>0%, 52%, 100% { opacity</g:attribute_name><g:attribute_value>0; transform: translateY(6px)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>60%, 78% { opacity</g:attribute_name><g:attribute_value>1; transform: translateY(0)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>90% { opacity</g:attribute_name><g:attribute_value>0; transform: translateY(-7px)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-basket.mg-benefits li</g:attribute_name><g:attribute_value>:before</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-basket.mg-player { display</g:attribute_name><g:attribute_value>flex; flex-direction: column; gap: 2px; align-items: center</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-basket.mg-player-label { font-size</g:attribute_name><g:attribute_value>11px; font-weight: 800; letter-spacing: 1px; color: #656565</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-basket.mg-player</g:attribute_name><g:attribute_value>last-child.mg-number { color: #C46B1A</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-basket.mg-versus { color</g:attribute_name><g:attribute_value>#777; font-size: 13px; font-weight: 800</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-basket.mg-number.mg-pop { animation</g:attribute_name><g:attribute_value>mgBasketPop.45s ease</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>0%, 100% { transform</g:attribute_name><g:attribute_value>scale(1)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>45% { transform</g:attribute_name><g:attribute_value>scale(1.18)</g:attribute_value></g:product_detail>
     </item>
     <item>
       <g:id>2559-1</g:id>
