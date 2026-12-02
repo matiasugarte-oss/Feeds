@@ -38254,7 +38254,7 @@ Con la Guía de 100 Luces de Navidad con Micro LED Cálidas, transforma cualquie
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/port_72473f1b-7416-4208-b2db-68a70f01d1f8.jpg?v=1772049241</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/6_6_11zon_91c93df8-7093-4bb5-98a2-b76b5aac4c3b.webp?v=1772049241</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/7_7_11zon_b5e4a742-a477-4d00-b529-2a34b4629ab1.webp?v=1772049241</g:additional_image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>2590.00 UYU</g:price>
       <g:sale_price>2190.00 UYU</g:sale_price>
       <g:brand>MilGenial Uruguay</g:brand>
@@ -39851,17 +39851,115 @@ Medidas: 6 x 14 cm
     <item>
       <g:id>2713-0</g:id>
       <g:title>Rompecabezas 3D Jarrón de Flores</g:title>
-      <g:description>🧩 Creatividad y desafío en tres dimensiones.
+      <g:description>@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800;900&amp;display=swap');
 
-🎨 Olvidate de los rompecabezas planos: armá tu propio jarrón lleno de flores y convertí piezas en una figura única.
+#mg-floral-puzzle {
 
-👉🏼 El Rompecabezas 3D Jarrón de Flores combina entretenimiento, decoración y lógica. Ideal para regalar, decorar tu espacio o disfrutar horas de armado creativo —¡y al terminar tenés un objeto decorativo real!
+--mg-green: #0D8B48;
 
-¿Por qué elegirlo?.
+--mg-dark: #30352F;
 
-✅ Perfecto para decorar: quedará genial en escritorios, estantes o mesas. ✅ Regalo original: ideal para amantes de los rompecabezas y la decoración.
+--mg-muted: #626B62;
 
-✨ Jugá, armá y decorá con estilo. Pedilo hoy y sumá el Rompecabezas 3D Jarrón de Flores a tus momentos creativos</g:description>
+--mg-cream: #F7F5EF;
+
+--mg-soft: #E8EDE3; position: relative; isolation: isolate; width: 100%; padding: 48px 24px; background: #ffffff; font-family: 'Nunito', sans-serif; color: var(--mg-dark); overflow: hidden; box-sizing: border-box;
+
+}
+
+#mg-floral-puzzle *,
+
+#mg-floral-puzzle.mg-container { position: relative; z-index: 1; width: 100%; max-width: 800px; margin: 0 auto;
+
+#mg-floral-puzzle h2,
+
+#mg-floral-puzzle h3,
+
+#mg-floral-puzzle p { padding: 0; margin: 0; font-family: inherit; letter-spacing: normal; text-transform: none;
+
+#mg-floral-puzzle h2 { max-width: 700px; margin: 0 auto 18px; font-size: clamp(28px, 4.8vw, 42px); line-height: 1.18; font-weight: 900; color: var(--mg-dark); text-align: center;
+
+#mg-floral-puzzle h3 { margin-bottom: 14px; font-size: clamp(22px, 3.5vw, 30px); line-height: 1.25; font-weight: 800; color: var(--mg-green);
+
+#mg-floral-puzzle p + p { margin-top: 12px;
+
+#mg-floral-puzzle.mg-eyebrow { display: inline-flex; align-items: center; gap: 9px; margin-bottom: 18px; font-size: 11px; font-weight: 800; letter-spacing: 1.8px; text-transform: uppercase; color: var(--mg-green);
+
+#mg-floral-puzzle.mg-hero-note { margin-top: 15px; font-size: 15px; font-weight: 800; color: var(--mg-green);
+
+/* RECURSO VISUAL */
+
+#mg-floral-puzzle.mg-media { position: relative; width: 100%; max-width: 570px; margin: 0 auto 38px; padding: 9px; border: 1px solid #DFE8DD; border-radius: 22px; background: var(--mg-cream);
+
+#mg-floral-puzzle.mg-media img { display: block; width: 100%; height: auto; max-width: 100%; object-fit: contain; border-radius: 15px;
+
+/* SECCIONES */
+
+#mg-floral-puzzle.mg-section p { max-width: 600px; margin-right: auto; margin-left: auto;
+
+#mg-floral-puzzle.mg-divider { display: flex; align-items: center; justify-content: center; gap: 13px; width: 100%; max-width: 190px; margin: 4px auto;
+
+90deg, transparent,
+
+#C6D8C5
+
+);
+
+/* PROCESO DE ARMADO */
+
+#mg-floral-puzzle.mg-process { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin-top: 25px;
+
+#mg-floral-puzzle.mg-process-item { display: flex; flex-direction: column; align-items: center; gap: 9px; padding: 22px 10px; border: 1px solid #E1E8DD; border-radius: 16px; background: #F9FAF7;
+
+#mg-floral-puzzle.mg-process-icon { display: grid; place-items: center; width: 50px; height: 50px; border-radius: 50%; background: var(--mg-soft); color: var(--mg-green);
+
+#mg-floral-puzzle.mg-process-icon svg { width: 25px; height: 25px;
+
+#mg-floral-puzzle.mg-process-item span { font-size: 14px; font-weight: 800; color: var(--mg-dark);
+
+/* BLOQUE DECORATIVO */
+
+#mg-floral-puzzle.mg-decoration { position: relative; margin: 25px auto 10px; padding: 34px 30px; background: var(--mg-cream); border: 1px solid #EBE8DF; border-radius: 22px; text-align: center; overflow: hidden;
+
+#mg-floral-puzzle.mg-decoration-content { position: relative; z-index: 1;
+
+#mg-floral-puzzle.mg-decoration h3 { color: var(--mg-dark);
+
+#mg-floral-puzzle.mg-decoration-art { position: absolute; bottom: -25px; right: -25px; width: 150px; height: 190px; opacity: 0.12; color: var(--mg-green); pointer-events: none;
+
+/* FLORES SIN AGUA */
+
+#mg-floral-puzzle.mg-no-water { display: flex; flex-direction: column; align-items: center; gap: 13px; padding: 32px 12px;
+
+#mg-floral-puzzle.mg-no-water-icon { display: grid; place-items: center; width: 58px; height: 58px; border-radius: 50%; background: var(--mg-soft); color: var(--mg-green);
+
+#mg-floral-puzzle.mg-no-water-icon svg { width: 29px; height: 29px;
+
+#mg-floral-puzzle.mg-no-water h3 { margin-bottom: 0;
+
+/* BENEFICIOS */
+
+#mg-floral-puzzle.mg-benefits { max-width: 650px; margin: 12px auto 0; padding: 27px 25px; border: 1px solid #E1E8DD; border-radius: 20px; background: #F9FAF7;
+
+#mg-floral-puzzle.mg-benefits h3 { text-align: center; margin-bottom: 23px;
+
+#mg-floral-puzzle.mg-benefit-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px 20px; list-style: none!important; margin: 0!important; padding: 0!important;
+
+#mg-floral-puzzle.mg-benefit-list li { display: flex; align-items: flex-start; gap: 10px; list-style: none!important; margin: 0!important; padding: 0!important; font-size: 14px; line-height: 1.5; font-weight: 700; color: var(--mg-dark);
+
+#mg-floral-puzzle.mg-benefit-list svg { flex-shrink: 0; width: 20px; height: 20px; color: var(--mg-green);
+
+/* PÉTALOS DECORATIVOS */
+
+#mg-floral-puzzle.mg-petal { position: absolute; top: -30px; width: var(--size, 13px); height: calc(var(--size, 13px) * 1.4); left: var(--left, 10%); background: var(--color, #E4B7BD); border-radius: 75% 15% 75% 20%; opacity: 0;
+
+#mg-floral-puzzle.mg-active.mg-petal { animation: mg-floral-fall var(--duration, 18s) var(--delay, 0s) linear infinite;
+
+@keyframes mg-floral-fall {
+
+/* ANIMACIONES DE ENTRADA */
+
+#mg-floral-puzzle.mg-</g:description>
       <g:link>https://milgenialuruguay.com/products/rompecabezas-3d-jarron-de-flores?variant=52125309370682</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/Port-1_f55bd596-5aff-454e-b87b-01de25b4254d.jpg?v=1770912920</g:image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/port-2_2e9b307b-2825-4441-a88f-f0c55acb4ec9.jpg?v=1770912920</g:additional_image_link>
@@ -39874,6 +39972,37 @@ Medidas: 6 x 14 cm
       <g:mpn>2713-0</g:mpn>
       <g:condition>new</g:condition>
       <g:product_type>Bloques y construcción</g:product_type>
+      <g:color>var(--mg-dark); font-weight: 800</g:color>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-floral-puzzle *</g:attribute_name><g:attribute_value>:before</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-floral-puzzle p { font-size</g:attribute_name><g:attribute_value>16px; line-height: 1.7; font-weight: 500; color: var(--mg-muted)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-floral-puzzle strong { color</g:attribute_name><g:attribute_value>var(--mg-dark); font-weight: 800</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-floral-puzzle.mg-highlight { color</g:attribute_name><g:attribute_value>var(--mg-green)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-floral-puzzle.mg-hero { position</g:attribute_name><g:attribute_value>relative; padding-bottom: 30px; text-align: center</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-floral-puzzle.mg-eyebrow</g:attribute_name><g:attribute_value>:before</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-floral-puzzle.mg-hero p { max-width</g:attribute_name><g:attribute_value>620px; margin-right: auto; margin-left: auto</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-floral-puzzle.mg-section { position</g:attribute_name><g:attribute_value>relative; max-width: 680px; margin: 0 auto; padding: 27px 0; text-align: center</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-floral-puzzle.mg-divider</g:attribute_name><g:attribute_value>:before</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-floral-puzzle.mg-divider svg { width</g:attribute_name><g:attribute_value>23px; height: 23px; color: #82A985; flex-shrink: 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-floral-puzzle.mg-benefit-list li</g:attribute_name><g:attribute_value>:marker { content: none!important</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-floral-puzzle.mg-petals { position</g:attribute_name><g:attribute_value>absolute; inset: 0; z-index: 0; overflow: hidden; pointer-events: none</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>0% { opacity</g:attribute_name><g:attribute_value>0; transform: translate3d(0, -30px, 0) rotate(0)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>12% { opacity</g:attribute_name><g:attribute_value>0.45</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>50% { transform</g:attribute_name><g:attribute_value>translate3d(35px, 650px, 0) rotate(160deg)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>85% { opacity</g:attribute_name><g:attribute_value>0.35</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>100% { opacity</g:attribute_name><g:attribute_value>0; transform: translate3d(-25px, 1450px, 0) rotate(320deg)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-floral-puzzle.mg-enhanced.mg-reveal</g:attribute_name><g:attribute_value>not(.mg-visible) { opacity: 0; transform: translateY(18px)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>} to { opacity</g:attribute_name><g:attribute_value>1; transform: translateY(0) scale(1)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>@media (hover</g:attribute_name><g:attribute_value>hover) {</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-floral-puzzle.mg-process-item</g:attribute_name><g:attribute_value>hover { transform: translateY(-4px); border-color: #A9C8A7</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>@media (max-width</g:attribute_name><g:attribute_value>600px) {</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-floral-puzzle { padding</g:attribute_name><g:attribute_value>38px 16px 48px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-floral-puzzle h2 { font-size</g:attribute_name><g:attribute_value>30px; line-height: 1.15; margin-bottom: 16px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-floral-puzzle h3 { font-size</g:attribute_name><g:attribute_value>23px; margin-bottom: 12px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-floral-puzzle.mg-eyebrow { font-size</g:attribute_name><g:attribute_value>10px; letter-spacing: 1.4px; margin-bottom: 15px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-floral-puzzle.mg-section { padding</g:attribute_name><g:attribute_value>24px 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-floral-puzzle.mg-process { gap</g:attribute_name><g:attribute_value>7px; margin-top: 20px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-floral-puzzle.mg-process-item { gap</g:attribute_name><g:attribute_value>8px; padding: 16px 5px; border-radius: 12px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-floral-puzzle.mg-no-water { padding</g:attribute_name><g:attribute_value>27px 0</g:attribute_value></g:product_detail>
     </item>
     <item>
       <g:id>1932-1</g:id>
@@ -40193,7 +40322,7 @@ Características:
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/3_144ae02e-b5d0-4c2c-ae6c-5eca4fc21b59.jpg?v=1787834717</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/4_55dd48d0-315b-4df2-96eb-a5d5ff1f3616.jpg?v=1787834717</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/6_df0efa91-6d89-432a-9e5e-e016c864d924.jpg?v=1787834942</g:additional_image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>3990.00 UYU</g:price>
       <g:sale_price>3290.00 UYU</g:sale_price>
       <g:brand>MilGenial Uruguay</g:brand>
@@ -90602,7 +90731,7 @@ Pedilo hoy y mantené tu hogar ordenado sin esfuerzo.</g:description>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/p3_707e7355-5df4-4d1b-9b45-c74e908a72c9.jpg?v=1762286373</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/p4_93b431e3-6eac-4e42-821f-4c7b9d18a61e.jpg?v=1762286373</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/p2_ad7b1b4f-b115-444d-a962-f8cdf1137607.jpg?v=1762286373</g:additional_image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>390.00 UYU</g:price>
       <g:brand>MilGenial Uruguay</g:brand>
       <g:gtin>6973083579326</g:gtin>
@@ -138971,13 +139100,11 @@ Diversión al aire libre disfrutá de juegos recreativos en el parque, la playa 
 
 Una buena excusa para dejar el </g:description>
       <g:link>https://milgenialuruguay.com/products/pelota-de-rugby-reflectiva-luminus?variant=47453170172218</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/pelota-3.jpg?v=1731090320</g:image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/rugby2.jpg?v=1731090323</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/rugby5.jpg?v=1731090327</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/RUGBY1.jpg?v=1731090330</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/sJ0yPelota-de-Rugby-de-cuero-reflectante-de-PU-pelota-est-ndar-de-f-tbol-americano-luminiscente.jpg?v=1731090333</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/KdtIPelota-de-Rugby-de-cuero-reflectante-de-PU-pelota-est-ndar-de-f-tbol-americano-luminiscente.jpg?v=1731090338</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/JIw5Pelota-de-Rugby-de-cuero-reflectante-de-PU-pelota-est-ndar-de-f-tbol-americano-luminiscente.jpg?v=1731090342</g:additional_image_link>
+      <g:image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/portada_562e0207-b648-4e00-90c2-b3760006dbc9.png?v=1796240881</g:image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo1_65cfde42-2cd3-40ab-9aa0-c0e53a571b9a.png?v=1796240881</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo2_7258c885-06ae-4263-8ddc-c52a7b211aa5.png?v=1796240881</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo3_f38acbe7-1550-4054-ae0b-b7fc589dbdd3.png?v=1796240881</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo4_a6d2bc3b-22d0-47ce-b5a6-72d3a9355999.png?v=1796240881</g:additional_image_link>
       <g:availability>in_stock</g:availability>
       <g:price>1690.00 UYU</g:price>
       <g:sale_price>1290.00 UYU</g:sale_price>

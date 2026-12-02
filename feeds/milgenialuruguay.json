@@ -1,7 +1,7 @@
 {
  "tienda": "Milgenialuruguay",
  "url": "https://milgenialuruguay.com",
- "generado": "2026-12-02T19:25:20+00:00",
+ "generado": "2026-12-02T21:28:39+00:00",
  "total": 1605,
  "productos": [
   {
@@ -16060,7 +16060,7 @@
      },
      "precio": 2190.0,
      "precio_anterior": 2590.0,
-     "disponible": true,
+     "disponible": false,
      "preorden": false,
      "stock": null,
      "url": "https://milgenialuruguay.com/products/zueco-sandalia-kidmi-en-gamuza-con-suela-antodeslizante?variant=52214200402234"
@@ -16727,8 +16727,46 @@
    "categorias": [
     "Bloques y construcción"
    ],
-   "descripcion": "🧩 Creatividad y desafío en tres dimensiones.\n\n🎨 Olvidate de los rompecabezas planos: armá tu propio jarrón lleno de flores y convertí piezas en una figura única.\n\n👉🏼 El Rompecabezas 3D Jarrón de Flores combina entretenimiento, decoración y lógica. Ideal para regalar, decorar tu espacio o disfrutar horas de armado creativo —¡y al terminar tenés un objeto decorativo real!\n\n¿Por qué elegirlo?.\n\n✅ Perfecto para decorar: quedará genial en escritorios, estantes o mesas. ✅ Regalo original: ideal para amantes de los rompecabezas y la decoración.\n\n✨ Jugá, armá y decorá con estilo. Pedilo hoy y sumá el Rompecabezas 3D Jarrón de Flores a tus momentos creativos",
-   "caracteristicas": {},
+   "descripcion": "@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800;900&display=swap');\n\n#mg-floral-puzzle {\n\n--mg-green: #0D8B48;\n\n--mg-dark: #30352F;\n\n--mg-muted: #626B62;\n\n--mg-cream: #F7F5EF;\n\n--mg-soft: #E8EDE3; position: relative; isolation: isolate; width: 100%; padding: 48px 24px; background: #ffffff; font-family: 'Nunito', sans-serif; color: var(--mg-dark); overflow: hidden; box-sizing: border-box;\n\n}\n\n#mg-floral-puzzle *,\n\n#mg-floral-puzzle.mg-container { position: relative; z-index: 1; width: 100%; max-width: 800px; margin: 0 auto;\n\n#mg-floral-puzzle h2,\n\n#mg-floral-puzzle h3,\n\n#mg-floral-puzzle p { padding: 0; margin: 0; font-family: inherit; letter-spacing: normal; text-transform: none;\n\n#mg-floral-puzzle h2 { max-width: 700px; margin: 0 auto 18px; font-size: clamp(28px, 4.8vw, 42px); line-height: 1.18; font-weight: 900; color: var(--mg-dark); text-align: center;\n\n#mg-floral-puzzle h3 { margin-bottom: 14px; font-size: clamp(22px, 3.5vw, 30px); line-height: 1.25; font-weight: 800; color: var(--mg-green);\n\n#mg-floral-puzzle p + p { margin-top: 12px;\n\n#mg-floral-puzzle.mg-eyebrow { display: inline-flex; align-items: center; gap: 9px; margin-bottom: 18px; font-size: 11px; font-weight: 800; letter-spacing: 1.8px; text-transform: uppercase; color: var(--mg-green);\n\n#mg-floral-puzzle.mg-hero-note { margin-top: 15px; font-size: 15px; font-weight: 800; color: var(--mg-green);\n\n/* RECURSO VISUAL */\n\n#mg-floral-puzzle.mg-media { position: relative; width: 100%; max-width: 570px; margin: 0 auto 38px; padding: 9px; border: 1px solid #DFE8DD; border-radius: 22px; background: var(--mg-cream);\n\n#mg-floral-puzzle.mg-media img { display: block; width: 100%; height: auto; max-width: 100%; object-fit: contain; border-radius: 15px;\n\n/* SECCIONES */\n\n#mg-floral-puzzle.mg-section p { max-width: 600px; margin-right: auto; margin-left: auto;\n\n#mg-floral-puzzle.mg-divider { display: flex; align-items: center; justify-content: center; gap: 13px; width: 100%; max-width: 190px; margin: 4px auto;\n\n90deg, transparent,\n\n#C6D8C5\n\n);\n\n/* PROCESO DE ARMADO */\n\n#mg-floral-puzzle.mg-process { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin-top: 25px;\n\n#mg-floral-puzzle.mg-process-item { display: flex; flex-direction: column; align-items: center; gap: 9px; padding: 22px 10px; border: 1px solid #E1E8DD; border-radius: 16px; background: #F9FAF7;\n\n#mg-floral-puzzle.mg-process-icon { display: grid; place-items: center; width: 50px; height: 50px; border-radius: 50%; background: var(--mg-soft); color: var(--mg-green);\n\n#mg-floral-puzzle.mg-process-icon svg { width: 25px; height: 25px;\n\n#mg-floral-puzzle.mg-process-item span { font-size: 14px; font-weight: 800; color: var(--mg-dark);\n\n/* BLOQUE DECORATIVO */\n\n#mg-floral-puzzle.mg-decoration { position: relative; margin: 25px auto 10px; padding: 34px 30px; background: var(--mg-cream); border: 1px solid #EBE8DF; border-radius: 22px; text-align: center; overflow: hidden;\n\n#mg-floral-puzzle.mg-decoration-content { position: relative; z-index: 1;\n\n#mg-floral-puzzle.mg-decoration h3 { color: var(--mg-dark);\n\n#mg-floral-puzzle.mg-decoration-art { position: absolute; bottom: -25px; right: -25px; width: 150px; height: 190px; opacity: 0.12; color: var(--mg-green); pointer-events: none;\n\n/* FLORES SIN AGUA */\n\n#mg-floral-puzzle.mg-no-water { display: flex; flex-direction: column; align-items: center; gap: 13px; padding: 32px 12px;\n\n#mg-floral-puzzle.mg-no-water-icon { display: grid; place-items: center; width: 58px; height: 58px; border-radius: 50%; background: var(--mg-soft); color: var(--mg-green);\n\n#mg-floral-puzzle.mg-no-water-icon svg { width: 29px; height: 29px;\n\n#mg-floral-puzzle.mg-no-water h3 { margin-bottom: 0;\n\n/* BENEFICIOS */\n\n#mg-floral-puzzle.mg-benefits { max-width: 650px; margin: 12px auto 0; padding: 27px 25px; border: 1px solid #E1E8DD; border-radius: 20px; background: #F9FAF7;\n\n#mg-floral-puzzle.mg-benefits h3 { text-align: center; margin-bottom: 23px;\n\n#mg-floral-puzzle.mg-benefit-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px 20px; list-style: none!important; margin: 0!important; padding: 0!important;\n\n#mg-floral-puzzle.mg-benefit-list li { display: flex; align-items: flex-start; gap: 10px; list-style: none!important; margin: 0!important; padding: 0!important; font-size: 14px; line-height: 1.5; font-weight: 700; color: var(--mg-dark);\n\n#mg-floral-puzzle.mg-benefit-list svg { flex-shrink: 0; width: 20px; height: 20px; color: var(--mg-green);\n\n/* PÉTALOS DECORATIVOS */\n\n#mg-floral-puzzle.mg-petal { position: absolute; top: -30px; width: var(--size, 13px); height: calc(var(--size, 13px) * 1.4); left: var(--left, 10%); background: var(--color, #E4B7BD); border-radius: 75% 15% 75% 20%; opacity: 0;\n\n#mg-floral-puzzle.mg-active.mg-petal { animation: mg-floral-fall var(--duration, 18s) var(--delay, 0s) linear infinite;\n\n@keyframes mg-floral-fall {\n\n/* ANIMACIONES DE ENTRADA */\n\n#mg-floral-puzzle.mg-enhanced.mg-reveal { transition opacity 0.7s ease, transform 0.7s cubic-bezier(0.2, 0.65, 0.3, 1);\n\n#mg-floral-puzzle.mg-reveal.mg-visible { opacity: 1; transform: translateY(0);\n\n#mg-floral-puzzle.mg-visible.mg-process-item { animation: mg-floral-grow 0.65s ease both;\n\n#mg-floral-puzzle.mg-visible.mg-process-item:nth-child(2) { animation-delay: 0.12s;\n\n#mg-floral-puzzle.mg-visible.mg-process-item:nth-child(3) { animation-delay: 0.24s;\n\n@keyframes mg-floral-grow { from { opacity: 0; transform: translateY(12px) scale(0.95);\n\n#mg-floral-puzzle.mg-process-item { transition transform 0.25s ease, border-color 0.25s ease;\n\n/* MOBILE */\n\n#mg-floral-puzzle.mg-hero { padding-bottom: 24px;\n\n#mg-floral-puzzle.mg-media { margin-bottom: 24px; padding: 6px; border-radius: 17px;\n\n#mg-floral-puzzle.mg-media img { border-radius: 12px;\n\n#mg-floral-puzzle.mg-process-icon { width: 43px; height: 43px;\n\n#mg-floral-puzzle.mg-process-icon svg { width: 22px; height: 22px;\n\n#mg-floral-puzzle.mg-process-item span { font-size: 12px;\n\n#mg-floral-puzzle.mg-decoration { padding: 27px 18px; margin-top: 18px; border-radius: 17px;\n\n#mg-floral-puzzle.mg-benefit-list { grid-template-columns: 1fr; gap: 13px;\n\nRompecabezas 3D\n\nNo todas las flores se compran.\n\nAlgunas se construyen.\n\nDesconectá de la rutina, disfrutá del proceso y transformá pequeñas piezas en un jarrón de flores creado por vos.\n\nUna actividad que no termina cuando colocás la última pieza.\n\nUn momento para vos, lejos de las pantallas\n\nDejá el celular a un lado y concentráte en algo diferente.\n\nEncontrá las piezas, descubrí cómo encajan y disfrutá viendo cómo tu creación va tomando forma.\n\nSin apuros. A tu propio ritmo.\n\nLa satisfacción de construir algo con tus propias manos\n\nCada pieza colocada te acerca al resultado final.\n\nUna manera entretenida de ejercitar la concentración, la paciencia, la coordinación y el pensamiento espacial mientras disfrutás de una actividad creativa.\n\nEncontrá\n\nConstruí\n\nDisfrutá\n\nUn rompecabezas que no termina guardado en una caja\n\nA diferencia de los rompecabezas tradicionales, su diseño tridimensional se convierte en una pieza decorativa una vez terminado.\n\nColocalo en tu escritorio, biblioteca, dormitorio o en ese rincón de tu casa al que le falta un toque de color.\n\nFlores que no necesitan agua\n\nDisfrutá de una decoración floral sin preocuparte por regarla, cambiarle el agua o reemplazarla cuando se marchite.\n\nEntretenimiento y creatividad en una sola actividad\n\nArmado tridimensional.\n\nEstimula la concentración y la paciencia.\n\nFavorece la coordinación manual.\n\nEntretenimiento sin pantallas.\n\nResultado final decorativo.\n\nPara disfrutar individualmente o en compañía.\n\n(() => {\n\n'use strict'; const initFloralPuzzle = () => { const root = document.getElementById('mg-floral-puzzle'); if (!root || root.dataset.mgInitialized === 'true') { return;\n\n} root.dataset.mgInitialized = 'true'; const prefersReducedMotion = window.matchMedia(\n\n).matches; if ( prefersReducedMotion ||\n\n!('IntersectionObserver' in window)\n\n) { return;\n\n} const elements = root.querySelectorAll('.mg-reveal'); const revealObserver = new IntersectionObserver(\n\n(entries, observer) => { entries.forEach((entry) => { if (!entry.isIntersecting) return; entry.target.classList.add('mg-visible'); observer.unobserve(entry.target);\n\n});\n\n},\n\n); elements.forEach((element) => { revealObserver.observe(element);\n\n}); root.classList.add('mg-enhanced'); const decorationObserver = new IntersectionObserver(\n\n([entry]) => { root.classList.toggle(\n\n'mg-active', entry.isIntersecting &&!document.hidden\n\n); decorationObserver.observe(root); document.addEventListener('visibilitychange', () => { if (document.hidden) { root.classList.remove('mg-active'); return;\n\n} const bounds = root.getBoundingClientRect(); const isVisible = bounds.bottom > 0 && bounds.top",
+   "caracteristicas": {
+    "#mg-floral-puzzle *": ":before,",
+    "#mg-floral-puzzle p { font-size": "16px; line-height: 1.7; font-weight: 500; color: var(--mg-muted);",
+    "#mg-floral-puzzle strong { color": "var(--mg-dark); font-weight: 800;",
+    "#mg-floral-puzzle.mg-highlight { color": "var(--mg-green);",
+    "#mg-floral-puzzle.mg-hero { position": "relative; padding-bottom: 30px; text-align: center;",
+    "#mg-floral-puzzle.mg-eyebrow": ":before,",
+    "#mg-floral-puzzle.mg-hero p { max-width": "620px; margin-right: auto; margin-left: auto;",
+    "#mg-floral-puzzle.mg-section { position": "relative; max-width: 680px; margin: 0 auto; padding: 27px 0; text-align: center;",
+    "#mg-floral-puzzle.mg-divider": ":before,",
+    "#mg-floral-puzzle.mg-divider svg { width": "23px; height: 23px; color: #82A985; flex-shrink: 0;",
+    "#mg-floral-puzzle.mg-benefit-list li": ":marker { content: none!important;",
+    "#mg-floral-puzzle.mg-petals { position": "absolute; inset: 0; z-index: 0; overflow: hidden; pointer-events: none;",
+    "0% { opacity": "0; transform: translate3d(0, -30px, 0) rotate(0);",
+    "12% { opacity": "0.45;",
+    "50% { transform": "translate3d(35px, 650px, 0) rotate(160deg);",
+    "85% { opacity": "0.35;",
+    "100% { opacity": "0; transform: translate3d(-25px, 1450px, 0) rotate(320deg);",
+    "#mg-floral-puzzle.mg-enhanced.mg-reveal": "not(.mg-visible) { opacity: 0; transform: translateY(18px);",
+    "} to { opacity": "1; transform: translateY(0) scale(1);",
+    "@media (hover": "hover) {",
+    "#mg-floral-puzzle.mg-process-item": "hover { transform: translateY(-4px); border-color: #A9C8A7;",
+    "@media (max-width": "600px) {",
+    "#mg-floral-puzzle { padding": "38px 16px 48px;",
+    "#mg-floral-puzzle h2 { font-size": "30px; line-height: 1.15; margin-bottom: 16px;",
+    "#mg-floral-puzzle h3 { font-size": "23px; margin-bottom: 12px;",
+    "#mg-floral-puzzle.mg-eyebrow { font-size": "10px; letter-spacing: 1.4px; margin-bottom: 15px;",
+    "#mg-floral-puzzle.mg-section { padding": "24px 0;",
+    "#mg-floral-puzzle.mg-process { gap": "7px; margin-top: 20px;",
+    "#mg-floral-puzzle.mg-process-item { gap": "8px; padding: 16px 5px; border-radius: 12px;",
+    "#mg-floral-puzzle.mg-no-water { padding": "27px 0;",
+    "#mg-floral-puzzle.mg-benefits { padding": "24px 18px; border-radius: 17px;",
+    "#mg-floral-puzzle.mg-petal": "nth-child(n+6) { display: none;",
+    "@media (prefers-reduced-motion": "reduce) {",
+    "#mg-floral-puzzle.mg-reveal { opacity": "1!important; transform: none!important;",
+    "#mg-floral-puzzle.mg-petals { display": "none;",
+    "'(prefers-reduced-motion": "reduce)'",
+    "{ threshold": "0.08, rootMargin: '0px 0px 25px 0px'"
+   },
    "precio_desde": 1790.0,
    "moneda": "UYU",
    "disponible": true,
@@ -16948,7 +16986,7 @@
    },
    "precio_desde": 3290.0,
    "moneda": "UYU",
-   "disponible": true,
+   "disponible": false,
    "imagenes": [
     "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/1_1_11zon_2bc89c82-fc1b-4a3c-9e66-c2162ed43694.webp?v=1766410468",
     "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/1_66032c06-430b-49e4-a21d-65eb166e8ce3.jpg?v=1787834361",
@@ -16960,7 +16998,7 @@
      "opciones": {},
      "precio": 3290.0,
      "precio_anterior": 3990.0,
-     "disponible": true,
+     "disponible": false,
      "preorden": false,
      "stock": null,
      "url": "https://milgenialuruguay.com/products/piscina-familiar-rectangular-grande-plegable?variant=52144632529210"
@@ -39861,7 +39899,7 @@
    "caracteristicas": {},
    "precio_desde": 390.0,
    "moneda": "UYU",
-   "disponible": true,
+   "disponible": false,
    "imagenes": [
     "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/p2_59c28889-f6fa-4663-9357-30b7c80beaa8.jpg?v=1752090191",
     "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/TP00001490004305_R_m.jpg?v=1762286373",
@@ -39875,7 +39913,7 @@
      },
      "precio": 390.0,
      "precio_anterior": null,
-     "disponible": true,
+     "disponible": false,
      "preorden": false,
      "stock": null,
      "url": "https://milgenialuruguay.com/products/perchero-para-puerta-doble?variant=50747292942650"
@@ -59762,9 +59800,9 @@
    "moneda": "UYU",
    "disponible": true,
    "imagenes": [
-    "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/pelota-3.jpg?v=1731090320",
-    "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/rugby2.jpg?v=1731090323",
-    "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/rugby5.jpg?v=1731090327"
+    "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/portada_562e0207-b648-4e00-90c2-b3760006dbc9.png?v=1796240881",
+    "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo1_65cfde42-2cd3-40ab-9aa0-c0e53a571b9a.png?v=1796240881",
+    "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo2_7258c885-06ae-4263-8ddc-c52a7b211aa5.png?v=1796240881"
    ],
    "variantes": [
     {
