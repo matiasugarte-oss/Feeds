@@ -1,9 +1,99 @@
 {
  "tienda": "Milgenialuruguay",
  "url": "https://milgenialuruguay.com",
- "generado": "2026-12-03T14:40:25+00:00",
- "total": 1605,
+ "generado": "2026-12-03T17:25:28+00:00",
+ "total": 1607,
  "productos": [
+  {
+   "titulo": "Pack de 2 Repuestos para Rodillo Eliminador de Pelo de Mascotas",
+   "url": "https://milgenialuruguay.com/products/repuesto-para-rodillo-eliminador-de-pelo-de-mascotas",
+   "marca": "MilGenial Uruguay",
+   "categorias": [
+    "Higiene"
+   ],
+   "descripcion": ".mg-repuesto-3085 {\n\n--mg-green: #0D8B48;\n\n--mg-text: #222222;\n\n--mg-secondary: #555555;\n\n--mg-border: #E5E7EB; width: 100%; max-width: 820px; margin: 0 auto; padding: 40px 20px 48px; box-sizing: border-box; font-family: 'Nunito', sans-serif; color: var(--mg-text); background: #ffffff;\n\n}\n\n/* Encabezado */\n\n.mg-repuesto-3085 h2 { font-size: clamp(24px, 4vw, 32px); font-weight: 800; line-height: 1.2; letter-spacing: -0.6px; margin: 0 0 14px; color: var(--mg-text);\n\n/* Beneficio principal */\n\n.mg-repuesto-3085.mg-benefit { background: #F2F8F4; border: 1px solid #DCECE2; border-radius: 16px; padding: 24px 18px; margin-bottom: 24px; text-align: center;\n\n.mg-repuesto-3085.mg-renew-icon { width: 52px; height: 52px; margin: 0 auto 12px; display: flex; align-items: center; justify-content: center; border-radius: 50%; background: #E0F0E6; color: var(--mg-green);\n\n.mg-repuesto-3085.mg-renew-icon svg { width: 29px; height: 29px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round;\n\n.mg-repuesto-3085.mg-benefit h3 { font-size: clamp(19px, 3vw, 23px); font-weight: 800; line-height: 1.3; color: var(--mg-green); margin: 0 0 8px;\n\n.mg-repuesto-3085.mg-benefit p { font-size: 14px; line-height: 1.5;\n\n/* Características */\n\n.mg-repuesto-3085.mg-features { list-style: none!important; padding: 0!important; margin: 0 0 24px!important;\n\n.mg-repuesto-3085.mg-features li { display: flex; align-items: center; gap: 12px; list-style: none!important; margin: 0!important; padding: 13px 0!important; border-bottom: 1px solid var(--mg-border); font-size: 15px; line-height: 1.5;\n\n.mg-repuesto-3085.mg-check { display: flex; align-items: center; justify-content: center; flex: 0 0 26px; width: 26px; height: 26px; border-radius: 50%; background: #E9F5ED; color: var(--mg-green);\n\n.mg-repuesto-3085.mg-check svg { width: 16px; height: 16px; stroke: currentColor; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; fill: none;\n\n/* Aclaración */\n\n.mg-repuesto-3085.mg-note { background: #F6F6F6; border-radius: 10px; padding: 14px 16px; display: flex; align-items: flex-start; gap: 10px;\n\n/* Animaciones de entrada */\n\n.mg-repuesto-3085.mg-animated.mg-reveal { opacity: 0; transform: translateY(12px); transition opacity 0.55s ease, transform 0.55s ease; transition-delay: var(--mg-delay, 0ms);\n\n.mg-repuesto-3085.mg-animated.mg-reveal.mg-visible { opacity: 1; transform: translateY(0);\n\n.mg-repuesto-3085.mg-animated\n\n.mg-benefit.mg-visible.mg-renew-icon svg { animation: mg3085-rotate 0.9s cubic-bezier(0.22, 1, 0.36, 1) both;\n\n@keyframes mg3085-rotate { from { transform: rotate(-120deg); opacity: 0;\n\n/* Adaptación móvil */\n\n.mg-repuesto-3085.mg-features li { font-size: 14px;\n\n/* Accesibilidad */\n\n.mg-repuesto-3085.mg-renew-icon svg { animation: none!important;\n\nSeguí eliminando los pelos de tus mascotas\n\nRenová tu rodillo eliminador de pelos y seguí manteniendo tus sillones, ropa y espacios favoritos libres de pelos.\n\nRenová tu rodillo en lugar de comprar uno nuevo\n\nReemplazá el repuesto y seguí aprovechando el rodillo que ya tenés en casa.\n\nCompatible con el\n\nRodillo Eliminador de Pelo de Mascotas.\n\nProlongá el uso de tu rodillo.\n\nTené siempre un repuesto a mano.\n\nImportante: incluye únicamente el repuesto. No incluye el rodillo completo.\n\n(() => { const sections = document.querySelectorAll(\n\n'.mg-repuesto-3085'\n\n); sections.forEach(section => { if (section.dataset.mgInitialized) return; section.dataset.mgInitialized = 'true'; const reducedMotion = window.matchMedia(\n\n).matches; if ( reducedMotion ||\n\n!('IntersectionObserver' in window)\n\n) { return;\n\n} const elements = section.querySelectorAll(\n\n'.mg-reveal'\n\n); const observer = new IntersectionObserver( entries => { entries.forEach(entry => { if (!entry.isIntersecting) return; entry.target.classList.add('mg-visible'); observer.unobserve(entry.target);\n\n});\n\n},\n\n); section.classList.add('mg-animated'); elements.forEach(element => { observer.observe(element);\n\n})();",
+   "caracteristicas": {
+    ".mg-repuesto-3085 * { box-sizing": "border-box;",
+    ".mg-repuesto-3085.mg-header { text-align": "center; margin-bottom: 26px;",
+    ".mg-repuesto-3085 h2 span { color": "var(--mg-green);",
+    ".mg-repuesto-3085 p { font-size": "16px; line-height: 1.65; margin: 0; color: var(--mg-secondary);",
+    ".mg-repuesto-3085.mg-features li": ":before,",
+    ".mg-repuesto-3085.mg-note svg { flex": "0 0 19px; width: 19px; height: 19px; margin-top: 2px; color: #666666;",
+    ".mg-repuesto-3085.mg-note p { font-size": "13px; line-height: 1.5;",
+    "} to { transform": "rotate(0deg); opacity: 1;",
+    "@media (max-width": "600px) {",
+    ".mg-repuesto-3085 { padding": "38px 16px 48px;",
+    ".mg-repuesto-3085 h2 { font-size": "25px;",
+    ".mg-repuesto-3085.mg-benefit { padding": "22px 14px; margin-bottom: 18px;",
+    "@media (prefers-reduced-motion": "reduce) {",
+    ".mg-repuesto-3085.mg-reveal { opacity": "1!important; transform: none!important; transition: none!important;",
+    "'(prefers-reduced-motion": "reduce)'",
+    "{ threshold": "0.15"
+   },
+   "precio_desde": 290.0,
+   "moneda": "UYU",
+   "disponible": true,
+   "imagenes": [
+    "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/portada_0695c311-4b99-43b1-b2f7-977a33ac1c51.png?v=1796310092",
+    "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo1_724abf71-46fc-44ea-ac57-258013587703.png?v=1796310094"
+   ],
+   "variantes": [
+    {
+     "sku": "3085-0",
+     "opciones": {},
+     "precio": 290.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": null,
+     "url": "https://milgenialuruguay.com/products/repuesto-para-rodillo-eliminador-de-pelo-de-mascotas?variant=53615137358138"
+    }
+   ]
+  },
+  {
+   "titulo": "Repuesto de 50 Toallitas para Cepillo Mágico",
+   "url": "https://milgenialuruguay.com/products/repuesto-de-50-toallitas-para-cepillo-magico",
+   "marca": "Clara (Yiwu Mayhome Import&export Co.,ltd) (0.0 Unidades - 23,67 $)",
+   "categorias": [],
+   "descripcion": ".mg-repuesto-3125 {\n\n--mg-green: #0D8B48;\n\n--mg-text: #222222;\n\n--mg-secondary: #555555;\n\n--mg-border: #E5E7EB; width: 100%; max-width: 820px; margin: 0 auto; padding: 40px 20px 48px; box-sizing: border-box; font-family: 'Nunito', sans-serif; color: var(--mg-text); background: #ffffff;\n\n}\n\n.mg-repuesto-3125 h2 { font-size: clamp(24px, 4vw, 32px); font-weight: 800; line-height: 1.2; letter-spacing: -0.6px; margin: 0 0 14px; color: var(--mg-text);\n\n/* Cantidad destacada */\n\n.mg-repuesto-3125.mg-quantity { background: #F2F8F4; border: 1px solid #DCECE2; border-radius: 16px; padding: 24px 16px; text-align: center; margin-bottom: 26px;\n\n.mg-repuesto-3125.mg-number { display: block; font-size: 76px; font-weight: 900; line-height: 1; letter-spacing: -4px; color: var(--mg-green); font-variant-numeric: tabular-nums;\n\n.mg-repuesto-3125.mg-quantity-title { display: block; font-size: 20px; font-weight: 800; color: var(--mg-green); margin-top: 8px;\n\n.mg-repuesto-3125.mg-quantity p { font-size: 14px; margin-top: 5px;\n\n/* Características */\n\n.mg-repuesto-3125.mg-features { list-style: none!important; padding: 0!important; margin: 0 0 24px!important;\n\n.mg-repuesto-3125.mg-features li { display: flex; align-items: center; gap: 12px; list-style: none!important; margin: 0!important; padding: 13px 0!important; border-bottom: 1px solid var(--mg-border); font-size: 15px; line-height: 1.5;\n\n.mg-repuesto-3125.mg-check { display: flex; align-items: center; justify-content: center; flex: 0 0 26px; width: 26px; height: 26px; border-radius: 50%; background: #E9F5ED; color: var(--mg-green);\n\n.mg-repuesto-3125.mg-check svg { width: 16px; height: 16px; stroke: currentColor; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; fill: none;\n\n/* Aclaración del producto */\n\n.mg-repuesto-3125.mg-note { background: #F6F6F6; border-radius: 10px; padding: 14px 16px; display: flex; align-items: flex-start; gap: 10px;\n\n/* Animaciones */\n\n.mg-repuesto-3125.mg-animated.mg-reveal { opacity: 0; transform: translateY(12px); transition opacity 0.55s ease, transform 0.55s ease; transition-delay: var(--mg-delay, 0ms);\n\n.mg-repuesto-3125.mg-animated.mg-reveal.mg-visible { opacity: 1; transform: translateY(0);\n\n.mg-repuesto-3125.mg-features li { font-size: 14px;\n\nSeguí utilizando tu Cepillo Mágico sin quedarte sin repuestos\n\nRenová las toallitas de tu Cepillo Mágico y seguí disfrutando de una limpieza práctica y sencilla todos los días.\n\n50\n\nToallitas de repuesto\n\nTené siempre una nueva toallita a mano.\n\nPack de 50 unidades.\n\nCompatible con el Cepillo Mágico.\n\nFácil colocación y reemplazo.\n\nIdeal para tener siempre repuestos a mano.\n\nImportante: incluye únicamente las 50 toallitas de repuesto. No incluye el cepillo.\n\n(() => { const sections = document.querySelectorAll(\n\n'.mg-repuesto-3125'\n\n); sections.forEach(section => { if (section.dataset.mgInitialized) return; section.dataset.mgInitialized = 'true'; const reducedMotion = window.matchMedia(\n\n).matches; if (reducedMotion ||!('IntersectionObserver' in window)) { return;\n\n} const elements = section.querySelectorAll('.mg-reveal'); const number = section.querySelector('.mg-number'); section.classList.add('mg-animated'); const animateNumber = () => { const duration = 850; const target = 50; let startTime = null; const update = timestamp => { if (startTime === null) startTime = timestamp; const progress = Math.min(\n\n(timestamp - startTime) / duration,\n\n1\n\n); const easing = 1 - Math.pow(1 - progress, 3); number.textContent = Math.round(target * easing); if (progress { entries.forEach(entry => { if (!entry.isIntersecting) return; entry.target.classList.add('mg-visible'); if (entry.target.classList.contains('mg-quantity')) { animateNumber();\n\n} observer.unobserve(entry.target);\n\n});\n\n}); elements.forEach(element => observer.observe(element));\n\n})();",
+   "caracteristicas": {
+    ".mg-repuesto-3125 * { box-sizing": "border-box;",
+    ".mg-repuesto-3125.mg-header { text-align": "center; margin-bottom: 28px;",
+    ".mg-repuesto-3125 h2 span { color": "var(--mg-green);",
+    ".mg-repuesto-3125 p { font-size": "16px; line-height: 1.65; margin: 0; color: var(--mg-secondary);",
+    ".mg-repuesto-3125.mg-features li": ":before,",
+    ".mg-repuesto-3125.mg-note svg { flex": "0 0 19px; width: 19px; height: 19px; margin-top: 2px; color: #666666;",
+    ".mg-repuesto-3125.mg-note p { font-size": "13px; line-height: 1.5;",
+    "@media (max-width": "600px) {",
+    ".mg-repuesto-3125 { padding": "38px 16px 48px;",
+    ".mg-repuesto-3125 h2 { font-size": "25px;",
+    ".mg-repuesto-3125.mg-number { font-size": "66px;",
+    ".mg-repuesto-3125.mg-quantity { padding": "22px 14px; margin-bottom: 18px;",
+    "@media (prefers-reduced-motion": "reduce) {",
+    ".mg-repuesto-3125.mg-reveal { opacity": "1!important; transform: none!important; transition: none!important;",
+    "'(prefers-reduced-motion": "reduce)'",
+    "}, { threshold": "0.15"
+   },
+   "precio_desde": 290.0,
+   "moneda": "UYU",
+   "disponible": true,
+   "imagenes": [
+    "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/portada_72e09b4a-50d7-4aed-86e2-b1f57035cbcf.png?v=1796309328",
+    "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo1_518c75ec-30e7-4fe2-b97a-e9ed437ab2df.png?v=1796309327"
+   ],
+   "variantes": [
+    {
+     "sku": "3125-0",
+     "opciones": {},
+     "precio": 290.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": null,
+     "url": "https://milgenialuruguay.com/products/repuesto-de-50-toallitas-para-cepillo-magico?variant=67951845146938"
+    }
+   ]
+  },
   {
    "titulo": "Lapiz de Impresion 3D con Filamento PLA",
    "url": "https://milgenialuruguay.com/products/lapiz-de-impresion-3d-con-filamento-pla-de-30-colores-con-ca",
@@ -2284,7 +2374,7 @@
      },
      "precio": 990.0,
      "precio_anterior": 1190.0,
-     "disponible": true,
+     "disponible": false,
      "preorden": false,
      "stock": null,
      "url": "https://milgenialuruguay.com/products/canilleras-de-futbol-cortas?variant=67951836660026"
@@ -5261,7 +5351,7 @@
    },
    "precio_desde": 1290.0,
    "moneda": "UYU",
-   "disponible": true,
+   "disponible": false,
    "imagenes": [
     "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/Portada_db64196b-d1fa-41cb-a545-57c6805398d6.png?v=1790715630",
     "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/before-after_9ea741ec-a02d-4391-9ebc-25657329d652.png?v=1791554466",
@@ -5273,7 +5363,7 @@
      "opciones": {},
      "precio": 1290.0,
      "precio_anterior": null,
-     "disponible": true,
+     "disponible": false,
      "preorden": false,
      "stock": null,
      "url": "https://milgenialuruguay.com/products/estante-de-armario-ajustable?variant=53615437316410"
@@ -6107,7 +6197,7 @@
    "caracteristicas": {},
    "precio_desde": 890.0,
    "moneda": "UYU",
-   "disponible": false,
+   "disponible": true,
    "imagenes": [
     "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/mosc.jpg?v=1731085958",
     "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/13_700x_97523ca7-d5f5-4b63-bbcb-59e0b056ff8a.webp?v=1731085968",
@@ -6119,7 +6209,7 @@
      "opciones": {},
      "precio": 890.0,
      "precio_anterior": 1190.0,
-     "disponible": false,
+     "disponible": true,
      "preorden": false,
      "stock": null,
      "url": "https://milgenialuruguay.com/products/mosquitero-magnetico-netqueen?variant=46592307790138"
@@ -6271,9 +6361,9 @@
    "moneda": "UYU",
    "disponible": true,
    "imagenes": [
-    "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/0celeste.jpg?v=1788822273",
-    "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/6_8a0bdaad-7b3a-4186-a8b0-866d60b67455.jpg?v=1788822273",
-    "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/4_0ee9ec11-b6a2-4942-90ae-d00365cb3db2.jpg?v=1788822273"
+    "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/portada_63886b00-f756-49c7-8487-cbb1b81fcb94.png?v=1796309254",
+    "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo4_a799ae7b-b1cc-451f-9038-52d6de2fec6d.png?v=1796309254",
+    "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo8_89db8cf3-a868-4fc7-87e5-b4fa1ffbeca3.png?v=1796309254"
    ],
    "variantes": [
     {
@@ -7163,7 +7253,7 @@
    },
    "precio_desde": 1590.0,
    "moneda": "UYU",
-   "disponible": false,
+   "disponible": true,
    "imagenes": [
     "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/1_2d769cdb-5014-4e44-8068-61fc4f12fd13.jpg?v=1786023510",
     "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/6_f5e07228-6556-418b-b37c-9f9153e73250.jpg?v=1786023510",
@@ -7175,7 +7265,7 @@
      "opciones": {},
      "precio": 1590.0,
      "precio_anterior": 1890.0,
-     "disponible": false,
+     "disponible": true,
      "preorden": false,
      "stock": null,
      "url": "https://milgenialuruguay.com/products/cabezal-de-ducha-eco-flow-con-4-modos-negro?variant=53277410394426"
@@ -7233,7 +7323,7 @@
    },
    "precio_desde": 690.0,
    "moneda": "UYU",
-   "disponible": false,
+   "disponible": true,
    "imagenes": [
     "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/4_552eeb06-0549-4aa9-8b91-21f9d74281d7.jpg?v=1785767182",
     "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/7_2bfb2967-9aa7-4b56-b762-db26b783da86.jpg?v=1785767345",
@@ -7245,7 +7335,7 @@
      "opciones": {},
      "precio": 690.0,
      "precio_anterior": null,
-     "disponible": false,
+     "disponible": true,
      "preorden": false,
      "stock": null,
      "url": "https://milgenialuruguay.com/products/adaptador-multiple-schuko-3-tomas-usb-y-tipo-c-con-luz-led?variant=53277234266426"
@@ -10392,7 +10482,7 @@
    },
    "precio_desde": 990.0,
    "moneda": "UYU",
-   "disponible": false,
+   "disponible": true,
    "imagenes": [
     "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/portee-2_ae0ecafa-c050-4f80-b50a-5768cbdbf7d5.jpg?v=1752165417",
     "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/portee_f7ebb760-9ed5-4bb0-9c62-10a3e204ef9a.jpg?v=1752165417",
@@ -10404,7 +10494,7 @@
      "opciones": {},
      "precio": 990.0,
      "precio_anterior": 1490.0,
-     "disponible": false,
+     "disponible": true,
      "preorden": false,
      "stock": null,
      "url": "https://milgenialuruguay.com/products/perchero-de-aluminio-con-5-ganchos-terminacion-mate?variant=51351928439098"
@@ -15672,7 +15762,7 @@
      },
      "precio": 1690.0,
      "precio_anterior": 1893.0,
-     "disponible": true,
+     "disponible": false,
      "preorden": false,
      "stock": null,
      "url": "https://milgenialuruguay.com/products/cama-elevada-para-mascotas?variant=50284320817466"
@@ -15726,7 +15816,7 @@
    },
    "precio_desde": 890.0,
    "moneda": "UYU",
-   "disponible": false,
+   "disponible": true,
    "imagenes": [
     "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/2ebc91e0-d714-4f45-bde7-5a4210daaa42.png?v=1759508246",
     "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/port-3_9ce426f9-71af-4794-94c3-512b91df5242.jpg?v=1759509083",
@@ -15738,7 +15828,7 @@
      "opciones": {},
      "precio": 890.0,
      "precio_anterior": 1190.0,
-     "disponible": false,
+     "disponible": true,
      "preorden": false,
      "stock": null,
      "url": "https://milgenialuruguay.com/products/cabezal-de-ducha-okome-5-en-1-marca-milhome?variant=47092565410106"
@@ -16864,9 +16954,9 @@
    "moneda": "UYU",
    "disponible": true,
    "imagenes": [
-    "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/Port-1_f55bd596-5aff-454e-b87b-01de25b4254d.jpg?v=1770912920",
-    "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/port-2_2e9b307b-2825-4441-a88f-f0c55acb4ec9.jpg?v=1770912920",
-    "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/port-3_6e823992-81c9-4593-a040-7584d4a5f2c8.jpg?v=1770912920"
+    "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/portada_0f95fb7c-ccfb-428a-ab84-94da6e9ec1a3.png?v=1796318244",
+    "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo1_273a8ac8-f52f-4808-8b06-31aa2d48b0f2.png?v=1796318244",
+    "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo2_6ad38716-69f1-4d3e-98d7-dc35536b107d.png?v=1796318244"
    ],
    "variantes": [
     {
@@ -18180,7 +18270,7 @@
    "caracteristicas": {},
    "precio_desde": 990.0,
    "moneda": "UYU",
-   "disponible": false,
+   "disponible": true,
    "imagenes": [
     "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/Portada_79f67dfe-9067-4289-85ad-1791624ef53a.png?v=1790960742",
     "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/demostraciones.png?v=1790963668",
@@ -18192,7 +18282,7 @@
      "opciones": {},
      "precio": 990.0,
      "precio_anterior": 1090.0,
-     "disponible": false,
+     "disponible": true,
      "preorden": false,
      "stock": null,
      "url": "https://milgenialuruguay.com/products/rodillo-de-pintura-para-reparacion-de-paredes?variant=52509839622458"
@@ -22873,7 +22963,7 @@
    },
    "precio_desde": 99.0,
    "moneda": "UYU",
-   "disponible": false,
+   "disponible": true,
    "imagenes": [
     "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/Sf5d5ea4dd157411c8071931eeb1ae2a6P.jpg?v=1731093980",
     "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/Sed34e8478c9f4270851db7b0e7f7a8bew.jpg?v=1731093983",
@@ -22885,7 +22975,7 @@
      "opciones": {},
      "precio": 99.0,
      "precio_anterior": 190.0,
-     "disponible": false,
+     "disponible": true,
      "preorden": false,
      "stock": null,
      "url": "https://milgenialuruguay.com/products/kit-de-50-protectores-de-inodoro-desechables?variant=47931258929466"
@@ -35698,7 +35788,7 @@
    },
    "precio_desde": 990.0,
    "moneda": "UYU",
-   "disponible": false,
+   "disponible": true,
    "imagenes": [
     "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/1_131d54fc-b982-45c6-af78-aada35fa5602.jpg?v=1781696679",
     "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/2_ab43a154-768f-475d-85bd-53811c9cf34d.jpg?v=1781696678",
@@ -35710,7 +35800,7 @@
      "opciones": {},
      "precio": 990.0,
      "precio_anterior": 1390.0,
-     "disponible": false,
+     "disponible": true,
      "preorden": false,
      "stock": null,
      "url": "https://milgenialuruguay.com/products/pechero-para-puerta-estilo-nordico-con-5-ganchos-deslizables?variant=51351958225210"
@@ -48684,7 +48774,7 @@
    },
    "precio_desde": 314.0,
    "moneda": "UYU",
-   "disponible": false,
+   "disponible": true,
    "imagenes": [
     "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/MIMO-1_cb4ea9f1-6838-4149-bb2b-cc4e43e6bc80.jpg?v=1752267524",
     "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/11zon_landing_206-3_7f895d29-074f-4ece-998d-6c046856d5a9.webp?v=1752267524",
@@ -48696,7 +48786,7 @@
      "opciones": {},
      "precio": 314.0,
      "precio_anterior": 990.0,
-     "disponible": false,
+     "disponible": true,
      "preorden": false,
      "stock": null,
      "url": "https://milgenialuruguay.com/products/cepillo-corta-nudos-y-deslanador-mimo-paw?variant=50098640191802"
@@ -50267,7 +50357,7 @@
    },
    "precio_desde": 790.0,
    "moneda": "UYU",
-   "disponible": false,
+   "disponible": true,
    "imagenes": [
     "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/11_6d27199d-3955-4350-bb96-7dd6af7729bb.jpg?v=1752089647",
     "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/2_de29b577-3d84-4072-940a-fc7b145a6ce6.jpg?v=1731104514",
@@ -50279,7 +50369,7 @@
      "opciones": {},
      "precio": 790.0,
      "precio_anterior": 890.0,
-     "disponible": false,
+     "disponible": true,
      "preorden": false,
      "stock": null,
      "url": "https://milgenialuruguay.com/products/luz-led-de-lectura-360-grados-color-ajustable-gritin?variant=49156332126522"
@@ -53486,7 +53576,7 @@
      },
      "precio": 370.0,
      "precio_anterior": 390.0,
-     "disponible": false,
+     "disponible": true,
      "preorden": false,
      "stock": null,
      "url": "https://milgenialuruguay.com/products/boxer-de-algodon-organico?variant=48890405880122"
@@ -56367,7 +56457,7 @@
    "caracteristicas": {},
    "precio_desde": 690.0,
    "moneda": "UYU",
-   "disponible": false,
+   "disponible": true,
    "imagenes": [
     "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/1681465046570-b4569bdf80b442a4a419f63da6e2b44c-goods.webp?v=1731093115",
     "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/1681465046573-d45819e42c7b4e34be668ebcb30feec2-goods.webp?v=1731093129",
@@ -56379,7 +56469,7 @@
      "opciones": {},
      "precio": 690.0,
      "precio_anterior": 999.0,
-     "disponible": false,
+     "disponible": true,
      "preorden": false,
      "stock": null,
      "url": "https://milgenialuruguay.com/products/perchero-plegable-multifuncion-fliprack?variant=47894448537914"
@@ -59489,7 +59579,7 @@
    "caracteristicas": {},
    "precio_desde": 470.0,
    "moneda": "UYU",
-   "disponible": false,
+   "disponible": true,
    "imagenes": [
     "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/z2jaTablero-de-juguetes-de-rompecabezas-de-madera-para-ni-os-juego-educativo-de-aprendizaje-temprano-Material.webp?v=1731086829",
     "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/yYpXTablero-de-juguetes-de-rompecabezas-de-madera-para-ni-os-juego-educativo-de-aprendizaje-temprano-Material.webp?v=1731086832",
@@ -59501,7 +59591,7 @@
      "opciones": {},
      "precio": 470.0,
      "precio_anterior": 490.0,
-     "disponible": false,
+     "disponible": true,
      "preorden": false,
      "stock": null,
      "url": "https://milgenialuruguay.com/products/juguete-didactico-montessori-con-cartas?variant=45914740916538"
@@ -61740,7 +61830,7 @@
    },
    "precio_desde": 990.0,
    "moneda": "UYU",
-   "disponible": false,
+   "disponible": true,
    "imagenes": [
     "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/91jZvx6CeiS._AC_SL1500.jpg?v=1731088577",
     "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/MedidasMalla.png?v=1790013390",
@@ -61754,7 +61844,7 @@
      },
      "precio": 990.0,
      "precio_anterior": 1490.0,
-     "disponible": false,
+     "disponible": true,
      "preorden": false,
      "stock": null,
      "url": "https://milgenialuruguay.com/products/parasol-triangular-vela-impermeable?variant=50164148306234"
@@ -62049,7 +62139,7 @@
    "caracteristicas": {},
    "precio_desde": 690.0,
    "moneda": "UYU",
-   "disponible": false,
+   "disponible": true,
    "imagenes": [
     "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/TxFiKit-de-pegatinas-de-pintura-de-diamantes-DIY-para-ni-os-manualidades-de-arte-f-ciles.jpg?v=1731088879",
     "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/1t0LKit-de-pegatinas-de-pintura-de-diamantes-DIY-para-ni-os-manualidades-de-arte-f-ciles.jpg?v=1731088882",
@@ -62061,7 +62151,7 @@
      "opciones": {},
      "precio": 690.0,
      "precio_anterior": 899.0,
-     "disponible": false,
+     "disponible": true,
      "preorden": false,
      "stock": null,
      "url": "https://milgenialuruguay.com/products/kit-de-pegotines-con-brillos-de-40-piezas?variant=47195009155386"
@@ -65230,7 +65320,7 @@
    "caracteristicas": {},
    "precio_desde": 1290.0,
    "moneda": "UYU",
-   "disponible": false,
+   "disponible": true,
    "imagenes": [
     "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/plumero_9ca57db3-34fa-4c61-912a-e1ae9a267425.jpg?v=1772469201",
     "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/0_276d7dbb-4350-434e-811a-2c82aa7294ab.jpg?v=1787320403",
@@ -65242,7 +65332,7 @@
      "opciones": {},
      "precio": 1290.0,
      "precio_anterior": 1390.0,
-     "disponible": false,
+     "disponible": true,
      "preorden": false,
      "stock": null,
      "url": "https://milgenialuruguay.com/products/plumero-extensible-de-microfibra-4-cabezales?variant=46366557667642"

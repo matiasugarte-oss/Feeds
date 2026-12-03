@@ -1,7 +1,7 @@
 {
  "tienda": "Shaka Cmmnty",
  "url": "https://sh-aka.com.ar",
- "generado": "2026-12-03T14:33:24+00:00",
+ "generado": "2026-12-03T17:18:19+00:00",
  "total": 549,
  "productos": [
   {
@@ -2765,7 +2765,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 50,
+     "stock": 49,
      "url": "https://sh-aka.com.ar/productos/squared-boardshort-1q5h0/?variant=1645758143"
     },
     {
@@ -2777,7 +2777,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 51,
+     "stock": 50,
      "url": "https://sh-aka.com.ar/productos/squared-boardshort-1q5h0/?variant=1645758144"
     },
     {
@@ -2789,7 +2789,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 30,
+     "stock": 29,
      "url": "https://sh-aka.com.ar/productos/squared-boardshort-1q5h0/?variant=1645758145"
     }
    ]
@@ -5189,9 +5189,7 @@
    "variantes": [
     {
      "sku": "",
-     "opciones": {
-      "Talle": "S"
-     },
+     "opciones": {},
      "precio": 17500.0,
      "precio_anterior": 35000.0,
      "disponible": false,
@@ -5201,9 +5199,7 @@
     },
     {
      "sku": "371",
-     "opciones": {
-      "Talle": "M"
-     },
+     "opciones": {},
      "precio": 17500.0,
      "precio_anterior": 35000.0,
      "disponible": false,
@@ -5213,9 +5209,7 @@
     },
     {
      "sku": "372",
-     "opciones": {
-      "Talle": "L"
-     },
+     "opciones": {},
      "precio": 17500.0,
      "precio_anterior": 35000.0,
      "disponible": false,
@@ -5684,7 +5678,7 @@
      "precio_anterior": 75000.0,
      "disponible": true,
      "preorden": false,
-     "stock": 7,
+     "stock": 6,
      "url": "https://sh-aka.com.ar/productos/3-waffle-tee-vison-1hs3r/?variant=1602866519"
     }
    ]
@@ -6281,9 +6275,9 @@
      },
      "precio": 135000.0,
      "precio_anterior": null,
-     "disponible": true,
+     "disponible": false,
      "preorden": false,
-     "stock": 1,
+     "stock": 0,
      "url": "https://sh-aka.com.ar/productos/bigger-cmmnty-knit-crudo-1v6y4/?variant=1520298595"
     }
    ]
@@ -6543,7 +6537,7 @@
      "precio_anterior": 70000.0,
      "disponible": true,
      "preorden": false,
-     "stock": 49,
+     "stock": 47,
      "url": "https://sh-aka.com.ar/productos/smmr-tee-gris-topo-pxndm/?variant=1615052905"
     },
     {
@@ -8011,9 +8005,7 @@
    "variantes": [
     {
      "sku": "",
-     "opciones": {
-      "Talle": "S"
-     },
+     "opciones": {},
      "precio": 36000.0,
      "precio_anterior": 45000.0,
      "disponible": false,
@@ -8023,9 +8015,7 @@
     },
     {
      "sku": "368",
-     "opciones": {
-      "Talle": "M"
-     },
+     "opciones": {},
      "precio": 36000.0,
      "precio_anterior": 45000.0,
      "disponible": false,
@@ -8035,9 +8025,7 @@
     },
     {
      "sku": "369",
-     "opciones": {
-      "Talle": "L"
-     },
+     "opciones": {},
      "precio": 36000.0,
      "precio_anterior": 45000.0,
      "disponible": false,
@@ -12098,7 +12086,7 @@
      "precio_anterior": 95000.0,
      "disponible": true,
      "preorden": false,
-     "stock": 8,
+     "stock": 7,
      "url": "https://sh-aka.com.ar/productos/samot-longsleeve-tee-1swxu/?variant=1590100254"
     },
     {
@@ -13251,7 +13239,7 @@
      "precio_anterior": 125000.0,
      "disponible": true,
      "preorden": false,
-     "stock": 4,
+     "stock": 3,
      "url": "https://sh-aka.com.ar/productos/big-camo-jort-1wgym/?variant=1631289588"
     },
     {
@@ -13944,9 +13932,7 @@
    "variantes": [
     {
      "sku": "",
-     "opciones": {
-      "Talle": "S"
-     },
+     "opciones": {},
      "precio": 15000.0,
      "precio_anterior": 30000.0,
      "disponible": false,
@@ -13956,9 +13942,7 @@
     },
     {
      "sku": "368",
-     "opciones": {
-      "Talle": "M"
-     },
+     "opciones": {},
      "precio": 15000.0,
      "precio_anterior": 30000.0,
      "disponible": false,
@@ -13968,9 +13952,7 @@
     },
     {
      "sku": "369",
-     "opciones": {
-      "Talle": "L"
-     },
+     "opciones": {},
      "precio": 15000.0,
      "precio_anterior": 30000.0,
      "disponible": false,
@@ -15808,7 +15790,9 @@
    "variantes": [
     {
      "sku": "",
-     "opciones": {},
+     "opciones": {
+      "Talle": "S"
+     },
      "precio": 17500.0,
      "precio_anterior": 35000.0,
      "disponible": false,
@@ -15818,7 +15802,9 @@
     },
     {
      "sku": "371",
-     "opciones": {},
+     "opciones": {
+      "Talle": "M"
+     },
      "precio": 17500.0,
      "precio_anterior": 35000.0,
      "disponible": false,
@@ -15828,7 +15814,9 @@
     },
     {
      "sku": "372",
-     "opciones": {},
+     "opciones": {
+      "Talle": "L"
+     },
      "precio": 17500.0,
      "precio_anterior": 35000.0,
      "disponible": false,
@@ -25099,7 +25087,7 @@
      "precio_anterior": 70000.0,
      "disponible": true,
      "preorden": false,
-     "stock": 36,
+     "stock": 35,
      "url": "https://sh-aka.com.ar/productos/smmr-tee-crudo-14jyv/?variant=1615055443"
     },
     {
@@ -26680,7 +26668,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 14,
+     "stock": 10,
      "url": "https://sh-aka.com.ar/productos/90s-boardshort-blanco-1yclz/?variant=1645758036"
     },
     {
@@ -26692,7 +26680,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 19,
+     "stock": 18,
      "url": "https://sh-aka.com.ar/productos/90s-boardshort-blanco-1yclz/?variant=1645758038"
     },
     {
@@ -28757,9 +28745,7 @@
    "variantes": [
     {
      "sku": "",
-     "opciones": {
-      "Talle": "S"
-     },
+     "opciones": {},
      "precio": 21000.0,
      "precio_anterior": 30000.0,
      "disponible": false,
@@ -28769,9 +28755,7 @@
     },
     {
      "sku": "371",
-     "opciones": {
-      "Talle": "M"
-     },
+     "opciones": {},
      "precio": 21000.0,
      "precio_anterior": 30000.0,
      "disponible": false,
@@ -28781,14 +28765,12 @@
     },
     {
      "sku": "372",
-     "opciones": {
-      "Talle": "L"
-     },
+     "opciones": {},
      "precio": 21000.0,
      "precio_anterior": 30000.0,
      "disponible": true,
      "preorden": false,
-     "stock": 31,
+     "stock": 30,
      "url": "https://sh-aka.com.ar/productos/shk-morley-top/?variant=1073285384"
     }
    ]
@@ -29256,7 +29238,7 @@
    "caracteristicas": {},
    "precio_desde": 15000.0,
    "moneda": "ARS",
-   "disponible": true,
+   "disponible": false,
    "imagenes": [
     "https://acdn-us.mitiendanube.com/stores/001/708/518/products/img_8156-ae0eb4c3166508957c17076844654776-1024-1024.webp",
     "https://acdn-us.mitiendanube.com/stores/001/708/518/products/axeldodds-tv-6463-636b8572c60bb6b88417507970454192-1024-1024.webp",
@@ -29294,9 +29276,9 @@
      },
      "precio": 15000.0,
      "precio_anterior": 30000.0,
-     "disponible": true,
+     "disponible": false,
      "preorden": false,
-     "stock": 1,
+     "stock": 0,
      "url": "https://sh-aka.com.ar/productos/shk-top/?variant=822744306"
     }
    ]
@@ -30931,7 +30913,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 124,
+     "stock": 123,
      "url": "https://sh-aka.com.ar/productos/shk-boxer/?variant=844275432"
     },
     {
@@ -30943,7 +30925,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 145,
+     "stock": 144,
      "url": "https://sh-aka.com.ar/productos/shk-boxer/?variant=844275436"
     },
     {
@@ -31067,7 +31049,7 @@
      "precio_anterior": 130000.0,
      "disponible": true,
      "preorden": false,
-     "stock": 18,
+     "stock": 17,
      "url": "https://sh-aka.com.ar/productos/fun-ranglan-knit-gris-claro-pre-venta-entrega-a-partir-del-31-07-copia-copia-1j7a1/?variant=1555349973"
     },
     {
@@ -31427,7 +31409,7 @@
      "precio_anterior": 115000.0,
      "disponible": true,
      "preorden": false,
-     "stock": 25,
+     "stock": 24,
      "url": "https://sh-aka.com.ar/productos/black-tailored-jort-1d0pq/?variant=1645756333"
     },
     {
@@ -31525,7 +31507,7 @@
      "precio_anterior": 80000.0,
      "disponible": true,
      "preorden": false,
-     "stock": 4,
+     "stock": 3,
      "url": "https://sh-aka.com.ar/productos/red-logo-waffle-tee-74uys/?variant=1645757627"
     },
     {
@@ -32033,7 +32015,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 4,
+     "stock": 3,
      "url": "https://sh-aka.com.ar/productos/90s-boardshort-azul-2jqmw/?variant=1645758084"
     },
     {
@@ -32043,9 +32025,9 @@
      },
      "precio": 100000.0,
      "precio_anterior": null,
-     "disponible": true,
+     "disponible": false,
      "preorden": false,
-     "stock": 1,
+     "stock": 0,
      "url": "https://sh-aka.com.ar/productos/90s-boardshort-azul-2jqmw/?variant=1645758087"
     },
     {
@@ -32057,7 +32039,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 8,
+     "stock": 5,
      "url": "https://sh-aka.com.ar/productos/90s-boardshort-azul-2jqmw/?variant=1645758093"
     },
     {

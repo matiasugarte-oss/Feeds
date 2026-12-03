@@ -5,6 +5,297 @@
     <link>https://milgenialuruguay.com</link>
     <description>Catalogo completo de productos</description>
     <item>
+      <g:id>3085-0</g:id>
+      <g:title>Pack de 2 Repuestos para Rodillo Eliminador de Pelo de Mascotas</g:title>
+      <g:description>.mg-repuesto-3085 {
+
+--mg-green: #0D8B48;
+
+--mg-text: #222222;
+
+--mg-secondary: #555555;
+
+--mg-border: #E5E7EB; width: 100%; max-width: 820px; margin: 0 auto; padding: 40px 20px 48px; box-sizing: border-box; font-family: 'Nunito', sans-serif; color: var(--mg-text); background: #ffffff;
+
+}
+
+/* Encabezado */
+
+.mg-repuesto-3085 h2 { font-size: clamp(24px, 4vw, 32px); font-weight: 800; line-height: 1.2; letter-spacing: -0.6px; margin: 0 0 14px; color: var(--mg-text);
+
+/* Beneficio principal */
+
+.mg-repuesto-3085.mg-benefit { background: #F2F8F4; border: 1px solid #DCECE2; border-radius: 16px; padding: 24px 18px; margin-bottom: 24px; text-align: center;
+
+.mg-repuesto-3085.mg-renew-icon { width: 52px; height: 52px; margin: 0 auto 12px; display: flex; align-items: center; justify-content: center; border-radius: 50%; background: #E0F0E6; color: var(--mg-green);
+
+.mg-repuesto-3085.mg-renew-icon svg { width: 29px; height: 29px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round;
+
+.mg-repuesto-3085.mg-benefit h3 { font-size: clamp(19px, 3vw, 23px); font-weight: 800; line-height: 1.3; color: var(--mg-green); margin: 0 0 8px;
+
+.mg-repuesto-3085.mg-benefit p { font-size: 14px; line-height: 1.5;
+
+/* Características */
+
+.mg-repuesto-3085.mg-features { list-style: none!important; padding: 0!important; margin: 0 0 24px!important;
+
+.mg-repuesto-3085.mg-features li { display: flex; align-items: center; gap: 12px; list-style: none!important; margin: 0!important; padding: 13px 0!important; border-bottom: 1px solid var(--mg-border); font-size: 15px; line-height: 1.5;
+
+.mg-repuesto-3085.mg-check { display: flex; align-items: center; justify-content: center; flex: 0 0 26px; width: 26px; height: 26px; border-radius: 50%; background: #E9F5ED; color: var(--mg-green);
+
+.mg-repuesto-3085.mg-check svg { width: 16px; height: 16px; stroke: currentColor; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; fill: none;
+
+/* Aclaración */
+
+.mg-repuesto-3085.mg-note { background: #F6F6F6; border-radius: 10px; padding: 14px 16px; display: flex; align-items: flex-start; gap: 10px;
+
+/* Animaciones de entrada */
+
+.mg-repuesto-3085.mg-animated.mg-reveal { opacity: 0; transform: translateY(12px); transition opacity 0.55s ease, transform 0.55s ease; transition-delay: var(--mg-delay, 0ms);
+
+.mg-repuesto-3085.mg-animated.mg-reveal.mg-visible { opacity: 1; transform: translateY(0);
+
+.mg-repuesto-3085.mg-animated
+
+.mg-benefit.mg-visible.mg-renew-icon svg { animation: mg3085-rotate 0.9s cubic-bezier(0.22, 1, 0.36, 1) both;
+
+@keyframes mg3085-rotate { from { transform: rotate(-120deg); opacity: 0;
+
+/* Adaptación móvil */
+
+.mg-repuesto-3085.mg-features li { font-size: 14px;
+
+/* Accesibilidad */
+
+.mg-repuesto-3085.mg-renew-icon svg { animation: none!important;
+
+Seguí eliminando los pelos de tus mascotas
+
+Renová tu rodillo eliminador de pelos y seguí manteniendo tus sillones, ropa y espacios favoritos libres de pelos.
+
+Renová tu rodillo en lugar de comprar uno nuevo
+
+Reemplazá el repuesto y seguí aprovechando el rodillo que ya tenés en casa.
+
+Compatible con el
+
+Rodillo Eliminador de Pelo de Mascotas.
+
+Prolongá el uso de tu rodillo.
+
+Tené siempre un repuesto a mano.
+
+Importante: incluye únicamente el repuesto. No incluye el rodillo completo.
+
+(() =&gt; { const sections = document.querySelectorAll(
+
+'.mg-repuesto-3085'
+
+); sections.forEach(section =&gt; { if (section.dataset.mgInitialized) return; section.dataset.mgInitialized = 'true'; const reducedMotion = window.matchMedia(
+
+).matches; if ( reducedMotion ||
+
+!('IntersectionObserver' in window)
+
+) { return;
+
+} const elements = section.querySelectorAll(
+
+'.mg-reveal'
+
+); const observer = new IntersectionObserver( entries =&gt; { entries.forEach(entry =&gt; { if (!entry.isIntersecting) return; entry.target.classList.add('mg-visible'); observer.unobserve(entry.target);
+
+});
+
+},
+
+); section.classList.add('mg-animated'); elements.forEach(element =&gt; { observer.observe(element);
+
+})();
+
+Características:
+- .mg-repuesto-3085 * { box-sizing: border-box
+- .mg-repuesto-3085.mg-header { text-align: center; margin-bottom: 26px
+- .mg-repuesto-3085 h2 span { color: var(--mg-green)
+- .mg-repuesto-3085 p { font-size: 16px; line-height: 1.65; margin: 0; color: var(--mg-secondary)
+- .mg-repuesto-3085.mg-features li: :before
+- .mg-repuesto-3085.mg-note svg { flex: 0 0 19px; width: 19px; height: 19px; margin-top: 2px; color: #666666
+- .mg-repuesto-3085.mg-note p { font-size: 13px; line-height: 1.5
+- } to { transform: rotate(0deg); opacity: 1
+- @media (max-width: 600px) {
+- .mg-repuesto-3085 { padding: 38px 16px 48px
+- .mg-repuesto-3085 h2 { font-size: 25px
+- .mg-repuesto-3085.mg-benefit { padding: 22px 14px; margin-bottom: 18px
+- @media (prefers-reduced-motion: reduce) {
+- .mg-repuesto-3085.mg-reveal { opacity: 1!important; transform: none!important; transition: none!important
+- '(prefers-reduced-motion: reduce)'
+- { threshold: 0.15</g:description>
+      <g:link>https://milgenialuruguay.com/products/repuesto-para-rodillo-eliminador-de-pelo-de-mascotas?variant=53615137358138</g:link>
+      <g:image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/portada_0695c311-4b99-43b1-b2f7-977a33ac1c51.png?v=1796310092</g:image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo1_724abf71-46fc-44ea-ac57-258013587703.png?v=1796310094</g:additional_image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>290.00 UYU</g:price>
+      <g:brand>MilGenial Uruguay</g:brand>
+      <g:gtin>6141215874032</g:gtin>
+      <g:mpn>3085-0</g:mpn>
+      <g:condition>new</g:condition>
+      <g:product_type>Higiene</g:product_type>
+      <g:color>var(--mg-green)</g:color>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-repuesto-3085 * { box-sizing</g:attribute_name><g:attribute_value>border-box</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-repuesto-3085.mg-header { text-align</g:attribute_name><g:attribute_value>center; margin-bottom: 26px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-repuesto-3085 h2 span { color</g:attribute_name><g:attribute_value>var(--mg-green)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-repuesto-3085 p { font-size</g:attribute_name><g:attribute_value>16px; line-height: 1.65; margin: 0; color: var(--mg-secondary)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-repuesto-3085.mg-features li</g:attribute_name><g:attribute_value>:before</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-repuesto-3085.mg-note svg { flex</g:attribute_name><g:attribute_value>0 0 19px; width: 19px; height: 19px; margin-top: 2px; color: #666666</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-repuesto-3085.mg-note p { font-size</g:attribute_name><g:attribute_value>13px; line-height: 1.5</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>} to { transform</g:attribute_name><g:attribute_value>rotate(0deg); opacity: 1</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>@media (max-width</g:attribute_name><g:attribute_value>600px) {</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-repuesto-3085 { padding</g:attribute_name><g:attribute_value>38px 16px 48px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-repuesto-3085 h2 { font-size</g:attribute_name><g:attribute_value>25px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-repuesto-3085.mg-benefit { padding</g:attribute_name><g:attribute_value>22px 14px; margin-bottom: 18px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>@media (prefers-reduced-motion</g:attribute_name><g:attribute_value>reduce) {</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-repuesto-3085.mg-reveal { opacity</g:attribute_name><g:attribute_value>1!important; transform: none!important; transition: none!important</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>'(prefers-reduced-motion</g:attribute_name><g:attribute_value>reduce)'</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>{ threshold</g:attribute_name><g:attribute_value>0.15</g:attribute_value></g:product_detail>
+    </item>
+    <item>
+      <g:id>3125-0</g:id>
+      <g:title>Repuesto de 50 Toallitas para Cepillo Mágico</g:title>
+      <g:description>.mg-repuesto-3125 {
+
+--mg-green: #0D8B48;
+
+--mg-text: #222222;
+
+--mg-secondary: #555555;
+
+--mg-border: #E5E7EB; width: 100%; max-width: 820px; margin: 0 auto; padding: 40px 20px 48px; box-sizing: border-box; font-family: 'Nunito', sans-serif; color: var(--mg-text); background: #ffffff;
+
+}
+
+.mg-repuesto-3125 h2 { font-size: clamp(24px, 4vw, 32px); font-weight: 800; line-height: 1.2; letter-spacing: -0.6px; margin: 0 0 14px; color: var(--mg-text);
+
+/* Cantidad destacada */
+
+.mg-repuesto-3125.mg-quantity { background: #F2F8F4; border: 1px solid #DCECE2; border-radius: 16px; padding: 24px 16px; text-align: center; margin-bottom: 26px;
+
+.mg-repuesto-3125.mg-number { display: block; font-size: 76px; font-weight: 900; line-height: 1; letter-spacing: -4px; color: var(--mg-green); font-variant-numeric: tabular-nums;
+
+.mg-repuesto-3125.mg-quantity-title { display: block; font-size: 20px; font-weight: 800; color: var(--mg-green); margin-top: 8px;
+
+.mg-repuesto-3125.mg-quantity p { font-size: 14px; margin-top: 5px;
+
+/* Características */
+
+.mg-repuesto-3125.mg-features { list-style: none!important; padding: 0!important; margin: 0 0 24px!important;
+
+.mg-repuesto-3125.mg-features li { display: flex; align-items: center; gap: 12px; list-style: none!important; margin: 0!important; padding: 13px 0!important; border-bottom: 1px solid var(--mg-border); font-size: 15px; line-height: 1.5;
+
+.mg-repuesto-3125.mg-check { display: flex; align-items: center; justify-content: center; flex: 0 0 26px; width: 26px; height: 26px; border-radius: 50%; background: #E9F5ED; color: var(--mg-green);
+
+.mg-repuesto-3125.mg-check svg { width: 16px; height: 16px; stroke: currentColor; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; fill: none;
+
+/* Aclaración del producto */
+
+.mg-repuesto-3125.mg-note { background: #F6F6F6; border-radius: 10px; padding: 14px 16px; display: flex; align-items: flex-start; gap: 10px;
+
+/* Animaciones */
+
+.mg-repuesto-3125.mg-animated.mg-reveal { opacity: 0; transform: translateY(12px); transition opacity 0.55s ease, transform 0.55s ease; transition-delay: var(--mg-delay, 0ms);
+
+.mg-repuesto-3125.mg-animated.mg-reveal.mg-visible { opacity: 1; transform: translateY(0);
+
+.mg-repuesto-3125.mg-features li { font-size: 14px;
+
+Seguí utilizando tu Cepillo Mágico sin quedarte sin repuestos
+
+Renová las toallitas de tu Cepillo Mágico y seguí disfrutando de una limpieza práctica y sencilla todos los días.
+
+50
+
+Toallitas de repuesto
+
+Tené siempre una nueva toallita a mano.
+
+Pack de 50 unidades.
+
+Compatible con el Cepillo Mágico.
+
+Fácil colocación y reemplazo.
+
+Ideal para tener siempre repuestos a mano.
+
+Importante: incluye únicamente las 50 toallitas de repuesto. No incluye el cepillo.
+
+(() =&gt; { const sections = document.querySelectorAll(
+
+'.mg-repuesto-3125'
+
+); sections.forEach(section =&gt; { if (section.dataset.mgInitialized) return; section.dataset.mgInitialized = 'true'; const reducedMotion = window.matchMedia(
+
+).matches; if (reducedMotion ||!('IntersectionObserver' in window)) { return;
+
+} const elements = section.querySelectorAll('.mg-reveal'); const number = section.querySelector('.mg-number'); section.classList.add('mg-animated'); const animateNumber = () =&gt; { const duration = 850; const target = 50; let startTime = null; const update = timestamp =&gt; { if (startTime === null) startTime = timestamp; const progress = Math.min(
+
+(timestamp - startTime) / duration,
+
+1
+
+); const easing = 1 - Math.pow(1 - progress, 3); number.textContent = Math.round(target * easing); if (progress { entries.forEach(entry =&gt; { if (!entry.isIntersecting) return; entry.target.classList.add('mg-visible'); if (entry.target.classList.contains('mg-quantity')) { animateNumber();
+
+} observer.unobserve(entry.target);
+
+});
+
+}); elements.forEach(element =&gt; observer.observe(element));
+
+})();
+
+Características:
+- .mg-repuesto-3125 * { box-sizing: border-box
+- .mg-repuesto-3125.mg-header { text-align: center; margin-bottom: 28px
+- .mg-repuesto-3125 h2 span { color: var(--mg-green)
+- .mg-repuesto-3125 p { font-size: 16px; line-height: 1.65; margin: 0; color: var(--mg-secondary)
+- .mg-repuesto-3125.mg-features li: :before
+- .mg-repuesto-3125.mg-note svg { flex: 0 0 19px; width: 19px; height: 19px; margin-top: 2px; color: #666666
+- .mg-repuesto-3125.mg-note p { font-size: 13px; line-height: 1.5
+- @media (max-width: 600px) {
+- .mg-repuesto-3125 { padding: 38px 16px 48px
+- .mg-repuesto-3125 h2 { font-size: 25px
+- .mg-repuesto-3125.mg-number { font-size: 66px
+- .mg-repuesto-3125.mg-quantity { padding: 22px 14px; margin-bottom: 18px
+- @media (prefers-reduced-motion: reduce) {
+- .mg-repuesto-3125.mg-reveal { opacity: 1!important; transform: none!important; transition: none!important
+- '(prefers-reduced-motion: reduce)'
+- }, { threshold: 0.15</g:description>
+      <g:link>https://milgenialuruguay.com/products/repuesto-de-50-toallitas-para-cepillo-magico?variant=67951845146938</g:link>
+      <g:image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/portada_72e09b4a-50d7-4aed-86e2-b1f57035cbcf.png?v=1796309328</g:image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo1_518c75ec-30e7-4fe2-b97a-e9ed437ab2df.png?v=1796309327</g:additional_image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>290.00 UYU</g:price>
+      <g:brand>Clara (Yiwu Mayhome Import&amp;export Co.,ltd) (0.0 Unidades - 23,67 $)</g:brand>
+      <g:gtin>6900131250005</g:gtin>
+      <g:mpn>3125-0</g:mpn>
+      <g:condition>new</g:condition>
+      <g:color>var(--mg-green)</g:color>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-repuesto-3125 * { box-sizing</g:attribute_name><g:attribute_value>border-box</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-repuesto-3125.mg-header { text-align</g:attribute_name><g:attribute_value>center; margin-bottom: 28px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-repuesto-3125 h2 span { color</g:attribute_name><g:attribute_value>var(--mg-green)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-repuesto-3125 p { font-size</g:attribute_name><g:attribute_value>16px; line-height: 1.65; margin: 0; color: var(--mg-secondary)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-repuesto-3125.mg-features li</g:attribute_name><g:attribute_value>:before</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-repuesto-3125.mg-note svg { flex</g:attribute_name><g:attribute_value>0 0 19px; width: 19px; height: 19px; margin-top: 2px; color: #666666</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-repuesto-3125.mg-note p { font-size</g:attribute_name><g:attribute_value>13px; line-height: 1.5</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>@media (max-width</g:attribute_name><g:attribute_value>600px) {</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-repuesto-3125 { padding</g:attribute_name><g:attribute_value>38px 16px 48px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-repuesto-3125 h2 { font-size</g:attribute_name><g:attribute_value>25px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-repuesto-3125.mg-number { font-size</g:attribute_name><g:attribute_value>66px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-repuesto-3125.mg-quantity { padding</g:attribute_name><g:attribute_value>22px 14px; margin-bottom: 18px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>@media (prefers-reduced-motion</g:attribute_name><g:attribute_value>reduce) {</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-repuesto-3125.mg-reveal { opacity</g:attribute_name><g:attribute_value>1!important; transform: none!important; transition: none!important</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>'(prefers-reduced-motion</g:attribute_name><g:attribute_value>reduce)'</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>}, { threshold</g:attribute_name><g:attribute_value>0.15</g:attribute_value></g:product_detail>
+    </item>
+    <item>
       <g:id>1638-0</g:id>
       <g:title>Lapiz de Impresion 3D con Filamento PLA</g:title>
       <g:description>@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&amp;family=Nunito:wght@400;500;600;700;800&amp;display=swap');
@@ -5540,7 +5831,7 @@ Características:
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo2_2ce6fa74-0d15-4868-ab29-61c20d61dc87.png?v=1794251371</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo3_45e2a7d4-de1f-4f9f-a8ee-29f2d4b851d4.png?v=1794252277</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo4_a91336d6-3b4c-488f-8220-0a00fb728ba5.png?v=1794252365</g:additional_image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>1190.00 UYU</g:price>
       <g:sale_price>990.00 UYU</g:sale_price>
       <g:brand>Clara (Yiwu Mayhome Import&amp;export Co.,ltd) (0.0 Unidades - 153,34 $)</g:brand>
@@ -13730,7 +14021,7 @@ Dos niv</g:description>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo1_11f50eef-2daf-4cc9-87f4-b8b54eed2ef1.png?v=1791554466</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/materiales.png?v=1791554465</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/medidas_4e371c6f-63c1-409f-b5a9-207c22ec08fc.png?v=1791554465</g:additional_image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>1290.00 UYU</g:price>
       <g:brand>MilGenial Uruguay</g:brand>
       <g:gtin>6141215874124</g:gtin>
@@ -16435,7 +16726,7 @@ Envíos rápidos a todo Uruguay (24–72 h) y garantía de devolución 100%.</g:
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/D_NQ_NP_2X_803089-MLU52109620693_102022-F.webp?v=1731085975</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/FACIL_INSTALACION_480x480_f8c0b03d-69ac-4a2d-aaf0-8d91eaacf99c.webp?v=1731085977</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/Cortinas_mosquitera_magneticas_anti-insectos_BronHome_Cortina_Magnetica_de_Puerta_a_Prueba_de_Mosquito_para_Puertas_Cierre_Magnetico_Automatico_trampa_de_mosquitos_repelente_de_insect.webp?v=1731085980</g:additional_image_link>
-      <g:availability>out_of_stock</g:availability>
+      <g:availability>in_stock</g:availability>
       <g:price>1190.00 UYU</g:price>
       <g:sale_price>890.00 UYU</g:sale_price>
       <g:brand>MilGenial Uruguay</g:brand>
@@ -16615,13 +16906,12 @@ MAPA UNIFICADO
 
 #mg-watch.</g:description>
       <g:link>https://milgenialuruguay.com/products/reloj-smartwatch-para-ninos-con-gps-4g?variant=53277224993082</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/0celeste.jpg?v=1788822273</g:image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/6_8a0bdaad-7b3a-4186-a8b0-866d60b67455.jpg?v=1788822273</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/4_0ee9ec11-b6a2-4942-90ae-d00365cb3db2.jpg?v=1788822273</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/3_28438fb8-8435-4812-8a6d-b655ff9eb6df.jpg?v=1788822273</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/0rosa.jpg?v=1788822273</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/2_47f90dbe-2595-460e-b2f9-36d4623ea570.jpg?v=1788822273</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/1_eb0c7125-a1fd-4215-b3d2-aa74e9e716df.jpg?v=1788822273</g:additional_image_link>
+      <g:image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/portada_63886b00-f756-49c7-8487-cbb1b81fcb94.png?v=1796309254</g:image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo4_a799ae7b-b1cc-451f-9038-52d6de2fec6d.png?v=1796309254</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo8_89db8cf3-a868-4fc7-87e5-b4fa1ffbeca3.png?v=1796309254</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo7_82700f5f-8d3d-4d53-9084-4f8aaff6206f.png?v=1796309254</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo5_330b2cf5-71c7-467d-be11-ff78b73e7153.png?v=1796309254</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo6_86d9b8bf-4e53-4974-a395-7b2e7ebdbe4d.png?v=1796309255</g:additional_image_link>
       <g:availability>in_stock</g:availability>
       <g:price>4290.00 UYU</g:price>
       <g:sale_price>3990.00 UYU</g:sale_price>
@@ -16786,13 +17076,12 @@ MAPA UNIFICADO
 
 #mg-watch.</g:description>
       <g:link>https://milgenialuruguay.com/products/reloj-smartwatch-para-ninos-con-gps-4g?variant=53277226172730</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/0rosa.jpg?v=1788822273</g:image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/0celeste.jpg?v=1788822273</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/6_8a0bdaad-7b3a-4186-a8b0-866d60b67455.jpg?v=1788822273</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/4_0ee9ec11-b6a2-4942-90ae-d00365cb3db2.jpg?v=1788822273</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/3_28438fb8-8435-4812-8a6d-b655ff9eb6df.jpg?v=1788822273</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/2_47f90dbe-2595-460e-b2f9-36d4623ea570.jpg?v=1788822273</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/1_eb0c7125-a1fd-4215-b3d2-aa74e9e716df.jpg?v=1788822273</g:additional_image_link>
+      <g:image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/portada_63886b00-f756-49c7-8487-cbb1b81fcb94.png?v=1796309254</g:image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo4_a799ae7b-b1cc-451f-9038-52d6de2fec6d.png?v=1796309254</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo8_89db8cf3-a868-4fc7-87e5-b4fa1ffbeca3.png?v=1796309254</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo7_82700f5f-8d3d-4d53-9084-4f8aaff6206f.png?v=1796309254</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo5_330b2cf5-71c7-467d-be11-ff78b73e7153.png?v=1796309254</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo6_86d9b8bf-4e53-4974-a395-7b2e7ebdbe4d.png?v=1796309255</g:additional_image_link>
       <g:availability>in_stock</g:availability>
       <g:price>4290.00 UYU</g:price>
       <g:sale_price>3990.00 UYU</g:sale_price>
@@ -18808,7 +19097,7 @@ Características:
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/3_1336e5e5-0022-4936-a122-aeb696905d7f.jpg?v=1786023509</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/2_44656480-b922-40aa-933b-b77e0e02ee6e.jpg?v=1786023510</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/4_b5dd8b75-e650-4d88-af47-183fea55c04a.jpg?v=1786023510</g:additional_image_link>
-      <g:availability>out_of_stock</g:availability>
+      <g:availability>in_stock</g:availability>
       <g:price>1890.00 UYU</g:price>
       <g:sale_price>1590.00 UYU</g:sale_price>
       <g:brand>MilGenial Uruguay</g:brand>
@@ -18889,7 +19178,7 @@ Características:
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/8_1580dafc-3e08-400a-958d-ed2b364a2af4.jpg?v=1785767345</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/9_ce51d75c-fe1f-498c-9593-66b09d6aec74.jpg?v=1785767345</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/6_b0743738-dd4a-4c6e-8093-77e02135fe3b.jpg?v=1785767182</g:additional_image_link>
-      <g:availability>out_of_stock</g:availability>
+      <g:availability>in_stock</g:availability>
       <g:price>690.00 UYU</g:price>
       <g:brand>MilGenial Uruguay</g:brand>
       <g:gtin>6900103046001</g:gtin>
@@ -24413,7 +24702,7 @@ Características:
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/portee-3_d8d82307-e204-4602-812a-e77cb9e798f4.jpg?v=1752179609</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/D_NQ_NP_2X_847283-CBT81881315593_012025-F_4d53ac26-91c3-495b-83ec-02e8f54913b4.webp?v=1752179609</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/portee-2_1b6c4839-b43d-4224-805e-1742ee816ed8.jpg?v=1752325221</g:additional_image_link>
-      <g:availability>out_of_stock</g:availability>
+      <g:availability>in_stock</g:availability>
       <g:price>1490.00 UYU</g:price>
       <g:sale_price>990.00 UYU</g:sale_price>
       <g:brand>MilGenial Uruguay</g:brand>
@@ -37767,7 +38056,7 @@ Elegí el tamaño ideal y dale un espacio elevado, flexible y práctico para tod
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo3_46bacca2-c9e0-494a-a3e9-8181c342839c.png?v=1793207333</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modeloS1.png?v=1793208870</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modeloM1.png?v=1793208869</g:additional_image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>1893.00 UYU</g:price>
       <g:sale_price>1690.00 UYU</g:sale_price>
       <g:brand>MilGenial Uruguay</g:brand>
@@ -37875,7 +38164,7 @@ Características:
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/PORT-5_fe0df414-237f-41b7-8cdd-9c860cedbb45.jpg?v=1759509083</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/port-4_7f1e59f5-512d-4267-9ed5-4d15d9695bb8.jpg?v=1759509083</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/711k2g4pBkL._AC_SL1500.jpg?v=1759509083</g:additional_image_link>
-      <g:availability>out_of_stock</g:availability>
+      <g:availability>in_stock</g:availability>
       <g:price>1190.00 UYU</g:price>
       <g:sale_price>890.00 UYU</g:sale_price>
       <g:brand>MilGenial Uruguay</g:brand>
@@ -40189,10 +40478,12 @@ Medidas: 6 x 14 cm
 
 #mg-floral-puzzle.mg-</g:description>
       <g:link>https://milgenialuruguay.com/products/rompecabezas-3d-jarron-de-flores?variant=52125309370682</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/Port-1_f55bd596-5aff-454e-b87b-01de25b4254d.jpg?v=1770912920</g:image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/port-2_2e9b307b-2825-4441-a88f-f0c55acb4ec9.jpg?v=1770912920</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/port-3_6e823992-81c9-4593-a040-7584d4a5f2c8.jpg?v=1770912920</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/D_NQ_NP_2X_738553-MLM80572504188_112024-F.webp?v=1770912923</g:additional_image_link>
+      <g:image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/portada_0f95fb7c-ccfb-428a-ab84-94da6e9ec1a3.png?v=1796318244</g:image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo1_273a8ac8-f52f-4808-8b06-31aa2d48b0f2.png?v=1796318244</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo2_6ad38716-69f1-4d3e-98d7-dc35536b107d.png?v=1796318244</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo3_b5513753-d737-4aa1-86bb-dcb1d983738f.png?v=1796318243</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo5_c374e628-c557-4181-a854-9417450f454c.png?v=1796318244</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo4_0391879b-20e5-4d51-b2d1-79fe70413507.png?v=1796318244</g:additional_image_link>
       <g:availability>in_stock</g:availability>
       <g:price>2290.00 UYU</g:price>
       <g:sale_price>1790.00 UYU</g:sale_price>
@@ -43527,7 +43818,7 @@ Retocá solamente lo necesario y devolvele un aspecto cuidado sin repintar todo 
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo2_c8221784-b1fd-44fa-b878-d722ee7252d2.png?v=1790964562</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/before-after_1b4c9c15-83ca-4909-a1ab-ed814e69466a.png?v=1790961097</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo1_b35619ff-7849-479f-ac06-24e246f2560e.png?v=1790963168</g:additional_image_link>
-      <g:availability>out_of_stock</g:availability>
+      <g:availability>in_stock</g:availability>
       <g:price>1090.00 UYU</g:price>
       <g:sale_price>990.00 UYU</g:sale_price>
       <g:brand>MilGenial Uruguay</g:brand>
@@ -56569,7 +56860,7 @@ Características:
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/Sa1e7380da87b41c7bddc401e67b9d0193.jpg?v=1731093985</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/S8758203d5fed4bdea6ac234f7e747c0eU.jpg?v=1731093988</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/S369b8fb9333e4f0499e0aaf7aec2e1a4R.jpg?v=1731093991</g:additional_image_link>
-      <g:availability>out_of_stock</g:availability>
+      <g:availability>in_stock</g:availability>
       <g:price>190.00 UYU</g:price>
       <g:sale_price>99.00 UYU</g:sale_price>
       <g:brand>MilGenial Uruguay</g:brand>
@@ -81798,7 +82089,7 @@ Características:
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/2_ab43a154-768f-475d-85bd-53811c9cf34d.jpg?v=1781696678</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/3_545a10d5-d97b-45a7-86d1-c27fa5aa489a.jpg?v=1781697534</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/4_5746420c-7fa3-409d-af07-be94fe2c5c23.jpg?v=1781697534</g:additional_image_link>
-      <g:availability>out_of_stock</g:availability>
+      <g:availability>in_stock</g:availability>
       <g:price>1390.00 UYU</g:price>
       <g:sale_price>990.00 UYU</g:sale_price>
       <g:brand>MilGenial Uruguay</g:brand>
@@ -89452,6 +89743,7 @@ Características:
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo2_bedf45be-213c-4913-a776-676c78519d47.png?v=1796307838</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo5_6b8c4af6-5182-440b-9c82-394545434b01.png?v=1796307839</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo3_cd48dce4-470a-4b17-b457-b7f2357a09e1.png?v=1796307838</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/medidas_16bacc14-aa6a-46fd-befd-5eee7ace5a7b.png?v=1796314329</g:additional_image_link>
       <g:availability>in_stock</g:availability>
       <g:price>14900.00 UYU</g:price>
       <g:sale_price>9990.00 UYU</g:sale_price>
@@ -115918,7 +116210,7 @@ Características:
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/MIMO-1.jpg?v=1731103209</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/11zon_landing_206-3.webp?v=1747786178</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/landing_7.jpg?v=1747786178</g:additional_image_link>
-      <g:availability>out_of_stock</g:availability>
+      <g:availability>in_stock</g:availability>
       <g:price>990.00 UYU</g:price>
       <g:sale_price>314.00 UYU</g:sale_price>
       <g:brand>MilGenial Uruguay</g:brand>
@@ -119641,7 +119933,7 @@ Características:
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/4B_776df4b0-babf-4988-b377-1900a74f4eb0.jpg?v=1752089647</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/11_b188d00e-cbf0-4a3b-984d-1b86f769a5b5.jpg?v=1752092405</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/1_91d690a2-6685-4a74-969b-2e3ada20c296.jpg?v=1752089647</g:additional_image_link>
-      <g:availability>out_of_stock</g:availability>
+      <g:availability>in_stock</g:availability>
       <g:price>890.00 UYU</g:price>
       <g:sale_price>790.00 UYU</g:sale_price>
       <g:brand>MilGenial Uruguay</g:brand>
@@ -127642,7 +127934,7 @@ Características:
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/FotoDetalladaUno.png?v=1790190156</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/angulo_trasero_corregido_lossless.png?v=1790190122</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/DescripcionCalidad.png?v=1790190336</g:additional_image_link>
-      <g:availability>out_of_stock</g:availability>
+      <g:availability>in_stock</g:availability>
       <g:price>390.00 UYU</g:price>
       <g:sale_price>370.00 UYU</g:sale_price>
       <g:brand>MilGenial Uruguay</g:brand>
@@ -133632,7 +133924,7 @@ Se coloca con taco y tornillos en la pared</g:description>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/1681465046573-d45819e42c7b4e34be668ebcb30feec2-goods.webp?v=1731093129</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/511S3sv0SvL._AC_SL1024.jpg?v=1731093131</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/YUNJIEYA-Folding-Door-Hooks-Towel-Hanger-Nail-Free-Punch-Wall-Rack-Hook-Coat-Clothes-Holder-for_jpg.webp?v=1731093134</g:additional_image_link>
-      <g:availability>out_of_stock</g:availability>
+      <g:availability>in_stock</g:availability>
       <g:price>999.00 UYU</g:price>
       <g:sale_price>690.00 UYU</g:sale_price>
       <g:brand>MilGenial Uruguay</g:brand>
@@ -138859,7 +139151,7 @@ Incluye
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/yYpXTablero-de-juguetes-de-rompecabezas-de-madera-para-ni-os-juego-educativo-de-aprendizaje-temprano-Material.webp?v=1731086832</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/LDF8Tablero-de-juguetes-de-rompecabezas-de-madera-para-ni-os-juego-educativo-de-aprendizaje-temprano-Material.webp?v=1731086835</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/rjLuTablero-de-juguetes-de-rompecabezas-de-madera-para-ni-os-juego-educativo-de-aprendizaje-temprano-Material.webp?v=1731086844</g:additional_image_link>
-      <g:availability>out_of_stock</g:availability>
+      <g:availability>in_stock</g:availability>
       <g:price>490.00 UYU</g:price>
       <g:sale_price>470.00 UYU</g:sale_price>
       <g:brand>MilGenial Uruguay</g:brand>
@@ -143209,7 +143501,7 @@ Características:
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/ChatGPTImage21sept2026_15_01_28.png?v=1790013698</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/MqxXProtector-solar-port-til-tri-ngulo-forma-de-sol-vela-protecci-n-UV-protecci-n-solar.jpg?v=1731088573</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/manos-081434b8-8bdc-4e1a-b950-eb28a410cd73.png?v=1790014360</g:additional_image_link>
-      <g:availability>out_of_stock</g:availability>
+      <g:availability>in_stock</g:availability>
       <g:price>1490.00 UYU</g:price>
       <g:sale_price>990.00 UYU</g:sale_price>
       <g:brand>MilGenial Uruguay</g:brand>
@@ -143726,7 +144018,7 @@ Pasos
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/1t0LKit-de-pegatinas-de-pintura-de-diamantes-DIY-para-ni-os-manualidades-de-arte-f-ciles.jpg?v=1731088882</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/jPpyKit-de-pegatinas-de-pintura-de-diamantes-DIY-para-ni-os-manualidades-de-arte-f-ciles.jpg?v=1731088973</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/SIhhKit-de-pegatinas-de-pintura-de-diamantes-DIY-para-ni-os-manualidades-de-arte-f-ciles.jpg?v=1731088977</g:additional_image_link>
-      <g:availability>out_of_stock</g:availability>
+      <g:availability>in_stock</g:availability>
       <g:price>899.00 UYU</g:price>
       <g:sale_price>690.00 UYU</g:sale_price>
       <g:brand>MilGenial Uruguay</g:brand>
@@ -149783,7 +150075,7 @@ Un utensilio que reemplaza varios y llega a donde siempre quisiste llegar. Si bu
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/3_c1affbc9-5b43-4b9d-b011-57d1cfa22d72.jpg?v=1787320403</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/4_fff48a27-ad10-40f3-b9eb-cb7f17965f4d.jpg?v=1787320403</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/5_d378ac99-e161-483a-8e69-58f7ceff9935.jpg?v=1787320403</g:additional_image_link>
-      <g:availability>out_of_stock</g:availability>
+      <g:availability>in_stock</g:availability>
       <g:price>1390.00 UYU</g:price>
       <g:sale_price>1290.00 UYU</g:sale_price>
       <g:brand>MilGenial Uruguay</g:brand>
