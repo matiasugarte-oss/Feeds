@@ -1,8 +1,8 @@
 {
  "tienda": "Diamond Computacion",
  "url": "https://www.diamondcomputacion.com.ar",
- "generado": "2026-12-04T17:30:48+00:00",
- "total": 1415,
+ "generado": "2026-12-04T19:32:52+00:00",
+ "total": 1422,
  "productos": [
   {
    "titulo": "Carry Disk Netmak NM-CASEAL 2.5\" SATA",
@@ -265,7 +265,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/tinta-epson-544/p?skuId=794"
     },
     {
@@ -2548,13 +2548,13 @@
      "sku": "502030069",
      "opciones": {
       "Color": "Verde Claro",
-      "stockensucursal": "1"
+      "stockensucursal": "0"
      },
      "precio": 24300.0,
      "precio_anterior": null,
-     "disponible": true,
+     "disponible": false,
      "preorden": false,
-     "stock": 1,
+     "stock": 0,
      "url": "https://www.diamondcomputacion.com.ar/filamento-elegoo-pla-1-75mm-1kg/p?skuId=3331"
     },
     {
@@ -3801,7 +3801,7 @@
     "Compatibilidad": "PC, MAC, PlayStation",
     "Patron Polar": "Omnidireccional"
    },
-   "precio_desde": 60999.0,
+   "precio_desde": 66200.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -3816,8 +3816,8 @@
       "Color": "Negro",
       "stockensucursal": "0"
      },
-     "precio": 60999.0,
-     "precio_anterior": 66200.0,
+     "precio": 66200.0,
+     "precio_anterior": null,
      "disponible": true,
      "preorden": false,
      "stock": 99999,
@@ -4533,7 +4533,7 @@
    ],
    "descripcion": "Colocá una tablet compatible frente a los pasajeros de atrás con el OneBox OBOX-TA1. El soporte se fija al apoyacabezas del asiento delantero.\n\nModelo OBOX-TA1\n\nTipo Soporte para tablet\n\nInstalación Apoyacabezas del auto\n\nUso Pasajeros del asiento trasero",
    "caracteristicas": {
-    "stockensucursal": "1",
+    "stockensucursal": "0",
     "IVA": "21%"
    },
    "precio_desde": 44600.0,
@@ -5197,6 +5197,38 @@
      "preorden": false,
      "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/unidad-de-imagen-alternativa-brother-dr-720-dr-750/p?skuId=3725"
+    }
+   ]
+  },
+  {
+   "titulo": "Cargador Notebook Universal 180W 9.47A",
+   "url": "https://www.diamondcomputacion.com.ar/cargador-notebook-universal-180w-9-47a/p",
+   "marca": "Genérico",
+   "categorias": [
+    "Accesorios Notebooks",
+    "Cargadores"
+   ],
+   "descripcion": "Usá este cargador universal de 180 W para reemplazar la fuente de una notebook compatible. Antes de conectarlo, compará los requisitos eléctricos y la punta con los del equipo.\n\nTipo Adaptador universal para notebook\n\nPotencia nominal 180 W\n\nCorriente de salida 9,47 A",
+   "caracteristicas": {
+    "stockensucursal": "1",
+    "IVA": "21%"
+   },
+   "precio_desde": 211900.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/170417/11899845_1.png?v=639320023646270000"
+   ],
+   "variantes": [
+    {
+     "sku": "11899845",
+     "opciones": {},
+     "precio": 211900.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 1,
+     "url": "https://www.diamondcomputacion.com.ar/cargador-notebook-universal-180w-9-47a/p?skuId=3724"
     }
    ]
   },
@@ -11068,13 +11100,13 @@
      "sku": "518916642",
      "opciones": {
       "Largo": "20 Metros",
-      "stockensucursal": "1"
+      "stockensucursal": "0"
      },
      "precio": 11200.0,
      "precio_anterior": null,
-     "disponible": true,
+     "disponible": false,
      "preorden": false,
-     "stock": 1,
+     "stock": 0,
      "url": "https://www.diamondcomputacion.com.ar/cable-vga-a-vga/p?skuId=2425"
     }
    ]
@@ -19463,6 +19495,58 @@
    ]
   },
   {
+   "titulo": "Mother MSI B760M Gaming Plus WiFi",
+   "url": "https://www.diamondcomputacion.com.ar/mother-msi-b760m-gaming-plus-wifi/p",
+   "marca": "MSI",
+   "categorias": [
+    "Componentes de PC",
+    "Motherboards",
+    "Intel"
+   ],
+   "descripcion": "Armá tu PC sobre la MSI B760 M Gaming Plus WiFi. Usa zócalo LGA1700 y tiene 4 ranuras DDR5 para distribuir la memoria del equipo.\n\nMSI B760M Gaming Plus WiFi combina el zócalo LGA1700 y el chipset Intel B760 en la placa madre.\n\nTiene 4 ranuras para memorias DDR5.\n\nMarca MSI\n\nModelo B760M Gaming Plus WiFi\n\nZócalo LGA1700\n\nChipset Intel B760\n\nDiseño Micro-ATX\n\nRAM DDR5\n\nSlots RAM 4\n\nInterfaz de almacenamiento 2x M.2, 4x SATA\n\nPuertos de expansión PCIe 4.0 x16; PCIe 4.0 x4 en ranura x16; PCIe 3.0 x1\n\nLAN 2.5 Gb/s",
+   "caracteristicas": {
+    "Detalles de memoria RAM admitida": "256 GB; doble canal; 4800–5600 JEDEC / 6800+ OC; XMP 3.0",
+    "Recursos compartidos y restricciones de almacenamiento": "M.2: PCIe 4.0 x4; M2_2 también SATA. SATA: 6 Gb/s. M.2 SATA en M2_2 deshabilita SATA8.",
+    "Procesador": "Intel Core 12.ª/13.ª/14.ª generación / Pentium Gold / Celeron compatibles",
+    "Chipset": "Intel B760",
+    "RAM": "DDR5",
+    "Audio": "Realtek ALC897 / 7.1 canales",
+    "LAN": "2.5 Gb/s",
+    "Wireless": "Wi-Fi 6E / Bluetooth 5.3 (6 GHz: según región; Windows 11)",
+    "Diseño": "Micro-ATX",
+    "Zocalo": "LGA1700",
+    "Slots RAM": "4",
+    "IVA": "10.5%",
+    "Puertos de expansión": "PCIe 4.0 x16; PCIe 4.0 x4 en ranura x16; PCIe 3.0 x1",
+    "Conectores internos E/S": "ATX_PWR x1, CPU_PWR x2; CPU_FAN x1, PUMP_FAN x1, SYS_FAN x2; JFP x2, JCI, JAUD, JCOM, TPM; JARGB_V2 x2, JRGB; cabeceras USB",
+    "Interfaz de almacenamiento": "2x M.2, 4x SATA",
+    "USB": "Traseros: 2 USB 2.0, 2 USB-A 5 Gb/s, 2 USB-A 10 Gb/s. Internos: 4 USB 2.0, 4 USB-A 5 Gb/s, 1 USB-C 5 Gb/s",
+    "Conectores del panel trasero": "PS/2; 2 HDMI 2.1; 2 DisplayPort 1.4; USB; LAN 2.5G; antenas Wi-Fi/Bluetooth; audio"
+   },
+   "precio_desde": 309000.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/170398/5f3fef52-5bba-45f0-b1ff-56609d0728a1___f41cc86c87ebcd77838d64791b888e5f.png?v=639319899199870000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/170399/8a63a85e-470b-42cd-adbf-9da41cde3ea8___016d11f3d3e04e56501b32be36fc78fd.png?v=639319899200300000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/170400/251e7046-ef8b-43eb-b3cb-50548b4ce9fa___79d2bc290b22b77d8cfafc0f40a1b607.png?v=639319899200330000"
+   ],
+   "variantes": [
+    {
+     "sku": "760548",
+     "opciones": {
+      "stockensucursal": "0"
+     },
+     "precio": 309000.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 1,
+     "url": "https://www.diamondcomputacion.com.ar/mother-msi-b760m-gaming-plus-wifi/p?skuId=3116"
+    }
+   ]
+  },
+  {
    "titulo": "Monitor 24\" Raptor Hawk Eye Frameless FHD 200MHz 1m",
    "url": "https://www.diamondcomputacion.com.ar/monitor-raptor-hawk-eye-frameless-fhd-200mhz-1m/p",
    "marca": "Raptor",
@@ -24383,7 +24467,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/adaptador-aerocool-mirage-para-socket-1700/p?skuId=2882"
     }
    ]
@@ -28464,6 +28548,155 @@
    ]
   },
   {
+   "titulo": "Cargador Celular Noga USB 2A",
+   "url": "https://www.diamondcomputacion.com.ar/cargador-de-220v-a-usb-2a-noga-nga-520/p",
+   "marca": "Noga",
+   "categorias": [
+    "Accesorios Celulares",
+    "Cargadores",
+    "Cargadores"
+   ],
+   "descripcion": "Noga USB 2A. Los datos eléctricos de esta versión son 2A. Conector de salida: USB.\n\nMarca Noga\n\nModelo USB 2A\n\nConexión USB\n\nCorriente 2A",
+   "caracteristicas": {
+    "IVA": "21%"
+   },
+   "precio_desde": 5900.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/166550/nga-520-pack20211-22faea8f29b16e0e9616437282920872-1024-1024.jpg?v=639051315312330000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/166551/nga-520-ng1-2fef153f0f6fec6eae16437274325446-1024-1024.jpg?v=639051315312800000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/166552/nga-520-ng-cable1-e4bd6ef4b80b522d6d16437274324342-1024-1024.jpg?v=639051315312800000"
+   ],
+   "variantes": [
+    {
+     "sku": "7798547847154",
+     "opciones": {
+      "stockensucursal": "0"
+     },
+     "precio": 5900.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 10,
+     "url": "https://www.diamondcomputacion.com.ar/cargador-de-220v-a-usb-2a-noga-nga-520/p?skuId=2647"
+    }
+   ]
+  },
+  {
+   "titulo": "Cargador Auto Noga CARUSB21 USB",
+   "url": "https://www.diamondcomputacion.com.ar/cargador-para-auto-noga-de-12v-a-1-usb-carusb21/p",
+   "marca": "Noga",
+   "categorias": [
+    "Accesorios Celulares",
+    "Cargadores",
+    "Cargadores p",
+    " Auto"
+   ],
+   "descripcion": "Cargador Auto Noga CARUSB21 USB. Conector de salida: USB-C.\n\nMarca Noga\n\nTipos de salida USB-C\n\nConexión USB",
+   "caracteristicas": {
+    "Cantidad por tipo de salida": "USB-C: 1",
+    "Tipos de salida": "USB-C",
+    "stockensucursal": "0",
+    "IVA": "21%"
+   },
+   "precio_desde": 6300.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/166342/7798137720139_1.png?v=639047009884670000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/166343/7798137720139_2.png?v=639047009884830000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/166344/7798137720139_3.png?v=639047009885000000"
+   ],
+   "variantes": [
+    {
+     "sku": "7798137720139",
+     "opciones": {},
+     "precio": 6300.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 1,
+     "url": "https://www.diamondcomputacion.com.ar/cargador-para-auto-noga-de-12v-a-1-usb-carusb21/p?skuId=2646"
+    }
+   ]
+  },
+  {
+   "titulo": "Cargador Auto Netmak NM-UCC12 48W USB-C USB",
+   "url": "https://www.diamondcomputacion.com.ar/cargador-pauto-netmak-usbc-48w-nm-ucc12/p",
+   "marca": "Netmak",
+   "categorias": [
+    "Accesorios Celulares",
+    "Cargadores",
+    "Cargadores p",
+    " Auto"
+   ],
+   "descripcion": "Cargador Auto Netmak NM-UCC12 48W USB-C USB. Los datos eléctricos de esta versión son 48. Conector de salida: USB-C / USB.\n\nMarca Netmak\n\nPotencia total (W) 48\n\nPotencia por puerto (W) USB-C: 30 USB (QC 3.0): 18\n\nProtocolos de carga USB Power Delivery, Qualcomm Quick Charge\n\nTensión de entrada (V) 12 - 24 V DC\n\nPotencia 48 W\n\nConexión USB-C / USB\n\nPotencia 48W",
+   "caracteristicas": {
+    "Cantidad por tipo de salida": "USB-C: 1\nUSB: 1",
+    "Potencia por puerto (W)": "USB-C: 30\nUSB (QC 3.0): 18",
+    "Potencia total (W)": "48",
+    "Protocolos de carga": "USB Power Delivery, Qualcomm Quick Charge",
+    "Tensión de entrada (V)": "12 - 24 V DC",
+    "stockensucursal": "0",
+    "IVA": "21%"
+   },
+   "precio_desde": 5500.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/166340/64441578_1.png?v=639047008138630000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/166341/64441578_2.png?v=639047008138970000"
+   ],
+   "variantes": [
+    {
+     "sku": "64441578",
+     "opciones": {},
+     "precio": 5500.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 10,
+     "url": "https://www.diamondcomputacion.com.ar/cargador-pauto-netmak-usbc-48w-nm-ucc12/p?skuId=2645"
+    }
+   ]
+  },
+  {
+   "titulo": "Cargador Celular Noga USB 3A",
+   "url": "https://www.diamondcomputacion.com.ar/cargador-de-220v-a-usb-3a-noga-nga-358/p",
+   "marca": "Noga",
+   "categorias": [
+    "Accesorios Celulares",
+    "Cargadores",
+    "Cargadores"
+   ],
+   "descripcion": "Noga USB 3A. Los datos eléctricos de esta versión son 3A. Conector de salida: USB.\n\nMarca Noga\n\nModelo USB 3A\n\nConexión USB\n\nCorriente 3A",
+   "caracteristicas": {
+    "IVA": "21%"
+   },
+   "precio_desde": 7100.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/166553/nga-358-ng-pack1-fa97f23aa64d02af0316437325486973-1024-1024.jpg?v=639051317401930000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/166554/nga-358-bl-cable1-a1e000568640b42d0516437325475158-1024-1024.jpg?v=639051317402400000"
+   ],
+   "variantes": [
+    {
+     "sku": "358358315",
+     "opciones": {
+      "stockensucursal": "0"
+     },
+     "precio": 7100.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 1,
+     "url": "https://www.diamondcomputacion.com.ar/cargador-de-220v-a-usb-3a-noga-nga-358/p?skuId=2644"
+    }
+   ]
+  },
+  {
    "titulo": "Cargador Notebook HP 20V 3.25A 7.4x5.0mm",
    "url": "https://www.diamondcomputacion.com.ar/cargador-hp-20v-325a-74x50mm-pg/p",
    "marca": "HP",
@@ -28772,7 +29005,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/cargador-pauto-netmak-usbc-48w-nm-ucc14-ccable/p?skuId=2630"
     }
    ]
@@ -47004,7 +47237,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/teclado-y-mouse-gtc-gamer-cbg-025n-negro-rgb/p?skuId=1682"
     }
    ]
@@ -47038,7 +47271,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/teclado-y-mouse-gtc-gamer-cbg-025b-blanco-rgb/p?skuId=1681"
     }
    ]
@@ -54105,7 +54338,7 @@
      "sku": "65465165",
      "opciones": {
       "Largo": "10 Metros",
-      "stockensucursal": "0"
+      "stockensucursal": "1"
      },
      "precio": 4000.0,
      "precio_anterior": null,
@@ -56505,7 +56738,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/gabinete-aureox-pictor-fan-white/p?skuId=975"
     }
    ]
@@ -56712,51 +56945,6 @@
      "preorden": false,
      "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/fuente-para-pc-noga-650w/p?skuId=958"
-    }
-   ]
-  },
-  {
-   "titulo": "SSD 120GB Netac SA500",
-   "url": "https://www.diamondcomputacion.com.ar/disco-solido-ssd-netac-sa500-120gb/p",
-   "marca": "Netac",
-   "categorias": [
-    "Componentes de PC",
-    "Discos Rígidos",
-    "Sólidos"
-   ],
-   "descripcion": "Renová tu PC o notebook con el Netac SA500. Este SSD se instala en una bahía de 2,5 pulgadas y usa una conexión SATA III.\n\nNetac SA500 es un SSD interno en formato 2.5 pulgadas con interfaz SATA III de 120 GB.\n\nAlcanza hasta 500 MB/s en lectura y 400 MB/s en escritura. Puede alojar el sistema, programas o archivos.\n\nMarca Netac\n\nModelo SA500\n\nInterfaz SATA III\n\nFactor de forma 2.5 pulgadas\n\nCapacidad 120 GB\n\nMáxima velocidad de lectura 500 MB/s\n\nMáxima velocidad de escritura 400 MB/s\n\nDimensiones 100 x 69.85 x 7 mm",
-   "caracteristicas": {
-    "Marca": "Netac",
-    "Interfaz": "SATA III",
-    "Garantía": "3 años",
-    "IVA": "10.5",
-    "Dimensiones": "100 x 69.85 x 7 mm",
-    "Factor de forma": "2.5 pulgadas",
-    "Máxima velocidad de lectura": "500MB/s",
-    "Máxima velocidad de escritura": "400MB/s",
-    "MTTF": "1.500.000 horas"
-   },
-   "precio_desde": 56300.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/159587/50025120_1.jpg?v=638300437533130000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/159588/50025120_2.jpg?v=639294073957600000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/159589/50025120_3.jpg?v=639294073957670000"
-   ],
-   "variantes": [
-    {
-     "sku": "81101",
-     "opciones": {
-      "Capacidad": "120GB",
-      "stockensucursal": "0"
-     },
-     "precio": 56300.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 100,
-     "url": "https://www.diamondcomputacion.com.ar/disco-solido-ssd-netac-sa500-120gb/p?skuId=953"
     }
    ]
   },
@@ -61954,7 +62142,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/gabinete-ds-ags-10-con-fuente-600w/p?skuId=614"
     }
    ]
@@ -62673,6 +62861,120 @@
      "preorden": false,
      "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/teclado-redragon-kumara-rainbow-k552/p?skuId=322"
+    }
+   ]
+  },
+  {
+   "titulo": "Teclado Redragon Yama K550-W Mecánico Blanco",
+   "url": "https://www.diamondcomputacion.com.ar/teclado-redragon-yama-k550-blanco/p",
+   "marca": "Redragon",
+   "categorias": [
+    "Perifericos",
+    "Teclados"
+   ],
+   "descripcion": "Cargá números y trabajá con planillas con el Redragon Yama K550-W Mecánico. Tiene formato completo y conserva el teclado numérico. Usa switches Redragon Purple.\n\nTiene formato 100%, distribución en español, conexión USB.\n\nMarca Redragon\n\nModelo Yama K550-W Mecánico\n\nTipo de teclado Mecánico\n\nTamaño 100%\n\nIdioma Español\n\nTipo de switch Redragon Purple\n\nTipo de conector USB\n\nInalámbrico No\n\nColor de la retroiluminación RGB\n\nColor Blanco",
+   "caracteristicas": {
+    "Garantía": "1 año",
+    "Tipo de switch": "Redragon Purple",
+    "Operación": "Táctil",
+    "Fuerza": "62 g",
+    "IVA": "10.5%",
+    "Inalámbrico": "No",
+    "Color del teclado": "Blanco",
+    "Color de la retroiluminación": "RGB",
+    "Tipo de conector": "USB",
+    "Peso": "1500 g",
+    "Dimensiones": "455 x 224 x 26 mm",
+    "Tipo de teclado": "Mecánico",
+    "Idioma": "Español",
+    "Tamaño": "100%",
+    "Reposa muñecas": "Sí",
+    "Resistente a salpicaduras": "Sí",
+    "Antighosting": "Sí",
+    "Rollover": "Full Key"
+   },
+   "precio_desde": 111700.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/164000/36500_2-1-.jpg?v=638911315111400000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/164001/36500_1-1-.jpg?v=638911315111730000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/164002/36500_5-1-.jpg?v=638911315111730000"
+   ],
+   "variantes": [
+    {
+     "sku": "55054578",
+     "opciones": {
+      "stockensucursal": "0"
+     },
+     "precio": 111700.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 100,
+     "url": "https://www.diamondcomputacion.com.ar/teclado-redragon-yama-k550-blanco/p?skuId=319"
+    }
+   ]
+  },
+  {
+   "titulo": "Teclado Redragon Shiva K512 RGB",
+   "url": "https://www.diamondcomputacion.com.ar/teclado-redragon-shiva-k512-rgb/p",
+   "marca": "Redragon",
+   "categorias": [
+    "Perifericos",
+    "Teclados"
+   ],
+   "descripcion": "Cargá números y trabajá con planillas con el Redragon Shiva K512 RGB. Tiene formato completo y conserva el teclado numérico.\n\nRedragon Shiva K512 RGB trae un apoyo para las muñecas que deja las manos más cerca de la altura de las teclas.\n\nEl diseño cuenta con protección frente a salpicaduras accidentales.\n\nMarca Redragon\n\nModelo Shiva K512 RGB\n\nTipo de teclado Membrana\n\nTamaño 100%\n\nIdioma Español\n\nTipo de conector USB\n\nInalámbrico No\n\nReposamuñecas Sí\n\nVariantes\n\nColores · Negro, Blanco",
+   "caracteristicas": {
+    "Garantía": "1 año",
+    "IVA": "10.5%",
+    "Inalámbrico": "No",
+    "Color de la retroiluminación": "RGB",
+    "Tipo de conector": "USB",
+    "Peso": "1090 g",
+    "Dimensiones": "440 x 153 x 32 mm",
+    "Tipo de teclado": "Membrana",
+    "Idioma": "Español",
+    "Tamaño": "100%",
+    "Reposa muñecas": "Sí",
+    "Resistente a salpicaduras": "Sí",
+    "Antighosting": "Sí",
+    "Rollover": "26 key"
+   },
+   "precio_desde": 48800.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/156672/5412520_1.jpg?v=638024360814530000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/156673/5412520_3.jpg?v=639172953979800000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/156674/5412520_4.jpg?v=639172953979970000"
+   ],
+   "variantes": [
+    {
+     "sku": "5412520",
+     "opciones": {
+      "Color": "Negro",
+      "stockensucursal": "0"
+     },
+     "precio": 48800.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 100,
+     "url": "https://www.diamondcomputacion.com.ar/teclado-redragon-shiva-k512-rgb/p?skuId=318"
+    },
+    {
+     "sku": "5456423322",
+     "opciones": {
+      "Color": "Blanco",
+      "stockensucursal": "0"
+     },
+     "precio": 54500.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 10,
+     "url": "https://www.diamondcomputacion.com.ar/teclado-redragon-shiva-k512-rgb/p?skuId=1293"
     }
    ]
   },
