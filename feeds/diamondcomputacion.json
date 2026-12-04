@@ -1,8 +1,8 @@
 {
  "tienda": "Diamond Computacion",
  "url": "https://www.diamondcomputacion.com.ar",
- "generado": "2026-12-04T01:34:04+00:00",
- "total": 1403,
+ "generado": "2026-12-04T03:55:09+00:00",
+ "total": 1411,
  "productos": [
   {
    "titulo": "Carry Disk Netmak NM-CASEAL 2.5\" SATA",
@@ -3904,6 +3904,39 @@
    ]
   },
   {
+   "titulo": "Carry Disk Hiksemi MHB201",
+   "url": "https://www.diamondcomputacion.com.ar/carry-disk-hiksemi-mhb201/p",
+   "marca": "Hiksemi",
+   "categorias": [
+    "Almacenamiento",
+    "Carry disk y Caddy"
+   ],
+   "descripcion": "Convertí un disco SATA de 2,5 pulgadas en una unidad externa para mover archivos y conectarlo por USB con la carcasa Hiksemi MHB201.\n\nModelo MHB201\n\nDiscos compatibles HDD o SSD SATA de 2,5 pulgadas\n\nConexión externa Micro-B USB 3.0\n\nTransferencia de la interfaz Hasta 5 Gb/s",
+   "caracteristicas": {
+    "IVA": "10.5%",
+    "stockensucursal": "0"
+   },
+   "precio_desde": 10400.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/170335/sku3770foto01.png?v=639319156758670000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/170336/sku3770foto02.png?v=639319156759770000"
+   ],
+   "variantes": [
+    {
+     "sku": "6931847106409",
+     "opciones": {},
+     "precio": 10400.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 1,
+     "url": "https://www.diamondcomputacion.com.ar/carry-disk-hiksemi-mhb201/p?skuId=3770"
+    }
+   ]
+  },
+  {
    "titulo": "Mouse Pad Raptor Ultra RGB",
    "url": "https://www.diamondcomputacion.com.ar/mouse-pad-raptor-ultra-rgb/p",
    "marca": "Raptor",
@@ -4209,6 +4242,7 @@
    ],
    "descripcion": "Volvé a imprimir en negro con el cartucho Pantum TL-2310H. El fabricante indica un rendimiento de hasta 1600 páginas para esta referencia de tóner.\n\nModelo TL-2310H\n\nColor Negro\n\nRendimiento declarado 1600 páginas\n\nFamilias compatibles Pantum BP2300 y BM2300, según modelo",
    "caracteristicas": {
+    "stockensucursal": "1",
     "IVA": "21%"
    },
    "precio_desde": 58900.0,
@@ -5768,7 +5802,7 @@
     "Color de la retroiluminación": "RGB",
     "Tipo de teclado": "Mecánico"
    },
-   "precio_desde": 113300.0,
+   "precio_desde": 114602.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -5780,11 +5814,11 @@
      "opciones": {
       "stockensucursal": "0"
      },
-     "precio": 113300.0,
+     "precio": 114602.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/teclado-redragon-eisa-lcd-pro-k719rgb/p?skuId=3684"
     }
    ]
@@ -8943,7 +8977,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/ssd-aimerican-immortality-sata/p?skuId=3701"
     },
     {
@@ -10861,6 +10895,221 @@
      "preorden": false,
      "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/teclado-noga-nkb-1300-multimedia-usb/p?skuId=3446"
+    }
+   ]
+  },
+  {
+   "titulo": "Cartucho HP 668",
+   "url": "https://www.diamondcomputacion.com.ar/cartucho-hp-668/p",
+   "marca": "HP",
+   "categorias": [
+    "Insumos Originales",
+    "Cartuchos Originales"
+   ],
+   "descripcion": "HP 668 es un consumible de tinta para modelos DeskJet Ink Advantage recientes como la 2975 que usan la referencia 668.\n\nPodés elegir entre negro y tricolor.\n\nMarca HP\n\nModelo 668\n\nReferencia HP 668\n\nImpresora de referencia HP DeskJet Ink Advantage 2975\n\nVariantes\n\nColores · Negro, Tricolor",
+   "caracteristicas": {
+    "IVA": "21%"
+   },
+   "precio_desde": 30400.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169527/66811737_1.png?v=639276885429330000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169526/197498125817_1.png?v=639276883348430000"
+   ],
+   "variantes": [
+    {
+     "sku": "66811737",
+     "opciones": {
+      "Color": "Negro",
+      "stockensucursal": "0"
+     },
+     "precio": 33600.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 100,
+     "url": "https://www.diamondcomputacion.com.ar/cartucho-hp-668/p?skuId=3432"
+    },
+    {
+     "sku": "197498125817",
+     "opciones": {
+      "Color": "Tricolor",
+      "stockensucursal": "0"
+     },
+     "precio": 30400.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 100,
+     "url": "https://www.diamondcomputacion.com.ar/cartucho-hp-668/p?skuId=3445"
+    }
+   ]
+  },
+  {
+   "titulo": "Soporte Celular Netmak NM-HC23 MagSafe",
+   "url": "https://www.diamondcomputacion.com.ar/soporte-celular-netmak-nm-hc23-magsafe/p",
+   "marca": "Netmak",
+   "categorias": [
+    "Accesorios Celulares",
+    "Soportes"
+   ],
+   "descripcion": "Netmak NM-HC23 MagSafe sujeta el celular con un sistema magnético para montaje en escritorio, auto.\n\nPermite rotación de 360° brazo ajustable y plegable.\n\nMarca Netmak\n\nModelo NM-HC23 MagSafe\n\nTipo de montaje Escritorio, Auto\n\nSistema de fijación del teléfono Magnético\n\nOrientación y ajustes Rotación de 360° Brazo ajustable y plegable",
+   "caracteristicas": {
+    "Compatibilidad magnética": "MagSafe",
+    "Orientación y ajustes": "Rotación de 360°\nBrazo ajustable y plegable",
+    "Sistema de fijación del teléfono": "Magnético",
+    "Tipo de montaje": "Escritorio, Auto",
+    "stockensucursal": "0",
+    "IVA": "21%"
+   },
+   "precio_desde": 10700.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169585/23568423_1.png?v=639277649567070000"
+   ],
+   "variantes": [
+    {
+     "sku": "23568423",
+     "opciones": {},
+     "precio": 10700.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 10,
+     "url": "https://www.diamondcomputacion.com.ar/soporte-celular-netmak-nm-hc23-magsafe/p?skuId=3444"
+    }
+   ]
+  },
+  {
+   "titulo": "Joystick MSI Force GC30 V2 Wireless Black",
+   "url": "https://www.diamondcomputacion.com.ar/joystick-msi-force-gc30-v2-wireless-black/p",
+   "marca": "MSI",
+   "categorias": [
+    "Perifericos",
+    "Joystick"
+   ],
+   "descripcion": "MSI FORCE GC30 V2 permite alternar entre conexión por cable y por receptor inalámbrico.\n\nIncluye una cubierta adicional intercambiable para la cruceta direccional.\n\nMarca MSI\n\nModelo FORCE GC30 V2\n\nInalámbrico Sí\n\nTipo de alimentación Batería de ion-litio de 600 mAh\n\nCompatible con Windows Sí\n\nCon vibración Sí\n\nConexión Cable o receptor inalámbrico\n\nCruceta Cubierta adicional incluida",
+   "caracteristicas": {
+    "Modelo": "FORCE GC30 V2",
+    "Inalámbrico": "Sí",
+    "Tipo de alimentación": "Batería de ion-litio de 600 mAh",
+    "Compatible con Windows": "Sí",
+    "IVA": "21%",
+    "stockensucursal": "0",
+    "Con vibración": "Sí"
+   },
+   "precio_desde": 74300.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169567/418743_1.png?v=639277610223600000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169568/418743_2.png?v=639277610223930000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169569/418743_3.png?v=639277610223930000"
+   ],
+   "variantes": [
+    {
+     "sku": "418743",
+     "opciones": {},
+     "precio": 74300.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 1,
+     "url": "https://www.diamondcomputacion.com.ar/joystick-msi-force-gc30-v2-wireless-black/p?skuId=3443"
+    }
+   ]
+  },
+  {
+   "titulo": "Teclado INTCO RDK-904 Bluetooth Negro",
+   "url": "https://www.diamondcomputacion.com.ar/teclado-intco-rdk-904-bluetooth-negro/p",
+   "marca": "Genérico",
+   "categorias": [
+    "Perifericos",
+    "Teclados"
+   ],
+   "descripcion": "Escribí y trabajá con el teclado de membrana Teclado INTCO RDK-904 Bluetooth Negro.\n\nTiene formato Compacto (78 teclas), distribución en español, conexión USB-C (carga).\n\nTipo de teclado Membrana\n\nTamaño Compacto (78 teclas)\n\nIdioma Español\n\nTipo de conector USB-C (carga)\n\nInalámbrico Sí\n\nCompatibilidad Android Windows iOS\n\nConexión Bluetooth\n\nColor Negro",
+   "caracteristicas": {
+    "Compatibilidad": "Android\nWindows\niOS",
+    "IVA": "10.5%",
+    "Inalámbrico": "Sí",
+    "Color del teclado": "Negro",
+    "Tipo de conector": "USB-C (carga)",
+    "Peso": "185 g",
+    "Tipo de teclado": "Membrana",
+    "Idioma": "Español",
+    "Tamaño": "Compacto (78 teclas)"
+   },
+   "precio_desde": 9600.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169596/RDKM-906-B-2.jpg -1-.jpg?v=639277670290200000"
+   ],
+   "variantes": [
+    {
+     "sku": "904854833",
+     "opciones": {
+      "stockensucursal": "0"
+     },
+     "precio": 9600.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 1,
+     "url": "https://www.diamondcomputacion.com.ar/teclado-intco-rdk-904-bluetooth-negro/p?skuId=3441"
+    }
+   ]
+  },
+  {
+   "titulo": "Cable USB para periféricos",
+   "url": "https://www.diamondcomputacion.com.ar/cable-usb-para-perifericos/p",
+   "marca": "Genérico",
+   "categorias": [
+    "Conectividad",
+    "Cables"
+   ],
+   "descripcion": "Genérico Cable USB-A a USB-B conecta una impresora u otro periférico con entrada USB-B a un puerto USB-A de la computadora.\n\nEl conector USB-B es cuadrado. El largo se elige según la distancia entre los equipos.\n\nMarca Genérico\n\nModelo Cable USB-A a USB-B\n\nExtremo para la computadora USB-A macho\n\nExtremo para el periférico USB-B macho\n\nVariantes\n\n3m\n\n2m",
+   "caracteristicas": {
+    "Conector del extremo A": "USB-A",
+    "Conector del extremo B": "USB-B",
+    "Tipo de cable": "USB",
+    "IVA": "21%"
+   },
+   "precio_desde": 1500.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/168634/3237_1.jpg?v=639199115750570000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169525/3046_1.png?v=639276880469200000"
+   ],
+   "variantes": [
+    {
+     "sku": "3237",
+     "opciones": {
+      "Largo": "3 Metros",
+      "stockensucursal": "0"
+     },
+     "precio": 2400.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 100,
+     "url": "https://www.diamondcomputacion.com.ar/cable-usb-para-perifericos/p?skuId=3158"
+    },
+    {
+     "sku": "3046",
+     "opciones": {
+      "Largo": "2 Metros",
+      "stockensucursal": "0"
+     },
+     "precio": 1500.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 10,
+     "url": "https://www.diamondcomputacion.com.ar/cable-usb-para-perifericos/p?skuId=3440"
     }
    ]
   },
@@ -13406,46 +13655,6 @@
    ]
   },
   {
-   "titulo": "Escritorio Redragon RGB Orbit RDG02E",
-   "url": "https://www.diamondcomputacion.com.ar/escritorio-redragon-rgb-orbit-rdg02e/p",
-   "marca": "Redragon",
-   "categorias": [
-    "Sillas y Escritorios",
-    "Escritorios"
-   ],
-   "descripcion": "Escritorio Redragon RGB Orbit RDG02E. La superficie o estructura usa melamina y recubrimiento de goma. Mide 1200 x 600 x 750 mm.\n\nMarca Redragon\n\nMedidas 1200 x 600 x 750 mm\n\nMaterial de la tapa Melamina y recubrimiento de goma\n\nMaterial de la estructura Acero",
-   "caracteristicas": {
-    "Tipo de escritorio": "Gamer con RGB",
-    "Material de la tapa": "Melamina y recubrimiento de goma",
-    "Material de la estructura": "Acero",
-    "Color": "Negro",
-    "Medidas": "1200 x 600 x 750 mm",
-    "Peso": "13.64 kg",
-    "IVA": "21",
-    "Gancho para auriculares": "Sí",
-    "Iluminación RGB": "Sí, tira LED con 18 efectos",
-    "stockensucursal": "0"
-   },
-   "precio_desde": 180300.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169335/7798438560267_1.png?v=639268067271430000"
-   ],
-   "variantes": [
-    {
-     "sku": "7798438560267",
-     "opciones": {},
-     "precio": 180300.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://www.diamondcomputacion.com.ar/escritorio-redragon-rgb-orbit-rdg02e/p?skuId=3356"
-    }
-   ]
-  },
-  {
    "titulo": "Pendrive Kingston Exodia G2 / DTX G2",
    "url": "https://www.diamondcomputacion.com.ar/pendrive-kingston-exodia-g2-dtx-g2/p",
    "marca": "Kingston",
@@ -13577,7 +13786,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/impresora-canon-pixma-g3110-multifuncion-sistema-continuo/p?skuId=3351"
     }
    ]
@@ -13626,7 +13835,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/tinta-canon-gl-190/p?skuId=3348"
     },
     {
@@ -13652,7 +13861,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/tinta-canon-gl-190/p?skuId=3350"
     }
    ]
@@ -15739,7 +15948,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/adaptador-bluetooth-usb-nano-tp-link-ub600/p?skuId=3274"
     }
    ]
@@ -16483,7 +16692,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/fuente-gigabyte-650w-pg5-80-gold/p?skuId=3248"
     }
    ]
@@ -17878,7 +18087,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/access-point-tp-link-eap653-ax3000-ceiling-wall-sin-fuente/p?skuId=3183"
     }
    ]
@@ -19503,7 +19712,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/cable-hdmi-2-1-8k-2-metros-certificado/p?skuId=3084"
     }
    ]
@@ -20831,7 +21040,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/pila-philips-aa-x4/p?skuId=3030"
     }
    ]
@@ -24775,6 +24984,52 @@
    ]
   },
   {
+   "titulo": "Escritorio Gamer Raptor Glow Station SE RGB",
+   "url": "https://www.diamondcomputacion.com.ar/escritorio-gamer-raptor-glow-station-se-rgb/p",
+   "marca": "Raptor",
+   "categorias": [
+    "Sillas y Escritorios",
+    "Escritorios"
+   ],
+   "descripcion": "Escritorio Gamer Raptor Glow Station SE RGB. La superficie o estructura usa madera mdf. Mide 120 x 60 x 75 cm.\n\nMarca Raptor\n\nMedidas 120 x 60 x 75 cm\n\nMaterial de la tapa Madera MDF\n\nMaterial de la estructura Metal\n\nPasacables Sí\n\nRegulación de altura No\n\nSoporte para monitor No",
+   "caracteristicas": {
+    "Tipo de escritorio": "Gamer",
+    "Material de la tapa": "Madera MDF",
+    "Material de la estructura": "Metal",
+    "Color": "Negro",
+    "Medidas": "120 x 60 x 75 cm",
+    "Peso": "15 kg",
+    "IVA": "21%",
+    "Pasacables": "Sí",
+    "Soporte para monitor": "No",
+    "Soporte para CPU": "No",
+    "Gancho para auriculares": "Sí",
+    "Iluminación RGB": "Sí",
+    "Regulación de altura": "No",
+    "stockensucursal": "0"
+   },
+   "precio_desde": 158900.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167076/0000000000418176000351252RAP-ESC-SE-RGB-005---1-.jpg?v=639172308177670000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167077/0000000000418176000251252RAP-ESC-SE-RGB-005---2-.jpg?v=639172308178030000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167078/0000000000418176000151251RAP-ESC-SE-RGB-005---3-.jpg?v=639172308178070000"
+   ],
+   "variantes": [
+    {
+     "sku": "418176",
+     "opciones": {},
+     "precio": 158900.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 10,
+     "url": "https://www.diamondcomputacion.com.ar/escritorio-gamer-raptor-glow-station-se-rgb/p?skuId=2812"
+    }
+   ]
+  },
+  {
    "titulo": "Placa de video MSI GeForce RTX 5050 Ventus 2X OC 8GB",
    "url": "https://www.diamondcomputacion.com.ar/placa-de-video-msi-rtx-5050-ventus-2x-oc-8g/p",
    "marca": "MSI",
@@ -24985,6 +25240,52 @@
      "preorden": false,
      "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/placa-de-video-msi-gt1030-4g-lp-ddr4-oc/p?skuId=2804"
+    }
+   ]
+  },
+  {
+   "titulo": "Escritorio Gamer Raptor Glow Station RGB",
+   "url": "https://www.diamondcomputacion.com.ar/escritorio-gamer-raptor-glow-station-rgb/p",
+   "marca": "Raptor",
+   "categorias": [
+    "Sillas y Escritorios",
+    "Escritorios"
+   ],
+   "descripcion": "Escritorio Gamer Raptor Glow Station RGB. La superficie o estructura usa madera mdf. Mide 120 x 60 x 75 cm.\n\nMarca Raptor\n\nMedidas 120 x 60 x 75 cm\n\nMaterial de la tapa Madera MDF\n\nMaterial de la estructura Metal\n\nPasacables Sí\n\nRegulación de altura No\n\nSoporte para monitor No",
+   "caracteristicas": {
+    "Tipo de escritorio": "Gamer",
+    "Material de la tapa": "Madera MDF",
+    "Material de la estructura": "Metal",
+    "Color": "Negro",
+    "Medidas": "120 x 60 x 75 cm",
+    "Peso": "15 kg",
+    "IVA": "21%",
+    "Pasacables": "Sí",
+    "Soporte para monitor": "No",
+    "Soporte para CPU": "No",
+    "Gancho para auriculares": "Sí",
+    "Iluminación RGB": "Sí",
+    "Regulación de altura": "No",
+    "stockensucursal": "0"
+   },
+   "precio_desde": 425500.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167079/000000000041817753015RAP-ESC-SE-RGB-005---1-.jpg?v=639172309276970000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167080/0000000000418177000253100RAP-ESC-SE-RGB-005---3-.jpg?v=639172309276970000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167081/0000000000418177000353100RAP-ESC-SE-RGB-005---2-.jpg?v=639172309276970000"
+   ],
+   "variantes": [
+    {
+     "sku": "418177",
+     "opciones": {},
+     "precio": 425500.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 10,
+     "url": "https://www.diamondcomputacion.com.ar/escritorio-gamer-raptor-glow-station-rgb/p?skuId=2803"
     }
    ]
   },
@@ -29911,7 +30212,7 @@
      "sku": "417094",
      "opciones": {
       "Color": "Negro",
-      "stockensucursal": "0"
+      "stockensucursal": "1"
      },
      "precio": 38000.0,
      "precio_anterior": null,
@@ -30196,7 +30497,7 @@
     "Cantidad de botones": "3",
     "Peso": "90 g"
    },
-   "precio_desde": 7300.0,
+   "precio_desde": 7704.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -30209,11 +30510,11 @@
      "opciones": {
       "stockensucursal": "0"
      },
-     "precio": 7300.0,
+     "precio": 7704.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 99999,
      "url": "https://www.diamondcomputacion.com.ar/mouse-logitech-m90-usb/p?skuId=2537"
     }
    ]
@@ -33958,7 +34259,7 @@
     "Dimensiones": "12.9 x 6.2 x 1.3 cm",
     "Peso": "50 g",
     "IVA": "10.5%",
-    "stockensucursal": "1"
+    "stockensucursal": "0"
    },
    "precio_desde": 7200.0,
    "moneda": "ARS",
@@ -33977,6 +34278,48 @@
      "preorden": false,
      "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/carry-disk-extsata-usb-25-noga-ub25/p?skuId=2365"
+    }
+   ]
+  },
+  {
+   "titulo": "Carry Disk Noga CD2 2.5\" USB 3.0",
+   "url": "https://www.diamondcomputacion.com.ar/carry-disk-ext-usb-25-noga-cd2-30/p",
+   "marca": "Noga",
+   "categorias": [
+    "Almacenamiento",
+    "Carry disk y Caddy"
+   ],
+   "descripcion": "Noga CD2 permite usar una unidad 2,5 pulgadas con interfaz SATA como almacenamiento externo.\n\nLa carcasa se conecta al equipo por USB 3.0.\n\nMarca Noga\n\nModelo CD2\n\nTipo de producto Carry disk externo\n\nCompatibilidad de tamaño 2.5 pulgadas\n\nCompatibilidad de interfaz de disco SATA\n\nInterfaz de salida USB 3.0\n\nVelocidad de transferencia Hasta 5 Gbps\n\nUso Almacenamiento externo portátil",
+   "caracteristicas": {
+    "Tipo de producto": "Carry disk externo",
+    "Uso": "Almacenamiento externo portátil",
+    "Compatibilidad de tamaño": "2.5 pulgadas",
+    "Compatibilidad de interfaz de disco": "SATA",
+    "Interfaz de salida": "USB 3.0",
+    "Velocidad de transferencia": "Hasta 5 Gbps",
+    "Material": "ABS",
+    "Dimensiones": "12 x 7.5 x 1.5 cm",
+    "Peso": "200 g",
+    "IVA": "10.5%",
+    "stockensucursal": "1"
+   },
+   "precio_desde": 9300.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/165526/cd2-30-pack-41b8742c1e68c9396717297019137027-1024-1024.jpg?v=639033131703900000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/165527/cd2-30-angulo-dcac2071b18e5ed38517297019084573-1024-1024.jpg?v=639033131704370000"
+   ],
+   "variantes": [
+    {
+     "sku": "6876846848748",
+     "opciones": {},
+     "precio": 9300.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 1,
+     "url": "https://www.diamondcomputacion.com.ar/carry-disk-ext-usb-25-noga-cd2-30/p?skuId=2364"
     }
    ]
   },
@@ -35062,7 +35405,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/adaptador-tp-link-usb-c-a-sdmicro-sd-ua430c/p?skuId=2309"
     }
    ]
@@ -40427,7 +40770,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/monitor-19-lg-19m38l-b-hd-hdmi/p?skuId=2032"
     }
    ]
@@ -41673,7 +42016,7 @@
      "sku": "4711401660835",
      "opciones": {
       "Color": "Blanco",
-      "stockensucursal": "1"
+      "stockensucursal": "0"
      },
      "precio": 156000.0,
      "precio_anterior": null,
@@ -50620,7 +50963,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/fuente-gigabyte-p-ss-80-plus-silver/p?skuId=1406"
     },
     {
@@ -51297,7 +51640,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/disco-externo-seagate-portable-drive/p?skuId=1513"
     },
     {
@@ -51954,7 +52297,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/mother-asus-prime-b650m-a-ii/p?skuId=1297"
     }
    ]
@@ -56203,6 +56546,51 @@
    ]
   },
   {
+   "titulo": "SSD 120GB Netac SA500",
+   "url": "https://www.diamondcomputacion.com.ar/disco-solido-ssd-netac-sa500-120gb/p",
+   "marca": "Netac",
+   "categorias": [
+    "Componentes de PC",
+    "Discos Rígidos",
+    "Sólidos"
+   ],
+   "descripcion": "Renová tu PC o notebook con el Netac SA500. Este SSD se instala en una bahía de 2,5 pulgadas y usa una conexión SATA III.\n\nNetac SA500 es un SSD interno en formato 2.5 pulgadas con interfaz SATA III de 120 GB.\n\nAlcanza hasta 500 MB/s en lectura y 400 MB/s en escritura. Puede alojar el sistema, programas o archivos.\n\nMarca Netac\n\nModelo SA500\n\nInterfaz SATA III\n\nFactor de forma 2.5 pulgadas\n\nCapacidad 120 GB\n\nMáxima velocidad de lectura 500 MB/s\n\nMáxima velocidad de escritura 400 MB/s\n\nDimensiones 100 x 69.85 x 7 mm",
+   "caracteristicas": {
+    "Marca": "Netac",
+    "Interfaz": "SATA III",
+    "Garantía": "3 años",
+    "IVA": "10.5",
+    "Dimensiones": "100 x 69.85 x 7 mm",
+    "Factor de forma": "2.5 pulgadas",
+    "Máxima velocidad de lectura": "500MB/s",
+    "Máxima velocidad de escritura": "400MB/s",
+    "MTTF": "1.500.000 horas"
+   },
+   "precio_desde": 56300.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/159587/50025120_1.jpg?v=638300437533130000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/159588/50025120_2.jpg?v=639294073957600000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/159589/50025120_3.jpg?v=639294073957670000"
+   ],
+   "variantes": [
+    {
+     "sku": "81101",
+     "opciones": {
+      "Capacidad": "120GB",
+      "stockensucursal": "0"
+     },
+     "precio": 56300.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 100,
+     "url": "https://www.diamondcomputacion.com.ar/disco-solido-ssd-netac-sa500-120gb/p?skuId=953"
+    }
+   ]
+  },
+  {
    "titulo": "Router TP-Link Archer C80 AC1900",
    "url": "https://www.diamondcomputacion.com.ar/router-wifi-tp-link-archer-c80/p",
    "marca": "TP Link",
@@ -58267,7 +58655,7 @@
     "Resistente a salpicaduras": "No",
     "Antighosting": "No"
    },
-   "precio_desde": 16200.0,
+   "precio_desde": 17033.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -58281,11 +58669,11 @@
      "opciones": {
       "stockensucursal": "0"
      },
-     "precio": 16200.0,
+     "precio": 17033.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 99999,
      "url": "https://www.diamondcomputacion.com.ar/teclado-logitech-k120/p?skuId=730"
     }
    ]
@@ -59795,7 +60183,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/mouse-genius-dx-110-usb/p?skuId=1950"
     },
     {
@@ -60959,7 +61347,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/impresora-laser-pantum-p2509w/p?skuId=464"
     }
    ]
@@ -62265,7 +62653,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/teclado-redragon-shiva-k512-rgb/p?skuId=1293"
     }
    ]
@@ -62609,50 +62997,6 @@
      "preorden": false,
      "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/procesador-intel-core-i5-10400-43-ghz-10ma-generacion/p?skuId=206"
-    }
-   ]
-  },
-  {
-   "titulo": "Procesador Intel i3 12100 4.3 Ghz",
-   "url": "https://www.diamondcomputacion.com.ar/procesador-intel-core-i3-12100-43-ghz-12va-generacion/p",
-   "marca": "Intel",
-   "categorias": [
-    "Componentes de PC",
-    "Procesadores",
-    "Intel"
-   ],
-   "descripcion": "Armá tu PC con el Intel i3 12100 y sus 4 núcleos y 8 hilos. Es una base para navegar, trabajar con documentos y alternar entre aplicaciones.\n\nUsa el zócalo LGA1700 y alcanza hasta 4.3 GHz. Integra gráficos en el procesador.\n\nMarca Intel\n\nModelo i3 12100\n\nZócalo LGA1700\n\nCantidad de núcleos 4\n\nCantidad de subprocesos 8\n\nVelocidad máxima 4.3 GHz\n\nGráficos integrados Si\n\nCooler incluido Si",
-   "caracteristicas": {
-    "Modelo": "Core i3-12100",
-    "Velocidad mínima": "3.3 GHz",
-    "Velocidad máxima": "4.3 GHz",
-    "Cantidad de núcleos": "4",
-    "Cantidad de subprocesos": "8",
-    "Graficos Integrados": "Si",
-    "Cooler Stock": "Si",
-    "stockensucursal": "0",
-    "IVA": "10.5%",
-    "Caché": "12MB",
-    "Zocalo": "LGA1700"
-   },
-   "precio_desde": 329100.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/156024/2110013_1.jpg?v=638013505466730000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/156025/2110013_2.jpg?v=639155889756200000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/156026/2110013_3.jpg?v=639155889756270000"
-   ],
-   "variantes": [
-    {
-     "sku": "2110013",
-     "opciones": {},
-     "precio": 329100.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://www.diamondcomputacion.com.ar/procesador-intel-core-i3-12100-43-ghz-12va-generacion/p?skuId=203"
     }
    ]
   },
