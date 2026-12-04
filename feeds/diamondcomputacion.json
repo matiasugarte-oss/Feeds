@@ -1,7 +1,7 @@
 {
  "tienda": "Diamond Computacion",
  "url": "https://www.diamondcomputacion.com.ar",
- "generado": "2026-12-04T21:12:21+00:00",
+ "generado": "2026-12-04T22:12:21+00:00",
  "total": 1422,
  "productos": [
   {
@@ -3801,7 +3801,7 @@
     "Compatibilidad": "PC, MAC, PlayStation",
     "Patron Polar": "Omnidireccional"
    },
-   "precio_desde": 60999.0,
+   "precio_desde": 66200.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -3816,8 +3816,8 @@
       "Color": "Negro",
       "stockensucursal": "0"
      },
-     "precio": 60999.0,
-     "precio_anterior": 66200.0,
+     "precio": 66200.0,
+     "precio_anterior": null,
      "disponible": true,
      "preorden": false,
      "stock": 99999,
@@ -9579,7 +9579,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/impresora-epson-ecotank-l3352-wifi-multifuncion/p?skuId=3504"
     }
    ]
@@ -15018,7 +15018,7 @@
    "caracteristicas": {
     "IVA": "21%"
    },
-   "precio_desde": 24800.0,
+   "precio_desde": 26400.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -15032,7 +15032,7 @@
       "Color": "Oro Rosado",
       "stockensucursal": "0"
      },
-     "precio": 24800.0,
+     "precio": 26400.0,
      "precio_anterior": null,
      "disponible": false,
      "preorden": false,
@@ -15223,7 +15223,7 @@
     "Acabado": "Silk",
     "IVA": "21%"
    },
-   "precio_desde": 24200.0,
+   "precio_desde": 26300.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -15238,7 +15238,7 @@
       "Color": "Cobre Rojo",
       "stockensucursal": "0"
      },
-     "precio": 24200.0,
+     "precio": 26300.0,
      "precio_anterior": null,
      "disponible": false,
      "preorden": false,
@@ -37113,7 +37113,7 @@
     "Garantía": "5 años (limitada)",
     "IVA": "21"
    },
-   "precio_desde": 21900.0,
+   "precio_desde": 20600.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -37128,7 +37128,7 @@
       "Capacidad": "64GB",
       "stockensucursal": "0"
      },
-     "precio": 21900.0,
+     "precio": 20600.0,
      "precio_anterior": null,
      "disponible": false,
      "preorden": false,
@@ -40255,7 +40255,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/ups-lyonn-ctb/p?skuId=1378"
     }
    ]
@@ -42681,7 +42681,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 99999,
      "url": "https://www.diamondcomputacion.com.ar/pasta-termica-raptor-ice-conductividad-8-3wm-k/p?skuId=1983"
     }
    ]
@@ -48069,7 +48069,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 99999,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/impresora-hp-mf-580-smart-tank/p?skuId=1624"
     }
    ]
@@ -49523,7 +49523,7 @@
     "Garantía": "5 años (limitada)",
     "IVA": "21"
    },
-   "precio_desde": 13900.0,
+   "precio_desde": 12800.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -49538,7 +49538,7 @@
       "Capacidad": "32GB",
       "stockensucursal": "0"
      },
-     "precio": 13900.0,
+     "precio": 12800.0,
      "precio_anterior": null,
      "disponible": false,
      "preorden": false,
@@ -53666,13 +53666,13 @@
      "sku": "436178",
      "opciones": {
       "Capacidad": "8GB",
-      "stockensucursal": "1"
+      "stockensucursal": "0"
      },
      "precio": 218900.0,
      "precio_anterior": null,
-     "disponible": true,
+     "disponible": false,
      "preorden": false,
-     "stock": 1,
+     "stock": 0,
      "url": "https://www.diamondcomputacion.com.ar/memoria-ram-ddr4-3600mhz-kingston-fury-beast-rgb/p?skuId=1253"
     },
     {
@@ -54750,7 +54750,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/ssd-hiksemi-wave-sata-2-5/p?skuId=2108"
     },
     {
@@ -56914,51 +56914,6 @@
    ]
   },
   {
-   "titulo": "SSD 120GB Netac SA500",
-   "url": "https://www.diamondcomputacion.com.ar/disco-solido-ssd-netac-sa500-120gb/p",
-   "marca": "Netac",
-   "categorias": [
-    "Componentes de PC",
-    "Discos Rígidos",
-    "Sólidos"
-   ],
-   "descripcion": "Renová tu PC o notebook con el Netac SA500. Este SSD se instala en una bahía de 2,5 pulgadas y usa una conexión SATA III.\n\nNetac SA500 es un SSD interno en formato 2.5 pulgadas con interfaz SATA III de 120 GB.\n\nAlcanza hasta 500 MB/s en lectura y 400 MB/s en escritura. Puede alojar el sistema, programas o archivos.\n\nMarca Netac\n\nModelo SA500\n\nInterfaz SATA III\n\nFactor de forma 2.5 pulgadas\n\nCapacidad 120 GB\n\nMáxima velocidad de lectura 500 MB/s\n\nMáxima velocidad de escritura 400 MB/s\n\nDimensiones 100 x 69.85 x 7 mm",
-   "caracteristicas": {
-    "Marca": "Netac",
-    "Interfaz": "SATA III",
-    "Garantía": "3 años",
-    "IVA": "10.5",
-    "Dimensiones": "100 x 69.85 x 7 mm",
-    "Factor de forma": "2.5 pulgadas",
-    "Máxima velocidad de lectura": "500MB/s",
-    "Máxima velocidad de escritura": "400MB/s",
-    "MTTF": "1.500.000 horas"
-   },
-   "precio_desde": 56300.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/159587/50025120_1.jpg?v=638300437533130000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/159588/50025120_2.jpg?v=639294073957600000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/159589/50025120_3.jpg?v=639294073957670000"
-   ],
-   "variantes": [
-    {
-     "sku": "81101",
-     "opciones": {
-      "Capacidad": "120GB",
-      "stockensucursal": "0"
-     },
-     "precio": 56300.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 100,
-     "url": "https://www.diamondcomputacion.com.ar/disco-solido-ssd-netac-sa500-120gb/p?skuId=953"
-    }
-   ]
-  },
-  {
    "titulo": "Router TP-Link Archer C80 AC1900",
    "url": "https://www.diamondcomputacion.com.ar/router-wifi-tp-link-archer-c80/p",
    "marca": "TP Link",
@@ -58132,6 +58087,51 @@
      "preorden": false,
      "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/cartucho-alternativo-hp-60-xl/p?skuId=820"
+    }
+   ]
+  },
+  {
+   "titulo": "SSD 120GB Netac SA500",
+   "url": "https://www.diamondcomputacion.com.ar/disco-solido-ssd-netac-sa500-120gb/p",
+   "marca": "Netac",
+   "categorias": [
+    "Componentes de PC",
+    "Discos Rígidos",
+    "Sólidos"
+   ],
+   "descripcion": "Renová tu PC o notebook con el Netac SA500. Este SSD se instala en una bahía de 2,5 pulgadas y usa una conexión SATA III.\n\nNetac SA500 es un SSD interno en formato 2.5 pulgadas con interfaz SATA III de 120 GB.\n\nAlcanza hasta 500 MB/s en lectura y 400 MB/s en escritura. Puede alojar el sistema, programas o archivos.\n\nMarca Netac\n\nModelo SA500\n\nInterfaz SATA III\n\nFactor de forma 2.5 pulgadas\n\nCapacidad 120 GB\n\nMáxima velocidad de lectura 500 MB/s\n\nMáxima velocidad de escritura 400 MB/s\n\nDimensiones 100 x 69.85 x 7 mm",
+   "caracteristicas": {
+    "Marca": "Netac",
+    "Interfaz": "SATA III",
+    "Garantía": "3 años",
+    "IVA": "10.5",
+    "Dimensiones": "100 x 69.85 x 7 mm",
+    "Factor de forma": "2.5 pulgadas",
+    "Máxima velocidad de lectura": "500MB/s",
+    "Máxima velocidad de escritura": "400MB/s",
+    "MTTF": "1.500.000 horas"
+   },
+   "precio_desde": 42000.0,
+   "moneda": "ARS",
+   "disponible": false,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/159587/50025120_1.jpg?v=638300437533130000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/159588/50025120_2.jpg?v=639294073957600000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/159589/50025120_3.jpg?v=639294073957670000"
+   ],
+   "variantes": [
+    {
+     "sku": "81101",
+     "opciones": {
+      "Capacidad": "120GB",
+      "stockensucursal": "0"
+     },
+     "precio": 42000.0,
+     "precio_anterior": null,
+     "disponible": false,
+     "preorden": false,
+     "stock": 0,
+     "url": "https://www.diamondcomputacion.com.ar/disco-solido-ssd-netac-sa500-120gb/p?skuId=953"
     }
    ]
   },
@@ -61185,7 +61185,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/adaptador-displayport-m-hdmi-h/p?skuId=575"
     }
    ]
