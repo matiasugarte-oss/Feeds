@@ -1,7 +1,7 @@
 {
  "tienda": "Milgenialuruguay",
  "url": "https://milgenialuruguay.com",
- "generado": "2026-12-04T19:32:11+00:00",
+ "generado": "2026-12-04T21:11:53+00:00",
  "total": 1607,
  "productos": [
   {
@@ -13368,7 +13368,7 @@
    "caracteristicas": {},
    "precio_desde": 1990.0,
    "moneda": "UYU",
-   "disponible": true,
+   "disponible": false,
    "imagenes": [
     "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/1_1_11zon_2c41bd0e-8950-4180-8f7d-6c04da2d020c.webp?v=1770741136",
     "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/6_aba9dbb0-a8a7-4d67-9e1a-e9ec1446f46e.jpg?v=1784823085",
@@ -13380,7 +13380,7 @@
      "opciones": {},
      "precio": 1990.0,
      "precio_anterior": 2490.0,
-     "disponible": true,
+     "disponible": false,
      "preorden": false,
      "stock": null,
      "url": "https://milgenialuruguay.com/products/pasamanos-baranda-de-apoyo-para-cama?variant=52509847290170"
@@ -37216,15 +37216,42 @@
    "categorias": [
     "Pinturas"
    ],
-   "descripcion": "{ font-family: 'Bricolage Grotesque', sans-serif; }\n\n🎨 30 Colores PLA Para Crear Sin Límites en 3D\n\nLa paleta perfecta para dar rienda suelta a tu imaginación y convertir tus ideas en arte tangible. Con 90 metros totales de filamento premium, cada proyecto cobra vida con colores que duran y emocionan.\n\n✅ Variedad de colores\n\n✅ Filamento PLA de alta calidad\n\n✅ Longitud de 3 metros por rollo\n\n✅ Compatibilidad con lápices 3D\n\n✅ Fácil de cargar y utilizar\n\n✅ Ideal para proyectos creativos\n\n✅ No tóxico y respetuoso con el medio ambiente: ♻️\n\n✅ Colores vibrantes y duraderos\n\nImportante: este articulo es un complemento para utilizar con el Lapiz 3D (no incluído en la Oferta)",
-   "caracteristicas": {},
+   "descripcion": "/* =========================================\n\nMILGENIAL | REPUESTOS FILAMENTOS PLA\n\n========================================= */\n\n@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800;900&display=swap');\n\n#mg-filamentos {\n\n--mg-green: #0D8B48;\n\n--mg-text: #242424;\n\n--mg-secondary: #555555;\n\n--mg-background: #f6f7f6; font-family: 'Nunito', sans-serif; max-width: 850px; margin: 0 auto; padding: 38px 24px 48px; box-sizing: border-box; color: var(--mg-text); overflow: hidden; line-height: 1.6;\n\n}\n\n#mg-filamentos h2,\n\n#mg-filamentos h3,\n\n#mg-filamentos h2 { font-size: clamp(25px, 4vw, 34px); font-weight: 900; line-height: 1.2; color: var(--mg-green);\n\nPRESENTACIÓN\n\n/* Decoración inspirada en filamentos */\n\n#mg-filamentos.mg-colors { display: flex; justify-content: center; align-items: center; gap: 7px; margin: 0 auto 18px; height: 32px;\n\n#mg-filamentos.mg-color { display: block; width: 6px; height: 28px; border-radius: 10px; transform: rotate(25deg); animation: mgFilamentoFloat 3.5s ease-in-out infinite; animation-delay: var(--delay); background: var(--color);\n\n@keyframes mgFilamentoFloat {\n\nIMAGEN REPRESENTATIVA\n\n#mg-filamentos.mg-product-image { max-width: 460px; margin: 24px auto 0; border-radius: 14px; overflow: hidden; background: #ffffff;\n\n#mg-filamentos.mg-product-image[hidden] { display: none!important;\n\n#mg-filamentos.mg-product-image img { display: block; width: 100%; height: auto; object-fit: contain; margin: 0; border: 0;\n\nBENEFICIOS\n\n#mg-filamentos.mg-benefits h3 { text-align: center; margin-bottom: 18px;\n\n#mg-filamentos.mg-benefits-list { display: grid; grid-template-columns: 1fr; gap: 10px; max-width: 580px; padding: 0!important; margin: 0 auto!important; list-style: none!important;\n\n#mg-filamentos.mg-benefits-list li { display: flex; align-items: center; gap: 12px; padding: 12px 15px!important; margin: 0!important; background: var(--mg-background); border-radius: 9px; list-style: none!important; font-size: 15px; font-weight: 600; line-height: 1.45; color: var(--mg-text); transition: transform.25s ease, background.25s ease;\n\nCONTENIDO DEL SET\n\n#mg-filamentos.mg-includes { text-align: center; margin-top: 28px; padding: 22px 16px; border: 1px solid #e3e9e4; border-radius: 12px;\n\n#mg-filamentos.mg-includes h3 { margin-bottom: 6px;\n\n#mg-filamentos.mg-quantity { display: block; font-size: 58px; line-height: 1.1; font-weight: 900; color: var(--mg-green); margin: 8px 0;\n\n#mg-filamentos.mg-includes p { font-weight: 700; font-size: 16px;\n\n#mg-filamentos.mg-color-line { width: 105px; height: 4px; margin: 15px auto 0; border-radius: 10px; background: linear-gradient(\n\n90deg,\n\n#e76b68 0%,\n\n#e76b68 16%,\n\n#efa34e 16%,\n\n#efa34e 32%,\n\n#eacb52 32%,\n\n#eacb52 48%,\n\n#65ae70 48%,\n\n#65ae70 65%,\n\n#589dd8 65%,\n\n#589dd8 82%,\n\n#9b77ce 82%,\n\n#9b77ce 100%\n\n);\n\nACLARACIÓN IMPORTANTE\n\n#mg-filamentos.mg-notice { display: flex; align-items: flex-start; gap: 11px; margin-top: 18px; padding: 14px; background: #f5f5f5; border-left: 3px solid var(--mg-green); border-radius: 0 8px 8px 0;\n\nANIMACIONES DE ENTRADA\n\n#mg-filamentos.mg-animated.mg-reveal { opacity: 0; transform: translateY(14px); transition: opacity.55s ease, transform.55s ease;\n\n#mg-filamentos.mg-animated.mg-reveal.mg-visible { opacity: 1; transform: translateY(0);\n\nADAPTACIÓN MOBILE\n\n#mg-filamentos.mg-product-image { margin-top: 20px;\n\n#mg-filamentos.mg-benefits-list li { font-size: 14px; padding: 11px 12px!important;\n\n/* Accesibilidad */\n\n#mg-filamentos *,\n\n#mg-filamentos.mg-animated.mg-reveal { opacity: 1; transform: none;\n\nQue la creatividad no se quede sin material\n\nSeguí creando figuras, dibujos y estructuras en 3D con este set de 3 0 filamentos PLA de diferentes colores.\n\nMás colores, más posibilidades\n\nCombiná colores en una misma creación.\n\nReponé el material de tu lápiz 3D.\n\nExperimentá con nuevos diseños y figuras.\n\nTené filamentos de reserva para seguir creando.\n\n¿Qué incluye?\n\n30\n\nFilamentos PLA de colores variados\n\nImportante: este producto contiene únicamente los filamentos de repuesto. No incluye el lápiz 3D. Verificá la compatibilidad con tu modelo antes de comprar.\n\n(function () { const landing = document.getElementById('mg-filamentos'); if (!landing || landing.dataset.initialized) return; landing.dataset.initialized = 'true';\n\nOBTENER IMAGEN ORIGINAL DESDE SHOPIFY\n\n========================================= */ const imageContainer = landing.querySelector('.mg-product-image'); const productImage = landing.querySelector('.mg-auto-image'); function showProductImage(url) { if (!url ||!productImage ||!imageContainer) return; productImage.addEventListener('load', function () { imageContainer.hidden = false;\n\n}, { once: true }); productImage.addEventListener('error', function () { imageContainer.hidden = true;\n\n} function fallbackImage() { const ogImage = document.querySelector(\n\n); if (ogImage && ogImage.content) { showProductImage(ogImage.content);\n\n} const productMatch = window.location.pathname.match(\n\n/\\/products\\/([^/]+)/\n\n); if (productMatch) { const root = window.Shopify && window.Shopify.routes && window.Shopify.routes.root\n\n? window.Shopify.routes.root\n\n'/'; fetch( root + 'products/' + productMatch[1] + '.js'\n\n)\n\n.then(function (response) { if (!response.ok) { throw new Error('Producto no disponible');\n\n} return response.json();\n\n})\n\n.then(function (product) { const image = product.featured_image ||\n\n(product.images && product.images[0]); if (image) { showProductImage(image);\n\n} else { fallbackImage();\n\n.catch(fallbackImage);\n\nANIMACIONES AL HACER SCROLL\n\n========================================= */ const reducedMotion = window.matchMedia(\n\n).matches; if (\n\n'IntersectionObserver' in window &&\n\n!reducedMotion\n\n) { const observer = new IntersectionObserver( function (entries) { entries.forEach(function (entry) { if (entry.isIntersecting) { entry.target.classList.add('mg-visible'); observer.unobserve(entry.target);\n\n});\n\n},\n\n); landing.classList.add('mg-animated'); landing.querySelectorAll('.mg-reveal')\n\n.forEach(function (element) { observer.observe(element);\n\n})();",
+   "caracteristicas": {
+    "#mg-filamentos * { box-sizing": "border-box;",
+    "#mg-filamentos p { font-family": "inherit; margin: 0; letter-spacing: normal; text-transform: none;",
+    "#mg-filamentos h3 { font-size": "23px; font-weight: 800; line-height: 1.3; color: var(--mg-green);",
+    "#mg-filamentos p { font-size": "16px; color: var(--mg-secondary); line-height: 1.65;",
+    "#mg-filamentos.mg-hero { text-align": "center;",
+    "#mg-filamentos.mg-hero p { max-width": "570px; margin: 14px auto 0;",
+    "0%, 100% { transform": "translateY(0) rotate(25deg);",
+    "50% { transform": "translateY(-5px) rotate(18deg);",
+    "#mg-filamentos.mg-benefits { margin-top": "30px;",
+    "#mg-filamentos.mg-benefits-list li": ":before,",
+    "#mg-filamentos.mg-check { width": "20px; height: 20px; flex: 0 0 20px; color: var(--mg-green);",
+    "@media (hover": "hover) {",
+    "#mg-filamentos.mg-notice svg { width": "20px; height: 20px; flex: 0 0 20px; margin-top: 2px; color: var(--mg-green);",
+    "#mg-filamentos.mg-notice p { font-size": "13px; line-height: 1.6; color: #555;",
+    "#mg-filamentos.mg-notice strong { color": "var(--mg-text); font-weight: 800;",
+    "@media (max-width": "600px) {",
+    "#mg-filamentos { padding": "38px 16px 48px;",
+    "#mg-filamentos h2 { font-size": "26px;",
+    "#mg-filamentos.mg-benefits-list { gap": "8px;",
+    "#mg-filamentos.mg-includes { margin-top": "23px; padding: 18px 12px;",
+    "#mg-filamentos.mg-quantity { font-size": "52px;",
+    "@media (prefers-reduced-motion": "reduce) {",
+    "#mg-filamentos *": ":before,",
+    "}, { once": "true }); productImage.src = url;",
+    "'meta[property=\"og": "image\"]'",
+    "'(prefers-reduced-motion": "reduce)'",
+    "{ threshold": "0.08"
+   },
    "precio_desde": 490.0,
    "moneda": "UYU",
    "disponible": true,
    "imagenes": [
-    "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/perfil.png?v=1780490866",
-    "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/Sad248f0605234f39b50a63335c054f805.jpg?v=1731087986",
-    "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/S7cd8d27afcb84d08a397490bf2740889O.jpg?v=1731087989"
+    "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/mdoelo1_44776451-136d-4eb2-8774-f85d9f7d9845.png?v=1796413762",
+    "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/portada_86894a35-3f47-413f-89aa-9180c24b33e5.png?v=1796413762"
    ],
    "variantes": [
     {
@@ -62066,7 +62093,7 @@
    },
    "precio_desde": 990.0,
    "moneda": "UYU",
-   "disponible": true,
+   "disponible": false,
    "imagenes": [
     "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/91jZvx6CeiS._AC_SL1500.jpg?v=1731088577",
     "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/MedidasMalla.png?v=1790013390",
@@ -62080,7 +62107,7 @@
      },
      "precio": 990.0,
      "precio_anterior": 1490.0,
-     "disponible": true,
+     "disponible": false,
      "preorden": false,
      "stock": null,
      "url": "https://milgenialuruguay.com/products/parasol-triangular-vela-impermeable?variant=50164148306234"
