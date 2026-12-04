@@ -1,7 +1,7 @@
 {
  "tienda": "Milgenialuruguay",
  "url": "https://milgenialuruguay.com",
- "generado": "2026-12-04T14:39:25+00:00",
+ "generado": "2026-12-04T16:23:49+00:00",
  "total": 1607,
  "productos": [
   {
@@ -4639,7 +4639,7 @@
      },
      "precio": 990.0,
      "precio_anterior": null,
-     "disponible": false,
+     "disponible": true,
      "preorden": false,
      "stock": null,
      "url": "https://milgenialuruguay.com/products/plantillas-deportivas-de-latex-con-soporte-de-arco?variant=47333874008378"
@@ -4651,7 +4651,7 @@
      },
      "precio": 990.0,
      "precio_anterior": null,
-     "disponible": false,
+     "disponible": true,
      "preorden": false,
      "stock": null,
      "url": "https://milgenialuruguay.com/products/plantillas-deportivas-de-latex-con-soporte-de-arco?variant=47333874860346"
@@ -6231,7 +6231,7 @@
    },
    "precio_desde": 390.0,
    "moneda": "UYU",
-   "disponible": false,
+   "disponible": true,
    "imagenes": [
     "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/02_cb864aa1-5b1b-4b1f-9c0d-e382ee1494ab.png?v=1789226961",
     "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/02_2fb8aa39-f791-4f8e-8889-fe5891274f6b.png?v=1789223662",
@@ -6243,7 +6243,7 @@
      "opciones": {},
      "precio": 390.0,
      "precio_anterior": 500.0,
-     "disponible": false,
+     "disponible": true,
      "preorden": false,
      "stock": null,
      "url": "https://milgenialuruguay.com/products/afombra-rigida-de-secado-rapido-stone-mat-zenfina-milhome?variant=46903013278010"
@@ -18872,7 +18872,7 @@
     "Estructura": "semirígida con marco plegable",
     "Ventilación": "paneles de malla en frente y lateral"
    },
-   "precio_desde": 2190.0,
+   "precio_desde": 1790.0,
    "moneda": "UYU",
    "disponible": true,
    "imagenes": [
@@ -18884,7 +18884,7 @@
     {
      "sku": "2929-0",
      "opciones": {},
-     "precio": 2190.0,
+     "precio": 1790.0,
      "precio_anterior": 2590.0,
      "disponible": true,
      "preorden": false,
@@ -42018,7 +42018,7 @@
      },
      "precio": 1590.0,
      "precio_anterior": 1690.0,
-     "disponible": false,
+     "disponible": true,
      "preorden": false,
      "stock": null,
      "url": "https://milgenialuruguay.com/products/funsa-sofa-tejida-en-algodon-2-plazas?variant=53737633186106"
@@ -54590,18 +54590,40 @@
    "categorias": [
     "Didácticos"
    ],
-   "descripcion": "Desafía y desarrolla las habilidades cognitivas de jugadores de todas las edades. 😍.\n\nA través de una serie de desafíos y puzzles, este juego promueve el pensamiento crítico, la resolución de problemas y la creatividad.\n\nDesarrollo cognitivo: Diseñado para mejorar habilidades de lógica, memoria, concentración y pensamiento crítico, ayudando a los jugadores a desarrollar sus capacidades cognitivas de manera divertida.\n\nVariedad de cartas: El juego incluye un conjunto de cartas con diferentes patrones, colores, números y formas, ofreciendo una amplia gama de combinaciones y desafíos.\n\nInstrucciones fáciles de seguir: Viene con un manual de instrucciones detallado y fácil de seguir que explica las reglas del juego y ofrece ejemplos de cómo resolver los desafíos.\n\nEducación: Utilizado como herramienta educativa en aulas para desarrollar habilidades matemáticas y de lógica en niños y adolescentes.\n\nHogar: Ideal para juegos familiares, proporcionando entretenimiento y aprendizaje a la vez.\n\nViajes: Perfecto para llevar en viajes y mantener a los jugadores entretenidos y mentalmente activos durante el trayecto.\n\nEventos y reuniones: Útil en eventos sociales y reuniones, ofreciendo una actividad interactiva y estimulante para los participantes.\n\nCómo jugar\n\nPreparación: Baraja el mazo de cartas y reparte un número específico de cartas a cada jugador, según las reglas del modo de juego elegido.\n\nObjetivo: Los jugadores deben usar las cartas en su mano para resolver los desafíos presentados en las cartas de objetivo, combinando patrones, colores, números o formas de manera lógica.\n\nTurnos: En cada turno, los jugadores pueden colocar una carta en la mesa o intercambiar cartas con el mazo, dependiendo de las reglas específicas del juego.\n\nResolución: El primer jugador en completar correctamente el objetivo gana el juego o el desafío.\n\nSe recomienda el juego a partir de los 3 años en adelante..\n\nCon su variedad de modos de juego y niveles de dificultad, es perfecto para jugadores de todas las edades y habilidades, haciendo que el aprendizaje sea una experiencia emocionante y desafiante.",
+   "descripcion": "@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:wght@400;500;600;700;800&display=swap');\n\n.mg-logica {\n\n--mg-green: #0D8B48;\n\n--mg-text: #242424;\n\n--mg-muted: #555555;\n\n--mg-light: #F4F8F5; width: 100%; max-width: 820px; margin: 0 auto; padding: 38px 16px 48px; box-sizing: border-box; font-family: 'Nunito', sans-serif; color: var(--mg-text); text-align: center;\n\n-webkit-font-smoothing: antialiased;\n\n}\n\n.mg-logica *,\n\n.mg-logica h2,\n\n.mg-logica h3 { font-family: 'Fredoka', sans-serif; font-weight: 600; line-height: 1.15; letter-spacing: -0.4px; color: var(--mg-text); margin: 0 0 12px;\n\n/* VIDEO DEMOSTRATIVO */\n\n.mg-logica.mg-video { width: 100%; max-width: 560px; margin: 24px auto 0; overflow: hidden; border-radius: 16px; background: #F5F5F5;\n\n.mg-logica.mg-video video { display: block; width: 100%; height: auto; border: 0; margin: 0; object-fit: contain; pointer-events: none;\n\n/* PASOS DEL JUEGO */\n\n.mg-logica.mg-steps { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; max-width: 620px; margin: 22px auto 0;\n\n.mg-logica.mg-step { background: var(--mg-light); border: 1px solid #E3EBE5; border-radius: 14px; padding: 18px 8px;\n\n.mg-logica.mg-step-number { display: flex; align-items: center; justify-content: center; width: 36px; height: 36px; margin: 0 auto 10px; border-radius: 50%; background: var(--mg-green); color: #FFFFFF; font-family: 'Fredoka', sans-serif; font-size: 20px; font-weight: 500;\n\n.mg-logica.mg-step-title { display: block; font-family: 'Fredoka', sans-serif; font-size: 17px; line-height: 1.2; font-weight: 500; color: var(--mg-text); margin-bottom: 5px;\n\n/* BENEFICIOS */\n\n.mg-logica.mg-benefits { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; max-width: 620px; margin: 22px auto 0;\n\n.mg-logica.mg-benefit { display: flex; flex-direction: column; align-items: center; justify-content: flex-start; padding: 20px 12px; border: 1px solid #E5E5E5; border-radius: 14px; background: #FFFFFF;\n\n.mg-logica.mg-benefit svg { width: 34px; height: 34px; margin-bottom: 10px; stroke: var(--mg-green); stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; fill: none;\n\n.mg-logica.mg-benefit-title { font-family: 'Fredoka', sans-serif; font-size: 17px; font-weight: 500; line-height: 1.25; color: var(--mg-text);\n\n/* ANIMACIONES */\n\n.mg-logica.mg-ready.mg-reveal { opacity: 0; transform: translateY(14px); transition opacity 0.5s ease, transform 0.5s ease;\n\n.mg-logica.mg-ready.mg-reveal.mg-visible { opacity: 1; transform: translateY(0);\n\n/* RESPONSIVE */\n\n¡Mirá, combiná y encontrá la solución!\n\nElegí una carta, observá el dibujo y combiná las piezas hasta conseguir la misma figura.\n\n¡Cada carta es un nuevo desafío!\n\n¡Jugar es muy sencillo!\n\n1\n\nElegí\n\nUna carta para comenzar.\n\n2\n\nCombiná\n\nLas piezas siguiendo el dibujo.\n\n3\n\n¡Resolvelo!\n\nCompletá la figura.\n\n¡Mamá, mirá!\n\n¡Lo hice solito!\n\nLa alegría de encontrar la pieza correcta y completar una figura por sí mismos los anima a seguir jugando, descubrir nuevas combinaciones y celebrar cada pequeño logro.\n\nAprender mientras se divierten\n\nColores y formas\n\nReconocen y relacionan diferentes figuras.\n\nPensamiento lógico\n\nDescubren cómo combinar las piezas.\n\nAtención visual\n\nObservan los detalles de cada carta.\n\nCoordinación\n\nEjercitan la coordinación entre manos y ojos.\n\n¿Quién completa la próxima carta?\n\nPueden jugar solos, compartir desafíos con sus hermanos o descubrir nuevas combinaciones junto a toda la familia.\n\n(() => { const sections = document.querySelectorAll(\n\n); sections.forEach((section) => { section.dataset.mgInitialized = 'true'; const video = section.querySelector('video'); if (video) { video.muted = true; video.defaultMuted = true; const playVideo = () => { const playback = video.play(); if (playback && typeof playback.catch === 'function') { playback.catch(() => {});\n\n}; if ('IntersectionObserver' in window) { const videoObserver = new IntersectionObserver(\n\n(entries) => { entries.forEach((entry) => { if (entry.isIntersecting) { playVideo();\n\n} else { video.pause();\n\n});\n\n},\n\n); videoObserver.observe(video);\n\n} else { playVideo();\n\n} const reducedMotion = window.matchMedia(\n\n).matches; if (\n\n'IntersectionObserver' in window &&\n\n!reducedMotion\n\n) { const revealObserver = new IntersectionObserver(\n\n(entries, observer) => { entries.forEach((entry) => { if (entry.isIntersecting) { entry.target.classList.add('mg-visible'); observer.unobserve(entry.target);\n\n); section.classList.add('mg-ready'); section.querySelectorAll('.mg-reveal').forEach(\n\n(element) => revealObserver.observe(element)\n\n);\n\n})();",
    "caracteristicas": {
-    "Características principales": "⬇️",
-    "Aplicaciones típicas": "⬇️"
+    ".mg-logica *": ":before,",
+    ".mg-logica h2 { font-size": "clamp(28px, 5vw, 40px);",
+    ".mg-logica h3 { font-size": "clamp(23px, 4vw, 30px);",
+    ".mg-logica p { font-size": "16px; line-height: 1.6; font-weight: 500; color: var(--mg-muted); margin: 0;",
+    ".mg-logica strong { font-weight": "800;",
+    ".mg-logica.mg-accent { color": "var(--mg-green);",
+    ".mg-logica.mg-section { margin-top": "36px;",
+    ".mg-logica.mg-intro { max-width": "580px; margin: 0 auto;",
+    ".mg-logica.mg-step p { font-size": "13px; line-height: 1.4;",
+    ".mg-logica.mg-benefit p { font-size": "13px; line-height: 1.45; margin-top: 6px;",
+    "@media (max-width": "600px) {",
+    ".mg-logica { padding": "38px 16px 48px;",
+    ".mg-logica.mg-video { margin-top": "20px; border-radius: 12px;",
+    ".mg-logica.mg-steps { gap": "7px;",
+    ".mg-logica.mg-step { padding": "14px 6px; border-radius: 10px;",
+    ".mg-logica.mg-step-title { font-size": "15px;",
+    ".mg-logica.mg-benefits { gap": "10px;",
+    ".mg-logica.mg-benefit { padding": "16px 10px;",
+    ".mg-logica.mg-benefit-title { font-size": "16px;",
+    "@media (prefers-reduced-motion": "reduce) {",
+    ".mg-logica.mg-ready.mg-reveal { opacity": "1; transform: none; transition: none;",
+    "'.mg-logica": "not([data-mg-initialized])'",
+    "{ threshold": "0.15 }",
+    "'(prefers-reduced-motion": "reduce)'"
    },
    "precio_desde": 95.0,
    "moneda": "UYU",
    "disponible": true,
    "imagenes": [
-    "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/img-juego-1.jpg?v=1731094959",
-    "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/img-juguete-1.jpg?v=1731094978",
-    "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/img-juego-2.jpg?v=1731094981"
+    "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/portada_3298fa8c-d3df-408c-bc88-3bf258433866.png?v=1796397509",
+    "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo1_84fc95ab-2ee4-4dfd-b961-c07cbef9ba8d.png?v=1796397509",
+    "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo2_73c8f29f-b6a4-4fab-bdc8-870dcd592b91.png?v=1796397509"
    ],
    "variantes": [
     {
@@ -57370,7 +57392,7 @@
    "caracteristicas": {},
    "precio_desde": 690.0,
    "moneda": "UYU",
-   "disponible": false,
+   "disponible": true,
    "imagenes": [
     "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/61JYZlgAZnL._AC_SL1001.jpg?v=1731094105",
     "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/61BMrvDFfgL._AC.jpg?v=1731094108",
@@ -57382,7 +57404,7 @@
      "opciones": {},
      "precio": 690.0,
      "precio_anterior": 990.0,
-     "disponible": false,
+     "disponible": true,
      "preorden": false,
      "stock": null,
      "url": "https://milgenialuruguay.com/products/alfombrilla-de-secado-superabsorbente-superpad?variant=47939521642810"
@@ -67949,15 +67971,35 @@
    "categorias": [
     "Didácticos"
    ],
-   "descripcion": "🛠️ Despertá la creatividad y el ingenio de tus hijos.\n\n✅ Que aprendan y se diviertan lejos de las pantallas. 👉 Con el Set Creativo con Taladro, construyen, diseñan y aprenden jugando: sus manos y mente trabajan juntas para dar vida a lo que imaginan.\n\n¿Por qué elegirlo?.\n\n✅ Estimula la imaginación y el pensamiento lógico. ✅ Incluye 249 piezas. ✅ Hecho de ABS de alta calidad, seguro y duradero.\n\n💡 Hacé que jueguen, aprendan y se sientan orgullosos de lo que construyen. Pedilo hoy y sorprendete con lo que pueden crear.",
-   "caracteristicas": {},
+   "descripcion": "@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:wght@400;500;600;700;800&display=swap');\n\n.mg-constructor {\n\n--mg-green: #0D8B48;\n\n--mg-text: #242424;\n\n--mg-secondary: #505050;\n\n--mg-soft: #F3F8F5; width: 100%; max-width: 800px; margin: 0 auto; padding: 42px 20px 48px; font-family: 'Nunito', sans-serif; color: var(--mg-text); box-sizing: border-box;\n\n}\n\n.mg-constructor *,\n\n.mg-constructor h2,\n\n.mg-constructor h3 { font-family: 'Fredoka', sans-serif; font-weight: 600; letter-spacing: -0.4px; line-height: 1.18; color: var(--mg-text); margin: 0 0 14px;\n\n.mg-constructor p { font-family: 'Nunito', sans-serif; font-size: 17px; font-weight: 500; line-height: 1.55; color: var(--mg-secondary); margin: 0;\n\n/* HERO */\n\n.mg-constructor.mg-hero h2 { margin-bottom: 18px;\n\n.mg-constructor.mg-hero-highlight { display: block; color: var(--mg-green); font-size: 1.24em; font-weight: 700; margin-top: 5px;\n\n.mg-constructor.mg-divider { width: 44px; height: 4px; border-radius: 10px; background: var(--mg-green); margin: 26px auto 0;\n\n/* DEMOSTRACIÓN */\n\n.mg-constructor.mg-media { width: 100%; max-width: 580px; margin: 20px auto 0; border-radius: 14px; overflow: hidden;\n\n/* CREATIVIDAD */\n\n.mg-constructor.mg-creative h3 { margin-bottom: 14px;\n\n.mg-constructor.mg-creative h3 span { display: block; margin-top: 3px;\n\n/* BENEFICIOS */\n\n.mg-constructor.mg-benefits h3 { margin-bottom: 22px;\n\n.mg-constructor.mg-benefits-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; max-width: 650px; margin: 0 auto;\n\n.mg-constructor.mg-benefit { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px; min-height: 120px; padding: 20px 10px; background: var(--mg-soft); border-radius: 12px;\n\n.mg-constructor.mg-benefit-icon { display: block; width: 34px; height: 34px; color: var(--mg-green); flex-shrink: 0;\n\n.mg-constructor.mg-benefit-title { font-family: 'Fredoka', sans-serif; font-size: 17px; font-weight: 500; line-height: 1.25; color: var(--mg-text); text-align: center;\n\n/* MOBILE */\n\n.mg-constructor.mg-hero-highlight { font-size: 1.28em; margin-top: 4px;\n\n.mg-constructor.mg-benefits { padding-top: 26px;\n\n.mg-constructor.mg-benefits h3 { margin-bottom: 18px;\n\n.mg-constructor.mg-benefits-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px;\n\n.mg-constructor.mg-benefit-title { font-size: 17px;\n\n¿Lo podemos construir?\n\n¡Sí, se puede!\n\nUn taladro, 249 piezas y todas las ideas que se le ocurran.\n\n¡Manos a la obra!\n\nElegí las piezas, prepará el taladro y empezá a construir.\n\n¡Acá el jefe de obra sos vos!\n\n249 piezas.\n\n¿Qué construimos hoy?\n\nCombiná colores, inventá figuras, desarmalas y volvé a empezar.\n\nNo hay una sola forma de jugar.\n\nAprender también es construir\n\nMotricidad fina\n\nPensamiento lógico\n\nCreatividad\n\nConcentración",
+   "caracteristicas": {
+    ".mg-constructor *": ":before,",
+    ".mg-constructor h2 { font-size": "clamp(30px, 5vw, 42px);",
+    ".mg-constructor h3 { font-size": "clamp(25px, 4vw, 32px);",
+    ".mg-constructor.mg-green { color": "var(--mg-green);",
+    ".mg-constructor.mg-section { margin-top": "38px; text-align: center;",
+    ".mg-constructor.mg-hero { text-align": "center; max-width: 650px; margin: 0 auto;",
+    ".mg-constructor.mg-hero p { max-width": "420px; margin: 0 auto; font-size: 18px; font-weight: 700; color: var(--mg-text);",
+    ".mg-constructor.mg-demo p { max-width": "490px; margin: 0 auto;",
+    ".mg-constructor.mg-media img { display": "block; width: 100%; height: auto; object-fit: contain; margin: 0; border: 0;",
+    ".mg-constructor.mg-creative { max-width": "540px; margin-left: auto; margin-right: auto;",
+    ".mg-constructor.mg-benefits { border-top": "1px solid #E5E9E6; padding-top: 30px;",
+    "@media (max-width": "600px) {",
+    ".mg-constructor { padding": "38px 16px 48px;",
+    ".mg-constructor p { font-size": "16px; line-height: 1.5;",
+    ".mg-constructor.mg-hero p { font-size": "17px; max-width: 290px;",
+    ".mg-constructor.mg-divider { margin-top": "24px;",
+    ".mg-constructor.mg-media { margin-top": "18px; border-radius: 12px;",
+    ".mg-constructor.mg-benefit { min-height": "106px; padding: 16px 10px; gap: 9px;",
+    ".mg-constructor.mg-benefit-icon { width": "30px; height: 30px;"
+   },
    "precio_desde": 990.0,
    "moneda": "UYU",
    "disponible": true,
    "imagenes": [
-    "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/a1_a937f7e0-fe5f-4cd1-a6f8-15fdd975dea3.webp?v=1731084295",
-    "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/rBVaVFxiJ3qATzqEAAIm5cFFSyw540.webp?v=1731084298",
-    "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/550x550.webp?v=1731084308"
+    "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/portada_d34cebbf-03f0-4e5a-9e72-700c0269dc0a.png?v=1796398105",
+    "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo1_f02ef13b-cbaf-4134-bcbe-23f9ba6411ee.png?v=1796398105",
+    "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo4_345244a0-7492-4a73-abc7-fc14c7d6382c.png?v=1796398105"
    ],
    "variantes": [
     {
