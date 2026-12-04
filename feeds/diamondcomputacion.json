@@ -1,8 +1,8 @@
 {
  "tienda": "Diamond Computacion",
  "url": "https://www.diamondcomputacion.com.ar",
- "generado": "2026-12-04T05:36:59+00:00",
- "total": 1410,
+ "generado": "2026-12-04T07:49:41+00:00",
+ "total": 1409,
  "productos": [
   {
    "titulo": "Carry Disk Netmak NM-CASEAL 2.5\" SATA",
@@ -1113,7 +1113,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/ssd-480gb-msi-spatium-s270-sata/p?skuId=3384"
     }
    ]
@@ -9084,7 +9084,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/auricular-t-dagger-sona-t-rgh304w-white/p?skuId=3507"
     }
    ]
@@ -10855,7 +10855,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/cargador-kelyx-65w-usb-c-blanco/p?skuId=3449"
     }
    ]
@@ -14613,7 +14613,7 @@
    "caracteristicas": {
     "IVA": "21%"
    },
-   "precio_desde": 24800.0,
+   "precio_desde": 26400.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -14627,7 +14627,7 @@
       "Color": "Oro Rosado",
       "stockensucursal": "0"
      },
-     "precio": 24800.0,
+     "precio": 26400.0,
      "precio_anterior": null,
      "disponible": false,
      "preorden": false,
@@ -14818,7 +14818,7 @@
     "Acabado": "Silk",
     "IVA": "21%"
    },
-   "precio_desde": 26300.0,
+   "precio_desde": 24200.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -14833,7 +14833,7 @@
       "Color": "Cobre Rojo",
       "stockensucursal": "0"
      },
-     "precio": 26300.0,
+     "precio": 24200.0,
      "precio_anterior": null,
      "disponible": false,
      "preorden": false,
@@ -24984,6 +24984,52 @@
    ]
   },
   {
+   "titulo": "Escritorio Gamer Raptor Glow Station SE RGB",
+   "url": "https://www.diamondcomputacion.com.ar/escritorio-gamer-raptor-glow-station-se-rgb/p",
+   "marca": "Raptor",
+   "categorias": [
+    "Sillas y Escritorios",
+    "Escritorios"
+   ],
+   "descripcion": "Escritorio Gamer Raptor Glow Station SE RGB. La superficie o estructura usa madera mdf. Mide 120 x 60 x 75 cm.\n\nMarca Raptor\n\nMedidas 120 x 60 x 75 cm\n\nMaterial de la tapa Madera MDF\n\nMaterial de la estructura Metal\n\nPasacables Sí\n\nRegulación de altura No\n\nSoporte para monitor No",
+   "caracteristicas": {
+    "Tipo de escritorio": "Gamer",
+    "Material de la tapa": "Madera MDF",
+    "Material de la estructura": "Metal",
+    "Color": "Negro",
+    "Medidas": "120 x 60 x 75 cm",
+    "Peso": "15 kg",
+    "IVA": "21%",
+    "Pasacables": "Sí",
+    "Soporte para monitor": "No",
+    "Soporte para CPU": "No",
+    "Gancho para auriculares": "Sí",
+    "Iluminación RGB": "Sí",
+    "Regulación de altura": "No",
+    "stockensucursal": "0"
+   },
+   "precio_desde": 158900.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167076/0000000000418176000351252RAP-ESC-SE-RGB-005---1-.jpg?v=639172308177670000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167077/0000000000418176000251252RAP-ESC-SE-RGB-005---2-.jpg?v=639172308178030000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167078/0000000000418176000151251RAP-ESC-SE-RGB-005---3-.jpg?v=639172308178070000"
+   ],
+   "variantes": [
+    {
+     "sku": "418176",
+     "opciones": {},
+     "precio": 158900.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 10,
+     "url": "https://www.diamondcomputacion.com.ar/escritorio-gamer-raptor-glow-station-se-rgb/p?skuId=2812"
+    }
+   ]
+  },
+  {
    "titulo": "Placa de video MSI GeForce RTX 5050 Ventus 2X OC 8GB",
    "url": "https://www.diamondcomputacion.com.ar/placa-de-video-msi-rtx-5050-ventus-2x-oc-8g/p",
    "marca": "MSI",
@@ -25194,6 +25240,52 @@
      "preorden": false,
      "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/placa-de-video-msi-gt1030-4g-lp-ddr4-oc/p?skuId=2804"
+    }
+   ]
+  },
+  {
+   "titulo": "Escritorio Gamer Raptor Glow Station RGB",
+   "url": "https://www.diamondcomputacion.com.ar/escritorio-gamer-raptor-glow-station-rgb/p",
+   "marca": "Raptor",
+   "categorias": [
+    "Sillas y Escritorios",
+    "Escritorios"
+   ],
+   "descripcion": "Escritorio Gamer Raptor Glow Station RGB. La superficie o estructura usa madera mdf. Mide 120 x 60 x 75 cm.\n\nMarca Raptor\n\nMedidas 120 x 60 x 75 cm\n\nMaterial de la tapa Madera MDF\n\nMaterial de la estructura Metal\n\nPasacables Sí\n\nRegulación de altura No\n\nSoporte para monitor No",
+   "caracteristicas": {
+    "Tipo de escritorio": "Gamer",
+    "Material de la tapa": "Madera MDF",
+    "Material de la estructura": "Metal",
+    "Color": "Negro",
+    "Medidas": "120 x 60 x 75 cm",
+    "Peso": "15 kg",
+    "IVA": "21%",
+    "Pasacables": "Sí",
+    "Soporte para monitor": "No",
+    "Soporte para CPU": "No",
+    "Gancho para auriculares": "Sí",
+    "Iluminación RGB": "Sí",
+    "Regulación de altura": "No",
+    "stockensucursal": "0"
+   },
+   "precio_desde": 425500.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167079/000000000041817753015RAP-ESC-SE-RGB-005---1-.jpg?v=639172309276970000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167080/0000000000418177000253100RAP-ESC-SE-RGB-005---3-.jpg?v=639172309276970000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167081/0000000000418177000353100RAP-ESC-SE-RGB-005---2-.jpg?v=639172309276970000"
+   ],
+   "variantes": [
+    {
+     "sku": "418177",
+     "opciones": {},
+     "precio": 425500.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 10,
+     "url": "https://www.diamondcomputacion.com.ar/escritorio-gamer-raptor-glow-station-rgb/p?skuId=2803"
     }
    ]
   },
@@ -47659,7 +47751,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 99999,
      "url": "https://www.diamondcomputacion.com.ar/impresora-hp-mf-580-smart-tank/p?skuId=1624"
     }
    ]
@@ -56454,6 +56546,51 @@
    ]
   },
   {
+   "titulo": "SSD 120GB Netac SA500",
+   "url": "https://www.diamondcomputacion.com.ar/disco-solido-ssd-netac-sa500-120gb/p",
+   "marca": "Netac",
+   "categorias": [
+    "Componentes de PC",
+    "Discos Rígidos",
+    "Sólidos"
+   ],
+   "descripcion": "Renová tu PC o notebook con el Netac SA500. Este SSD se instala en una bahía de 2,5 pulgadas y usa una conexión SATA III.\n\nNetac SA500 es un SSD interno en formato 2.5 pulgadas con interfaz SATA III de 120 GB.\n\nAlcanza hasta 500 MB/s en lectura y 400 MB/s en escritura. Puede alojar el sistema, programas o archivos.\n\nMarca Netac\n\nModelo SA500\n\nInterfaz SATA III\n\nFactor de forma 2.5 pulgadas\n\nCapacidad 120 GB\n\nMáxima velocidad de lectura 500 MB/s\n\nMáxima velocidad de escritura 400 MB/s\n\nDimensiones 100 x 69.85 x 7 mm",
+   "caracteristicas": {
+    "Marca": "Netac",
+    "Interfaz": "SATA III",
+    "Garantía": "3 años",
+    "IVA": "10.5",
+    "Dimensiones": "100 x 69.85 x 7 mm",
+    "Factor de forma": "2.5 pulgadas",
+    "Máxima velocidad de lectura": "500MB/s",
+    "Máxima velocidad de escritura": "400MB/s",
+    "MTTF": "1.500.000 horas"
+   },
+   "precio_desde": 56300.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/159587/50025120_1.jpg?v=638300437533130000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/159588/50025120_2.jpg?v=639294073957600000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/159589/50025120_3.jpg?v=639294073957670000"
+   ],
+   "variantes": [
+    {
+     "sku": "81101",
+     "opciones": {
+      "Capacidad": "120GB",
+      "stockensucursal": "0"
+     },
+     "precio": 56300.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 100,
+     "url": "https://www.diamondcomputacion.com.ar/disco-solido-ssd-netac-sa500-120gb/p?skuId=953"
+    }
+   ]
+  },
+  {
    "titulo": "Router TP-Link Archer C80 AC1900",
    "url": "https://www.diamondcomputacion.com.ar/router-wifi-tp-link-archer-c80/p",
    "marca": "TP Link",
@@ -58378,51 +58515,6 @@
      "preorden": false,
      "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/parlante-netmak-nm-9025/p?skuId=741"
-    }
-   ]
-  },
-  {
-   "titulo": "SSD 120GB Netac SA500",
-   "url": "https://www.diamondcomputacion.com.ar/disco-solido-ssd-netac-sa500-120gb/p",
-   "marca": "Netac",
-   "categorias": [
-    "Componentes de PC",
-    "Discos Rígidos",
-    "Sólidos"
-   ],
-   "descripcion": "Renová tu PC o notebook con el Netac SA500. Este SSD se instala en una bahía de 2,5 pulgadas y usa una conexión SATA III.\n\nNetac SA500 es un SSD interno en formato 2.5 pulgadas con interfaz SATA III de 120 GB.\n\nAlcanza hasta 500 MB/s en lectura y 400 MB/s en escritura. Puede alojar el sistema, programas o archivos.\n\nMarca Netac\n\nModelo SA500\n\nInterfaz SATA III\n\nFactor de forma 2.5 pulgadas\n\nCapacidad 120 GB\n\nMáxima velocidad de lectura 500 MB/s\n\nMáxima velocidad de escritura 400 MB/s\n\nDimensiones 100 x 69.85 x 7 mm",
-   "caracteristicas": {
-    "Marca": "Netac",
-    "Interfaz": "SATA III",
-    "Garantía": "3 años",
-    "IVA": "10.5",
-    "Dimensiones": "100 x 69.85 x 7 mm",
-    "Factor de forma": "2.5 pulgadas",
-    "Máxima velocidad de lectura": "500MB/s",
-    "Máxima velocidad de escritura": "400MB/s",
-    "MTTF": "1.500.000 horas"
-   },
-   "precio_desde": 42000.0,
-   "moneda": "ARS",
-   "disponible": false,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/159587/50025120_1.jpg?v=638300437533130000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/159588/50025120_2.jpg?v=639294073957600000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/159589/50025120_3.jpg?v=639294073957670000"
-   ],
-   "variantes": [
-    {
-     "sku": "81101",
-     "opciones": {
-      "Capacidad": "120GB",
-      "stockensucursal": "0"
-     },
-     "precio": 42000.0,
-     "precio_anterior": null,
-     "disponible": false,
-     "preorden": false,
-     "stock": 0,
-     "url": "https://www.diamondcomputacion.com.ar/disco-solido-ssd-netac-sa500-120gb/p?skuId=953"
     }
    ]
   },
@@ -60625,7 +60717,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/adaptador-hdmi-vga-audio-y-fuente-ps4-con-cable/p?skuId=579"
     }
    ]
@@ -62561,7 +62653,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/teclado-redragon-shiva-k512-rgb/p?skuId=1293"
     }
    ]
@@ -62905,138 +62997,6 @@
      "preorden": false,
      "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/procesador-intel-core-i5-10400-43-ghz-10ma-generacion/p?skuId=206"
-    }
-   ]
-  },
-  {
-   "titulo": "Procesador Intel i3 12100 4.3 Ghz",
-   "url": "https://www.diamondcomputacion.com.ar/procesador-intel-core-i3-12100-43-ghz-12va-generacion/p",
-   "marca": "Intel",
-   "categorias": [
-    "Componentes de PC",
-    "Procesadores",
-    "Intel"
-   ],
-   "descripcion": "Armá tu PC con el Intel i3 12100 y sus 4 núcleos y 8 hilos. Es una base para navegar, trabajar con documentos y alternar entre aplicaciones.\n\nUsa el zócalo LGA1700 y alcanza hasta 4.3 GHz. Integra gráficos en el procesador.\n\nMarca Intel\n\nModelo i3 12100\n\nZócalo LGA1700\n\nCantidad de núcleos 4\n\nCantidad de subprocesos 8\n\nVelocidad máxima 4.3 GHz\n\nGráficos integrados Si\n\nCooler incluido Si",
-   "caracteristicas": {
-    "Modelo": "Core i3-12100",
-    "Velocidad mínima": "3.3 GHz",
-    "Velocidad máxima": "4.3 GHz",
-    "Cantidad de núcleos": "4",
-    "Cantidad de subprocesos": "8",
-    "Graficos Integrados": "Si",
-    "Cooler Stock": "Si",
-    "stockensucursal": "0",
-    "IVA": "10.5%",
-    "Caché": "12MB",
-    "Zocalo": "LGA1700"
-   },
-   "precio_desde": 329100.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/156024/2110013_1.jpg?v=638013505466730000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/156025/2110013_2.jpg?v=639155889756200000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/156026/2110013_3.jpg?v=639155889756270000"
-   ],
-   "variantes": [
-    {
-     "sku": "2110013",
-     "opciones": {},
-     "precio": 329100.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://www.diamondcomputacion.com.ar/procesador-intel-core-i3-12100-43-ghz-12va-generacion/p?skuId=203"
-    }
-   ]
-  },
-  {
-   "titulo": "Procesador Intel Celeron G6900 3.40 Ghz",
-   "url": "https://www.diamondcomputacion.com.ar/procesador-intel-celeron-g6900-340-ghz/p",
-   "marca": "Intel",
-   "categorias": [
-    "Componentes de PC",
-    "Procesadores",
-    "Intel"
-   ],
-   "descripcion": "Armá una PC para tareas de todos los días con el Intel Celeron G6900. Tiene 2 núcleos y 2 hilos y usa el zócalo LGA1700.\n\nIntegra gráficos en el procesador.\n\nMarca Intel\n\nModelo Celeron G6900\n\nZócalo LGA1700\n\nCantidad de núcleos 2\n\nCantidad de subprocesos 2\n\nGráficos integrados Si\n\nCooler incluido Si",
-   "caracteristicas": {
-    "Modelo": "Celeron G6900",
-    "Velocidad mínima": "3.4 GHz",
-    "Cantidad de núcleos": "2",
-    "Cantidad de subprocesos": "2",
-    "Graficos Integrados": "Si",
-    "Cooler Stock": "Si",
-    "stockensucursal": "1",
-    "IVA": "10.5%",
-    "Caché": "4MB",
-    "Zocalo": "LGA1700"
-   },
-   "precio_desde": 75500.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/156002/6900_1.jpg?v=638013505333600000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/156003/6900_2.jpg?v=639155889920970000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/156004/6900_3.jpg?v=639155889921030000"
-   ],
-   "variantes": [
-    {
-     "sku": "6900",
-     "opciones": {},
-     "precio": 75500.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://www.diamondcomputacion.com.ar/procesador-intel-celeron-g6900-340-ghz/p?skuId=198"
-    }
-   ]
-  },
-  {
-   "titulo": "Procesador AMD Ryzen 7 5700X 4.6 Ghz",
-   "url": "https://www.diamondcomputacion.com.ar/procesador-amd-ryzen-7-5700x-46-ghz/p",
-   "marca": "AMD",
-   "categorias": [
-    "Componentes de PC",
-    "Procesadores",
-    "AMD"
-   ],
-   "descripcion": "Armá una PC para alternar entre aplicaciones exigentes con el AMD Ryzen 7 5700X. Tiene 8 núcleos y 16 hilos para aprovechar el trabajo en paralelo.\n\nUsa el zócalo AM4 y alcanza hasta 4.6 GHz.\n\nMarca AMD\n\nModelo Ryzen 7 5700X\n\nZócalo AM4\n\nCantidad de núcleos 8\n\nCantidad de subprocesos 16\n\nVelocidad máxima 4.6 GHz\n\nGráficos integrados No\n\nCooler incluido No\n\nTDP 65 W",
-   "caracteristicas": {
-    "Modelo": "Ryzen 7 5700X",
-    "Velocidad mínima": "3.4 GHz",
-    "Velocidad máxima": "4.6 GHz",
-    "Cantidad de núcleos": "8",
-    "Cantidad de subprocesos": "16",
-    "Cooler Stock": "No",
-    "IVA": "10.5%",
-    "Graficos Integrados": "No",
-    "stockensucursal": "0",
-    "Caché": "32MB",
-    "TDP": "65 W",
-    "Zocalo": "AM4"
-   },
-   "precio_desde": 463300.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/155975/57005770_3.jpg?v=638013505194400000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/155976/57005770_4.jpg?v=639159150912370000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/155977/57005770_5.jpg?v=639159150912670000"
-   ],
-   "variantes": [
-    {
-     "sku": "57005770",
-     "opciones": {},
-     "precio": 463300.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://www.diamondcomputacion.com.ar/procesador-amd-ryzen-7-5700x-46-ghz/p?skuId=189"
     }
    ]
   },
