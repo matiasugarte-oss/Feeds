@@ -5211,7 +5211,7 @@ Uso Almacenamiento externo portátil</g:description>
       <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>Dimensiones</g:attribute_name><g:attribute_value>12.5 x 8 x 1 cm</g:attribute_value></g:product_detail>
       <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>Peso</g:attribute_name><g:attribute_value>59 g</g:attribute_value></g:product_detail>
       <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>IVA</g:attribute_name><g:attribute_value>10.5%</g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>stockensucursal</g:attribute_name><g:attribute_value>1</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>stockensucursal</g:attribute_name><g:attribute_value>0</g:attribute_value></g:product_detail>
     </item>
     <item>
       <g:id>6925281958281</g:id>
@@ -18491,31 +18491,6 @@ Características:
       <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>IVA</g:attribute_name><g:attribute_value>21%</g:attribute_value></g:product_detail>
     </item>
     <item>
-      <g:id>6001015156</g:id>
-      <g:title>Cinta GTC Citizen DP600</g:title>
-      <g:description>GTC Citizen DP600 es un repuesto de cinta para impresora para equipos Citizen DP600.
-
-Marca GTC
-
-Modelo Citizen DP600
-
-Compatibilidad Citizen DP600
-
-Características:
-- stockensucursal: 1
-- IVA: 21%</g:description>
-      <g:link>https://www.diamondcomputacion.com.ar/cinta-gtc-citizen-dp600/p?skuId=3420</g:link>
-      <g:image_link>https://diamondsystemar.vteximg.com.br/arquivos/ids/169422/6001015156_1.png?v=639269039414470000</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>3200.00 ARS</g:price>
-      <g:brand>GTC</g:brand>
-      <g:mpn>6001015156</g:mpn>
-      <g:condition>new</g:condition>
-      <g:product_type>Insumos Alternativos &gt; Cintas Alternativas</g:product_type>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>stockensucursal</g:attribute_name><g:attribute_value>1</g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>IVA</g:attribute_name><g:attribute_value>21%</g:attribute_value></g:product_detail>
-    </item>
-    <item>
       <g:id>3180</g:id>
       <g:title>Cinta GTC ERC-31</g:title>
       <g:description>Volvé a imprimir con la cinta GTC ERC-31, para impresoras compatibles con esa referencia.
@@ -19878,6 +19853,31 @@ Características:
       <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>Bahía 3.5"</g:attribute_name><g:attribute_value>2</g:attribute_value></g:product_detail>
       <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>Bahía 2.5"</g:attribute_name><g:attribute_value>2</g:attribute_value></g:product_detail>
       <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>Puertos I/O</g:attribute_name><g:attribute_value>1 USB 3.0; 2 USB 2.0; HD Audio</g:attribute_value></g:product_detail>
+    </item>
+    <item>
+      <g:id>6001015156</g:id>
+      <g:title>Cinta GTC Citizen DP600</g:title>
+      <g:description>GTC Citizen DP600 es un repuesto de cinta para impresora para equipos Citizen DP600.
+
+Marca GTC
+
+Modelo Citizen DP600
+
+Compatibilidad Citizen DP600
+
+Características:
+- stockensucursal: 0
+- IVA: 21%</g:description>
+      <g:link>https://www.diamondcomputacion.com.ar/cinta-gtc-citizen-dp600/p?skuId=3420</g:link>
+      <g:image_link>https://diamondsystemar.vteximg.com.br/arquivos/ids/169422/6001015156_1.png?v=639269039414470000</g:image_link>
+      <g:availability>out_of_stock</g:availability>
+      <g:price>3200.00 ARS</g:price>
+      <g:brand>GTC</g:brand>
+      <g:mpn>6001015156</g:mpn>
+      <g:condition>new</g:condition>
+      <g:product_type>Insumos Alternativos &gt; Cintas Alternativas</g:product_type>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>stockensucursal</g:attribute_name><g:attribute_value>0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>IVA</g:attribute_name><g:attribute_value>21%</g:attribute_value></g:product_detail>
     </item>
     <item>
       <g:id>6356354556433</g:id>
@@ -34620,35 +34620,6 @@ Características:
       <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>IVA</g:attribute_name><g:attribute_value>21%</g:attribute_value></g:product_detail>
     </item>
     <item>
-      <g:id>2531545</g:id>
-      <g:title>Carry Disk Netmak NM-CASEC 2.5" SATA USB-C</g:title>
-      <g:description>Netmak NM-CASEC permite usar una unidad 2,5 pulgadas con interfaz SATA como almacenamiento externo.
-
-Marca Netmak
-
-Modelo NM-CASEC
-
-Compatibilidad de tamaño 2.5 pulgadas
-
-Compatibilidad de interfaz de disco SATA
-
-Velocidad de transferencia Hasta 5 Gbps</g:description>
-      <g:link>https://www.diamondcomputacion.com.ar/carry-disk-netmak-externo-sata-2-5-usb-c-nm-casec/p?skuId=2953</g:link>
-      <g:image_link>https://diamondsystemar.vteximg.com.br/arquivos/ids/167517/2531545_1.png?v=639155973207830000</g:image_link>
-      <g:additional_image_link>https://diamondsystemar.vteximg.com.br/arquivos/ids/167518/2531545_2.png?v=639155973208000000</g:additional_image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>9100.00 ARS</g:price>
-      <g:brand>Netmak</g:brand>
-      <g:mpn>2531545</g:mpn>
-      <g:condition>new</g:condition>
-      <g:product_type>Almacenamiento &gt; Carry disk y Caddy</g:product_type>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>Compatibilidad de tamaño</g:attribute_name><g:attribute_value>2.5 pulgadas</g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>Compatibilidad de interfaz de disco</g:attribute_name><g:attribute_value>SATA</g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>Velocidad de transferencia</g:attribute_name><g:attribute_value>Hasta 5 Gbps</g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>IVA</g:attribute_name><g:attribute_value>21%</g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>stockensucursal</g:attribute_name><g:attribute_value>1</g:attribute_value></g:product_detail>
-    </item>
-    <item>
       <g:id>995578003</g:id>
       <g:title>Pasta térmica Arctic MX-4 4g</g:title>
       <g:description>ARCTIC MX-4 es una pasta térmica de 4 g con micropartículas de carbono que rellenan las irregularidades entre el chip y el disipador.
@@ -37204,6 +37175,35 @@ Características:
       <g:product_type>Componentes de PC &gt; Fuentes</g:product_type>
       <g:size>0</g:size>
       <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>IVA</g:attribute_name><g:attribute_value>21</g:attribute_value></g:product_detail>
+    </item>
+    <item>
+      <g:id>2531545</g:id>
+      <g:title>Carry Disk Netmak NM-CASEC 2.5" SATA USB-C</g:title>
+      <g:description>Netmak NM-CASEC permite usar una unidad 2,5 pulgadas con interfaz SATA como almacenamiento externo.
+
+Marca Netmak
+
+Modelo NM-CASEC
+
+Compatibilidad de tamaño 2.5 pulgadas
+
+Compatibilidad de interfaz de disco SATA
+
+Velocidad de transferencia Hasta 5 Gbps</g:description>
+      <g:link>https://www.diamondcomputacion.com.ar/carry-disk-netmak-externo-sata-2-5-usb-c-nm-casec/p?skuId=2953</g:link>
+      <g:image_link>https://diamondsystemar.vteximg.com.br/arquivos/ids/167517/2531545_1.png?v=639155973207830000</g:image_link>
+      <g:additional_image_link>https://diamondsystemar.vteximg.com.br/arquivos/ids/167518/2531545_2.png?v=639155973208000000</g:additional_image_link>
+      <g:availability>out_of_stock</g:availability>
+      <g:price>9100.00 ARS</g:price>
+      <g:brand>Netmak</g:brand>
+      <g:mpn>2531545</g:mpn>
+      <g:condition>new</g:condition>
+      <g:product_type>Almacenamiento &gt; Carry disk y Caddy</g:product_type>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>Compatibilidad de tamaño</g:attribute_name><g:attribute_value>2.5 pulgadas</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>Compatibilidad de interfaz de disco</g:attribute_name><g:attribute_value>SATA</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>Velocidad de transferencia</g:attribute_name><g:attribute_value>Hasta 5 Gbps</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>IVA</g:attribute_name><g:attribute_value>21%</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>stockensucursal</g:attribute_name><g:attribute_value>0</g:attribute_value></g:product_detail>
     </item>
     <item>
       <g:id>4713105953367</g:id>
@@ -56172,31 +56172,6 @@ Características:
       <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>IVA</g:attribute_name><g:attribute_value>21%</g:attribute_value></g:product_detail>
     </item>
     <item>
-      <g:id>2303424546</g:id>
-      <g:title>Soporte TV Netmak NM-ST03 Fijo</g:title>
-      <g:description>Netmak NM-ST03 Fijo tiene un diseño fijo pensado para ubicar el equipo sobre el soporte.
-
-Marca Netmak
-
-Modelo NM-ST03 Fijo
-
-Diseño Fijo
-
-Características:
-- stockensucursal: 0
-- IVA: 21%</g:description>
-      <g:link>https://www.diamondcomputacion.com.ar/soporte-netmak-tv-23-a-42-fijo-nm-st03/p?skuId=2163</g:link>
-      <g:image_link>https://diamondsystemar.vteximg.com.br/arquivos/ids/164757/descarga--34---1-.png?v=638950994909100000</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>7000.00 ARS</g:price>
-      <g:brand>Netmak</g:brand>
-      <g:mpn>2303424546</g:mpn>
-      <g:condition>new</g:condition>
-      <g:product_type>Soportes y Accesorios</g:product_type>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>stockensucursal</g:attribute_name><g:attribute_value>0</g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>IVA</g:attribute_name><g:attribute_value>21%</g:attribute_value></g:product_detail>
-    </item>
-    <item>
       <g:id>243024151</g:id>
       <g:title>Soporte Estante TV Netmak NM-ST24</g:title>
       <g:description>Netmak NM-ST24 crea una repisa para dejar un dispositivo pequeño cerca de la pantalla.
@@ -68405,47 +68380,6 @@ Características:
       <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>stockensucursal</g:attribute_name><g:attribute_value>0</g:attribute_value></g:product_detail>
     </item>
     <item>
-      <g:id>26015487</g:id>
-      <g:title>Kit GTC CBG-026N Office Duo Teclado y Mouse Negro</g:title>
-      <g:description>GTC Office Duo CBG-026N usa un teclado negro de 40 cm de ancho con 94 teclas de perfil bajo.
-
-El kit incluye un mouse óptico de 1000 DPI y un receptor USB para usar los dos periféricos sin cables.
-
-Marca GTC
-
-Modelo Office Duo CBG-026N
-
-Color Negro
-
-Teclado 94 teclas
-
-Ancho del teclado 400 mm
-
-Mouse Óptico de 1000 DPI
-
-Conexión Inalámbrica por receptor USB
-
-Características:
-- IVA: 10.5
-- stockensucursal: 0</g:description>
-      <g:link>https://www.diamondcomputacion.com.ar/teclado-y-mouse-gtc-cbg-026n-negro-office-duo/p?skuId=1678</g:link>
-      <g:image_link>https://diamondsystemar.vteximg.com.br/arquivos/ids/162785/cbg-026n-7-8aa19612cba7ff6ef617345534490302-640-0.webp?v=638839604181800000</g:image_link>
-      <g:additional_image_link>https://diamondsystemar.vteximg.com.br/arquivos/ids/162786/cbg-026n-4-ed1e62711f2d58812617345534491083-640-0.webp?v=638839604182100000</g:additional_image_link>
-      <g:additional_image_link>https://diamondsystemar.vteximg.com.br/arquivos/ids/162787/cbg-026n-1-2a08ed3a4bf775c7a217345534496691-640-0.webp?v=638839604182270000</g:additional_image_link>
-      <g:additional_image_link>https://diamondsystemar.vteximg.com.br/arquivos/ids/162788/cbg-026n-2-491b076060542cc35117345534495288-640-0.webp?v=638839604182270000</g:additional_image_link>
-      <g:additional_image_link>https://diamondsystemar.vteximg.com.br/arquivos/ids/162789/cbg-026n-5-5a16a112c22e69f8cd17345534472771-640-0.webp?v=638839604182270000</g:additional_image_link>
-      <g:additional_image_link>https://diamondsystemar.vteximg.com.br/arquivos/ids/162790/cbg-026n-3-d0f6fc5bd587e694a217345534480104-640-0.webp?v=638839604182430000</g:additional_image_link>
-      <g:additional_image_link>https://diamondsystemar.vteximg.com.br/arquivos/ids/162791/cbg-026n-6-94f399869ac6b4b4eb17345534472176-640-0.webp?v=638839604182430000</g:additional_image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>17200.00 ARS</g:price>
-      <g:brand>GTC</g:brand>
-      <g:mpn>26015487</g:mpn>
-      <g:condition>new</g:condition>
-      <g:product_type>Perifericos &gt; Kits</g:product_type>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>IVA</g:attribute_name><g:attribute_value>10.5</g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>stockensucursal</g:attribute_name><g:attribute_value>0</g:attribute_value></g:product_detail>
-    </item>
-    <item>
       <g:id>6950376713117</g:id>
       <g:item_group_id>1667</g:item_group_id>
       <g:title>Teclado Redragon Dragonborn K630 Mecánico RGB - Negro / 0</g:title>
@@ -70549,7 +70483,7 @@ Mouse: RF 2,4 GHz
 - Mouse / Resolución (DPI): 1000
 - Teclado / Idioma: Español
 - IVA: 10.5
-- stockensucursal: 0</g:description>
+- stockensucursal: 1</g:description>
       <g:link>https://www.diamondcomputacion.com.ar/teclado-y-mouse-intco-inal-rdkm-700/p?skuId=1594</g:link>
       <g:image_link>https://diamondsystemar.vteximg.com.br/arquivos/ids/168500/IntCo Kit Teclado y Mouse Inalambrico RDKM-700 1 -1-.jpg?v=639180835154870000</g:image_link>
       <g:additional_image_link>https://diamondsystemar.vteximg.com.br/arquivos/ids/168501/IntCo Kit Teclado y Mouse Inalambrico RDKM-700 2 -1-.jpg?v=639180835155170000</g:additional_image_link>
@@ -70566,6 +70500,47 @@ Mouse: 1</g:attribute_value></g:product_detail>
 Mouse: RF 2,4 GHz</g:attribute_value></g:product_detail>
       <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>Mouse / Resolución (DPI)</g:attribute_name><g:attribute_value>1000</g:attribute_value></g:product_detail>
       <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>Teclado / Idioma</g:attribute_name><g:attribute_value>Español</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>IVA</g:attribute_name><g:attribute_value>10.5</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>stockensucursal</g:attribute_name><g:attribute_value>1</g:attribute_value></g:product_detail>
+    </item>
+    <item>
+      <g:id>26015487</g:id>
+      <g:title>Kit GTC CBG-026N Office Duo Teclado y Mouse Negro</g:title>
+      <g:description>GTC Office Duo CBG-026N usa un teclado negro de 40 cm de ancho con 94 teclas de perfil bajo.
+
+El kit incluye un mouse óptico de 1000 DPI y un receptor USB para usar los dos periféricos sin cables.
+
+Marca GTC
+
+Modelo Office Duo CBG-026N
+
+Color Negro
+
+Teclado 94 teclas
+
+Ancho del teclado 400 mm
+
+Mouse Óptico de 1000 DPI
+
+Conexión Inalámbrica por receptor USB
+
+Características:
+- IVA: 10.5
+- stockensucursal: 0</g:description>
+      <g:link>https://www.diamondcomputacion.com.ar/teclado-y-mouse-gtc-cbg-026n-negro-office-duo/p?skuId=1678</g:link>
+      <g:image_link>https://diamondsystemar.vteximg.com.br/arquivos/ids/162785/cbg-026n-7-8aa19612cba7ff6ef617345534490302-640-0.webp?v=638839604181800000</g:image_link>
+      <g:additional_image_link>https://diamondsystemar.vteximg.com.br/arquivos/ids/162786/cbg-026n-4-ed1e62711f2d58812617345534491083-640-0.webp?v=638839604182100000</g:additional_image_link>
+      <g:additional_image_link>https://diamondsystemar.vteximg.com.br/arquivos/ids/162787/cbg-026n-1-2a08ed3a4bf775c7a217345534496691-640-0.webp?v=638839604182270000</g:additional_image_link>
+      <g:additional_image_link>https://diamondsystemar.vteximg.com.br/arquivos/ids/162788/cbg-026n-2-491b076060542cc35117345534495288-640-0.webp?v=638839604182270000</g:additional_image_link>
+      <g:additional_image_link>https://diamondsystemar.vteximg.com.br/arquivos/ids/162789/cbg-026n-5-5a16a112c22e69f8cd17345534472771-640-0.webp?v=638839604182270000</g:additional_image_link>
+      <g:additional_image_link>https://diamondsystemar.vteximg.com.br/arquivos/ids/162790/cbg-026n-3-d0f6fc5bd587e694a217345534480104-640-0.webp?v=638839604182430000</g:additional_image_link>
+      <g:additional_image_link>https://diamondsystemar.vteximg.com.br/arquivos/ids/162791/cbg-026n-6-94f399869ac6b4b4eb17345534472176-640-0.webp?v=638839604182430000</g:additional_image_link>
+      <g:availability>out_of_stock</g:availability>
+      <g:price>17200.00 ARS</g:price>
+      <g:brand>GTC</g:brand>
+      <g:mpn>26015487</g:mpn>
+      <g:condition>new</g:condition>
+      <g:product_type>Perifericos &gt; Kits</g:product_type>
       <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>IVA</g:attribute_name><g:attribute_value>10.5</g:attribute_value></g:product_detail>
       <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>stockensucursal</g:attribute_name><g:attribute_value>0</g:attribute_value></g:product_detail>
     </item>
@@ -89188,7 +89163,7 @@ Variantes
       <g:additional_image_link>https://diamondsystemar.vteximg.com.br/arquivos/ids/162737/pendrive-kingston-dtxm-6400-gb-verde-neon-exodia.jpg?v=638839511549100000</g:additional_image_link>
       <g:additional_image_link>https://diamondsystemar.vteximg.com.br/arquivos/ids/162738/Kingston-PenDrive-64Gb--Exodia-M-Verde-USB-3-2-3.jpg?v=638852587690170000</g:additional_image_link>
       <g:availability>out_of_stock</g:availability>
-      <g:price>27400.00 ARS</g:price>
+      <g:price>29800.00 ARS</g:price>
       <g:brand>Kingston</g:brand>
       <g:gtin>740617326376</g:gtin>
       <g:mpn>740617326376</g:mpn>
@@ -89976,7 +89951,7 @@ Colores · Azul, Rojo, Blanco, Negro</g:description>
       <g:additional_image_link>https://diamondsystemar.vteximg.com.br/arquivos/ids/163703/000000000040778680839407786--1-.jpg?v=638850799523530000</g:additional_image_link>
       <g:additional_image_link>https://diamondsystemar.vteximg.com.br/arquivos/ids/163704/0000000000407786000353614p-dx-110-503.jpg?v=638850799523530000</g:additional_image_link>
       <g:availability>out_of_stock</g:availability>
-      <g:price>5700.00 ARS</g:price>
+      <g:price>6100.00 ARS</g:price>
       <g:brand>Genius</g:brand>
       <g:gtin>4710268251477</g:gtin>
       <g:mpn>4710268251477</g:mpn>

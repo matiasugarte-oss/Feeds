@@ -1,8 +1,8 @@
 {
  "tienda": "Diamond Computacion",
  "url": "https://www.diamondcomputacion.com.ar",
- "generado": "2026-12-05T16:06:58+00:00",
- "total": 1419,
+ "generado": "2026-12-05T17:12:19+00:00",
+ "total": 1418,
  "productos": [
   {
    "titulo": "Carry Disk Netmak NM-CASEAL 2.5\" SATA",
@@ -1750,7 +1750,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 99999,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/memoria-ram-ddr4-3200mhz-kingston/p?skuId=560"
     },
     {
@@ -2693,7 +2693,7 @@
     "Dimensiones": "12.5 x 8 x 1 cm",
     "Peso": "59 g",
     "IVA": "10.5%",
-    "stockensucursal": "1"
+    "stockensucursal": "0"
    },
    "precio_desde": 8100.0,
    "moneda": "ARS",
@@ -3040,7 +3040,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/ssd-hiksemi-wave-m-2-nvme/p?skuId=1647"
     },
     {
@@ -9329,7 +9329,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/joystick-raptor-apex-pc-ps3-switch-wireless-white/p?skuId=3505"
     }
    ]
@@ -12088,38 +12088,6 @@
    ]
   },
   {
-   "titulo": "Cinta GTC Citizen DP600",
-   "url": "https://www.diamondcomputacion.com.ar/cinta-gtc-citizen-dp600/p",
-   "marca": "GTC",
-   "categorias": [
-    "Insumos Alternativos",
-    "Cintas Alternativas"
-   ],
-   "descripcion": "GTC Citizen DP600 es un repuesto de cinta para impresora para equipos Citizen DP600.\n\nMarca GTC\n\nModelo Citizen DP600\n\nCompatibilidad Citizen DP600",
-   "caracteristicas": {
-    "stockensucursal": "1",
-    "IVA": "21%"
-   },
-   "precio_desde": 3200.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169422/6001015156_1.png?v=639269039414470000"
-   ],
-   "variantes": [
-    {
-     "sku": "6001015156",
-     "opciones": {},
-     "precio": 3200.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://www.diamondcomputacion.com.ar/cinta-gtc-citizen-dp600/p?skuId=3420"
-    }
-   ]
-  },
-  {
    "titulo": "Cinta GTC ERC-31",
    "url": "https://www.diamondcomputacion.com.ar/cinta-gtc-erc-31/p",
    "marca": "GTC",
@@ -13207,6 +13175,38 @@
      "preorden": false,
      "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/gabinete-mlogix-sword-rgb/p?skuId=3382"
+    }
+   ]
+  },
+  {
+   "titulo": "Cinta GTC Citizen DP600",
+   "url": "https://www.diamondcomputacion.com.ar/cinta-gtc-citizen-dp600/p",
+   "marca": "GTC",
+   "categorias": [
+    "Insumos Alternativos",
+    "Cintas Alternativas"
+   ],
+   "descripcion": "GTC Citizen DP600 es un repuesto de cinta para impresora para equipos Citizen DP600.\n\nMarca GTC\n\nModelo Citizen DP600\n\nCompatibilidad Citizen DP600",
+   "caracteristicas": {
+    "stockensucursal": "0",
+    "IVA": "21%"
+   },
+   "precio_desde": 3200.0,
+   "moneda": "ARS",
+   "disponible": false,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169422/6001015156_1.png?v=639269039414470000"
+   ],
+   "variantes": [
+    {
+     "sku": "6001015156",
+     "opciones": {},
+     "precio": 3200.0,
+     "precio_anterior": null,
+     "disponible": false,
+     "preorden": false,
+     "stock": 0,
+     "url": "https://www.diamondcomputacion.com.ar/cinta-gtc-citizen-dp600/p?skuId=3420"
     }
    ]
   },
@@ -18125,7 +18125,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/pila-recargable-aaa-1100mah-noga-x2/p?skuId=3194"
     }
    ]
@@ -22093,7 +22093,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/cable-patchcord-cat6/p?skuId=2996"
     }
    ]
@@ -22703,42 +22703,6 @@
      "preorden": false,
      "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/tira-led-tp-link-tapo-l930-5-multicolor-wifi/p?skuId=2954"
-    }
-   ]
-  },
-  {
-   "titulo": "Carry Disk Netmak NM-CASEC 2.5\" SATA USB-C",
-   "url": "https://www.diamondcomputacion.com.ar/carry-disk-netmak-externo-sata-2-5-usb-c-nm-casec/p",
-   "marca": "Netmak",
-   "categorias": [
-    "Almacenamiento",
-    "Carry disk y Caddy"
-   ],
-   "descripcion": "Netmak NM-CASEC permite usar una unidad 2,5 pulgadas con interfaz SATA como almacenamiento externo.\n\nMarca Netmak\n\nModelo NM-CASEC\n\nCompatibilidad de tamaño 2.5 pulgadas\n\nCompatibilidad de interfaz de disco SATA\n\nVelocidad de transferencia Hasta 5 Gbps",
-   "caracteristicas": {
-    "Compatibilidad de tamaño": "2.5 pulgadas",
-    "Compatibilidad de interfaz de disco": "SATA",
-    "Velocidad de transferencia": "Hasta 5 Gbps",
-    "IVA": "21%",
-    "stockensucursal": "1"
-   },
-   "precio_desde": 9100.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167517/2531545_1.png?v=639155973207830000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167518/2531545_2.png?v=639155973208000000"
-   ],
-   "variantes": [
-    {
-     "sku": "2531545",
-     "opciones": {},
-     "precio": 9100.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://www.diamondcomputacion.com.ar/carry-disk-netmak-externo-sata-2-5-usb-c-nm-casec/p?skuId=2953"
     }
    ]
   },
@@ -24573,6 +24537,42 @@
      "preorden": false,
      "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/fuente-formula-v-500w-ap-500mm-80-white/p?skuId=2852"
+    }
+   ]
+  },
+  {
+   "titulo": "Carry Disk Netmak NM-CASEC 2.5\" SATA USB-C",
+   "url": "https://www.diamondcomputacion.com.ar/carry-disk-netmak-externo-sata-2-5-usb-c-nm-casec/p",
+   "marca": "Netmak",
+   "categorias": [
+    "Almacenamiento",
+    "Carry disk y Caddy"
+   ],
+   "descripcion": "Netmak NM-CASEC permite usar una unidad 2,5 pulgadas con interfaz SATA como almacenamiento externo.\n\nMarca Netmak\n\nModelo NM-CASEC\n\nCompatibilidad de tamaño 2.5 pulgadas\n\nCompatibilidad de interfaz de disco SATA\n\nVelocidad de transferencia Hasta 5 Gbps",
+   "caracteristicas": {
+    "Compatibilidad de tamaño": "2.5 pulgadas",
+    "Compatibilidad de interfaz de disco": "SATA",
+    "Velocidad de transferencia": "Hasta 5 Gbps",
+    "IVA": "21%",
+    "stockensucursal": "0"
+   },
+   "precio_desde": 9100.0,
+   "moneda": "ARS",
+   "disponible": false,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167517/2531545_1.png?v=639155973207830000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167518/2531545_2.png?v=639155973208000000"
+   ],
+   "variantes": [
+    {
+     "sku": "2531545",
+     "opciones": {},
+     "precio": 9100.0,
+     "precio_anterior": null,
+     "disponible": false,
+     "preorden": false,
+     "stock": 0,
+     "url": "https://www.diamondcomputacion.com.ar/carry-disk-netmak-externo-sata-2-5-usb-c-nm-casec/p?skuId=2953"
     }
    ]
   },
@@ -39079,37 +39079,6 @@
    ]
   },
   {
-   "titulo": "Soporte TV Netmak NM-ST03 Fijo",
-   "url": "https://www.diamondcomputacion.com.ar/soporte-netmak-tv-23-a-42-fijo-nm-st03/p",
-   "marca": "Netmak",
-   "categorias": [
-    "Soportes y Accesorios"
-   ],
-   "descripcion": "Netmak NM-ST03 Fijo tiene un diseño fijo pensado para ubicar el equipo sobre el soporte.\n\nMarca Netmak\n\nModelo NM-ST03 Fijo\n\nDiseño Fijo",
-   "caracteristicas": {
-    "stockensucursal": "0",
-    "IVA": "21%"
-   },
-   "precio_desde": 7000.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/164757/descarga--34---1-.png?v=638950994909100000"
-   ],
-   "variantes": [
-    {
-     "sku": "2303424546",
-     "opciones": {},
-     "precio": 7000.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://www.diamondcomputacion.com.ar/soporte-netmak-tv-23-a-42-fijo-nm-st03/p?skuId=2163"
-    }
-   ]
-  },
-  {
    "titulo": "Soporte Estante TV Netmak NM-ST24",
    "url": "https://www.diamondcomputacion.com.ar/soporte-netmak-estante-para-tv-30cm-nm-st24/p",
    "marca": "Netmak",
@@ -47046,40 +47015,6 @@
    ]
   },
   {
-   "titulo": "Kit GTC CBG-026N Office Duo Teclado y Mouse Negro",
-   "url": "https://www.diamondcomputacion.com.ar/teclado-y-mouse-gtc-cbg-026n-negro-office-duo/p",
-   "marca": "GTC",
-   "categorias": [
-    "Perifericos",
-    "Kits"
-   ],
-   "descripcion": "GTC Office Duo CBG-026N usa un teclado negro de 40 cm de ancho con 94 teclas de perfil bajo.\n\nEl kit incluye un mouse óptico de 1000 DPI y un receptor USB para usar los dos periféricos sin cables.\n\nMarca GTC\n\nModelo Office Duo CBG-026N\n\nColor Negro\n\nTeclado 94 teclas\n\nAncho del teclado 400 mm\n\nMouse Óptico de 1000 DPI\n\nConexión Inalámbrica por receptor USB",
-   "caracteristicas": {
-    "IVA": "10.5",
-    "stockensucursal": "0"
-   },
-   "precio_desde": 17200.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/162785/cbg-026n-7-8aa19612cba7ff6ef617345534490302-640-0.webp?v=638839604181800000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/162786/cbg-026n-4-ed1e62711f2d58812617345534491083-640-0.webp?v=638839604182100000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/162787/cbg-026n-1-2a08ed3a4bf775c7a217345534496691-640-0.webp?v=638839604182270000"
-   ],
-   "variantes": [
-    {
-     "sku": "26015487",
-     "opciones": {},
-     "precio": 17200.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://www.diamondcomputacion.com.ar/teclado-y-mouse-gtc-cbg-026n-negro-office-duo/p?skuId=1678"
-    }
-   ]
-  },
-  {
    "titulo": "Teclado Redragon Dragonborn K630 Mecánico RGB",
    "url": "https://www.diamondcomputacion.com.ar/teclado-redragon-dragonborn-k630-mecanico-rgb/p",
    "marca": "Redragon",
@@ -47451,7 +47386,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/motherboard-asus-prime-h610m-k-lga1700/p?skuId=1638"
     },
     {
@@ -48544,7 +48479,7 @@
     "Mouse / Resolución (DPI)": "1000",
     "Teclado / Idioma": "Español",
     "IVA": "10.5",
-    "stockensucursal": "0"
+    "stockensucursal": "1"
    },
    "precio_desde": 12200.0,
    "moneda": "ARS",
@@ -48564,6 +48499,40 @@
      "preorden": false,
      "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/teclado-y-mouse-intco-inal-rdkm-700/p?skuId=1594"
+    }
+   ]
+  },
+  {
+   "titulo": "Kit GTC CBG-026N Office Duo Teclado y Mouse Negro",
+   "url": "https://www.diamondcomputacion.com.ar/teclado-y-mouse-gtc-cbg-026n-negro-office-duo/p",
+   "marca": "GTC",
+   "categorias": [
+    "Perifericos",
+    "Kits"
+   ],
+   "descripcion": "GTC Office Duo CBG-026N usa un teclado negro de 40 cm de ancho con 94 teclas de perfil bajo.\n\nEl kit incluye un mouse óptico de 1000 DPI y un receptor USB para usar los dos periféricos sin cables.\n\nMarca GTC\n\nModelo Office Duo CBG-026N\n\nColor Negro\n\nTeclado 94 teclas\n\nAncho del teclado 400 mm\n\nMouse Óptico de 1000 DPI\n\nConexión Inalámbrica por receptor USB",
+   "caracteristicas": {
+    "IVA": "10.5",
+    "stockensucursal": "0"
+   },
+   "precio_desde": 17200.0,
+   "moneda": "ARS",
+   "disponible": false,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/162785/cbg-026n-7-8aa19612cba7ff6ef617345534490302-640-0.webp?v=638839604181800000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/162786/cbg-026n-4-ed1e62711f2d58812617345534491083-640-0.webp?v=638839604182100000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/162787/cbg-026n-1-2a08ed3a4bf775c7a217345534496691-640-0.webp?v=638839604182270000"
+   ],
+   "variantes": [
+    {
+     "sku": "26015487",
+     "opciones": {},
+     "precio": 17200.0,
+     "precio_anterior": null,
+     "disponible": false,
+     "preorden": false,
+     "stock": 0,
+     "url": "https://www.diamondcomputacion.com.ar/teclado-y-mouse-gtc-cbg-026n-negro-office-duo/p?skuId=1678"
     }
    ]
   },
@@ -54615,7 +54584,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/ssd-hiksemi-wave-sata-2-5/p?skuId=1126"
     },
     {
@@ -54641,7 +54610,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/ssd-hiksemi-wave-sata-2-5/p?skuId=1130"
     },
     {
@@ -59608,7 +59577,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/placa-de-red-wifi-usb-tplink-ac1300-plus/p?skuId=693"
     }
    ]
@@ -60147,7 +60116,7 @@
       "Capacidad": "128GB Negro/Rojo",
       "stockensucursal": "0"
      },
-     "precio": 27400.0,
+     "precio": 29800.0,
      "precio_anterior": null,
      "disponible": false,
      "preorden": false,
@@ -60350,7 +60319,7 @@
     "Cantidad de botones": "3",
     "Peso": "85 g"
    },
-   "precio_desde": 5700.0,
+   "precio_desde": 6055.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -60404,7 +60373,7 @@
       "Color": "Negro",
       "stockensucursal": "0"
      },
-     "precio": 5700.0,
+     "precio": 6100.0,
      "precio_anterior": null,
      "disponible": false,
      "preorden": false,
