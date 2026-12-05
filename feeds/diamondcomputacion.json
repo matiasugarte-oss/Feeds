@@ -1,8 +1,8 @@
 {
  "tienda": "Diamond Computacion",
  "url": "https://www.diamondcomputacion.com.ar",
- "generado": "2026-12-05T20:16:27+00:00",
- "total": 1412,
+ "generado": "2026-12-05T21:08:01+00:00",
+ "total": 1415,
  "productos": [
   {
    "titulo": "Carry Disk Netmak NM-CASEAL 2.5\" SATA",
@@ -1750,7 +1750,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 99999,
      "url": "https://www.diamondcomputacion.com.ar/memoria-ram-ddr4-3200mhz-kingston/p?skuId=560"
     },
     {
@@ -10581,7 +10581,7 @@
     "Protocolos de carga": "USB Power Delivery, Qualcomm Quick Charge",
     "Tipos de entrada": "USB-C, Micro-USB",
     "Potencia total de salida (W)": "22.5",
-    "stockensucursal": "0",
+    "stockensucursal": "1",
     "IVA": "21%"
    },
    "precio_desde": 25700.0,
@@ -43463,7 +43463,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/mouse-intco-gamer-rgb-rdl-362/p?skuId=1937"
     }
    ]
@@ -47642,7 +47642,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 99999,
      "url": "https://www.diamondcomputacion.com.ar/impresora-hp-mf-580-smart-tank/p?skuId=1624"
     }
    ]
@@ -58256,6 +58256,51 @@
    ]
   },
   {
+   "titulo": "SSD 120GB Netac SA500",
+   "url": "https://www.diamondcomputacion.com.ar/disco-solido-ssd-netac-sa500-120gb/p",
+   "marca": "Netac",
+   "categorias": [
+    "Componentes de PC",
+    "Discos Rígidos",
+    "Sólidos"
+   ],
+   "descripcion": "Renová tu PC o notebook con el Netac SA500. Este SSD se instala en una bahía de 2,5 pulgadas y usa una conexión SATA III.\n\nNetac SA500 es un SSD interno en formato 2.5 pulgadas con interfaz SATA III de 120 GB.\n\nAlcanza hasta 500 MB/s en lectura y 400 MB/s en escritura. Puede alojar el sistema, programas o archivos.\n\nMarca Netac\n\nModelo SA500\n\nInterfaz SATA III\n\nFactor de forma 2.5 pulgadas\n\nCapacidad 120 GB\n\nMáxima velocidad de lectura 500 MB/s\n\nMáxima velocidad de escritura 400 MB/s\n\nDimensiones 100 x 69.85 x 7 mm",
+   "caracteristicas": {
+    "Marca": "Netac",
+    "Interfaz": "SATA III",
+    "Garantía": "3 años",
+    "IVA": "10.5",
+    "Dimensiones": "100 x 69.85 x 7 mm",
+    "Factor de forma": "2.5 pulgadas",
+    "Máxima velocidad de lectura": "500MB/s",
+    "Máxima velocidad de escritura": "400MB/s",
+    "MTTF": "1.500.000 horas"
+   },
+   "precio_desde": 42000.0,
+   "moneda": "ARS",
+   "disponible": false,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/159587/50025120_1.jpg?v=638300437533130000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/159588/50025120_2.jpg?v=639294073957600000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/159589/50025120_3.jpg?v=639294073957670000"
+   ],
+   "variantes": [
+    {
+     "sku": "81101",
+     "opciones": {
+      "Capacidad": "120GB",
+      "stockensucursal": "0"
+     },
+     "precio": 42000.0,
+     "precio_anterior": null,
+     "disponible": false,
+     "preorden": false,
+     "stock": 0,
+     "url": "https://www.diamondcomputacion.com.ar/disco-solido-ssd-netac-sa500-120gb/p?skuId=953"
+    }
+   ]
+  },
+  {
    "titulo": "Tinta alternativa Epson T664 / T673",
    "url": "https://www.diamondcomputacion.com.ar/tinta-alternativa-epson-t664-t673/p",
    "marca": "Genérico",
@@ -62781,6 +62826,107 @@
      "preorden": false,
      "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/teclado-gamer-hyperx-alloy-origins-60-red/p?skuId=304"
+    }
+   ]
+  },
+  {
+   "titulo": "Teclado HyperX Alloy Core RGB",
+   "url": "https://www.diamondcomputacion.com.ar/teclado-gamer-hyperx-alloy-core/p",
+   "marca": "HyperX",
+   "categorias": [
+    "Perifericos",
+    "Teclados"
+   ],
+   "descripcion": "Cargá números y trabajá con planillas con el HyperX Alloy Core RGB. Tiene formato completo y conserva el teclado numérico. Usa switches Membrana.\n\nTiene formato 100%, distribución en inglés, conexión USB.\n\nMarca HyperX\n\nModelo Alloy Core RGB\n\nTipo de teclado Membrana\n\nTamaño 100%\n\nIdioma Inglés\n\nTipo de switch Membrana\n\nTipo de conector USB\n\nInalámbrico No\n\nColor de la retroiluminación RGB\n\nCompatibilidad Windows® 11,10, 8.1, 8, 7",
+   "caracteristicas": {
+    "Garantía": "2 años",
+    "Compatibilidad": "Windows® 11,10, 8.1, 8, 7",
+    "Tipo de switch": "Membrana",
+    "IVA": "10.5%",
+    "Inalámbrico": "No",
+    "Color del teclado": "Negro",
+    "Color de la retroiluminación": "RGB",
+    "Tipo de conector": "USB",
+    "Peso": "1120 g",
+    "Dimensiones": "35.68 x 443.2 x 175.31 mm",
+    "Largo del Cable": "1.79 m",
+    "Tipo de teclado": "Membrana",
+    "Idioma": "Inglés",
+    "Tamaño": "100%",
+    "Reposa muñecas": "No",
+    "Resistente a salpicaduras": "Sí",
+    "Antighosting": "Sí"
+   },
+   "precio_desde": 61200.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/156567/58784658777_1.jpg?v=638024360268730000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/156568/58784658777_2.jpg?v=638802335962600000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/156569/58784658777_3.jpg?v=638802335962770000"
+   ],
+   "variantes": [
+    {
+     "sku": "58784658777",
+     "opciones": {
+      "stockensucursal": "0"
+     },
+     "precio": 61200.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 99999,
+     "url": "https://www.diamondcomputacion.com.ar/teclado-gamer-hyperx-alloy-core/p?skuId=300"
+    }
+   ]
+  },
+  {
+   "titulo": "Teclado Genius KB-118 Negro",
+   "url": "https://www.diamondcomputacion.com.ar/teclado-genius-kb-118-negro/p",
+   "marca": "Genius",
+   "categorias": [
+    "Perifericos",
+    "Teclados"
+   ],
+   "descripcion": "Cargá números y trabajá con planillas con el Genius KB-118. Tiene formato completo y conserva el teclado numérico.\n\nGenius KB-118 ocupa 461.5 x 167.45 x 26 mm sobre el escritorio y se conecta mediante USB.\n\nMarca Genius\n\nModelo KB-118\n\nTipo de teclado Membrana\n\nTamaño 100%\n\nIdioma Español Latinoamérica\n\nTipo de conector USB\n\nInalámbrico No\n\nColor de la retroiluminación No\n\nCompatibilidad Windows® 11, 10, 8.1, 8, 7\n\nColor Negro\n\nDimensiones 461.5 x 167.45 x 26 mm",
+   "caracteristicas": {
+    "Garantía": "1 año",
+    "Compatibilidad": "Windows® 11, 10, 8.1, 8, 7",
+    "IVA": "10.5%",
+    "Inalámbrico": "No",
+    "Color del teclado": "Negro",
+    "Color de la retroiluminación": "No",
+    "Tipo de conector": "USB",
+    "Peso": "467 g",
+    "Dimensiones": "461.5 x 167.45 x 26 mm",
+    "Largo del Cable": "1.4 m",
+    "Tipo de teclado": "Membrana",
+    "Idioma": "Español Latinoamérica",
+    "Tamaño": "100%",
+    "Reposa muñecas": "No",
+    "Resistente a salpicaduras": "No",
+    "Antighosting": "No"
+   },
+   "precio_desde": 13000.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/156564/4710268255659_1.jpg?v=638024360256800000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/156565/4710268255659_2.jpg?v=638024360260070000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/156566/4710268255659_3.jpg?v=638024360264530000"
+   ],
+   "variantes": [
+    {
+     "sku": "4710268255659",
+     "opciones": {
+      "stockensucursal": "0"
+     },
+     "precio": 13000.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 1,
+     "url": "https://www.diamondcomputacion.com.ar/teclado-genius-kb-118-negro/p?skuId=299"
     }
    ]
   },
