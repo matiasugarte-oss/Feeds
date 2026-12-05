@@ -1,8 +1,8 @@
 {
  "tienda": "Diamond Computacion",
  "url": "https://www.diamondcomputacion.com.ar",
- "generado": "2026-12-05T10:16:12+00:00",
- "total": 1419,
+ "generado": "2026-12-05T11:15:37+00:00",
+ "total": 1421,
  "productos": [
   {
    "titulo": "Carry Disk Netmak NM-CASEAL 2.5\" SATA",
@@ -2132,7 +2132,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/ssd-480gb-msi-spatium-s270-sata/p?skuId=3384"
     }
    ]
@@ -14862,7 +14862,7 @@
    "caracteristicas": {
     "IVA": "21%"
    },
-   "precio_desde": 26400.0,
+   "precio_desde": 24800.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -14876,7 +14876,7 @@
       "Color": "Oro Rosado",
       "stockensucursal": "0"
      },
-     "precio": 26400.0,
+     "precio": 24800.0,
      "precio_anterior": null,
      "disponible": false,
      "preorden": false,
@@ -26461,6 +26461,98 @@
      "preorden": false,
      "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/toner-alt-hp-ce255a/p?skuId=2737"
+    }
+   ]
+  },
+  {
+   "titulo": "Escritorio Gamer Raptor Glow Station SE RGB",
+   "url": "https://www.diamondcomputacion.com.ar/escritorio-gamer-raptor-glow-station-se-rgb/p",
+   "marca": "Raptor",
+   "categorias": [
+    "Sillas y Escritorios",
+    "Escritorios"
+   ],
+   "descripcion": "Escritorio Gamer Raptor Glow Station SE RGB. La superficie o estructura usa madera mdf. Mide 120 x 60 x 75 cm.\n\nMarca Raptor\n\nMedidas 120 x 60 x 75 cm\n\nMaterial de la tapa Madera MDF\n\nMaterial de la estructura Metal\n\nPasacables Sí\n\nRegulación de altura No\n\nSoporte para monitor No",
+   "caracteristicas": {
+    "Tipo de escritorio": "Gamer",
+    "Material de la tapa": "Madera MDF",
+    "Material de la estructura": "Metal",
+    "Color": "Negro",
+    "Medidas": "120 x 60 x 75 cm",
+    "Peso": "15 kg",
+    "IVA": "21%",
+    "Pasacables": "Sí",
+    "Soporte para monitor": "No",
+    "Soporte para CPU": "No",
+    "Gancho para auriculares": "Sí",
+    "Iluminación RGB": "Sí",
+    "Regulación de altura": "No",
+    "stockensucursal": "0"
+   },
+   "precio_desde": 149100.0,
+   "moneda": "ARS",
+   "disponible": false,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167076/0000000000418176000351252RAP-ESC-SE-RGB-005---1-.jpg?v=639172308177670000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167077/0000000000418176000251252RAP-ESC-SE-RGB-005---2-.jpg?v=639172308178030000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167078/0000000000418176000151251RAP-ESC-SE-RGB-005---3-.jpg?v=639172308178070000"
+   ],
+   "variantes": [
+    {
+     "sku": "418176",
+     "opciones": {},
+     "precio": 149100.0,
+     "precio_anterior": null,
+     "disponible": false,
+     "preorden": false,
+     "stock": 0,
+     "url": "https://www.diamondcomputacion.com.ar/escritorio-gamer-raptor-glow-station-se-rgb/p?skuId=2812"
+    }
+   ]
+  },
+  {
+   "titulo": "Escritorio Gamer Raptor Glow Station RGB",
+   "url": "https://www.diamondcomputacion.com.ar/escritorio-gamer-raptor-glow-station-rgb/p",
+   "marca": "Raptor",
+   "categorias": [
+    "Sillas y Escritorios",
+    "Escritorios"
+   ],
+   "descripcion": "Escritorio Gamer Raptor Glow Station RGB. La superficie o estructura usa madera mdf. Mide 120 x 60 x 75 cm.\n\nMarca Raptor\n\nMedidas 120 x 60 x 75 cm\n\nMaterial de la tapa Madera MDF\n\nMaterial de la estructura Metal\n\nPasacables Sí\n\nRegulación de altura No\n\nSoporte para monitor No",
+   "caracteristicas": {
+    "Tipo de escritorio": "Gamer",
+    "Material de la tapa": "Madera MDF",
+    "Material de la estructura": "Metal",
+    "Color": "Negro",
+    "Medidas": "120 x 60 x 75 cm",
+    "Peso": "15 kg",
+    "IVA": "21%",
+    "Pasacables": "Sí",
+    "Soporte para monitor": "No",
+    "Soporte para CPU": "No",
+    "Gancho para auriculares": "Sí",
+    "Iluminación RGB": "Sí",
+    "Regulación de altura": "No",
+    "stockensucursal": "0"
+   },
+   "precio_desde": 418600.0,
+   "moneda": "ARS",
+   "disponible": false,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167079/000000000041817753015RAP-ESC-SE-RGB-005---1-.jpg?v=639172309276970000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167080/0000000000418177000253100RAP-ESC-SE-RGB-005---3-.jpg?v=639172309276970000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167081/0000000000418177000353100RAP-ESC-SE-RGB-005---2-.jpg?v=639172309276970000"
+   ],
+   "variantes": [
+    {
+     "sku": "418177",
+     "opciones": {},
+     "precio": 418600.0,
+     "precio_anterior": null,
+     "disponible": false,
+     "preorden": false,
+     "stock": 0,
+     "url": "https://www.diamondcomputacion.com.ar/escritorio-gamer-raptor-glow-station-rgb/p?skuId=2803"
     }
    ]
   },
@@ -42492,7 +42584,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 99999,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/pasta-termica-raptor-ice-conductividad-8-3wm-k/p?skuId=1983"
     }
    ]
@@ -43626,7 +43718,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/mouse-intco-gamer-rgb-rdl-362/p?skuId=1937"
     }
    ]
@@ -57978,6 +58070,51 @@
    ]
   },
   {
+   "titulo": "SSD 120GB Netac SA500",
+   "url": "https://www.diamondcomputacion.com.ar/disco-solido-ssd-netac-sa500-120gb/p",
+   "marca": "Netac",
+   "categorias": [
+    "Componentes de PC",
+    "Discos Rígidos",
+    "Sólidos"
+   ],
+   "descripcion": "Renová tu PC o notebook con el Netac SA500. Este SSD se instala en una bahía de 2,5 pulgadas y usa una conexión SATA III.\n\nNetac SA500 es un SSD interno en formato 2.5 pulgadas con interfaz SATA III de 120 GB.\n\nAlcanza hasta 500 MB/s en lectura y 400 MB/s en escritura. Puede alojar el sistema, programas o archivos.\n\nMarca Netac\n\nModelo SA500\n\nInterfaz SATA III\n\nFactor de forma 2.5 pulgadas\n\nCapacidad 120 GB\n\nMáxima velocidad de lectura 500 MB/s\n\nMáxima velocidad de escritura 400 MB/s\n\nDimensiones 100 x 69.85 x 7 mm",
+   "caracteristicas": {
+    "Marca": "Netac",
+    "Interfaz": "SATA III",
+    "Garantía": "3 años",
+    "IVA": "10.5",
+    "Dimensiones": "100 x 69.85 x 7 mm",
+    "Factor de forma": "2.5 pulgadas",
+    "Máxima velocidad de lectura": "500MB/s",
+    "Máxima velocidad de escritura": "400MB/s",
+    "MTTF": "1.500.000 horas"
+   },
+   "precio_desde": 42000.0,
+   "moneda": "ARS",
+   "disponible": false,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/159587/50025120_1.jpg?v=638300437533130000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/159588/50025120_2.jpg?v=639294073957600000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/159589/50025120_3.jpg?v=639294073957670000"
+   ],
+   "variantes": [
+    {
+     "sku": "81101",
+     "opciones": {
+      "Capacidad": "120GB",
+      "stockensucursal": "0"
+     },
+     "precio": 42000.0,
+     "precio_anterior": null,
+     "disponible": false,
+     "preorden": false,
+     "stock": 0,
+     "url": "https://www.diamondcomputacion.com.ar/disco-solido-ssd-netac-sa500-120gb/p?skuId=953"
+    }
+   ]
+  },
+  {
    "titulo": "Cartucho Alternativo HP 21 XL",
    "url": "https://www.diamondcomputacion.com.ar/cartucho-alt-hp-21-xl/p",
    "marca": "Genérico",
@@ -62650,71 +62787,6 @@
      "preorden": false,
      "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/teclado-redragon-kumara-rgb-k552/p?skuId=327"
-    }
-   ]
-  },
-  {
-   "titulo": "Teclado Redragon Kumara K552 Rainbow Mecánico Switch Red",
-   "url": "https://www.diamondcomputacion.com.ar/teclado-redragon-kumara-rainbow-k552/p",
-   "marca": "Redragon",
-   "categorias": [
-    "Perifericos",
-    "Teclados"
-   ],
-   "descripcion": "Dejá más espacio para mover el mouse con el Redragon Kumara K552 Rainbow Mecánico Switch. Su formato TKL ocupa menos que un teclado completo y usa switches Redragon Red.\n\nTiene formato TKL, distribución en español, conexión USB.\n\nMarca Redragon\n\nModelo Kumara K552 Rainbow Mecánico Switch\n\nTipo de teclado Mecánico\n\nTamaño TKL\n\nIdioma Español\n\nTipo de switch Redragon Red\n\nTipo de conector USB\n\nInalámbrico No\n\nVariantes\n\nColores · Negro, Blanco",
-   "caracteristicas": {
-    "Garantía": "1 año",
-    "Tipo de switch": "Redragon Red",
-    "Operación": "Lineal",
-    "IVA": "10.5%",
-    "Inalámbrico": "No",
-    "Color del teclado": "Negro",
-    "Color de la retroiluminación": "Rainbow",
-    "Tipo de conector": "USB",
-    "Peso": "1060 g",
-    "Dimensiones": "375 x 155 x 43 mm",
-    "Tipo de teclado": "Mecánico",
-    "Idioma": "Español",
-    "Tamaño": "TKL",
-    "Reposa muñecas": "No",
-    "Resistente a salpicaduras": "Sí",
-    "Antighosting": "Sí",
-    "Rollover": "Full Key"
-   },
-   "precio_desde": 64600.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/156687/5643213125442_1.jpg?v=638024360891930000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/156688/5643213125442_2.jpg?v=639172953725600000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/156689/5643213125442_3.jpg?v=639172953725600000"
-   ],
-   "variantes": [
-    {
-     "sku": "5643213125442",
-     "opciones": {
-      "Color": "Negro",
-      "stockensucursal": "0"
-     },
-     "precio": 64600.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 100,
-     "url": "https://www.diamondcomputacion.com.ar/teclado-redragon-kumara-rainbow-k552/p?skuId=321"
-    },
-    {
-     "sku": "324565646313",
-     "opciones": {
-      "Color": "Blanco",
-      "stockensucursal": "0"
-     },
-     "precio": 65800.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 100,
-     "url": "https://www.diamondcomputacion.com.ar/teclado-redragon-kumara-rainbow-k552/p?skuId=322"
     }
    ]
   },
