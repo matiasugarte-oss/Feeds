@@ -18583,41 +18583,131 @@ Características:
       <g:id>3040-1</g:id>
       <g:item_group_id>10262143467834</g:item_group_id>
       <g:title>Bombacha Moldeadora de Cintura Alta Efecto Natural Pack x 4 - XL</g:title>
-      <g:description>.pd-wrap{font-family: 'Bricolage Grotesque', sans-serif;max-width:640px;margin:0 auto;color:#1a1a1a;line-height:1.6}.pd-wrap h1{font-size:1.6rem;font-weight:700;margin-bottom:0.75rem;line-height:1.2}.pd-wrap p{margin-bottom:1rem;font-size:1rem}.pd-wrap ul{padding-left:0;list-style:none;margin-bottom:1rem}.pd-wrap li{padding:0.5rem 0;font-size:1rem;border-bottom:1px solid #f0f0f0}.pd-wrap li:last-child{border-bottom:none}
+      <g:description>@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800;900&amp;display=swap');
 
-Más forma. Cero marcas.
+.mg-moldeadora {
 
-Sentite cómoda y favorecida durante todo el día. Su diseño suave se adapta a tus curvas, ayuda a definir tu silueta naturalmente y se mantiene discreto debajo de la ropa, sin la presión de una faja.
+--mg-green: #0D8B48;
 
-✓ No se marcan debajo de la ropa — ideales para jeans, vestidos, calzas y pantalones ajustados.
+--mg-dark: #222222;
 
-✓ Silueta definida — su diseño acompaña tu figura de forma natural.
+--mg-gray: #555555;
 
-✓ Comodidad durante todo el día — tela suave y flexible que no molesta.
+--mg-light: #f7f5f2; max-width: 900px; margin: 0 auto; padding: 48px 24px; font-family: 'Nunito', sans-serif; color: var(--mg-dark); line-height: 1.6;
 
-✓ Cintura alta y cómoda — se adapta a tu cuerpo sin comprimir de más.
+}
 
-Diseñadas para el uso real de todos los días: se adaptan a tus movimientos, mantienen su forma y siguen sintiéndose suaves lavado tras lavado.
+.mg-moldeadora h2,
 
-Porque no deberías tener que elegir entre verte favorecida y sentirte cómoda.
+.mg-moldeadora h3,
 
-Tu ropa puede quedarte mejor sin tener que apretarte más
+.mg-moldeadora h2 { margin: 0 0 14px; font-size: 34px; font-weight: 900; line-height: 1.2; letter-spacing: -.8px; color: var(--mg-dark);
 
-Hay bombachas cómodas que aplanan la figura y otras que definen, pero resultan incómodas después de unas horas.
+.mg-moldeadora h3 { margin: 0 0 12px; font-size: 24px; font-weight: 800; line-height: 1.3; color: var(--mg-dark);
 
-Este diseño combina lo que realmente buscás para todos los días
+.mg-moldeadora.mg-section { margin-bottom: 32px;
 
-✓ Terminaciones discretas que ayudan a evitar marcas
+/* ENCABEZADO */
 
-✓ Diseño que favorece tu silueta
+/* IMÁGENES */
 
-✓ Tela suave y flexible para moverte con comodidad
+.mg-moldeadora.mg-image { width: 100%; max-width: 650px; margin: 24px auto 30px; border-radius: 14px; overflow: hidden;
 
-✓ Pack x4 en colores esenciales y fáciles de combinar
+.mg-moldeadora.mg-image img { display: block; width: 100%; height: auto; margin: 0!important; border-radius: 14px; object-fit: cover;
 
-No es una bombacha común. Tampoco es una faja.
+/* SECCIONES DE TEXTO */
 
-Es la comodidad que querés, con una forma más favorecedora.</g:description>
+/* BENEFICIOS */
+
+.mg-moldeadora.mg-benefits { padding: 28px; background: var(--mg-light); border: 1px solid #eee9e3; border-radius: 16px;
+
+.mg-moldeadora.mg-benefits h3 { text-align: center; margin-bottom: 12px;
+
+.mg-moldeadora.mg-benefits-intro { text-align: center; margin-bottom: 22px;
+
+.mg-moldeadora.mg-checklist { display: grid; gap: 17px; padding: 0!important; margin: 0!important; list-style: none!important;
+
+.mg-moldeadora.mg-checklist li { display: flex; align-items: flex-start; gap: 12px; padding: 0!important; margin: 0!important; list-style: none!important; font-size: 15px; line-height: 1.5;
+
+.mg-moldeadora.mg-check-icon { display: flex; align-items: center; justify-content: center; width: 27px; height: 27px; min-width: 27px; background: #e4f0e7; color: var(--mg-green); border-radius: 50%;
+
+.mg-moldeadora.mg-check-icon svg { position: static!important; display: block!important; width: 17px!important; height: 17px!important; margin: 0!important;
+
+/* PACK DE CUATRO */
+
+.mg-moldeadora.mg-pack { text-align: center; padding: 26px 20px; background: #f6f7f6; border: 1px solid #e6e9e6; border-radius: 14px;
+
+.mg-moldeadora.mg-pack-number { font-size: 58px; font-weight: 900; line-height: 1; letter-spacing: -3px; color: var(--mg-green); margin-bottom: 12px;
+
+.mg-moldeadora.mg-pack h3 { margin-bottom: 8px;
+
+/* TALLES */
+
+.mg-moldeadora.mg-size-item { display: flex; align-items: center; justify-content: center; width: 84px; padding: 12px; border: 1px solid #d4e4d9; border-radius: 9px; background: #f3f8f4; color: var(--mg-green); font-size: 19px; font-weight: 900;
+
+/* ADVERTENCIA FINAL */
+
+.mg-moldeadora.mg-warning { position: relative; margin-top: 26px; padding: 18px 20px; background: #fff7f7; border: 1px solid #ecd2d2; border-left: 4px solid #b42323; border-radius: 8px; text-align: left;
+
+.mg-moldeadora.mg-warning-header { display: flex; align-items: center; gap: 12px; margin-bottom: 8px;
+
+.mg-moldeadora.mg-warning-icon { display: flex; align-items: center; justify-content: center; width: 38px; height: 38px; min-width: 38px; background: #f8e4e4; color: #b42323; border-radius: 50%;
+
+.mg-moldeadora.mg-warning-icon svg { position: static!important; display: block!important; width: 22px!important; height: 22px!important; margin: 0!important; flex-shrink: 0;
+
+.mg-moldeadora.mg-warning-heading { margin: 0!important; color: #a51f1f; font-size: 20px; line-height: 1.25; font-weight: 900;
+
+.mg-moldeadora.mg-warning small { display: block; margin-top: 8px; font-size: 11px; line-height: 1.4; color: #777;
+
+/* MOBILE */
+
+.mg-moldeadora.mg-section { margin-bottom: 26px;
+
+.mg-moldeadora.mg-image img { border-radius: 10px;
+
+.mg-moldeadora.mg-checklist li { font-size: 14px; gap: 10px;
+
+.mg-moldeadora.mg-pack-number { font-size: 48px;
+
+.mg-moldeadora.mg-warning-heading { font-size: 17px;
+
+Realzá tus curvas, no las costuras
+
+Disfrutá de una bombacha que acompaña tu figura, realza tus curvas y permanece discreta debajo de la ropa, sin la incomodidad de una faja tradicional.
+
+Usá tu ropa favorita sin preocuparte por las marcas
+
+Sus terminaciones discretas ayudan a evitar las líneas visibles debajo de vestidos, calzas y pantalones ajustados.
+
+Moldea sin la rigidez de una faja
+
+Su diseño de cintura alta acompaña tu silueta mientras su tejido flexible te permite moverte con comodidad.
+
+Efecto push-up natural. Diseño que favorece y acompaña tu figura.
+
+Cintura alta envolvente. Un ajuste cómodo que acompaña tu silueta.
+
+Suavidad al contacto con la piel. Una tela agradable para el uso diario.
+
+Libertad de movimiento. Tejido flexible que se adapta a tu cuerpo.
+
+Terminaciones discretas. Ideales para combinar con prendas ajustadas.
+
+Comodidad que podés disfrutar todos los días
+
+No necesitás esperar una ocasión especial para usarla. Su diseño combina comodidad y un ajuste favorecedor para acompañarte durante toda tu rutina.
+
+x4
+
+Cuatro bombachas, un solo pack
+
+Renová tu ropa interior con cuatro unidades en colores fáciles de combinar.
+
+Elegí tu talle
+
+XL
+
+X</g:description>
       <g:link>https://milgenialuruguay.com/products/ropa-interior-sin-costuras-con-efecto-push-up?variant=53277218341178</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/pack_4.jpg?v=1786067234</g:image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/1_65904caa-4507-430d-970b-d93834bec2d8.jpg?v=1786045692</g:additional_image_link>
@@ -18638,47 +18728,165 @@ Es la comodidad que querés, con una forma más favorecedora.</g:description>
       <g:mpn>3040-1</g:mpn>
       <g:condition>new</g:condition>
       <g:product_type>Ropa interior</g:product_type>
+      <g:color>var(--mg-green)</g:color>
       <g:size>XL</g:size>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-moldeadora * { box-sizing</g:attribute_name><g:attribute_value>border-box</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-moldeadora p { font-family</g:attribute_name><g:attribute_value>'Nunito', sans-serif</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-moldeadora p { margin</g:attribute_name><g:attribute_value>0; font-size: 16px; line-height: 1.65; color: var(--mg-gray)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-moldeadora strong { font-weight</g:attribute_name><g:attribute_value>800</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-moldeadora.mg-green { color</g:attribute_name><g:attribute_value>var(--mg-green)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-moldeadora.mg-hero { max-width</g:attribute_name><g:attribute_value>700px; margin: 0 auto 30px; text-align: center</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-moldeadora.mg-centered { max-width</g:attribute_name><g:attribute_value>700px; margin-left: auto; margin-right: auto; text-align: center</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-moldeadora.mg-checklist li</g:attribute_name><g:attribute_value>:before { display: none!important; content: none!important</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-moldeadora.mg-pack p { max-width</g:attribute_name><g:attribute_value>500px; margin: 0 auto</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-moldeadora.mg-sizes { padding-top</g:attribute_name><g:attribute_value>26px; border-top: 1px solid #e5e7e5; text-align: center</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-moldeadora.mg-size-options { display</g:attribute_name><g:attribute_value>flex; justify-content: center; gap: 12px; margin: 18px 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-moldeadora.mg-size-note { font-size</g:attribute_name><g:attribute_value>14px; max-width: 540px; margin: 0 auto</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-moldeadora.mg-warning p { margin</g:attribute_name><g:attribute_value>0; font-size: 14px; line-height: 1.5; color: #555</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>@media (max-width</g:attribute_name><g:attribute_value>600px) {</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-moldeadora { padding</g:attribute_name><g:attribute_value>38px 16px 48px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-moldeadora h2 { font-size</g:attribute_name><g:attribute_value>28px; letter-spacing: -.6px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-moldeadora h3 { font-size</g:attribute_name><g:attribute_value>22px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-moldeadora p { font-size</g:attribute_name><g:attribute_value>15px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-moldeadora.mg-hero { margin-bottom</g:attribute_name><g:attribute_value>24px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-moldeadora.mg-image { margin</g:attribute_name><g:attribute_value>20px auto 26px; border-radius: 10px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-moldeadora.mg-benefits { padding</g:attribute_name><g:attribute_value>22px 16px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-moldeadora.mg-checklist { gap</g:attribute_name><g:attribute_value>15px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-moldeadora.mg-check-icon { width</g:attribute_name><g:attribute_value>24px; height: 24px; min-width: 24px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-moldeadora.mg-pack { padding</g:attribute_name><g:attribute_value>22px 16px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-moldeadora.mg-warning { padding</g:attribute_name><g:attribute_value>15px 14px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-moldeadora.mg-warning p { font-size</g:attribute_name><g:attribute_value>13px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-moldeadora.mg-warning-icon { width</g:attribute_name><g:attribute_value>34px; height: 34px; min-width: 34px</g:attribute_value></g:product_detail>
     </item>
     <item>
       <g:id>3040-2</g:id>
       <g:item_group_id>10262143467834</g:item_group_id>
       <g:title>Bombacha Moldeadora de Cintura Alta Efecto Natural Pack x 4 - XXL</g:title>
-      <g:description>.pd-wrap{font-family: 'Bricolage Grotesque', sans-serif;max-width:640px;margin:0 auto;color:#1a1a1a;line-height:1.6}.pd-wrap h1{font-size:1.6rem;font-weight:700;margin-bottom:0.75rem;line-height:1.2}.pd-wrap p{margin-bottom:1rem;font-size:1rem}.pd-wrap ul{padding-left:0;list-style:none;margin-bottom:1rem}.pd-wrap li{padding:0.5rem 0;font-size:1rem;border-bottom:1px solid #f0f0f0}.pd-wrap li:last-child{border-bottom:none}
+      <g:description>@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800;900&amp;display=swap');
 
-Más forma. Cero marcas.
+.mg-moldeadora {
 
-Sentite cómoda y favorecida durante todo el día. Su diseño suave se adapta a tus curvas, ayuda a definir tu silueta naturalmente y se mantiene discreto debajo de la ropa, sin la presión de una faja.
+--mg-green: #0D8B48;
 
-✓ No se marcan debajo de la ropa — ideales para jeans, vestidos, calzas y pantalones ajustados.
+--mg-dark: #222222;
 
-✓ Silueta definida — su diseño acompaña tu figura de forma natural.
+--mg-gray: #555555;
 
-✓ Comodidad durante todo el día — tela suave y flexible que no molesta.
+--mg-light: #f7f5f2; max-width: 900px; margin: 0 auto; padding: 48px 24px; font-family: 'Nunito', sans-serif; color: var(--mg-dark); line-height: 1.6;
 
-✓ Cintura alta y cómoda — se adapta a tu cuerpo sin comprimir de más.
+}
 
-Diseñadas para el uso real de todos los días: se adaptan a tus movimientos, mantienen su forma y siguen sintiéndose suaves lavado tras lavado.
+.mg-moldeadora h2,
 
-Porque no deberías tener que elegir entre verte favorecida y sentirte cómoda.
+.mg-moldeadora h3,
 
-Tu ropa puede quedarte mejor sin tener que apretarte más
+.mg-moldeadora h2 { margin: 0 0 14px; font-size: 34px; font-weight: 900; line-height: 1.2; letter-spacing: -.8px; color: var(--mg-dark);
 
-Hay bombachas cómodas que aplanan la figura y otras que definen, pero resultan incómodas después de unas horas.
+.mg-moldeadora h3 { margin: 0 0 12px; font-size: 24px; font-weight: 800; line-height: 1.3; color: var(--mg-dark);
 
-Este diseño combina lo que realmente buscás para todos los días
+.mg-moldeadora.mg-section { margin-bottom: 32px;
 
-✓ Terminaciones discretas que ayudan a evitar marcas
+/* ENCABEZADO */
 
-✓ Diseño que favorece tu silueta
+/* IMÁGENES */
 
-✓ Tela suave y flexible para moverte con comodidad
+.mg-moldeadora.mg-image { width: 100%; max-width: 650px; margin: 24px auto 30px; border-radius: 14px; overflow: hidden;
 
-✓ Pack x4 en colores esenciales y fáciles de combinar
+.mg-moldeadora.mg-image img { display: block; width: 100%; height: auto; margin: 0!important; border-radius: 14px; object-fit: cover;
 
-No es una bombacha común. Tampoco es una faja.
+/* SECCIONES DE TEXTO */
 
-Es la comodidad que querés, con una forma más favorecedora.</g:description>
+/* BENEFICIOS */
+
+.mg-moldeadora.mg-benefits { padding: 28px; background: var(--mg-light); border: 1px solid #eee9e3; border-radius: 16px;
+
+.mg-moldeadora.mg-benefits h3 { text-align: center; margin-bottom: 12px;
+
+.mg-moldeadora.mg-benefits-intro { text-align: center; margin-bottom: 22px;
+
+.mg-moldeadora.mg-checklist { display: grid; gap: 17px; padding: 0!important; margin: 0!important; list-style: none!important;
+
+.mg-moldeadora.mg-checklist li { display: flex; align-items: flex-start; gap: 12px; padding: 0!important; margin: 0!important; list-style: none!important; font-size: 15px; line-height: 1.5;
+
+.mg-moldeadora.mg-check-icon { display: flex; align-items: center; justify-content: center; width: 27px; height: 27px; min-width: 27px; background: #e4f0e7; color: var(--mg-green); border-radius: 50%;
+
+.mg-moldeadora.mg-check-icon svg { position: static!important; display: block!important; width: 17px!important; height: 17px!important; margin: 0!important;
+
+/* PACK DE CUATRO */
+
+.mg-moldeadora.mg-pack { text-align: center; padding: 26px 20px; background: #f6f7f6; border: 1px solid #e6e9e6; border-radius: 14px;
+
+.mg-moldeadora.mg-pack-number { font-size: 58px; font-weight: 900; line-height: 1; letter-spacing: -3px; color: var(--mg-green); margin-bottom: 12px;
+
+.mg-moldeadora.mg-pack h3 { margin-bottom: 8px;
+
+/* TALLES */
+
+.mg-moldeadora.mg-size-item { display: flex; align-items: center; justify-content: center; width: 84px; padding: 12px; border: 1px solid #d4e4d9; border-radius: 9px; background: #f3f8f4; color: var(--mg-green); font-size: 19px; font-weight: 900;
+
+/* ADVERTENCIA FINAL */
+
+.mg-moldeadora.mg-warning { position: relative; margin-top: 26px; padding: 18px 20px; background: #fff7f7; border: 1px solid #ecd2d2; border-left: 4px solid #b42323; border-radius: 8px; text-align: left;
+
+.mg-moldeadora.mg-warning-header { display: flex; align-items: center; gap: 12px; margin-bottom: 8px;
+
+.mg-moldeadora.mg-warning-icon { display: flex; align-items: center; justify-content: center; width: 38px; height: 38px; min-width: 38px; background: #f8e4e4; color: #b42323; border-radius: 50%;
+
+.mg-moldeadora.mg-warning-icon svg { position: static!important; display: block!important; width: 22px!important; height: 22px!important; margin: 0!important; flex-shrink: 0;
+
+.mg-moldeadora.mg-warning-heading { margin: 0!important; color: #a51f1f; font-size: 20px; line-height: 1.25; font-weight: 900;
+
+.mg-moldeadora.mg-warning small { display: block; margin-top: 8px; font-size: 11px; line-height: 1.4; color: #777;
+
+/* MOBILE */
+
+.mg-moldeadora.mg-section { margin-bottom: 26px;
+
+.mg-moldeadora.mg-image img { border-radius: 10px;
+
+.mg-moldeadora.mg-checklist li { font-size: 14px; gap: 10px;
+
+.mg-moldeadora.mg-pack-number { font-size: 48px;
+
+.mg-moldeadora.mg-warning-heading { font-size: 17px;
+
+Realzá tus curvas, no las costuras
+
+Disfrutá de una bombacha que acompaña tu figura, realza tus curvas y permanece discreta debajo de la ropa, sin la incomodidad de una faja tradicional.
+
+Usá tu ropa favorita sin preocuparte por las marcas
+
+Sus terminaciones discretas ayudan a evitar las líneas visibles debajo de vestidos, calzas y pantalones ajustados.
+
+Moldea sin la rigidez de una faja
+
+Su diseño de cintura alta acompaña tu silueta mientras su tejido flexible te permite moverte con comodidad.
+
+Efecto push-up natural. Diseño que favorece y acompaña tu figura.
+
+Cintura alta envolvente. Un ajuste cómodo que acompaña tu silueta.
+
+Suavidad al contacto con la piel. Una tela agradable para el uso diario.
+
+Libertad de movimiento. Tejido flexible que se adapta a tu cuerpo.
+
+Terminaciones discretas. Ideales para combinar con prendas ajustadas.
+
+Comodidad que podés disfrutar todos los días
+
+No necesitás esperar una ocasión especial para usarla. Su diseño combina comodidad y un ajuste favorecedor para acompañarte durante toda tu rutina.
+
+x4
+
+Cuatro bombachas, un solo pack
+
+Renová tu ropa interior con cuatro unidades en colores fáciles de combinar.
+
+Elegí tu talle
+
+XL
+
+X</g:description>
       <g:link>https://milgenialuruguay.com/products/ropa-interior-sin-costuras-con-efecto-push-up?variant=53277219127610</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/pack_4.jpg?v=1786067234</g:image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/1_65904caa-4507-430d-970b-d93834bec2d8.jpg?v=1786045692</g:additional_image_link>
@@ -18699,7 +18907,35 @@ Es la comodidad que querés, con una forma más favorecedora.</g:description>
       <g:mpn>3040-2</g:mpn>
       <g:condition>new</g:condition>
       <g:product_type>Ropa interior</g:product_type>
+      <g:color>var(--mg-green)</g:color>
       <g:size>XXL</g:size>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-moldeadora * { box-sizing</g:attribute_name><g:attribute_value>border-box</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-moldeadora p { font-family</g:attribute_name><g:attribute_value>'Nunito', sans-serif</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-moldeadora p { margin</g:attribute_name><g:attribute_value>0; font-size: 16px; line-height: 1.65; color: var(--mg-gray)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-moldeadora strong { font-weight</g:attribute_name><g:attribute_value>800</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-moldeadora.mg-green { color</g:attribute_name><g:attribute_value>var(--mg-green)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-moldeadora.mg-hero { max-width</g:attribute_name><g:attribute_value>700px; margin: 0 auto 30px; text-align: center</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-moldeadora.mg-centered { max-width</g:attribute_name><g:attribute_value>700px; margin-left: auto; margin-right: auto; text-align: center</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-moldeadora.mg-checklist li</g:attribute_name><g:attribute_value>:before { display: none!important; content: none!important</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-moldeadora.mg-pack p { max-width</g:attribute_name><g:attribute_value>500px; margin: 0 auto</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-moldeadora.mg-sizes { padding-top</g:attribute_name><g:attribute_value>26px; border-top: 1px solid #e5e7e5; text-align: center</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-moldeadora.mg-size-options { display</g:attribute_name><g:attribute_value>flex; justify-content: center; gap: 12px; margin: 18px 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-moldeadora.mg-size-note { font-size</g:attribute_name><g:attribute_value>14px; max-width: 540px; margin: 0 auto</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-moldeadora.mg-warning p { margin</g:attribute_name><g:attribute_value>0; font-size: 14px; line-height: 1.5; color: #555</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>@media (max-width</g:attribute_name><g:attribute_value>600px) {</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-moldeadora { padding</g:attribute_name><g:attribute_value>38px 16px 48px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-moldeadora h2 { font-size</g:attribute_name><g:attribute_value>28px; letter-spacing: -.6px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-moldeadora h3 { font-size</g:attribute_name><g:attribute_value>22px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-moldeadora p { font-size</g:attribute_name><g:attribute_value>15px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-moldeadora.mg-hero { margin-bottom</g:attribute_name><g:attribute_value>24px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-moldeadora.mg-image { margin</g:attribute_name><g:attribute_value>20px auto 26px; border-radius: 10px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-moldeadora.mg-benefits { padding</g:attribute_name><g:attribute_value>22px 16px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-moldeadora.mg-checklist { gap</g:attribute_name><g:attribute_value>15px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-moldeadora.mg-check-icon { width</g:attribute_name><g:attribute_value>24px; height: 24px; min-width: 24px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-moldeadora.mg-pack { padding</g:attribute_name><g:attribute_value>22px 16px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-moldeadora.mg-warning { padding</g:attribute_name><g:attribute_value>15px 14px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-moldeadora.mg-warning p { font-size</g:attribute_name><g:attribute_value>13px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-moldeadora.mg-warning-icon { width</g:attribute_name><g:attribute_value>34px; height: 34px; min-width: 34px</g:attribute_value></g:product_detail>
     </item>
     <item>
       <g:id>2906-0</g:id>
@@ -118856,65 +119092,175 @@ Características:
       <g:id>2089-3</g:id>
       <g:item_group_id>9472553287994</g:item_group_id>
       <g:title>Pack x4 Bóxers Ultra Suaves Elastizados - S</g:title>
-      <g:description>.bx-wrap { font-family: 'Bricolage Grotesque', sans-serif; color: #1a1a1a; max-width: 680px; margin: 0 auto; padding: 0 16px; }.bx-wrap h1 { font-size: 2rem; font-weight: 700; line-height: 1.2; margin-bottom: 20px; }.bx-wrap ul { list-style: none; padding: 0; margin: 0 0 24px 0; }.bx-wrap ul li { padding: 10px 0; border-bottom: 1px solid #ebebeb; font-size: 1rem; line-height: 1.5; }.bx-wrap ul li:last-child { border-bottom: none; }.bx-wrap.colores { display: flex; gap: 10px; margin: 4px 0 0 0; }.bx-wrap.color-dot { width: 18px; height: 18px; border-radius: 50%; border: 1px solid #ccc; display: inline-block; }.bx-wrap table { width: 100%; border-collapse: collapse; font-size: 0.88rem; margin-bottom: 8px; }.bx-wrap th { background: #f4f4f4; padding: 8px 10px; text-align: left; font-weight: 600; }.bx-wrap td { padding: 8px 10px; border-bottom: 1px solid #ebebeb; }.bx-wrap.aviso { font-size: 0.85rem; color: #555; margin-top: 8px; }.bx-wrap.cierre { margin-top: 28px; font-size: 0.97rem; line-height: 1.6; border-top: 1px solid #ebebeb; padding-top: 20px; }
+      <g:description>@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800;900&amp;display=swap');
 
-4 Boxers que cambian tu cajón para siempre
+.mg-boxers {
 
-Cero roce en la entrepierna — diseño ergonómico que se mueve con vos, no contra vos.
+--mg-green: #0D8B48;
 
-Liviano y transpirable todo el día — microfibra que no retiene calor ni humedad.
+--mg-dark: #202020;
 
-Ajusta sin apretar ni marcar — lo ponés a la mañana y te olvidás que lo tenés puesto.
+--mg-gray: #555555;
 
-Pack completo de una vez — azul, negro, rojo y gris. Los cuatro esenciales, en un solo pedido.
+--mg-light: #f6f7f6; max-width: 900px; margin: 0 auto; padding: 48px 24px; font-family: 'Nunito', sans-serif; color: var(--mg-dark); line-height: 1.6;
 
-Talles, medidas y cuidado
+}
+
+.mg-boxers h2,
+
+.mg-boxers h3,
+
+.mg-boxers h2 { margin: 0 0 14px; font-size: 32px; font-weight: 900; line-height: 1.2; color: var(--mg-dark); letter-spacing: -.8px;
+
+.mg-boxers h3 { margin: 0 0 10px; font-size: 23px; font-weight: 800; line-height: 1.3; color: var(--mg-dark);
+
+/* ENCABEZADO */
+
+/* BENEFICIOS */
+
+.mg-boxers.mg-checklist { display: grid; gap: 15px; margin: 0!important; padding: 0!important; list-style: none!important;
+
+.mg-boxers.mg-checklist li { display: flex; align-items: flex-start; gap: 12px; margin: 0!important; padding: 0!important; list-style: none!important; font-size: 15px; line-height: 1.5;
+
+.mg-boxers.mg-checklist svg { display: block; width: 22px; height: 22px; flex-shrink: 0; color: var(--mg-green); margin-top: 1px;
+
+/* SECCIONES CENTRADAS */
+
+/* COLORES */
+
+.mg-boxers.mg-color-item { display: flex; flex-direction: column; align-items: center; gap: 7px; font-size: 13px; font-weight: 700;
+
+/* TABLA DE TALLES */
+
+.mg-boxers.mg-size-guide &gt; p { text-align: center; margin-bottom: 18px;
+
+.mg-boxers.mg-table { width: 100%; border-collapse: collapse; table-layout: fixed; margin: 0!important; font-size: 14px;
+
+.mg-boxers.mg-table th { background: var(--mg-green); color: #ffffff; padding: 13px 7px; font-size: 13px; font-weight: 800; text-align: center; line-height: 1.3; border: none; vertical-align: middle;
+
+.mg-boxers.mg-table td { text-align: center; padding: 14px 5px; border: none; border-bottom: 1px solid #e4e7e4; color: var(--mg-dark); vertical-align: middle;
+
+/* COMPOSICIÓN Y CUIDADOS */
+
+/* ADVERTENCIA FINAL */
+
+.mg-boxers.mg-warning { position: relative; margin-top: 26px; padding: 18px 20px; background: #fff7f7; border: 1px solid #ecd2d2; border-left: 4px solid #b42323; border-radius: 8px; text-align: left;
+
+.mg-boxers.mg-warning-icon { display: flex; align-items: center; justify-content: center; width: 38px; height: 38px; min-width: 38px; background: #f8e4e4; color: #b42323; border-radius: 50%;
+
+.mg-boxers.mg-warning-icon svg { position: static!important; display: block!important; width: 22px!important; height: 22px!important; margin: 0!important; flex-shrink: 0;
+
+.mg-boxers.mg-warning-heading { margin: 0!important; font-family: 'Nunito', sans-serif; color: #a51f1f; font-size: 20px; line-height: 1.25; font-weight: 900;
+
+/* MOBILE */
+
+.mg-boxers.mg-warning-heading { font-size: 17px;
+
+Tan cómodos que te olvidás de que los llevás puestos
+
+Dejá de acomodarte el bóxer a cada rato. Disfrutá de una tela suave, liviana y elastizada que acompaña tus movimientos durante todo el día.
+
+Se adaptan a vos, no al revés
+
+Suavidad en cada movimiento. Tejido agradable al contacto con la piel.
+
+Mayor libertad de movimiento. Tela flexible que acompaña tu cuerpo sin la rigidez de otros tejidos.
+
+Livianos y transpirables. Diseñados para brindar una sensación de frescura durante tu rutina.
+
+Cintura elastizada. Un ajuste flexible para disfrutar de mayor comodidad.
+
+Del trabajo al gimnasio
+
+Para trabajar, entrenar, caminar o descansar en casa. Su diseño flexible y liviano los convierte en una excelente opción para acompañarte en cualquier momento de tu rutina.
+
+Renovar tu ropa interior nunca fue tan fácil
+
+Cuatro bóxers, cuatro colores esenciales. Todo en un mismo pack.
+
+Negro
+
+Gris
+
+Azul
+
+Rojo
+
+El pack incluye los cuatro colores. No se pueden seleccionar individualmente.
+
+Encontrá tu talle ideal
+
+Antes de comprar, compará estas medidas con las de un bóxer que ya uses habitualmente.
 
 Talle
 
-Cintura (reposo)
+Cintura en reposo
 
-Pierna (reposo)
+Pierna en reposo
 
-Cadera (estirada)
+Cadera estirada
 
-Pierna (estirada)
+Pierna estirada
 
 M
 
 34 cm
 
-17 cm hasta 46 cm hasta 27 cm
+17 cm
+
+46 cm
+
+27 cm
 
 L
 
 35,5 cm
 
-18,5 cm hasta 48 cm hasta 29 cm
+18,5 cm
+
+48 cm
+
+29 cm
 
 XL
 
 38 cm
 
-21 cm hasta 50 cm hasta 31 cm
+21 cm
+
+50 cm
+
+31 cm
 
 XXL
 
 40,5 cm
 
-23,5 cm hasta 53 cm hasta 34 cm
+23,5 cm
 
-Recomendamos comparar las medidas con una prenda que ya uses para elegir el talle correcto. La tela tiene elasticidad, pero el talle justo hace la diferencia.
+53 cm
 
-Composición: 92% polyester / 8% spandex.
+Las medidas estiradas corresponden a los valores máximos indicados. Si tenés dudas sobre tu talle o necesitás las medidas del talle S, consultanos antes de comprar.
 
-Colores del pack: azul, negro, rojo y gris (no se puede elegir colores — el pack siempre incluye los cuatro).
+Composición y cuidados
 
-Lavado: máquina a máximo 30 °C, centrifugado suave. Sin cloro, sin secadora — secar al aire libre y a la sombra. No planchar.
+Cuidados: no utilizar cloro, secadora ni plancha. Secar al aire libre y a la sombra.
 
-Sin cambio ni devolución por razones de higiene. Si tenés dudas sobre el talle, escribinos antes de comprar.
+Sin cambios ni devoluciones voluntarias
 
-Envío a todo Uruguay. Si tenés dudas sobre el talle, escribinos — te ayudamos a elegir el correcto antes de que lo pidas.</g:description>
+Por higiene, elegí cuidadosamente tu talle antes de comprar.
+
+Características:
+- .mg-boxers * { box-sizing: border-box
+- .mg-boxers p { font-family: 'Nunito', sans-serif
+- .mg-boxers p { margin: 0; font-size: 16px; color: var(--mg-gray); line-height: 1.65
+- .mg-boxers strong { font-weight: 800
+- .mg-boxers.mg-green { color: var(--mg-green)
+- .mg-boxers.mg-section { margin-bottom: 32px
+- .mg-boxers.mg-hero { text-align: center; max-width: 680px; margin: 0 auto 32px
+- .mg-boxers.mg-benefits { background: var(--mg-light); padding: 26px; border-radius: 14px
+- .mg-boxers.mg-benefits h3 { text-align: center; margin-bottom: 20px
+- .mg-boxers.mg-checklist li: :before { content: none!impo</g:description>
       <g:link>https://milgenialuruguay.com/products/pack-de-4-boxer-de-fibra-de-bambu?variant=52148804976954</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/b472153c-7652-4240-9909-c3b700ba1a14.png?v=1790192040</g:image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/tabla_talles-0891d36e-b6f3-4d69-bb93-e6e13082c610.png?v=1790002569</g:additional_image_link>
@@ -118929,71 +119275,213 @@ Envío a todo Uruguay. Si tenés dudas sobre el talle, escribinos — te ayudamo
       <g:mpn>2089-3</g:mpn>
       <g:condition>new</g:condition>
       <g:product_type>Ropa interior</g:product_type>
+      <g:color>var(--mg-green)</g:color>
       <g:size>S</g:size>
+      <g:material>92% poliéster y 8% spandex</g:material>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-boxers * { box-sizing</g:attribute_name><g:attribute_value>border-box</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-boxers p { font-family</g:attribute_name><g:attribute_value>'Nunito', sans-serif</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-boxers p { margin</g:attribute_name><g:attribute_value>0; font-size: 16px; color: var(--mg-gray); line-height: 1.65</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-boxers strong { font-weight</g:attribute_name><g:attribute_value>800</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-boxers.mg-green { color</g:attribute_name><g:attribute_value>var(--mg-green)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-boxers.mg-section { margin-bottom</g:attribute_name><g:attribute_value>32px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-boxers.mg-hero { text-align</g:attribute_name><g:attribute_value>center; max-width: 680px; margin: 0 auto 32px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-boxers.mg-benefits { background</g:attribute_name><g:attribute_value>var(--mg-light); padding: 26px; border-radius: 14px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-boxers.mg-benefits h3 { text-align</g:attribute_name><g:attribute_value>center; margin-bottom: 20px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-boxers.mg-checklist li</g:attribute_name><g:attribute_value>:before { content: none!important; display: none!important</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-boxers.mg-centered { text-align</g:attribute_name><g:attribute_value>center; max-width: 700px; margin-left: auto; margin-right: auto</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-boxers.mg-colors { display</g:attribute_name><g:attribute_value>flex; justify-content: center; gap: 24px; margin: 24px 0 14px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-boxers.mg-color-circle { width</g:attribute_name><g:attribute_value>42px; height: 42px; border-radius: 50%; border: 1px solid rgba(0,0,0,.08)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-boxers.mg-color-note { font-size</g:attribute_name><g:attribute_value>13px; color: #666</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-boxers.mg-size-guide { border-top</g:attribute_name><g:attribute_value>1px solid #e5e7e5; padding-top: 30px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-boxers.mg-size-guide h3 { text-align</g:attribute_name><g:attribute_value>center</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-boxers.mg-table-wrap { width</g:attribute_name><g:attribute_value>100%; overflow-x: auto; border: 1px solid #e1e5e2; border-radius: 10px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-boxers.mg-table th</g:attribute_name><g:attribute_value>first-child { width: 13%</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-boxers.mg-table td</g:attribute_name><g:attribute_value>first-child { font-weight: 900; color: var(--mg-green)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-boxers.mg-table tbody tr</g:attribute_name><g:attribute_value>nth-child(even) { background: #f5f8f6</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-boxers.mg-table-note { margin-top</g:attribute_name><g:attribute_value>12px; text-align: center; font-size: 13px; color: #666</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-boxers.mg-details { padding</g:attribute_name><g:attribute_value>20px; background: var(--mg-light); border-radius: 12px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-boxers.mg-details h3 { font-size</g:attribute_name><g:attribute_value>19px; margin-bottom: 12px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-boxers.mg-details p { font-size</g:attribute_name><g:attribute_value>14px; margin-bottom: 10px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-boxers.mg-details p</g:attribute_name><g:attribute_value>last-child { margin-bottom: 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-boxers.mg-warning-header { display</g:attribute_name><g:attribute_value>flex; align-items: center; gap: 12px; margin-bottom: 8px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-boxers.mg-warning p { margin</g:attribute_name><g:attribute_value>0; font-size: 14px; line-height: 1.5; color: #555</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-boxers.mg-warning small { display</g:attribute_name><g:attribute_value>block; margin-top: 8px; font-size: 11px; line-height: 1.4; color: #777</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>@media (max-width</g:attribute_name><g:attribute_value>600px) {</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-boxers { padding</g:attribute_name><g:attribute_value>38px 16px 48px</g:attribute_value></g:product_detail>
     </item>
     <item>
       <g:id>2089-4</g:id>
       <g:item_group_id>9472553287994</g:item_group_id>
       <g:title>Pack x4 Bóxers Ultra Suaves Elastizados - M</g:title>
-      <g:description>.bx-wrap { font-family: 'Bricolage Grotesque', sans-serif; color: #1a1a1a; max-width: 680px; margin: 0 auto; padding: 0 16px; }.bx-wrap h1 { font-size: 2rem; font-weight: 700; line-height: 1.2; margin-bottom: 20px; }.bx-wrap ul { list-style: none; padding: 0; margin: 0 0 24px 0; }.bx-wrap ul li { padding: 10px 0; border-bottom: 1px solid #ebebeb; font-size: 1rem; line-height: 1.5; }.bx-wrap ul li:last-child { border-bottom: none; }.bx-wrap.colores { display: flex; gap: 10px; margin: 4px 0 0 0; }.bx-wrap.color-dot { width: 18px; height: 18px; border-radius: 50%; border: 1px solid #ccc; display: inline-block; }.bx-wrap table { width: 100%; border-collapse: collapse; font-size: 0.88rem; margin-bottom: 8px; }.bx-wrap th { background: #f4f4f4; padding: 8px 10px; text-align: left; font-weight: 600; }.bx-wrap td { padding: 8px 10px; border-bottom: 1px solid #ebebeb; }.bx-wrap.aviso { font-size: 0.85rem; color: #555; margin-top: 8px; }.bx-wrap.cierre { margin-top: 28px; font-size: 0.97rem; line-height: 1.6; border-top: 1px solid #ebebeb; padding-top: 20px; }
+      <g:description>@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800;900&amp;display=swap');
 
-4 Boxers que cambian tu cajón para siempre
+.mg-boxers {
 
-Cero roce en la entrepierna — diseño ergonómico que se mueve con vos, no contra vos.
+--mg-green: #0D8B48;
 
-Liviano y transpirable todo el día — microfibra que no retiene calor ni humedad.
+--mg-dark: #202020;
 
-Ajusta sin apretar ni marcar — lo ponés a la mañana y te olvidás que lo tenés puesto.
+--mg-gray: #555555;
 
-Pack completo de una vez — azul, negro, rojo y gris. Los cuatro esenciales, en un solo pedido.
+--mg-light: #f6f7f6; max-width: 900px; margin: 0 auto; padding: 48px 24px; font-family: 'Nunito', sans-serif; color: var(--mg-dark); line-height: 1.6;
 
-Talles, medidas y cuidado
+}
+
+.mg-boxers h2,
+
+.mg-boxers h3,
+
+.mg-boxers h2 { margin: 0 0 14px; font-size: 32px; font-weight: 900; line-height: 1.2; color: var(--mg-dark); letter-spacing: -.8px;
+
+.mg-boxers h3 { margin: 0 0 10px; font-size: 23px; font-weight: 800; line-height: 1.3; color: var(--mg-dark);
+
+/* ENCABEZADO */
+
+/* BENEFICIOS */
+
+.mg-boxers.mg-checklist { display: grid; gap: 15px; margin: 0!important; padding: 0!important; list-style: none!important;
+
+.mg-boxers.mg-checklist li { display: flex; align-items: flex-start; gap: 12px; margin: 0!important; padding: 0!important; list-style: none!important; font-size: 15px; line-height: 1.5;
+
+.mg-boxers.mg-checklist svg { display: block; width: 22px; height: 22px; flex-shrink: 0; color: var(--mg-green); margin-top: 1px;
+
+/* SECCIONES CENTRADAS */
+
+/* COLORES */
+
+.mg-boxers.mg-color-item { display: flex; flex-direction: column; align-items: center; gap: 7px; font-size: 13px; font-weight: 700;
+
+/* TABLA DE TALLES */
+
+.mg-boxers.mg-size-guide &gt; p { text-align: center; margin-bottom: 18px;
+
+.mg-boxers.mg-table { width: 100%; border-collapse: collapse; table-layout: fixed; margin: 0!important; font-size: 14px;
+
+.mg-boxers.mg-table th { background: var(--mg-green); color: #ffffff; padding: 13px 7px; font-size: 13px; font-weight: 800; text-align: center; line-height: 1.3; border: none; vertical-align: middle;
+
+.mg-boxers.mg-table td { text-align: center; padding: 14px 5px; border: none; border-bottom: 1px solid #e4e7e4; color: var(--mg-dark); vertical-align: middle;
+
+/* COMPOSICIÓN Y CUIDADOS */
+
+/* ADVERTENCIA FINAL */
+
+.mg-boxers.mg-warning { position: relative; margin-top: 26px; padding: 18px 20px; background: #fff7f7; border: 1px solid #ecd2d2; border-left: 4px solid #b42323; border-radius: 8px; text-align: left;
+
+.mg-boxers.mg-warning-icon { display: flex; align-items: center; justify-content: center; width: 38px; height: 38px; min-width: 38px; background: #f8e4e4; color: #b42323; border-radius: 50%;
+
+.mg-boxers.mg-warning-icon svg { position: static!important; display: block!important; width: 22px!important; height: 22px!important; margin: 0!important; flex-shrink: 0;
+
+.mg-boxers.mg-warning-heading { margin: 0!important; font-family: 'Nunito', sans-serif; color: #a51f1f; font-size: 20px; line-height: 1.25; font-weight: 900;
+
+/* MOBILE */
+
+.mg-boxers.mg-warning-heading { font-size: 17px;
+
+Tan cómodos que te olvidás de que los llevás puestos
+
+Dejá de acomodarte el bóxer a cada rato. Disfrutá de una tela suave, liviana y elastizada que acompaña tus movimientos durante todo el día.
+
+Se adaptan a vos, no al revés
+
+Suavidad en cada movimiento. Tejido agradable al contacto con la piel.
+
+Mayor libertad de movimiento. Tela flexible que acompaña tu cuerpo sin la rigidez de otros tejidos.
+
+Livianos y transpirables. Diseñados para brindar una sensación de frescura durante tu rutina.
+
+Cintura elastizada. Un ajuste flexible para disfrutar de mayor comodidad.
+
+Del trabajo al gimnasio
+
+Para trabajar, entrenar, caminar o descansar en casa. Su diseño flexible y liviano los convierte en una excelente opción para acompañarte en cualquier momento de tu rutina.
+
+Renovar tu ropa interior nunca fue tan fácil
+
+Cuatro bóxers, cuatro colores esenciales. Todo en un mismo pack.
+
+Negro
+
+Gris
+
+Azul
+
+Rojo
+
+El pack incluye los cuatro colores. No se pueden seleccionar individualmente.
+
+Encontrá tu talle ideal
+
+Antes de comprar, compará estas medidas con las de un bóxer que ya uses habitualmente.
 
 Talle
 
-Cintura (reposo)
+Cintura en reposo
 
-Pierna (reposo)
+Pierna en reposo
 
-Cadera (estirada)
+Cadera estirada
 
-Pierna (estirada)
+Pierna estirada
 
 M
 
 34 cm
 
-17 cm hasta 46 cm hasta 27 cm
+17 cm
+
+46 cm
+
+27 cm
 
 L
 
 35,5 cm
 
-18,5 cm hasta 48 cm hasta 29 cm
+18,5 cm
+
+48 cm
+
+29 cm
 
 XL
 
 38 cm
 
-21 cm hasta 50 cm hasta 31 cm
+21 cm
+
+50 cm
+
+31 cm
 
 XXL
 
 40,5 cm
 
-23,5 cm hasta 53 cm hasta 34 cm
+23,5 cm
 
-Recomendamos comparar las medidas con una prenda que ya uses para elegir el talle correcto. La tela tiene elasticidad, pero el talle justo hace la diferencia.
+53 cm
 
-Composición: 92% polyester / 8% spandex.
+Las medidas estiradas corresponden a los valores máximos indicados. Si tenés dudas sobre tu talle o necesitás las medidas del talle S, consultanos antes de comprar.
 
-Colores del pack: azul, negro, rojo y gris (no se puede elegir colores — el pack siempre incluye los cuatro).
+Composición y cuidados
 
-Lavado: máquina a máximo 30 °C, centrifugado suave. Sin cloro, sin secadora — secar al aire libre y a la sombra. No planchar.
+Cuidados: no utilizar cloro, secadora ni plancha. Secar al aire libre y a la sombra.
 
-Sin cambio ni devolución por razones de higiene. Si tenés dudas sobre el talle, escribinos antes de comprar.
+Sin cambios ni devoluciones voluntarias
 
-Envío a todo Uruguay. Si tenés dudas sobre el talle, escribinos — te ayudamos a elegir el correcto antes de que lo pidas.</g:description>
+Por higiene, elegí cuidadosamente tu talle antes de comprar.
+
+Características:
+- .mg-boxers * { box-sizing: border-box
+- .mg-boxers p { font-family: 'Nunito', sans-serif
+- .mg-boxers p { margin: 0; font-size: 16px; color: var(--mg-gray); line-height: 1.65
+- .mg-boxers strong { font-weight: 800
+- .mg-boxers.mg-green { color: var(--mg-green)
+- .mg-boxers.mg-section { margin-bottom: 32px
+- .mg-boxers.mg-hero { text-align: center; max-width: 680px; margin: 0 auto 32px
+- .mg-boxers.mg-benefits { background: var(--mg-light); padding: 26px; border-radius: 14px
+- .mg-boxers.mg-benefits h3 { text-align: center; margin-bottom: 20px
+- .mg-boxers.mg-checklist li: :before { content: none!impo</g:description>
       <g:link>https://milgenialuruguay.com/products/pack-de-4-boxer-de-fibra-de-bambu?variant=52148804878650</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/b472153c-7652-4240-9909-c3b700ba1a14.png?v=1790192040</g:image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/tabla_talles-0891d36e-b6f3-4d69-bb93-e6e13082c610.png?v=1790002569</g:additional_image_link>
@@ -119008,71 +119496,213 @@ Envío a todo Uruguay. Si tenés dudas sobre el talle, escribinos — te ayudamo
       <g:mpn>2089-4</g:mpn>
       <g:condition>new</g:condition>
       <g:product_type>Ropa interior</g:product_type>
+      <g:color>var(--mg-green)</g:color>
       <g:size>M</g:size>
+      <g:material>92% poliéster y 8% spandex</g:material>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-boxers * { box-sizing</g:attribute_name><g:attribute_value>border-box</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-boxers p { font-family</g:attribute_name><g:attribute_value>'Nunito', sans-serif</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-boxers p { margin</g:attribute_name><g:attribute_value>0; font-size: 16px; color: var(--mg-gray); line-height: 1.65</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-boxers strong { font-weight</g:attribute_name><g:attribute_value>800</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-boxers.mg-green { color</g:attribute_name><g:attribute_value>var(--mg-green)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-boxers.mg-section { margin-bottom</g:attribute_name><g:attribute_value>32px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-boxers.mg-hero { text-align</g:attribute_name><g:attribute_value>center; max-width: 680px; margin: 0 auto 32px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-boxers.mg-benefits { background</g:attribute_name><g:attribute_value>var(--mg-light); padding: 26px; border-radius: 14px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-boxers.mg-benefits h3 { text-align</g:attribute_name><g:attribute_value>center; margin-bottom: 20px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-boxers.mg-checklist li</g:attribute_name><g:attribute_value>:before { content: none!important; display: none!important</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-boxers.mg-centered { text-align</g:attribute_name><g:attribute_value>center; max-width: 700px; margin-left: auto; margin-right: auto</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-boxers.mg-colors { display</g:attribute_name><g:attribute_value>flex; justify-content: center; gap: 24px; margin: 24px 0 14px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-boxers.mg-color-circle { width</g:attribute_name><g:attribute_value>42px; height: 42px; border-radius: 50%; border: 1px solid rgba(0,0,0,.08)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-boxers.mg-color-note { font-size</g:attribute_name><g:attribute_value>13px; color: #666</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-boxers.mg-size-guide { border-top</g:attribute_name><g:attribute_value>1px solid #e5e7e5; padding-top: 30px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-boxers.mg-size-guide h3 { text-align</g:attribute_name><g:attribute_value>center</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-boxers.mg-table-wrap { width</g:attribute_name><g:attribute_value>100%; overflow-x: auto; border: 1px solid #e1e5e2; border-radius: 10px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-boxers.mg-table th</g:attribute_name><g:attribute_value>first-child { width: 13%</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-boxers.mg-table td</g:attribute_name><g:attribute_value>first-child { font-weight: 900; color: var(--mg-green)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-boxers.mg-table tbody tr</g:attribute_name><g:attribute_value>nth-child(even) { background: #f5f8f6</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-boxers.mg-table-note { margin-top</g:attribute_name><g:attribute_value>12px; text-align: center; font-size: 13px; color: #666</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-boxers.mg-details { padding</g:attribute_name><g:attribute_value>20px; background: var(--mg-light); border-radius: 12px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-boxers.mg-details h3 { font-size</g:attribute_name><g:attribute_value>19px; margin-bottom: 12px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-boxers.mg-details p { font-size</g:attribute_name><g:attribute_value>14px; margin-bottom: 10px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-boxers.mg-details p</g:attribute_name><g:attribute_value>last-child { margin-bottom: 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-boxers.mg-warning-header { display</g:attribute_name><g:attribute_value>flex; align-items: center; gap: 12px; margin-bottom: 8px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-boxers.mg-warning p { margin</g:attribute_name><g:attribute_value>0; font-size: 14px; line-height: 1.5; color: #555</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-boxers.mg-warning small { display</g:attribute_name><g:attribute_value>block; margin-top: 8px; font-size: 11px; line-height: 1.4; color: #777</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>@media (max-width</g:attribute_name><g:attribute_value>600px) {</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-boxers { padding</g:attribute_name><g:attribute_value>38px 16px 48px</g:attribute_value></g:product_detail>
     </item>
     <item>
       <g:id>2089-5</g:id>
       <g:item_group_id>9472553287994</g:item_group_id>
       <g:title>Pack x4 Bóxers Ultra Suaves Elastizados - L</g:title>
-      <g:description>.bx-wrap { font-family: 'Bricolage Grotesque', sans-serif; color: #1a1a1a; max-width: 680px; margin: 0 auto; padding: 0 16px; }.bx-wrap h1 { font-size: 2rem; font-weight: 700; line-height: 1.2; margin-bottom: 20px; }.bx-wrap ul { list-style: none; padding: 0; margin: 0 0 24px 0; }.bx-wrap ul li { padding: 10px 0; border-bottom: 1px solid #ebebeb; font-size: 1rem; line-height: 1.5; }.bx-wrap ul li:last-child { border-bottom: none; }.bx-wrap.colores { display: flex; gap: 10px; margin: 4px 0 0 0; }.bx-wrap.color-dot { width: 18px; height: 18px; border-radius: 50%; border: 1px solid #ccc; display: inline-block; }.bx-wrap table { width: 100%; border-collapse: collapse; font-size: 0.88rem; margin-bottom: 8px; }.bx-wrap th { background: #f4f4f4; padding: 8px 10px; text-align: left; font-weight: 600; }.bx-wrap td { padding: 8px 10px; border-bottom: 1px solid #ebebeb; }.bx-wrap.aviso { font-size: 0.85rem; color: #555; margin-top: 8px; }.bx-wrap.cierre { margin-top: 28px; font-size: 0.97rem; line-height: 1.6; border-top: 1px solid #ebebeb; padding-top: 20px; }
+      <g:description>@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800;900&amp;display=swap');
 
-4 Boxers que cambian tu cajón para siempre
+.mg-boxers {
 
-Cero roce en la entrepierna — diseño ergonómico que se mueve con vos, no contra vos.
+--mg-green: #0D8B48;
 
-Liviano y transpirable todo el día — microfibra que no retiene calor ni humedad.
+--mg-dark: #202020;
 
-Ajusta sin apretar ni marcar — lo ponés a la mañana y te olvidás que lo tenés puesto.
+--mg-gray: #555555;
 
-Pack completo de una vez — azul, negro, rojo y gris. Los cuatro esenciales, en un solo pedido.
+--mg-light: #f6f7f6; max-width: 900px; margin: 0 auto; padding: 48px 24px; font-family: 'Nunito', sans-serif; color: var(--mg-dark); line-height: 1.6;
 
-Talles, medidas y cuidado
+}
+
+.mg-boxers h2,
+
+.mg-boxers h3,
+
+.mg-boxers h2 { margin: 0 0 14px; font-size: 32px; font-weight: 900; line-height: 1.2; color: var(--mg-dark); letter-spacing: -.8px;
+
+.mg-boxers h3 { margin: 0 0 10px; font-size: 23px; font-weight: 800; line-height: 1.3; color: var(--mg-dark);
+
+/* ENCABEZADO */
+
+/* BENEFICIOS */
+
+.mg-boxers.mg-checklist { display: grid; gap: 15px; margin: 0!important; padding: 0!important; list-style: none!important;
+
+.mg-boxers.mg-checklist li { display: flex; align-items: flex-start; gap: 12px; margin: 0!important; padding: 0!important; list-style: none!important; font-size: 15px; line-height: 1.5;
+
+.mg-boxers.mg-checklist svg { display: block; width: 22px; height: 22px; flex-shrink: 0; color: var(--mg-green); margin-top: 1px;
+
+/* SECCIONES CENTRADAS */
+
+/* COLORES */
+
+.mg-boxers.mg-color-item { display: flex; flex-direction: column; align-items: center; gap: 7px; font-size: 13px; font-weight: 700;
+
+/* TABLA DE TALLES */
+
+.mg-boxers.mg-size-guide &gt; p { text-align: center; margin-bottom: 18px;
+
+.mg-boxers.mg-table { width: 100%; border-collapse: collapse; table-layout: fixed; margin: 0!important; font-size: 14px;
+
+.mg-boxers.mg-table th { background: var(--mg-green); color: #ffffff; padding: 13px 7px; font-size: 13px; font-weight: 800; text-align: center; line-height: 1.3; border: none; vertical-align: middle;
+
+.mg-boxers.mg-table td { text-align: center; padding: 14px 5px; border: none; border-bottom: 1px solid #e4e7e4; color: var(--mg-dark); vertical-align: middle;
+
+/* COMPOSICIÓN Y CUIDADOS */
+
+/* ADVERTENCIA FINAL */
+
+.mg-boxers.mg-warning { position: relative; margin-top: 26px; padding: 18px 20px; background: #fff7f7; border: 1px solid #ecd2d2; border-left: 4px solid #b42323; border-radius: 8px; text-align: left;
+
+.mg-boxers.mg-warning-icon { display: flex; align-items: center; justify-content: center; width: 38px; height: 38px; min-width: 38px; background: #f8e4e4; color: #b42323; border-radius: 50%;
+
+.mg-boxers.mg-warning-icon svg { position: static!important; display: block!important; width: 22px!important; height: 22px!important; margin: 0!important; flex-shrink: 0;
+
+.mg-boxers.mg-warning-heading { margin: 0!important; font-family: 'Nunito', sans-serif; color: #a51f1f; font-size: 20px; line-height: 1.25; font-weight: 900;
+
+/* MOBILE */
+
+.mg-boxers.mg-warning-heading { font-size: 17px;
+
+Tan cómodos que te olvidás de que los llevás puestos
+
+Dejá de acomodarte el bóxer a cada rato. Disfrutá de una tela suave, liviana y elastizada que acompaña tus movimientos durante todo el día.
+
+Se adaptan a vos, no al revés
+
+Suavidad en cada movimiento. Tejido agradable al contacto con la piel.
+
+Mayor libertad de movimiento. Tela flexible que acompaña tu cuerpo sin la rigidez de otros tejidos.
+
+Livianos y transpirables. Diseñados para brindar una sensación de frescura durante tu rutina.
+
+Cintura elastizada. Un ajuste flexible para disfrutar de mayor comodidad.
+
+Del trabajo al gimnasio
+
+Para trabajar, entrenar, caminar o descansar en casa. Su diseño flexible y liviano los convierte en una excelente opción para acompañarte en cualquier momento de tu rutina.
+
+Renovar tu ropa interior nunca fue tan fácil
+
+Cuatro bóxers, cuatro colores esenciales. Todo en un mismo pack.
+
+Negro
+
+Gris
+
+Azul
+
+Rojo
+
+El pack incluye los cuatro colores. No se pueden seleccionar individualmente.
+
+Encontrá tu talle ideal
+
+Antes de comprar, compará estas medidas con las de un bóxer que ya uses habitualmente.
 
 Talle
 
-Cintura (reposo)
+Cintura en reposo
 
-Pierna (reposo)
+Pierna en reposo
 
-Cadera (estirada)
+Cadera estirada
 
-Pierna (estirada)
+Pierna estirada
 
 M
 
 34 cm
 
-17 cm hasta 46 cm hasta 27 cm
+17 cm
+
+46 cm
+
+27 cm
 
 L
 
 35,5 cm
 
-18,5 cm hasta 48 cm hasta 29 cm
+18,5 cm
+
+48 cm
+
+29 cm
 
 XL
 
 38 cm
 
-21 cm hasta 50 cm hasta 31 cm
+21 cm
+
+50 cm
+
+31 cm
 
 XXL
 
 40,5 cm
 
-23,5 cm hasta 53 cm hasta 34 cm
+23,5 cm
 
-Recomendamos comparar las medidas con una prenda que ya uses para elegir el talle correcto. La tela tiene elasticidad, pero el talle justo hace la diferencia.
+53 cm
 
-Composición: 92% polyester / 8% spandex.
+Las medidas estiradas corresponden a los valores máximos indicados. Si tenés dudas sobre tu talle o necesitás las medidas del talle S, consultanos antes de comprar.
 
-Colores del pack: azul, negro, rojo y gris (no se puede elegir colores — el pack siempre incluye los cuatro).
+Composición y cuidados
 
-Lavado: máquina a máximo 30 °C, centrifugado suave. Sin cloro, sin secadora — secar al aire libre y a la sombra. No planchar.
+Cuidados: no utilizar cloro, secadora ni plancha. Secar al aire libre y a la sombra.
 
-Sin cambio ni devolución por razones de higiene. Si tenés dudas sobre el talle, escribinos antes de comprar.
+Sin cambios ni devoluciones voluntarias
 
-Envío a todo Uruguay. Si tenés dudas sobre el talle, escribinos — te ayudamos a elegir el correcto antes de que lo pidas.</g:description>
+Por higiene, elegí cuidadosamente tu talle antes de comprar.
+
+Características:
+- .mg-boxers * { box-sizing: border-box
+- .mg-boxers p { font-family: 'Nunito', sans-serif
+- .mg-boxers p { margin: 0; font-size: 16px; color: var(--mg-gray); line-height: 1.65
+- .mg-boxers strong { font-weight: 800
+- .mg-boxers.mg-green { color: var(--mg-green)
+- .mg-boxers.mg-section { margin-bottom: 32px
+- .mg-boxers.mg-hero { text-align: center; max-width: 680px; margin: 0 auto 32px
+- .mg-boxers.mg-benefits { background: var(--mg-light); padding: 26px; border-radius: 14px
+- .mg-boxers.mg-benefits h3 { text-align: center; margin-bottom: 20px
+- .mg-boxers.mg-checklist li: :before { content: none!impo</g:description>
       <g:link>https://milgenialuruguay.com/products/pack-de-4-boxer-de-fibra-de-bambu?variant=52161504870714</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/b472153c-7652-4240-9909-c3b700ba1a14.png?v=1790192040</g:image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/tabla_talles-0891d36e-b6f3-4d69-bb93-e6e13082c610.png?v=1790002569</g:additional_image_link>
@@ -119087,78 +119717,220 @@ Envío a todo Uruguay. Si tenés dudas sobre el talle, escribinos — te ayudamo
       <g:mpn>2089-5</g:mpn>
       <g:condition>new</g:condition>
       <g:product_type>Ropa interior</g:product_type>
+      <g:color>var(--mg-green)</g:color>
       <g:size>L</g:size>
+      <g:material>92% poliéster y 8% spandex</g:material>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-boxers * { box-sizing</g:attribute_name><g:attribute_value>border-box</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-boxers p { font-family</g:attribute_name><g:attribute_value>'Nunito', sans-serif</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-boxers p { margin</g:attribute_name><g:attribute_value>0; font-size: 16px; color: var(--mg-gray); line-height: 1.65</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-boxers strong { font-weight</g:attribute_name><g:attribute_value>800</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-boxers.mg-green { color</g:attribute_name><g:attribute_value>var(--mg-green)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-boxers.mg-section { margin-bottom</g:attribute_name><g:attribute_value>32px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-boxers.mg-hero { text-align</g:attribute_name><g:attribute_value>center; max-width: 680px; margin: 0 auto 32px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-boxers.mg-benefits { background</g:attribute_name><g:attribute_value>var(--mg-light); padding: 26px; border-radius: 14px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-boxers.mg-benefits h3 { text-align</g:attribute_name><g:attribute_value>center; margin-bottom: 20px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-boxers.mg-checklist li</g:attribute_name><g:attribute_value>:before { content: none!important; display: none!important</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-boxers.mg-centered { text-align</g:attribute_name><g:attribute_value>center; max-width: 700px; margin-left: auto; margin-right: auto</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-boxers.mg-colors { display</g:attribute_name><g:attribute_value>flex; justify-content: center; gap: 24px; margin: 24px 0 14px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-boxers.mg-color-circle { width</g:attribute_name><g:attribute_value>42px; height: 42px; border-radius: 50%; border: 1px solid rgba(0,0,0,.08)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-boxers.mg-color-note { font-size</g:attribute_name><g:attribute_value>13px; color: #666</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-boxers.mg-size-guide { border-top</g:attribute_name><g:attribute_value>1px solid #e5e7e5; padding-top: 30px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-boxers.mg-size-guide h3 { text-align</g:attribute_name><g:attribute_value>center</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-boxers.mg-table-wrap { width</g:attribute_name><g:attribute_value>100%; overflow-x: auto; border: 1px solid #e1e5e2; border-radius: 10px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-boxers.mg-table th</g:attribute_name><g:attribute_value>first-child { width: 13%</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-boxers.mg-table td</g:attribute_name><g:attribute_value>first-child { font-weight: 900; color: var(--mg-green)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-boxers.mg-table tbody tr</g:attribute_name><g:attribute_value>nth-child(even) { background: #f5f8f6</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-boxers.mg-table-note { margin-top</g:attribute_name><g:attribute_value>12px; text-align: center; font-size: 13px; color: #666</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-boxers.mg-details { padding</g:attribute_name><g:attribute_value>20px; background: var(--mg-light); border-radius: 12px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-boxers.mg-details h3 { font-size</g:attribute_name><g:attribute_value>19px; margin-bottom: 12px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-boxers.mg-details p { font-size</g:attribute_name><g:attribute_value>14px; margin-bottom: 10px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-boxers.mg-details p</g:attribute_name><g:attribute_value>last-child { margin-bottom: 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-boxers.mg-warning-header { display</g:attribute_name><g:attribute_value>flex; align-items: center; gap: 12px; margin-bottom: 8px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-boxers.mg-warning p { margin</g:attribute_name><g:attribute_value>0; font-size: 14px; line-height: 1.5; color: #555</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-boxers.mg-warning small { display</g:attribute_name><g:attribute_value>block; margin-top: 8px; font-size: 11px; line-height: 1.4; color: #777</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>@media (max-width</g:attribute_name><g:attribute_value>600px) {</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-boxers { padding</g:attribute_name><g:attribute_value>38px 16px 48px</g:attribute_value></g:product_detail>
     </item>
     <item>
       <g:id>2089-2</g:id>
       <g:item_group_id>9472553287994</g:item_group_id>
       <g:title>Pack x4 Bóxers Ultra Suaves Elastizados - XL</g:title>
-      <g:description>.bx-wrap { font-family: 'Bricolage Grotesque', sans-serif; color: #1a1a1a; max-width: 680px; margin: 0 auto; padding: 0 16px; }.bx-wrap h1 { font-size: 2rem; font-weight: 700; line-height: 1.2; margin-bottom: 20px; }.bx-wrap ul { list-style: none; padding: 0; margin: 0 0 24px 0; }.bx-wrap ul li { padding: 10px 0; border-bottom: 1px solid #ebebeb; font-size: 1rem; line-height: 1.5; }.bx-wrap ul li:last-child { border-bottom: none; }.bx-wrap.colores { display: flex; gap: 10px; margin: 4px 0 0 0; }.bx-wrap.color-dot { width: 18px; height: 18px; border-radius: 50%; border: 1px solid #ccc; display: inline-block; }.bx-wrap table { width: 100%; border-collapse: collapse; font-size: 0.88rem; margin-bottom: 8px; }.bx-wrap th { background: #f4f4f4; padding: 8px 10px; text-align: left; font-weight: 600; }.bx-wrap td { padding: 8px 10px; border-bottom: 1px solid #ebebeb; }.bx-wrap.aviso { font-size: 0.85rem; color: #555; margin-top: 8px; }.bx-wrap.cierre { margin-top: 28px; font-size: 0.97rem; line-height: 1.6; border-top: 1px solid #ebebeb; padding-top: 20px; }
+      <g:description>@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800;900&amp;display=swap');
 
-4 Boxers que cambian tu cajón para siempre
+.mg-boxers {
 
-Cero roce en la entrepierna — diseño ergonómico que se mueve con vos, no contra vos.
+--mg-green: #0D8B48;
 
-Liviano y transpirable todo el día — microfibra que no retiene calor ni humedad.
+--mg-dark: #202020;
 
-Ajusta sin apretar ni marcar — lo ponés a la mañana y te olvidás que lo tenés puesto.
+--mg-gray: #555555;
 
-Pack completo de una vez — azul, negro, rojo y gris. Los cuatro esenciales, en un solo pedido.
+--mg-light: #f6f7f6; max-width: 900px; margin: 0 auto; padding: 48px 24px; font-family: 'Nunito', sans-serif; color: var(--mg-dark); line-height: 1.6;
 
-Talles, medidas y cuidado
+}
+
+.mg-boxers h2,
+
+.mg-boxers h3,
+
+.mg-boxers h2 { margin: 0 0 14px; font-size: 32px; font-weight: 900; line-height: 1.2; color: var(--mg-dark); letter-spacing: -.8px;
+
+.mg-boxers h3 { margin: 0 0 10px; font-size: 23px; font-weight: 800; line-height: 1.3; color: var(--mg-dark);
+
+/* ENCABEZADO */
+
+/* BENEFICIOS */
+
+.mg-boxers.mg-checklist { display: grid; gap: 15px; margin: 0!important; padding: 0!important; list-style: none!important;
+
+.mg-boxers.mg-checklist li { display: flex; align-items: flex-start; gap: 12px; margin: 0!important; padding: 0!important; list-style: none!important; font-size: 15px; line-height: 1.5;
+
+.mg-boxers.mg-checklist svg { display: block; width: 22px; height: 22px; flex-shrink: 0; color: var(--mg-green); margin-top: 1px;
+
+/* SECCIONES CENTRADAS */
+
+/* COLORES */
+
+.mg-boxers.mg-color-item { display: flex; flex-direction: column; align-items: center; gap: 7px; font-size: 13px; font-weight: 700;
+
+/* TABLA DE TALLES */
+
+.mg-boxers.mg-size-guide &gt; p { text-align: center; margin-bottom: 18px;
+
+.mg-boxers.mg-table { width: 100%; border-collapse: collapse; table-layout: fixed; margin: 0!important; font-size: 14px;
+
+.mg-boxers.mg-table th { background: var(--mg-green); color: #ffffff; padding: 13px 7px; font-size: 13px; font-weight: 800; text-align: center; line-height: 1.3; border: none; vertical-align: middle;
+
+.mg-boxers.mg-table td { text-align: center; padding: 14px 5px; border: none; border-bottom: 1px solid #e4e7e4; color: var(--mg-dark); vertical-align: middle;
+
+/* COMPOSICIÓN Y CUIDADOS */
+
+/* ADVERTENCIA FINAL */
+
+.mg-boxers.mg-warning { position: relative; margin-top: 26px; padding: 18px 20px; background: #fff7f7; border: 1px solid #ecd2d2; border-left: 4px solid #b42323; border-radius: 8px; text-align: left;
+
+.mg-boxers.mg-warning-icon { display: flex; align-items: center; justify-content: center; width: 38px; height: 38px; min-width: 38px; background: #f8e4e4; color: #b42323; border-radius: 50%;
+
+.mg-boxers.mg-warning-icon svg { position: static!important; display: block!important; width: 22px!important; height: 22px!important; margin: 0!important; flex-shrink: 0;
+
+.mg-boxers.mg-warning-heading { margin: 0!important; font-family: 'Nunito', sans-serif; color: #a51f1f; font-size: 20px; line-height: 1.25; font-weight: 900;
+
+/* MOBILE */
+
+.mg-boxers.mg-warning-heading { font-size: 17px;
+
+Tan cómodos que te olvidás de que los llevás puestos
+
+Dejá de acomodarte el bóxer a cada rato. Disfrutá de una tela suave, liviana y elastizada que acompaña tus movimientos durante todo el día.
+
+Se adaptan a vos, no al revés
+
+Suavidad en cada movimiento. Tejido agradable al contacto con la piel.
+
+Mayor libertad de movimiento. Tela flexible que acompaña tu cuerpo sin la rigidez de otros tejidos.
+
+Livianos y transpirables. Diseñados para brindar una sensación de frescura durante tu rutina.
+
+Cintura elastizada. Un ajuste flexible para disfrutar de mayor comodidad.
+
+Del trabajo al gimnasio
+
+Para trabajar, entrenar, caminar o descansar en casa. Su diseño flexible y liviano los convierte en una excelente opción para acompañarte en cualquier momento de tu rutina.
+
+Renovar tu ropa interior nunca fue tan fácil
+
+Cuatro bóxers, cuatro colores esenciales. Todo en un mismo pack.
+
+Negro
+
+Gris
+
+Azul
+
+Rojo
+
+El pack incluye los cuatro colores. No se pueden seleccionar individualmente.
+
+Encontrá tu talle ideal
+
+Antes de comprar, compará estas medidas con las de un bóxer que ya uses habitualmente.
 
 Talle
 
-Cintura (reposo)
+Cintura en reposo
 
-Pierna (reposo)
+Pierna en reposo
 
-Cadera (estirada)
+Cadera estirada
 
-Pierna (estirada)
+Pierna estirada
 
 M
 
 34 cm
 
-17 cm hasta 46 cm hasta 27 cm
+17 cm
+
+46 cm
+
+27 cm
 
 L
 
 35,5 cm
 
-18,5 cm hasta 48 cm hasta 29 cm
+18,5 cm
+
+48 cm
+
+29 cm
 
 XL
 
 38 cm
 
-21 cm hasta 50 cm hasta 31 cm
+21 cm
+
+50 cm
+
+31 cm
 
 XXL
 
 40,5 cm
 
-23,5 cm hasta 53 cm hasta 34 cm
+23,5 cm
 
-Recomendamos comparar las medidas con una prenda que ya uses para elegir el talle correcto. La tela tiene elasticidad, pero el talle justo hace la diferencia.
+53 cm
 
-Composición: 92% polyester / 8% spandex.
+Las medidas estiradas corresponden a los valores máximos indicados. Si tenés dudas sobre tu talle o necesitás las medidas del talle S, consultanos antes de comprar.
 
-Colores del pack: azul, negro, rojo y gris (no se puede elegir colores — el pack siempre incluye los cuatro).
+Composición y cuidados
 
-Lavado: máquina a máximo 30 °C, centrifugado suave. Sin cloro, sin secadora — secar al aire libre y a la sombra. No planchar.
+Cuidados: no utilizar cloro, secadora ni plancha. Secar al aire libre y a la sombra.
 
-Sin cambio ni devolución por razones de higiene. Si tenés dudas sobre el talle, escribinos antes de comprar.
+Sin cambios ni devoluciones voluntarias
 
-Envío a todo Uruguay. Si tenés dudas sobre el talle, escribinos — te ayudamos a elegir el correcto antes de que lo pidas.</g:description>
+Por higiene, elegí cuidadosamente tu talle antes de comprar.
+
+Características:
+- .mg-boxers * { box-sizing: border-box
+- .mg-boxers p { font-family: 'Nunito', sans-serif
+- .mg-boxers p { margin: 0; font-size: 16px; color: var(--mg-gray); line-height: 1.65
+- .mg-boxers strong { font-weight: 800
+- .mg-boxers.mg-green { color: var(--mg-green)
+- .mg-boxers.mg-section { margin-bottom: 32px
+- .mg-boxers.mg-hero { text-align: center; max-width: 680px; margin: 0 auto 32px
+- .mg-boxers.mg-benefits { background: var(--mg-light); padding: 26px; border-radius: 14px
+- .mg-boxers.mg-benefits h3 { text-align: center; margin-bottom: 20px
+- .mg-boxers.mg-checklist li: :before { content: none!impo</g:description>
       <g:link>https://milgenialuruguay.com/products/pack-de-4-boxer-de-fibra-de-bambu?variant=49512281243962</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/b472153c-7652-4240-9909-c3b700ba1a14.png?v=1790192040</g:image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/tabla_talles-0891d36e-b6f3-4d69-bb93-e6e13082c610.png?v=1790002569</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/infografia-36610084-c835-4756-9e40-ccf0e3373c17.png?v=1790002570</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/flat_lay-d5601d9a-07b7-46ea-9222-0df707cc305f.png?v=1790002570</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/detalle-2175f0c5-ad17-43f4-94c9-75a102501ca0.png?v=1790002570</g:additional_image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>1190.00 UYU</g:price>
       <g:sale_price>990.00 UYU</g:sale_price>
       <g:brand>MilGenial Uruguay</g:brand>
@@ -119166,71 +119938,213 @@ Envío a todo Uruguay. Si tenés dudas sobre el talle, escribinos — te ayudamo
       <g:mpn>2089-2</g:mpn>
       <g:condition>new</g:condition>
       <g:product_type>Ropa interior</g:product_type>
+      <g:color>var(--mg-green)</g:color>
       <g:size>XL</g:size>
+      <g:material>92% poliéster y 8% spandex</g:material>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-boxers * { box-sizing</g:attribute_name><g:attribute_value>border-box</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-boxers p { font-family</g:attribute_name><g:attribute_value>'Nunito', sans-serif</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-boxers p { margin</g:attribute_name><g:attribute_value>0; font-size: 16px; color: var(--mg-gray); line-height: 1.65</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-boxers strong { font-weight</g:attribute_name><g:attribute_value>800</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-boxers.mg-green { color</g:attribute_name><g:attribute_value>var(--mg-green)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-boxers.mg-section { margin-bottom</g:attribute_name><g:attribute_value>32px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-boxers.mg-hero { text-align</g:attribute_name><g:attribute_value>center; max-width: 680px; margin: 0 auto 32px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-boxers.mg-benefits { background</g:attribute_name><g:attribute_value>var(--mg-light); padding: 26px; border-radius: 14px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-boxers.mg-benefits h3 { text-align</g:attribute_name><g:attribute_value>center; margin-bottom: 20px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-boxers.mg-checklist li</g:attribute_name><g:attribute_value>:before { content: none!important; display: none!important</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-boxers.mg-centered { text-align</g:attribute_name><g:attribute_value>center; max-width: 700px; margin-left: auto; margin-right: auto</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-boxers.mg-colors { display</g:attribute_name><g:attribute_value>flex; justify-content: center; gap: 24px; margin: 24px 0 14px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-boxers.mg-color-circle { width</g:attribute_name><g:attribute_value>42px; height: 42px; border-radius: 50%; border: 1px solid rgba(0,0,0,.08)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-boxers.mg-color-note { font-size</g:attribute_name><g:attribute_value>13px; color: #666</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-boxers.mg-size-guide { border-top</g:attribute_name><g:attribute_value>1px solid #e5e7e5; padding-top: 30px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-boxers.mg-size-guide h3 { text-align</g:attribute_name><g:attribute_value>center</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-boxers.mg-table-wrap { width</g:attribute_name><g:attribute_value>100%; overflow-x: auto; border: 1px solid #e1e5e2; border-radius: 10px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-boxers.mg-table th</g:attribute_name><g:attribute_value>first-child { width: 13%</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-boxers.mg-table td</g:attribute_name><g:attribute_value>first-child { font-weight: 900; color: var(--mg-green)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-boxers.mg-table tbody tr</g:attribute_name><g:attribute_value>nth-child(even) { background: #f5f8f6</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-boxers.mg-table-note { margin-top</g:attribute_name><g:attribute_value>12px; text-align: center; font-size: 13px; color: #666</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-boxers.mg-details { padding</g:attribute_name><g:attribute_value>20px; background: var(--mg-light); border-radius: 12px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-boxers.mg-details h3 { font-size</g:attribute_name><g:attribute_value>19px; margin-bottom: 12px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-boxers.mg-details p { font-size</g:attribute_name><g:attribute_value>14px; margin-bottom: 10px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-boxers.mg-details p</g:attribute_name><g:attribute_value>last-child { margin-bottom: 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-boxers.mg-warning-header { display</g:attribute_name><g:attribute_value>flex; align-items: center; gap: 12px; margin-bottom: 8px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-boxers.mg-warning p { margin</g:attribute_name><g:attribute_value>0; font-size: 14px; line-height: 1.5; color: #555</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-boxers.mg-warning small { display</g:attribute_name><g:attribute_value>block; margin-top: 8px; font-size: 11px; line-height: 1.4; color: #777</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>@media (max-width</g:attribute_name><g:attribute_value>600px) {</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-boxers { padding</g:attribute_name><g:attribute_value>38px 16px 48px</g:attribute_value></g:product_detail>
     </item>
     <item>
       <g:id>2089-1</g:id>
       <g:item_group_id>9472553287994</g:item_group_id>
       <g:title>Pack x4 Bóxers Ultra Suaves Elastizados - XXL</g:title>
-      <g:description>.bx-wrap { font-family: 'Bricolage Grotesque', sans-serif; color: #1a1a1a; max-width: 680px; margin: 0 auto; padding: 0 16px; }.bx-wrap h1 { font-size: 2rem; font-weight: 700; line-height: 1.2; margin-bottom: 20px; }.bx-wrap ul { list-style: none; padding: 0; margin: 0 0 24px 0; }.bx-wrap ul li { padding: 10px 0; border-bottom: 1px solid #ebebeb; font-size: 1rem; line-height: 1.5; }.bx-wrap ul li:last-child { border-bottom: none; }.bx-wrap.colores { display: flex; gap: 10px; margin: 4px 0 0 0; }.bx-wrap.color-dot { width: 18px; height: 18px; border-radius: 50%; border: 1px solid #ccc; display: inline-block; }.bx-wrap table { width: 100%; border-collapse: collapse; font-size: 0.88rem; margin-bottom: 8px; }.bx-wrap th { background: #f4f4f4; padding: 8px 10px; text-align: left; font-weight: 600; }.bx-wrap td { padding: 8px 10px; border-bottom: 1px solid #ebebeb; }.bx-wrap.aviso { font-size: 0.85rem; color: #555; margin-top: 8px; }.bx-wrap.cierre { margin-top: 28px; font-size: 0.97rem; line-height: 1.6; border-top: 1px solid #ebebeb; padding-top: 20px; }
+      <g:description>@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800;900&amp;display=swap');
 
-4 Boxers que cambian tu cajón para siempre
+.mg-boxers {
 
-Cero roce en la entrepierna — diseño ergonómico que se mueve con vos, no contra vos.
+--mg-green: #0D8B48;
 
-Liviano y transpirable todo el día — microfibra que no retiene calor ni humedad.
+--mg-dark: #202020;
 
-Ajusta sin apretar ni marcar — lo ponés a la mañana y te olvidás que lo tenés puesto.
+--mg-gray: #555555;
 
-Pack completo de una vez — azul, negro, rojo y gris. Los cuatro esenciales, en un solo pedido.
+--mg-light: #f6f7f6; max-width: 900px; margin: 0 auto; padding: 48px 24px; font-family: 'Nunito', sans-serif; color: var(--mg-dark); line-height: 1.6;
 
-Talles, medidas y cuidado
+}
+
+.mg-boxers h2,
+
+.mg-boxers h3,
+
+.mg-boxers h2 { margin: 0 0 14px; font-size: 32px; font-weight: 900; line-height: 1.2; color: var(--mg-dark); letter-spacing: -.8px;
+
+.mg-boxers h3 { margin: 0 0 10px; font-size: 23px; font-weight: 800; line-height: 1.3; color: var(--mg-dark);
+
+/* ENCABEZADO */
+
+/* BENEFICIOS */
+
+.mg-boxers.mg-checklist { display: grid; gap: 15px; margin: 0!important; padding: 0!important; list-style: none!important;
+
+.mg-boxers.mg-checklist li { display: flex; align-items: flex-start; gap: 12px; margin: 0!important; padding: 0!important; list-style: none!important; font-size: 15px; line-height: 1.5;
+
+.mg-boxers.mg-checklist svg { display: block; width: 22px; height: 22px; flex-shrink: 0; color: var(--mg-green); margin-top: 1px;
+
+/* SECCIONES CENTRADAS */
+
+/* COLORES */
+
+.mg-boxers.mg-color-item { display: flex; flex-direction: column; align-items: center; gap: 7px; font-size: 13px; font-weight: 700;
+
+/* TABLA DE TALLES */
+
+.mg-boxers.mg-size-guide &gt; p { text-align: center; margin-bottom: 18px;
+
+.mg-boxers.mg-table { width: 100%; border-collapse: collapse; table-layout: fixed; margin: 0!important; font-size: 14px;
+
+.mg-boxers.mg-table th { background: var(--mg-green); color: #ffffff; padding: 13px 7px; font-size: 13px; font-weight: 800; text-align: center; line-height: 1.3; border: none; vertical-align: middle;
+
+.mg-boxers.mg-table td { text-align: center; padding: 14px 5px; border: none; border-bottom: 1px solid #e4e7e4; color: var(--mg-dark); vertical-align: middle;
+
+/* COMPOSICIÓN Y CUIDADOS */
+
+/* ADVERTENCIA FINAL */
+
+.mg-boxers.mg-warning { position: relative; margin-top: 26px; padding: 18px 20px; background: #fff7f7; border: 1px solid #ecd2d2; border-left: 4px solid #b42323; border-radius: 8px; text-align: left;
+
+.mg-boxers.mg-warning-icon { display: flex; align-items: center; justify-content: center; width: 38px; height: 38px; min-width: 38px; background: #f8e4e4; color: #b42323; border-radius: 50%;
+
+.mg-boxers.mg-warning-icon svg { position: static!important; display: block!important; width: 22px!important; height: 22px!important; margin: 0!important; flex-shrink: 0;
+
+.mg-boxers.mg-warning-heading { margin: 0!important; font-family: 'Nunito', sans-serif; color: #a51f1f; font-size: 20px; line-height: 1.25; font-weight: 900;
+
+/* MOBILE */
+
+.mg-boxers.mg-warning-heading { font-size: 17px;
+
+Tan cómodos que te olvidás de que los llevás puestos
+
+Dejá de acomodarte el bóxer a cada rato. Disfrutá de una tela suave, liviana y elastizada que acompaña tus movimientos durante todo el día.
+
+Se adaptan a vos, no al revés
+
+Suavidad en cada movimiento. Tejido agradable al contacto con la piel.
+
+Mayor libertad de movimiento. Tela flexible que acompaña tu cuerpo sin la rigidez de otros tejidos.
+
+Livianos y transpirables. Diseñados para brindar una sensación de frescura durante tu rutina.
+
+Cintura elastizada. Un ajuste flexible para disfrutar de mayor comodidad.
+
+Del trabajo al gimnasio
+
+Para trabajar, entrenar, caminar o descansar en casa. Su diseño flexible y liviano los convierte en una excelente opción para acompañarte en cualquier momento de tu rutina.
+
+Renovar tu ropa interior nunca fue tan fácil
+
+Cuatro bóxers, cuatro colores esenciales. Todo en un mismo pack.
+
+Negro
+
+Gris
+
+Azul
+
+Rojo
+
+El pack incluye los cuatro colores. No se pueden seleccionar individualmente.
+
+Encontrá tu talle ideal
+
+Antes de comprar, compará estas medidas con las de un bóxer que ya uses habitualmente.
 
 Talle
 
-Cintura (reposo)
+Cintura en reposo
 
-Pierna (reposo)
+Pierna en reposo
 
-Cadera (estirada)
+Cadera estirada
 
-Pierna (estirada)
+Pierna estirada
 
 M
 
 34 cm
 
-17 cm hasta 46 cm hasta 27 cm
+17 cm
+
+46 cm
+
+27 cm
 
 L
 
 35,5 cm
 
-18,5 cm hasta 48 cm hasta 29 cm
+18,5 cm
+
+48 cm
+
+29 cm
 
 XL
 
 38 cm
 
-21 cm hasta 50 cm hasta 31 cm
+21 cm
+
+50 cm
+
+31 cm
 
 XXL
 
 40,5 cm
 
-23,5 cm hasta 53 cm hasta 34 cm
+23,5 cm
 
-Recomendamos comparar las medidas con una prenda que ya uses para elegir el talle correcto. La tela tiene elasticidad, pero el talle justo hace la diferencia.
+53 cm
 
-Composición: 92% polyester / 8% spandex.
+Las medidas estiradas corresponden a los valores máximos indicados. Si tenés dudas sobre tu talle o necesitás las medidas del talle S, consultanos antes de comprar.
 
-Colores del pack: azul, negro, rojo y gris (no se puede elegir colores — el pack siempre incluye los cuatro).
+Composición y cuidados
 
-Lavado: máquina a máximo 30 °C, centrifugado suave. Sin cloro, sin secadora — secar al aire libre y a la sombra. No planchar.
+Cuidados: no utilizar cloro, secadora ni plancha. Secar al aire libre y a la sombra.
 
-Sin cambio ni devolución por razones de higiene. Si tenés dudas sobre el talle, escribinos antes de comprar.
+Sin cambios ni devoluciones voluntarias
 
-Envío a todo Uruguay. Si tenés dudas sobre el talle, escribinos — te ayudamos a elegir el correcto antes de que lo pidas.</g:description>
+Por higiene, elegí cuidadosamente tu talle antes de comprar.
+
+Características:
+- .mg-boxers * { box-sizing: border-box
+- .mg-boxers p { font-family: 'Nunito', sans-serif
+- .mg-boxers p { margin: 0; font-size: 16px; color: var(--mg-gray); line-height: 1.65
+- .mg-boxers strong { font-weight: 800
+- .mg-boxers.mg-green { color: var(--mg-green)
+- .mg-boxers.mg-section { margin-bottom: 32px
+- .mg-boxers.mg-hero { text-align: center; max-width: 680px; margin: 0 auto 32px
+- .mg-boxers.mg-benefits { background: var(--mg-light); padding: 26px; border-radius: 14px
+- .mg-boxers.mg-benefits h3 { text-align: center; margin-bottom: 20px
+- .mg-boxers.mg-checklist li: :before { content: none!impo</g:description>
       <g:link>https://milgenialuruguay.com/products/pack-de-4-boxer-de-fibra-de-bambu?variant=49512279605562</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/b472153c-7652-4240-9909-c3b700ba1a14.png?v=1790192040</g:image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/tabla_talles-0891d36e-b6f3-4d69-bb93-e6e13082c610.png?v=1790002569</g:additional_image_link>
@@ -119245,7 +120159,39 @@ Envío a todo Uruguay. Si tenés dudas sobre el talle, escribinos — te ayudamo
       <g:mpn>2089-1</g:mpn>
       <g:condition>new</g:condition>
       <g:product_type>Ropa interior</g:product_type>
+      <g:color>var(--mg-green)</g:color>
       <g:size>XXL</g:size>
+      <g:material>92% poliéster y 8% spandex</g:material>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-boxers * { box-sizing</g:attribute_name><g:attribute_value>border-box</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-boxers p { font-family</g:attribute_name><g:attribute_value>'Nunito', sans-serif</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-boxers p { margin</g:attribute_name><g:attribute_value>0; font-size: 16px; color: var(--mg-gray); line-height: 1.65</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-boxers strong { font-weight</g:attribute_name><g:attribute_value>800</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-boxers.mg-green { color</g:attribute_name><g:attribute_value>var(--mg-green)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-boxers.mg-section { margin-bottom</g:attribute_name><g:attribute_value>32px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-boxers.mg-hero { text-align</g:attribute_name><g:attribute_value>center; max-width: 680px; margin: 0 auto 32px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-boxers.mg-benefits { background</g:attribute_name><g:attribute_value>var(--mg-light); padding: 26px; border-radius: 14px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-boxers.mg-benefits h3 { text-align</g:attribute_name><g:attribute_value>center; margin-bottom: 20px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-boxers.mg-checklist li</g:attribute_name><g:attribute_value>:before { content: none!important; display: none!important</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-boxers.mg-centered { text-align</g:attribute_name><g:attribute_value>center; max-width: 700px; margin-left: auto; margin-right: auto</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-boxers.mg-colors { display</g:attribute_name><g:attribute_value>flex; justify-content: center; gap: 24px; margin: 24px 0 14px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-boxers.mg-color-circle { width</g:attribute_name><g:attribute_value>42px; height: 42px; border-radius: 50%; border: 1px solid rgba(0,0,0,.08)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-boxers.mg-color-note { font-size</g:attribute_name><g:attribute_value>13px; color: #666</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-boxers.mg-size-guide { border-top</g:attribute_name><g:attribute_value>1px solid #e5e7e5; padding-top: 30px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-boxers.mg-size-guide h3 { text-align</g:attribute_name><g:attribute_value>center</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-boxers.mg-table-wrap { width</g:attribute_name><g:attribute_value>100%; overflow-x: auto; border: 1px solid #e1e5e2; border-radius: 10px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-boxers.mg-table th</g:attribute_name><g:attribute_value>first-child { width: 13%</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-boxers.mg-table td</g:attribute_name><g:attribute_value>first-child { font-weight: 900; color: var(--mg-green)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-boxers.mg-table tbody tr</g:attribute_name><g:attribute_value>nth-child(even) { background: #f5f8f6</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-boxers.mg-table-note { margin-top</g:attribute_name><g:attribute_value>12px; text-align: center; font-size: 13px; color: #666</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-boxers.mg-details { padding</g:attribute_name><g:attribute_value>20px; background: var(--mg-light); border-radius: 12px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-boxers.mg-details h3 { font-size</g:attribute_name><g:attribute_value>19px; margin-bottom: 12px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-boxers.mg-details p { font-size</g:attribute_name><g:attribute_value>14px; margin-bottom: 10px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-boxers.mg-details p</g:attribute_name><g:attribute_value>last-child { margin-bottom: 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-boxers.mg-warning-header { display</g:attribute_name><g:attribute_value>flex; align-items: center; gap: 12px; margin-bottom: 8px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-boxers.mg-warning p { margin</g:attribute_name><g:attribute_value>0; font-size: 14px; line-height: 1.5; color: #555</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-boxers.mg-warning small { display</g:attribute_name><g:attribute_value>block; margin-top: 8px; font-size: 11px; line-height: 1.4; color: #777</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>@media (max-width</g:attribute_name><g:attribute_value>600px) {</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-boxers { padding</g:attribute_name><g:attribute_value>38px 16px 48px</g:attribute_value></g:product_detail>
     </item>
     <item>
       <g:id>2035-0</g:id>
