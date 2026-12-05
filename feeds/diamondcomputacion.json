@@ -1,8 +1,8 @@
 {
  "tienda": "Diamond Computacion",
  "url": "https://www.diamondcomputacion.com.ar",
- "generado": "2026-12-05T00:16:16+00:00",
- "total": 1422,
+ "generado": "2026-12-05T01:50:14+00:00",
+ "total": 1421,
  "productos": [
   {
    "titulo": "Carry Disk Netmak NM-CASEAL 2.5\" SATA",
@@ -852,6 +852,53 @@
    ]
   },
   {
+   "titulo": "Gabinete DS Storm 2",
+   "url": "https://www.diamondcomputacion.com.ar/gabinete-ds-storm-2/p",
+   "marca": "DS",
+   "categorias": [
+    "Componentes de PC",
+    "Gabinetes"
+   ],
+   "descripcion": "DS Storm 2 es un gabinete negro de acero con dimensiones catalogadas de 320 × 195 × 395 mm.\n\nEl gabinete viene sin fuente de alimentación.\n\nMarca DS\n\nModelo Storm 2\n\nMaterial Acero\n\nColor Negro\n\nDimensiones 320 × 195 × 395 mm\n\nFuente incluida No",
+   "caracteristicas": {
+    "Color": "Negro",
+    "Puertos de expansión": "7",
+    "Material": "Acero",
+    "Dimensiones": "320 x 195 x 395 mm",
+    "IVA": "10.5",
+    "Tamaño de mother": "ATX / Micro ATX / Mini ITX",
+    "Espacio de GPU": "320 mm",
+    "Espacio de CPU": "160 mm",
+    "Refrigeración Liquida": "Hasta 240 mm (según configuración)",
+    "Fuente": "No",
+    "Bahía 3.5\"": "2",
+    "Bahía 2.5\"": "2",
+    "Puertos I/O": "USB 3.0 x1, USB 2.0 x2, Audio HD"
+   },
+   "precio_desde": 40100.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/166595/230720_1.png?v=639053927059130000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/166596/230720_2.png?v=639053927059470000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/166597/230720_3.png?v=639053927059470000"
+   ],
+   "variantes": [
+    {
+     "sku": "230720",
+     "opciones": {
+      "stockensucursal": "0"
+     },
+     "precio": 40100.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 99999,
+     "url": "https://www.diamondcomputacion.com.ar/gabinete-ds-storm-2/p?skuId=2017"
+    }
+   ]
+  },
+  {
    "titulo": "Pendrive ADATA UV240",
    "url": "https://www.diamondcomputacion.com.ar/pendrive-adata-uv240/p",
    "marca": "Adata",
@@ -952,137 +999,6 @@
      "preorden": false,
      "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/pendrive-adata-uv240/p?skuId=3618"
-    }
-   ]
-  },
-  {
-   "titulo": "Mouse Pad Raptor Ultra Impermeable L",
-   "url": "https://www.diamondcomputacion.com.ar/mouse-pad-raptor-ultra-impermeable-l/p",
-   "marca": "Raptor",
-   "categorias": [
-    "Perifericos",
-    "Mouse pad"
-   ],
-   "descripcion": "Dale al mouse una superficie propia con el Raptor Ultra Impermeable L. Mide L y está hecho de Base de goma.\n\nLa superficie o estructura usa base de goma.\n\nMarca Raptor\n\nModelo Ultra Impermeable L\n\nTamaño L\n\nMaterial Base de goma\n\nAncho (mm) 300\n\nLargo (mm) 700\n\nEspesor (mm) 3",
-   "caracteristicas": {
-    "Ancho (mm)": "300",
-    "Categoría de tamaño": "L",
-    "Espesor (mm)": "3",
-    "Iluminación": "Sin iluminación",
-    "Largo (mm)": "700",
-    "Marca": "Raptor",
-    "Material": "Base de goma",
-    "Tamaño": "L",
-    "IVA": "21%"
-   },
-   "precio_desde": 10200.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169517/418519_1.png?v=639276850304600000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169518/418519_4.jpg?v=639276850304900000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169519/418519_3.jpg?v=639276850304900000"
-   ],
-   "variantes": [
-    {
-     "sku": "418519",
-     "opciones": {
-      "stockensucursal": "0"
-     },
-     "precio": 10200.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 100,
-     "url": "https://www.diamondcomputacion.com.ar/mouse-pad-raptor-ultra-impermeable-l/p?skuId=3460"
-    }
-   ]
-  },
-  {
-   "titulo": "Teclado AULA MINI60 HE Stormrise Black",
-   "url": "https://www.diamondcomputacion.com.ar/teclado-aula-mini60-he-stormrise-black/p",
-   "marca": "AULA",
-   "categorias": [
-    "Perifericos",
-    "Teclados"
-   ],
-   "descripcion": "Dejá más espacio para mover el mouse con el AULA MINI60 HE Stormrise. Su formato 60% ocupa menos que un teclado completo y usa switches Stormrise.\n\nTiene formato 60%, conexión USB.\n\nMarca AULA\n\nModelo MINI60 HE Stormrise\n\nTipo de teclado Magnético\n\nTamaño 60%\n\nTipo de switch Stormrise\n\nTipo de conector USB\n\nInalámbrico Sí\n\nCompatibilidad Windows / Mac",
-   "caracteristicas": {
-    "Compatibilidad": "Windows / Mac",
-    "Tipo de switch": "Stormrise",
-    "Distancia total": "3.4 ± 0.1 mm",
-    "IVA": "10.5%",
-    "Inalámbrico": "Sí",
-    "Color del teclado": "Negro",
-    "Tipo de conector": "USB",
-    "Peso": "Aproximadamente 622 g sin accesorios",
-    "Tipo de teclado": "Magnético",
-    "Tamaño": "60%"
-   },
-   "precio_desde": 65700.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169540/6978080502179_1.png?v=639276912525270000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169541/6978080502179_2.png?v=639276912525570000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169542/6978080502179_3.png?v=639276912525570000"
-   ],
-   "variantes": [
-    {
-     "sku": "6978080502179",
-     "opciones": {
-      "stockensucursal": "0"
-     },
-     "precio": 65700.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 100,
-     "url": "https://www.diamondcomputacion.com.ar/teclado-aula-mini60-he-stormrise-black/p?skuId=3437"
-    }
-   ]
-  },
-  {
-   "titulo": "SSD 480GB Msi Spatium S270 Sata",
-   "url": "https://www.diamondcomputacion.com.ar/ssd-480gb-msi-spatium-s270-sata/p",
-   "marca": "MSI",
-   "categorias": [
-    "Componentes de PC",
-    "Discos Rígidos",
-    "Sólidos"
-   ],
-   "descripcion": "Renová tu PC o notebook con el MSI Spatium S270. Este SSD se instala en una bahía de 2,5 pulgadas y usa una conexión SATA III 6 Gb/s.\n\nMSI Spatium S270 es un SSD interno en formato 2.5 pulgadas con interfaz SATA III 6 Gb/s de 480 GB.\n\nAlcanza hasta 500 MB/s (lectura secuencial) en lectura y 450 MB/s (escritura secuencial) en escritura. Puede alojar el sistema, programas o archivos.\n\nMarca MSI\n\nModelo Spatium S270\n\nInterfaz SATA III 6 Gb/s\n\nFactor de forma 2.5 pulgadas\n\nCapacidad 480 GB\n\nMáxima velocidad de lectura Hasta 500 MB/s (lectura secuencial)\n\nMáxima velocidad de escritura Hasta 450 MB/s (escritura secuencial)\n\nDimensiones 100.20 x 69.85 x 7.00 mm (largo x ancho x alto)",
-   "caracteristicas": {
-    "Marca": "MSI",
-    "Capacidad": "480GB",
-    "Interfaz": "SATA III 6 Gb/s",
-    "Garantía": "5 años o 250 TBW (lo que ocurra primero; limitada)",
-    "IVA": "10.5",
-    "Dimensiones": "100.20 x 69.85 x 7.00 mm (largo x ancho x alto)",
-    "Factor de forma": "2.5 pulgadas",
-    "Máxima velocidad de lectura": "Hasta 500 MB/s (lectura secuencial)",
-    "Máxima velocidad de escritura": "Hasta 450 MB/s (escritura secuencial)"
-   },
-   "precio_desde": 152500.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169312/415707_1.png?v=639268058988200000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169313/415707_2.png?v=639268058988370000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169314/415707_3.png?v=639268058988500000"
-   ],
-   "variantes": [
-    {
-     "sku": "415707",
-     "opciones": {
-      "stockensucursal": "0"
-     },
-     "precio": 152500.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 100,
-     "url": "https://www.diamondcomputacion.com.ar/ssd-480gb-msi-spatium-s270-sata/p?skuId=3384"
     }
    ]
   },
@@ -1254,50 +1170,6 @@
      "preorden": false,
      "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/monitor-hp-series-3-pro-322pe-22/p?skuId=3147"
-    }
-   ]
-  },
-  {
-   "titulo": "Monitor Performance PF215 20\" HD",
-   "url": "https://www.diamondcomputacion.com.ar/monitor-performance-pf215-20-hd/p",
-   "marca": "Genérico",
-   "categorias": [
-    "Monitores",
-    "Monitores de Oficina"
-   ],
-   "descripcion": "Trabajá con documentos y mirá videos en el Monitor Performance PF215 20\" HD. Tiene una pantalla TN de 20 pulgadas con resolución 1600 x 900.\n\nMonitor Performance PF215 20\" HD usa un panel TN de 20\" con resolución 1600 x 900.\n\nLa frecuencia de actualización es 60 Hz y el tiempo de respuesta es de 5 ms.\n\nPulgadas 20 pulgadas\n\nResolución 1600 x 900\n\nPanel TN\n\nTasa de refresco 60 Hz\n\nTiempo de respuesta 5 ms\n\nHDMI 1\n\nMontaje VESA 75 x 75 mm\n\nTamaño 20\"",
-   "caracteristicas": {
-    "Tipo": "Monitor de Oficina",
-    "Relación de aspecto": "16:9",
-    "Panel": "TN",
-    "Tiempo de respuesta": "5 ms",
-    "Resolución": "1600 x 900",
-    "Tasa de refresco": "60 Hz",
-    "Tecnologías": "Compatible con FreeSync",
-    "Pulgadas": "20 pulgadas",
-    "IVA": "10.5",
-    "HDMI": "1",
-    "VGA": "1",
-    "Montaje VESA": "75 x 75 mm"
-   },
-   "precio_desde": 84000.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/168580/000000000001865771900imagen1.jpg?v=639195581662100000"
-   ],
-   "variantes": [
-    {
-     "sku": "215253",
-     "opciones": {
-      "stockensucursal": "0"
-     },
-     "precio": 84000.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://www.diamondcomputacion.com.ar/monitor-performance-pf215-20-hd/p?skuId=3135"
     }
    ]
   },
@@ -1536,44 +1408,6 @@
    ]
   },
   {
-   "titulo": "Mouse Pad Raptor Ultra Glide S 260x210x3mm",
-   "url": "https://www.diamondcomputacion.com.ar/pad-mouse-raptor-ultra-glide-s-260x210x3mm/p",
-   "marca": "Raptor",
-   "categorias": [
-    "Perifericos",
-    "Mouse pad"
-   ],
-   "descripcion": "Dale al mouse una superficie propia con el Raptor Ultra Glide S 260x210x3 mm. Mide 26 x 21 x 0,3 cm y está hecho de Tela / Goma.\n\nLa superficie o estructura usa tela / goma.\n\nMarca Raptor\n\nModelo Ultra Glide S 260x210x3mm\n\nTamaño S\n\nMedidas 26 x 21 x 0,3 cm\n\nMaterial Tela / Goma",
-   "caracteristicas": {
-    "Categoría de tamaño": "S",
-    "Marca": "Raptor",
-    "Material": "Tela / Goma",
-    "Tamaño": "S",
-    "Medidas": "26 x 21 x 0,3 cm",
-    "IVA": "21%"
-   },
-   "precio_desde": 3000.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/166049/0000000000417329740880000000000417331405980417329-1.jpg?v=639041660432370000"
-   ],
-   "variantes": [
-    {
-     "sku": "417329",
-     "opciones": {
-      "stockensucursal": "0"
-     },
-     "precio": 3000.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 100,
-     "url": "https://www.diamondcomputacion.com.ar/pad-mouse-raptor-ultra-glide-s-260x210x3mm/p?skuId=2549"
-    }
-   ]
-  },
-  {
    "titulo": "Monitor Redragon Onyx RD-MP1601 16\" 144Hz",
    "url": "https://www.diamondcomputacion.com.ar/monitor-16-redragon-portable-onyx-rd-mp1601-144hz/p",
    "marca": "Redragon",
@@ -1651,43 +1485,6 @@
    ]
   },
   {
-   "titulo": "Kit Logitech MK235 Teclado y Mouse Inalámbrico",
-   "url": "https://www.diamondcomputacion.com.ar/teclado-y-mouse-logitech-inal-mk235/p",
-   "marca": "Logitech",
-   "categorias": [
-    "Perifericos",
-    "Kits"
-   ],
-   "descripcion": "Dejá el escritorio más despejado con el Logitech MK235 Teclado y Mouse. El combo trae teclado y mouse con conexión inalámbrica.\n\nEl conjunto incluye un teclado completo con teclado numérico y un mouse ambidiestro.\n\nMarca Logitech\n\nModelo MK235 Teclado y Mouse\n\nComponentes teclado y mouse\n\nConexión Inalámbrica\n\nTamaño del teclado Completo con teclado numérico\n\nDiseño del mouse Ambidiestro",
-   "caracteristicas": {
-    "Componentes incluidos y cantidad": "Teclado: 1\nMouse: 1",
-    "Conexión de cada componente": "Teclado: RF 2,4 GHz\nMouse: RF 2,4 GHz",
-    "Receptor compartido": "Sí",
-    "IVA": "10.5",
-    "stockensucursal": "1"
-   },
-   "precio_desde": 37500.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/162389/es-mx-mk235-gallery-01.webp.webp?v=638808456191000000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/162390/es-mx-mk235-gallery-02.webp.webp?v=638808456191130000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/162391/mk235-gallery-06-new.webp.webp?v=638808456191300000"
-   ],
-   "variantes": [
-    {
-     "sku": "5099206063877",
-     "opciones": {},
-     "precio": 37500.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://www.diamondcomputacion.com.ar/teclado-y-mouse-logitech-inal-mk235/p?skuId=1595"
-    }
-   ]
-  },
-  {
    "titulo": "SSD Kingston NV3 M.2 NVMe",
    "url": "https://www.diamondcomputacion.com.ar/ssd-kingston-nv3-m-2-nvme/p",
    "marca": "Kingston",
@@ -1751,6 +1548,53 @@
      "preorden": false,
      "stock": 0,
      "url": "https://www.diamondcomputacion.com.ar/ssd-kingston-nv3-m-2-nvme/p?skuId=2114"
+    }
+   ]
+  },
+  {
+   "titulo": "Gabinete Raptor Vortex TG MT RGB Black",
+   "url": "https://www.diamondcomputacion.com.ar/gabinete-raptor-vortex-tg-mt-rgb-black/p",
+   "marca": "Raptor",
+   "categorias": [
+    "Componentes de PC",
+    "Gabinetes"
+   ],
+   "descripcion": "Armá tu PC en el Raptor Vortex TG MT RGB. El gabinete admite placas madre ATX / Micro ATX / Mini ITX.\n\nAdmite placas de video de hasta 290 mm y disipadores de hasta 155 mm. El gabinete incluye puertos 1 x USB 3.0, 2 x USB 2.0, 1 x conector combinado de audio/micrófono.​.\n\nMarca Raptor\n\nModelo Vortex TG MT RGB\n\nFormato de placa madre admitido ATX / Micro ATX / Mini ITX\n\nLargo máximo de placa de video 290 mm\n\nAltura máxima de disipador 155 mm\n\nPuertos del gabinete 1 x USB 3.0, 2 x USB 2.0, 1 x conector combinado de audio/micrófono.​\n\nFuente incluida No",
+   "caracteristicas": {
+    "Color": "Negro",
+    "Puertos de expansión": "7",
+    "Material": "Acero SPCC / Vidrio templado / ABS",
+    "Dimensiones": "485 mm x 240 mm x 393 mm.​",
+    "IVA": "10.5",
+    "Tamaño de mother": "ATX / Micro ATX / Mini ITX",
+    "Espacio de GPU": "290 mm",
+    "Espacio de CPU": "155 mm",
+    "Cooler de aire": "155 mm",
+    "Fuente": "No",
+    "Bahía 3.5\"": "1",
+    "Bahía 2.5\"": "1",
+    "Puertos I/O": "1 x USB 3.0, 2 x USB 2.0, 1 x conector combinado de audio/micrófono.​"
+   },
+   "precio_desde": 44200.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/161908/000000000041652335870000000000041648561672416485-21.jpg.jpg?v=638803264197870000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/161909/00000000004165230002358450000000000416485000261660416485-3.jpg.jpg?v=638803264198200000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/161910/00000000004165230001358440000000000416485000361661416485-1.jpg.jpg?v=638803264198200000"
+   ],
+   "variantes": [
+    {
+     "sku": "416523",
+     "opciones": {
+      "stockensucursal": "0"
+     },
+     "precio": 44200.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 100,
+     "url": "https://www.diamondcomputacion.com.ar/gabinete-raptor-vortex-tg-mt-rgb-black/p?skuId=1464"
     }
    ]
   },
@@ -1866,43 +1710,6 @@
      "preorden": false,
      "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/toner-alternativo-hp-83a-cf283a/p?skuId=1091"
-    }
-   ]
-  },
-  {
-   "titulo": "Placa de red TP-Link TL-WN722N USB WiFi",
-   "url": "https://www.diamondcomputacion.com.ar/placa-de-red-wifi-usb-tplink-tlwn722n/p",
-   "marca": "TP Link",
-   "categorias": [
-    "Conectividad",
-    "Placas de red"
-   ],
-   "descripcion": "Sumá una conexión de red wlan a tu computadora con el TP Link TL-WN722N.\n\nSe conecta por USB y ofrece una tasa de transferencia de 150 Mbps.\n\nMarca TP Link\n\nModelo TL-WN722N\n\nTecnología de conectividad WLAN\n\nInterfaz USB\n\nTasa de transferencia de datos 150 Mbps",
-   "caracteristicas": {
-    "Tecnología de conectividad": "WLAN",
-    "Tasa de transferencia de datos": "150 Mbps",
-    "Interfaz": "USB",
-    "stockensucursal": "1",
-    "IVA": "21%"
-   },
-   "precio_desde": 19300.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/158605/7222_1.jpg?v=638163872450630000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/158606/7222_2.jpg?v=638163872596670000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/158607/7222_2_636662178854263486.jpg?v=638163872974400000"
-   ],
-   "variantes": [
-    {
-     "sku": "7222",
-     "opciones": {},
-     "precio": 19300.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://www.diamondcomputacion.com.ar/placa-de-red-wifi-usb-tplink-tlwn722n/p?skuId=698"
     }
    ]
   },
@@ -2211,6 +2018,50 @@
    ]
   },
   {
+   "titulo": "Teclado AULA MINI60 HE Stormrise Black",
+   "url": "https://www.diamondcomputacion.com.ar/teclado-aula-mini60-he-stormrise-black/p",
+   "marca": "AULA",
+   "categorias": [
+    "Perifericos",
+    "Teclados"
+   ],
+   "descripcion": "Dejá más espacio para mover el mouse con el AULA MINI60 HE Stormrise. Su formato 60% ocupa menos que un teclado completo y usa switches Stormrise.\n\nTiene formato 60%, conexión USB.\n\nMarca AULA\n\nModelo MINI60 HE Stormrise\n\nTipo de teclado Magnético\n\nTamaño 60%\n\nTipo de switch Stormrise\n\nTipo de conector USB\n\nInalámbrico Sí\n\nCompatibilidad Windows / Mac",
+   "caracteristicas": {
+    "Compatibilidad": "Windows / Mac",
+    "Tipo de switch": "Stormrise",
+    "Distancia total": "3.4 ± 0.1 mm",
+    "IVA": "10.5%",
+    "Inalámbrico": "Sí",
+    "Color del teclado": "Negro",
+    "Tipo de conector": "USB",
+    "Peso": "Aproximadamente 622 g sin accesorios",
+    "Tipo de teclado": "Magnético",
+    "Tamaño": "60%"
+   },
+   "precio_desde": 65700.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169540/6978080502179_1.png?v=639276912525270000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169541/6978080502179_2.png?v=639276912525570000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169542/6978080502179_3.png?v=639276912525570000"
+   ],
+   "variantes": [
+    {
+     "sku": "6978080502179",
+     "opciones": {
+      "stockensucursal": "0"
+     },
+     "precio": 65700.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 100,
+     "url": "https://www.diamondcomputacion.com.ar/teclado-aula-mini60-he-stormrise-black/p?skuId=3437"
+    }
+   ]
+  },
+  {
    "titulo": "Cinta GTC ERC-18",
    "url": "https://www.diamondcomputacion.com.ar/cinta-gtc-erc-18/p",
    "marca": "GTC",
@@ -2239,6 +2090,50 @@
      "preorden": false,
      "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/cinta-gtc-erc-18/p?skuId=3412"
+    }
+   ]
+  },
+  {
+   "titulo": "SSD 480GB Msi Spatium S270 Sata",
+   "url": "https://www.diamondcomputacion.com.ar/ssd-480gb-msi-spatium-s270-sata/p",
+   "marca": "MSI",
+   "categorias": [
+    "Componentes de PC",
+    "Discos Rígidos",
+    "Sólidos"
+   ],
+   "descripcion": "Renová tu PC o notebook con el MSI Spatium S270. Este SSD se instala en una bahía de 2,5 pulgadas y usa una conexión SATA III 6 Gb/s.\n\nMSI Spatium S270 es un SSD interno en formato 2.5 pulgadas con interfaz SATA III 6 Gb/s de 480 GB.\n\nAlcanza hasta 500 MB/s (lectura secuencial) en lectura y 450 MB/s (escritura secuencial) en escritura. Puede alojar el sistema, programas o archivos.\n\nMarca MSI\n\nModelo Spatium S270\n\nInterfaz SATA III 6 Gb/s\n\nFactor de forma 2.5 pulgadas\n\nCapacidad 480 GB\n\nMáxima velocidad de lectura Hasta 500 MB/s (lectura secuencial)\n\nMáxima velocidad de escritura Hasta 450 MB/s (escritura secuencial)\n\nDimensiones 100.20 x 69.85 x 7.00 mm (largo x ancho x alto)",
+   "caracteristicas": {
+    "Marca": "MSI",
+    "Capacidad": "480GB",
+    "Interfaz": "SATA III 6 Gb/s",
+    "Garantía": "5 años o 250 TBW (lo que ocurra primero; limitada)",
+    "IVA": "10.5",
+    "Dimensiones": "100.20 x 69.85 x 7.00 mm (largo x ancho x alto)",
+    "Factor de forma": "2.5 pulgadas",
+    "Máxima velocidad de lectura": "Hasta 500 MB/s (lectura secuencial)",
+    "Máxima velocidad de escritura": "Hasta 450 MB/s (escritura secuencial)"
+   },
+   "precio_desde": 152500.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169312/415707_1.png?v=639268058988200000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169313/415707_2.png?v=639268058988370000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169314/415707_3.png?v=639268058988500000"
+   ],
+   "variantes": [
+    {
+     "sku": "415707",
+     "opciones": {
+      "stockensucursal": "0"
+     },
+     "precio": 152500.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 100,
+     "url": "https://www.diamondcomputacion.com.ar/ssd-480gb-msi-spatium-s270-sata/p?skuId=3384"
     }
    ]
   },
@@ -2431,7 +2326,7 @@
     "Peso neto (kg)": "1",
     "IVA": "21%"
    },
-   "precio_desde": 23900.0,
+   "precio_desde": 23100.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -2524,7 +2419,7 @@
       "Color": "Beige",
       "stockensucursal": "0"
      },
-     "precio": 24600.0,
+     "precio": 23100.0,
      "precio_anterior": null,
      "disponible": false,
      "preorden": false,
@@ -2925,53 +2820,6 @@
    ]
   },
   {
-   "titulo": "Gabinete DS Storm 2",
-   "url": "https://www.diamondcomputacion.com.ar/gabinete-ds-storm-2/p",
-   "marca": "DS",
-   "categorias": [
-    "Componentes de PC",
-    "Gabinetes"
-   ],
-   "descripcion": "DS Storm 2 es un gabinete negro de acero con dimensiones catalogadas de 320 × 195 × 395 mm.\n\nEl gabinete viene sin fuente de alimentación.\n\nMarca DS\n\nModelo Storm 2\n\nMaterial Acero\n\nColor Negro\n\nDimensiones 320 × 195 × 395 mm\n\nFuente incluida No",
-   "caracteristicas": {
-    "Color": "Negro",
-    "Puertos de expansión": "7",
-    "Material": "Acero",
-    "Dimensiones": "320 x 195 x 395 mm",
-    "IVA": "10.5",
-    "Tamaño de mother": "ATX / Micro ATX / Mini ITX",
-    "Espacio de GPU": "320 mm",
-    "Espacio de CPU": "160 mm",
-    "Refrigeración Liquida": "Hasta 240 mm (según configuración)",
-    "Fuente": "No",
-    "Bahía 3.5\"": "2",
-    "Bahía 2.5\"": "2",
-    "Puertos I/O": "USB 3.0 x1, USB 2.0 x2, Audio HD"
-   },
-   "precio_desde": 40100.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/166595/230720_1.png?v=639053927059130000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/166596/230720_2.png?v=639053927059470000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/166597/230720_3.png?v=639053927059470000"
-   ],
-   "variantes": [
-    {
-     "sku": "230720",
-     "opciones": {
-      "stockensucursal": "0"
-     },
-     "precio": 40100.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 99999,
-     "url": "https://www.diamondcomputacion.com.ar/gabinete-ds-storm-2/p?skuId=2017"
-    }
-   ]
-  },
-  {
    "titulo": "SSD Western Digital Green SATA",
    "url": "https://www.diamondcomputacion.com.ar/ssd-western-digital-green-sata/p",
    "marca": "Western Digital",
@@ -3220,53 +3068,6 @@
      "preorden": false,
      "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/ssd-hiksemi-wave-m-2-nvme/p?skuId=1133"
-    }
-   ]
-  },
-  {
-   "titulo": "Gabinete Raptor Vortex TG MT RGB Black",
-   "url": "https://www.diamondcomputacion.com.ar/gabinete-raptor-vortex-tg-mt-rgb-black/p",
-   "marca": "Raptor",
-   "categorias": [
-    "Componentes de PC",
-    "Gabinetes"
-   ],
-   "descripcion": "Armá tu PC en el Raptor Vortex TG MT RGB. El gabinete admite placas madre ATX / Micro ATX / Mini ITX.\n\nAdmite placas de video de hasta 290 mm y disipadores de hasta 155 mm. El gabinete incluye puertos 1 x USB 3.0, 2 x USB 2.0, 1 x conector combinado de audio/micrófono.​.\n\nMarca Raptor\n\nModelo Vortex TG MT RGB\n\nFormato de placa madre admitido ATX / Micro ATX / Mini ITX\n\nLargo máximo de placa de video 290 mm\n\nAltura máxima de disipador 155 mm\n\nPuertos del gabinete 1 x USB 3.0, 2 x USB 2.0, 1 x conector combinado de audio/micrófono.​\n\nFuente incluida No",
-   "caracteristicas": {
-    "Color": "Negro",
-    "Puertos de expansión": "7",
-    "Material": "Acero SPCC / Vidrio templado / ABS",
-    "Dimensiones": "485 mm x 240 mm x 393 mm.​",
-    "IVA": "10.5",
-    "Tamaño de mother": "ATX / Micro ATX / Mini ITX",
-    "Espacio de GPU": "290 mm",
-    "Espacio de CPU": "155 mm",
-    "Cooler de aire": "155 mm",
-    "Fuente": "No",
-    "Bahía 3.5\"": "1",
-    "Bahía 2.5\"": "1",
-    "Puertos I/O": "1 x USB 3.0, 2 x USB 2.0, 1 x conector combinado de audio/micrófono.​"
-   },
-   "precio_desde": 44200.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/161908/000000000041652335870000000000041648561672416485-21.jpg.jpg?v=638803264197870000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/161909/00000000004165230002358450000000000416485000261660416485-3.jpg.jpg?v=638803264198200000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/161910/00000000004165230001358440000000000416485000361661416485-1.jpg.jpg?v=638803264198200000"
-   ],
-   "variantes": [
-    {
-     "sku": "416523",
-     "opciones": {
-      "stockensucursal": "0"
-     },
-     "precio": 44200.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 100,
-     "url": "https://www.diamondcomputacion.com.ar/gabinete-raptor-vortex-tg-mt-rgb-black/p?skuId=1464"
     }
    ]
   },
@@ -7078,7 +6879,7 @@
     "IVA": "21%",
     "Cantidad de botones": "3"
    },
-   "precio_desde": 14375.0,
+   "precio_desde": 13981.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -7093,7 +6894,7 @@
       "Color": "Gris",
       "stockensucursal": "0"
      },
-     "precio": 14375.0,
+     "precio": 13981.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
@@ -9382,7 +9183,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/ssd-aimerican-immortality-sata/p?skuId=3701"
     },
     {
@@ -9489,7 +9290,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/auricular-t-dagger-sona-t-rgh304w-white/p?skuId=3507"
     }
    ]
@@ -10183,7 +9984,7 @@
     "Antighosting": "Sí, completo",
     "Rollover": "N-key rollover"
    },
-   "precio_desde": 72900.0,
+   "precio_desde": 73915.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -10195,11 +9996,11 @@
      "opciones": {
       "stockensucursal": "0"
      },
-     "precio": 72900.0,
+     "precio": 73915.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/teclado-redragon-fizz-k617-mp-magnetico-rgb-black/p?skuId=3487"
     }
    ]
@@ -10891,6 +10692,49 @@
      "preorden": false,
      "stock": 99999,
      "url": "https://www.diamondcomputacion.com.ar/mouse-hyperx-pulsefire-fuse-wireless/p?skuId=3462"
+    }
+   ]
+  },
+  {
+   "titulo": "Mouse Pad Raptor Ultra Impermeable L",
+   "url": "https://www.diamondcomputacion.com.ar/mouse-pad-raptor-ultra-impermeable-l/p",
+   "marca": "Raptor",
+   "categorias": [
+    "Perifericos",
+    "Mouse pad"
+   ],
+   "descripcion": "Dale al mouse una superficie propia con el Raptor Ultra Impermeable L. Mide L y está hecho de Base de goma.\n\nLa superficie o estructura usa base de goma.\n\nMarca Raptor\n\nModelo Ultra Impermeable L\n\nTamaño L\n\nMaterial Base de goma\n\nAncho (mm) 300\n\nLargo (mm) 700\n\nEspesor (mm) 3",
+   "caracteristicas": {
+    "Ancho (mm)": "300",
+    "Categoría de tamaño": "L",
+    "Espesor (mm)": "3",
+    "Iluminación": "Sin iluminación",
+    "Largo (mm)": "700",
+    "Marca": "Raptor",
+    "Material": "Base de goma",
+    "Tamaño": "L",
+    "IVA": "21%"
+   },
+   "precio_desde": 10200.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169517/418519_1.png?v=639276850304600000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169518/418519_4.jpg?v=639276850304900000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169519/418519_3.jpg?v=639276850304900000"
+   ],
+   "variantes": [
+    {
+     "sku": "418519",
+     "opciones": {
+      "stockensucursal": "0"
+     },
+     "precio": 10200.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 100,
+     "url": "https://www.diamondcomputacion.com.ar/mouse-pad-raptor-ultra-impermeable-l/p?skuId=3460"
     }
    ]
   },
@@ -14191,7 +14035,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/impresora-canon-pixma-g3110-multifuncion-sistema-continuo/p?skuId=3351"
     }
    ]
@@ -15018,7 +14862,7 @@
    "caracteristicas": {
     "IVA": "21%"
    },
-   "precio_desde": 26400.0,
+   "precio_desde": 24800.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -15032,7 +14876,7 @@
       "Color": "Oro Rosado",
       "stockensucursal": "0"
      },
-     "precio": 26400.0,
+     "precio": 24800.0,
      "precio_anterior": null,
      "disponible": false,
      "preorden": false,
@@ -17940,7 +17784,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/pila-recargable-aa-2900mah-noga-x2/p?skuId=3204"
     }
    ]
@@ -18987,6 +18831,50 @@
      "preorden": false,
      "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/pasta-t-rmica-arctic-mx-7-4g/p?skuId=3138"
+    }
+   ]
+  },
+  {
+   "titulo": "Monitor Performance PF215 20\" HD",
+   "url": "https://www.diamondcomputacion.com.ar/monitor-performance-pf215-20-hd/p",
+   "marca": "Genérico",
+   "categorias": [
+    "Monitores",
+    "Monitores de Oficina"
+   ],
+   "descripcion": "Trabajá con documentos y mirá videos en el Monitor Performance PF215 20\" HD. Tiene una pantalla TN de 20 pulgadas con resolución 1600 x 900.\n\nMonitor Performance PF215 20\" HD usa un panel TN de 20\" con resolución 1600 x 900.\n\nLa frecuencia de actualización es 60 Hz y el tiempo de respuesta es de 5 ms.\n\nPulgadas 20 pulgadas\n\nResolución 1600 x 900\n\nPanel TN\n\nTasa de refresco 60 Hz\n\nTiempo de respuesta 5 ms\n\nHDMI 1\n\nMontaje VESA 75 x 75 mm\n\nTamaño 20\"",
+   "caracteristicas": {
+    "Tipo": "Monitor de Oficina",
+    "Relación de aspecto": "16:9",
+    "Panel": "TN",
+    "Tiempo de respuesta": "5 ms",
+    "Resolución": "1600 x 900",
+    "Tasa de refresco": "60 Hz",
+    "Tecnologías": "Compatible con FreeSync",
+    "Pulgadas": "20 pulgadas",
+    "IVA": "10.5",
+    "HDMI": "1",
+    "VGA": "1",
+    "Montaje VESA": "75 x 75 mm"
+   },
+   "precio_desde": 84000.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/168580/000000000001865771900imagen1.jpg?v=639195581662100000"
+   ],
+   "variantes": [
+    {
+     "sku": "215253",
+     "opciones": {
+      "stockensucursal": "0"
+     },
+     "precio": 84000.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 1,
+     "url": "https://www.diamondcomputacion.com.ar/monitor-performance-pf215-20-hd/p?skuId=3135"
     }
    ]
   },
@@ -21244,7 +21132,7 @@
     "Tecnología de conectividad": "Wi-Fi 4 / Wireless N 2.4 GHz",
     "Tasa de transferencia de datos": "Hasta 150 Mbps",
     "Interfaz": "USB",
-    "stockensucursal": "0",
+    "stockensucursal": "1",
     "IVA": "10.5"
    },
    "precio_desde": 5900.0,
@@ -22248,45 +22136,6 @@
      "preorden": false,
      "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/repetidor-tp-link-re305-dual-band-ac1200/p?skuId=2995"
-    }
-   ]
-  },
-  {
-   "titulo": "Memoria Ram Sodimm 16GB DDR5 5600MHZ Adata",
-   "url": "https://www.diamondcomputacion.com.ar/ram-16gb-ddr5-5600mhz-adata-sodimm/p",
-   "marca": "Adata",
-   "categorias": [
-    "Componentes de PC",
-    "Memorias Ram",
-    "Notebook"
-   ],
-   "descripcion": "Dale más espacio a tus aplicaciones con la ADATA AD5S560016G-S. Suma 16 GB DDR5 a tu notebook compatible y trabaja a 5.600 MT/s.\n\nADATA AD5S560016G-S ofrece 16 GB DDR5 a 5.600 MT/s en un módulo SO-DIMM compacto.\n\nLa referencia corresponde a la versión de 16 GB de la serie para notebooks y mini PC con ranura DDR5 SO-DIMM.\n\nMarca ADATA\n\nModelo AD5S560016G-S\n\nTipo de memoria DDR5\n\nCapacidad 16 GB\n\nVelocidad 5.600 MT/s\n\nFormato SO-DIMM",
-   "caracteristicas": {
-    "Marca": "ADATA",
-    "Capacidad": "16GB",
-    "IVA": "10.5%",
-    "Tipo": "DDR5",
-    "Velocidad": "5600MHz",
-    "RGB": "No"
-   },
-   "precio_desde": 642225.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167687/4711085941107_1.png?v=639162855186000000"
-   ],
-   "variantes": [
-    {
-     "sku": "4711085941107",
-     "opciones": {
-      "stockensucursal": "0"
-     },
-     "precio": 642225.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 100,
-     "url": "https://www.diamondcomputacion.com.ar/ram-16gb-ddr5-5600mhz-adata-sodimm/p?skuId=2994"
     }
    ]
   },
@@ -25321,6 +25170,52 @@
    ]
   },
   {
+   "titulo": "Escritorio Gamer Raptor Glow Station SE RGB",
+   "url": "https://www.diamondcomputacion.com.ar/escritorio-gamer-raptor-glow-station-se-rgb/p",
+   "marca": "Raptor",
+   "categorias": [
+    "Sillas y Escritorios",
+    "Escritorios"
+   ],
+   "descripcion": "Escritorio Gamer Raptor Glow Station SE RGB. La superficie o estructura usa madera mdf. Mide 120 x 60 x 75 cm.\n\nMarca Raptor\n\nMedidas 120 x 60 x 75 cm\n\nMaterial de la tapa Madera MDF\n\nMaterial de la estructura Metal\n\nPasacables Sí\n\nRegulación de altura No\n\nSoporte para monitor No",
+   "caracteristicas": {
+    "Tipo de escritorio": "Gamer",
+    "Material de la tapa": "Madera MDF",
+    "Material de la estructura": "Metal",
+    "Color": "Negro",
+    "Medidas": "120 x 60 x 75 cm",
+    "Peso": "15 kg",
+    "IVA": "21%",
+    "Pasacables": "Sí",
+    "Soporte para monitor": "No",
+    "Soporte para CPU": "No",
+    "Gancho para auriculares": "Sí",
+    "Iluminación RGB": "Sí",
+    "Regulación de altura": "No",
+    "stockensucursal": "0"
+   },
+   "precio_desde": 158900.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167076/0000000000418176000351252RAP-ESC-SE-RGB-005---1-.jpg?v=639172308177670000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167077/0000000000418176000251252RAP-ESC-SE-RGB-005---2-.jpg?v=639172308178030000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167078/0000000000418176000151251RAP-ESC-SE-RGB-005---3-.jpg?v=639172308178070000"
+   ],
+   "variantes": [
+    {
+     "sku": "418176",
+     "opciones": {},
+     "precio": 158900.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 10,
+     "url": "https://www.diamondcomputacion.com.ar/escritorio-gamer-raptor-glow-station-se-rgb/p?skuId=2812"
+    }
+   ]
+  },
+  {
    "titulo": "Placa de video MSI GeForce RTX 5050 Ventus 2X OC 8GB",
    "url": "https://www.diamondcomputacion.com.ar/placa-de-video-msi-rtx-5050-ventus-2x-oc-8g/p",
    "marca": "MSI",
@@ -25531,6 +25426,52 @@
      "preorden": false,
      "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/placa-de-video-msi-gt1030-4g-lp-ddr4-oc/p?skuId=2804"
+    }
+   ]
+  },
+  {
+   "titulo": "Escritorio Gamer Raptor Glow Station RGB",
+   "url": "https://www.diamondcomputacion.com.ar/escritorio-gamer-raptor-glow-station-rgb/p",
+   "marca": "Raptor",
+   "categorias": [
+    "Sillas y Escritorios",
+    "Escritorios"
+   ],
+   "descripcion": "Escritorio Gamer Raptor Glow Station RGB. La superficie o estructura usa madera mdf. Mide 120 x 60 x 75 cm.\n\nMarca Raptor\n\nMedidas 120 x 60 x 75 cm\n\nMaterial de la tapa Madera MDF\n\nMaterial de la estructura Metal\n\nPasacables Sí\n\nRegulación de altura No\n\nSoporte para monitor No",
+   "caracteristicas": {
+    "Tipo de escritorio": "Gamer",
+    "Material de la tapa": "Madera MDF",
+    "Material de la estructura": "Metal",
+    "Color": "Negro",
+    "Medidas": "120 x 60 x 75 cm",
+    "Peso": "15 kg",
+    "IVA": "21%",
+    "Pasacables": "Sí",
+    "Soporte para monitor": "No",
+    "Soporte para CPU": "No",
+    "Gancho para auriculares": "Sí",
+    "Iluminación RGB": "Sí",
+    "Regulación de altura": "No",
+    "stockensucursal": "0"
+   },
+   "precio_desde": 425500.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167079/000000000041817753015RAP-ESC-SE-RGB-005---1-.jpg?v=639172309276970000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167080/0000000000418177000253100RAP-ESC-SE-RGB-005---3-.jpg?v=639172309276970000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167081/0000000000418177000353100RAP-ESC-SE-RGB-005---2-.jpg?v=639172309276970000"
+   ],
+   "variantes": [
+    {
+     "sku": "418177",
+     "opciones": {},
+     "precio": 425500.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 10,
+     "url": "https://www.diamondcomputacion.com.ar/escritorio-gamer-raptor-glow-station-rgb/p?skuId=2803"
     }
    ]
   },
@@ -26483,98 +26424,6 @@
      "preorden": false,
      "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/toner-alt-ricoh-sp-310/p?skuId=2742"
-    }
-   ]
-  },
-  {
-   "titulo": "Escritorio Gamer Raptor Glow Station SE RGB",
-   "url": "https://www.diamondcomputacion.com.ar/escritorio-gamer-raptor-glow-station-se-rgb/p",
-   "marca": "Raptor",
-   "categorias": [
-    "Sillas y Escritorios",
-    "Escritorios"
-   ],
-   "descripcion": "Escritorio Gamer Raptor Glow Station SE RGB. La superficie o estructura usa madera mdf. Mide 120 x 60 x 75 cm.\n\nMarca Raptor\n\nMedidas 120 x 60 x 75 cm\n\nMaterial de la tapa Madera MDF\n\nMaterial de la estructura Metal\n\nPasacables Sí\n\nRegulación de altura No\n\nSoporte para monitor No",
-   "caracteristicas": {
-    "Tipo de escritorio": "Gamer",
-    "Material de la tapa": "Madera MDF",
-    "Material de la estructura": "Metal",
-    "Color": "Negro",
-    "Medidas": "120 x 60 x 75 cm",
-    "Peso": "15 kg",
-    "IVA": "21%",
-    "Pasacables": "Sí",
-    "Soporte para monitor": "No",
-    "Soporte para CPU": "No",
-    "Gancho para auriculares": "Sí",
-    "Iluminación RGB": "Sí",
-    "Regulación de altura": "No",
-    "stockensucursal": "0"
-   },
-   "precio_desde": 149100.0,
-   "moneda": "ARS",
-   "disponible": false,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167076/0000000000418176000351252RAP-ESC-SE-RGB-005---1-.jpg?v=639172308177670000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167077/0000000000418176000251252RAP-ESC-SE-RGB-005---2-.jpg?v=639172308178030000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167078/0000000000418176000151251RAP-ESC-SE-RGB-005---3-.jpg?v=639172308178070000"
-   ],
-   "variantes": [
-    {
-     "sku": "418176",
-     "opciones": {},
-     "precio": 149100.0,
-     "precio_anterior": null,
-     "disponible": false,
-     "preorden": false,
-     "stock": 0,
-     "url": "https://www.diamondcomputacion.com.ar/escritorio-gamer-raptor-glow-station-se-rgb/p?skuId=2812"
-    }
-   ]
-  },
-  {
-   "titulo": "Escritorio Gamer Raptor Glow Station RGB",
-   "url": "https://www.diamondcomputacion.com.ar/escritorio-gamer-raptor-glow-station-rgb/p",
-   "marca": "Raptor",
-   "categorias": [
-    "Sillas y Escritorios",
-    "Escritorios"
-   ],
-   "descripcion": "Escritorio Gamer Raptor Glow Station RGB. La superficie o estructura usa madera mdf. Mide 120 x 60 x 75 cm.\n\nMarca Raptor\n\nMedidas 120 x 60 x 75 cm\n\nMaterial de la tapa Madera MDF\n\nMaterial de la estructura Metal\n\nPasacables Sí\n\nRegulación de altura No\n\nSoporte para monitor No",
-   "caracteristicas": {
-    "Tipo de escritorio": "Gamer",
-    "Material de la tapa": "Madera MDF",
-    "Material de la estructura": "Metal",
-    "Color": "Negro",
-    "Medidas": "120 x 60 x 75 cm",
-    "Peso": "15 kg",
-    "IVA": "21%",
-    "Pasacables": "Sí",
-    "Soporte para monitor": "No",
-    "Soporte para CPU": "No",
-    "Gancho para auriculares": "Sí",
-    "Iluminación RGB": "Sí",
-    "Regulación de altura": "No",
-    "stockensucursal": "0"
-   },
-   "precio_desde": 418600.0,
-   "moneda": "ARS",
-   "disponible": false,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167079/000000000041817753015RAP-ESC-SE-RGB-005---1-.jpg?v=639172309276970000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167080/0000000000418177000253100RAP-ESC-SE-RGB-005---3-.jpg?v=639172309276970000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167081/0000000000418177000353100RAP-ESC-SE-RGB-005---2-.jpg?v=639172309276970000"
-   ],
-   "variantes": [
-    {
-     "sku": "418177",
-     "opciones": {},
-     "precio": 418600.0,
-     "precio_anterior": null,
-     "disponible": false,
-     "preorden": false,
-     "stock": 0,
-     "url": "https://www.diamondcomputacion.com.ar/escritorio-gamer-raptor-glow-station-rgb/p?skuId=2803"
     }
    ]
   },
@@ -27921,7 +27770,7 @@
     "Modelo": "C270",
     "Resolución máxima de video": "HD",
     "IVA": "21%",
-    "stockensucursal": "0",
+    "stockensucursal": "1",
     "Con micrófono": "Sí"
    },
    "precio_desde": 45000.0,
@@ -28528,6 +28377,39 @@
      "preorden": false,
      "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/transmisor-hdmi-inalambrico-netmak-1080p-nm-c97/p?skuId=2650"
+    }
+   ]
+  },
+  {
+   "titulo": "Cargador Pilas NM-CH5 AA/AAA USB",
+   "url": "https://www.diamondcomputacion.com.ar/cargador-de-pilas-usb-para-4-pilas-aaaaa-nm-ch5/p",
+   "marca": "Genérico",
+   "categorias": [
+    "Conectividad",
+    "Pilas"
+   ],
+   "descripcion": "Cargador Pilas NM-CH5 AA/AAA USB corresponde al formato de pila AA.\n\nFormato AA",
+   "caracteristicas": {
+    "IVA": "21%",
+    "stockensucursal": "1"
+   },
+   "precio_desde": 4400.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/166348/3658741_1.png?v=639047027061330000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/166349/3658741_2.png?v=639047027061630000"
+   ],
+   "variantes": [
+    {
+     "sku": "3658741",
+     "opciones": {},
+     "precio": 4400.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 1,
+     "url": "https://www.diamondcomputacion.com.ar/cargador-de-pilas-usb-para-4-pilas-aaaaa-nm-ch5/p?skuId=2649"
     }
    ]
   },
@@ -30644,6 +30526,44 @@
      "preorden": false,
      "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/kit-teclado-y-mouse-redragon-s146-sp-k668m724/p?skuId=2550"
+    }
+   ]
+  },
+  {
+   "titulo": "Mouse Pad Raptor Ultra Glide S 260x210x3mm",
+   "url": "https://www.diamondcomputacion.com.ar/pad-mouse-raptor-ultra-glide-s-260x210x3mm/p",
+   "marca": "Raptor",
+   "categorias": [
+    "Perifericos",
+    "Mouse pad"
+   ],
+   "descripcion": "Dale al mouse una superficie propia con el Raptor Ultra Glide S 260x210x3 mm. Mide 26 x 21 x 0,3 cm y está hecho de Tela / Goma.\n\nLa superficie o estructura usa tela / goma.\n\nMarca Raptor\n\nModelo Ultra Glide S 260x210x3mm\n\nTamaño S\n\nMedidas 26 x 21 x 0,3 cm\n\nMaterial Tela / Goma",
+   "caracteristicas": {
+    "Categoría de tamaño": "S",
+    "Marca": "Raptor",
+    "Material": "Tela / Goma",
+    "Tamaño": "S",
+    "Medidas": "26 x 21 x 0,3 cm",
+    "IVA": "21%"
+   },
+   "precio_desde": 3000.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/166049/0000000000417329740880000000000417331405980417329-1.jpg?v=639041660432370000"
+   ],
+   "variantes": [
+    {
+     "sku": "417329",
+     "opciones": {
+      "stockensucursal": "0"
+     },
+     "precio": 3000.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 100,
+     "url": "https://www.diamondcomputacion.com.ar/pad-mouse-raptor-ultra-glide-s-260x210x3mm/p?skuId=2549"
     }
    ]
   },
@@ -37137,7 +37057,7 @@
     "Garantía": "5 años (limitada)",
     "IVA": "21"
    },
-   "precio_desde": 21900.0,
+   "precio_desde": 20600.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -37152,7 +37072,7 @@
       "Capacidad": "64GB",
       "stockensucursal": "0"
      },
-     "precio": 21900.0,
+     "precio": 20600.0,
      "precio_anterior": null,
      "disponible": false,
      "preorden": false,
@@ -37163,13 +37083,13 @@
      "sku": "740617348699",
      "opciones": {
       "Capacidad": "128GB",
-      "stockensucursal": "1"
+      "stockensucursal": "0"
      },
-     "precio": 32100.0,
+     "precio": 35982.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 99999,
      "url": "https://www.diamondcomputacion.com.ar/pendrive-kingston-exodia-s-dtxs/p?skuId=2246"
     },
     {
@@ -48706,6 +48626,43 @@
    ]
   },
   {
+   "titulo": "Kit Logitech MK235 Teclado y Mouse Inalámbrico",
+   "url": "https://www.diamondcomputacion.com.ar/teclado-y-mouse-logitech-inal-mk235/p",
+   "marca": "Logitech",
+   "categorias": [
+    "Perifericos",
+    "Kits"
+   ],
+   "descripcion": "Dejá el escritorio más despejado con el Logitech MK235 Teclado y Mouse. El combo trae teclado y mouse con conexión inalámbrica.\n\nEl conjunto incluye un teclado completo con teclado numérico y un mouse ambidiestro.\n\nMarca Logitech\n\nModelo MK235 Teclado y Mouse\n\nComponentes teclado y mouse\n\nConexión Inalámbrica\n\nTamaño del teclado Completo con teclado numérico\n\nDiseño del mouse Ambidiestro",
+   "caracteristicas": {
+    "Componentes incluidos y cantidad": "Teclado: 1\nMouse: 1",
+    "Conexión de cada componente": "Teclado: RF 2,4 GHz\nMouse: RF 2,4 GHz",
+    "Receptor compartido": "Sí",
+    "IVA": "10.5",
+    "stockensucursal": "1"
+   },
+   "precio_desde": 37500.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/162389/es-mx-mk235-gallery-01.webp.webp?v=638808456191000000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/162390/es-mx-mk235-gallery-02.webp.webp?v=638808456191130000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/162391/mk235-gallery-06-new.webp.webp?v=638808456191300000"
+   ],
+   "variantes": [
+    {
+     "sku": "5099206063877",
+     "opciones": {},
+     "precio": 37500.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 1,
+     "url": "https://www.diamondcomputacion.com.ar/teclado-y-mouse-logitech-inal-mk235/p?skuId=1595"
+    }
+   ]
+  },
+  {
    "titulo": "Kit INTCO Inal. RDKM-700 Teclado y Mouse",
    "url": "https://www.diamondcomputacion.com.ar/teclado-y-mouse-intco-inal-rdkm-700/p",
    "marca": "Genérico",
@@ -48858,7 +48815,7 @@
      "sku": "6950376713063",
      "opciones": {
       "Color": "Blanco",
-      "stockensucursal": "1"
+      "stockensucursal": "0"
      },
      "precio": 100200.0,
      "precio_anterior": null,
@@ -50653,7 +50610,7 @@
      "sku": "4711401660019",
      "opciones": {
       "Color": "Negro",
-      "stockensucursal": "1"
+      "stockensucursal": "0"
      },
      "precio": 106300.0,
      "precio_anterior": null,
@@ -56942,6 +56899,51 @@
    ]
   },
   {
+   "titulo": "SSD 120GB Netac SA500",
+   "url": "https://www.diamondcomputacion.com.ar/disco-solido-ssd-netac-sa500-120gb/p",
+   "marca": "Netac",
+   "categorias": [
+    "Componentes de PC",
+    "Discos Rígidos",
+    "Sólidos"
+   ],
+   "descripcion": "Renová tu PC o notebook con el Netac SA500. Este SSD se instala en una bahía de 2,5 pulgadas y usa una conexión SATA III.\n\nNetac SA500 es un SSD interno en formato 2.5 pulgadas con interfaz SATA III de 120 GB.\n\nAlcanza hasta 500 MB/s en lectura y 400 MB/s en escritura. Puede alojar el sistema, programas o archivos.\n\nMarca Netac\n\nModelo SA500\n\nInterfaz SATA III\n\nFactor de forma 2.5 pulgadas\n\nCapacidad 120 GB\n\nMáxima velocidad de lectura 500 MB/s\n\nMáxima velocidad de escritura 400 MB/s\n\nDimensiones 100 x 69.85 x 7 mm",
+   "caracteristicas": {
+    "Marca": "Netac",
+    "Interfaz": "SATA III",
+    "Garantía": "3 años",
+    "IVA": "10.5",
+    "Dimensiones": "100 x 69.85 x 7 mm",
+    "Factor de forma": "2.5 pulgadas",
+    "Máxima velocidad de lectura": "500MB/s",
+    "Máxima velocidad de escritura": "400MB/s",
+    "MTTF": "1.500.000 horas"
+   },
+   "precio_desde": 56300.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/159587/50025120_1.jpg?v=638300437533130000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/159588/50025120_2.jpg?v=639294073957600000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/159589/50025120_3.jpg?v=639294073957670000"
+   ],
+   "variantes": [
+    {
+     "sku": "81101",
+     "opciones": {
+      "Capacidad": "120GB",
+      "stockensucursal": "0"
+     },
+     "precio": 56300.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 100,
+     "url": "https://www.diamondcomputacion.com.ar/disco-solido-ssd-netac-sa500-120gb/p?skuId=953"
+    }
+   ]
+  },
+  {
    "titulo": "Router TP-Link Archer C80 AC1900",
    "url": "https://www.diamondcomputacion.com.ar/router-wifi-tp-link-archer-c80/p",
    "marca": "TP Link",
@@ -59560,6 +59562,43 @@
    ]
   },
   {
+   "titulo": "Placa de red TP-Link TL-WN722N USB WiFi",
+   "url": "https://www.diamondcomputacion.com.ar/placa-de-red-wifi-usb-tplink-tlwn722n/p",
+   "marca": "TP Link",
+   "categorias": [
+    "Conectividad",
+    "Placas de red"
+   ],
+   "descripcion": "Sumá una conexión de red wlan a tu computadora con el TP Link TL-WN722N.\n\nSe conecta por USB y ofrece una tasa de transferencia de 150 Mbps.\n\nMarca TP Link\n\nModelo TL-WN722N\n\nTecnología de conectividad WLAN\n\nInterfaz USB\n\nTasa de transferencia de datos 150 Mbps",
+   "caracteristicas": {
+    "Tecnología de conectividad": "WLAN",
+    "Tasa de transferencia de datos": "150 Mbps",
+    "Interfaz": "USB",
+    "stockensucursal": "1",
+    "IVA": "21%"
+   },
+   "precio_desde": 19300.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/158605/7222_1.jpg?v=638163872450630000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/158606/7222_2.jpg?v=638163872596670000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/158607/7222_2_636662178854263486.jpg?v=638163872974400000"
+   ],
+   "variantes": [
+    {
+     "sku": "7222",
+     "opciones": {},
+     "precio": 19300.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 1,
+     "url": "https://www.diamondcomputacion.com.ar/placa-de-red-wifi-usb-tplink-tlwn722n/p?skuId=698"
+    }
+   ]
+  },
+  {
    "titulo": "Placa de red TP-Link TL-WN781ND WiFi",
    "url": "https://www.diamondcomputacion.com.ar/placa-de-red-wifi-tplink-tlwn781nd/p",
    "marca": "TP Link",
@@ -60234,7 +60273,7 @@
       "Capacidad": "32GB Negro",
       "stockensucursal": "0"
      },
-     "precio": 12300.0,
+     "precio": 11300.0,
      "precio_anterior": null,
      "disponible": false,
      "preorden": false,
@@ -60502,7 +60541,7 @@
      "sku": "4710268251491",
      "opciones": {
       "Color": "Azul",
-      "stockensucursal": "0"
+      "stockensucursal": "1"
      },
      "precio": 6400.0,
      "precio_anterior": null,
@@ -60517,7 +60556,7 @@
       "Color": "Rojo",
       "stockensucursal": "0"
      },
-     "precio": 6129.0,
+     "precio": 6055.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
@@ -62728,136 +62767,6 @@
    ]
   },
   {
-   "titulo": "Teclado Redragon Kumara K552 Mecánico RGB Switch Red",
-   "url": "https://www.diamondcomputacion.com.ar/teclado-redragon-kumara-rgb-k552/p",
-   "marca": "Redragon",
-   "categorias": [
-    "Perifericos",
-    "Teclados"
-   ],
-   "descripcion": "Dejá más espacio para mover el mouse con el Redragon Kumara K552 Mecánico RGB Switch. Su formato TKL ocupa menos que un teclado completo y usa switches Redragon Red.\n\nTiene formato TKL, distribución en español, conexión USB.\n\nMarca Redragon\n\nModelo Kumara K552 Mecánico RGB Switch\n\nTipo de teclado Mecánico\n\nTamaño TKL\n\nIdioma Español\n\nTipo de switch Redragon Red\n\nTipo de conector USB\n\nInalámbrico No\n\nVariantes\n\nColores · Blanco, Negro",
-   "caracteristicas": {
-    "Garantía": "1 año",
-    "Tipo de switch": "Redragon Red",
-    "Operación": "Lineal",
-    "IVA": "10.5%",
-    "Inalámbrico": "No",
-    "Color del teclado": "Blanco",
-    "Color de la retroiluminación": "RGB",
-    "Tipo de conector": "USB",
-    "Peso": "1060 g",
-    "Dimensiones": "375 x 155 x 43 mm",
-    "Tipo de teclado": "Mecánico",
-    "Idioma": "Español",
-    "Tamaño": "TKL",
-    "Reposa muñecas": "No",
-    "Resistente a salpicaduras": "Sí",
-    "Antighosting": "Sí",
-    "Rollover": "Full Key"
-   },
-   "precio_desde": 70500.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/156713/5524449454_1.jpg?v=638024361029070000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/156714/5524449454_2.jpg?v=639172953630600000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/156715/5524449454_3.jpg?v=639172953630600000"
-   ],
-   "variantes": [
-    {
-     "sku": "5524449454",
-     "opciones": {
-      "Color": "Blanco",
-      "stockensucursal": "0"
-     },
-     "precio": 74100.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 100,
-     "url": "https://www.diamondcomputacion.com.ar/teclado-redragon-kumara-rgb-k552/p?skuId=325"
-    },
-    {
-     "sku": "2566332",
-     "opciones": {
-      "Color": "Negro",
-      "stockensucursal": "0"
-     },
-     "precio": 70500.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 100,
-     "url": "https://www.diamondcomputacion.com.ar/teclado-redragon-kumara-rgb-k552/p?skuId=327"
-    }
-   ]
-  },
-  {
-   "titulo": "Teclado Redragon Kumara K552 Rainbow Mecánico Switch Red",
-   "url": "https://www.diamondcomputacion.com.ar/teclado-redragon-kumara-rainbow-k552/p",
-   "marca": "Redragon",
-   "categorias": [
-    "Perifericos",
-    "Teclados"
-   ],
-   "descripcion": "Dejá más espacio para mover el mouse con el Redragon Kumara K552 Rainbow Mecánico Switch. Su formato TKL ocupa menos que un teclado completo y usa switches Redragon Red.\n\nTiene formato TKL, distribución en español, conexión USB.\n\nMarca Redragon\n\nModelo Kumara K552 Rainbow Mecánico Switch\n\nTipo de teclado Mecánico\n\nTamaño TKL\n\nIdioma Español\n\nTipo de switch Redragon Red\n\nTipo de conector USB\n\nInalámbrico No\n\nVariantes\n\nColores · Negro, Blanco",
-   "caracteristicas": {
-    "Garantía": "1 año",
-    "Tipo de switch": "Redragon Red",
-    "Operación": "Lineal",
-    "IVA": "10.5%",
-    "Inalámbrico": "No",
-    "Color del teclado": "Negro",
-    "Color de la retroiluminación": "Rainbow",
-    "Tipo de conector": "USB",
-    "Peso": "1060 g",
-    "Dimensiones": "375 x 155 x 43 mm",
-    "Tipo de teclado": "Mecánico",
-    "Idioma": "Español",
-    "Tamaño": "TKL",
-    "Reposa muñecas": "No",
-    "Resistente a salpicaduras": "Sí",
-    "Antighosting": "Sí",
-    "Rollover": "Full Key"
-   },
-   "precio_desde": 64600.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/156687/5643213125442_1.jpg?v=638024360891930000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/156688/5643213125442_2.jpg?v=639172953725600000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/156689/5643213125442_3.jpg?v=639172953725600000"
-   ],
-   "variantes": [
-    {
-     "sku": "5643213125442",
-     "opciones": {
-      "Color": "Negro",
-      "stockensucursal": "0"
-     },
-     "precio": 64600.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 100,
-     "url": "https://www.diamondcomputacion.com.ar/teclado-redragon-kumara-rainbow-k552/p?skuId=321"
-    },
-    {
-     "sku": "324565646313",
-     "opciones": {
-      "Color": "Blanco",
-      "stockensucursal": "0"
-     },
-     "precio": 65800.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 100,
-     "url": "https://www.diamondcomputacion.com.ar/teclado-redragon-kumara-rainbow-k552/p?skuId=322"
-    }
-   ]
-  },
-  {
    "titulo": "Teclado Redragon Yama K550-W Mecánico Blanco",
    "url": "https://www.diamondcomputacion.com.ar/teclado-redragon-yama-k550-blanco/p",
    "marca": "Redragon",
@@ -63059,7 +62968,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/teclado-inalambrico-logitech-k400-plus-espanol-2-4-ghz-negro-con-touchpad/p?skuId=310"
     }
    ]
