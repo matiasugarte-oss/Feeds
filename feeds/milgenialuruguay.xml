@@ -114445,56 +114445,139 @@ Características:
     <item>
       <g:id>2161-0</g:id>
       <g:title>Avión Drone con Luces Led y Control Remoto</g:title>
-      <g:description>¿Eres un buen piloto? 🚀.
+      <g:description>@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600&amp;family=Nunito:wght@400;600;700;800;900&amp;display=swap');
 
-¡No importa la experiencia! Este drone tiene un aprendizaje muy didactico y sencillo, pero sobre todo es muy resistente a los golpes.
+#mg-air {
 
-✅ Distancia de manejo 15 mts aprox.
+--green: #0D8B48;
 
-✅ Rotación 360°
+--dark: #222824;
 
-✅ Material EPP Premium
+--muted: #626c65;
 
-✅ Luces LED
+--light: #f5f7f5; max-width: 760px; margin: 0 auto; padding: 38px 16px 48px; font-family: 'Nunito', sans-serif; color: var(--dark); background: transparent; text-align: center; box-sizing: border-box;
 
-✅ Recargable
+}
 
-¿Por que es el favorito de muchos? 🤩.
+#mg-air h2,
 
-Porque es fácil de manejar y puedes graduar la velocidad, lo que te permite maniobrarlo con tranquilidad tanto fuera como dentro de la casa.
+#mg-air h3,
 
-Con control remoto
+#mg-air h4 { font-family: 'Fredoka', sans-serif; font-weight: 500; line-height: 1.13; letter-spacing: -.65px; color: var(--dark); margin: 0 0 12px;
 
-2 baterias de avion
+#mg-air.mg-kicker { display: block; margin-bottom: 10px; color: var(--green); font-size: 10px; letter-spacing: 2px; font-weight: 900; text-transform: uppercase;
 
-Con luces de colores
+/* SUBRAYADO ANIMADO */
 
-4 helices dobles
+#mg-air.mg-underline::after { content: ""; position: absolute; left: 6%; right: 6%; bottom: 0; height: 3px; border-radius: 20px; background: var(--green); opacity:.65; transform-origin: left;
 
-Rotacion 360
+/* ANIMACIONES SUAVES DE TEXTO */
 
-Elevacion desde control remoto
+#mg-air.mg-reveal.is-visible
 
-Características:
-- Beneficios: 
-- Material: Espuma
-- Color: Negro con azul
-- Bateria: Recargable
-- Bateria control remoto: 3 pilas AAA (no incluidas)
-- Incluye: 4 helices de repuesto
-- Medidas: 26 x 18 x 3 cm</g:description>
+@keyframes mgAirReveal { from { opacity: 0; transform: translateY(12px);
+
+@keyframes mgAirUnderline { from { transform: scaleX(0);
+
+/* VIDEO PRINCIPAL */
+
+/* DESTACADOS DEBAJO DEL VIDEO */
+
+#mg-air.mg-quick-facts { display: grid; grid-template-columns: repeat(3, 1fr); margin: 19px 0 0; padding: 13px 0; border-bottom: 1px solid #e7ece8;
+
+#mg-air.mg-fact strong { display: block; font-family: 'Fredoka', sans-serif; font-weight: 500; font-size: 23px; color: var(--green); line-height: 1.1; margin-bottom: 5px;
+
+/* SIMULADOR */
+
+#mg-air.mg-simulator { margin-top: 22px; border: 1px solid #dfe7e1; border-radius: 18px; overflow: hidden; background: #fff; box-shadow: 0 6px 24px rgba(25,55,35,.045);
+
+/* ESCENARIO DE VUELO */
+
+#mg-air.mg-stage { position: relative; height: 310px; isolation: isolate; overflow: hidden; background: linear-gradient(
+
+180deg,
+
+#d0e4f0,
+
+#edf5f9
+
+);
+
+#mg-air.mg-stage-top { position: absolute; z-index: 5; top: 14px; left: 14px; right: 14px; display: flex; align-items: center; justify-content: space-between; gap: 8px;
+
+#mg-air.mg-status { display: flex; align-items: center; gap: 6px; background: rgba(255,255,255,.95); padding: 6px 10px; border-radius: 20px; font-size: 10px; font-weight: 800; color: #3b6650;
+
+/* NUBES DISCRETAS */
+
+#mg-air.mg-cloud { position: absolute; width: 76px; height: 15px; border-radius: 40px; background: rgba(255,255,255,.7);
+
+#mg-air.mg-cloud::after { content: ""; position: absolute; border-radius: 50%; background: inherit;
+
+/* GUÍA DEL GIRO */
+
+/* AVIÓN CENITAL REAL */
+
+#mg-air.mg-flight-space { position: absolute; inset: 0; display: grid; place-items: center; perspective: 800px; pointer-events: none;
+
+#mg-air.mg-aircraft-model { position: relative; width: 100%; height: 100%; transform-style: preserve-3d; transform: rotateX(25deg) rotateZ(-22deg);
+
+-webkit-backface-visibility: hidden;
+
+#mg-air.mg-plane-face img { display: block; width: 100%; height: 100%; object-fit: contain; transform: rotate(180deg); background: transparent!important; border: 0!important;
+
+#mg-air.mg-plane-shadow { position: absolute; left: 50%; bottom: 41px; width: 92px; height: 17px; border-radius: 50%; transform: translateX(-50%); background: rgba(39,65,79,.13); filter: blur(8px);
+
+#mg-air.mg-stage-bottom { position: absolute; bottom: 13px; left: 0; right: 0; color: #3a6175; font-family: 'Fredoka', sans-serif; font-size: 15px; font-weight: 500;
+
+/* SUSPENSIÓN SUAVE */
+
+#mg-air.mg-aircraft-motion.is-idle { animation: mgAirIdle 2.8s ease-in-out infinite;
+
+@keyframes mgAirIdle {
+
+/* ACROBACIAS 360° */
+
+@keyframes mgAirForward {
+
+@keyframes mgAirBackward {
+
+@keyframes mgAirLeft {
+
+@keyframes mgAirRight {
+
+/* DESPLAZAMIENTO DEL AVIÓN */
+
+@keyframes mgAirTravelUp {
+
+@keyframes mgAirTravelDown {
+
+@keyframes mgAirTravelLeft {
+
+@keyframes mgAirTravelRight {
+
+/* SELECTOR DE ACROBACIAS */
+
+#mg-air.mg-small-label { display: block; margin-bottom: 12px; font-size: 10px; font-weight: 900; letter-spacing: 1.3px; color: #718076;
+
+-webkit-appearance: none; display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: 79px; gap: 7px; padding: 10px 2px; background: #fff; border: 1px solid #dfe6e1; border-radius: 11px; color: #465149; font-family: 'Fredoka', sans-serif; font-size: 13px; font-weight: 500; cursor: pointer; transition: background.2s, color.2s, transform.2s, border-color.2s;
+
+#mg-air.mg-move-button svg { width: 25px; height: 25px; stroke: currentColor; fill: none; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round;
+
+#mg-air.mg-move-button.is-active { background: var(--green); border-color: var(--green); color: #fff;
+
+/* COMBINACIÓN ESTILO GTA */
+
+#mg-air.mg-combo-panel { margin-top: 18px; padding: 17px 10px 9px; background: #f5f8f5; border: 1px solid #e5ebe6; border-radius: 14px;
+
+#mg-air.mg-combo { display: flex; justify-content: center; align-items: center; gap: 13px; margin: 17px auto 8px;
+
+#mg-air.mg-key { display: grid; place-items: center; widt</g:description>
       <g:link>https://milgenialuruguay.com/products/avion-drone-con-luces-led-y-control-remoto?variant=50264766677306</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/9_7f967795-3278-4cb5-8761-33583a705564.jpg?v=1732287643</g:image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/12_00dd9128-3429-493c-81e8-baac3fa7d1c0.jpg?v=1732287644</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/8_4d2d4360-a8a7-467f-9db0-18011c74011a.jpg?v=1732287285</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/6_4cc1c69a-38e8-4f0e-8126-10a59d190f4b.jpg?v=1732287285</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/4_d79c7e73-717f-4a3b-b4e6-38d2999eddc6.jpg?v=1732287285</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/5_127672a8-344a-4d8c-b1da-19584230b1de.jpg?v=1732287285</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/7_10de3b65-b7f8-475c-8d5c-f1f0709ce83d.jpg?v=1732287285</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/10_c7d40206-d639-456b-859b-22a4ae3fd922.jpg?v=1732287643</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/11_73d83d56-c3a6-4a39-bf89-7fb8c2b54088.jpg?v=1732287643</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/13_3fa771f9-67f0-4c7a-9f08-c581d97d0f79.jpg?v=1732287644</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/14_f4711ffc-b60d-465e-8b3c-58b930989845.jpg?v=1732287643</g:additional_image_link>
+      <g:image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/portada_076c3fab-cd7a-41a6-b236-161605992037.png?v=1796484569</g:image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo1_bdb23ba7-d787-49be-a85c-c44558baacaa.png?v=1796484569</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo2_548b9bfb-091d-4c93-add4-f0151da1cef4.png?v=1796484569</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo3_2c763449-3529-4402-b96e-b5679c5946e1.png?v=1796484569</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo4_c7d1ef85-d250-4d0e-b769-e8aa06c9f863.png?v=1796484569</g:additional_image_link>
       <g:availability>in_stock</g:availability>
       <g:price>3290.00 UYU</g:price>
       <g:sale_price>1490.00 UYU</g:sale_price>
@@ -114504,15 +114587,37 @@ Características:
       <g:condition>new</g:condition>
       <g:product_type>Juguetes</g:product_type>
       <g:age_group>kids</g:age_group>
-      <g:color>Negro con azul</g:color>
-      <g:material>Espuma</g:material>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>Beneficios</g:attribute_name><g:attribute_value></g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>Material</g:attribute_name><g:attribute_value>Espuma</g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>Color</g:attribute_name><g:attribute_value>Negro con azul</g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>Bateria</g:attribute_name><g:attribute_value>Recargable</g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>Bateria control remoto</g:attribute_name><g:attribute_value>3 pilas AAA (no incluidas)</g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>Incluye</g:attribute_name><g:attribute_value>4 helices de repuesto</g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>Medidas</g:attribute_name><g:attribute_value>26 x 18 x 3 cm</g:attribute_value></g:product_detail>
+      <g:color>var(--dark); font-weight: 800</g:color>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-air * { box-sizing</g:attribute_name><g:attribute_value>border-box</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-air h2 { font-size</g:attribute_name><g:attribute_value>clamp(34px, 6vw, 46px)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-air h3 { font-size</g:attribute_name><g:attribute_value>clamp(27px, 5vw, 34px)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-air h4 { font-size</g:attribute_name><g:attribute_value>22px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-air p { max-width</g:attribute_name><g:attribute_value>540px; margin: 0 auto; font-size: 16px; line-height: 1.6; color: var(--muted)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-air strong { color</g:attribute_name><g:attribute_value>var(--dark); font-weight: 800</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-air.mg-green { color</g:attribute_name><g:attribute_value>var(--green)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-air.mg-section { margin-top</g:attribute_name><g:attribute_value>36px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-air.mg-underline { position</g:attribute_name><g:attribute_value>relative; display: inline-block; color: var(--green); padding-bottom: 5px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-air.mg-reveal.is-visible { animation</g:attribute_name><g:attribute_value>mgAirReveal.65s ease-out both</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-underline</g:attribute_name><g:attribute_value>:after { animation: mgAirUnderline.85s.2s ease-out both</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>} to { opacity</g:attribute_name><g:attribute_value>1; transform: translateY(0)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>} to { transform</g:attribute_name><g:attribute_value>scaleX(1)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-air.mg-video { margin-top</g:attribute_name><g:attribute_value>22px; border-radius: 16px; overflow: hidden; background: #111713</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-air.mg-video video { display</g:attribute_name><g:attribute_value>block; width: 100%; height: auto; margin: 0; border: 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-air.mg-fact { padding</g:attribute_name><g:attribute_value>0 6px; border-right: 1px solid #e0e7e2</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-air.mg-fact</g:attribute_name><g:attribute_value>last-child { border-right: 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-air.mg-fact span { display</g:attribute_name><g:attribute_value>block; font-size: 11px; line-height: 1.3; color: var(--muted); font-weight: 700</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-air.mg-stage-label { font-size</g:attribute_name><g:attribute_value>10px; letter-spacing: 1.1px; font-weight: 900; color: #426479</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-air.mg-status-dot { width</g:attribute_name><g:attribute_value>6px; height: 6px; border-radius: 50%; background: var(--green)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-air.mg-cloud</g:attribute_name><g:attribute_value>:before</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-air.mg-cloud-1 { top</g:attribute_name><g:attribute_value>85px; left: 7%</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-air.mg-cloud-2 { top</g:attribute_name><g:attribute_value>145px; right: 7%; transform: scale(.75)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-air.mg-cloud-3 { bottom</g:attribute_name><g:attribute_value>50px; left: 14%; transform: scale(.5)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-air.mg-guides { position</g:attribute_name><g:attribute_value>absolute; inset: 0; width: 100%; height: 100%; pointer-events: none</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-air.mg-flight-path { fill</g:attribute_name><g:attribute_value>none; stroke: #7599ae; stroke-width: 1.2; stroke-dasharray: 4 6; opacity:.5</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-air.mg-aircraft-motion { position</g:attribute_name><g:attribute_value>relative; width: 135px; height: 176px; transform-style: preserve-3d</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-air.mg-plane-face { position</g:attribute_name><g:attribute_value>absolute; inset: 0; backface-visibility: hidden</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-air.mg-plane-front { transform</g:attribute_name><g:attribute_value>translateZ(1px)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-air.mg-plane-back { transform</g:attribute_name><g:attribute_value>rotateY(180deg) translateZ(1px)</g:attribute_value></g:product_detail>
     </item>
     <item>
       <g:id>2127-0</g:id>
@@ -131005,19 +131110,166 @@ Permite acercar a los niños acercarse a los números en una etapa pre escolar d
     <item>
       <g:id>1934-0</g:id>
       <g:title>The Uzzle Juego de Pensamiento y Logica</g:title>
-      <g:description>Desarrolla la Lógica de tus Hijos Jugando
+      <g:description>@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600&amp;family=Nunito:wght@400;500;600;700;800&amp;display=swap');
 
-Transformá el tiempo de juego en una oportunidad única para potenciar las habilidades cognitivas de tus hijos. Con desafíos de patrones que estimulan el pensamiento lógico y la resolución de problemas.
+.mg-uzzle {
 
-Desarrollás el pensamiento estratégico sin esfuerzo
+--green: #0D8B48;
 
-Compartís momentos de calidad en familia
+--dark: #222222;
 
-Estimulás la agilidad mental y concentración
+--gray: #555555;
 
-Fortalecés las habilidades de resolución de problemas
+--light: #F5F5F5;
 
-Reglas sencillas que se aprenden rápido, diversión garantizada para reuniones familiares y el desarrollo cognitivo que buscás para tus hijos en un solo juego.</g:description>
+--border: #E5E5E5; max-width: 850px; margin: 0 auto; padding: 38px 16px 48px; font-family: 'Nunito', sans-serif; color: var(--dark); text-align: center; box-sizing: border-box;
+
+}
+
+/* TIPOGRAFÍA */
+
+.mg-uzzle h2,
+
+.mg-uzzle h3,
+
+.mg-uzzle h4 { font-family: 'Fredoka', sans-serif; color: var(--dark); line-height: 1.2; letter-spacing: -0.4px; margin: 0; text-transform: none;
+
+.mg-uzzle p { font-size: 16px; line-height: 1.6; color: var(--gray); margin: 12px auto 0; max-width: 580px;
+
+/* HERO */
+
+/* VIDEO */
+
+.mg-uzzle-video { width: 100%; max-width: 620px; margin: 0 auto; overflow: hidden; border-radius: 16px; background: var(--light);
+
+/* SECCIONES */
+
+/* PASOS */
+
+.mg-uzzle-steps { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin: 20px auto 0; max-width: 650px;
+
+.mg-uzzle-step { padding: 22px 12px 20px; border-radius: 14px; background: var(--light); display: flex; flex-direction: column; align-items: center;
+
+.mg-uzzle-number { font-family: 'Nunito', sans-serif; font-weight: 700; font-size: 11px; letter-spacing: 1.4px; color: #777777; margin-bottom: 15px;
+
+.mg-uzzle-step svg { width: 46px; height: 46px; stroke: var(--green); stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; fill: none; margin-bottom: 14px;
+
+/* BENEFICIOS */
+
+.mg-uzzle-benefits { max-width: 580px; margin: 20px auto 0; text-align: left; background: var(--light); padding: 6px 22px; border-radius: 14px;
+
+.mg-uzzle-benefits li { display: flex; align-items: center; gap: 12px; list-style: none!important; padding: 15px 0; margin: 0!important; font-size: 15px; font-weight: 700; line-height: 1.4; color: var(--dark); border-bottom: 1px solid var(--border);
+
+/* MODALIDADES */
+
+.mg-uzzle-modes { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; max-width: 580px; margin: 20px auto 0;
+
+.mg-uzzle-mode { background: #FFFFFF; border: 1px solid var(--border); border-radius: 14px; padding: 23px 16px;
+
+.mg-uzzle-mode svg { width: 34px; height: 34px; stroke: var(--green); stroke-width: 1.5; fill: none; stroke-linecap: round; stroke-linejoin: round; margin-bottom: 10px;
+
+/* RESPONSIVE */
+
+Parece fácil… hasta que te toca jugar.
+
+Observá, girá, combiná y encontrá la solución antes que los demás.
+
+¿Quién tiene la mente más rápida de la familia?
+
+Todos tienen el mismo desafío, pero solo el más rápido gana la ronda. Poné a prueba tu ingenio y descubrí quién resuelve primero el patrón.
+
+Tres pasos. Un desafío.
+
+PASO 01
+
+Revelá
+
+Descubrí el patrón de la carta.
+
+PASO 02
+
+Combiná
+
+Girá y acomodá los bloques.
+
+PASO 03
+
+¡Ganá!
+
+Completá el patrón primero.
+
+Entrená tu mente mientras te divertís.
+
+Cada carta propone un nuevo desafío que te invita a pensar, probar y encontrar la solución.
+
+Ejercita el pensamiento lógico.
+
+Estimula la concentración.
+
+Desarrolla la percepción visual.
+
+Pone a prueba tu agilidad mental.
+
+Jugá a tu ritmo o desafiá a los demás.
+
+Modo individual
+
+Resolvé los patrones a tu ritmo y superá tus propios desafíos.
+
+Modo competitivo
+
+Desafiá a tus amigos y familiares.
+
+¡Que gane el más rápido!
+
+(function () { function initUzzleVideos() { document
+
+.querySelectorAll('.mg-uzzle-video video')
+
+.forEach(function (video) { if (video.dataset.mgInitialized === 'true') { return;
+
+} video.dataset.mgInitialized = 'true'; video.muted = true; video.defaultMuted = true; video.loop = true; video.playsInline = true; video.controls = false; function playVideo() { var promise = video.play(); if ( promise &amp;&amp; typeof promise.catch === 'function'
+
+) { promise.catch(function () {});
+
+} if ('IntersectionObserver' in window) { var observer = new IntersectionObserver( function (entries) { entries.forEach(function (entry) { if (entry.isIntersecting) { playVideo();
+
+} else { video.pause();
+
+});
+
+},
+
+); observer.observe(video);
+
+} else { playVideo();
+
+} video.addEventListener('click', playVideo);
+
+} initUzzleVideos(); if (document.readyState === 'loading') { document.addEventListener(
+
+'DOMContentLoaded', initUzzleVideos
+
+);
+
+} document.addEventListener(
+
+})();
+
+Características:
+- .mg-uzzle * { box-sizing: border-box
+- .mg-uzzle h2 { font-size: clamp(30px, 5vw, 43px); font-weight: 600
+- .mg-uzzle h3 { font-size: clamp(25px, 4vw, 32px); font-weight: 500
+- .mg-uzzle strong { font-weight: 800; color: var(--dark)
+- .mg-uzzle.mg-uzzle-accent { color: var(--green)
+- .mg-uzzle-hero { margin-bottom: 22px
+- .mg-uzzle-hero h2 { max-width: 650px; margin: 0 auto
+- .mg-uzzle-hero p { max-width: 500px
+- .mg-uzzle-video video { display: block; width: 100%; height: auto; margin: 0; border: none
+- .mg-uzzle-section { margin-top: 34px
+- .mg-uzzle-step h4 { font-size: 21px; font-weight: 500; color: var(--dark)
+- .mg-uzzle-step p { font-size: 13px; line-height: 1.45; margin-top: 7px
+- .mg-uzzle-benefits ul { list-</g:description>
       <g:link>https://milgenialuruguay.com/products/the-uzzle-juego-de-pensamiento-y-logica?variant=48111341764922</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/Mockup_720x720_92b350b2-efcb-4e74-86e0-9b48b3dc582a_720x720-600x600.webp?v=1731095092</g:image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/con-texto-destacado-1x1-1780752492056.jpg?v=1780752762</g:additional_image_link>
@@ -131034,6 +131286,37 @@ Reglas sencillas que se aprenden rápido, diversión garantizada para reuniones 
       <g:condition>new</g:condition>
       <g:product_type>De mesa</g:product_type>
       <g:age_group>kids</g:age_group>
+      <g:color>var(--green)</g:color>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-uzzle * { box-sizing</g:attribute_name><g:attribute_value>border-box</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-uzzle h2 { font-size</g:attribute_name><g:attribute_value>clamp(30px, 5vw, 43px); font-weight: 600</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-uzzle h3 { font-size</g:attribute_name><g:attribute_value>clamp(25px, 4vw, 32px); font-weight: 500</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-uzzle strong { font-weight</g:attribute_name><g:attribute_value>800; color: var(--dark)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-uzzle.mg-uzzle-accent { color</g:attribute_name><g:attribute_value>var(--green)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-uzzle-hero { margin-bottom</g:attribute_name><g:attribute_value>22px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-uzzle-hero h2 { max-width</g:attribute_name><g:attribute_value>650px; margin: 0 auto</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-uzzle-hero p { max-width</g:attribute_name><g:attribute_value>500px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-uzzle-video video { display</g:attribute_name><g:attribute_value>block; width: 100%; height: auto; margin: 0; border: none</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-uzzle-section { margin-top</g:attribute_name><g:attribute_value>34px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-uzzle-step h4 { font-size</g:attribute_name><g:attribute_value>21px; font-weight: 500; color: var(--dark)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-uzzle-step p { font-size</g:attribute_name><g:attribute_value>13px; line-height: 1.45; margin-top: 7px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-uzzle-benefits ul { list-style</g:attribute_name><g:attribute_value>none!important; padding: 0!important; margin: 0!important</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-uzzle-benefits li</g:attribute_name><g:attribute_value>:before</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-uzzle-check { width</g:attribute_name><g:attribute_value>21px; height: 21px; min-width: 21px; color: var(--green)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-uzzle-mode h4 { font-size</g:attribute_name><g:attribute_value>21px; font-weight: 500; color: var(--dark)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-uzzle-mode p { font-size</g:attribute_name><g:attribute_value>14px; line-height: 1.45; margin-top: 8px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>@media (max-width</g:attribute_name><g:attribute_value>600px) {</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-uzzle { padding</g:attribute_name><g:attribute_value>38px 16px 48px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-uzzle p { font-size</g:attribute_name><g:attribute_value>15px; line-height: 1.55</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-uzzle-video { border-radius</g:attribute_name><g:attribute_value>12px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-uzzle-steps { gap</g:attribute_name><g:attribute_value>7px; margin-top: 18px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-uzzle-step { padding</g:attribute_name><g:attribute_value>17px 7px; border-radius: 11px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-uzzle-number { font-size</g:attribute_name><g:attribute_value>10px; letter-spacing: 0.8px; margin-bottom: 12px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-uzzle-step svg { width</g:attribute_name><g:attribute_value>37px; height: 37px; margin-bottom: 11px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-uzzle-benefits { padding</g:attribute_name><g:attribute_value>4px 15px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-uzzle-benefits li { font-size</g:attribute_name><g:attribute_value>14px; padding: 13px 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-uzzle-modes { gap</g:attribute_name><g:attribute_value>9px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-uzzle-mode { padding</g:attribute_name><g:attribute_value>20px 10px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>{ threshold</g:attribute_name><g:attribute_value>0.15 }</g:attribute_value></g:product_detail>
     </item>
     <item>
       <g:id>1968-1</g:id>
@@ -141049,7 +141332,7 @@ Incluye
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/yYpXTablero-de-juguetes-de-rompecabezas-de-madera-para-ni-os-juego-educativo-de-aprendizaje-temprano-Material.webp?v=1731086832</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/LDF8Tablero-de-juguetes-de-rompecabezas-de-madera-para-ni-os-juego-educativo-de-aprendizaje-temprano-Material.webp?v=1731086835</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/rjLuTablero-de-juguetes-de-rompecabezas-de-madera-para-ni-os-juego-educativo-de-aprendizaje-temprano-Material.webp?v=1731086844</g:additional_image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>490.00 UYU</g:price>
       <g:sale_price>470.00 UYU</g:sale_price>
       <g:brand>MilGenial Uruguay</g:brand>
