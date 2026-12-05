@@ -1,8 +1,8 @@
 {
  "tienda": "Diamond Computacion",
  "url": "https://www.diamondcomputacion.com.ar",
- "generado": "2026-12-05T09:15:35+00:00",
- "total": 1418,
+ "generado": "2026-12-05T10:16:12+00:00",
+ "total": 1419,
  "productos": [
   {
    "titulo": "Carry Disk Netmak NM-CASEAL 2.5\" SATA",
@@ -14862,7 +14862,7 @@
    "caracteristicas": {
     "IVA": "21%"
    },
-   "precio_desde": 24800.0,
+   "precio_desde": 26400.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -14876,7 +14876,7 @@
       "Color": "Oro Rosado",
       "stockensucursal": "0"
      },
-     "precio": 24800.0,
+     "precio": 26400.0,
      "precio_anterior": null,
      "disponible": false,
      "preorden": false,
@@ -43626,7 +43626,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/mouse-intco-gamer-rgb-rdl-362/p?skuId=1937"
     }
    ]
@@ -60147,7 +60147,7 @@
       "Capacidad": "128GB Negro/Rojo",
       "stockensucursal": "0"
      },
-     "precio": 29800.0,
+     "precio": 27400.0,
      "precio_anterior": null,
      "disponible": false,
      "preorden": false,
@@ -62767,6 +62767,68 @@
      "preorden": false,
      "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/teclado-redragon-yama-k550-blanco/p?skuId=319"
+    }
+   ]
+  },
+  {
+   "titulo": "Teclado Redragon Shiva K512 RGB",
+   "url": "https://www.diamondcomputacion.com.ar/teclado-redragon-shiva-k512-rgb/p",
+   "marca": "Redragon",
+   "categorias": [
+    "Perifericos",
+    "Teclados"
+   ],
+   "descripcion": "Cargá números y trabajá con planillas con el Redragon Shiva K512 RGB. Tiene formato completo y conserva el teclado numérico.\n\nRedragon Shiva K512 RGB trae un apoyo para las muñecas que deja las manos más cerca de la altura de las teclas.\n\nEl diseño cuenta con protección frente a salpicaduras accidentales.\n\nMarca Redragon\n\nModelo Shiva K512 RGB\n\nTipo de teclado Membrana\n\nTamaño 100%\n\nIdioma Español\n\nTipo de conector USB\n\nInalámbrico No\n\nReposamuñecas Sí\n\nVariantes\n\nColores · Negro, Blanco",
+   "caracteristicas": {
+    "Garantía": "1 año",
+    "IVA": "10.5%",
+    "Inalámbrico": "No",
+    "Color de la retroiluminación": "RGB",
+    "Tipo de conector": "USB",
+    "Peso": "1090 g",
+    "Dimensiones": "440 x 153 x 32 mm",
+    "Tipo de teclado": "Membrana",
+    "Idioma": "Español",
+    "Tamaño": "100%",
+    "Reposa muñecas": "Sí",
+    "Resistente a salpicaduras": "Sí",
+    "Antighosting": "Sí",
+    "Rollover": "26 key"
+   },
+   "precio_desde": 48800.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/156672/5412520_1.jpg?v=638024360814530000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/156673/5412520_3.jpg?v=639172953979800000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/156674/5412520_4.jpg?v=639172953979970000"
+   ],
+   "variantes": [
+    {
+     "sku": "5412520",
+     "opciones": {
+      "Color": "Negro",
+      "stockensucursal": "0"
+     },
+     "precio": 48800.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 100,
+     "url": "https://www.diamondcomputacion.com.ar/teclado-redragon-shiva-k512-rgb/p?skuId=318"
+    },
+    {
+     "sku": "5456423322",
+     "opciones": {
+      "Color": "Blanco",
+      "stockensucursal": "0"
+     },
+     "precio": 54500.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 10,
+     "url": "https://www.diamondcomputacion.com.ar/teclado-redragon-shiva-k512-rgb/p?skuId=1293"
     }
    ]
   },
