@@ -1,8 +1,8 @@
 {
  "tienda": "Diamond Computacion",
  "url": "https://www.diamondcomputacion.com.ar",
- "generado": "2026-12-06T16:07:22+00:00",
- "total": 1406,
+ "generado": "2026-12-06T17:11:08+00:00",
+ "total": 1415,
  "productos": [
   {
    "titulo": "Carry Disk Netmak NM-CASEAL 2.5\" SATA",
@@ -14991,7 +14991,7 @@
       "Color": "Amarillo",
       "stockensucursal": "0"
      },
-     "precio": 25900.0,
+     "precio": 27600.0,
      "precio_anterior": null,
      "disponible": false,
      "preorden": false,
@@ -15200,7 +15200,7 @@
       "Color": "Azul Galáctico",
       "stockensucursal": "0"
      },
-     "precio": 39400.0,
+     "precio": 37000.0,
      "precio_anterior": null,
      "disponible": false,
      "preorden": false,
@@ -18224,7 +18224,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/tp-link-deco-x10-mesh-ax1500-gigabit-pack-1/p?skuId=3187"
     }
    ]
@@ -30540,6 +30540,119 @@
    ]
   },
   {
+   "titulo": "Mouse Logitech M90 USB",
+   "url": "https://www.diamondcomputacion.com.ar/mouse-logitech-m90-usb/p",
+   "marca": "Logitech",
+   "categorias": [
+    "Perifericos",
+    "Mouse"
+   ],
+   "descripcion": "Logitech M90 USB es un mouse con un cuerpo de 90 g y dimensiones de 113 x 62 x 38 mm.\n\nMarca Logitech\n\nModelo M90 USB\n\nTipo de mouse Oficina\n\nSensor Óptico\n\nResolución 1000 DPI\n\nInalámbrico No\n\nCantidad de botones 3\n\nForma Estándar\n\nConexión USB\n\nPeso 90 g\n\nDimensiones 113 x 62 x 38 mm",
+   "caracteristicas": {
+    "Tipo de mouse": "Oficina",
+    "Inalámbrico": "No",
+    "Iluminación": "No",
+    "Sensor": "Óptico",
+    "Resolución": "1000 DPI",
+    "IVA": "10.5",
+    "Tamaño": "113 x 62 x 38 mm",
+    "Forma": "Estándar",
+    "Cantidad de botones": "3",
+    "Peso": "90 g"
+   },
+   "precio_desde": 7704.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/166145/97855102355_1.jpg?v=639041843475570000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/166146/97855102355_2.jpg?v=639041843475870000"
+   ],
+   "variantes": [
+    {
+     "sku": "97855102355",
+     "opciones": {
+      "stockensucursal": "0"
+     },
+     "precio": 7704.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 99999,
+     "url": "https://www.diamondcomputacion.com.ar/mouse-logitech-m90-usb/p?skuId=2537"
+    }
+   ]
+  },
+  {
+   "titulo": "Mouse Netmak NM-M680 Inalámbrico",
+   "url": "https://www.diamondcomputacion.com.ar/mouse-netmak-nm-m680-inalambrico/p",
+   "marca": "Netmak",
+   "categorias": [
+    "Perifericos",
+    "Mouse"
+   ],
+   "descripcion": "Netmak NM-M680 usa un sensor óptico de 1200 DPI y se conecta al equipo mediante un receptor USB de 2,4 GHz.\n\nEl cuerpo curvo tiene dos botones principales y rueda de desplazamiento. Elegí el color que más te guste.\n\nMarca Netmak\n\nModelo NM-M680\n\nSensor Óptico\n\nResolución 1200 DPI\n\nConexión Inalámbrica de 2,4 GHz por receptor USB\n\nVariantes\n\nColores · Blanco, Gris, Rosa",
+   "caracteristicas": {
+    "Tipo de mouse": "Oficina",
+    "Inalámbrico": "Sí",
+    "Iluminación": "No",
+    "Sensor": "Óptico",
+    "Resolución": "1200 DPI.",
+    "IVA": "10.5",
+    "Tamaño": "102 x 64 x 35 mm",
+    "Forma": "Estándar",
+    "Cantidad de botones": "3"
+   },
+   "precio_desde": 6200.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/166008/6807777_1.png?v=639040162576100000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/166009/6807777_2.png?v=639040162576430000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/166010/6807777_3.png?v=639040162576430000"
+   ],
+   "variantes": [
+    {
+     "sku": "6807777",
+     "opciones": {
+      "Color": "Blanco",
+      "stockensucursal": "1"
+     },
+     "precio": 6600.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 1,
+     "url": "https://www.diamondcomputacion.com.ar/mouse-netmak-nm-m680-inalambrico/p?skuId=2533"
+    },
+    {
+     "sku": "6806666",
+     "opciones": {
+      "Color": "Gris",
+      "stockensucursal": "1"
+     },
+     "precio": 6200.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 1,
+     "url": "https://www.diamondcomputacion.com.ar/mouse-netmak-nm-m680-inalambrico/p?skuId=2536"
+    },
+    {
+     "sku": "6804444",
+     "opciones": {
+      "Color": "Rosa",
+      "stockensucursal": "1"
+     },
+     "precio": 6400.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 1,
+     "url": "https://www.diamondcomputacion.com.ar/mouse-netmak-nm-m680-inalambrico/p?skuId=2867"
+    }
+   ]
+  },
+  {
    "titulo": "Mouse Klip Xtreme KMW-340 Klever Inalámbrico",
    "url": "https://www.diamondcomputacion.com.ar/mouse-klip-xtreme-kmw-340-klever-inalambrico/p",
    "marca": "Klipxtreme",
@@ -31531,7 +31644,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/placa-de-red-d-link-pci-e-dwa-548-wifi4-n300-2-ant/p?skuId=2489"
     }
    ]
@@ -34822,7 +34935,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 99999,
      "url": "https://www.diamondcomputacion.com.ar/aire-comprimido-gtc-adg-001/p?skuId=2341"
     }
    ]
@@ -42245,7 +42358,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 99999,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/pasta-termica-raptor-ice-conductividad-8-3wm-k/p?skuId=1983"
     }
    ]
@@ -43690,6 +43803,162 @@
      "preorden": false,
      "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/mouse-genius-nx-8006s-inal--negro/p?skuId=1926"
+    }
+   ]
+  },
+  {
+   "titulo": "Mouse Genius NX-8000S Inalámbrico",
+   "url": "https://www.diamondcomputacion.com.ar/mouse-genius-nx-8000s-inalambrico/p",
+   "marca": "Genius",
+   "categorias": [
+    "Perifericos",
+    "Mouse"
+   ],
+   "descripcion": "Genius NX-8000S usa botones de clic silencioso y un sensor óptico de 1.200 DPI para trabajar en espacios compartidos.\n\nSe conecta a través de un receptor USB de 2,4 GHz.\n\nMarca Genius\n\nModelo NX-8000S\n\nTipo de mouse Oficina\n\nSensor Óptico\n\nResolución 1.200 DPI\n\nInalámbrico Sí\n\nBluetooth No\n\nCantidad de botones 3\n\nConexión Inalámbrica de 2,4 GHz por receptor USB\n\nClic silencioso Sí\n\nVariantes\n\nColores · Negro, Rojo",
+   "caracteristicas": {
+    "Tipo de mouse": "Oficina",
+    "Inalámbrico": "Sí",
+    "Bluetooth": "No",
+    "Iluminación": "No",
+    "Sensor": "Óptico",
+    "Resolución": "1200 DPI",
+    "IVA": "10.5",
+    "Tamaño": "62.8 x 100 x 39.8 mm",
+    "Grosor": "39.8 mm",
+    "Cantidad de botones": "3",
+    "Peso": "58 g aprox. (con receptor)"
+   },
+   "precio_desde": 13100.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/163773/PIC_2025010653_547c8822.webp?v=638850854177300000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/163774/PIC_2025010653_aafb11671.webp?v=638850854177600000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/163775/PIC_2025010653_68fe83130.webp?v=638850854177600000"
+   ],
+   "variantes": [
+    {
+     "sku": "413973",
+     "opciones": {
+      "Color": "Negro",
+      "stockensucursal": "1"
+     },
+     "precio": 13100.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 1,
+     "url": "https://www.diamondcomputacion.com.ar/mouse-genius-nx-8000s-inalambrico/p?skuId=1924"
+    },
+    {
+     "sku": "413974",
+     "opciones": {
+      "Color": "Rojo",
+      "stockensucursal": "1"
+     },
+     "precio": 14300.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 1,
+     "url": "https://www.diamondcomputacion.com.ar/mouse-genius-nx-8000s-inalambrico/p?skuId=1925"
+    }
+   ]
+  },
+  {
+   "titulo": "Mouse Genius NX-7015 Inalámbrico",
+   "url": "https://www.diamondcomputacion.com.ar/mouse-genius-nx-7015-inalambrico/p",
+   "marca": "Genius",
+   "categorias": [
+    "Perifericos",
+    "Mouse"
+   ],
+   "descripcion": "Genius NX-7015 usa un sensor óptico de 1.200 DPI y un receptor USB compacto para liberar el escritorio del cable del mouse.\n\nEl receptor es compatible con otros equipos Genius que admiten el mismo sistema.\n\nMarca Genius\n\nModelo NX-7015\n\nTipo de mouse Oficina\n\nSensor Óptico\n\nResolución 1.200 DPI\n\nInalámbrico Sí\n\nBluetooth No\n\nCantidad de botones 3\n\nConexión Inalámbrica por receptor USB\n\nVariantes\n\nColores · Chocolate, Dorado, Gris, Rosa marrón, Plateado",
+   "caracteristicas": {
+    "Tipo de mouse": "Oficina",
+    "Inalámbrico": "Sí",
+    "Bluetooth": "No",
+    "Iluminación": "No",
+    "Sensor": "Óptico",
+    "Resolución": "1200 DPI",
+    "IVA": "10.5",
+    "Tamaño": "100 x 58 x 38.5 mm",
+    "Grosor": "38.5 mm",
+    "Cantidad de botones": "3",
+    "Peso": "57 g aprox. (con receptor)"
+   },
+   "precio_desde": 14500.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/163781/Mouse-genius-7015-chocolate_0001_498f8b7a6535895ffb2fa3880717ac41.jpg?v=638850860448970000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/163782/mouse-genius-nx-7015-inalambrico-chocolate.jpg?v=638850860449430000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/164011/GNX7015GD--1-.jpg?v=639159311758970000"
+   ],
+   "variantes": [
+    {
+     "sku": "4710268258674",
+     "opciones": {
+      "Color": "Chocolate",
+      "stockensucursal": "1"
+     },
+     "precio": 14500.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 1,
+     "url": "https://www.diamondcomputacion.com.ar/mouse-genius-nx-7015-inalambrico/p?skuId=1920"
+    },
+    {
+     "sku": "4710268250968",
+     "opciones": {
+      "Color": "Dorado",
+      "stockensucursal": "1"
+     },
+     "precio": 16900.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 1,
+     "url": "https://www.diamondcomputacion.com.ar/mouse-genius-nx-7015-inalambrico/p?skuId=1921"
+    },
+    {
+     "sku": "4710268258667",
+     "opciones": {
+      "Color": "Gris",
+      "stockensucursal": "0"
+     },
+     "precio": 15300.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 100,
+     "url": "https://www.diamondcomputacion.com.ar/mouse-genius-nx-7015-inalambrico/p?skuId=1922"
+    },
+    {
+     "sku": "4710268251613",
+     "opciones": {
+      "Color": "Rosa marrón",
+      "stockensucursal": "0"
+     },
+     "precio": 14500.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 10,
+     "url": "https://www.diamondcomputacion.com.ar/mouse-genius-nx-7015-inalambrico/p?skuId=1923"
+    },
+    {
+     "sku": "4710268258704",
+     "opciones": {
+      "Color": "Plateado"
+     },
+     "precio": 14500.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 1,
+     "url": "https://www.diamondcomputacion.com.ar/mouse-genius-nx-7015-inalambrico/p?skuId=3756"
     }
    ]
   },
@@ -53129,6 +53398,104 @@
    ]
   },
   {
+   "titulo": "SSD 1.92TB Kingston DC600M SATA",
+   "url": "https://www.diamondcomputacion.com.ar/disco-solido-ssd-kingston-dc600m-1-92tb-sata/p",
+   "marca": "Kingston",
+   "categorias": [
+    "Componentes de PC",
+    "Discos Rígidos",
+    "Sólidos"
+   ],
+   "descripcion": "Renová tu PC o notebook con el Kingston DC600 M. Este SSD se instala en una bahía de 2,5 pulgadas y usa una conexión SATA III.\n\nKingston DC600M es un SSD interno en formato 2.5 pulgadas con interfaz SATA III de 1920 GB.\n\nAlcanza hasta 560 MB/s en lectura y 530 MB/s en escritura. Puede alojar el sistema, programas o archivos.\n\nMarca Kingston\n\nModelo DC600M\n\nInterfaz SATA III\n\nFactor de forma 2.5 pulgadas\n\nCapacidad 1920 GB\n\nMáxima velocidad de lectura 560 MB/s\n\nMáxima velocidad de escritura 530 MB/s\n\nDimensiones 6,99 x 10 x 0,7 cm",
+   "caracteristicas": {
+    "Marca": "Kingston",
+    "Capacidad": "1920 GB",
+    "Interfaz": "SATA III",
+    "Garantía": "3 años",
+    "IVA": "10.5",
+    "Dimensiones": "6,99 x 10 x 0,7 cm",
+    "Factor de forma": "2.5 pulgadas",
+    "Máxima velocidad de lectura": "560MB/s",
+    "Máxima velocidad de escritura": "530MB/s",
+    "MTTF": "2.000.000 horas"
+   },
+   "precio_desde": 3322775.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/160916/354561311233_1.jpg?v=638636537974530000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/160917/354561311233_2.jpg?v=638986459336300000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/160918/354561311233_3.jpg?v=638986459336300000"
+   ],
+   "variantes": [
+    {
+     "sku": "354561311233",
+     "opciones": {
+      "stockensucursal": "0"
+     },
+     "precio": 3322775.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 100,
+     "url": "https://www.diamondcomputacion.com.ar/disco-solido-ssd-kingston-dc600m-1-92tb-sata/p?skuId=1211"
+    }
+   ]
+  },
+  {
+   "titulo": "Memoria RAM SODIMM DDR4 3200MHz Hiksemi Hiker",
+   "url": "https://www.diamondcomputacion.com.ar/memoria-ram-sodimm-ddr4-3200mhz-hiksemi-hiker/p",
+   "marca": "Hiksemi",
+   "categorias": [
+    "Componentes de PC",
+    "Memorias Ram",
+    "Notebook"
+   ],
+   "descripcion": "Hiksemi Hiker es una memoria DDR4 SO-DIMM para ampliar la RAM de una notebook con ranura de ese formato.\n\nLa velocidad nominal es de 3200 MT/s. La capacidad cambia según la opción.\n\nMarca Hiksemi\n\nModelo Hiker\n\nTipo de memoria DDR4\n\nVelocidad 3200 MT/s\n\nFormato SO-DIMM\n\nVariantes\n\n8 GB\n\n16 GB",
+   "caracteristicas": {
+    "IVA": "10.5",
+    "Tipo": "DDR4",
+    "Velocidad": "3200MHZ",
+    "RGB": "No"
+   },
+   "precio_desde": 168200.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/160542/40853271_1.jpg?v=638592609283130000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/160543/40853271_2.jpg?v=639168005847130000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/160544/40853271_3.jpg?v=639168005847300000"
+   ],
+   "variantes": [
+    {
+     "sku": "40853271",
+     "opciones": {
+      "Capacidad": "8GB",
+      "stockensucursal": "0"
+     },
+     "precio": 168200.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 1,
+     "url": "https://www.diamondcomputacion.com.ar/memoria-ram-sodimm-ddr4-3200mhz-hiksemi-hiker/p?skuId=1144"
+    },
+    {
+     "sku": "32161545",
+     "opciones": {
+      "Capacidad": "16GB",
+      "stockensucursal": "0"
+     },
+     "precio": 265900.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 1,
+     "url": "https://www.diamondcomputacion.com.ar/memoria-ram-sodimm-ddr4-3200mhz-hiksemi-hiker/p?skuId=1210"
+    }
+   ]
+  },
+  {
    "titulo": "Teclado Redragon Azure K652GG Pro Mecánico Inalámbrico RGB",
    "url": "https://www.diamondcomputacion.com.ar/teclado-gamer-redragon-azure-k652gg-rgb-pro-wireless/p",
    "marca": "Redragon",
@@ -53774,7 +54141,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/auricular-redragon-ire-pro-inalambrico/p?skuId=1181"
     }
    ]
@@ -56231,6 +56598,51 @@
    ]
   },
   {
+   "titulo": "SSD 120GB Netac SA500",
+   "url": "https://www.diamondcomputacion.com.ar/disco-solido-ssd-netac-sa500-120gb/p",
+   "marca": "Netac",
+   "categorias": [
+    "Componentes de PC",
+    "Discos Rígidos",
+    "Sólidos"
+   ],
+   "descripcion": "Renová tu PC o notebook con el Netac SA500. Este SSD se instala en una bahía de 2,5 pulgadas y usa una conexión SATA III.\n\nNetac SA500 es un SSD interno en formato 2.5 pulgadas con interfaz SATA III de 120 GB.\n\nAlcanza hasta 500 MB/s en lectura y 400 MB/s en escritura. Puede alojar el sistema, programas o archivos.\n\nMarca Netac\n\nModelo SA500\n\nInterfaz SATA III\n\nFactor de forma 2.5 pulgadas\n\nCapacidad 120 GB\n\nMáxima velocidad de lectura 500 MB/s\n\nMáxima velocidad de escritura 400 MB/s\n\nDimensiones 100 x 69.85 x 7 mm",
+   "caracteristicas": {
+    "Marca": "Netac",
+    "Interfaz": "SATA III",
+    "Garantía": "3 años",
+    "IVA": "10.5",
+    "Dimensiones": "100 x 69.85 x 7 mm",
+    "Factor de forma": "2.5 pulgadas",
+    "Máxima velocidad de lectura": "500MB/s",
+    "Máxima velocidad de escritura": "400MB/s",
+    "MTTF": "1.500.000 horas"
+   },
+   "precio_desde": 56300.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/159587/50025120_1.jpg?v=638300437533130000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/159588/50025120_2.jpg?v=639294073957600000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/159589/50025120_3.jpg?v=639294073957670000"
+   ],
+   "variantes": [
+    {
+     "sku": "81101",
+     "opciones": {
+      "Capacidad": "120GB",
+      "stockensucursal": "0"
+     },
+     "precio": 56300.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 100,
+     "url": "https://www.diamondcomputacion.com.ar/disco-solido-ssd-netac-sa500-120gb/p?skuId=953"
+    }
+   ]
+  },
+  {
    "titulo": "Router TP-Link Archer C80 AC1900",
    "url": "https://www.diamondcomputacion.com.ar/router-wifi-tp-link-archer-c80/p",
    "marca": "TP Link",
@@ -57508,7 +57920,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/cartucho-alternativo-hp-122-xl/p?skuId=815"
     },
     {
@@ -59560,7 +59972,7 @@
       "Capacidad": "32GB Negro",
       "stockensucursal": "0"
      },
-     "precio": 12300.0,
+     "precio": 11300.0,
      "precio_anterior": null,
      "disponible": false,
      "preorden": false,
@@ -60193,6 +60605,74 @@
      "preorden": false,
      "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/microfono-gamer-redragon-blazar-gm300-unidireccional/p?skuId=596"
+    }
+   ]
+  },
+  {
+   "titulo": "Adaptador USB 2.0 (M) a USB-C (H)",
+   "url": "https://www.diamondcomputacion.com.ar/adaptador-usb-20-m-a-tipo-c-h/p",
+   "marca": "Genérico",
+   "categorias": [
+    "Conectividad",
+    "Adaptadores"
+   ],
+   "descripcion": "Conectá equipos con puertos compatibles usando el Adaptador USB 2.0 (M) a USB-C (H).\n\nConexión USB / USB-C",
+   "caracteristicas": {
+    "IVA": "21%",
+    "stockensucursal": "0"
+   },
+   "precio_desde": 2800.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/157825/202410254_1.jpg?v=638151126526400000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/157826/202410254_2.jpg?v=638151127317930000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/157827/202410254_3.jpg?v=638151127412300000"
+   ],
+   "variantes": [
+    {
+     "sku": "202410254",
+     "opciones": {},
+     "precio": 2800.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 100,
+     "url": "https://www.diamondcomputacion.com.ar/adaptador-usb-20-m-a-tipo-c-h/p?skuId=585"
+    }
+   ]
+  },
+  {
+   "titulo": "Adaptador USB-C a VGA (H)",
+   "url": "https://www.diamondcomputacion.com.ar/adaptador-tipo-c-vga-h/p",
+   "marca": "Genérico",
+   "categorias": [
+    "Conectividad",
+    "Adaptadores"
+   ],
+   "descripcion": "Adaptador USB-C a VGA (H) adapta una salida USB-C a una conexión VGA.\n\nConexión USB-C\n\nExtremo A USB-C\n\nExtremo B VGA",
+   "caracteristicas": {
+    "IVA": "21%",
+    "stockensucursal": "0"
+   },
+   "precio_desde": 25800.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/157828/3474034070_6.jpg?v=638151127727170000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/157829/3474034070_7.jpg?v=638151127819630000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/157830/3474034070_8.jpg?v=638151127904000000"
+   ],
+   "variantes": [
+    {
+     "sku": "3474034070",
+     "opciones": {},
+     "precio": 25800.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 10,
+     "url": "https://www.diamondcomputacion.com.ar/adaptador-tipo-c-vga-h/p?skuId=584"
     }
    ]
   },
