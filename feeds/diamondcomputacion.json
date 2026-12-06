@@ -1,7 +1,7 @@
 {
  "tienda": "Diamond Computacion",
  "url": "https://www.diamondcomputacion.com.ar",
- "generado": "2026-12-06T17:11:08+00:00",
+ "generado": "2026-12-06T18:06:45+00:00",
  "total": 1415,
  "productos": [
   {
@@ -10632,41 +10632,6 @@
    ]
   },
   {
-   "titulo": "Simulador Raptor Overdrive",
-   "url": "https://www.diamondcomputacion.com.ar/simulador-raptor-overdrive/p",
-   "marca": "Raptor",
-   "categorias": [
-    "Soportes y Accesorios"
-   ],
-   "descripcion": "Raptor Overdrive es un soporte de acero para armar un puesto de simracing con tu volante, pedalera y silla. El gancho incluido ayuda a sujetar la silla al conjunto.\n\nLa bandeja para pedales tiene tres posiciones de ajuste y el soporte para la palanca de cambios se puede desmontar.\n\nMarca Raptor\n\nModelo Overdrive (RAP-SIM003-OD)\n\nEstructura Acero, negro mate\n\nAjuste de pedalera 3 posiciones\n\nSoporte para palanca de cambios Desmontable\n\nGancho para silla Incluido",
-   "caracteristicas": {
-    "Ajustes de posición": "Inclinación",
-    "Equipo compatible": "Volante\nPedales\nPalanca de cambios\nSilla",
-    "stockensucursal": "0",
-    "IVA": "21%"
-   },
-   "precio_desde": 221000.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169765/sku3468foto01.png?v=639282226310200000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169766/sku3468foto02.png?v=639282226312230000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169767/sku3468foto03.png?v=639282226314800000"
-   ],
-   "variantes": [
-    {
-     "sku": "418504",
-     "opciones": {},
-     "precio": 221000.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://www.diamondcomputacion.com.ar/simulador-raptor-overdrive/p?skuId=3468"
-    }
-   ]
-  },
-  {
    "titulo": "Power Bank Netmak NM-PB11 30000mAh",
    "url": "https://www.diamondcomputacion.com.ar/power-bank-netmak-nm-pb11-30000mah/p",
    "marca": "Netmak",
@@ -11011,6 +10976,41 @@
      "preorden": false,
      "stock": 0,
      "url": "https://www.diamondcomputacion.com.ar/cable-vga-a-vga/p?skuId=2425"
+    }
+   ]
+  },
+  {
+   "titulo": "Simulador Raptor Overdrive",
+   "url": "https://www.diamondcomputacion.com.ar/simulador-raptor-overdrive/p",
+   "marca": "Raptor",
+   "categorias": [
+    "Soportes y Accesorios"
+   ],
+   "descripcion": "Raptor Overdrive es un soporte de acero para armar un puesto de simracing con tu volante, pedalera y silla. El gancho incluido ayuda a sujetar la silla al conjunto.\n\nLa bandeja para pedales tiene tres posiciones de ajuste y el soporte para la palanca de cambios se puede desmontar.\n\nMarca Raptor\n\nModelo Overdrive (RAP-SIM003-OD)\n\nEstructura Acero, negro mate\n\nAjuste de pedalera 3 posiciones\n\nSoporte para palanca de cambios Desmontable\n\nGancho para silla Incluido",
+   "caracteristicas": {
+    "Ajustes de posición": "Inclinación",
+    "Equipo compatible": "Volante\nPedales\nPalanca de cambios\nSilla",
+    "stockensucursal": "0",
+    "IVA": "21%"
+   },
+   "precio_desde": 221000.0,
+   "moneda": "ARS",
+   "disponible": false,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169765/sku3468foto01.png?v=639282226310200000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169766/sku3468foto02.png?v=639282226312230000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169767/sku3468foto03.png?v=639282226314800000"
+   ],
+   "variantes": [
+    {
+     "sku": "418504",
+     "opciones": {},
+     "precio": 221000.0,
+     "precio_anterior": null,
+     "disponible": false,
+     "preorden": false,
+     "stock": 0,
+     "url": "https://www.diamondcomputacion.com.ar/simulador-raptor-overdrive/p?skuId=3468"
     }
    ]
   },
@@ -14062,7 +14062,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/impresora-canon-pixma-g3110-multifuncion-sistema-continuo/p?skuId=3351"
     }
    ]
@@ -14889,7 +14889,7 @@
    "caracteristicas": {
     "IVA": "21%"
    },
-   "precio_desde": 24800.0,
+   "precio_desde": 26400.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -14903,7 +14903,7 @@
       "Color": "Oro Rosado",
       "stockensucursal": "0"
      },
-     "precio": 24800.0,
+     "precio": 26400.0,
      "precio_anterior": null,
      "disponible": false,
      "preorden": false,
@@ -14991,7 +14991,7 @@
       "Color": "Amarillo",
       "stockensucursal": "0"
      },
-     "precio": 27600.0,
+     "precio": 25900.0,
      "precio_anterior": null,
      "disponible": false,
      "preorden": false,
@@ -25044,52 +25044,6 @@
    ]
   },
   {
-   "titulo": "Escritorio Gamer Raptor Glow Station SE RGB",
-   "url": "https://www.diamondcomputacion.com.ar/escritorio-gamer-raptor-glow-station-se-rgb/p",
-   "marca": "Raptor",
-   "categorias": [
-    "Sillas y Escritorios",
-    "Escritorios"
-   ],
-   "descripcion": "Escritorio Gamer Raptor Glow Station SE RGB. La superficie o estructura usa madera mdf. Mide 120 x 60 x 75 cm.\n\nMarca Raptor\n\nMedidas 120 x 60 x 75 cm\n\nMaterial de la tapa Madera MDF\n\nMaterial de la estructura Metal\n\nPasacables Sí\n\nRegulación de altura No\n\nSoporte para monitor No",
-   "caracteristicas": {
-    "Tipo de escritorio": "Gamer",
-    "Material de la tapa": "Madera MDF",
-    "Material de la estructura": "Metal",
-    "Color": "Negro",
-    "Medidas": "120 x 60 x 75 cm",
-    "Peso": "15 kg",
-    "IVA": "21%",
-    "Pasacables": "Sí",
-    "Soporte para monitor": "No",
-    "Soporte para CPU": "No",
-    "Gancho para auriculares": "Sí",
-    "Iluminación RGB": "Sí",
-    "Regulación de altura": "No",
-    "stockensucursal": "0"
-   },
-   "precio_desde": 158900.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167076/0000000000418176000351252RAP-ESC-SE-RGB-005---1-.jpg?v=639172308177670000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167077/0000000000418176000251252RAP-ESC-SE-RGB-005---2-.jpg?v=639172308178030000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167078/0000000000418176000151251RAP-ESC-SE-RGB-005---3-.jpg?v=639172308178070000"
-   ],
-   "variantes": [
-    {
-     "sku": "418176",
-     "opciones": {},
-     "precio": 158900.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 10,
-     "url": "https://www.diamondcomputacion.com.ar/escritorio-gamer-raptor-glow-station-se-rgb/p?skuId=2812"
-    }
-   ]
-  },
-  {
    "titulo": "Placa de video MSI GeForce RTX 5050 Ventus 2X OC 8GB",
    "url": "https://www.diamondcomputacion.com.ar/placa-de-video-msi-rtx-5050-ventus-2x-oc-8g/p",
    "marca": "MSI",
@@ -25300,52 +25254,6 @@
      "preorden": false,
      "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/placa-de-video-msi-gt1030-4g-lp-ddr4-oc/p?skuId=2804"
-    }
-   ]
-  },
-  {
-   "titulo": "Escritorio Gamer Raptor Glow Station RGB",
-   "url": "https://www.diamondcomputacion.com.ar/escritorio-gamer-raptor-glow-station-rgb/p",
-   "marca": "Raptor",
-   "categorias": [
-    "Sillas y Escritorios",
-    "Escritorios"
-   ],
-   "descripcion": "Escritorio Gamer Raptor Glow Station RGB. La superficie o estructura usa madera mdf. Mide 120 x 60 x 75 cm.\n\nMarca Raptor\n\nMedidas 120 x 60 x 75 cm\n\nMaterial de la tapa Madera MDF\n\nMaterial de la estructura Metal\n\nPasacables Sí\n\nRegulación de altura No\n\nSoporte para monitor No",
-   "caracteristicas": {
-    "Tipo de escritorio": "Gamer",
-    "Material de la tapa": "Madera MDF",
-    "Material de la estructura": "Metal",
-    "Color": "Negro",
-    "Medidas": "120 x 60 x 75 cm",
-    "Peso": "15 kg",
-    "IVA": "21%",
-    "Pasacables": "Sí",
-    "Soporte para monitor": "No",
-    "Soporte para CPU": "No",
-    "Gancho para auriculares": "Sí",
-    "Iluminación RGB": "Sí",
-    "Regulación de altura": "No",
-    "stockensucursal": "0"
-   },
-   "precio_desde": 425500.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167079/000000000041817753015RAP-ESC-SE-RGB-005---1-.jpg?v=639172309276970000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167080/0000000000418177000253100RAP-ESC-SE-RGB-005---3-.jpg?v=639172309276970000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167081/0000000000418177000353100RAP-ESC-SE-RGB-005---2-.jpg?v=639172309276970000"
-   ],
-   "variantes": [
-    {
-     "sku": "418177",
-     "opciones": {},
-     "precio": 425500.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 10,
-     "url": "https://www.diamondcomputacion.com.ar/escritorio-gamer-raptor-glow-station-rgb/p?skuId=2803"
     }
    ]
   },
@@ -26570,6 +26478,74 @@
      "preorden": false,
      "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/toner-alt-hp-136a-negro-w1360a-con-chip/p?skuId=2734"
+    }
+   ]
+  },
+  {
+   "titulo": "Toner Alternativo HP 128 323A Magenta",
+   "url": "https://www.diamondcomputacion.com.ar/toner-alt-hp-128-magenta-323a/p",
+   "marca": "Genérico",
+   "categorias": [
+    "Insumos Alternativos",
+    "Toners Alternativos"
+   ],
+   "descripcion": "Toner Alternativo HP 128 323A Magenta. Viene en color magenta. Es compatible con la línea de impresoras HP que usa esta referencia.\n\nCompatible con HP\n\nColor Magenta",
+   "caracteristicas": {
+    "IVA": "21%",
+    "Compatible con": "HP"
+   },
+   "precio_desde": 20400.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/168851/toner_magenta_transparente.png?v=639204180314800000"
+   ],
+   "variantes": [
+    {
+     "sku": "8471286",
+     "opciones": {
+      "stockensucursal": "0"
+     },
+     "precio": 20400.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 1,
+     "url": "https://www.diamondcomputacion.com.ar/toner-alt-hp-128-magenta-323a/p?skuId=2733"
+    }
+   ]
+  },
+  {
+   "titulo": "Toner Alternativo HP 126 CE310A/CF350A Negro",
+   "url": "https://www.diamondcomputacion.com.ar/toner-alt-hp-126-negro-ce310acf350a/p",
+   "marca": "Genérico",
+   "categorias": [
+    "Insumos Alternativos",
+    "Toners Alternativos"
+   ],
+   "descripcion": "Retomá tus impresiones con el tóner CE310A para impresoras compatibles de HP.\n\nCompatible con HP\n\nColor Negro\n\nReferencia CE310A\n\nModelo CE310A",
+   "caracteristicas": {
+    "IVA": "21%",
+    "Compatible con": "HP"
+   },
+   "precio_desde": 10300.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/168830/toner_alternativo_fondo_transparente.png?v=639204132068800000"
+   ],
+   "variantes": [
+    {
+     "sku": "2510310",
+     "opciones": {
+      "stockensucursal": "0"
+     },
+     "precio": 10300.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 1,
+     "url": "https://www.diamondcomputacion.com.ar/toner-alt-hp-126-negro-ce310acf350a/p?skuId=2732"
     }
    ]
   },
@@ -31644,7 +31620,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/placa-de-red-d-link-pci-e-dwa-548-wifi4-n300-2-ant/p?skuId=2489"
     }
    ]
@@ -42358,7 +42334,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 99999,
      "url": "https://www.diamondcomputacion.com.ar/pasta-termica-raptor-ice-conductividad-8-3wm-k/p?skuId=1983"
     }
    ]
@@ -47283,7 +47259,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/motherboard-asus-prime-h610m-k-lga1700/p?skuId=1638"
     },
     {
@@ -54141,7 +54117,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/auricular-redragon-ire-pro-inalambrico/p?skuId=1181"
     }
    ]
@@ -56598,51 +56574,6 @@
    ]
   },
   {
-   "titulo": "SSD 120GB Netac SA500",
-   "url": "https://www.diamondcomputacion.com.ar/disco-solido-ssd-netac-sa500-120gb/p",
-   "marca": "Netac",
-   "categorias": [
-    "Componentes de PC",
-    "Discos Rígidos",
-    "Sólidos"
-   ],
-   "descripcion": "Renová tu PC o notebook con el Netac SA500. Este SSD se instala en una bahía de 2,5 pulgadas y usa una conexión SATA III.\n\nNetac SA500 es un SSD interno en formato 2.5 pulgadas con interfaz SATA III de 120 GB.\n\nAlcanza hasta 500 MB/s en lectura y 400 MB/s en escritura. Puede alojar el sistema, programas o archivos.\n\nMarca Netac\n\nModelo SA500\n\nInterfaz SATA III\n\nFactor de forma 2.5 pulgadas\n\nCapacidad 120 GB\n\nMáxima velocidad de lectura 500 MB/s\n\nMáxima velocidad de escritura 400 MB/s\n\nDimensiones 100 x 69.85 x 7 mm",
-   "caracteristicas": {
-    "Marca": "Netac",
-    "Interfaz": "SATA III",
-    "Garantía": "3 años",
-    "IVA": "10.5",
-    "Dimensiones": "100 x 69.85 x 7 mm",
-    "Factor de forma": "2.5 pulgadas",
-    "Máxima velocidad de lectura": "500MB/s",
-    "Máxima velocidad de escritura": "400MB/s",
-    "MTTF": "1.500.000 horas"
-   },
-   "precio_desde": 56300.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/159587/50025120_1.jpg?v=638300437533130000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/159588/50025120_2.jpg?v=639294073957600000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/159589/50025120_3.jpg?v=639294073957670000"
-   ],
-   "variantes": [
-    {
-     "sku": "81101",
-     "opciones": {
-      "Capacidad": "120GB",
-      "stockensucursal": "0"
-     },
-     "precio": 56300.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 100,
-     "url": "https://www.diamondcomputacion.com.ar/disco-solido-ssd-netac-sa500-120gb/p?skuId=953"
-    }
-   ]
-  },
-  {
    "titulo": "Router TP-Link Archer C80 AC1900",
    "url": "https://www.diamondcomputacion.com.ar/router-wifi-tp-link-archer-c80/p",
    "marca": "TP Link",
@@ -57920,7 +57851,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/cartucho-alternativo-hp-122-xl/p?skuId=815"
     },
     {
@@ -60024,7 +59955,7 @@
       "Capacidad": "128GB Negro/Rojo",
       "stockensucursal": "0"
      },
-     "precio": 27400.0,
+     "precio": 29800.0,
      "precio_anterior": null,
      "disponible": false,
      "preorden": false,
@@ -63932,6 +63863,51 @@
      "preorden": false,
      "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/disco-duro-western-digital-purple/p?skuId=1472"
+    }
+   ]
+  },
+  {
+   "titulo": "Procesador AMD Ryzen 5 5600",
+   "url": "https://www.diamondcomputacion.com.ar/procesador-amd-ryzen-5-5600/p",
+   "marca": "AMD",
+   "categorias": [
+    "Componentes de PC",
+    "Procesadores",
+    "AMD"
+   ],
+   "descripcion": "Armá tu PC con el AMD Ryzen 5 5600 y sus 6 núcleos y 12 hilos. Es una base para navegar, trabajar con documentos y alternar entre aplicaciones.\n\nUsa el zócalo AM4 y alcanza hasta 4.4 GHz.\n\nMarca AMD\n\nModelo Ryzen 5 5600\n\nZócalo AM4\n\nCantidad de núcleos 6\n\nCantidad de subprocesos 12\n\nVelocidad máxima 4.4 GHz\n\nGráficos integrados No\n\nCooler incluido Si\n\nTDP 65 W",
+   "caracteristicas": {
+    "Modelo": "Ryzen 5 5600",
+    "Velocidad mínima": "3.5 GHz",
+    "Velocidad máxima": "4.4 GHz",
+    "Cantidad de núcleos": "6",
+    "Cantidad de subprocesos": "12",
+    "Cooler Stock": "Si",
+    "IVA": "10.5%",
+    "Graficos Integrados": "No",
+    "stockensucursal": "0",
+    "Caché": "32 MB",
+    "TDP": "65 W",
+    "Zocalo": "AM4"
+   },
+   "precio_desde": 271500.0,
+   "moneda": "ARS",
+   "disponible": false,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/160001/5600_1.jpg?v=638481808024100000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/155955/5600506_2.jpg?v=638013505095100000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/155956/5600506_3.jpg?v=638013505101130000"
+   ],
+   "variantes": [
+    {
+     "sku": "5600506",
+     "opciones": {},
+     "precio": 271500.0,
+     "precio_anterior": null,
+     "disponible": false,
+     "preorden": false,
+     "stock": 0,
+     "url": "https://www.diamondcomputacion.com.ar/procesador-amd-ryzen-5-5600/p?skuId=183"
     }
    ]
   },

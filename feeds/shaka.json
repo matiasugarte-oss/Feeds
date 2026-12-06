@@ -1,7 +1,7 @@
 {
  "tienda": "Shaka Cmmnty",
  "url": "https://sh-aka.com.ar",
- "generado": "2026-12-06T17:03:48+00:00",
+ "generado": "2026-12-06T17:59:53+00:00",
  "total": 549,
  "productos": [
   {
@@ -13938,7 +13938,9 @@
    "variantes": [
     {
      "sku": "",
-     "opciones": {},
+     "opciones": {
+      "Talle": "S"
+     },
      "precio": 15000.0,
      "precio_anterior": 30000.0,
      "disponible": false,
@@ -13948,7 +13950,9 @@
     },
     {
      "sku": "368",
-     "opciones": {},
+     "opciones": {
+      "Talle": "M"
+     },
      "precio": 15000.0,
      "precio_anterior": 30000.0,
      "disponible": false,
@@ -13958,7 +13962,9 @@
     },
     {
      "sku": "369",
-     "opciones": {},
+     "opciones": {
+      "Talle": "L"
+     },
      "precio": 15000.0,
      "precio_anterior": 30000.0,
      "disponible": false,
@@ -17783,7 +17789,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 3,
+     "stock": 2,
      "url": "https://sh-aka.com.ar/productos/the-vntg-boardshort-negro/?variant=1367948018"
     }
    ]
@@ -19695,9 +19701,7 @@
    "variantes": [
     {
      "sku": "299",
-     "opciones": {
-      "Talle": "S"
-     },
+     "opciones": {},
      "precio": 15000.0,
      "precio_anterior": 30000.0,
      "disponible": false,
@@ -19707,9 +19711,7 @@
     },
     {
      "sku": "300",
-     "opciones": {
-      "Talle": "M"
-     },
+     "opciones": {},
      "precio": 15000.0,
      "precio_anterior": 30000.0,
      "disponible": false,
@@ -19719,9 +19721,7 @@
     },
     {
      "sku": "301",
-     "opciones": {
-      "Talle": "L"
-     },
+     "opciones": {},
      "precio": 15000.0,
      "precio_anterior": 30000.0,
      "disponible": false,
@@ -25211,7 +25211,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 12,
+     "stock": 11,
      "url": "https://sh-aka.com.ar/productos/retro-tee-blanco-v3742/?variant=1645757531"
     },
     {
@@ -28392,7 +28392,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 23,
+     "stock": 22,
      "url": "https://sh-aka.com.ar/productos/3-or-die-tee-verde-84a37/?variant=1645756266"
     },
     {
@@ -31409,7 +31409,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 24,
+     "stock": 23,
      "url": "https://sh-aka.com.ar/productos/black-tailored-jort-1d0pq/?variant=1645756333"
     },
     {
