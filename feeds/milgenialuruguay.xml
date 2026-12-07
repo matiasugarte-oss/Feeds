@@ -117706,31 +117706,179 @@ Te brindan seguridad en el uso diario, donde se presentan jalones o movimientos 
     <item>
       <g:id>2108-0</g:id>
       <g:title>Tabla Protectora de Acero Inoxidable Milhome</g:title>
-      <g:description>🍳 Cociná con más orden, higiene y comodidad
+      <g:description>@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800;900&amp;display=swap');
 
-Cortar verduras, picar carne o amasar puede terminar ensuciando la mesada o dejando olores en las tablas tradicionales.
+.mg-acero {
 
-Con la Tabla Protectora de Acero Inoxidable, tenés una superficie firme, higiénica y resistente que te permite cocinar con más comodidad y mantener tu cocina siempre limpia.
+--mg-green: #0D8B48;
 
-Su diseño de acero inoxidable pulido evita que los olores se impregnen y facilita la limpieza después de cada uso.
+--mg-dark: #202422;
 
-✔ Beneficios principales
+--mg-gray: #626864;
 
-✅ No absorbe olores ni sabores ✅ Superficie lisa e higiénica para cocinar ✅ Resistente y duradera ✅ Se limpia en segundos con un paño o agua ✅ Liviana y fácil de guardar
+--mg-light: #F4F6F5; font-family: 'Nunito', sans-serif; max-width: 850px; margin: 0 auto; padding: 48px 24px; color: var(--mg-dark); box-sizing: border-box;
 
-📏 Características
+-webkit-font-smoothing: antialiased;
 
-✔ Material: Acero inoxidable ✔ Medidas aproximadas: 50 x 40 cm ✔ Superficie lisa, resistente y reutilizable
+}
 
-💡 Cociná con más comodidad y limpieza todos los días. ¡ Pedila hoy y olvidate de las tablas comunes!</g:description>
+.mg-acero *,
+
+.mg-acero h2,
+
+.mg-acero h3,
+
+.mg-acero h2 { font-size: clamp(30px, 5vw, 46px); line-height: 1.12; font-weight: 800; letter-spacing: -1.5px; color: var(--mg-dark);
+
+.mg-acero h3 { font-size: clamp(23px, 4vw, 31px); line-height: 1.2; font-weight: 800; letter-spacing: -.7px; color: var(--mg-dark);
+
+/* HERO */
+
+.mg-acero.mg-eyebrow { display: inline-block; color: var(--mg-green); font-size: 11px; font-weight: 800; letter-spacing: 2px; text-transform: uppercase; margin-bottom: 18px;
+
+/* BENEFICIOS RÁPIDOS */
+
+.mg-acero.mg-quick-benefits { display: flex; justify-content: center; flex-wrap: wrap; gap: 10px 22px; margin-top: 24px;
+
+.mg-acero.mg-quick-item { display: flex; align-items: center; gap: 7px; font-size: 13px; font-weight: 700; color: var(--mg-dark);
+
+/* IMAGEN REPRESENTATIVA */
+
+.mg-acero.mg-image { width: 100%; max-width: 650px; margin: 30px auto 0; overflow: hidden; border-radius: 16px;
+
+/* SECCIONES */
+
+/* COMPARATIVA */
+
+.mg-acero.mg-comparison { margin-top: 26px; display: grid; grid-template-columns: 1fr 1fr; gap: 12px; text-align: left;
+
+.mg-acero.mg-compare-column.mg-positive { background: #F0F8F3; border-color: #C9E4D4;
+
+.mg-acero.mg-positive.mg-compare-title { color: var(--mg-green);
+
+.mg-acero.mg-compare-list li { display: flex; align-items: flex-start; gap: 9px; font-size: 14px; font-weight: 600; line-height: 1.5; padding: 12px 0; margin: 0!important; list-style: none!important; border-top: 1px solid rgba(0,0,0,.07);
+
+.mg-acero.mg-compare-list svg { flex-shrink: 0; width: 17px; height: 17px; margin-top: 2px; color: #8D948F;
+
+.mg-acero.mg-positive.mg-compare-list svg { color: var(--mg-green);
+
+/* LIMPIEZA */
+
+.mg-acero.mg-cleaning { margin-top: 38px; padding: 32px 20px; background: var(--mg-light); border-radius: 16px; text-align: center;
+
+.mg-acero.mg-step +.mg-step { border-left: 1px solid #DCE2DE;
+
+/* APLICACIONES */
+
+.mg-acero.mg-uses { display: grid; grid-template-columns: 1fr 1fr; gap: 0 24px; margin-top: 20px; text-align: left;
+
+.mg-acero.mg-use { display: flex; align-items: center; gap: 14px; padding: 18px 0; border-bottom: 1px solid #E3E7E4;
+
+.mg-acero.mg-use span { display: block; font-size: 13px; color: var(--mg-gray); line-height: 1.45; margin-top: 3px;
+
+/* ESPECIFICACIONES */
+
+.mg-acero.mg-specifications h3 { text-align: center; margin-bottom: 22px;
+
+.mg-acero.mg-spec-row { display: flex; justify-content: space-between; align-items: center; gap: 20px; padding: 15px 4px; border-bottom: 1px solid #E3E7E4; font-size: 14px;
+
+/* MEDIDAS */
+
+.mg-acero.mg-dimensions { margin-top: 26px; padding: 24px 20px; border-radius: 14px; border: 1px solid #E3E7E4; text-align: center;
+
+.mg-acero.mg-dimension-value { display: flex; align-items: baseline; justify-content: center; gap: 9px; color: var(--mg-green); font-weight: 800; font-size: 42px; line-height: 1.1; letter-spacing: -1.5px;
+
+.mg-acero.mg-dimension-value small { font-size: 20px; letter-spacing: 0;
+
+/* ANIMACIONES */
+
+.mg-acero.mg-js.mg-reveal.mg-visible { opacity: 1; transform: translateY(0);
+
+/* MOBILE */
+
+Milhome · Cocina
+
+Que cocinar no te cueste la mesada.
+
+Cortá, prepará y amasá tus comidas sobre una superficie resistente, fácil de limpiar y diseñada para proteger tu cocina del uso diario.
+
+Acero inoxidable
+
+Fácil limpieza
+
+Protege tu mesada
+
+Menos Residuos
+
+Más Tranquilidad.
+
+Su superficie no porosa evita que los líquidos y olores de los alimentos se absorban en el material, facilitando la limpieza entre preparaciones.
+
+Tablas de madera
+
+Pueden absorber líquidos.
+
+Pueden retener olores.
+
+Requieren cuidados adicionales.
+
+Acero inoxidable MilGenial
+
+Superficie no porosa.
+
+No absorbe olores.
+
+Fácil de lavar y secar.
+
+Cociná más. Limpiá menos.
+
+Terminaste de cocinar. Dejá tu tabla lista para la próxima receta en tres simples pasos.
+
+Lavá
+
+Secá
+
+Reutilizá
+
+Una superficie.
+
+Muchas recetas.
+
+Un espacio cómodo de trabajo para las preparaciones de todos los días.
+
+Frutas y verduras Prepará tus ingredientes.
+
+Masas caseras Amasá y estirá con comodidad.
+
+Carnes Prepará tus porciones.
+
+Protección diaria Cuidá tu superficie de trabajo.
+
+Diseñada para el uso diario.
+
+Marca MilGenial
+
+Material Acero inoxidable
+
+Superficie Lisa y no porosa
+
+Limpieza Lavable y reutilizable
+
+Uso Preparación de alimentos
+
+50 × 40 cm
+
+Medidas aproximadas de la superficie.
+
+(function () { document.querySelectorAll('.mg-acero').forEach(function (root) { if (root.dataset.mgInitialized === 'true') return; root.dataset.mgInitialized = 'true';
+
+/* Cargar imagen únicamente si existe una URL válida */ root.querySelectorAll('[data-mg-image]').forEach(function (img) { var url = img.getAttri</g:description>
       <g:link>https://milgenialuruguay.com/products/tabla-protectora-de-acero-inoxidable-para-cocina?variant=49364493500730</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/11zon_blanco-2_a4808347-a120-4eb1-a3df-80edfc4fbef8.webp?v=1752092396</g:image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/3_3_11zon_4def41b0-ef85-4731-a653-233c00274680.webp?v=1752092396</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/5_5_11zon_20c4cec8-1fe4-4389-99a0-66dc0f57d9ea.webp?v=1752092396</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/4_4_11zon_d0106f7e-b6c9-4055-a3ec-a5d65062d2ae.webp?v=1752092396</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/1_1_11zon_2d6eec2b-87c8-4cc7-af6f-7ad67b4521e2.webp?v=1752092396</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/1_1_11zon_0cb100b9-737c-4221-a6fc-518b178fa1f2.webp?v=1752092396</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/3_3_11zon_0069e52a-ef62-4692-ba86-9011798d5f5e.webp?v=1752092396</g:additional_image_link>
+      <g:image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/portada_6df0026b-1972-4ef9-bc69-d79d7a153ab6.png?v=1796663058</g:image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo1_11fb98e0-d5e1-45e9-bd88-bb02f75d848f.png?v=1796663058</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo2_58818520-ffd7-4292-8711-3458e38136a3.png?v=1796663058</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo4_b4b8a5a4-5bea-411a-b533-585a77caaeea.png?v=1796663058</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo3_bfd58713-4d96-4edf-b515-76509461053c.png?v=1796663058</g:additional_image_link>
       <g:availability>out_of_stock</g:availability>
       <g:price>1890.00 UYU</g:price>
       <g:sale_price>1490.00 UYU</g:sale_price>
@@ -117739,6 +117887,37 @@ Su diseño de acero inoxidable pulido evita que los olores se impregnen y facili
       <g:mpn>2108-0</g:mpn>
       <g:condition>new</g:condition>
       <g:product_type>Utensillos</g:product_type>
+      <g:color>var(--mg-green)</g:color>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-acero *</g:attribute_name><g:attribute_value>:before</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-acero p { margin</g:attribute_name><g:attribute_value>0; font-family: inherit</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-acero p { font-size</g:attribute_name><g:attribute_value>16px; line-height: 1.65; color: var(--mg-gray); font-weight: 500</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-acero.mg-green { color</g:attribute_name><g:attribute_value>var(--mg-green)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-acero.mg-hero { text-align</g:attribute_name><g:attribute_value>center; max-width: 680px; margin: 0 auto</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-acero.mg-hero p { max-width</g:attribute_name><g:attribute_value>560px; margin: 18px auto 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-acero.mg-quick-item svg { width</g:attribute_name><g:attribute_value>17px; height: 17px; color: var(--mg-green); flex-shrink: 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-acero.mg-image img { display</g:attribute_name><g:attribute_value>block; width: 100%; height: auto; object-fit: cover</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-acero.mg-image[hidden] { display</g:attribute_name><g:attribute_value>none!important</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-acero.mg-section { margin-top</g:attribute_name><g:attribute_value>44px; text-align: center</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-acero.mg-section &gt; p { max-width</g:attribute_name><g:attribute_value>580px; margin: 12px auto 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-acero.mg-divider { height</g:attribute_name><g:attribute_value>1px; background: #E3E7E4; margin: 34px 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-acero.mg-compare-column { padding</g:attribute_name><g:attribute_value>24px 20px; border: 1px solid #E2E6E3; border-radius: 14px; background: #F7F8F7</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-acero.mg-compare-title { font-weight</g:attribute_name><g:attribute_value>800; font-size: 17px; line-height: 1.3; margin-bottom: 18px; color: #626864</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-acero.mg-compare-list { list-style</g:attribute_name><g:attribute_value>none!important; padding: 0!important; margin: 0!important</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-acero.mg-compare-list li</g:attribute_name><g:attribute_value>:before</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-acero.mg-cleaning &gt; p { margin</g:attribute_name><g:attribute_value>12px auto 0; max-width: 490px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-acero.mg-steps { display</g:attribute_name><g:attribute_value>grid; grid-template-columns: repeat(3, 1fr); margin-top: 26px; gap: 12px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-acero.mg-step { display</g:attribute_name><g:attribute_value>flex; flex-direction: column; align-items: center; gap: 10px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-acero.mg-step svg { width</g:attribute_name><g:attribute_value>28px; height: 28px; color: var(--mg-green); stroke-width: 1.5</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-acero.mg-step span { font-size</g:attribute_name><g:attribute_value>15px; font-weight: 800</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-acero.mg-use svg { width</g:attribute_name><g:attribute_value>30px; height: 30px; flex-shrink: 0; color: var(--mg-green); stroke-width: 1.5</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-acero.mg-use strong { display</g:attribute_name><g:attribute_value>block; font-weight: 800; font-size: 15px; line-height: 1.4</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-acero.mg-specifications { margin-top</g:attribute_name><g:attribute_value>40px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-acero.mg-spec-table { border-top</g:attribute_name><g:attribute_value>1px solid #E3E7E4</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-acero.mg-spec-row span { color</g:attribute_name><g:attribute_value>var(--mg-gray); font-weight: 600</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-acero.mg-spec-row strong { color</g:attribute_name><g:attribute_value>var(--mg-dark); text-align: right; font-weight: 800</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-acero.mg-dimensions p { margin-top</g:attribute_name><g:attribute_value>8px; font-size: 14px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-acero.mg-js.mg-reveal { opacity</g:attribute_name><g:attribute_value>0; transform: translateY(14px); transition: opacity.5s ease, transform.5s ease</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>@media (max-width</g:attribute_name><g:attribute_value>600px) {</g:attribute_value></g:product_detail>
     </item>
     <item>
       <g:id>1857-1</g:id>
@@ -118656,7 +118835,7 @@ Características:
 
 #mg-zippermax h2 { font-size: clamp(26px, 4.5vw, 36px); font-weight: 800; line-height: 1.18; letter-spacing: -0.9px; color: var(--mg-dark);
 
-/* HERO */
+/* HERO PRINCIPAL */
 
 #mg-zippermax.mg-eyebrow { display: inline-block; margin-bottom: 15px; font-size: 11px; font-weight: 800; letter-spacing: 2px; color: var(--mg-green); text-transform: uppercase;
 
@@ -118714,13 +118893,11 @@ Características:
 
 #mg-zippermax.mg-table.mg-preferred { background: var(--mg-green); color: #ffffff;
 
-/* CHECKS VERDES */
+/* CHECKS Y CRUCES */
 
-#mg-zippermax.mg-check { display: inline-flex; align-items: center; justify-content: center; width: 28px; height: 28px; border-radius: 50%; color: var(--mg-green); background: #dceee2;
+#mg-zippermax.mg-check,
 
-/* CRUCES ROJAS */
-
-#mg-zippermax.mg-cross { display: inline-flex; align-items: center; justify-content: center; width: 28px; height: 28px; border-radius: 50%; color: #d34b4b; background: #fceeee;
+#mg-zippermax.mg-cross { position: relative; display: inline-flex; align-items: center; justify-content: center; width: 28px; height: 28px; border-radius: 50%; vertical-align: middle;
 
 #mg-zippermax.mg-check svg,
 
@@ -118732,29 +118909,22 @@ Características:
 
 /* TABLA DE TALLES */
 
-#mg-zippermax.mg-size-table th { background: var(--mg-green)!important; color: #ffffff!important; text-align: center!important; width: auto!important;
+#mg-zippermax.mg-size-table th { background: var(--mg-green)!important; color: #ffffff!important; text-align: center!important; width: 33.33%!important;
 
 #mg-zippermax.mg-size-table td { background: #ffffff!important; text-align: center!important;
 
-/* INFORMACIÓN DE USO */
+/* GUÍA VISUAL DE MEDICIÓN */
 
-#mg-zippermax.mg-care { margin-top: 25px; padding-top: 18px; border-top: 1px solid var(--mg-border); display: flex; align-items: flex-start; gap: 11px;
+#mg-zippermax.mg-measure-guide { display: flex; align-items: center; justify-content: center; gap: 24px; margin-top: 24px; padding: 24px 20px; background: #f5f7f5; border-radius: 14px;
 
-/* RESPONSIVE */
-
-#mg-zippermax.mg-highlight strong { font-si</g:description>
+#mg-zippermax.mg-measure-image img { display: block; width: 100%; height: 145px; object-fit: contain; margin: 0; padding: 0; border: none; border-radius: 0; box-shadow: none; backgrou</g:description>
       <g:link>https://milgenialuruguay.com/products/medias-zippermax-de-compresion-marca-wilma?variant=46594233925946</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/66c7078b-9417-4ce6-b498-6400d927883c.png?v=1785073579</g:image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/8236671f-ba10-4ab5-a1dd-ff04d59c64ec.png?v=1785073579</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/antes_despues-fb7ddf53-0c6a-4648-b5ec-103529ff8782.png?v=1785072155</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/0db6c4e5-2f80-4d88-a3f2-139b7a62a2e5.png?v=1785072772</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/comparativa-ab9416f0-8980-4c88-ad45-855bf3e96bf1.png?v=1785071567</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/a322f754-6745-4e85-83d6-45da6dbebc72.png?v=1785072770</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/demostracion-aa715461-940b-459e-aad0-ee9c1e7abf96.png?v=1785071566</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/tabla_talles-70d16d0a-18ab-4e99-8c51-3acdf93cb41d.png?v=1785071566</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/port-media.jpg?v=1747783573</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/medias-1_4199e7c6-a326-46b8-b389-4d11b1ca9f91.jpg?v=1752091750</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/detalle-c8ae8628-5174-46e3-9a27-a6e3daf7da91.png?v=1785072155</g:additional_image_link>
+      <g:image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo1_de8e4c33-604a-4279-aa81-e991ed8dd224.png?v=1796662645</g:image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/portada_78a37e9b-4961-4555-a1ae-58a88b934a20.png?v=1796662646</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo4_dc9a65d4-5a84-4f5b-9c6f-fd1673455ecd.png?v=1796662645</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo2_38453cc8-95e2-4e59-9b35-422fec5fa44a.png?v=1796662646</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo3_0b508397-1c23-495b-8b79-b98e2b802179.png?v=1796662646</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo5_009bd63d-94b1-4254-9a5d-b9649d0ea198.png?v=1796662645</g:additional_image_link>
       <g:availability>out_of_stock</g:availability>
       <g:price>1090.00 UYU</g:price>
       <g:sale_price>890.00 UYU</g:sale_price>
@@ -118793,10 +118963,10 @@ Características:
       <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-table thead th</g:attribute_name><g:attribute_value>first-child { text-align: left; width: 48%</g:attribute_value></g:product_detail>
       <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-table tbody td</g:attribute_name><g:attribute_value>first-child { text-align: left; font-weight: 700</g:attribute_value></g:product_detail>
       <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-table tbody tr</g:attribute_name><g:attribute_value>last-child td { border-bottom: 0!important</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-check { color</g:attribute_name><g:attribute_value>var(--mg-green); background: #dceee2</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-cross { color</g:attribute_name><g:attribute_value>#d34b4b; background: #fceeee</g:attribute_value></g:product_detail>
       <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-cross svg { width</g:attribute_name><g:attribute_value>16px; height: 16px; flex-shrink: 0</g:attribute_value></g:product_detail>
       <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-routines { display</g:attribute_name><g:attribute_value>grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px</g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-routine { text-align</g:attribute_name><g:attribute_value>center; padding: 22px 12px; border-radius: 14px; background: var(--mg-soft)</g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-routine svg { width</g:attribute_name><g:attribute_value>29px; height: 29px; color: var(--mg-green); margin-bottom: 8px</g:attribute_value></g:product_detail>
     </item>
     <item>
       <g:id>1544-2</g:id>
@@ -118828,7 +118998,7 @@ Características:
 
 #mg-zippermax h2 { font-size: clamp(26px, 4.5vw, 36px); font-weight: 800; line-height: 1.18; letter-spacing: -0.9px; color: var(--mg-dark);
 
-/* HERO */
+/* HERO PRINCIPAL */
 
 #mg-zippermax.mg-eyebrow { display: inline-block; margin-bottom: 15px; font-size: 11px; font-weight: 800; letter-spacing: 2px; color: var(--mg-green); text-transform: uppercase;
 
@@ -118886,13 +119056,11 @@ Características:
 
 #mg-zippermax.mg-table.mg-preferred { background: var(--mg-green); color: #ffffff;
 
-/* CHECKS VERDES */
+/* CHECKS Y CRUCES */
 
-#mg-zippermax.mg-check { display: inline-flex; align-items: center; justify-content: center; width: 28px; height: 28px; border-radius: 50%; color: var(--mg-green); background: #dceee2;
+#mg-zippermax.mg-check,
 
-/* CRUCES ROJAS */
-
-#mg-zippermax.mg-cross { display: inline-flex; align-items: center; justify-content: center; width: 28px; height: 28px; border-radius: 50%; color: #d34b4b; background: #fceeee;
+#mg-zippermax.mg-cross { position: relative; display: inline-flex; align-items: center; justify-content: center; width: 28px; height: 28px; border-radius: 50%; vertical-align: middle;
 
 #mg-zippermax.mg-check svg,
 
@@ -118904,29 +119072,22 @@ Características:
 
 /* TABLA DE TALLES */
 
-#mg-zippermax.mg-size-table th { background: var(--mg-green)!important; color: #ffffff!important; text-align: center!important; width: auto!important;
+#mg-zippermax.mg-size-table th { background: var(--mg-green)!important; color: #ffffff!important; text-align: center!important; width: 33.33%!important;
 
 #mg-zippermax.mg-size-table td { background: #ffffff!important; text-align: center!important;
 
-/* INFORMACIÓN DE USO */
+/* GUÍA VISUAL DE MEDICIÓN */
 
-#mg-zippermax.mg-care { margin-top: 25px; padding-top: 18px; border-top: 1px solid var(--mg-border); display: flex; align-items: flex-start; gap: 11px;
+#mg-zippermax.mg-measure-guide { display: flex; align-items: center; justify-content: center; gap: 24px; margin-top: 24px; padding: 24px 20px; background: #f5f7f5; border-radius: 14px;
 
-/* RESPONSIVE */
-
-#mg-zippermax.mg-highlight strong { font-si</g:description>
+#mg-zippermax.mg-measure-image img { display: block; width: 100%; height: 145px; object-fit: contain; margin: 0; padding: 0; border: none; border-radius: 0; box-shadow: none; backgrou</g:description>
       <g:link>https://milgenialuruguay.com/products/medias-zippermax-de-compresion-marca-wilma?variant=46594235367738</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/66c7078b-9417-4ce6-b498-6400d927883c.png?v=1785073579</g:image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/8236671f-ba10-4ab5-a1dd-ff04d59c64ec.png?v=1785073579</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/antes_despues-fb7ddf53-0c6a-4648-b5ec-103529ff8782.png?v=1785072155</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/0db6c4e5-2f80-4d88-a3f2-139b7a62a2e5.png?v=1785072772</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/comparativa-ab9416f0-8980-4c88-ad45-855bf3e96bf1.png?v=1785071567</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/a322f754-6745-4e85-83d6-45da6dbebc72.png?v=1785072770</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/demostracion-aa715461-940b-459e-aad0-ee9c1e7abf96.png?v=1785071566</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/tabla_talles-70d16d0a-18ab-4e99-8c51-3acdf93cb41d.png?v=1785071566</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/port-media.jpg?v=1747783573</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/medias-1_4199e7c6-a326-46b8-b389-4d11b1ca9f91.jpg?v=1752091750</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/detalle-c8ae8628-5174-46e3-9a27-a6e3daf7da91.png?v=1785072155</g:additional_image_link>
+      <g:image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo1_de8e4c33-604a-4279-aa81-e991ed8dd224.png?v=1796662645</g:image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/portada_78a37e9b-4961-4555-a1ae-58a88b934a20.png?v=1796662646</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo4_dc9a65d4-5a84-4f5b-9c6f-fd1673455ecd.png?v=1796662645</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo2_38453cc8-95e2-4e59-9b35-422fec5fa44a.png?v=1796662646</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo3_0b508397-1c23-495b-8b79-b98e2b802179.png?v=1796662646</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo5_009bd63d-94b1-4254-9a5d-b9649d0ea198.png?v=1796662645</g:additional_image_link>
       <g:availability>out_of_stock</g:availability>
       <g:price>1090.00 UYU</g:price>
       <g:sale_price>890.00 UYU</g:sale_price>
@@ -118965,10 +119126,10 @@ Características:
       <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-table thead th</g:attribute_name><g:attribute_value>first-child { text-align: left; width: 48%</g:attribute_value></g:product_detail>
       <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-table tbody td</g:attribute_name><g:attribute_value>first-child { text-align: left; font-weight: 700</g:attribute_value></g:product_detail>
       <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-table tbody tr</g:attribute_name><g:attribute_value>last-child td { border-bottom: 0!important</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-check { color</g:attribute_name><g:attribute_value>var(--mg-green); background: #dceee2</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-cross { color</g:attribute_name><g:attribute_value>#d34b4b; background: #fceeee</g:attribute_value></g:product_detail>
       <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-cross svg { width</g:attribute_name><g:attribute_value>16px; height: 16px; flex-shrink: 0</g:attribute_value></g:product_detail>
       <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-routines { display</g:attribute_name><g:attribute_value>grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px</g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-routine { text-align</g:attribute_name><g:attribute_value>center; padding: 22px 12px; border-radius: 14px; background: var(--mg-soft)</g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-routine svg { width</g:attribute_name><g:attribute_value>29px; height: 29px; color: var(--mg-green); margin-bottom: 8px</g:attribute_value></g:product_detail>
     </item>
     <item>
       <g:id>1544-3</g:id>
@@ -119000,7 +119161,7 @@ Características:
 
 #mg-zippermax h2 { font-size: clamp(26px, 4.5vw, 36px); font-weight: 800; line-height: 1.18; letter-spacing: -0.9px; color: var(--mg-dark);
 
-/* HERO */
+/* HERO PRINCIPAL */
 
 #mg-zippermax.mg-eyebrow { display: inline-block; margin-bottom: 15px; font-size: 11px; font-weight: 800; letter-spacing: 2px; color: var(--mg-green); text-transform: uppercase;
 
@@ -119058,13 +119219,11 @@ Características:
 
 #mg-zippermax.mg-table.mg-preferred { background: var(--mg-green); color: #ffffff;
 
-/* CHECKS VERDES */
+/* CHECKS Y CRUCES */
 
-#mg-zippermax.mg-check { display: inline-flex; align-items: center; justify-content: center; width: 28px; height: 28px; border-radius: 50%; color: var(--mg-green); background: #dceee2;
+#mg-zippermax.mg-check,
 
-/* CRUCES ROJAS */
-
-#mg-zippermax.mg-cross { display: inline-flex; align-items: center; justify-content: center; width: 28px; height: 28px; border-radius: 50%; color: #d34b4b; background: #fceeee;
+#mg-zippermax.mg-cross { position: relative; display: inline-flex; align-items: center; justify-content: center; width: 28px; height: 28px; border-radius: 50%; vertical-align: middle;
 
 #mg-zippermax.mg-check svg,
 
@@ -119076,29 +119235,22 @@ Características:
 
 /* TABLA DE TALLES */
 
-#mg-zippermax.mg-size-table th { background: var(--mg-green)!important; color: #ffffff!important; text-align: center!important; width: auto!important;
+#mg-zippermax.mg-size-table th { background: var(--mg-green)!important; color: #ffffff!important; text-align: center!important; width: 33.33%!important;
 
 #mg-zippermax.mg-size-table td { background: #ffffff!important; text-align: center!important;
 
-/* INFORMACIÓN DE USO */
+/* GUÍA VISUAL DE MEDICIÓN */
 
-#mg-zippermax.mg-care { margin-top: 25px; padding-top: 18px; border-top: 1px solid var(--mg-border); display: flex; align-items: flex-start; gap: 11px;
+#mg-zippermax.mg-measure-guide { display: flex; align-items: center; justify-content: center; gap: 24px; margin-top: 24px; padding: 24px 20px; background: #f5f7f5; border-radius: 14px;
 
-/* RESPONSIVE */
-
-#mg-zippermax.mg-highlight strong { font-si</g:description>
+#mg-zippermax.mg-measure-image img { display: block; width: 100%; height: 145px; object-fit: contain; margin: 0; padding: 0; border: none; border-radius: 0; box-shadow: none; backgrou</g:description>
       <g:link>https://milgenialuruguay.com/products/medias-zippermax-de-compresion-marca-wilma?variant=46594235924794</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/66c7078b-9417-4ce6-b498-6400d927883c.png?v=1785073579</g:image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/8236671f-ba10-4ab5-a1dd-ff04d59c64ec.png?v=1785073579</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/antes_despues-fb7ddf53-0c6a-4648-b5ec-103529ff8782.png?v=1785072155</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/0db6c4e5-2f80-4d88-a3f2-139b7a62a2e5.png?v=1785072772</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/comparativa-ab9416f0-8980-4c88-ad45-855bf3e96bf1.png?v=1785071567</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/a322f754-6745-4e85-83d6-45da6dbebc72.png?v=1785072770</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/demostracion-aa715461-940b-459e-aad0-ee9c1e7abf96.png?v=1785071566</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/tabla_talles-70d16d0a-18ab-4e99-8c51-3acdf93cb41d.png?v=1785071566</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/port-media.jpg?v=1747783573</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/medias-1_4199e7c6-a326-46b8-b389-4d11b1ca9f91.jpg?v=1752091750</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/detalle-c8ae8628-5174-46e3-9a27-a6e3daf7da91.png?v=1785072155</g:additional_image_link>
+      <g:image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo1_de8e4c33-604a-4279-aa81-e991ed8dd224.png?v=1796662645</g:image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/portada_78a37e9b-4961-4555-a1ae-58a88b934a20.png?v=1796662646</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo4_dc9a65d4-5a84-4f5b-9c6f-fd1673455ecd.png?v=1796662645</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo2_38453cc8-95e2-4e59-9b35-422fec5fa44a.png?v=1796662646</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo3_0b508397-1c23-495b-8b79-b98e2b802179.png?v=1796662646</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo5_009bd63d-94b1-4254-9a5d-b9649d0ea198.png?v=1796662645</g:additional_image_link>
       <g:availability>out_of_stock</g:availability>
       <g:price>1090.00 UYU</g:price>
       <g:sale_price>890.00 UYU</g:sale_price>
@@ -119137,10 +119289,10 @@ Características:
       <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-table thead th</g:attribute_name><g:attribute_value>first-child { text-align: left; width: 48%</g:attribute_value></g:product_detail>
       <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-table tbody td</g:attribute_name><g:attribute_value>first-child { text-align: left; font-weight: 700</g:attribute_value></g:product_detail>
       <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-table tbody tr</g:attribute_name><g:attribute_value>last-child td { border-bottom: 0!important</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-check { color</g:attribute_name><g:attribute_value>var(--mg-green); background: #dceee2</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-cross { color</g:attribute_name><g:attribute_value>#d34b4b; background: #fceeee</g:attribute_value></g:product_detail>
       <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-cross svg { width</g:attribute_name><g:attribute_value>16px; height: 16px; flex-shrink: 0</g:attribute_value></g:product_detail>
       <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-routines { display</g:attribute_name><g:attribute_value>grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px</g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-routine { text-align</g:attribute_name><g:attribute_value>center; padding: 22px 12px; border-radius: 14px; background: var(--mg-soft)</g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-routine svg { width</g:attribute_name><g:attribute_value>29px; height: 29px; color: var(--mg-green); margin-bottom: 8px</g:attribute_value></g:product_detail>
     </item>
     <item>
       <g:id>1544-4</g:id>
@@ -119172,7 +119324,7 @@ Características:
 
 #mg-zippermax h2 { font-size: clamp(26px, 4.5vw, 36px); font-weight: 800; line-height: 1.18; letter-spacing: -0.9px; color: var(--mg-dark);
 
-/* HERO */
+/* HERO PRINCIPAL */
 
 #mg-zippermax.mg-eyebrow { display: inline-block; margin-bottom: 15px; font-size: 11px; font-weight: 800; letter-spacing: 2px; color: var(--mg-green); text-transform: uppercase;
 
@@ -119230,13 +119382,11 @@ Características:
 
 #mg-zippermax.mg-table.mg-preferred { background: var(--mg-green); color: #ffffff;
 
-/* CHECKS VERDES */
+/* CHECKS Y CRUCES */
 
-#mg-zippermax.mg-check { display: inline-flex; align-items: center; justify-content: center; width: 28px; height: 28px; border-radius: 50%; color: var(--mg-green); background: #dceee2;
+#mg-zippermax.mg-check,
 
-/* CRUCES ROJAS */
-
-#mg-zippermax.mg-cross { display: inline-flex; align-items: center; justify-content: center; width: 28px; height: 28px; border-radius: 50%; color: #d34b4b; background: #fceeee;
+#mg-zippermax.mg-cross { position: relative; display: inline-flex; align-items: center; justify-content: center; width: 28px; height: 28px; border-radius: 50%; vertical-align: middle;
 
 #mg-zippermax.mg-check svg,
 
@@ -119248,29 +119398,22 @@ Características:
 
 /* TABLA DE TALLES */
 
-#mg-zippermax.mg-size-table th { background: var(--mg-green)!important; color: #ffffff!important; text-align: center!important; width: auto!important;
+#mg-zippermax.mg-size-table th { background: var(--mg-green)!important; color: #ffffff!important; text-align: center!important; width: 33.33%!important;
 
 #mg-zippermax.mg-size-table td { background: #ffffff!important; text-align: center!important;
 
-/* INFORMACIÓN DE USO */
+/* GUÍA VISUAL DE MEDICIÓN */
 
-#mg-zippermax.mg-care { margin-top: 25px; padding-top: 18px; border-top: 1px solid var(--mg-border); display: flex; align-items: flex-start; gap: 11px;
+#mg-zippermax.mg-measure-guide { display: flex; align-items: center; justify-content: center; gap: 24px; margin-top: 24px; padding: 24px 20px; background: #f5f7f5; border-radius: 14px;
 
-/* RESPONSIVE */
-
-#mg-zippermax.mg-highlight strong { font-si</g:description>
+#mg-zippermax.mg-measure-image img { display: block; width: 100%; height: 145px; object-fit: contain; margin: 0; padding: 0; border: none; border-radius: 0; box-shadow: none; backgrou</g:description>
       <g:link>https://milgenialuruguay.com/products/medias-zippermax-de-compresion-marca-wilma?variant=48562517213498</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/medias-1_4199e7c6-a326-46b8-b389-4d11b1ca9f91.jpg?v=1752091750</g:image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/66c7078b-9417-4ce6-b498-6400d927883c.png?v=1785073579</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/8236671f-ba10-4ab5-a1dd-ff04d59c64ec.png?v=1785073579</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/antes_despues-fb7ddf53-0c6a-4648-b5ec-103529ff8782.png?v=1785072155</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/0db6c4e5-2f80-4d88-a3f2-139b7a62a2e5.png?v=1785072772</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/comparativa-ab9416f0-8980-4c88-ad45-855bf3e96bf1.png?v=1785071567</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/a322f754-6745-4e85-83d6-45da6dbebc72.png?v=1785072770</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/demostracion-aa715461-940b-459e-aad0-ee9c1e7abf96.png?v=1785071566</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/tabla_talles-70d16d0a-18ab-4e99-8c51-3acdf93cb41d.png?v=1785071566</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/port-media.jpg?v=1747783573</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/detalle-c8ae8628-5174-46e3-9a27-a6e3daf7da91.png?v=1785072155</g:additional_image_link>
+      <g:image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo2_38453cc8-95e2-4e59-9b35-422fec5fa44a.png?v=1796662646</g:image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/portada_78a37e9b-4961-4555-a1ae-58a88b934a20.png?v=1796662646</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo1_de8e4c33-604a-4279-aa81-e991ed8dd224.png?v=1796662645</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo4_dc9a65d4-5a84-4f5b-9c6f-fd1673455ecd.png?v=1796662645</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo3_0b508397-1c23-495b-8b79-b98e2b802179.png?v=1796662646</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo5_009bd63d-94b1-4254-9a5d-b9649d0ea198.png?v=1796662645</g:additional_image_link>
       <g:availability>in_stock</g:availability>
       <g:price>1090.00 UYU</g:price>
       <g:sale_price>890.00 UYU</g:sale_price>
@@ -119309,10 +119452,10 @@ Características:
       <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-table thead th</g:attribute_name><g:attribute_value>first-child { text-align: left; width: 48%</g:attribute_value></g:product_detail>
       <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-table tbody td</g:attribute_name><g:attribute_value>first-child { text-align: left; font-weight: 700</g:attribute_value></g:product_detail>
       <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-table tbody tr</g:attribute_name><g:attribute_value>last-child td { border-bottom: 0!important</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-check { color</g:attribute_name><g:attribute_value>var(--mg-green); background: #dceee2</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-cross { color</g:attribute_name><g:attribute_value>#d34b4b; background: #fceeee</g:attribute_value></g:product_detail>
       <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-cross svg { width</g:attribute_name><g:attribute_value>16px; height: 16px; flex-shrink: 0</g:attribute_value></g:product_detail>
       <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-routines { display</g:attribute_name><g:attribute_value>grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px</g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-routine { text-align</g:attribute_name><g:attribute_value>center; padding: 22px 12px; border-radius: 14px; background: var(--mg-soft)</g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-routine svg { width</g:attribute_name><g:attribute_value>29px; height: 29px; color: var(--mg-green); margin-bottom: 8px</g:attribute_value></g:product_detail>
     </item>
     <item>
       <g:id>1544-5</g:id>
@@ -119344,7 +119487,7 @@ Características:
 
 #mg-zippermax h2 { font-size: clamp(26px, 4.5vw, 36px); font-weight: 800; line-height: 1.18; letter-spacing: -0.9px; color: var(--mg-dark);
 
-/* HERO */
+/* HERO PRINCIPAL */
 
 #mg-zippermax.mg-eyebrow { display: inline-block; margin-bottom: 15px; font-size: 11px; font-weight: 800; letter-spacing: 2px; color: var(--mg-green); text-transform: uppercase;
 
@@ -119402,13 +119545,11 @@ Características:
 
 #mg-zippermax.mg-table.mg-preferred { background: var(--mg-green); color: #ffffff;
 
-/* CHECKS VERDES */
+/* CHECKS Y CRUCES */
 
-#mg-zippermax.mg-check { display: inline-flex; align-items: center; justify-content: center; width: 28px; height: 28px; border-radius: 50%; color: var(--mg-green); background: #dceee2;
+#mg-zippermax.mg-check,
 
-/* CRUCES ROJAS */
-
-#mg-zippermax.mg-cross { display: inline-flex; align-items: center; justify-content: center; width: 28px; height: 28px; border-radius: 50%; color: #d34b4b; background: #fceeee;
+#mg-zippermax.mg-cross { position: relative; display: inline-flex; align-items: center; justify-content: center; width: 28px; height: 28px; border-radius: 50%; vertical-align: middle;
 
 #mg-zippermax.mg-check svg,
 
@@ -119420,29 +119561,22 @@ Características:
 
 /* TABLA DE TALLES */
 
-#mg-zippermax.mg-size-table th { background: var(--mg-green)!important; color: #ffffff!important; text-align: center!important; width: auto!important;
+#mg-zippermax.mg-size-table th { background: var(--mg-green)!important; color: #ffffff!important; text-align: center!important; width: 33.33%!important;
 
 #mg-zippermax.mg-size-table td { background: #ffffff!important; text-align: center!important;
 
-/* INFORMACIÓN DE USO */
+/* GUÍA VISUAL DE MEDICIÓN */
 
-#mg-zippermax.mg-care { margin-top: 25px; padding-top: 18px; border-top: 1px solid var(--mg-border); display: flex; align-items: flex-start; gap: 11px;
+#mg-zippermax.mg-measure-guide { display: flex; align-items: center; justify-content: center; gap: 24px; margin-top: 24px; padding: 24px 20px; background: #f5f7f5; border-radius: 14px;
 
-/* RESPONSIVE */
-
-#mg-zippermax.mg-highlight strong { font-si</g:description>
+#mg-zippermax.mg-measure-image img { display: block; width: 100%; height: 145px; object-fit: contain; margin: 0; padding: 0; border: none; border-radius: 0; box-shadow: none; backgrou</g:description>
       <g:link>https://milgenialuruguay.com/products/medias-zippermax-de-compresion-marca-wilma?variant=48562518262074</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/medias-1_4199e7c6-a326-46b8-b389-4d11b1ca9f91.jpg?v=1752091750</g:image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/66c7078b-9417-4ce6-b498-6400d927883c.png?v=1785073579</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/8236671f-ba10-4ab5-a1dd-ff04d59c64ec.png?v=1785073579</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/antes_despues-fb7ddf53-0c6a-4648-b5ec-103529ff8782.png?v=1785072155</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/0db6c4e5-2f80-4d88-a3f2-139b7a62a2e5.png?v=1785072772</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/comparativa-ab9416f0-8980-4c88-ad45-855bf3e96bf1.png?v=1785071567</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/a322f754-6745-4e85-83d6-45da6dbebc72.png?v=1785072770</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/demostracion-aa715461-940b-459e-aad0-ee9c1e7abf96.png?v=1785071566</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/tabla_talles-70d16d0a-18ab-4e99-8c51-3acdf93cb41d.png?v=1785071566</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/port-media.jpg?v=1747783573</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/detalle-c8ae8628-5174-46e3-9a27-a6e3daf7da91.png?v=1785072155</g:additional_image_link>
+      <g:image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo2_38453cc8-95e2-4e59-9b35-422fec5fa44a.png?v=1796662646</g:image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/portada_78a37e9b-4961-4555-a1ae-58a88b934a20.png?v=1796662646</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo1_de8e4c33-604a-4279-aa81-e991ed8dd224.png?v=1796662645</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo4_dc9a65d4-5a84-4f5b-9c6f-fd1673455ecd.png?v=1796662645</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo3_0b508397-1c23-495b-8b79-b98e2b802179.png?v=1796662646</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo5_009bd63d-94b1-4254-9a5d-b9649d0ea198.png?v=1796662645</g:additional_image_link>
       <g:availability>in_stock</g:availability>
       <g:price>1090.00 UYU</g:price>
       <g:sale_price>890.00 UYU</g:sale_price>
@@ -119481,10 +119615,10 @@ Características:
       <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-table thead th</g:attribute_name><g:attribute_value>first-child { text-align: left; width: 48%</g:attribute_value></g:product_detail>
       <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-table tbody td</g:attribute_name><g:attribute_value>first-child { text-align: left; font-weight: 700</g:attribute_value></g:product_detail>
       <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-table tbody tr</g:attribute_name><g:attribute_value>last-child td { border-bottom: 0!important</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-check { color</g:attribute_name><g:attribute_value>var(--mg-green); background: #dceee2</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-cross { color</g:attribute_name><g:attribute_value>#d34b4b; background: #fceeee</g:attribute_value></g:product_detail>
       <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-cross svg { width</g:attribute_name><g:attribute_value>16px; height: 16px; flex-shrink: 0</g:attribute_value></g:product_detail>
       <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-routines { display</g:attribute_name><g:attribute_value>grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px</g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-routine { text-align</g:attribute_name><g:attribute_value>center; padding: 22px 12px; border-radius: 14px; background: var(--mg-soft)</g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-routine svg { width</g:attribute_name><g:attribute_value>29px; height: 29px; color: var(--mg-green); margin-bottom: 8px</g:attribute_value></g:product_detail>
     </item>
     <item>
       <g:id>1544-6</g:id>
@@ -119516,7 +119650,7 @@ Características:
 
 #mg-zippermax h2 { font-size: clamp(26px, 4.5vw, 36px); font-weight: 800; line-height: 1.18; letter-spacing: -0.9px; color: var(--mg-dark);
 
-/* HERO */
+/* HERO PRINCIPAL */
 
 #mg-zippermax.mg-eyebrow { display: inline-block; margin-bottom: 15px; font-size: 11px; font-weight: 800; letter-spacing: 2px; color: var(--mg-green); text-transform: uppercase;
 
@@ -119574,13 +119708,11 @@ Características:
 
 #mg-zippermax.mg-table.mg-preferred { background: var(--mg-green); color: #ffffff;
 
-/* CHECKS VERDES */
+/* CHECKS Y CRUCES */
 
-#mg-zippermax.mg-check { display: inline-flex; align-items: center; justify-content: center; width: 28px; height: 28px; border-radius: 50%; color: var(--mg-green); background: #dceee2;
+#mg-zippermax.mg-check,
 
-/* CRUCES ROJAS */
-
-#mg-zippermax.mg-cross { display: inline-flex; align-items: center; justify-content: center; width: 28px; height: 28px; border-radius: 50%; color: #d34b4b; background: #fceeee;
+#mg-zippermax.mg-cross { position: relative; display: inline-flex; align-items: center; justify-content: center; width: 28px; height: 28px; border-radius: 50%; vertical-align: middle;
 
 #mg-zippermax.mg-check svg,
 
@@ -119592,29 +119724,22 @@ Características:
 
 /* TABLA DE TALLES */
 
-#mg-zippermax.mg-size-table th { background: var(--mg-green)!important; color: #ffffff!important; text-align: center!important; width: auto!important;
+#mg-zippermax.mg-size-table th { background: var(--mg-green)!important; color: #ffffff!important; text-align: center!important; width: 33.33%!important;
 
 #mg-zippermax.mg-size-table td { background: #ffffff!important; text-align: center!important;
 
-/* INFORMACIÓN DE USO */
+/* GUÍA VISUAL DE MEDICIÓN */
 
-#mg-zippermax.mg-care { margin-top: 25px; padding-top: 18px; border-top: 1px solid var(--mg-border); display: flex; align-items: flex-start; gap: 11px;
+#mg-zippermax.mg-measure-guide { display: flex; align-items: center; justify-content: center; gap: 24px; margin-top: 24px; padding: 24px 20px; background: #f5f7f5; border-radius: 14px;
 
-/* RESPONSIVE */
-
-#mg-zippermax.mg-highlight strong { font-si</g:description>
+#mg-zippermax.mg-measure-image img { display: block; width: 100%; height: 145px; object-fit: contain; margin: 0; padding: 0; border: none; border-radius: 0; box-shadow: none; backgrou</g:description>
       <g:link>https://milgenialuruguay.com/products/medias-zippermax-de-compresion-marca-wilma?variant=48562520064314</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/medias-1_4199e7c6-a326-46b8-b389-4d11b1ca9f91.jpg?v=1752091750</g:image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/66c7078b-9417-4ce6-b498-6400d927883c.png?v=1785073579</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/8236671f-ba10-4ab5-a1dd-ff04d59c64ec.png?v=1785073579</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/antes_despues-fb7ddf53-0c6a-4648-b5ec-103529ff8782.png?v=1785072155</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/0db6c4e5-2f80-4d88-a3f2-139b7a62a2e5.png?v=1785072772</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/comparativa-ab9416f0-8980-4c88-ad45-855bf3e96bf1.png?v=1785071567</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/a322f754-6745-4e85-83d6-45da6dbebc72.png?v=1785072770</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/demostracion-aa715461-940b-459e-aad0-ee9c1e7abf96.png?v=1785071566</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/tabla_talles-70d16d0a-18ab-4e99-8c51-3acdf93cb41d.png?v=1785071566</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/port-media.jpg?v=1747783573</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/detalle-c8ae8628-5174-46e3-9a27-a6e3daf7da91.png?v=1785072155</g:additional_image_link>
+      <g:image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo2_38453cc8-95e2-4e59-9b35-422fec5fa44a.png?v=1796662646</g:image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/portada_78a37e9b-4961-4555-a1ae-58a88b934a20.png?v=1796662646</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo1_de8e4c33-604a-4279-aa81-e991ed8dd224.png?v=1796662645</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo4_dc9a65d4-5a84-4f5b-9c6f-fd1673455ecd.png?v=1796662645</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo3_0b508397-1c23-495b-8b79-b98e2b802179.png?v=1796662646</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo5_009bd63d-94b1-4254-9a5d-b9649d0ea198.png?v=1796662645</g:additional_image_link>
       <g:availability>out_of_stock</g:availability>
       <g:price>1090.00 UYU</g:price>
       <g:sale_price>890.00 UYU</g:sale_price>
@@ -119652,10 +119777,10 @@ Características:
       <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-table thead th</g:attribute_name><g:attribute_value>first-child { text-align: left; width: 48%</g:attribute_value></g:product_detail>
       <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-table tbody td</g:attribute_name><g:attribute_value>first-child { text-align: left; font-weight: 700</g:attribute_value></g:product_detail>
       <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-table tbody tr</g:attribute_name><g:attribute_value>last-child td { border-bottom: 0!important</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-check { color</g:attribute_name><g:attribute_value>var(--mg-green); background: #dceee2</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-cross { color</g:attribute_name><g:attribute_value>#d34b4b; background: #fceeee</g:attribute_value></g:product_detail>
       <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-cross svg { width</g:attribute_name><g:attribute_value>16px; height: 16px; flex-shrink: 0</g:attribute_value></g:product_detail>
       <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-routines { display</g:attribute_name><g:attribute_value>grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px</g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-routine { text-align</g:attribute_name><g:attribute_value>center; padding: 22px 12px; border-radius: 14px; background: var(--mg-soft)</g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-routine svg { width</g:attribute_name><g:attribute_value>29px; height: 29px; color: var(--mg-green); margin-bottom: 8px</g:attribute_value></g:product_detail>
     </item>
     <item>
       <g:id>1544-7</g:id>
@@ -119687,7 +119812,7 @@ Características:
 
 #mg-zippermax h2 { font-size: clamp(26px, 4.5vw, 36px); font-weight: 800; line-height: 1.18; letter-spacing: -0.9px; color: var(--mg-dark);
 
-/* HERO */
+/* HERO PRINCIPAL */
 
 #mg-zippermax.mg-eyebrow { display: inline-block; margin-bottom: 15px; font-size: 11px; font-weight: 800; letter-spacing: 2px; color: var(--mg-green); text-transform: uppercase;
 
@@ -119745,13 +119870,11 @@ Características:
 
 #mg-zippermax.mg-table.mg-preferred { background: var(--mg-green); color: #ffffff;
 
-/* CHECKS VERDES */
+/* CHECKS Y CRUCES */
 
-#mg-zippermax.mg-check { display: inline-flex; align-items: center; justify-content: center; width: 28px; height: 28px; border-radius: 50%; color: var(--mg-green); background: #dceee2;
+#mg-zippermax.mg-check,
 
-/* CRUCES ROJAS */
-
-#mg-zippermax.mg-cross { display: inline-flex; align-items: center; justify-content: center; width: 28px; height: 28px; border-radius: 50%; color: #d34b4b; background: #fceeee;
+#mg-zippermax.mg-cross { position: relative; display: inline-flex; align-items: center; justify-content: center; width: 28px; height: 28px; border-radius: 50%; vertical-align: middle;
 
 #mg-zippermax.mg-check svg,
 
@@ -119763,29 +119886,22 @@ Características:
 
 /* TABLA DE TALLES */
 
-#mg-zippermax.mg-size-table th { background: var(--mg-green)!important; color: #ffffff!important; text-align: center!important; width: auto!important;
+#mg-zippermax.mg-size-table th { background: var(--mg-green)!important; color: #ffffff!important; text-align: center!important; width: 33.33%!important;
 
 #mg-zippermax.mg-size-table td { background: #ffffff!important; text-align: center!important;
 
-/* INFORMACIÓN DE USO */
+/* GUÍA VISUAL DE MEDICIÓN */
 
-#mg-zippermax.mg-care { margin-top: 25px; padding-top: 18px; border-top: 1px solid var(--mg-border); display: flex; align-items: flex-start; gap: 11px;
+#mg-zippermax.mg-measure-guide { display: flex; align-items: center; justify-content: center; gap: 24px; margin-top: 24px; padding: 24px 20px; background: #f5f7f5; border-radius: 14px;
 
-/* RESPONSIVE */
-
-#mg-zippermax.mg-highlight strong { font-si</g:description>
+#mg-zippermax.mg-measure-image img { display: block; width: 100%; height: 145px; object-fit: contain; margin: 0; padding: 0; border: none; border-radius: 0; box-shadow: none; backgrou</g:description>
       <g:link>https://milgenialuruguay.com/products/medias-zippermax-de-compresion-marca-wilma?variant=48917565112634</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/66c7078b-9417-4ce6-b498-6400d927883c.png?v=1785073579</g:image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/8236671f-ba10-4ab5-a1dd-ff04d59c64ec.png?v=1785073579</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/antes_despues-fb7ddf53-0c6a-4648-b5ec-103529ff8782.png?v=1785072155</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/0db6c4e5-2f80-4d88-a3f2-139b7a62a2e5.png?v=1785072772</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/comparativa-ab9416f0-8980-4c88-ad45-855bf3e96bf1.png?v=1785071567</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/a322f754-6745-4e85-83d6-45da6dbebc72.png?v=1785072770</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/demostracion-aa715461-940b-459e-aad0-ee9c1e7abf96.png?v=1785071566</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/tabla_talles-70d16d0a-18ab-4e99-8c51-3acdf93cb41d.png?v=1785071566</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/port-media.jpg?v=1747783573</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/medias-1_4199e7c6-a326-46b8-b389-4d11b1ca9f91.jpg?v=1752091750</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/detalle-c8ae8628-5174-46e3-9a27-a6e3daf7da91.png?v=1785072155</g:additional_image_link>
+      <g:image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo1_de8e4c33-604a-4279-aa81-e991ed8dd224.png?v=1796662645</g:image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/portada_78a37e9b-4961-4555-a1ae-58a88b934a20.png?v=1796662646</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo4_dc9a65d4-5a84-4f5b-9c6f-fd1673455ecd.png?v=1796662645</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo2_38453cc8-95e2-4e59-9b35-422fec5fa44a.png?v=1796662646</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo3_0b508397-1c23-495b-8b79-b98e2b802179.png?v=1796662646</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo5_009bd63d-94b1-4254-9a5d-b9649d0ea198.png?v=1796662645</g:additional_image_link>
       <g:availability>out_of_stock</g:availability>
       <g:price>1090.00 UYU</g:price>
       <g:sale_price>890.00 UYU</g:sale_price>
@@ -119824,10 +119940,10 @@ Características:
       <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-table thead th</g:attribute_name><g:attribute_value>first-child { text-align: left; width: 48%</g:attribute_value></g:product_detail>
       <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-table tbody td</g:attribute_name><g:attribute_value>first-child { text-align: left; font-weight: 700</g:attribute_value></g:product_detail>
       <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-table tbody tr</g:attribute_name><g:attribute_value>last-child td { border-bottom: 0!important</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-check { color</g:attribute_name><g:attribute_value>var(--mg-green); background: #dceee2</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-cross { color</g:attribute_name><g:attribute_value>#d34b4b; background: #fceeee</g:attribute_value></g:product_detail>
       <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-cross svg { width</g:attribute_name><g:attribute_value>16px; height: 16px; flex-shrink: 0</g:attribute_value></g:product_detail>
       <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-routines { display</g:attribute_name><g:attribute_value>grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px</g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-routine { text-align</g:attribute_name><g:attribute_value>center; padding: 22px 12px; border-radius: 14px; background: var(--mg-soft)</g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-routine svg { width</g:attribute_name><g:attribute_value>29px; height: 29px; color: var(--mg-green); margin-bottom: 8px</g:attribute_value></g:product_detail>
     </item>
     <item>
       <g:id>2123-0</g:id>
