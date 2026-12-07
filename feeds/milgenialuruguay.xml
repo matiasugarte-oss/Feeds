@@ -33094,12 +33094,11 @@ DEMOSTRACIÓN INTERACTIVA DEL SENSOR
 
 .mg-practifocos.mg-</g:description>
       <g:link>https://milgenialuruguay.com/products/set-de-5-luces-led-recargables-con-multiuso-led?variant=45173917122874</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/6_17939391-8ff4-4ec3-881a-9825c15e46b1.jpg?v=1783969228</g:image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/4_c22295c6-bf09-4723-b9bd-83504b9213f8.jpg?v=1783969228</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/5_5f5f58b0-016b-49a6-a2d6-fe435c84b90b.jpg?v=1783969228</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/3_79e7f80d-116c-4d75-bbe4-97f4d4ec624f.jpg?v=1783969228</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/2_6b902ca0-34c5-4bc2-909b-7a198eee7ea3.jpg?v=1783969228</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/1_aa398b66-9d62-43aa-8aae-9e8f87a7940a.png?v=1783969229</g:additional_image_link>
+      <g:image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/portada_45d51998-c399-4b4b-bdb0-ce15eeeb6563.png?v=1796655491</g:image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo2_691723ec-98ed-4a96-8d3f-24022fb35eea.png?v=1796655490</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo3_1b5171fc-01de-47e1-a1cb-be5a33d6b2cc.png?v=1796655491</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo4_7b2b3ac3-d592-464b-b96f-ebd489d211f8.png?v=1796655491</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo1_fc33d683-1e7b-4c22-b8c7-0dee74499172.png?v=1796655490</g:additional_image_link>
       <g:availability>out_of_stock</g:availability>
       <g:price>1390.00 UYU</g:price>
       <g:sale_price>1190.00 UYU</g:sale_price>
@@ -55605,7 +55604,7 @@ Características:
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/3_3_11zon_908aedde-b508-4a5c-984e-9d201b2d8012.webp?v=1767204114</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/4_4_11zon_c6e7309e-1f0c-4fa8-8db2-1b969cdce057.webp?v=1767204114</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/5_5_11zon_11415def-0a25-4e4b-bff0-1f3dc4f2eac7.webp?v=1767204114</g:additional_image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>2190.00 UYU</g:price>
       <g:sale_price>1590.00 UYU</g:sale_price>
       <g:brand>MilGenial Uruguay</g:brand>
@@ -75199,22 +75198,147 @@ Características:
     <item>
       <g:id>2005-0</g:id>
       <g:title>Pelota Luminosa Glow Brilla en la Oscuridad Marca Luminus</g:title>
-      <g:description>🌙 Que la diversión no termine cuando cae el sol.
+      <g:description>@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800;900&amp;display=swap');
 
-La luz baja y empieza a oscurecer… pero nadie quiere cortar el juego. 👉 Con la Pelota Luminosa Glow de Luminus, el juego sigue: brilla en la oscuridad, es segura, liviana y perfecta para jugar en el parque, la playa o en casa, sin importar la hora.
+.mg-luminus-glow {
 
-¿Por qué elegirla?.
+--mg-green: #0D8B48;
 
-💡 Sumá emoción a cualquier momento del día. Pedila hoy y que empiece el juego.
+--mg-dark: #222222;
 
-Características:
-- ✅ Material reflectivo: se ve incluso bajo linterna o luz de auto
-- ✅ Textura con buen agarre: fácil de lanzar y atrapar</g:description>
+--mg-gray: #606060;
+
+--mg-light: #f5f7f6;
+
+--mg-border: #e4e9e5; max-width: 850px; margin: 38px auto 48px; padding: 0 16px; font-family: 'Nunito', sans-serif; color: var(--mg-dark); background: #ffffff; text-align: center; line-height: 1.6; box-sizing: border-box;
+
+}
+
+.mg-luminus-glow *,
+
+.mg-luminus-glow h2,
+
+.mg-luminus-glow h3,
+
+.mg-luminus-glow h2 { font-size: clamp(28px, 4.5vw, 38px); font-weight: 800; line-height: 1.18; letter-spacing: -0.8px; margin-bottom: 14px;
+
+.mg-luminus-glow h3 { font-size: clamp(23px, 3.5vw, 29px); font-weight: 800; line-height: 1.25; letter-spacing: -0.4px; margin-bottom: 12px;
+
+.mg-luminus-glow.mg-description { max-width: 620px; margin: 0 auto;
+
+/* HERO PRINCIPAL */
+
+.mg-luminus-glow.mg-eyebrow { display: inline-block; margin-bottom: 13px; font-size: 11px; font-weight: 800; letter-spacing: 2.2px; text-transform: uppercase; color: var(--mg-green);
+
+.mg-luminus-glow.mg-hero-question { margin-bottom: 8px; color: var(--mg-dark); font-weight: 700;
+
+/* WEBP ORIGINAL */
+
+.mg-luminus-glow.mg-media { width: 100%; max-width: 500px; margin: 22px auto 0; border-radius: 14px; overflow: hidden; background: var(--mg-light);
+
+.mg-luminus-glow.mg-media img { display: block; width: 100%; height: auto; margin: 0; padding: 0; border-radius: inherit; object-fit: contain;
+
+/* EXPERIENCIA DE JUEGO */
+
+.mg-luminus-glow.mg-places { display: flex; justify-content: center; align-items: stretch; gap: 10px; max-width: 530px; margin: 20px auto 0;
+
+.mg-luminus-glow.mg-place { display: flex; flex-direction: column; align-items: center; justify-content: center; flex: 1; min-width: 0; padding: 16px 8px; border: 1px solid var(--mg-border); border-radius: 12px; background: var(--mg-light);
+
+.mg-luminus-glow.mg-place span { font-size: 13px; font-weight: 800; color: var(--mg-dark);
+
+/* BENEFICIOS */
+
+.mg-luminus-glow.mg-benefits-section { padding-top: 24px; border-top: 1px solid var(--mg-border);
+
+.mg-luminus-glow.mg-benefits { max-width: 620px; margin: 19px auto 0!important; padding: 0!important; text-align: left; list-style: none!important;
+
+.mg-luminus-glow.mg-benefits li { display: flex; align-items: flex-start; gap: 13px; padding: 14px 0!important; margin: 0!important; border-bottom: 1px solid var(--mg-border); list-style: none!important;
+
+.mg-luminus-glow.mg-benefit-icon { display: flex; align-items: center; justify-content: center; width: 37px; height: 37px; flex: 0 0 37px; background: #edf6f0; border-radius: 10px; color: var(--mg-green);
+
+.mg-luminus-glow.mg-benefit-icon svg { display: block; width: 21px; height: 21px;
+
+.mg-luminus-glow.mg-benefit-content { flex: 1;
+
+.mg-luminus-glow.mg-benefit-content strong { display: block; font-size: 15px; line-height: 1.4; margin-bottom: 4px;
+
+.mg-luminus-glow.mg-benefit-content p { font-size: 14px; line-height: 1.55;
+
+/* PREGUNTAS FRECUENTES */
+
+.mg-luminus-glow.mg-faq details { margin: 0; padding: 0; border: 0; border-bottom: 1px solid var(--mg-border); background: transparent;
+
+.mg-luminus-glow.mg-faq summary { display: flex; align-items: center; justify-content: space-between; gap: 14px; padding: 16px 0; font-size: 15px; font-weight: 800; line-height: 1.45; color: var(--mg-dark); cursor: pointer; list-style: none!important;
+
+-webkit-tap-highlight-color: transparent; transition: color 0.2s ease;
+
+.mg-luminus-glow.mg-faq details[open] summary { color: var(--mg-green);
+
+.mg-luminus-glow.mg-faq summary:focus-visible { outline: 2px solid var(--mg-green); outline-offset: 4px; border-radius: 4px;
+
+.mg-luminus-glow.mg-faq summary svg { width: 18px; height: 18px; flex: 0 0 18px; color: var(--mg-green); transition: transform 0.25s ease;
+
+.mg-luminus-glow.mg-faq details[open] summary svg { transform: rotate(180deg);
+
+.mg-luminus-glow.mg-faq-answer p { font-size: 14px; line-height: 1.6;
+
+/* ANIMACIONES DE APARICIÓN */
+
+@keyframes mgGlowReveal { from { opacity: 0; transform: translateY(10px);
+
+/* RESPONSIVE */
+
+.mg-luminus-glow.mg-place span { font-size: 12px;
+
+.mg-luminus-glow.mg-benefits-section { padding-top: 22px;
+
+.mg-luminus-glow.mg-faq summary { font-size: 14px;
+
+Luminus · Glow
+
+El sol se va.
+
+La diversión se queda.
+
+¿Quién dijo que el juego tiene que terminar cuando oscurece?
+
+La pelota Luminus Glow brilla en la oscuridad, transformando cada lanzamiento en una experiencia diferente.
+
+Que la noche no corte el juego.
+
+En el jardín, en la playa o en el parque.
+
+Disfrutá de lanzamientos, pases y desafíos entre amigos cuando empieza a caer el sol.
+
+Jardín
+
+Playa
+
+Parque
+
+Tan divertida de día como sorprendente de noche.
+
+Acabado luminoso Glow
+
+Su luminosidad permite distinguirla mejor cuando disminuye la iluminación.
+
+Diseño liviano
+
+Cómoda para realizar lanzamientos, pases y juegos recreativos.
+
+Superficie texturizada
+
+Favorece el agarre al sostener, lanzar y atrapar la pelota.
+
+Diversión compartida
+
+Una </g:description>
       <g:link>https://milgenialuruguay.com/products/pelotas-glow-luminus?variant=48584633811258</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/H63e6b50ab0f2487b99a8e1853b7296e4Z.jpg?v=1743011429</g:image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/lumi-3.jpg?v=1743011429</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/lumi-1.jpg?v=1743011429</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/lumi-2.jpg?v=1743011429</g:additional_image_link>
+      <g:image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/portada_4987f9fb-2f1b-4af3-99eb-8cd3c9094ea3.png?v=1796654687</g:image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/mdoelo1_3d7c8c38-aad8-453d-a486-2acf0b97c512.png?v=1796654686</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo3_5e9491fe-c8ad-4cd8-9022-af983f29eea2.png?v=1796654686</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo2_25f96459-5028-4f50-995d-4befe19ccabd.png?v=1796654686</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo4_c1efd5ea-9314-4c3f-b6c1-c4d91abebffc.png?v=1796654687</g:additional_image_link>
       <g:availability>out_of_stock</g:availability>
       <g:price>1790.00 UYU</g:price>
       <g:sale_price>1490.00 UYU</g:sale_price>
@@ -75224,9 +75348,36 @@ Características:
       <g:condition>new</g:condition>
       <g:product_type>Pelotas</g:product_type>
       <g:age_group>kids</g:age_group>
-      <g:material>se ve incluso bajo linterna o luz de auto</g:material>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>✅ Material reflectivo</g:attribute_name><g:attribute_value>se ve incluso bajo linterna o luz de auto</g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>✅ Textura con buen agarre</g:attribute_name><g:attribute_value>fácil de lanzar y atrapar</g:attribute_value></g:product_detail>
+      <g:color>var(--mg-green)</g:color>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-luminus-glow *</g:attribute_name><g:attribute_value>:before</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-luminus-glow p { font-family</g:attribute_name><g:attribute_value>'Nunito', sans-serif; margin: 0; padding: 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-luminus-glow p { font-size</g:attribute_name><g:attribute_value>16px; line-height: 1.65; color: var(--mg-gray)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-luminus-glow strong { font-weight</g:attribute_name><g:attribute_value>800; color: var(--mg-dark)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-luminus-glow.mg-green { color</g:attribute_name><g:attribute_value>var(--mg-green)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-luminus-glow.mg-section { margin-top</g:attribute_name><g:attribute_value>28px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-luminus-glow.mg-hero { padding-top</g:attribute_name><g:attribute_value>4px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-luminus-glow.mg-experience { padding</g:attribute_name><g:attribute_value>4px 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-luminus-glow.mg-place svg { display</g:attribute_name><g:attribute_value>block; width: 27px; height: 27px; color: var(--mg-green); margin-bottom: 8px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-luminus-glow.mg-benefits li</g:attribute_name><g:attribute_value>last-child { border-bottom: none</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-luminus-glow.mg-faq { max-width</g:attribute_name><g:attribute_value>620px; margin: 15px auto 0; text-align: left</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-luminus-glow.mg-faq summary</g:attribute_name><g:attribute_value>:-webkit-details-marker { display: none</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-luminus-glow.mg-faq-answer { padding</g:attribute_name><g:attribute_value>0 20px 15px 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-luminus-glow.mg-visible { animation</g:attribute_name><g:attribute_value>mgGlowReveal 0.55s ease both</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>} to { opacity</g:attribute_name><g:attribute_value>1; transform: translateY(0)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>@media (max-width</g:attribute_name><g:attribute_value>600px) {</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-luminus-glow { margin</g:attribute_name><g:attribute_value>38px auto 48px; padding: 0 16px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-luminus-glow h2 { font-size</g:attribute_name><g:attribute_value>28px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-luminus-glow h3 { font-size</g:attribute_name><g:attribute_value>23px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-luminus-glow.mg-media { margin-top</g:attribute_name><g:attribute_value>19px; border-radius: 12px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-luminus-glow.mg-places { gap</g:attribute_name><g:attribute_value>7px; margin-top: 17px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-luminus-glow.mg-place { padding</g:attribute_name><g:attribute_value>13px 5px; border-radius: 10px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-luminus-glow.mg-place svg { width</g:attribute_name><g:attribute_value>24px; height: 24px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-luminus-glow.mg-benefits li { gap</g:attribute_name><g:attribute_value>10px; padding: 12px 0!important</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-luminus-glow.mg-benefit-icon { width</g:attribute_name><g:attribute_value>34px; height: 34px; flex-basis: 34px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>@media (prefers-reduced-motion</g:attribute_name><g:attribute_value>reduce) {</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>'(prefers-reduced-motion</g:attribute_name><g:attribute_value>reduce)'</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>{ threshold</g:attribute_name><g:attribute_value>0.08</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>'shopify</g:attribute_name><g:attribute_value>section:load', initLuminusGlow</g:attribute_value></g:product_detail>
     </item>
     <item>
       <g:id>1712-0</g:id>
@@ -118479,51 +118630,119 @@ Características:
       <g:id>1544-1</g:id>
       <g:item_group_id>8587571396922</g:item_group_id>
       <g:title>Medias Zippermax de Compresión Marca Wilma - Beige / XXL</g:title>
-      <g:description>Las medias que aguantan tu turno entero
+      <g:description>@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800;900&amp;display=swap');
 
-Si trabajás de pie durante horas —en una guardia, un restaurante o detrás de una caja— sabés cómo pueden terminar tus piernas: hinchadas, pesadas y agotadas. Las Medias de Compresión ZipperMax están pensadas para acompañarte durante toda la jornada y ayudarte a llegar al final del turno con las piernas más livianas.
+#mg-zippermax {
 
-Qué cambia cuando las usás
+--mg-green: #0D8B48;
 
-Las piernas llegan al final del día notablemente más livianas — menos hinchazón, menos pesadez acumulada.
+--mg-dark: #222622;
 
-La cremallera lateral hace que ponértelas (y sacártelas) sea cosa de segundos, incluso cuando llegás agotado y sin paciencia para forcejear.
+--mg-text: #555d58;
 
-El tejido transpirable de secado rápido las hace tolerables en jornadas largas, sin ese calor incómodo que hace que termines sacándotelas a mitad del turno.
+--mg-soft: #f3f7f4;
 
-La compresión graduada 15-18 mmHg trabaja todo el día apoyando la circulación, sin que tengas que hacer nada extra.
+--mg-border: #e4e9e5; max-width: 780px; margin: 0 auto; padding: 48px 24px 56px; background: #ffffff; color: var(--mg-dark); font-family: 'Nunito', sans-serif; line-height: 1.6;
 
-Cómo usarlas
+-webkit-font-smoothing: antialiased;
 
-Ponételas al empezar la jornada y sacátelas cuando terminás. La cremallera hace que el proceso sea rápido en los dos sentidos — sin el ritual que a veces tienen las medias de compresión convencionales. Ideales para uso diario en turnos de trabajo largos, o en viajes donde pasás mucho tiempo sentado.
+}
 
-Talles — elegí el tuyo sin adivinar
+#mg-zippermax *,
 
-Medite la pantorrilla en su punto más ancho y el largo de la pierna para elegir con seguridad
+#mg-zippermax h2,
 
-Talle
+#mg-zippermax h3,
 
-Largo de media
+#mg-zippermax h2 { font-size: clamp(26px, 4.5vw, 36px); font-weight: 800; line-height: 1.18; letter-spacing: -0.9px; color: var(--mg-dark);
 
-Diámetro de pantorrilla
+/* HERO */
 
-S / M
+#mg-zippermax.mg-eyebrow { display: inline-block; margin-bottom: 15px; font-size: 11px; font-weight: 800; letter-spacing: 2px; color: var(--mg-green); text-transform: uppercase;
 
-40 a 45 cm
+#mg-zippermax.mg-hero h2 { max-width: 660px; margin: 0 auto; font-size: clamp(30px, 5vw, 44px); font-weight: 800; line-height: 1.12; letter-spacing: -1.5px;
 
-31 a 35 cm
+/* VIDEO */
 
-L / XL
+#mg-zippermax.mg-video { max-width: 580px; margin: 26px auto 0; overflow: hidden; border-radius: 16px; background: var(--mg-soft); line-height: 0;
 
-45 a 50 cm
+#mg-zippermax.mg-video video { display: block; width: 100%; height: auto; margin: 0; object-fit: contain; pointer-events: none;
 
-35 a 40 cm
+/* CARACTERÍSTICAS DESTACADAS */
 
-XXL
+#mg-zippermax.mg-highlights { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); margin-top: 22px; padding: 19px 0; border-top: 1px solid var(--mg-border); border-bottom: 1px solid var(--mg-border);
 
-50 a 55 cm
+#mg-zippermax.mg-highlight { display: flex; flex-direction: column; justify-content: center; align-items: center; gap: 6px; text-align: center; padding: 2px 12px;
 
-Si no sentís la diferencia, te devolvemos la plata. Probálas en tu próximo turno. Si al terminar las piernas no se sienten mejor, te reintegramos el importe sin drama. Así de seguros estamos.</g:description>
+#mg-zippermax.mg-highlight +.mg-highlight { border-left: 1px solid var(--mg-border);
+
+#mg-zippermax.mg-highlight strong { font-size: clamp(17px, 3vw, 24px); line-height: 1.2; color: var(--mg-green);
+
+/* DIFERENCIAL DEL CIERRE */
+
+#mg-zippermax.mg-step-number { display: flex; align-items: center; justify-content: center; width: 38px; height: 38px; border: 1px solid #bad7c5; border-radius: 50%; color: var(--mg-green); font-weight: 800; font-size: 15px; background: #ffffff;
+
+/* IMAGEN REPRESENTATIVA */
+
+#mg-zippermax.mg-product-image[hidden] { display: none!important;
+
+#mg-zippermax.mg-product-image img { display: block; width: 100%; height: auto; margin: 0; border-radius: 14px;
+
+/* BENEFICIOS */
+
+#mg-zippermax.mg-benefits li { display: flex; align-items: flex-start; gap: 15px; list-style: none!important; padding: 19px 0!important; margin: 0!important; border-bottom: 1px solid var(--mg-border);
+
+#mg-zippermax.mg-benefit-icon { display: flex; align-items: center; justify-content: center; flex: 0 0 43px; width: 43px; height: 43px; border-radius: 12px; background: var(--mg-soft); color: var(--mg-green);
+
+#mg-zippermax.mg-benefit-icon svg { width: 22px; height: 22px;
+
+#mg-zippermax.mg-benefit-content h3 { font-size: 17px; font-weight: 800; line-height: 1.35; margin-bottom: 4px;
+
+#mg-zippermax.mg-benefit-content p { font-size: 15px;
+
+/* COMPARATIVA COMERCIAL */
+
+#mg-zippermax.mg-table-container { border: 1px solid var(--mg-border); border-radius: 14px; overflow: hidden; background: #ffffff;
+
+#mg-zippermax.mg-table { width: 100%; border-collapse: separate!important; border-spacing: 0!important; table-layout: fixed; margin: 0!important; border: none!important; font-family: inherit; box-shadow: none!important;
+
+#mg-zippermax.mg-table th,
+
+#mg-zippermax.mg-table td { padding: 17px 12px; border: 0!important; border-bottom: 1px solid var(--mg-border)!important; vertical-align: middle; line-height: 1.4; font-size: 14px;
+
+#mg-zippermax.mg-table thead th { font-weight: 800; background: #f4f5f4; color: var(--mg-dark); text-align: center;
+
+#mg-zippermax.mg-table.mg-preferred { background: var(--mg-green); color: #ffffff;
+
+/* CHECKS VERDES */
+
+#mg-zippermax.mg-check { display: inline-flex; align-items: center; justify-content: center; width: 28px; height: 28px; border-radius: 50%; color: var(--mg-green); background: #dceee2;
+
+/* CRUCES ROJAS */
+
+#mg-zippermax.mg-cross { display: inline-flex; align-items: center; justify-content: center; width: 28px; height: 28px; border-radius: 50%; color: #d34b4b; background: #fceeee;
+
+#mg-zippermax.mg-check svg,
+
+#mg-zippermax.mg-comparison-note { font-size: 12px; line-height: 1.5; margin-top: 10px; text-align: center; color: #717871;
+
+/* SITUACIONES DE USO */
+
+#mg-zippermax.mg-routine strong { display: block; font-size: 15px; line-height: 1.35;
+
+/* TABLA DE TALLES */
+
+#mg-zippermax.mg-size-table th { background: var(--mg-green)!important; color: #ffffff!important; text-align: center!important; width: auto!important;
+
+#mg-zippermax.mg-size-table td { background: #ffffff!important; text-align: center!important;
+
+/* INFORMACIÓN DE USO */
+
+#mg-zippermax.mg-care { margin-top: 25px; padding-top: 18px; border-top: 1px solid var(--mg-border); display: flex; align-items: flex-start; gap: 11px;
+
+/* RESPONSIVE */
+
+#mg-zippermax.mg-highlight strong { font-si</g:description>
       <g:link>https://milgenialuruguay.com/products/medias-zippermax-de-compresion-marca-wilma?variant=46594233925946</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/66c7078b-9417-4ce6-b498-6400d927883c.png?v=1785073579</g:image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/8236671f-ba10-4ab5-a1dd-ff04d59c64ec.png?v=1785073579</g:additional_image_link>
@@ -118548,56 +118767,154 @@ Si no sentís la diferencia, te devolvemos la plata. Probálas en tu próximo tu
       <g:age_group>adult</g:age_group>
       <g:color>Beige</g:color>
       <g:size>XXL</g:size>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax *</g:attribute_name><g:attribute_value>:before</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax p { margin</g:attribute_name><g:attribute_value>0; font-family: inherit; text-transform: none; letter-spacing: normal</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax p { color</g:attribute_name><g:attribute_value>var(--mg-text); font-size: 16px; font-weight: 500; line-height: 1.65</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax strong { font-weight</g:attribute_name><g:attribute_value>800</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-green { color</g:attribute_name><g:attribute_value>var(--mg-green)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-section { margin-top</g:attribute_name><g:attribute_value>44px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-heading { text-align</g:attribute_name><g:attribute_value>center; margin-bottom: 22px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-heading p { max-width</g:attribute_name><g:attribute_value>560px; margin: 12px auto 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-hero { text-align</g:attribute_name><g:attribute_value>center</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-hero p { max-width</g:attribute_name><g:attribute_value>590px; margin: 18px auto 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-video video</g:attribute_name><g:attribute_value>:-webkit-media-controls { display: none!important</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-highlight span { color</g:attribute_name><g:attribute_value>var(--mg-text); font-size: 12px; font-weight: 700; line-height: 1.35</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-highlight svg { width</g:attribute_name><g:attribute_value>27px; height: 27px; color: var(--mg-green)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-feature { padding</g:attribute_name><g:attribute_value>32px 26px; background: var(--mg-soft); border-radius: 18px; text-align: center</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-feature h2 { max-width</g:attribute_name><g:attribute_value>540px; margin: 0 auto</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-feature p { max-width</g:attribute_name><g:attribute_value>530px; margin: 14px auto 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-steps { display</g:attribute_name><g:attribute_value>flex; align-items: center; justify-content: center; gap: 15px; margin-top: 24px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-step { display</g:attribute_name><g:attribute_value>flex; flex-direction: column; align-items: center; flex: 0 1 115px; gap: 8px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-step strong { font-size</g:attribute_name><g:attribute_value>15px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-step-arrow { width</g:attribute_name><g:attribute_value>19px; height: 19px; color: #9bb5a4; flex-shrink: 0; margin-bottom: 24px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-product-image { margin</g:attribute_name><g:attribute_value>24px auto 0; max-width: 650px; border-radius: 14px; overflow: hidden</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-benefits { list-style</g:attribute_name><g:attribute_value>none!important; padding: 0!important; margin: 0!important</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-benefits li</g:attribute_name><g:attribute_value>:before</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-table thead th</g:attribute_name><g:attribute_value>first-child { text-align: left; width: 48%</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-table tbody td</g:attribute_name><g:attribute_value>first-child { text-align: left; font-weight: 700</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-table tbody tr</g:attribute_name><g:attribute_value>last-child td { border-bottom: 0!important</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-cross svg { width</g:attribute_name><g:attribute_value>16px; height: 16px; flex-shrink: 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-routines { display</g:attribute_name><g:attribute_value>grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-routine { text-align</g:attribute_name><g:attribute_value>center; padding: 22px 12px; border-radius: 14px; background: var(--mg-soft)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-routine svg { width</g:attribute_name><g:attribute_value>29px; height: 29px; color: var(--mg-green); margin-bottom: 8px</g:attribute_value></g:product_detail>
     </item>
     <item>
       <g:id>1544-2</g:id>
       <g:item_group_id>8587571396922</g:item_group_id>
       <g:title>Medias Zippermax de Compresión Marca Wilma - Beige / L/xl</g:title>
-      <g:description>Las medias que aguantan tu turno entero
+      <g:description>@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800;900&amp;display=swap');
 
-Si trabajás de pie durante horas —en una guardia, un restaurante o detrás de una caja— sabés cómo pueden terminar tus piernas: hinchadas, pesadas y agotadas. Las Medias de Compresión ZipperMax están pensadas para acompañarte durante toda la jornada y ayudarte a llegar al final del turno con las piernas más livianas.
+#mg-zippermax {
 
-Qué cambia cuando las usás
+--mg-green: #0D8B48;
 
-Las piernas llegan al final del día notablemente más livianas — menos hinchazón, menos pesadez acumulada.
+--mg-dark: #222622;
 
-La cremallera lateral hace que ponértelas (y sacártelas) sea cosa de segundos, incluso cuando llegás agotado y sin paciencia para forcejear.
+--mg-text: #555d58;
 
-El tejido transpirable de secado rápido las hace tolerables en jornadas largas, sin ese calor incómodo que hace que termines sacándotelas a mitad del turno.
+--mg-soft: #f3f7f4;
 
-La compresión graduada 15-18 mmHg trabaja todo el día apoyando la circulación, sin que tengas que hacer nada extra.
+--mg-border: #e4e9e5; max-width: 780px; margin: 0 auto; padding: 48px 24px 56px; background: #ffffff; color: var(--mg-dark); font-family: 'Nunito', sans-serif; line-height: 1.6;
 
-Cómo usarlas
+-webkit-font-smoothing: antialiased;
 
-Ponételas al empezar la jornada y sacátelas cuando terminás. La cremallera hace que el proceso sea rápido en los dos sentidos — sin el ritual que a veces tienen las medias de compresión convencionales. Ideales para uso diario en turnos de trabajo largos, o en viajes donde pasás mucho tiempo sentado.
+}
 
-Talles — elegí el tuyo sin adivinar
+#mg-zippermax *,
 
-Medite la pantorrilla en su punto más ancho y el largo de la pierna para elegir con seguridad
+#mg-zippermax h2,
 
-Talle
+#mg-zippermax h3,
 
-Largo de media
+#mg-zippermax h2 { font-size: clamp(26px, 4.5vw, 36px); font-weight: 800; line-height: 1.18; letter-spacing: -0.9px; color: var(--mg-dark);
 
-Diámetro de pantorrilla
+/* HERO */
 
-S / M
+#mg-zippermax.mg-eyebrow { display: inline-block; margin-bottom: 15px; font-size: 11px; font-weight: 800; letter-spacing: 2px; color: var(--mg-green); text-transform: uppercase;
 
-40 a 45 cm
+#mg-zippermax.mg-hero h2 { max-width: 660px; margin: 0 auto; font-size: clamp(30px, 5vw, 44px); font-weight: 800; line-height: 1.12; letter-spacing: -1.5px;
 
-31 a 35 cm
+/* VIDEO */
 
-L / XL
+#mg-zippermax.mg-video { max-width: 580px; margin: 26px auto 0; overflow: hidden; border-radius: 16px; background: var(--mg-soft); line-height: 0;
 
-45 a 50 cm
+#mg-zippermax.mg-video video { display: block; width: 100%; height: auto; margin: 0; object-fit: contain; pointer-events: none;
 
-35 a 40 cm
+/* CARACTERÍSTICAS DESTACADAS */
 
-XXL
+#mg-zippermax.mg-highlights { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); margin-top: 22px; padding: 19px 0; border-top: 1px solid var(--mg-border); border-bottom: 1px solid var(--mg-border);
 
-50 a 55 cm
+#mg-zippermax.mg-highlight { display: flex; flex-direction: column; justify-content: center; align-items: center; gap: 6px; text-align: center; padding: 2px 12px;
 
-Si no sentís la diferencia, te devolvemos la plata. Probálas en tu próximo turno. Si al terminar las piernas no se sienten mejor, te reintegramos el importe sin drama. Así de seguros estamos.</g:description>
+#mg-zippermax.mg-highlight +.mg-highlight { border-left: 1px solid var(--mg-border);
+
+#mg-zippermax.mg-highlight strong { font-size: clamp(17px, 3vw, 24px); line-height: 1.2; color: var(--mg-green);
+
+/* DIFERENCIAL DEL CIERRE */
+
+#mg-zippermax.mg-step-number { display: flex; align-items: center; justify-content: center; width: 38px; height: 38px; border: 1px solid #bad7c5; border-radius: 50%; color: var(--mg-green); font-weight: 800; font-size: 15px; background: #ffffff;
+
+/* IMAGEN REPRESENTATIVA */
+
+#mg-zippermax.mg-product-image[hidden] { display: none!important;
+
+#mg-zippermax.mg-product-image img { display: block; width: 100%; height: auto; margin: 0; border-radius: 14px;
+
+/* BENEFICIOS */
+
+#mg-zippermax.mg-benefits li { display: flex; align-items: flex-start; gap: 15px; list-style: none!important; padding: 19px 0!important; margin: 0!important; border-bottom: 1px solid var(--mg-border);
+
+#mg-zippermax.mg-benefit-icon { display: flex; align-items: center; justify-content: center; flex: 0 0 43px; width: 43px; height: 43px; border-radius: 12px; background: var(--mg-soft); color: var(--mg-green);
+
+#mg-zippermax.mg-benefit-icon svg { width: 22px; height: 22px;
+
+#mg-zippermax.mg-benefit-content h3 { font-size: 17px; font-weight: 800; line-height: 1.35; margin-bottom: 4px;
+
+#mg-zippermax.mg-benefit-content p { font-size: 15px;
+
+/* COMPARATIVA COMERCIAL */
+
+#mg-zippermax.mg-table-container { border: 1px solid var(--mg-border); border-radius: 14px; overflow: hidden; background: #ffffff;
+
+#mg-zippermax.mg-table { width: 100%; border-collapse: separate!important; border-spacing: 0!important; table-layout: fixed; margin: 0!important; border: none!important; font-family: inherit; box-shadow: none!important;
+
+#mg-zippermax.mg-table th,
+
+#mg-zippermax.mg-table td { padding: 17px 12px; border: 0!important; border-bottom: 1px solid var(--mg-border)!important; vertical-align: middle; line-height: 1.4; font-size: 14px;
+
+#mg-zippermax.mg-table thead th { font-weight: 800; background: #f4f5f4; color: var(--mg-dark); text-align: center;
+
+#mg-zippermax.mg-table.mg-preferred { background: var(--mg-green); color: #ffffff;
+
+/* CHECKS VERDES */
+
+#mg-zippermax.mg-check { display: inline-flex; align-items: center; justify-content: center; width: 28px; height: 28px; border-radius: 50%; color: var(--mg-green); background: #dceee2;
+
+/* CRUCES ROJAS */
+
+#mg-zippermax.mg-cross { display: inline-flex; align-items: center; justify-content: center; width: 28px; height: 28px; border-radius: 50%; color: #d34b4b; background: #fceeee;
+
+#mg-zippermax.mg-check svg,
+
+#mg-zippermax.mg-comparison-note { font-size: 12px; line-height: 1.5; margin-top: 10px; text-align: center; color: #717871;
+
+/* SITUACIONES DE USO */
+
+#mg-zippermax.mg-routine strong { display: block; font-size: 15px; line-height: 1.35;
+
+/* TABLA DE TALLES */
+
+#mg-zippermax.mg-size-table th { background: var(--mg-green)!important; color: #ffffff!important; text-align: center!important; width: auto!important;
+
+#mg-zippermax.mg-size-table td { background: #ffffff!important; text-align: center!important;
+
+/* INFORMACIÓN DE USO */
+
+#mg-zippermax.mg-care { margin-top: 25px; padding-top: 18px; border-top: 1px solid var(--mg-border); display: flex; align-items: flex-start; gap: 11px;
+
+/* RESPONSIVE */
+
+#mg-zippermax.mg-highlight strong { font-si</g:description>
       <g:link>https://milgenialuruguay.com/products/medias-zippermax-de-compresion-marca-wilma?variant=46594235367738</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/66c7078b-9417-4ce6-b498-6400d927883c.png?v=1785073579</g:image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/8236671f-ba10-4ab5-a1dd-ff04d59c64ec.png?v=1785073579</g:additional_image_link>
@@ -118622,56 +118939,154 @@ Si no sentís la diferencia, te devolvemos la plata. Probálas en tu próximo tu
       <g:age_group>adult</g:age_group>
       <g:color>Beige</g:color>
       <g:size>L/xl</g:size>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax *</g:attribute_name><g:attribute_value>:before</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax p { margin</g:attribute_name><g:attribute_value>0; font-family: inherit; text-transform: none; letter-spacing: normal</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax p { color</g:attribute_name><g:attribute_value>var(--mg-text); font-size: 16px; font-weight: 500; line-height: 1.65</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax strong { font-weight</g:attribute_name><g:attribute_value>800</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-green { color</g:attribute_name><g:attribute_value>var(--mg-green)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-section { margin-top</g:attribute_name><g:attribute_value>44px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-heading { text-align</g:attribute_name><g:attribute_value>center; margin-bottom: 22px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-heading p { max-width</g:attribute_name><g:attribute_value>560px; margin: 12px auto 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-hero { text-align</g:attribute_name><g:attribute_value>center</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-hero p { max-width</g:attribute_name><g:attribute_value>590px; margin: 18px auto 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-video video</g:attribute_name><g:attribute_value>:-webkit-media-controls { display: none!important</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-highlight span { color</g:attribute_name><g:attribute_value>var(--mg-text); font-size: 12px; font-weight: 700; line-height: 1.35</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-highlight svg { width</g:attribute_name><g:attribute_value>27px; height: 27px; color: var(--mg-green)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-feature { padding</g:attribute_name><g:attribute_value>32px 26px; background: var(--mg-soft); border-radius: 18px; text-align: center</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-feature h2 { max-width</g:attribute_name><g:attribute_value>540px; margin: 0 auto</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-feature p { max-width</g:attribute_name><g:attribute_value>530px; margin: 14px auto 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-steps { display</g:attribute_name><g:attribute_value>flex; align-items: center; justify-content: center; gap: 15px; margin-top: 24px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-step { display</g:attribute_name><g:attribute_value>flex; flex-direction: column; align-items: center; flex: 0 1 115px; gap: 8px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-step strong { font-size</g:attribute_name><g:attribute_value>15px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-step-arrow { width</g:attribute_name><g:attribute_value>19px; height: 19px; color: #9bb5a4; flex-shrink: 0; margin-bottom: 24px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-product-image { margin</g:attribute_name><g:attribute_value>24px auto 0; max-width: 650px; border-radius: 14px; overflow: hidden</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-benefits { list-style</g:attribute_name><g:attribute_value>none!important; padding: 0!important; margin: 0!important</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-benefits li</g:attribute_name><g:attribute_value>:before</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-table thead th</g:attribute_name><g:attribute_value>first-child { text-align: left; width: 48%</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-table tbody td</g:attribute_name><g:attribute_value>first-child { text-align: left; font-weight: 700</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-table tbody tr</g:attribute_name><g:attribute_value>last-child td { border-bottom: 0!important</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-cross svg { width</g:attribute_name><g:attribute_value>16px; height: 16px; flex-shrink: 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-routines { display</g:attribute_name><g:attribute_value>grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-routine { text-align</g:attribute_name><g:attribute_value>center; padding: 22px 12px; border-radius: 14px; background: var(--mg-soft)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-routine svg { width</g:attribute_name><g:attribute_value>29px; height: 29px; color: var(--mg-green); margin-bottom: 8px</g:attribute_value></g:product_detail>
     </item>
     <item>
       <g:id>1544-3</g:id>
       <g:item_group_id>8587571396922</g:item_group_id>
       <g:title>Medias Zippermax de Compresión Marca Wilma - Beige / S/m</g:title>
-      <g:description>Las medias que aguantan tu turno entero
+      <g:description>@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800;900&amp;display=swap');
 
-Si trabajás de pie durante horas —en una guardia, un restaurante o detrás de una caja— sabés cómo pueden terminar tus piernas: hinchadas, pesadas y agotadas. Las Medias de Compresión ZipperMax están pensadas para acompañarte durante toda la jornada y ayudarte a llegar al final del turno con las piernas más livianas.
+#mg-zippermax {
 
-Qué cambia cuando las usás
+--mg-green: #0D8B48;
 
-Las piernas llegan al final del día notablemente más livianas — menos hinchazón, menos pesadez acumulada.
+--mg-dark: #222622;
 
-La cremallera lateral hace que ponértelas (y sacártelas) sea cosa de segundos, incluso cuando llegás agotado y sin paciencia para forcejear.
+--mg-text: #555d58;
 
-El tejido transpirable de secado rápido las hace tolerables en jornadas largas, sin ese calor incómodo que hace que termines sacándotelas a mitad del turno.
+--mg-soft: #f3f7f4;
 
-La compresión graduada 15-18 mmHg trabaja todo el día apoyando la circulación, sin que tengas que hacer nada extra.
+--mg-border: #e4e9e5; max-width: 780px; margin: 0 auto; padding: 48px 24px 56px; background: #ffffff; color: var(--mg-dark); font-family: 'Nunito', sans-serif; line-height: 1.6;
 
-Cómo usarlas
+-webkit-font-smoothing: antialiased;
 
-Ponételas al empezar la jornada y sacátelas cuando terminás. La cremallera hace que el proceso sea rápido en los dos sentidos — sin el ritual que a veces tienen las medias de compresión convencionales. Ideales para uso diario en turnos de trabajo largos, o en viajes donde pasás mucho tiempo sentado.
+}
 
-Talles — elegí el tuyo sin adivinar
+#mg-zippermax *,
 
-Medite la pantorrilla en su punto más ancho y el largo de la pierna para elegir con seguridad
+#mg-zippermax h2,
 
-Talle
+#mg-zippermax h3,
 
-Largo de media
+#mg-zippermax h2 { font-size: clamp(26px, 4.5vw, 36px); font-weight: 800; line-height: 1.18; letter-spacing: -0.9px; color: var(--mg-dark);
 
-Diámetro de pantorrilla
+/* HERO */
 
-S / M
+#mg-zippermax.mg-eyebrow { display: inline-block; margin-bottom: 15px; font-size: 11px; font-weight: 800; letter-spacing: 2px; color: var(--mg-green); text-transform: uppercase;
 
-40 a 45 cm
+#mg-zippermax.mg-hero h2 { max-width: 660px; margin: 0 auto; font-size: clamp(30px, 5vw, 44px); font-weight: 800; line-height: 1.12; letter-spacing: -1.5px;
 
-31 a 35 cm
+/* VIDEO */
 
-L / XL
+#mg-zippermax.mg-video { max-width: 580px; margin: 26px auto 0; overflow: hidden; border-radius: 16px; background: var(--mg-soft); line-height: 0;
 
-45 a 50 cm
+#mg-zippermax.mg-video video { display: block; width: 100%; height: auto; margin: 0; object-fit: contain; pointer-events: none;
 
-35 a 40 cm
+/* CARACTERÍSTICAS DESTACADAS */
 
-XXL
+#mg-zippermax.mg-highlights { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); margin-top: 22px; padding: 19px 0; border-top: 1px solid var(--mg-border); border-bottom: 1px solid var(--mg-border);
 
-50 a 55 cm
+#mg-zippermax.mg-highlight { display: flex; flex-direction: column; justify-content: center; align-items: center; gap: 6px; text-align: center; padding: 2px 12px;
 
-Si no sentís la diferencia, te devolvemos la plata. Probálas en tu próximo turno. Si al terminar las piernas no se sienten mejor, te reintegramos el importe sin drama. Así de seguros estamos.</g:description>
+#mg-zippermax.mg-highlight +.mg-highlight { border-left: 1px solid var(--mg-border);
+
+#mg-zippermax.mg-highlight strong { font-size: clamp(17px, 3vw, 24px); line-height: 1.2; color: var(--mg-green);
+
+/* DIFERENCIAL DEL CIERRE */
+
+#mg-zippermax.mg-step-number { display: flex; align-items: center; justify-content: center; width: 38px; height: 38px; border: 1px solid #bad7c5; border-radius: 50%; color: var(--mg-green); font-weight: 800; font-size: 15px; background: #ffffff;
+
+/* IMAGEN REPRESENTATIVA */
+
+#mg-zippermax.mg-product-image[hidden] { display: none!important;
+
+#mg-zippermax.mg-product-image img { display: block; width: 100%; height: auto; margin: 0; border-radius: 14px;
+
+/* BENEFICIOS */
+
+#mg-zippermax.mg-benefits li { display: flex; align-items: flex-start; gap: 15px; list-style: none!important; padding: 19px 0!important; margin: 0!important; border-bottom: 1px solid var(--mg-border);
+
+#mg-zippermax.mg-benefit-icon { display: flex; align-items: center; justify-content: center; flex: 0 0 43px; width: 43px; height: 43px; border-radius: 12px; background: var(--mg-soft); color: var(--mg-green);
+
+#mg-zippermax.mg-benefit-icon svg { width: 22px; height: 22px;
+
+#mg-zippermax.mg-benefit-content h3 { font-size: 17px; font-weight: 800; line-height: 1.35; margin-bottom: 4px;
+
+#mg-zippermax.mg-benefit-content p { font-size: 15px;
+
+/* COMPARATIVA COMERCIAL */
+
+#mg-zippermax.mg-table-container { border: 1px solid var(--mg-border); border-radius: 14px; overflow: hidden; background: #ffffff;
+
+#mg-zippermax.mg-table { width: 100%; border-collapse: separate!important; border-spacing: 0!important; table-layout: fixed; margin: 0!important; border: none!important; font-family: inherit; box-shadow: none!important;
+
+#mg-zippermax.mg-table th,
+
+#mg-zippermax.mg-table td { padding: 17px 12px; border: 0!important; border-bottom: 1px solid var(--mg-border)!important; vertical-align: middle; line-height: 1.4; font-size: 14px;
+
+#mg-zippermax.mg-table thead th { font-weight: 800; background: #f4f5f4; color: var(--mg-dark); text-align: center;
+
+#mg-zippermax.mg-table.mg-preferred { background: var(--mg-green); color: #ffffff;
+
+/* CHECKS VERDES */
+
+#mg-zippermax.mg-check { display: inline-flex; align-items: center; justify-content: center; width: 28px; height: 28px; border-radius: 50%; color: var(--mg-green); background: #dceee2;
+
+/* CRUCES ROJAS */
+
+#mg-zippermax.mg-cross { display: inline-flex; align-items: center; justify-content: center; width: 28px; height: 28px; border-radius: 50%; color: #d34b4b; background: #fceeee;
+
+#mg-zippermax.mg-check svg,
+
+#mg-zippermax.mg-comparison-note { font-size: 12px; line-height: 1.5; margin-top: 10px; text-align: center; color: #717871;
+
+/* SITUACIONES DE USO */
+
+#mg-zippermax.mg-routine strong { display: block; font-size: 15px; line-height: 1.35;
+
+/* TABLA DE TALLES */
+
+#mg-zippermax.mg-size-table th { background: var(--mg-green)!important; color: #ffffff!important; text-align: center!important; width: auto!important;
+
+#mg-zippermax.mg-size-table td { background: #ffffff!important; text-align: center!important;
+
+/* INFORMACIÓN DE USO */
+
+#mg-zippermax.mg-care { margin-top: 25px; padding-top: 18px; border-top: 1px solid var(--mg-border); display: flex; align-items: flex-start; gap: 11px;
+
+/* RESPONSIVE */
+
+#mg-zippermax.mg-highlight strong { font-si</g:description>
       <g:link>https://milgenialuruguay.com/products/medias-zippermax-de-compresion-marca-wilma?variant=46594235924794</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/66c7078b-9417-4ce6-b498-6400d927883c.png?v=1785073579</g:image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/8236671f-ba10-4ab5-a1dd-ff04d59c64ec.png?v=1785073579</g:additional_image_link>
@@ -118696,56 +119111,154 @@ Si no sentís la diferencia, te devolvemos la plata. Probálas en tu próximo tu
       <g:age_group>adult</g:age_group>
       <g:color>Beige</g:color>
       <g:size>S/m</g:size>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax *</g:attribute_name><g:attribute_value>:before</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax p { margin</g:attribute_name><g:attribute_value>0; font-family: inherit; text-transform: none; letter-spacing: normal</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax p { color</g:attribute_name><g:attribute_value>var(--mg-text); font-size: 16px; font-weight: 500; line-height: 1.65</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax strong { font-weight</g:attribute_name><g:attribute_value>800</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-green { color</g:attribute_name><g:attribute_value>var(--mg-green)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-section { margin-top</g:attribute_name><g:attribute_value>44px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-heading { text-align</g:attribute_name><g:attribute_value>center; margin-bottom: 22px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-heading p { max-width</g:attribute_name><g:attribute_value>560px; margin: 12px auto 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-hero { text-align</g:attribute_name><g:attribute_value>center</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-hero p { max-width</g:attribute_name><g:attribute_value>590px; margin: 18px auto 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-video video</g:attribute_name><g:attribute_value>:-webkit-media-controls { display: none!important</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-highlight span { color</g:attribute_name><g:attribute_value>var(--mg-text); font-size: 12px; font-weight: 700; line-height: 1.35</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-highlight svg { width</g:attribute_name><g:attribute_value>27px; height: 27px; color: var(--mg-green)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-feature { padding</g:attribute_name><g:attribute_value>32px 26px; background: var(--mg-soft); border-radius: 18px; text-align: center</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-feature h2 { max-width</g:attribute_name><g:attribute_value>540px; margin: 0 auto</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-feature p { max-width</g:attribute_name><g:attribute_value>530px; margin: 14px auto 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-steps { display</g:attribute_name><g:attribute_value>flex; align-items: center; justify-content: center; gap: 15px; margin-top: 24px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-step { display</g:attribute_name><g:attribute_value>flex; flex-direction: column; align-items: center; flex: 0 1 115px; gap: 8px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-step strong { font-size</g:attribute_name><g:attribute_value>15px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-step-arrow { width</g:attribute_name><g:attribute_value>19px; height: 19px; color: #9bb5a4; flex-shrink: 0; margin-bottom: 24px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-product-image { margin</g:attribute_name><g:attribute_value>24px auto 0; max-width: 650px; border-radius: 14px; overflow: hidden</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-benefits { list-style</g:attribute_name><g:attribute_value>none!important; padding: 0!important; margin: 0!important</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-benefits li</g:attribute_name><g:attribute_value>:before</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-table thead th</g:attribute_name><g:attribute_value>first-child { text-align: left; width: 48%</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-table tbody td</g:attribute_name><g:attribute_value>first-child { text-align: left; font-weight: 700</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-table tbody tr</g:attribute_name><g:attribute_value>last-child td { border-bottom: 0!important</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-cross svg { width</g:attribute_name><g:attribute_value>16px; height: 16px; flex-shrink: 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-routines { display</g:attribute_name><g:attribute_value>grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-routine { text-align</g:attribute_name><g:attribute_value>center; padding: 22px 12px; border-radius: 14px; background: var(--mg-soft)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-routine svg { width</g:attribute_name><g:attribute_value>29px; height: 29px; color: var(--mg-green); margin-bottom: 8px</g:attribute_value></g:product_detail>
     </item>
     <item>
       <g:id>1544-4</g:id>
       <g:item_group_id>8587571396922</g:item_group_id>
       <g:title>Medias Zippermax de Compresión Marca Wilma - Negro / S/m</g:title>
-      <g:description>Las medias que aguantan tu turno entero
+      <g:description>@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800;900&amp;display=swap');
 
-Si trabajás de pie durante horas —en una guardia, un restaurante o detrás de una caja— sabés cómo pueden terminar tus piernas: hinchadas, pesadas y agotadas. Las Medias de Compresión ZipperMax están pensadas para acompañarte durante toda la jornada y ayudarte a llegar al final del turno con las piernas más livianas.
+#mg-zippermax {
 
-Qué cambia cuando las usás
+--mg-green: #0D8B48;
 
-Las piernas llegan al final del día notablemente más livianas — menos hinchazón, menos pesadez acumulada.
+--mg-dark: #222622;
 
-La cremallera lateral hace que ponértelas (y sacártelas) sea cosa de segundos, incluso cuando llegás agotado y sin paciencia para forcejear.
+--mg-text: #555d58;
 
-El tejido transpirable de secado rápido las hace tolerables en jornadas largas, sin ese calor incómodo que hace que termines sacándotelas a mitad del turno.
+--mg-soft: #f3f7f4;
 
-La compresión graduada 15-18 mmHg trabaja todo el día apoyando la circulación, sin que tengas que hacer nada extra.
+--mg-border: #e4e9e5; max-width: 780px; margin: 0 auto; padding: 48px 24px 56px; background: #ffffff; color: var(--mg-dark); font-family: 'Nunito', sans-serif; line-height: 1.6;
 
-Cómo usarlas
+-webkit-font-smoothing: antialiased;
 
-Ponételas al empezar la jornada y sacátelas cuando terminás. La cremallera hace que el proceso sea rápido en los dos sentidos — sin el ritual que a veces tienen las medias de compresión convencionales. Ideales para uso diario en turnos de trabajo largos, o en viajes donde pasás mucho tiempo sentado.
+}
 
-Talles — elegí el tuyo sin adivinar
+#mg-zippermax *,
 
-Medite la pantorrilla en su punto más ancho y el largo de la pierna para elegir con seguridad
+#mg-zippermax h2,
 
-Talle
+#mg-zippermax h3,
 
-Largo de media
+#mg-zippermax h2 { font-size: clamp(26px, 4.5vw, 36px); font-weight: 800; line-height: 1.18; letter-spacing: -0.9px; color: var(--mg-dark);
 
-Diámetro de pantorrilla
+/* HERO */
 
-S / M
+#mg-zippermax.mg-eyebrow { display: inline-block; margin-bottom: 15px; font-size: 11px; font-weight: 800; letter-spacing: 2px; color: var(--mg-green); text-transform: uppercase;
 
-40 a 45 cm
+#mg-zippermax.mg-hero h2 { max-width: 660px; margin: 0 auto; font-size: clamp(30px, 5vw, 44px); font-weight: 800; line-height: 1.12; letter-spacing: -1.5px;
 
-31 a 35 cm
+/* VIDEO */
 
-L / XL
+#mg-zippermax.mg-video { max-width: 580px; margin: 26px auto 0; overflow: hidden; border-radius: 16px; background: var(--mg-soft); line-height: 0;
 
-45 a 50 cm
+#mg-zippermax.mg-video video { display: block; width: 100%; height: auto; margin: 0; object-fit: contain; pointer-events: none;
 
-35 a 40 cm
+/* CARACTERÍSTICAS DESTACADAS */
 
-XXL
+#mg-zippermax.mg-highlights { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); margin-top: 22px; padding: 19px 0; border-top: 1px solid var(--mg-border); border-bottom: 1px solid var(--mg-border);
 
-50 a 55 cm
+#mg-zippermax.mg-highlight { display: flex; flex-direction: column; justify-content: center; align-items: center; gap: 6px; text-align: center; padding: 2px 12px;
 
-Si no sentís la diferencia, te devolvemos la plata. Probálas en tu próximo turno. Si al terminar las piernas no se sienten mejor, te reintegramos el importe sin drama. Así de seguros estamos.</g:description>
+#mg-zippermax.mg-highlight +.mg-highlight { border-left: 1px solid var(--mg-border);
+
+#mg-zippermax.mg-highlight strong { font-size: clamp(17px, 3vw, 24px); line-height: 1.2; color: var(--mg-green);
+
+/* DIFERENCIAL DEL CIERRE */
+
+#mg-zippermax.mg-step-number { display: flex; align-items: center; justify-content: center; width: 38px; height: 38px; border: 1px solid #bad7c5; border-radius: 50%; color: var(--mg-green); font-weight: 800; font-size: 15px; background: #ffffff;
+
+/* IMAGEN REPRESENTATIVA */
+
+#mg-zippermax.mg-product-image[hidden] { display: none!important;
+
+#mg-zippermax.mg-product-image img { display: block; width: 100%; height: auto; margin: 0; border-radius: 14px;
+
+/* BENEFICIOS */
+
+#mg-zippermax.mg-benefits li { display: flex; align-items: flex-start; gap: 15px; list-style: none!important; padding: 19px 0!important; margin: 0!important; border-bottom: 1px solid var(--mg-border);
+
+#mg-zippermax.mg-benefit-icon { display: flex; align-items: center; justify-content: center; flex: 0 0 43px; width: 43px; height: 43px; border-radius: 12px; background: var(--mg-soft); color: var(--mg-green);
+
+#mg-zippermax.mg-benefit-icon svg { width: 22px; height: 22px;
+
+#mg-zippermax.mg-benefit-content h3 { font-size: 17px; font-weight: 800; line-height: 1.35; margin-bottom: 4px;
+
+#mg-zippermax.mg-benefit-content p { font-size: 15px;
+
+/* COMPARATIVA COMERCIAL */
+
+#mg-zippermax.mg-table-container { border: 1px solid var(--mg-border); border-radius: 14px; overflow: hidden; background: #ffffff;
+
+#mg-zippermax.mg-table { width: 100%; border-collapse: separate!important; border-spacing: 0!important; table-layout: fixed; margin: 0!important; border: none!important; font-family: inherit; box-shadow: none!important;
+
+#mg-zippermax.mg-table th,
+
+#mg-zippermax.mg-table td { padding: 17px 12px; border: 0!important; border-bottom: 1px solid var(--mg-border)!important; vertical-align: middle; line-height: 1.4; font-size: 14px;
+
+#mg-zippermax.mg-table thead th { font-weight: 800; background: #f4f5f4; color: var(--mg-dark); text-align: center;
+
+#mg-zippermax.mg-table.mg-preferred { background: var(--mg-green); color: #ffffff;
+
+/* CHECKS VERDES */
+
+#mg-zippermax.mg-check { display: inline-flex; align-items: center; justify-content: center; width: 28px; height: 28px; border-radius: 50%; color: var(--mg-green); background: #dceee2;
+
+/* CRUCES ROJAS */
+
+#mg-zippermax.mg-cross { display: inline-flex; align-items: center; justify-content: center; width: 28px; height: 28px; border-radius: 50%; color: #d34b4b; background: #fceeee;
+
+#mg-zippermax.mg-check svg,
+
+#mg-zippermax.mg-comparison-note { font-size: 12px; line-height: 1.5; margin-top: 10px; text-align: center; color: #717871;
+
+/* SITUACIONES DE USO */
+
+#mg-zippermax.mg-routine strong { display: block; font-size: 15px; line-height: 1.35;
+
+/* TABLA DE TALLES */
+
+#mg-zippermax.mg-size-table th { background: var(--mg-green)!important; color: #ffffff!important; text-align: center!important; width: auto!important;
+
+#mg-zippermax.mg-size-table td { background: #ffffff!important; text-align: center!important;
+
+/* INFORMACIÓN DE USO */
+
+#mg-zippermax.mg-care { margin-top: 25px; padding-top: 18px; border-top: 1px solid var(--mg-border); display: flex; align-items: flex-start; gap: 11px;
+
+/* RESPONSIVE */
+
+#mg-zippermax.mg-highlight strong { font-si</g:description>
       <g:link>https://milgenialuruguay.com/products/medias-zippermax-de-compresion-marca-wilma?variant=48562517213498</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/medias-1_4199e7c6-a326-46b8-b389-4d11b1ca9f91.jpg?v=1752091750</g:image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/66c7078b-9417-4ce6-b498-6400d927883c.png?v=1785073579</g:additional_image_link>
@@ -118770,56 +119283,154 @@ Si no sentís la diferencia, te devolvemos la plata. Probálas en tu próximo tu
       <g:age_group>adult</g:age_group>
       <g:color>Negro</g:color>
       <g:size>S/m</g:size>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax *</g:attribute_name><g:attribute_value>:before</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax p { margin</g:attribute_name><g:attribute_value>0; font-family: inherit; text-transform: none; letter-spacing: normal</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax p { color</g:attribute_name><g:attribute_value>var(--mg-text); font-size: 16px; font-weight: 500; line-height: 1.65</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax strong { font-weight</g:attribute_name><g:attribute_value>800</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-green { color</g:attribute_name><g:attribute_value>var(--mg-green)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-section { margin-top</g:attribute_name><g:attribute_value>44px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-heading { text-align</g:attribute_name><g:attribute_value>center; margin-bottom: 22px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-heading p { max-width</g:attribute_name><g:attribute_value>560px; margin: 12px auto 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-hero { text-align</g:attribute_name><g:attribute_value>center</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-hero p { max-width</g:attribute_name><g:attribute_value>590px; margin: 18px auto 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-video video</g:attribute_name><g:attribute_value>:-webkit-media-controls { display: none!important</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-highlight span { color</g:attribute_name><g:attribute_value>var(--mg-text); font-size: 12px; font-weight: 700; line-height: 1.35</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-highlight svg { width</g:attribute_name><g:attribute_value>27px; height: 27px; color: var(--mg-green)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-feature { padding</g:attribute_name><g:attribute_value>32px 26px; background: var(--mg-soft); border-radius: 18px; text-align: center</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-feature h2 { max-width</g:attribute_name><g:attribute_value>540px; margin: 0 auto</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-feature p { max-width</g:attribute_name><g:attribute_value>530px; margin: 14px auto 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-steps { display</g:attribute_name><g:attribute_value>flex; align-items: center; justify-content: center; gap: 15px; margin-top: 24px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-step { display</g:attribute_name><g:attribute_value>flex; flex-direction: column; align-items: center; flex: 0 1 115px; gap: 8px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-step strong { font-size</g:attribute_name><g:attribute_value>15px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-step-arrow { width</g:attribute_name><g:attribute_value>19px; height: 19px; color: #9bb5a4; flex-shrink: 0; margin-bottom: 24px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-product-image { margin</g:attribute_name><g:attribute_value>24px auto 0; max-width: 650px; border-radius: 14px; overflow: hidden</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-benefits { list-style</g:attribute_name><g:attribute_value>none!important; padding: 0!important; margin: 0!important</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-benefits li</g:attribute_name><g:attribute_value>:before</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-table thead th</g:attribute_name><g:attribute_value>first-child { text-align: left; width: 48%</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-table tbody td</g:attribute_name><g:attribute_value>first-child { text-align: left; font-weight: 700</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-table tbody tr</g:attribute_name><g:attribute_value>last-child td { border-bottom: 0!important</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-cross svg { width</g:attribute_name><g:attribute_value>16px; height: 16px; flex-shrink: 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-routines { display</g:attribute_name><g:attribute_value>grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-routine { text-align</g:attribute_name><g:attribute_value>center; padding: 22px 12px; border-radius: 14px; background: var(--mg-soft)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-routine svg { width</g:attribute_name><g:attribute_value>29px; height: 29px; color: var(--mg-green); margin-bottom: 8px</g:attribute_value></g:product_detail>
     </item>
     <item>
       <g:id>1544-5</g:id>
       <g:item_group_id>8587571396922</g:item_group_id>
       <g:title>Medias Zippermax de Compresión Marca Wilma - Negro / L/xl</g:title>
-      <g:description>Las medias que aguantan tu turno entero
+      <g:description>@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800;900&amp;display=swap');
 
-Si trabajás de pie durante horas —en una guardia, un restaurante o detrás de una caja— sabés cómo pueden terminar tus piernas: hinchadas, pesadas y agotadas. Las Medias de Compresión ZipperMax están pensadas para acompañarte durante toda la jornada y ayudarte a llegar al final del turno con las piernas más livianas.
+#mg-zippermax {
 
-Qué cambia cuando las usás
+--mg-green: #0D8B48;
 
-Las piernas llegan al final del día notablemente más livianas — menos hinchazón, menos pesadez acumulada.
+--mg-dark: #222622;
 
-La cremallera lateral hace que ponértelas (y sacártelas) sea cosa de segundos, incluso cuando llegás agotado y sin paciencia para forcejear.
+--mg-text: #555d58;
 
-El tejido transpirable de secado rápido las hace tolerables en jornadas largas, sin ese calor incómodo que hace que termines sacándotelas a mitad del turno.
+--mg-soft: #f3f7f4;
 
-La compresión graduada 15-18 mmHg trabaja todo el día apoyando la circulación, sin que tengas que hacer nada extra.
+--mg-border: #e4e9e5; max-width: 780px; margin: 0 auto; padding: 48px 24px 56px; background: #ffffff; color: var(--mg-dark); font-family: 'Nunito', sans-serif; line-height: 1.6;
 
-Cómo usarlas
+-webkit-font-smoothing: antialiased;
 
-Ponételas al empezar la jornada y sacátelas cuando terminás. La cremallera hace que el proceso sea rápido en los dos sentidos — sin el ritual que a veces tienen las medias de compresión convencionales. Ideales para uso diario en turnos de trabajo largos, o en viajes donde pasás mucho tiempo sentado.
+}
 
-Talles — elegí el tuyo sin adivinar
+#mg-zippermax *,
 
-Medite la pantorrilla en su punto más ancho y el largo de la pierna para elegir con seguridad
+#mg-zippermax h2,
 
-Talle
+#mg-zippermax h3,
 
-Largo de media
+#mg-zippermax h2 { font-size: clamp(26px, 4.5vw, 36px); font-weight: 800; line-height: 1.18; letter-spacing: -0.9px; color: var(--mg-dark);
 
-Diámetro de pantorrilla
+/* HERO */
 
-S / M
+#mg-zippermax.mg-eyebrow { display: inline-block; margin-bottom: 15px; font-size: 11px; font-weight: 800; letter-spacing: 2px; color: var(--mg-green); text-transform: uppercase;
 
-40 a 45 cm
+#mg-zippermax.mg-hero h2 { max-width: 660px; margin: 0 auto; font-size: clamp(30px, 5vw, 44px); font-weight: 800; line-height: 1.12; letter-spacing: -1.5px;
 
-31 a 35 cm
+/* VIDEO */
 
-L / XL
+#mg-zippermax.mg-video { max-width: 580px; margin: 26px auto 0; overflow: hidden; border-radius: 16px; background: var(--mg-soft); line-height: 0;
 
-45 a 50 cm
+#mg-zippermax.mg-video video { display: block; width: 100%; height: auto; margin: 0; object-fit: contain; pointer-events: none;
 
-35 a 40 cm
+/* CARACTERÍSTICAS DESTACADAS */
 
-XXL
+#mg-zippermax.mg-highlights { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); margin-top: 22px; padding: 19px 0; border-top: 1px solid var(--mg-border); border-bottom: 1px solid var(--mg-border);
 
-50 a 55 cm
+#mg-zippermax.mg-highlight { display: flex; flex-direction: column; justify-content: center; align-items: center; gap: 6px; text-align: center; padding: 2px 12px;
 
-Si no sentís la diferencia, te devolvemos la plata. Probálas en tu próximo turno. Si al terminar las piernas no se sienten mejor, te reintegramos el importe sin drama. Así de seguros estamos.</g:description>
+#mg-zippermax.mg-highlight +.mg-highlight { border-left: 1px solid var(--mg-border);
+
+#mg-zippermax.mg-highlight strong { font-size: clamp(17px, 3vw, 24px); line-height: 1.2; color: var(--mg-green);
+
+/* DIFERENCIAL DEL CIERRE */
+
+#mg-zippermax.mg-step-number { display: flex; align-items: center; justify-content: center; width: 38px; height: 38px; border: 1px solid #bad7c5; border-radius: 50%; color: var(--mg-green); font-weight: 800; font-size: 15px; background: #ffffff;
+
+/* IMAGEN REPRESENTATIVA */
+
+#mg-zippermax.mg-product-image[hidden] { display: none!important;
+
+#mg-zippermax.mg-product-image img { display: block; width: 100%; height: auto; margin: 0; border-radius: 14px;
+
+/* BENEFICIOS */
+
+#mg-zippermax.mg-benefits li { display: flex; align-items: flex-start; gap: 15px; list-style: none!important; padding: 19px 0!important; margin: 0!important; border-bottom: 1px solid var(--mg-border);
+
+#mg-zippermax.mg-benefit-icon { display: flex; align-items: center; justify-content: center; flex: 0 0 43px; width: 43px; height: 43px; border-radius: 12px; background: var(--mg-soft); color: var(--mg-green);
+
+#mg-zippermax.mg-benefit-icon svg { width: 22px; height: 22px;
+
+#mg-zippermax.mg-benefit-content h3 { font-size: 17px; font-weight: 800; line-height: 1.35; margin-bottom: 4px;
+
+#mg-zippermax.mg-benefit-content p { font-size: 15px;
+
+/* COMPARATIVA COMERCIAL */
+
+#mg-zippermax.mg-table-container { border: 1px solid var(--mg-border); border-radius: 14px; overflow: hidden; background: #ffffff;
+
+#mg-zippermax.mg-table { width: 100%; border-collapse: separate!important; border-spacing: 0!important; table-layout: fixed; margin: 0!important; border: none!important; font-family: inherit; box-shadow: none!important;
+
+#mg-zippermax.mg-table th,
+
+#mg-zippermax.mg-table td { padding: 17px 12px; border: 0!important; border-bottom: 1px solid var(--mg-border)!important; vertical-align: middle; line-height: 1.4; font-size: 14px;
+
+#mg-zippermax.mg-table thead th { font-weight: 800; background: #f4f5f4; color: var(--mg-dark); text-align: center;
+
+#mg-zippermax.mg-table.mg-preferred { background: var(--mg-green); color: #ffffff;
+
+/* CHECKS VERDES */
+
+#mg-zippermax.mg-check { display: inline-flex; align-items: center; justify-content: center; width: 28px; height: 28px; border-radius: 50%; color: var(--mg-green); background: #dceee2;
+
+/* CRUCES ROJAS */
+
+#mg-zippermax.mg-cross { display: inline-flex; align-items: center; justify-content: center; width: 28px; height: 28px; border-radius: 50%; color: #d34b4b; background: #fceeee;
+
+#mg-zippermax.mg-check svg,
+
+#mg-zippermax.mg-comparison-note { font-size: 12px; line-height: 1.5; margin-top: 10px; text-align: center; color: #717871;
+
+/* SITUACIONES DE USO */
+
+#mg-zippermax.mg-routine strong { display: block; font-size: 15px; line-height: 1.35;
+
+/* TABLA DE TALLES */
+
+#mg-zippermax.mg-size-table th { background: var(--mg-green)!important; color: #ffffff!important; text-align: center!important; width: auto!important;
+
+#mg-zippermax.mg-size-table td { background: #ffffff!important; text-align: center!important;
+
+/* INFORMACIÓN DE USO */
+
+#mg-zippermax.mg-care { margin-top: 25px; padding-top: 18px; border-top: 1px solid var(--mg-border); display: flex; align-items: flex-start; gap: 11px;
+
+/* RESPONSIVE */
+
+#mg-zippermax.mg-highlight strong { font-si</g:description>
       <g:link>https://milgenialuruguay.com/products/medias-zippermax-de-compresion-marca-wilma?variant=48562518262074</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/medias-1_4199e7c6-a326-46b8-b389-4d11b1ca9f91.jpg?v=1752091750</g:image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/66c7078b-9417-4ce6-b498-6400d927883c.png?v=1785073579</g:additional_image_link>
@@ -118844,56 +119455,154 @@ Si no sentís la diferencia, te devolvemos la plata. Probálas en tu próximo tu
       <g:age_group>adult</g:age_group>
       <g:color>Negro</g:color>
       <g:size>L/xl</g:size>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax *</g:attribute_name><g:attribute_value>:before</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax p { margin</g:attribute_name><g:attribute_value>0; font-family: inherit; text-transform: none; letter-spacing: normal</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax p { color</g:attribute_name><g:attribute_value>var(--mg-text); font-size: 16px; font-weight: 500; line-height: 1.65</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax strong { font-weight</g:attribute_name><g:attribute_value>800</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-green { color</g:attribute_name><g:attribute_value>var(--mg-green)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-section { margin-top</g:attribute_name><g:attribute_value>44px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-heading { text-align</g:attribute_name><g:attribute_value>center; margin-bottom: 22px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-heading p { max-width</g:attribute_name><g:attribute_value>560px; margin: 12px auto 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-hero { text-align</g:attribute_name><g:attribute_value>center</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-hero p { max-width</g:attribute_name><g:attribute_value>590px; margin: 18px auto 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-video video</g:attribute_name><g:attribute_value>:-webkit-media-controls { display: none!important</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-highlight span { color</g:attribute_name><g:attribute_value>var(--mg-text); font-size: 12px; font-weight: 700; line-height: 1.35</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-highlight svg { width</g:attribute_name><g:attribute_value>27px; height: 27px; color: var(--mg-green)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-feature { padding</g:attribute_name><g:attribute_value>32px 26px; background: var(--mg-soft); border-radius: 18px; text-align: center</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-feature h2 { max-width</g:attribute_name><g:attribute_value>540px; margin: 0 auto</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-feature p { max-width</g:attribute_name><g:attribute_value>530px; margin: 14px auto 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-steps { display</g:attribute_name><g:attribute_value>flex; align-items: center; justify-content: center; gap: 15px; margin-top: 24px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-step { display</g:attribute_name><g:attribute_value>flex; flex-direction: column; align-items: center; flex: 0 1 115px; gap: 8px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-step strong { font-size</g:attribute_name><g:attribute_value>15px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-step-arrow { width</g:attribute_name><g:attribute_value>19px; height: 19px; color: #9bb5a4; flex-shrink: 0; margin-bottom: 24px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-product-image { margin</g:attribute_name><g:attribute_value>24px auto 0; max-width: 650px; border-radius: 14px; overflow: hidden</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-benefits { list-style</g:attribute_name><g:attribute_value>none!important; padding: 0!important; margin: 0!important</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-benefits li</g:attribute_name><g:attribute_value>:before</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-table thead th</g:attribute_name><g:attribute_value>first-child { text-align: left; width: 48%</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-table tbody td</g:attribute_name><g:attribute_value>first-child { text-align: left; font-weight: 700</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-table tbody tr</g:attribute_name><g:attribute_value>last-child td { border-bottom: 0!important</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-cross svg { width</g:attribute_name><g:attribute_value>16px; height: 16px; flex-shrink: 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-routines { display</g:attribute_name><g:attribute_value>grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-routine { text-align</g:attribute_name><g:attribute_value>center; padding: 22px 12px; border-radius: 14px; background: var(--mg-soft)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-routine svg { width</g:attribute_name><g:attribute_value>29px; height: 29px; color: var(--mg-green); margin-bottom: 8px</g:attribute_value></g:product_detail>
     </item>
     <item>
       <g:id>1544-6</g:id>
       <g:item_group_id>8587571396922</g:item_group_id>
       <g:title>Medias Zippermax de Compresión Marca Wilma - Negro / XXL</g:title>
-      <g:description>Las medias que aguantan tu turno entero
+      <g:description>@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800;900&amp;display=swap');
 
-Si trabajás de pie durante horas —en una guardia, un restaurante o detrás de una caja— sabés cómo pueden terminar tus piernas: hinchadas, pesadas y agotadas. Las Medias de Compresión ZipperMax están pensadas para acompañarte durante toda la jornada y ayudarte a llegar al final del turno con las piernas más livianas.
+#mg-zippermax {
 
-Qué cambia cuando las usás
+--mg-green: #0D8B48;
 
-Las piernas llegan al final del día notablemente más livianas — menos hinchazón, menos pesadez acumulada.
+--mg-dark: #222622;
 
-La cremallera lateral hace que ponértelas (y sacártelas) sea cosa de segundos, incluso cuando llegás agotado y sin paciencia para forcejear.
+--mg-text: #555d58;
 
-El tejido transpirable de secado rápido las hace tolerables en jornadas largas, sin ese calor incómodo que hace que termines sacándotelas a mitad del turno.
+--mg-soft: #f3f7f4;
 
-La compresión graduada 15-18 mmHg trabaja todo el día apoyando la circulación, sin que tengas que hacer nada extra.
+--mg-border: #e4e9e5; max-width: 780px; margin: 0 auto; padding: 48px 24px 56px; background: #ffffff; color: var(--mg-dark); font-family: 'Nunito', sans-serif; line-height: 1.6;
 
-Cómo usarlas
+-webkit-font-smoothing: antialiased;
 
-Ponételas al empezar la jornada y sacátelas cuando terminás. La cremallera hace que el proceso sea rápido en los dos sentidos — sin el ritual que a veces tienen las medias de compresión convencionales. Ideales para uso diario en turnos de trabajo largos, o en viajes donde pasás mucho tiempo sentado.
+}
 
-Talles — elegí el tuyo sin adivinar
+#mg-zippermax *,
 
-Medite la pantorrilla en su punto más ancho y el largo de la pierna para elegir con seguridad
+#mg-zippermax h2,
 
-Talle
+#mg-zippermax h3,
 
-Largo de media
+#mg-zippermax h2 { font-size: clamp(26px, 4.5vw, 36px); font-weight: 800; line-height: 1.18; letter-spacing: -0.9px; color: var(--mg-dark);
 
-Diámetro de pantorrilla
+/* HERO */
 
-S / M
+#mg-zippermax.mg-eyebrow { display: inline-block; margin-bottom: 15px; font-size: 11px; font-weight: 800; letter-spacing: 2px; color: var(--mg-green); text-transform: uppercase;
 
-40 a 45 cm
+#mg-zippermax.mg-hero h2 { max-width: 660px; margin: 0 auto; font-size: clamp(30px, 5vw, 44px); font-weight: 800; line-height: 1.12; letter-spacing: -1.5px;
 
-31 a 35 cm
+/* VIDEO */
 
-L / XL
+#mg-zippermax.mg-video { max-width: 580px; margin: 26px auto 0; overflow: hidden; border-radius: 16px; background: var(--mg-soft); line-height: 0;
 
-45 a 50 cm
+#mg-zippermax.mg-video video { display: block; width: 100%; height: auto; margin: 0; object-fit: contain; pointer-events: none;
 
-35 a 40 cm
+/* CARACTERÍSTICAS DESTACADAS */
 
-XXL
+#mg-zippermax.mg-highlights { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); margin-top: 22px; padding: 19px 0; border-top: 1px solid var(--mg-border); border-bottom: 1px solid var(--mg-border);
 
-50 a 55 cm
+#mg-zippermax.mg-highlight { display: flex; flex-direction: column; justify-content: center; align-items: center; gap: 6px; text-align: center; padding: 2px 12px;
 
-Si no sentís la diferencia, te devolvemos la plata. Probálas en tu próximo turno. Si al terminar las piernas no se sienten mejor, te reintegramos el importe sin drama. Así de seguros estamos.</g:description>
+#mg-zippermax.mg-highlight +.mg-highlight { border-left: 1px solid var(--mg-border);
+
+#mg-zippermax.mg-highlight strong { font-size: clamp(17px, 3vw, 24px); line-height: 1.2; color: var(--mg-green);
+
+/* DIFERENCIAL DEL CIERRE */
+
+#mg-zippermax.mg-step-number { display: flex; align-items: center; justify-content: center; width: 38px; height: 38px; border: 1px solid #bad7c5; border-radius: 50%; color: var(--mg-green); font-weight: 800; font-size: 15px; background: #ffffff;
+
+/* IMAGEN REPRESENTATIVA */
+
+#mg-zippermax.mg-product-image[hidden] { display: none!important;
+
+#mg-zippermax.mg-product-image img { display: block; width: 100%; height: auto; margin: 0; border-radius: 14px;
+
+/* BENEFICIOS */
+
+#mg-zippermax.mg-benefits li { display: flex; align-items: flex-start; gap: 15px; list-style: none!important; padding: 19px 0!important; margin: 0!important; border-bottom: 1px solid var(--mg-border);
+
+#mg-zippermax.mg-benefit-icon { display: flex; align-items: center; justify-content: center; flex: 0 0 43px; width: 43px; height: 43px; border-radius: 12px; background: var(--mg-soft); color: var(--mg-green);
+
+#mg-zippermax.mg-benefit-icon svg { width: 22px; height: 22px;
+
+#mg-zippermax.mg-benefit-content h3 { font-size: 17px; font-weight: 800; line-height: 1.35; margin-bottom: 4px;
+
+#mg-zippermax.mg-benefit-content p { font-size: 15px;
+
+/* COMPARATIVA COMERCIAL */
+
+#mg-zippermax.mg-table-container { border: 1px solid var(--mg-border); border-radius: 14px; overflow: hidden; background: #ffffff;
+
+#mg-zippermax.mg-table { width: 100%; border-collapse: separate!important; border-spacing: 0!important; table-layout: fixed; margin: 0!important; border: none!important; font-family: inherit; box-shadow: none!important;
+
+#mg-zippermax.mg-table th,
+
+#mg-zippermax.mg-table td { padding: 17px 12px; border: 0!important; border-bottom: 1px solid var(--mg-border)!important; vertical-align: middle; line-height: 1.4; font-size: 14px;
+
+#mg-zippermax.mg-table thead th { font-weight: 800; background: #f4f5f4; color: var(--mg-dark); text-align: center;
+
+#mg-zippermax.mg-table.mg-preferred { background: var(--mg-green); color: #ffffff;
+
+/* CHECKS VERDES */
+
+#mg-zippermax.mg-check { display: inline-flex; align-items: center; justify-content: center; width: 28px; height: 28px; border-radius: 50%; color: var(--mg-green); background: #dceee2;
+
+/* CRUCES ROJAS */
+
+#mg-zippermax.mg-cross { display: inline-flex; align-items: center; justify-content: center; width: 28px; height: 28px; border-radius: 50%; color: #d34b4b; background: #fceeee;
+
+#mg-zippermax.mg-check svg,
+
+#mg-zippermax.mg-comparison-note { font-size: 12px; line-height: 1.5; margin-top: 10px; text-align: center; color: #717871;
+
+/* SITUACIONES DE USO */
+
+#mg-zippermax.mg-routine strong { display: block; font-size: 15px; line-height: 1.35;
+
+/* TABLA DE TALLES */
+
+#mg-zippermax.mg-size-table th { background: var(--mg-green)!important; color: #ffffff!important; text-align: center!important; width: auto!important;
+
+#mg-zippermax.mg-size-table td { background: #ffffff!important; text-align: center!important;
+
+/* INFORMACIÓN DE USO */
+
+#mg-zippermax.mg-care { margin-top: 25px; padding-top: 18px; border-top: 1px solid var(--mg-border); display: flex; align-items: flex-start; gap: 11px;
+
+/* RESPONSIVE */
+
+#mg-zippermax.mg-highlight strong { font-si</g:description>
       <g:link>https://milgenialuruguay.com/products/medias-zippermax-de-compresion-marca-wilma?variant=48562520064314</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/medias-1_4199e7c6-a326-46b8-b389-4d11b1ca9f91.jpg?v=1752091750</g:image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/66c7078b-9417-4ce6-b498-6400d927883c.png?v=1785073579</g:additional_image_link>
@@ -118917,56 +119626,154 @@ Si no sentís la diferencia, te devolvemos la plata. Probálas en tu próximo tu
       <g:age_group>adult</g:age_group>
       <g:color>Negro</g:color>
       <g:size>XXL</g:size>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax *</g:attribute_name><g:attribute_value>:before</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax p { margin</g:attribute_name><g:attribute_value>0; font-family: inherit; text-transform: none; letter-spacing: normal</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax p { color</g:attribute_name><g:attribute_value>var(--mg-text); font-size: 16px; font-weight: 500; line-height: 1.65</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax strong { font-weight</g:attribute_name><g:attribute_value>800</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-green { color</g:attribute_name><g:attribute_value>var(--mg-green)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-section { margin-top</g:attribute_name><g:attribute_value>44px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-heading { text-align</g:attribute_name><g:attribute_value>center; margin-bottom: 22px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-heading p { max-width</g:attribute_name><g:attribute_value>560px; margin: 12px auto 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-hero { text-align</g:attribute_name><g:attribute_value>center</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-hero p { max-width</g:attribute_name><g:attribute_value>590px; margin: 18px auto 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-video video</g:attribute_name><g:attribute_value>:-webkit-media-controls { display: none!important</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-highlight span { color</g:attribute_name><g:attribute_value>var(--mg-text); font-size: 12px; font-weight: 700; line-height: 1.35</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-highlight svg { width</g:attribute_name><g:attribute_value>27px; height: 27px; color: var(--mg-green)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-feature { padding</g:attribute_name><g:attribute_value>32px 26px; background: var(--mg-soft); border-radius: 18px; text-align: center</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-feature h2 { max-width</g:attribute_name><g:attribute_value>540px; margin: 0 auto</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-feature p { max-width</g:attribute_name><g:attribute_value>530px; margin: 14px auto 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-steps { display</g:attribute_name><g:attribute_value>flex; align-items: center; justify-content: center; gap: 15px; margin-top: 24px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-step { display</g:attribute_name><g:attribute_value>flex; flex-direction: column; align-items: center; flex: 0 1 115px; gap: 8px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-step strong { font-size</g:attribute_name><g:attribute_value>15px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-step-arrow { width</g:attribute_name><g:attribute_value>19px; height: 19px; color: #9bb5a4; flex-shrink: 0; margin-bottom: 24px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-product-image { margin</g:attribute_name><g:attribute_value>24px auto 0; max-width: 650px; border-radius: 14px; overflow: hidden</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-benefits { list-style</g:attribute_name><g:attribute_value>none!important; padding: 0!important; margin: 0!important</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-benefits li</g:attribute_name><g:attribute_value>:before</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-table thead th</g:attribute_name><g:attribute_value>first-child { text-align: left; width: 48%</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-table tbody td</g:attribute_name><g:attribute_value>first-child { text-align: left; font-weight: 700</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-table tbody tr</g:attribute_name><g:attribute_value>last-child td { border-bottom: 0!important</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-cross svg { width</g:attribute_name><g:attribute_value>16px; height: 16px; flex-shrink: 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-routines { display</g:attribute_name><g:attribute_value>grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-routine { text-align</g:attribute_name><g:attribute_value>center; padding: 22px 12px; border-radius: 14px; background: var(--mg-soft)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-routine svg { width</g:attribute_name><g:attribute_value>29px; height: 29px; color: var(--mg-green); margin-bottom: 8px</g:attribute_value></g:product_detail>
     </item>
     <item>
       <g:id>1544-7</g:id>
       <g:item_group_id>8587571396922</g:item_group_id>
       <g:title>Medias Zippermax de Compresión Marca Wilma - Beige / XXXL</g:title>
-      <g:description>Las medias que aguantan tu turno entero
+      <g:description>@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800;900&amp;display=swap');
 
-Si trabajás de pie durante horas —en una guardia, un restaurante o detrás de una caja— sabés cómo pueden terminar tus piernas: hinchadas, pesadas y agotadas. Las Medias de Compresión ZipperMax están pensadas para acompañarte durante toda la jornada y ayudarte a llegar al final del turno con las piernas más livianas.
+#mg-zippermax {
 
-Qué cambia cuando las usás
+--mg-green: #0D8B48;
 
-Las piernas llegan al final del día notablemente más livianas — menos hinchazón, menos pesadez acumulada.
+--mg-dark: #222622;
 
-La cremallera lateral hace que ponértelas (y sacártelas) sea cosa de segundos, incluso cuando llegás agotado y sin paciencia para forcejear.
+--mg-text: #555d58;
 
-El tejido transpirable de secado rápido las hace tolerables en jornadas largas, sin ese calor incómodo que hace que termines sacándotelas a mitad del turno.
+--mg-soft: #f3f7f4;
 
-La compresión graduada 15-18 mmHg trabaja todo el día apoyando la circulación, sin que tengas que hacer nada extra.
+--mg-border: #e4e9e5; max-width: 780px; margin: 0 auto; padding: 48px 24px 56px; background: #ffffff; color: var(--mg-dark); font-family: 'Nunito', sans-serif; line-height: 1.6;
 
-Cómo usarlas
+-webkit-font-smoothing: antialiased;
 
-Ponételas al empezar la jornada y sacátelas cuando terminás. La cremallera hace que el proceso sea rápido en los dos sentidos — sin el ritual que a veces tienen las medias de compresión convencionales. Ideales para uso diario en turnos de trabajo largos, o en viajes donde pasás mucho tiempo sentado.
+}
 
-Talles — elegí el tuyo sin adivinar
+#mg-zippermax *,
 
-Medite la pantorrilla en su punto más ancho y el largo de la pierna para elegir con seguridad
+#mg-zippermax h2,
 
-Talle
+#mg-zippermax h3,
 
-Largo de media
+#mg-zippermax h2 { font-size: clamp(26px, 4.5vw, 36px); font-weight: 800; line-height: 1.18; letter-spacing: -0.9px; color: var(--mg-dark);
 
-Diámetro de pantorrilla
+/* HERO */
 
-S / M
+#mg-zippermax.mg-eyebrow { display: inline-block; margin-bottom: 15px; font-size: 11px; font-weight: 800; letter-spacing: 2px; color: var(--mg-green); text-transform: uppercase;
 
-40 a 45 cm
+#mg-zippermax.mg-hero h2 { max-width: 660px; margin: 0 auto; font-size: clamp(30px, 5vw, 44px); font-weight: 800; line-height: 1.12; letter-spacing: -1.5px;
 
-31 a 35 cm
+/* VIDEO */
 
-L / XL
+#mg-zippermax.mg-video { max-width: 580px; margin: 26px auto 0; overflow: hidden; border-radius: 16px; background: var(--mg-soft); line-height: 0;
 
-45 a 50 cm
+#mg-zippermax.mg-video video { display: block; width: 100%; height: auto; margin: 0; object-fit: contain; pointer-events: none;
 
-35 a 40 cm
+/* CARACTERÍSTICAS DESTACADAS */
 
-XXL
+#mg-zippermax.mg-highlights { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); margin-top: 22px; padding: 19px 0; border-top: 1px solid var(--mg-border); border-bottom: 1px solid var(--mg-border);
 
-50 a 55 cm
+#mg-zippermax.mg-highlight { display: flex; flex-direction: column; justify-content: center; align-items: center; gap: 6px; text-align: center; padding: 2px 12px;
 
-Si no sentís la diferencia, te devolvemos la plata. Probálas en tu próximo turno. Si al terminar las piernas no se sienten mejor, te reintegramos el importe sin drama. Así de seguros estamos.</g:description>
+#mg-zippermax.mg-highlight +.mg-highlight { border-left: 1px solid var(--mg-border);
+
+#mg-zippermax.mg-highlight strong { font-size: clamp(17px, 3vw, 24px); line-height: 1.2; color: var(--mg-green);
+
+/* DIFERENCIAL DEL CIERRE */
+
+#mg-zippermax.mg-step-number { display: flex; align-items: center; justify-content: center; width: 38px; height: 38px; border: 1px solid #bad7c5; border-radius: 50%; color: var(--mg-green); font-weight: 800; font-size: 15px; background: #ffffff;
+
+/* IMAGEN REPRESENTATIVA */
+
+#mg-zippermax.mg-product-image[hidden] { display: none!important;
+
+#mg-zippermax.mg-product-image img { display: block; width: 100%; height: auto; margin: 0; border-radius: 14px;
+
+/* BENEFICIOS */
+
+#mg-zippermax.mg-benefits li { display: flex; align-items: flex-start; gap: 15px; list-style: none!important; padding: 19px 0!important; margin: 0!important; border-bottom: 1px solid var(--mg-border);
+
+#mg-zippermax.mg-benefit-icon { display: flex; align-items: center; justify-content: center; flex: 0 0 43px; width: 43px; height: 43px; border-radius: 12px; background: var(--mg-soft); color: var(--mg-green);
+
+#mg-zippermax.mg-benefit-icon svg { width: 22px; height: 22px;
+
+#mg-zippermax.mg-benefit-content h3 { font-size: 17px; font-weight: 800; line-height: 1.35; margin-bottom: 4px;
+
+#mg-zippermax.mg-benefit-content p { font-size: 15px;
+
+/* COMPARATIVA COMERCIAL */
+
+#mg-zippermax.mg-table-container { border: 1px solid var(--mg-border); border-radius: 14px; overflow: hidden; background: #ffffff;
+
+#mg-zippermax.mg-table { width: 100%; border-collapse: separate!important; border-spacing: 0!important; table-layout: fixed; margin: 0!important; border: none!important; font-family: inherit; box-shadow: none!important;
+
+#mg-zippermax.mg-table th,
+
+#mg-zippermax.mg-table td { padding: 17px 12px; border: 0!important; border-bottom: 1px solid var(--mg-border)!important; vertical-align: middle; line-height: 1.4; font-size: 14px;
+
+#mg-zippermax.mg-table thead th { font-weight: 800; background: #f4f5f4; color: var(--mg-dark); text-align: center;
+
+#mg-zippermax.mg-table.mg-preferred { background: var(--mg-green); color: #ffffff;
+
+/* CHECKS VERDES */
+
+#mg-zippermax.mg-check { display: inline-flex; align-items: center; justify-content: center; width: 28px; height: 28px; border-radius: 50%; color: var(--mg-green); background: #dceee2;
+
+/* CRUCES ROJAS */
+
+#mg-zippermax.mg-cross { display: inline-flex; align-items: center; justify-content: center; width: 28px; height: 28px; border-radius: 50%; color: #d34b4b; background: #fceeee;
+
+#mg-zippermax.mg-check svg,
+
+#mg-zippermax.mg-comparison-note { font-size: 12px; line-height: 1.5; margin-top: 10px; text-align: center; color: #717871;
+
+/* SITUACIONES DE USO */
+
+#mg-zippermax.mg-routine strong { display: block; font-size: 15px; line-height: 1.35;
+
+/* TABLA DE TALLES */
+
+#mg-zippermax.mg-size-table th { background: var(--mg-green)!important; color: #ffffff!important; text-align: center!important; width: auto!important;
+
+#mg-zippermax.mg-size-table td { background: #ffffff!important; text-align: center!important;
+
+/* INFORMACIÓN DE USO */
+
+#mg-zippermax.mg-care { margin-top: 25px; padding-top: 18px; border-top: 1px solid var(--mg-border); display: flex; align-items: flex-start; gap: 11px;
+
+/* RESPONSIVE */
+
+#mg-zippermax.mg-highlight strong { font-si</g:description>
       <g:link>https://milgenialuruguay.com/products/medias-zippermax-de-compresion-marca-wilma?variant=48917565112634</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/66c7078b-9417-4ce6-b498-6400d927883c.png?v=1785073579</g:image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/8236671f-ba10-4ab5-a1dd-ff04d59c64ec.png?v=1785073579</g:additional_image_link>
@@ -118991,6 +119798,36 @@ Si no sentís la diferencia, te devolvemos la plata. Probálas en tu próximo tu
       <g:age_group>adult</g:age_group>
       <g:color>Beige</g:color>
       <g:size>XXXL</g:size>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax *</g:attribute_name><g:attribute_value>:before</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax p { margin</g:attribute_name><g:attribute_value>0; font-family: inherit; text-transform: none; letter-spacing: normal</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax p { color</g:attribute_name><g:attribute_value>var(--mg-text); font-size: 16px; font-weight: 500; line-height: 1.65</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax strong { font-weight</g:attribute_name><g:attribute_value>800</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-green { color</g:attribute_name><g:attribute_value>var(--mg-green)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-section { margin-top</g:attribute_name><g:attribute_value>44px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-heading { text-align</g:attribute_name><g:attribute_value>center; margin-bottom: 22px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-heading p { max-width</g:attribute_name><g:attribute_value>560px; margin: 12px auto 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-hero { text-align</g:attribute_name><g:attribute_value>center</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-hero p { max-width</g:attribute_name><g:attribute_value>590px; margin: 18px auto 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-video video</g:attribute_name><g:attribute_value>:-webkit-media-controls { display: none!important</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-highlight span { color</g:attribute_name><g:attribute_value>var(--mg-text); font-size: 12px; font-weight: 700; line-height: 1.35</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-highlight svg { width</g:attribute_name><g:attribute_value>27px; height: 27px; color: var(--mg-green)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-feature { padding</g:attribute_name><g:attribute_value>32px 26px; background: var(--mg-soft); border-radius: 18px; text-align: center</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-feature h2 { max-width</g:attribute_name><g:attribute_value>540px; margin: 0 auto</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-feature p { max-width</g:attribute_name><g:attribute_value>530px; margin: 14px auto 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-steps { display</g:attribute_name><g:attribute_value>flex; align-items: center; justify-content: center; gap: 15px; margin-top: 24px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-step { display</g:attribute_name><g:attribute_value>flex; flex-direction: column; align-items: center; flex: 0 1 115px; gap: 8px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-step strong { font-size</g:attribute_name><g:attribute_value>15px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-step-arrow { width</g:attribute_name><g:attribute_value>19px; height: 19px; color: #9bb5a4; flex-shrink: 0; margin-bottom: 24px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-product-image { margin</g:attribute_name><g:attribute_value>24px auto 0; max-width: 650px; border-radius: 14px; overflow: hidden</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-benefits { list-style</g:attribute_name><g:attribute_value>none!important; padding: 0!important; margin: 0!important</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-benefits li</g:attribute_name><g:attribute_value>:before</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-table thead th</g:attribute_name><g:attribute_value>first-child { text-align: left; width: 48%</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-table tbody td</g:attribute_name><g:attribute_value>first-child { text-align: left; font-weight: 700</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-table tbody tr</g:attribute_name><g:attribute_value>last-child td { border-bottom: 0!important</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-cross svg { width</g:attribute_name><g:attribute_value>16px; height: 16px; flex-shrink: 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-routines { display</g:attribute_name><g:attribute_value>grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-routine { text-align</g:attribute_name><g:attribute_value>center; padding: 22px 12px; border-radius: 14px; background: var(--mg-soft)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-zippermax.mg-routine svg { width</g:attribute_name><g:attribute_value>29px; height: 29px; color: var(--mg-green); margin-bottom: 8px</g:attribute_value></g:product_detail>
     </item>
     <item>
       <g:id>2123-0</g:id>
