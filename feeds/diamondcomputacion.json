@@ -1,8 +1,8 @@
 {
  "tienda": "Diamond Computacion",
  "url": "https://www.diamondcomputacion.com.ar",
- "generado": "2026-12-07T18:27:32+00:00",
- "total": 1424,
+ "generado": "2026-12-07T20:48:12+00:00",
+ "total": 1448,
  "productos": [
   {
    "titulo": "Carry Disk Netmak NM-CASEAL 2.5\" SATA",
@@ -1194,7 +1194,7 @@
       "Capacidad": "2TB",
       "stockensucursal": "0"
      },
-     "precio": 670500.0,
+     "precio": 629900.0,
      "precio_anterior": null,
      "disponible": false,
      "preorden": false,
@@ -1785,7 +1785,7 @@
     "Regulaciones": "PFC activo, entrada 110-240 V, frecuencia 50-60 Hz",
     "Conectores": "1 x ATX 24 pines, 1 x EPS 4+4 pines, 2 x PCIe 6+2 pines, 5 x SATA, 2 x Molex 4 pines, 1 x FDD 4 pines"
    },
-   "precio_desde": 82900.0,
+   "precio_desde": 83400.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -1799,11 +1799,11 @@
      "opciones": {
       "stockensucursal": "0"
      },
-     "precio": 82900.0,
+     "precio": 83400.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/fuente-msi-mag-600w-a600dn-80-white/p?skuId=3246"
     }
    ]
@@ -3490,41 +3490,86 @@
    ]
   },
   {
-   "titulo": "SSD 2TB Adata SU650",
-   "url": "https://www.diamondcomputacion.com.ar/ssd-2tb-adata-su650/p",
-   "marca": "Adata",
+   "titulo": "Memoria MicroSD Hiksemi Neo Sin Adaptador",
+   "url": "https://www.diamondcomputacion.com.ar/memoria-microsd-hiksemi-neo-sin-adaptador-1/p",
+   "marca": "Hiksemi",
    "categorias": [
-    "Componentes de PC",
-    "Discos Rígidos",
-    "Sólidos"
+    "Almacenamiento",
+    "Micro SD"
    ],
-   "descripcion": "El ADATA SU650 ofrece 2 TB de almacenamiento interno en formato de 2,5 pulgadas para una PC o notebook con conexión SATA compatible.\n\nEl modelo de 2 TB corresponde al código de fabricante ASU650SS-2TT-R. Puede usarse como unidad principal o para ampliar el espacio de almacenamiento.",
+   "descripcion": "Hiksemi Neo. Ganale espacio al almacenamiento interno con una tarjeta para tu dispositivo compatible.\n\nMarca Hiksemi\n\nModelo Neo\n\nVariantes\n\n64 GB sin adaptador\n\n128 GB sin adaptador\n\n32 GB sin adaptador",
    "caracteristicas": {
-    "Marca": "Adata",
-    "Capacidad": "2 TB",
-    "Interfaz": "SATA III",
-    "IVA": "10.5%",
-    "stockensucursal": "0",
-    "Factor de forma": "2.5 pulgadas",
-    "Máxima velocidad de lectura": "520 MB/s",
-    "Máxima velocidad de escritura": "450 MB/s"
+    "Garantia": "7 años con HIKSEMI",
+    "IVA": "10.5%"
    },
-   "precio_desde": 462000.0,
+   "precio_desde": 24000.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/170596/sku3818foto01.png?v=639322537535230000"
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169783/169210-1600-auto.png?v=639287923722670000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/166281/HikSemi-Micro-SD-64Gb-NEO-PLUS-HS-TF-E1-1--1-.jpg?v=639286163821030000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/166355/Image-1.jpg?v=639047065818530000"
    ],
    "variantes": [
     {
-     "sku": "4711085945884",
-     "opciones": {},
-     "precio": 462000.0,
+     "sku": "6974202726034",
+     "opciones": {
+      "Capacidad": "64GB sin adaptador",
+      "stockensucursal": "0"
+     },
+     "precio": 24000.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
-     "url": "https://www.diamondcomputacion.com.ar/ssd-2tb-adata-su650/p?skuId=3818"
+     "stock": 99999,
+     "url": "https://www.diamondcomputacion.com.ar/memoria-microsd-hiksemi-neo-sin-adaptador-1/p?skuId=2617"
+    },
+    {
+     "sku": "6974202726041",
+     "opciones": {
+      "Capacidad": "128GB sin adaptador",
+      "stockensucursal": "0"
+     },
+     "precio": 43500.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 1,
+     "url": "https://www.diamondcomputacion.com.ar/memoria-microsd-hiksemi-neo-sin-adaptador-1/p?skuId=2668"
+    }
+   ]
+  },
+  {
+   "titulo": "Hidrolavadora Portátil Netmak NM-HIDRO",
+   "url": "https://www.diamondcomputacion.com.ar/hidrolavadora-portatil-netmak-nm-hidro/p",
+   "marca": "Netmak",
+   "categorias": [
+    "Mantenimiento",
+    "Limpieza"
+   ],
+   "descripcion": "La hidrolavadora portátil Netmak NM-HIDRO concentra el agua en un chorro para tareas de lavado en las que conviene trasladar la herramienta.\n\nNetmak especifica hasta 30 bar de presión y un caudal de 3 L/min. Incluye manguera de 5 m, filtro y boquillas para distintas tareas de lavado.",
+   "caracteristicas": {
+    "stockensucursal": "0",
+    "IVA": "10.5%"
+   },
+   "precio_desde": 39200.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/170579/sku3820foto01.png?v=639322537469300000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/170580/sku3820foto02.png?v=639322537473800000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/170581/sku3820foto03.png?v=639322537477830000"
+   ],
+   "variantes": [
+    {
+     "sku": "225807105",
+     "opciones": {},
+     "precio": 39200.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 10,
+     "url": "https://www.diamondcomputacion.com.ar/hidrolavadora-portatil-netmak-nm-hidro/p?skuId=3820"
     }
    ]
   },
@@ -3732,6 +3777,43 @@
      "preorden": false,
      "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/disco-externo-1-5tb-wd-elements/p?skuId=3811"
+    }
+   ]
+  },
+  {
+   "titulo": "Escritorio Gamer Havit GD911 RGB",
+   "url": "https://www.diamondcomputacion.com.ar/escritorio-gamer-havit-gd911-rgb/p",
+   "marca": "Havit",
+   "categorias": [
+    "Sillas y Escritorios",
+    "Escritorios"
+   ],
+   "descripcion": "El escritorio gamer Havit GD911 incorpora iluminación RGB y ofrece una superficie para reunir el monitor, el teclado y el mouse en un mismo puesto.\n\nLa marca publica una superficie de 120 × 60 cm, estructura de acero y tablero con acabado tipo fibra de carbono.",
+   "caracteristicas": {
+    "Tipo de escritorio": "Gamer",
+    "Material de la estructura": "Acero",
+    "Medidas": "120 x 60 x 74 cm",
+    "Peso": "13.5 kg",
+    "IVA": "21%",
+    "Iluminación RGB": "Sí",
+    "stockensucursal": "0"
+   },
+   "precio_desde": 256200.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/170606/6939119059804_1.png?v=639322660685270000"
+   ],
+   "variantes": [
+    {
+     "sku": "6939119059804",
+     "opciones": {},
+     "precio": 256200.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 1,
+     "url": "https://www.diamondcomputacion.com.ar/escritorio-gamer-havit-gd911-rgb/p?skuId=3810"
     }
    ]
   },
@@ -4187,6 +4269,43 @@
    ]
   },
   {
+   "titulo": "Mouse Inalámbrico GTC MIG-117N",
+   "url": "https://www.diamondcomputacion.com.ar/mouse-inalambrico-gtc-mig-117n/p",
+   "marca": "GTC",
+   "categorias": [
+    "Perifericos",
+    "Mouse"
+   ],
+   "descripcion": "El GTC MIG-117N permite trabajar con documentos y navegar sin un cable entre el mouse y la computadora, tanto en casa como con la notebook.\n\nSu uso inalámbrico deja libre el recorrido del mouse sobre la mesa y facilita guardarlo entre traslados.",
+   "caracteristicas": {
+    "Tipo de mouse": "Oficina",
+    "IVA": "10.5%",
+    "stockensucursal": "0"
+   },
+   "precio_desde": 5400.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/170463/sku3791foto01.png?v=639322494059530000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/170464/sku3791foto02.png?v=639322494062970000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/170465/sku3791foto03.png?v=639322494065930000"
+   ],
+   "variantes": [
+    {
+     "sku": "230141545",
+     "opciones": {
+      "Color": "Negro"
+     },
+     "precio": 5400.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 10,
+     "url": "https://www.diamondcomputacion.com.ar/mouse-inalambrico-gtc-mig-117n/p?skuId=3791"
+    }
+   ]
+  },
+  {
    "titulo": "Micrófono Corbatero Inalámbrico Netmak NM-MC13",
    "url": "https://www.diamondcomputacion.com.ar/microfono-corbatero-inalambrico-netmak-nm-mc13/p",
    "marca": "Netmak",
@@ -4324,6 +4443,45 @@
      "preorden": false,
      "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/parlantes-gtc-spg-154-usb-3-5mm-rgb/p?skuId=3787"
+    }
+   ]
+  },
+  {
+   "titulo": "Micrófono Corbatero Inalámbrico Doble GTC MIC-002",
+   "url": "https://www.diamondcomputacion.com.ar/microfono-corbatero-inalambrico-doble-gtc-mic-002/p",
+   "marca": "GTC",
+   "categorias": [
+    "Accesorios Celulares",
+    "Microfonos"
+   ],
+   "descripcion": "El GTC MIC-002 incluye dos micrófonos corbateros inalámbricos para grabar a dos personas a la vez en entrevistas, presentaciones y contenidos frente a cámara.\n\nEl receptor USB-C se conecta a un equipo compatible. GTC indica hasta 20 m de alcance sin obstáculos.",
+   "caracteristicas": {
+    "Cantidad de transmisores": "2",
+    "Conector del receptor": "USB-C",
+    "Forma de conexión al equipo": "USB-C",
+    "Respuesta en frecuencia (Hz)": "20 Hz–20 kHz",
+    "Sensibilidad": "−42 dB",
+    "stockensucursal": "0",
+    "IVA": "21%"
+   },
+   "precio_desde": 13400.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/170454/sku3786foto01.png?v=639322494022670000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/170455/sku3786foto02.png?v=639322494026430000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/170456/sku3786foto03.png?v=639322494029370000"
+   ],
+   "variantes": [
+    {
+     "sku": "26000215002",
+     "opciones": {},
+     "precio": 13400.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 10,
+     "url": "https://www.diamondcomputacion.com.ar/microfono-corbatero-inalambrico-doble-gtc-mic-002/p?skuId=3786"
     }
    ]
   },
@@ -4526,6 +4684,40 @@
      "preorden": false,
      "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/auriculares-bluetooth-havit-tw976/p?skuId=3803"
+    }
+   ]
+  },
+  {
+   "titulo": "Micrófono Corbatero Inalámbrico Doble Netmak NM-MC15",
+   "url": "https://www.diamondcomputacion.com.ar/microfono-corbatero-inalambrico-doble-netmak-nm-mc15/p",
+   "marca": "Netmak",
+   "categorias": [
+    "Accesorios Celulares",
+    "Microfonos"
+   ],
+   "descripcion": "El Netmak NM-MC15 es un sistema inalámbrico con dos micrófonos de solapa para registrar dos voces en una entrevista, un diálogo o una grabación en pareja.\n\nCada participante puede colocar un micrófono cerca de su voz y mantener las manos libres durante la toma.",
+   "caracteristicas": {
+    "stockensucursal": "0",
+    "IVA": "21%"
+   },
+   "precio_desde": 28700.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/170559/sku3780foto01.png?v=639322518036700000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/170560/sku3780foto02.png?v=639322518039670000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/170561/sku3780foto03.png?v=639322518042630000"
+   ],
+   "variantes": [
+    {
+     "sku": "515112515",
+     "opciones": {},
+     "precio": 28700.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 10,
+     "url": "https://www.diamondcomputacion.com.ar/microfono-corbatero-inalambrico-doble-netmak-nm-mc15/p?skuId=3780"
     }
    ]
   },
@@ -4813,39 +5005,6 @@
    ]
   },
   {
-   "titulo": "SSD 500GB Lexar NF100 Sata",
-   "url": "https://www.diamondcomputacion.com.ar/ssd-500gb-lexar-nf100-sata/p",
-   "marca": "Lexar",
-   "categorias": [
-    "Componentes de PC",
-    "Discos Rígidos",
-    "Sólidos"
-   ],
-   "descripcion": "Instalá el sistema y guardá tus aplicaciones en un SSD SATA de 500 GB para equipos que admiten unidades de 2,5 pulgadas.\n\nModelo Lexar NF100\n\nCapacidad 500 GB\n\nInterfaz SATA\n\nFormato 2,5 pulgadas",
-   "caracteristicas": {
-    "IVA": "10.5%",
-    "stockensucursal": "0"
-   },
-   "precio_desde": 144000.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/170327/sku3771foto01.png?v=639319156745230000"
-   ],
-   "variantes": [
-    {
-     "sku": "843367146420",
-     "opciones": {},
-     "precio": 144000.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 99999,
-     "url": "https://www.diamondcomputacion.com.ar/ssd-500gb-lexar-nf100-sata/p?skuId=3771"
-    }
-   ]
-  },
-  {
    "titulo": "Carry Disk Hiksemi MHB201",
    "url": "https://www.diamondcomputacion.com.ar/carry-disk-hiksemi-mhb201/p",
    "marca": "Hiksemi",
@@ -5092,18 +5251,33 @@
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/170328/sku3763foto01.png?v=639319156747600000"
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/170328/sku3763foto01.png?v=639319156747600000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/170327/sku3771foto01.png?v=639319156745230000"
    ],
    "variantes": [
     {
      "sku": "843367146413",
-     "opciones": {},
+     "opciones": {
+      "Capacidad": "250GB"
+     },
      "precio": 76800.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
      "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/ssd-250gb-lexar-nf100-sata/p?skuId=3763"
+    },
+    {
+     "sku": "843367146420",
+     "opciones": {
+      "Capacidad": "500GB"
+     },
+     "precio": 144000.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 99999,
+     "url": "https://www.diamondcomputacion.com.ar/ssd-250gb-lexar-nf100-sata/p?skuId=3771"
     }
    ]
   },
@@ -5400,37 +5574,6 @@
      "preorden": false,
      "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/soporte-tv-netmak-nm-st36-brazo-articulado-3260/p?skuId=3752"
-    }
-   ]
-  },
-  {
-   "titulo": "Soporte Doble Monitor Netmak ST33 Hidráulico 10–30″",
-   "url": "https://www.diamondcomputacion.com.ar/soporte-doble-monitor-netmak-st33-hidraulico-1030/p",
-   "marca": "Netmak",
-   "categorias": [
-    "Soportes y Accesorios"
-   ],
-   "descripcion": "Liberá espacio sobre el escritorio con el soporte Netmak ST33 para dos monitores. El ajuste hidráulico permite acomodar pantallas compatibles de 10 a 30 pulgadas.\n\nModelo ST33\n\nCapacidad 2 monitores\n\nPantallas compatibles 10 a 30 pulgadas\n\nAjuste Hidráulico",
-   "caracteristicas": {
-    "stockensucursal": "1",
-    "IVA": "21%"
-   },
-   "precio_desde": 66900.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/170387/sku3751foto01.png?v=639319156851200000"
-   ],
-   "variantes": [
-    {
-     "sku": "3310545",
-     "opciones": {},
-     "precio": 66900.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://www.diamondcomputacion.com.ar/soporte-doble-monitor-netmak-st33-hidraulico-1030/p?skuId=3751"
     }
    ]
   },
@@ -6431,6 +6574,46 @@
      "preorden": false,
      "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/tablet-10-pulgadas-coopers-cp20-pro-android-15-18gb-128gb/p?skuId=3716"
+    }
+   ]
+  },
+  {
+   "titulo": "Ram 16GB DDR5 5600MHZ Wicgtyp CL46 Silver C/disip",
+   "url": "https://www.diamondcomputacion.com.ar/ram-16gb-ddr5-5600mhz-wicgtyp-cl46-silver-c-disip/p",
+   "marca": "Genérico",
+   "categorias": [
+    "Componentes de PC",
+    "Memorias Ram",
+    "PC"
+   ],
+   "descripcion": "Dale más espacio a tus aplicaciones con la RAM 16GB DDR5 5600MHZ WICGTYP CL46 Silver C/Disip. Suma 16 GB DDR5 a tu PC compatible y trabaja a 5600 MHz.\n\nRAM 16GB DDR5 5600MHZ WICGTYP CL46 Silver C/Disip es un módulo DDR5 de 16 GB para PC de escritorio con disipador y latencia CL46.\n\nSu velocidad nominal es de 5600 MT/s.\n\nTipo de memoria DDR5\n\nCapacidad 16 GB\n\nVelocidad 5600 MHz\n\nRGB No",
+   "caracteristicas": {
+    "Marca": "WICGTYP",
+    "stockensucursal": "0",
+    "IVA": "10.5%",
+    "Tipo": "DDR5",
+    "Velocidad": "5600MHz",
+    "RGB": "No"
+   },
+   "precio_desde": 534200.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/170311/6560018631_1.png?v=639313188279700000"
+   ],
+   "variantes": [
+    {
+     "sku": "6560018631",
+     "opciones": {
+      "Capacidad": "16GB",
+      "Iluminación": "Sin RGB"
+     },
+     "precio": 534200.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 10,
+     "url": "https://www.diamondcomputacion.com.ar/ram-16gb-ddr5-5600mhz-wicgtyp-cl46-silver-c-disip/p?skuId=3715"
     }
    ]
   },
@@ -12988,6 +13171,82 @@
    ]
   },
   {
+   "titulo": "Joystick Netmak NM-DANGER BT 5 en 1",
+   "url": "https://www.diamondcomputacion.com.ar/joystick-netmak-nm-danger-bt-5-en-1/p",
+   "marca": "Netmak",
+   "categorias": [
+    "Perifericos",
+    "Joystick"
+   ],
+   "descripcion": "Netmak NM-DANGER es un joystick compatible con PS4, PS3, Nintendo Switch.\n\nLa conexión es Bluetooth.\n\nMarca Netmak\n\nModelo NM-DANGER\n\nInalámbrico Sí\n\nTipo de alimentación Batería recargable de 400 mAh\n\nCompatible con PS4 Sí\n\nCompatible con PS3 Sí\n\nCompatible con Nintendo Switch Sí\n\nConexión Bluetooth",
+   "caracteristicas": {
+    "Modelo": "NM-DANGER",
+    "Inalámbrico": "Sí",
+    "Tipo de alimentación": "Batería recargable de 400 mAh",
+    "IVA": "21%",
+    "stockensucursal": "0",
+    "Compatible con PS3": "Sí",
+    "Compatible con PS4": "Sí",
+    "Compatible con Nintendo Switch": "Sí"
+   },
+   "precio_desde": 33200.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169584/40151515_1.jpg?v=639277647623870000"
+   ],
+   "variantes": [
+    {
+     "sku": "40151515",
+     "opciones": {},
+     "precio": 33200.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 1,
+     "url": "https://www.diamondcomputacion.com.ar/joystick-netmak-nm-danger-bt-5-en-1/p?skuId=3428"
+    }
+   ]
+  },
+  {
+   "titulo": "Kit Raptor RAP-COM004-WIRED-BK Teclado y Mouse",
+   "url": "https://www.diamondcomputacion.com.ar/kit-raptor-rap-com004-wired-bk-teclado-y-mouse/p",
+   "marca": "Raptor",
+   "categorias": [
+    "Perifericos",
+    "Kits"
+   ],
+   "descripcion": "Equipá tu escritorio con el Raptor RAP-COM004-WIRED-BK Teclado y Mouse, que reúne teclado y mouse en un solo combo.\n\nRaptor RAP-COM004-WIRED-BK Teclado y Mouse incluye un teclado de escritorio y un mouse óptico de 3.600 DPI.\n\nMarca Raptor\n\nModelo RAP-COM004-WIRED-BK Teclado y Mouse\n\nComponentes teclado y mouse\n\nResolución del mouse 3600 DPI\n\nConexión USB por cable en los dos periféricos",
+   "caracteristicas": {
+    "Componentes incluidos y cantidad": "Teclado\nMouse",
+    "Conexión de cada componente": "Teclado: USB cableado\nMouse: USB cableado",
+    "Mouse / Resolución (DPI)": "3600",
+    "Teclado / Mecanismo": "Membrana",
+    "IVA": "10.5%",
+    "stockensucursal": "0"
+   },
+   "precio_desde": 37300.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169577/418646_1.png?v=639277625428930000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169578/418646_2.png?v=639277625429100000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169579/418646_3.png?v=639277625429230000"
+   ],
+   "variantes": [
+    {
+     "sku": "418646",
+     "opciones": {},
+     "precio": 37300.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 100,
+     "url": "https://www.diamondcomputacion.com.ar/kit-raptor-rap-com004-wired-bk-teclado-y-mouse/p?skuId=3427"
+    }
+   ]
+  },
+  {
    "titulo": "Teclado AULA F75 Wireless RGB",
    "url": "https://www.diamondcomputacion.com.ar/teclado-aula-f75-wireless-rgb/p",
    "marca": "AULA",
@@ -13784,7 +14043,7 @@
     "Zocalo": "LGA1200 / AM4",
     "IVA": "21%"
    },
-   "precio_desde": 16200.0,
+   "precio_desde": 16000.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -13798,7 +14057,7 @@
      "opciones": {
       "stockensucursal": "0"
      },
-     "precio": 16200.0,
+     "precio": 16000.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
@@ -15220,7 +15479,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/impresora-canon-pixma-g3110-multifuncion-sistema-continuo/p?skuId=3351"
     }
    ]
@@ -17450,7 +17709,7 @@
     "Regulaciones": "PFC activo, entrada 110-240 V, frecuencia 50-60 Hz",
     "Conectores": "1 x ATX 20+4 pines, 1 x CPU EPS 4+4 pines, 2 x PCIe 6+2 pines, 5 x SATA, 2 x Molex 4 pines, 1 x FDD 4 pines"
    },
-   "precio_desde": 74900.0,
+   "precio_desde": 75300.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -17464,11 +17723,11 @@
      "opciones": {
       "stockensucursal": "0"
      },
-     "precio": 74900.0,
+     "precio": 75300.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/fuente-msi-mag-500w-a500dn-80-white/p?skuId=3272"
     }
    ]
@@ -18563,7 +18822,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/memoria-ram-ddr4-3200mhz-raptor-legacy/p?skuId=3214"
     },
     {
@@ -20177,6 +20436,54 @@
    ]
   },
   {
+   "titulo": "Cable HDMI 2.1 8K",
+   "url": "https://www.diamondcomputacion.com.ar/cable-hdmi-2-1-8k/p",
+   "marca": "Genérico",
+   "categorias": [
+    "Conectividad",
+    "Cables"
+   ],
+   "descripcion": "Cable HDMI 2.1 8K usa conectores HDMI en ambos extremos y admite enlaces HDMI 2.1 con video 8K compatible.\n\nEl largo cambia según la variante.\n\nConexión HDMI\n\nResolución 8K\n\nVariantes\n\n3 Metros\n\n2 Metros",
+   "caracteristicas": {
+    "IVA": "21%"
+   },
+   "precio_desde": 5400.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/168960/lhdmi-3--1-.jpg?v=639305152939100000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/168591/45875331_1.png?v=639196410596900000"
+   ],
+   "variantes": [
+    {
+     "sku": "21881122",
+     "opciones": {
+      "Largo": "2 Metros",
+      "stockensucursal": "0"
+     },
+     "precio": 5400.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 100,
+     "url": "https://www.diamondcomputacion.com.ar/cable-hdmi-2-1-8k/p?skuId=3219"
+    },
+    {
+     "sku": "45875331",
+     "opciones": {
+      "Largo": "3 Metros",
+      "stockensucursal": "0"
+     },
+     "precio": 7700.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 100,
+     "url": "https://www.diamondcomputacion.com.ar/cable-hdmi-2-1-8k/p?skuId=3130"
+    }
+   ]
+  },
+  {
    "titulo": "Pila recargable AAA 1300mAh Noga x2",
    "url": "https://www.diamondcomputacion.com.ar/pila-recargable-aaa-1300mah-noga-x2/p",
    "marca": "Noga",
@@ -21115,7 +21422,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/cable-hdmi-2-1-8k-2-metros-certificado/p?skuId=3084"
     }
    ]
@@ -26191,52 +26498,6 @@
    ]
   },
   {
-   "titulo": "Escritorio Gamer Raptor Glow Station SE RGB",
-   "url": "https://www.diamondcomputacion.com.ar/escritorio-gamer-raptor-glow-station-se-rgb/p",
-   "marca": "Raptor",
-   "categorias": [
-    "Sillas y Escritorios",
-    "Escritorios"
-   ],
-   "descripcion": "Escritorio Gamer Raptor Glow Station SE RGB. La superficie o estructura usa madera mdf. Mide 120 x 60 x 75 cm.\n\nMarca Raptor\n\nMedidas 120 x 60 x 75 cm\n\nMaterial de la tapa Madera MDF\n\nMaterial de la estructura Metal\n\nPasacables Sí\n\nRegulación de altura No\n\nSoporte para monitor No",
-   "caracteristicas": {
-    "Tipo de escritorio": "Gamer",
-    "Material de la tapa": "Madera MDF",
-    "Material de la estructura": "Metal",
-    "Color": "Negro",
-    "Medidas": "120 x 60 x 75 cm",
-    "Peso": "15 kg",
-    "IVA": "21%",
-    "Pasacables": "Sí",
-    "Soporte para monitor": "No",
-    "Soporte para CPU": "No",
-    "Gancho para auriculares": "Sí",
-    "Iluminación RGB": "Sí",
-    "Regulación de altura": "No",
-    "stockensucursal": "0"
-   },
-   "precio_desde": 158900.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167076/0000000000418176000351252RAP-ESC-SE-RGB-005---1-.jpg?v=639172308177670000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167077/0000000000418176000251252RAP-ESC-SE-RGB-005---2-.jpg?v=639172308178030000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167078/0000000000418176000151251RAP-ESC-SE-RGB-005---3-.jpg?v=639172308178070000"
-   ],
-   "variantes": [
-    {
-     "sku": "418176",
-     "opciones": {},
-     "precio": 158900.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 10,
-     "url": "https://www.diamondcomputacion.com.ar/escritorio-gamer-raptor-glow-station-se-rgb/p?skuId=2812"
-    }
-   ]
-  },
-  {
    "titulo": "Placa de video MSI GeForce RTX 5050 Ventus 2X OC 8GB",
    "url": "https://www.diamondcomputacion.com.ar/placa-de-video-msi-rtx-5050-ventus-2x-oc-8g/p",
    "marca": "MSI",
@@ -26451,48 +26712,48 @@
    ]
   },
   {
-   "titulo": "Escritorio Gamer Raptor Glow Station RGB",
-   "url": "https://www.diamondcomputacion.com.ar/escritorio-gamer-raptor-glow-station-rgb/p",
-   "marca": "Raptor",
+   "titulo": "Tablet Lenovo Idea Tab 8GB 128GB 11\" Polar Blue con Teclado y Lápiz",
+   "url": "https://www.diamondcomputacion.com.ar/tablet-lenovo-idea-tab-8gb-128gb-android-15-con-te/p",
+   "marca": "Lenovo",
    "categorias": [
-    "Sillas y Escritorios",
-    "Escritorios"
+    "Tablets y Digitalizadoras",
+    "Tablets"
    ],
-   "descripcion": "Escritorio Gamer Raptor Glow Station RGB. La superficie o estructura usa madera mdf. Mide 120 x 60 x 75 cm.\n\nMarca Raptor\n\nMedidas 120 x 60 x 75 cm\n\nMaterial de la tapa Madera MDF\n\nMaterial de la estructura Metal\n\nPasacables Sí\n\nRegulación de altura No\n\nSoporte para monitor No",
+   "descripcion": "Tomá apuntes con el lápiz o escribí trabajos con el teclado folio. Ambos vienen con la Lenovo Idea Tab 11\" Polar. Su pantalla de 11 pulgadas te deja espacio para leer y trabajar.\n\nLenovo Idea Tab 11\" Polar combina pantalla de 11 pulgadas, 8 GB de RAM y 128 GB de almacenamiento.\n\nIncluye teclado y lápiz para escribir y anotar.\n\nMarca Lenovo\n\nModelo Idea Tab 11\" Polar\n\nTamaño de pantalla (pulgadas) 11\n\nResolución de pantalla 2560 x 1600\n\nSistema operativo Android\n\nAlmacenamiento (GB) 128\n\nRAM (GB) 8\n\nModelo de procesador MediaTek Dimensity 6300\n\nCapacidad nominal de batería (mAh) 7040\n\nLápiz incluido Sí\n\nTamaño 11\"\n\nMemoria RAM 8GB\n\nAlmacenamiento 128GB\n\nPantalla 11 pulgadas\n\nTeclado incluido Sí",
    "caracteristicas": {
-    "Tipo de escritorio": "Gamer",
-    "Material de la tapa": "Madera MDF",
-    "Material de la estructura": "Metal",
-    "Color": "Negro",
-    "Medidas": "120 x 60 x 75 cm",
-    "Peso": "15 kg",
-    "IVA": "21%",
-    "Pasacables": "Sí",
-    "Soporte para monitor": "No",
-    "Soporte para CPU": "No",
-    "Gancho para auriculares": "Sí",
-    "Iluminación RGB": "Sí",
-    "Regulación de altura": "No",
-    "stockensucursal": "0"
+    "Almacenamiento (GB)": "128",
+    "Capacidad nominal de batería (mAh)": "7040",
+    "Conectividad móvil": "Sin conectividad móvil",
+    "Estándar Wi-Fi": "Wi-Fi 5",
+    "Expansión por tarjeta": "Sí",
+    "Lápices compatibles": "Lenovo Tab Pen / Lenovo Tab Pen Plus",
+    "Lápiz incluido": "Sí",
+    "Modelo de procesador": "MediaTek Dimensity 6300",
+    "RAM (GB)": "8",
+    "Resolución de pantalla": "2560 x 1600",
+    "Sistema operativo": "Android",
+    "Tamaño de pantalla (pulgadas)": "11",
+    "stockensucursal": "0",
+    "IVA": "10.5%"
    },
-   "precio_desde": 425500.0,
+   "precio_desde": 800000.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167079/000000000041817753015RAP-ESC-SE-RGB-005---1-.jpg?v=639172309276970000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167080/0000000000418177000253100RAP-ESC-SE-RGB-005---3-.jpg?v=639172309276970000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167081/0000000000418177000353100RAP-ESC-SE-RGB-005---2-.jpg?v=639172309276970000"
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167036/Image-1.jpg?v=639096256293170000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167037/Image-2.jpg?v=639096256293630000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167038/Image-3.jpg?v=639096256293630000"
    ],
    "variantes": [
     {
-     "sku": "418177",
+     "sku": "198157015203",
      "opciones": {},
-     "precio": 425500.0,
+     "precio": 800000.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
      "stock": 10,
-     "url": "https://www.diamondcomputacion.com.ar/escritorio-gamer-raptor-glow-station-rgb/p?skuId=2803"
+     "url": "https://www.diamondcomputacion.com.ar/tablet-lenovo-idea-tab-8gb-128gb-android-15-con-te/p?skuId=2800"
     }
    ]
   },
@@ -32541,6 +32802,88 @@
    ]
   },
   {
+   "titulo": "Router D-Link R03 Smart N300",
+   "url": "https://www.diamondcomputacion.com.ar/router-d-link-r03-n300-smart-2-antenas/p",
+   "marca": "D-Link",
+   "categorias": [
+    "Conectividad",
+    "Routers"
+   ],
+   "descripcion": "D-Link R03 Smart N300. Es compatible con el estándar de red IEEE 802.11n/g/b, IEEE 802.3u/b, IEEE 802.11k/v.\n\nMarca D-Link\n\nModelo R03 Smart N300\n\nEstándares IEEE IEEE 802.11n/g/b, IEEE 802.3u/b, IEEE 802.11k/v\n\nFrecuencias 2.4 GHz\n\nTipo de frecuencia Banda simple\n\nCantidad de puertos LAN 4\n\nCantidad total de puertos 5\n\nAncho de banda 300 Mbps",
+   "caracteristicas": {
+    "Frecuencias": "2.4 GHz",
+    "Ancho de banda": "300 Mbps",
+    "Estándares IEEE": "IEEE 802.11n/g/b, IEEE 802.3u/b, IEEE 802.11k/v",
+    "Cantidad de antenas externas": "2",
+    "Cantidad total de puertos": "5",
+    "Cantidad de puertos LAN": "4",
+    "Tipo de frecuencia": "Banda simple",
+    "IVA": "10.5%",
+    "stockensucursal": "0"
+   },
+   "precio_desde": 26600.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/165819/R03-A1-Front.png?v=639039147959070000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/165820/R03-A1-Right-Side.png?v=639039147959530000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/165821/R03-A1-Left-Side.png?v=639039147959700000"
+   ],
+   "variantes": [
+    {
+     "sku": "790069472763",
+     "opciones": {},
+     "precio": 26600.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 100,
+     "url": "https://www.diamondcomputacion.com.ar/router-d-link-r03-n300-smart-2-antenas/p?skuId=2496"
+    }
+   ]
+  },
+  {
+   "titulo": "Router D-Link R04 Smart N300",
+   "url": "https://www.diamondcomputacion.com.ar/router-d-link-r04-n300-smart-3-antenas/p",
+   "marca": "D-Link",
+   "categorias": [
+    "Conectividad",
+    "Routers"
+   ],
+   "descripcion": "D-Link R04 Smart N300. Es compatible con el estándar de red IEEE 802.11n/g/b, IEEE 802.3u/b, IEEE 802.11k/v.\n\nMarca D-Link\n\nModelo R04 Smart N300\n\nEstándares IEEE IEEE 802.11n/g/b, IEEE 802.3u/b, IEEE 802.11k/v\n\nFrecuencias 2.4 GHz\n\nTipo de frecuencia Banda simple\n\nCantidad de puertos LAN 4\n\nCantidad total de puertos 5\n\nAncho de banda 300 Mbps",
+   "caracteristicas": {
+    "Frecuencias": "2.4 GHz",
+    "Ancho de banda": "300 Mbps",
+    "Estándares IEEE": "IEEE 802.11n/g/b, IEEE 802.3u/b, IEEE 802.11k/v",
+    "Cantidad de antenas externas": "3",
+    "Cantidad total de puertos": "5",
+    "Cantidad de puertos LAN": "4",
+    "Tipo de frecuencia": "Banda simple",
+    "IVA": "10.5%",
+    "stockensucursal": "0"
+   },
+   "precio_desde": 29400.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/165823/R043-3.png?v=639039152729900000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/165824/R0422.png?v=639039152730370000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/165825/R041-1f.png?v=639039152730530000"
+   ],
+   "variantes": [
+    {
+     "sku": "790069479359",
+     "opciones": {},
+     "precio": 29400.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 100,
+     "url": "https://www.diamondcomputacion.com.ar/router-d-link-r04-n300-smart-3-antenas/p?skuId=2495"
+    }
+   ]
+  },
+  {
    "titulo": "Router D-Link DIR-2150 AC2100 WiFi 5 Dual Band",
    "url": "https://www.diamondcomputacion.com.ar/router-d-link-dir-2150-wifi5-ac2100-4-ant-d-band/p",
    "marca": "D-Link",
@@ -34569,6 +34912,18 @@
      "preorden": false,
      "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/ssd-adata-su650-sata/p?skuId=2985"
+    },
+    {
+     "sku": "4711085945884",
+     "opciones": {
+      "Capacidad": "2TB"
+     },
+     "precio": 462000.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 100,
+     "url": "https://www.diamondcomputacion.com.ar/ssd-adata-su650-sata/p?skuId=3818"
     }
    ]
   },
@@ -37556,7 +37911,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/pasta-termica-pastermax-para-cpu-b30-blanca/p?skuId=2268"
     }
    ]
@@ -37943,7 +38298,7 @@
     "Garantía": "5 años (limitada)",
     "IVA": "21"
    },
-   "precio_desde": 21900.0,
+   "precio_desde": 20600.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -37958,7 +38313,7 @@
       "Capacidad": "64GB",
       "stockensucursal": "0"
      },
-     "precio": 21900.0,
+     "precio": 20600.0,
      "precio_anterior": null,
      "disponible": false,
      "preorden": false,
@@ -38731,6 +39086,54 @@
      "preorden": false,
      "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/gabinete-evolabs-primacy-evo-300/p?skuId=2220"
+    }
+   ]
+  },
+  {
+   "titulo": "Gabinete Evolabs Progression EVO-305AW C/FAN White",
+   "url": "https://www.diamondcomputacion.com.ar/gabinete-evolabs-progression-white-evo-305aw-cfan/p",
+   "marca": "Evolabs",
+   "categorias": [
+    "Componentes de PC",
+    "Gabinetes"
+   ],
+   "descripcion": "Armá tu PC en el Evolabs Progression EVO-305AW C/FAN. El gabinete admite placas madre ATX / Micro-ATX / Mini-ITX.\n\nAdmite placas de video de hasta 410 mm y disipadores de hasta 181 mm. El gabinete incluye puertos 1 × USB 3.0 + 2 × USB 2.0 + HD Audio/Mic. Incluye ventiladores 4 x 120 mm ARGB.\n\nMarca Evolabs\n\nModelo Progression EVO-305AW C/FAN\n\nFormato de placa madre admitido ATX / Micro-ATX / Mini-ITX\n\nLargo máximo de placa de video 410 mm\n\nAltura máxima de disipador 181 mm\n\nPuertos del gabinete 1 × USB 3.0 + 2 × USB 2.0 + HD Audio/Mic\n\nVentiladores incluidos 4 x 120 mm ARGB\n\nRadiadores compatibles Hasta 360 mm en top\n\nFuente incluida No",
+   "caracteristicas": {
+    "Ventiladores incluidos": "4 x 120 mm ARGB",
+    "Color": "Blanco",
+    "Material": "Acero / Vidrio templado",
+    "Dimensiones": "430 x 235 x 430 mm",
+    "IVA": "10.5",
+    "Tamaño de mother": "ATX / Micro-ATX / Mini-ITX",
+    "Espacio de GPU": "410 mm",
+    "Espacio de CPU": "181 mm",
+    "Cooler de aire": "4 × 120 mm ARGB preinstalados",
+    "Refrigeración Liquida": "Hasta 360 mm en top",
+    "Fuente": "No",
+    "Bahía 3.5\"": "2",
+    "Bahía 2.5\"": "2",
+    "Puertos I/O": "1 × USB 3.0 + 2 × USB 2.0 + HD Audio/Mic"
+   },
+   "precio_desde": 106400.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/164964/2--4-.png?v=639159192197230000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/164965/1--4-.png?v=639159192197500000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/164966/3--3-.png?v=639159192197500000"
+   ],
+   "variantes": [
+    {
+     "sku": "3055478",
+     "opciones": {
+      "stockensucursal": "0"
+     },
+     "precio": 106400.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 1,
+     "url": "https://www.diamondcomputacion.com.ar/gabinete-evolabs-progression-white-evo-305aw-cfan/p?skuId=2218"
     }
    ]
   },
@@ -40668,6 +41071,44 @@
    ]
   },
   {
+   "titulo": "Webcam Logitech C922 Pro Stream",
+   "url": "https://www.diamondcomputacion.com.ar/webcam-logitech-c922-pro-stream-tripode/p",
+   "marca": "Logitech",
+   "categorias": [
+    "Perifericos",
+    "Webcam"
+   ],
+   "descripcion": "Sumá video a tus reuniones con la Logitech C922 Pro Stream. Captura en 1080P 30fps. Trae micrófono integrado.\n\nLogitech C922 Pro Stream permite elegir entre Full HD a 30 cuadros por segundo o HD a 60 para transmisiones con más movimiento.\n\nLa lente tiene enfoque automático y un campo de visión diagonal de 78°. Dos micrófonos omnidireccionales capturan el audio en estéreo.\n\nMarca Logitech\n\nModelo C922 Pro Stream\n\nResolución máxima de video 1080P 30fps\n\nTipo de conexión USB\n\nCon micrófono Sí\n\nModos de video 1080p a 30 fps o 720p a 60 fps\n\nEnfoque Automático\n\nCampo de visión 78° en diagonal\n\nMicrófonos 2 omnidireccionales",
+   "caracteristicas": {
+    "Marca": "Logitech",
+    "Resolución máxima de video": "1080P 30fps",
+    "IVA": "21%",
+    "stockensucursal": "0",
+    "Con micrófono": "Sí",
+    "Tipo de conexión": "USB"
+   },
+   "precio_desde": 187400.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/164702/webcam-logitech-c922-pro-stream-hd---tripode-960001087-1.jpg?v=639172976627800000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/164703/webcam-logitech-c922-pro-stream-hd---tripode-960001087-0.jpg?v=639172976628130000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/164704/webcam-logitech-c922-pro-stream-hd---tripode-960001087-2.jpg?v=639172976628130000"
+   ],
+   "variantes": [
+    {
+     "sku": "97855124296",
+     "opciones": {},
+     "precio": 187400.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 10,
+     "url": "https://www.diamondcomputacion.com.ar/webcam-logitech-c922-pro-stream-tripode/p?skuId=2126"
+    }
+   ]
+  },
+  {
    "titulo": "Adaptador TP-Link UB500 Bluetooth USB 5.3/5.4 Nano",
    "url": "https://www.diamondcomputacion.com.ar/adaptador-bluetooth-usb-nano-tp-link-ub500/p",
    "marca": "TP Link",
@@ -41020,7 +41461,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/ups-lyonn-ctb/p?skuId=1378"
     }
    ]
@@ -43106,6 +43547,51 @@
    ]
   },
   {
+   "titulo": "Fuente Sentey 550W SNP550-GS 80+ White",
+   "url": "https://www.diamondcomputacion.com.ar/fuente-sentey-snp550-gs-80-plus-white/p",
+   "marca": "Sentey",
+   "categorias": [
+    "Componentes de PC",
+    "Fuentes"
+   ],
+   "descripcion": "Alimentá tu PC con la Sentey SNP550-GS 80+ de 550 W. Cuenta con certificación 80 PLUS White.\n\nSentey SNP550-GS 80+ es una fuente de alimentación de 550 W para PC de escritorio.\n\nSus conectores incluyen 1× 24-pin ATX, 1× 8-pin CPU, 2× 6+2 PCI-E, 4× SATA, 3× Molex.\n\nMarca Sentey\n\nModelo SNP550-GS 80+\n\nPotencia 550 W\n\nCertificación 80 PLUS White\n\nVersión ATX ATX v2.3, 12 V\n\nConectores 1× 24-pin ATX, 1× 8-pin CPU, 2× 6+2 PCI-E, 4× SATA, 3× Molex\n\nProtecciones OVP, OPP, SCP, OCP, UVP\n\nTamaño del ventilador 120 mm",
+   "caracteristicas": {
+    "Watts": "550 W",
+    "Certificación": "80 PLUS White",
+    "Color": "Negro",
+    "Atx Versión": "ATX v2.3, 12 V",
+    "Dimensiones": "150 x 140 x 86 mm",
+    "IVA": "21",
+    "Tamaño del ventilador": "120 mm",
+    "Salida máxima": "550W",
+    "Protecciones": "OVP, OPP, SCP, OCP, UVP",
+    "Regulaciones": "Estándar Intel ATX",
+    "Conectores": "1× 24-pin ATX, 1× 8-pin CPU, 2× 6+2 PCI-E, 4× SATA, 3× Molex"
+   },
+   "precio_desde": 123700.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/164131/SNP550-GS_03_2880X620.jpg?v=638930201454530000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/164132/SNP550-GS_01_2880X620.jpg?v=638930201454530000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/164133/SNP550-GS_02_2880X620.jpg?v=638930201454700000"
+   ],
+   "variantes": [
+    {
+     "sku": "5502545",
+     "opciones": {
+      "stockensucursal": "0"
+     },
+     "precio": 123700.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 1,
+     "url": "https://www.diamondcomputacion.com.ar/fuente-sentey-snp550-gs-80-plus-white/p?skuId=1989"
+    }
+   ]
+  },
+  {
    "titulo": "Fuente Thermaltake Smart BX3 80+ Bronze",
    "url": "https://www.diamondcomputacion.com.ar/fuente-thermaltake-smart-bx3-80-plus-bronze/p",
    "marca": "Thermaltake",
@@ -43786,7 +44272,7 @@
     "Bahía 2.5\"": "2",
     "Puertos I/O": "2 × USB 2.0, 1 × USB 3.0, HD Audio"
    },
-   "precio_desde": 56200.0,
+   "precio_desde": 57700.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -43801,11 +44287,11 @@
       "Color": "Negro",
       "stockensucursal": "0"
      },
-     "precio": 56200.0,
+     "precio": 57700.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/gabinete-raptor-thunder-strike-tg-x2-mt-rgb/p?skuId=1972"
     },
     {
@@ -43814,11 +44300,11 @@
       "Color": "Blanco",
       "stockensucursal": "0"
      },
-     "precio": 58500.0,
+     "precio": 57900.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/gabinete-raptor-thunder-strike-tg-x2-mt-rgb/p?skuId=1973"
     }
    ]
@@ -47011,7 +47497,7 @@
     "Conectores internos E/S": "USB 3.2 Gen1, USB 2.0",
     "Conectores del panel trasero": "1 x HDMI 2.1, 1 x DVI-D, 2 x USB 3.2 Gen1, 2 x USB 2.0, 1 x RJ-45, 3 x audio Diseño\tMicro-ATX"
    },
-   "precio_desde": 156800.0,
+   "precio_desde": 148200.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -47025,11 +47511,11 @@
      "opciones": {
       "stockensucursal": "0"
      },
-     "precio": 156800.0,
+     "precio": 148200.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/mother-msi-b550m-a-pro-ddr4/p?skuId=1743"
     }
    ]
@@ -47860,6 +48346,52 @@
      "preorden": false,
      "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/teclado-gtc-kbg-207-usb/p?skuId=1670"
+    }
+   ]
+  },
+  {
+   "titulo": "Teclado Genius 1000 Inalámbrico",
+   "url": "https://www.diamondcomputacion.com.ar/teclado-genius-numerico-1000-inal-/p",
+   "marca": "Genius",
+   "categorias": [
+    "Perifericos",
+    "Teclados"
+   ],
+   "descripcion": "Escribí y trabajá con el teclado de membrana Genius 1000.\n\nTiene distribución en español latinoamérica, conexión USB.\n\nMarca Genius\n\nModelo 1000\n\nTipo de teclado Membrana\n\nIdioma Español Latinoamérica\n\nTipo de conector USB\n\nInalámbrico Sí\n\nCompatibilidad Windows 7/8/10/11, macOS, Linux",
+   "caracteristicas": {
+    "Garantía": "6 meses",
+    "Compatibilidad": "Windows 7/8/10/11, macOS, Linux",
+    "IVA": "0.105",
+    "Inalámbrico": "Sí",
+    "Color del teclado": "Negro",
+    "Tipo de conector": "USB",
+    "Peso": "100 g",
+    "Dimensiones": "126 x 80 x 23 mm",
+    "Tipo de teclado": "Membrana",
+    "Idioma": "Español Latinoamérica",
+    "Reposa muñecas": "No",
+    "Resistente a salpicaduras": "No"
+   },
+   "precio_desde": 14900.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/162743/PIC_2024123036_b2b13926.webp?v=638839521572970000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/162744/PIC_2024123036_222bd5310.webp?v=638839521573300000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/162745/PIC_2024123036_466983899.webp?v=638839521573430000"
+   ],
+   "variantes": [
+    {
+     "sku": "31320003400",
+     "opciones": {
+      "stockensucursal": "0"
+     },
+     "precio": 14900.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 1,
+     "url": "https://www.diamondcomputacion.com.ar/teclado-genius-numerico-1000-inal-/p?skuId=1664"
     }
    ]
   },
@@ -49753,14 +50285,14 @@
    ]
   },
   {
-   "titulo": "Memoria MicroSD Hiksemi Neo",
+   "titulo": "Memoria MicroSD Hiksemi Neo Con Adaptador",
    "url": "https://www.diamondcomputacion.com.ar/memoria-microsd-hiksemi-neo/p",
    "marca": "Hiksemi",
    "categorias": [
     "Almacenamiento",
     "Micro SD"
    ],
-   "descripcion": "Hiksemi Neo. Ganale espacio al almacenamiento interno con una tarjeta para tu dispositivo compatible.\n\nMarca Hiksemi\n\nModelo Neo\n\nVariantes\n\n16 GB con adaptador\n\n32 GB con adaptador\n\n64 GB con adaptador\n\n128 GB con adaptador\n\n256 GB\n\n64 GB sin adaptador\n\n128 GB sin adaptador\n\n32 GB sin adaptador",
+   "descripcion": "Hiksemi Neo. Ganale espacio al almacenamiento interno con una tarjeta para tu dispositivo compatible.\n\nMarca Hiksemi\n\nModelo Neo\n\nVariantes\n\n16 GB con adaptador\n\n32 GB con adaptador\n\n64 GB con adaptador\n\n128 GB con adaptador\n\n256 GB",
    "caracteristicas": {
     "Garantia": "7 años con HIKSEMI",
     "IVA": "10.5%"
@@ -49838,32 +50370,6 @@
      "preorden": false,
      "stock": 0,
      "url": "https://www.diamondcomputacion.com.ar/memoria-microsd-hiksemi-neo/p?skuId=1869"
-    },
-    {
-     "sku": "6974202726034",
-     "opciones": {
-      "Capacidad": "64GB sin adaptador",
-      "stockensucursal": "0"
-     },
-     "precio": 24000.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 99999,
-     "url": "https://www.diamondcomputacion.com.ar/memoria-microsd-hiksemi-neo/p?skuId=2617"
-    },
-    {
-     "sku": "6974202726041",
-     "opciones": {
-      "Capacidad": "128GB sin adaptador",
-      "stockensucursal": "0"
-     },
-     "precio": 43500.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://www.diamondcomputacion.com.ar/memoria-microsd-hiksemi-neo/p?skuId=2668"
     }
    ]
   },
@@ -49950,7 +50456,7 @@
     "Garantía": "5 años (limitada)",
     "IVA": "21"
    },
-   "precio_desde": 13900.0,
+   "precio_desde": 12800.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -49965,7 +50471,7 @@
       "Capacidad": "32GB",
       "stockensucursal": "0"
      },
-     "precio": 13900.0,
+     "precio": 12800.0,
      "precio_anterior": null,
      "disponible": false,
      "preorden": false,
@@ -50265,6 +50771,95 @@
      "preorden": false,
      "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/monitor-27-samsung-lf27t350fhlc/p?skuId=1488"
+    }
+   ]
+  },
+  {
+   "titulo": "SSD 512GB Hiksemi Future Lite M.2 NVMe",
+   "url": "https://www.diamondcomputacion.com.ar/ssd-512gb-hiksemi-future-lite-nvme-pcie-4-0/p",
+   "marca": "Hiksemi",
+   "categorias": [
+    "Componentes de PC",
+    "Discos Rígidos",
+    "Sólidos"
+   ],
+   "descripcion": "Hiksemi Future Lite es un SSD interno en formato NVME con interfaz PCIe de 512 GB.\n\nAlcanza hasta 6320 MB/s en lectura y 3111 MB/s en escritura. Puede alojar el sistema, programas o archivos.\n\nMarca Hiksemi\n\nModelo Future Lite\n\nInterfaz PCIe\n\nFactor de forma NVME\n\nCapacidad 512 GB\n\nMáxima velocidad de lectura 6320 MB/s\n\nMáxima velocidad de escritura 3111 MB/s",
+   "caracteristicas": {
+    "Marca": "Hiksemi",
+    "Capacidad": "512GB",
+    "Interfaz": "PCIe",
+    "Garantía": "5 años",
+    "IVA": "10.5",
+    "Factor de forma": "NVME",
+    "Máxima velocidad de lectura": "6320 MB/s",
+    "Máxima velocidad de escritura": "3111 MB/s",
+    "MTTF": "2.000.000 horas"
+   },
+   "precio_desde": 242000.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/161853/6976695095246_1.jpg.jpg?v=638803239176830000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/161854/6976695095246_2.jpg.jpg?v=638803239177170000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/161855/6976695095246_3.jpg.jpg?v=638803239177170000"
+   ],
+   "variantes": [
+    {
+     "sku": "6976695095246",
+     "opciones": {
+      "stockensucursal": "0"
+     },
+     "precio": 242000.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 10,
+     "url": "https://www.diamondcomputacion.com.ar/ssd-512gb-hiksemi-future-lite-nvme-pcie-4-0/p?skuId=1477"
+    }
+   ]
+  },
+  {
+   "titulo": "Procesador AMD Ryzen 5 9600X",
+   "url": "https://www.diamondcomputacion.com.ar/micro-amd-ryzen5-9600x/p",
+   "marca": "AMD",
+   "categorias": [
+    "Componentes de PC",
+    "Procesadores",
+    "AMD"
+   ],
+   "descripcion": "Armá tu PC con el AMD Ryzen 5 9600X y sus 6 núcleos y 12 hilos. Es una base para navegar, trabajar con documentos y alternar entre aplicaciones.\n\nUsa el zócalo AM5 y alcanza hasta 5.4 GHz.\n\nMarca AMD\n\nModelo Ryzen 5 9600X\n\nZócalo AM5\n\nCantidad de núcleos 6\n\nCantidad de subprocesos 12\n\nVelocidad máxima 5.4 GHz\n\nGráficos integrados No\n\nCooler incluido No\n\nTDP 65 W",
+   "caracteristicas": {
+    "Modelo": "Ryzen 5 9600X",
+    "Velocidad mínima": "3.9 GHz",
+    "Velocidad máxima": "5.4 GHz",
+    "Cantidad de núcleos": "6",
+    "Cantidad de subprocesos": "12",
+    "Cooler Stock": "No",
+    "IVA": "10.5%",
+    "Graficos Integrados": "No",
+    "stockensucursal": "1",
+    "Caché": "32MB",
+    "TDP": "65 W",
+    "Zocalo": "AM5"
+   },
+   "precio_desde": 547000.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/161709/960019600_1.jpg.jpg?v=638802500836230000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/161710/960019600_2.jpg.jpg?v=638802500836230000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/161711/960019600_3.jpg.jpg?v=638802500836230000"
+   ],
+   "variantes": [
+    {
+     "sku": "960019600",
+     "opciones": {},
+     "precio": 547000.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 1,
+     "url": "https://www.diamondcomputacion.com.ar/micro-amd-ryzen5-9600x/p?skuId=1468"
     }
    ]
   },
@@ -50593,7 +51188,7 @@
     "Bahía 2.5\"": "1",
     "Puertos I/O": "1 x USB 3.0,  2 x USB 2.0,  1 x conector de audio,  1 x conector de micrófono."
    },
-   "precio_desde": 63500.0,
+   "precio_desde": 63800.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -50607,11 +51202,11 @@
      "opciones": {
       "stockensucursal": "0"
      },
-     "precio": 63500.0,
+     "precio": 63800.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/gabinete-raptor-sentinel-tg-mt-rgb/p?skuId=1456"
     }
    ]
@@ -52410,7 +53005,7 @@
     "Tamaño": "100%",
     "Reposa muñecas": "No"
    },
-   "precio_desde": 69999.0,
+   "precio_desde": 73000.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -52424,8 +53019,8 @@
      "opciones": {
       "stockensucursal": "0"
      },
-     "precio": 69999.0,
-     "precio_anterior": 73000.0,
+     "precio": 73000.0,
+     "precio_anterior": null,
      "disponible": true,
      "preorden": false,
      "stock": 1,
@@ -52572,7 +53167,7 @@
     "HDMI": "1 x HDMI 2.1",
     "Displayport": "3 x DisplayPort 1.4"
    },
-   "precio_desde": 1582300.0,
+   "precio_desde": 1227400.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -52586,11 +53181,11 @@
      "opciones": {
       "stockensucursal": "0"
      },
-     "precio": 1582300.0,
+     "precio": 1227400.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/placa-de-video-msi-rtx-3060-ventus-2x-12gb-oc/p?skuId=1335"
     }
    ]
@@ -52792,7 +53387,7 @@
     "Mouse / Resolución (DPI)": "1200",
     "Receptor compartido": "Sí",
     "IVA": "10.5%",
-    "stockensucursal": "1"
+    "stockensucursal": "0"
    },
    "precio_desde": 27400.0,
    "moneda": "ARS",
@@ -54673,7 +55268,7 @@
      "sku": "52336",
      "opciones": {
       "Largo": "5 Metros",
-      "stockensucursal": "0"
+      "stockensucursal": "1"
      },
      "precio": 2200.0,
      "precio_anterior": null,
@@ -54840,7 +55435,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/auricular-redragon-ire-pro-inalambrico/p?skuId=1181"
     }
    ]
@@ -55080,6 +55675,139 @@
      "preorden": false,
      "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/mother-gigabyte-ud-a520m-ds3h-v2/p?skuId=1128"
+    }
+   ]
+  },
+  {
+   "titulo": "SSD Hiksemi Wave SATA 2.5\"",
+   "url": "https://www.diamondcomputacion.com.ar/ssd-hiksemi-wave-sata-2-5/p",
+   "marca": "Hiksemi",
+   "categorias": [
+    "Componentes de PC",
+    "Discos Rígidos",
+    "Sólidos"
+   ],
+   "descripcion": "Renová tu PC o notebook con el Hiksemi WAVE(S). Este SSD se instala en una bahía de 2,5 pulgadas y usa una conexión SATA III.\n\nHiksemi WAVE(S) usa formato de 2,5 pulgadas e interfaz SATA III, así que puede reemplazar un disco rígido de ese formato o sumar almacenamiento en una bahía libre.\n\nLa unidad usa memoria 3D NAND. Las opciones se diferencian por la capacidad.\n\nMarca Hiksemi\n\nModelo WAVE(S)\n\nFormato 2,5 pulgadas\n\nInterfaz SATA III\n\nMemoria 3D NAND\n\nVariantes\n\n120 GB\n\n128 GB\n\n240 GB\n\n256 GB\n\n480 GB\n\n960 GB\n\n1920 GB\n\n2048 GB",
+   "caracteristicas": {
+    "Marca": "Hiksemi",
+    "Interfaz": "SATA III",
+    "Garantía": "3 años",
+    "IVA": "10.5",
+    "Factor de forma": "2.5 pulgadas",
+    "MTTF": "1.500.000 horas"
+   },
+   "precio_desde": 57700.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/163930/ssd_wave2_1000.jpg?v=638911193622530000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/163931/ssd_wave1_1000.jpg?v=638911193622830000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/164646/ab063b5fda46454599fd0433b73dcd49.jpg?v=638938021391200000"
+   ],
+   "variantes": [
+    {
+     "sku": "212011210",
+     "opciones": {
+      "Capacidad": "120GB",
+      "stockensucursal": "0"
+     },
+     "precio": 57700.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 100,
+     "url": "https://www.diamondcomputacion.com.ar/ssd-hiksemi-wave-sata-2-5/p?skuId=1125"
+    },
+    {
+     "sku": "284745541",
+     "opciones": {
+      "Capacidad": "128GB",
+      "stockensucursal": "0"
+     },
+     "precio": 66800.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 1,
+     "url": "https://www.diamondcomputacion.com.ar/ssd-hiksemi-wave-sata-2-5/p?skuId=2108"
+    },
+    {
+     "sku": "2401874",
+     "opciones": {
+      "Capacidad": "240GB",
+      "stockensucursal": "0"
+     },
+     "precio": 76200.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 10,
+     "url": "https://www.diamondcomputacion.com.ar/ssd-hiksemi-wave-sata-2-5/p?skuId=1126"
+    },
+    {
+     "sku": "25622019",
+     "opciones": {
+      "Capacidad": "256GB",
+      "stockensucursal": "0"
+     },
+     "precio": 100300.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 99999,
+     "url": "https://www.diamondcomputacion.com.ar/ssd-hiksemi-wave-sata-2-5/p?skuId=2784"
+    },
+    {
+     "sku": "6974202725563",
+     "opciones": {
+      "Capacidad": "480GB",
+      "stockensucursal": "0"
+     },
+     "precio": 156600.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 10,
+     "url": "https://www.diamondcomputacion.com.ar/ssd-hiksemi-wave-sata-2-5/p?skuId=1130"
+    },
+    {
+     "sku": "960252621",
+     "opciones": {
+      "Capacidad": "960GB",
+      "stockensucursal": "0"
+     },
+     "precio": 247200.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 100,
+     "url": "https://www.diamondcomputacion.com.ar/ssd-hiksemi-wave-sata-2-5/p?skuId=1212"
+    },
+    {
+     "sku": "920120158",
+     "opciones": {
+      "Capacidad": "1920GB",
+      "stockensucursal": "0"
+     },
+     "precio": 340900.0,
+     "precio_anterior": null,
+     "disponible": false,
+     "preorden": false,
+     "stock": 0,
+     "url": "https://www.diamondcomputacion.com.ar/ssd-hiksemi-wave-sata-2-5/p?skuId=2461"
+    },
+    {
+     "sku": "2048120",
+     "opciones": {
+      "Capacidad": "2048GB",
+      "stockensucursal": "0"
+     },
+     "precio": 356400.0,
+     "precio_anterior": null,
+     "disponible": false,
+     "preorden": false,
+     "stock": 0,
+     "url": "https://www.diamondcomputacion.com.ar/ssd-hiksemi-wave-sata-2-5/p?skuId=2460"
     }
    ]
   },
@@ -57111,51 +57839,6 @@
    ]
   },
   {
-   "titulo": "SSD 120GB Netac SA500",
-   "url": "https://www.diamondcomputacion.com.ar/disco-solido-ssd-netac-sa500-120gb/p",
-   "marca": "Netac",
-   "categorias": [
-    "Componentes de PC",
-    "Discos Rígidos",
-    "Sólidos"
-   ],
-   "descripcion": "Renová tu PC o notebook con el Netac SA500. Este SSD se instala en una bahía de 2,5 pulgadas y usa una conexión SATA III.\n\nNetac SA500 es un SSD interno en formato 2.5 pulgadas con interfaz SATA III de 120 GB.\n\nAlcanza hasta 500 MB/s en lectura y 400 MB/s en escritura. Puede alojar el sistema, programas o archivos.\n\nMarca Netac\n\nModelo SA500\n\nInterfaz SATA III\n\nFactor de forma 2.5 pulgadas\n\nCapacidad 120 GB\n\nMáxima velocidad de lectura 500 MB/s\n\nMáxima velocidad de escritura 400 MB/s\n\nDimensiones 100 x 69.85 x 7 mm",
-   "caracteristicas": {
-    "Marca": "Netac",
-    "Interfaz": "SATA III",
-    "Garantía": "3 años",
-    "IVA": "10.5",
-    "Dimensiones": "100 x 69.85 x 7 mm",
-    "Factor de forma": "2.5 pulgadas",
-    "Máxima velocidad de lectura": "500MB/s",
-    "Máxima velocidad de escritura": "400MB/s",
-    "MTTF": "1.500.000 horas"
-   },
-   "precio_desde": 56300.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/159587/50025120_1.jpg?v=638300437533130000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/159588/50025120_2.jpg?v=639294073957600000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/159589/50025120_3.jpg?v=639294073957670000"
-   ],
-   "variantes": [
-    {
-     "sku": "81101",
-     "opciones": {
-      "Capacidad": "120GB",
-      "stockensucursal": "0"
-     },
-     "precio": 56300.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 100,
-     "url": "https://www.diamondcomputacion.com.ar/disco-solido-ssd-netac-sa500-120gb/p?skuId=953"
-    }
-   ]
-  },
-  {
    "titulo": "Router TP-Link Archer C80 AC1900",
    "url": "https://www.diamondcomputacion.com.ar/router-wifi-tp-link-archer-c80/p",
    "marca": "TP Link",
@@ -57694,7 +58377,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/cartucho-alternativo-epson-t062-t063/p?skuId=862"
     }
    ]
@@ -58433,7 +59116,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/cartucho-alternativo-hp-122-xl/p?skuId=815"
     },
     {
@@ -59135,7 +59818,7 @@
     "Mouse / Resolución (DPI)": "1200",
     "Receptor compartido": "Sí",
     "IVA": "10.5%",
-    "stockensucursal": "1"
+    "stockensucursal": "0"
    },
    "precio_desde": 36200.0,
    "moneda": "ARS",
@@ -59153,7 +59836,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/teclado-y-mouse-genius-km8200/p?skuId=732"
     }
    ]
@@ -59516,6 +60199,51 @@
      "preorden": false,
      "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/switch-tplink-tlsf1008d/p?skuId=716"
+    }
+   ]
+  },
+  {
+   "titulo": "SSD 120GB Netac SA500",
+   "url": "https://www.diamondcomputacion.com.ar/disco-solido-ssd-netac-sa500-120gb/p",
+   "marca": "Netac",
+   "categorias": [
+    "Componentes de PC",
+    "Discos Rígidos",
+    "Sólidos"
+   ],
+   "descripcion": "Renová tu PC o notebook con el Netac SA500. Este SSD se instala en una bahía de 2,5 pulgadas y usa una conexión SATA III.\n\nNetac SA500 es un SSD interno en formato 2.5 pulgadas con interfaz SATA III de 120 GB.\n\nAlcanza hasta 500 MB/s en lectura y 400 MB/s en escritura. Puede alojar el sistema, programas o archivos.\n\nMarca Netac\n\nModelo SA500\n\nInterfaz SATA III\n\nFactor de forma 2.5 pulgadas\n\nCapacidad 120 GB\n\nMáxima velocidad de lectura 500 MB/s\n\nMáxima velocidad de escritura 400 MB/s\n\nDimensiones 100 x 69.85 x 7 mm",
+   "caracteristicas": {
+    "Marca": "Netac",
+    "Interfaz": "SATA III",
+    "Garantía": "3 años",
+    "IVA": "10.5",
+    "Dimensiones": "100 x 69.85 x 7 mm",
+    "Factor de forma": "2.5 pulgadas",
+    "Máxima velocidad de lectura": "500MB/s",
+    "Máxima velocidad de escritura": "400MB/s",
+    "MTTF": "1.500.000 horas"
+   },
+   "precio_desde": 42000.0,
+   "moneda": "ARS",
+   "disponible": false,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/159587/50025120_1.jpg?v=638300437533130000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/159588/50025120_2.jpg?v=639294073957600000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/159589/50025120_3.jpg?v=639294073957670000"
+   ],
+   "variantes": [
+    {
+     "sku": "81101",
+     "opciones": {
+      "Capacidad": "120GB",
+      "stockensucursal": "0"
+     },
+     "precio": 42000.0,
+     "precio_anterior": null,
+     "disponible": false,
+     "preorden": false,
+     "stock": 0,
+     "url": "https://www.diamondcomputacion.com.ar/disco-solido-ssd-netac-sa500-120gb/p?skuId=953"
     }
    ]
   },
@@ -60325,9 +61053,9 @@
      },
      "precio": 35700.0,
      "precio_anterior": null,
-     "disponible": false,
+     "disponible": true,
      "preorden": false,
-     "stock": 0,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/mouse-gamer-logitech-g203-lightsync/p?skuId=676"
     },
     {
@@ -60511,7 +61239,7 @@
       "Capacidad": "64GB Verde neón",
       "stockensucursal": "0"
      },
-     "precio": 11300.0,
+     "precio": 10400.0,
      "precio_anterior": null,
      "disponible": false,
      "preorden": false,
@@ -61353,7 +62081,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/adaptador-hdmi-a-microhdmi/p?skuId=578"
     }
    ]
@@ -61796,6 +62524,383 @@
      "preorden": false,
      "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/impresora-multifuncion-hp-laserjet-137fnw-wifi/p?skuId=495"
+    }
+   ]
+  },
+  {
+   "titulo": "Impresora HP Smart Tank 530 WiFi Multifunción",
+   "url": "https://www.diamondcomputacion.com.ar/impresora-multifuncion-hp-smart-tank-530/p",
+   "marca": "HP",
+   "categorias": [
+    "Impresoras",
+    "Sistema continuo"
+   ],
+   "descripcion": "Imprimí un trabajo, escaneá un comprobante o sacá una copia desde el mismo equipo. La HP Smart Tank 530 reúne esas tres funciones.\n\nHP Smart Tank 530 permite copiar y escanear varias páginas en una sola carga gracias a su alimentador automático de 35 hojas.\n\nImprime a color con tinta de tanque recargable y cuenta con Wi-Fi para compartirla entre equipos compatibles.\n\nMarca HP\n\nModelo Smart Tank 530\n\nTipo de conexión WiFi\n\nTecnología Tanque de tinta\n\nFunciones Impresión, copia y escaneo\n\nAlimentador automático 35 hojas\n\nConexión Wi-Fi",
+   "caracteristicas": {
+    "stockensucursal": "0",
+    "IVA": "21"
+   },
+   "precio_desde": 505700.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/159216/38234_1.jpg?v=638216615226270000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/159217/38234_2.jpg?v=639168718771300000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/159218/38234_3.jpg?v=639168718771900000"
+   ],
+   "variantes": [
+    {
+     "sku": "38234",
+     "opciones": {},
+     "precio": 505700.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 100,
+     "url": "https://www.diamondcomputacion.com.ar/impresora-multifuncion-hp-smart-tank-530/p?skuId=474"
+    }
+   ]
+  },
+  {
+   "titulo": "Impresora Pantum M6559NW WiFi Láser Multifunción",
+   "url": "https://www.diamondcomputacion.com.ar/impresora-laser-multifuncion-pantum-m6559nw-wifi-monocromatica/p",
+   "marca": "Pantum",
+   "categorias": [
+    "Impresoras",
+    "Laser"
+   ],
+   "descripcion": "Imprimí un trabajo, escaneá un comprobante o sacá una copia desde el mismo equipo. La Pantum M6559NW reúne esas tres funciones.\n\nPantum M6559NW imprime mediante tecnología láser.\n\nEntre sus funciones figuran impresión, copia, escaneo. Admite papel hasta Legal. La conexión Wi-Fi permite enviar trabajos de impresión de forma inalámbrica.\n\nMarca Pantum\n\nModelo M6559NW\n\nTecnología de impresión Láser\n\nFunciones Impresión, Copia, Escaneo\n\nImpresión a color/monocromática Monocromática\n\nConexiones de impresora USB, Ethernet, Wi-Fi\n\nTamaño máximo de papel Legal\n\nConexión WiFi",
+   "caracteristicas": {
+    "Alimentador automático de documentos (ADF)": "Sí",
+    "Capacidad de papel (hojas)": "150",
+    "Conexiones de impresora": "USB, Ethernet, Wi-Fi",
+    "Dúplex automático": "No",
+    "Formatos de papel admitidos": "A4, A5, A6, B5, Carta, Legal, Oficio",
+    "Funciones": "Impresión, Copia, Escaneo",
+    "Impresión a color/monocromática": "Monocromática",
+    "Modelo": "M6559NW",
+    "Tamaño máximo de escaneo": "Legal",
+    "Tamaño máximo de papel": "Legal",
+    "Tecnología de impresión": "Láser",
+    "stockensucursal": "0",
+    "IVA": "21"
+   },
+   "precio_desde": 405585.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/157543/6936358016995_1.jpg?v=638069064781800000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/157544/6936358016995_2.jpg?v=638069064787500000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/157545/6936358016995_3.jpg?v=638069064792670000"
+   ],
+   "variantes": [
+    {
+     "sku": "6936358016995",
+     "opciones": {},
+     "precio": 405585.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 99999,
+     "url": "https://www.diamondcomputacion.com.ar/impresora-laser-multifuncion-pantum-m6559nw-wifi-monocromatica/p?skuId=468"
+    }
+   ]
+  },
+  {
+   "titulo": "Impresora Pantum P2509W WiFi Láser",
+   "url": "https://www.diamondcomputacion.com.ar/impresora-laser-pantum-p2509w/p",
+   "marca": "Pantum",
+   "categorias": [
+    "Impresoras",
+    "Laser"
+   ],
+   "descripcion": "Imprimí apuntes, formularios e informes con la Pantum P2509 W. Usa tecnología Láser.\n\nPantum P2509 W es una impresora láser monocromática para imprimir documentos en negro.\n\nSe puede conectar por Wi-Fi para recibir trabajos sin un cable entre la impresora y la computadora.\n\nMarca Pantum\n\nModelo P2509 W\n\nTecnología de impresión Láser\n\nFunciones Impresión\n\nImpresión a color/monocromática Monocromática\n\nConexiones de impresora USB, Wi-Fi\n\nConexión WiFi\n\nConectividad Wi-Fi",
+   "caracteristicas": {
+    "Alimentador automático de documentos (ADF)": "No",
+    "Capacidad de papel (hojas)": "150",
+    "Conexiones de impresora": "USB, Wi-Fi",
+    "Dúplex automático": "No",
+    "Funciones": "Impresión",
+    "Impresión a color/monocromática": "Monocromática",
+    "Modelo": "P2509W",
+    "Tecnología de impresión": "Láser",
+    "stockensucursal": "0",
+    "IVA": "10.5"
+   },
+   "precio_desde": 205300.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/157448/25092509_1.jpg?v=638069064294470000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/157449/25092509_2.jpg?v=639144572249830000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/157450/25092509_3.jpg?v=639144572250130000"
+   ],
+   "variantes": [
+    {
+     "sku": "25092509",
+     "opciones": {},
+     "precio": 205300.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 10,
+     "url": "https://www.diamondcomputacion.com.ar/impresora-laser-pantum-p2509w/p?skuId=464"
+    }
+   ]
+  },
+  {
+   "titulo": "Impresora Brother HL-1212W WiFi Láser",
+   "url": "https://www.diamondcomputacion.com.ar/impresora-laser-brother-hl1212w-wifi-monocromatica/p",
+   "marca": "Brother",
+   "categorias": [
+    "Impresoras",
+    "Laser"
+   ],
+   "descripcion": "Imprimí apuntes, formularios e informes con la Brother HL-1212 W. Usa tecnología Láser.\n\nBrother HL-1212 W imprime mediante tecnología láser.\n\nEntre sus funciones figuran impresión. Admite papel hasta Legal. La conexión Wi-Fi permite enviar trabajos de impresión de forma inalámbrica.\n\nMarca Brother\n\nModelo HL-1212 W\n\nTecnología de impresión Láser\n\nFunciones Impresión\n\nConexiones de impresora USB, Wi-Fi\n\nTamaño máximo de papel Legal\n\nConexión WiFi",
+   "caracteristicas": {
+    "Capacidad de papel (hojas)": "150",
+    "Conexiones de impresora": "USB, Wi-Fi",
+    "Formatos de papel admitidos": "A4, A5, B5, Carta, Legal",
+    "Funciones": "Impresión",
+    "Modelo": "HL-1212W",
+    "Resolución de impresión": "2400 x 600 dpi (HQ1200)",
+    "Tamaño máximo de papel": "Legal",
+    "Tecnología de impresión": "Láser",
+    "stockensucursal": "0",
+    "IVA": "10.5"
+   },
+   "precio_desde": 290100.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/157440/21212512_1.jpg?v=638069064265370000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/157441/21212512_2.jpg?v=639168718957600000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/157442/21212512_3.jpg?v=639168718958070000"
+   ],
+   "variantes": [
+    {
+     "sku": "21212512",
+     "opciones": {},
+     "precio": 290100.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 1,
+     "url": "https://www.diamondcomputacion.com.ar/impresora-laser-brother-hl1212w-wifi-monocromatica/p?skuId=463"
+    }
+   ]
+  },
+  {
+   "titulo": "Impresora HP 107w WiFi Láser",
+   "url": "https://www.diamondcomputacion.com.ar/impresora-laser-hp-107w-wifi/p",
+   "marca": "HP",
+   "categorias": [
+    "Impresoras",
+    "Laser"
+   ],
+   "descripcion": "HP 107w WiFi Láser. Entre sus funciones figuran impresión. La conexión Wi-Fi permite enviar trabajos de impresión de forma inalámbrica.\n\nMarca HP\n\nModelo 107w WiFi Láser\n\nFunciones Impresión\n\nConexiones de impresora USB, Wi-Fi\n\nConexión WiFi",
+   "caracteristicas": {
+    "Alimentador automático de documentos (ADF)": "No",
+    "Capacidad de papel (hojas)": "150",
+    "Conexiones de impresora": "USB, Wi-Fi",
+    "Dúplex automático": "No",
+    "Funciones": "Impresión",
+    "Modelo": "Laser 107w",
+    "Velocidad ISO de impresión (ppm)": "20",
+    "stockensucursal": "0",
+    "IVA": "10.5"
+   },
+   "precio_desde": 249300.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/157415/701478_1.jpg?v=638069064152400000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/157416/701478_2.jpg?v=638069064155270000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/157417/701478_3.jpg?v=638069064157770000"
+   ],
+   "variantes": [
+    {
+     "sku": "701478",
+     "opciones": {},
+     "precio": 249300.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 100,
+     "url": "https://www.diamondcomputacion.com.ar/impresora-laser-hp-107w-wifi/p?skuId=461"
+    }
+   ]
+  },
+  {
+   "titulo": "Impresora Brother HL-1200 Láser",
+   "url": "https://www.diamondcomputacion.com.ar/impresora-laser-brother-hl-1200-monocromatica/p",
+   "marca": "Brother",
+   "categorias": [
+    "Impresoras",
+    "Laser"
+   ],
+   "descripcion": "Imprimí apuntes, formularios e informes con la Brother HL-1200. Usa tecnología Láser.\n\nBrother HL-1200 imprime mediante tecnología láser.\n\nEntre sus funciones figuran impresión. Admite papel hasta Legal.\n\nMarca Brother\n\nModelo HL-1200\n\nTecnología de impresión Láser\n\nFunciones Impresión\n\nConexiones de impresora USB\n\nTamaño máximo de papel Legal",
+   "caracteristicas": {
+    "Capacidad de papel (hojas)": "150",
+    "Conexiones de impresora": "USB",
+    "Formatos de papel admitidos": "A4, A5, B5, Carta, Legal",
+    "Funciones": "Impresión",
+    "Modelo": "HL-1200",
+    "Resolución de impresión": "600 x 600 dpi; hasta 2400 x 600 dpi con mejora",
+    "Tamaño máximo de papel": "Legal",
+    "Tecnología de impresión": "Láser",
+    "stockensucursal": "0",
+    "IVA": "10.5"
+   },
+   "precio_desde": 218900.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/157372/21395_1.jpg?v=638069063968970000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/157373/21395_2.jpg?v=638069063972400000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/157374/21395_3.jpg?v=638069063975230000"
+   ],
+   "variantes": [
+    {
+     "sku": "21395",
+     "opciones": {},
+     "precio": 218900.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 10,
+     "url": "https://www.diamondcomputacion.com.ar/impresora-laser-brother-hl-1200-monocromatica/p?skuId=459"
+    }
+   ]
+  },
+  {
+   "titulo": "Mouse Pad Redragon Flick",
+   "url": "https://www.diamondcomputacion.com.ar/mouse-pad-redragon-flick/p",
+   "marca": "Redragon",
+   "categorias": [
+    "Perifericos",
+    "Mouse pad"
+   ],
+   "descripcion": "Redragon Flick. La superficie o estructura usa tela / goma.\n\nMarca Redragon\n\nModelo Flick\n\nMaterial Tela / Goma\n\nVariantes\n\nM (P030)\n\nL (P031)",
+   "caracteristicas": {
+    "Marca": "Redragon",
+    "Material": "Tela / Goma",
+    "IVA": "21%"
+   },
+   "precio_desde": 11000.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/157349/6950376779885_1.jpg?v=638069063852870000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/157350/6950376779885_2.jpg?v=639045965556530000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/157351/6950376779885_3.jpg?v=639045965556530000"
+   ],
+   "variantes": [
+    {
+     "sku": "6950376779885",
+     "opciones": {
+      "Tamaño": "M (P030)",
+      "stockensucursal": "0"
+     },
+     "precio": 11000.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 1,
+     "url": "https://www.diamondcomputacion.com.ar/mouse-pad-redragon-flick/p?skuId=456"
+    },
+    {
+     "sku": "6950376779892",
+     "opciones": {
+      "Tamaño": "L (P031)",
+      "stockensucursal": "0"
+     },
+     "precio": 19700.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 100,
+     "url": "https://www.diamondcomputacion.com.ar/mouse-pad-redragon-flick/p?skuId=457"
+    }
+   ]
+  },
+  {
+   "titulo": "Mouse Pad Logitech Desk Mat Studio Series Extra Grande",
+   "url": "https://www.diamondcomputacion.com.ar/mouse-pad-logitech-desk-mat-studio-series-extra-grande-gris/p",
+   "marca": "Logitech",
+   "categorias": [
+    "Perifericos",
+    "Mouse pad"
+   ],
+   "descripcion": "Dale al mouse una superficie propia con el Logitech Desk Mat Studio Series Extra Grande. Mide 70 x 30 x 0,2 cm y está hecho de Tela / Goma.\n\nLa superficie o estructura usa tela / goma.\n\nMarca Logitech\n\nModelo Desk Mat Studio Series Extra Grande\n\nTamaño L\n\nMedidas 70 x 30 x 0,2 cm\n\nMaterial Tela / Goma",
+   "caracteristicas": {
+    "Categoría de tamaño": "L",
+    "Marca": "Logitech",
+    "Material": "Tela / Goma",
+    "Tamaño": "L",
+    "Medidas": "70 x 30 x 0,2 cm",
+    "IVA": "21%"
+   },
+   "precio_desde": 49539.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/157305/97855171665_4.jpg?v=638069063659700000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/157306/97855171665_5.jpg?v=639045968592200000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/157307/97855171665_6.jpg?v=639045968592330000"
+   ],
+   "variantes": [
+    {
+     "sku": "97855171665",
+     "opciones": {
+      "stockensucursal": "0"
+     },
+     "precio": 49539.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 100,
+     "url": "https://www.diamondcomputacion.com.ar/mouse-pad-logitech-desk-mat-studio-series-extra-grande-gris/p?skuId=446"
+    }
+   ]
+  },
+  {
+   "titulo": "Mouse Pad Logitech Estudio Mediano",
+   "url": "https://www.diamondcomputacion.com.ar/mouse-pad-logitech-estudio-mediano-blue-grey/p",
+   "marca": "Logitech",
+   "categorias": [
+    "Perifericos",
+    "Mouse pad"
+   ],
+   "descripcion": "Dale al mouse una superficie propia con el Logitech Estudio Mediano. Mide 23 x 20 x 0,2 cm y está hecho de Tela / Goma.\n\nLa superficie o estructura usa tela / goma.\n\nMarca Logitech\n\nModelo Estudio Mediano\n\nTamaño S\n\nMedidas 23 x 20 x 0,2 cm\n\nMaterial Tela / Goma",
+   "caracteristicas": {
+    "Categoría de tamaño": "S",
+    "Marca": "Logitech",
+    "Material": "Tela / Goma",
+    "Tamaño": "S",
+    "Medidas": "23 x 20 x 0,2 cm",
+    "IVA": "21%"
+   },
+   "precio_desde": 22991.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/157294/97855169440_1.jpg?v=638069063607630000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/157295/97855169440_2.jpg?v=639045968932330000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/157296/97855169440_3.jpg?v=639045968932500000"
+   ],
+   "variantes": [
+    {
+     "sku": "97855169440",
+     "opciones": {
+      "stockensucursal": "0"
+     },
+     "precio": 22991.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 100,
+     "url": "https://www.diamondcomputacion.com.ar/mouse-pad-logitech-estudio-mediano-blue-grey/p?skuId=444"
     }
    ]
   },
