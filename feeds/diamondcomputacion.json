@@ -1,8 +1,8 @@
 {
  "tienda": "Diamond Computacion",
  "url": "https://www.diamondcomputacion.com.ar",
- "generado": "2026-12-07T06:40:38+00:00",
- "total": 1412,
+ "generado": "2026-12-07T09:05:16+00:00",
+ "total": 1413,
  "productos": [
   {
    "titulo": "Carry Disk Netmak NM-CASEAL 2.5\" SATA",
@@ -1402,7 +1402,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 99999,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/memoria-ram-ddr4-3200mhz-kingston/p?skuId=560"
     },
     {
@@ -9230,7 +9230,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/impresora-epson-ecotank-l3352-wifi-multifuncion/p?skuId=3504"
     }
    ]
@@ -14010,7 +14010,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/impresora-canon-pixma-g3110-multifuncion-sistema-continuo/p?skuId=3351"
     }
    ]
@@ -15148,7 +15148,7 @@
       "Color": "Azul Galáctico",
       "stockensucursal": "0"
      },
-     "precio": 39400.0,
+     "precio": 37000.0,
      "precio_anterior": null,
      "disponible": false,
      "preorden": false,
@@ -17353,7 +17353,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/memoria-ram-ddr4-3200mhz-raptor-legacy/p?skuId=3214"
     },
     {
@@ -53041,7 +53041,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/memoria-ram-ddr4-3200mhz-hiksemi-future-rgb/p?skuId=1239"
     },
     {
@@ -57780,7 +57780,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/cartucho-alt-hp-21-xl/p?skuId=817"
     }
    ]
@@ -57816,7 +57816,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/cartucho-alternativo-hp-122-xl/p?skuId=815"
     },
     {
@@ -58315,47 +58315,46 @@
    ]
   },
   {
-   "titulo": "SSD 120GB Netac SA500",
-   "url": "https://www.diamondcomputacion.com.ar/disco-solido-ssd-netac-sa500-120gb/p",
-   "marca": "Netac",
+   "titulo": "Water Cooler Redragon Liquid Dual CCW-300 RGB",
+   "url": "https://www.diamondcomputacion.com.ar/watercooler-rgb-redragon-liquid-dual/p",
+   "marca": "Redragon",
    "categorias": [
     "Componentes de PC",
-    "Discos Rígidos",
-    "Sólidos"
+    "Coolers",
+    "Procesador"
    ],
-   "descripcion": "Renová tu PC o notebook con el Netac SA500. Este SSD se instala en una bahía de 2,5 pulgadas y usa una conexión SATA III.\n\nNetac SA500 es un SSD interno en formato 2.5 pulgadas con interfaz SATA III de 120 GB.\n\nAlcanza hasta 500 MB/s en lectura y 400 MB/s en escritura. Puede alojar el sistema, programas o archivos.\n\nMarca Netac\n\nModelo SA500\n\nInterfaz SATA III\n\nFactor de forma 2.5 pulgadas\n\nCapacidad 120 GB\n\nMáxima velocidad de lectura 500 MB/s\n\nMáxima velocidad de escritura 400 MB/s\n\nDimensiones 100 x 69.85 x 7 mm",
+   "descripcion": "Refrigerá el procesador con el sistema líquido Redragon Liquid Dual CCW-300 RGB. Usa ventiladores de 120 x 120 x 25 mm.\n\nRedragon Liquid Dual CCW-300 RGB disipa el calor del procesador y es compatible con LGA1851 / LGA1700 / LGA1200 / AM5 / AM4.\n\nLa medida del ventilador es 120 x 120 x 25 mm. El ventilador gira a 800 - 1600 RPM. El modelo incorpora iluminación RGB.\n\nMarca Redragon\n\nModelo Liquid Dual CCW-300 RGB\n\nZócalo LGA1851 / LGA1700 / LGA1200 / AM5 / AM4\n\nTDP 140\n\nDimensión del ventilador 120 x 120 x 25 mm\n\nConexión PWM de 4 pines\n\nVelocidad del ventilador 800 - 1600 RPM\n\nNivel de ruido 26.92 dBA\n\nIluminación RGB",
    "caracteristicas": {
-    "Marca": "Netac",
-    "Interfaz": "SATA III",
-    "Garantía": "3 años",
-    "IVA": "10.5",
-    "Dimensiones": "100 x 69.85 x 7 mm",
-    "Factor de forma": "2.5 pulgadas",
-    "Máxima velocidad de lectura": "500MB/s",
-    "Máxima velocidad de escritura": "400MB/s",
-    "MTTF": "1.500.000 horas"
+    "Zocalo": "LGA1851 / LGA1700 / LGA1200 / AM5 / AM4",
+    "Material": "Aluminio",
+    "Dimensión del ventilador": "120 x 120 x 25 mm",
+    "Nivel de ruido": "26.92 dBA",
+    "IVA": "10.5%",
+    "Conexión": "PWM de 4 pines",
+    "TDP": "140",
+    "Velocidad del ventilador": "800 - 1600 RPM",
+    "Iluminación": "RGB"
    },
-   "precio_desde": 42000.0,
+   "precio_desde": 128100.0,
    "moneda": "ARS",
-   "disponible": false,
+   "disponible": true,
    "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/159587/50025120_1.jpg?v=638300437533130000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/159588/50025120_2.jpg?v=639294073957600000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/159589/50025120_3.jpg?v=639294073957670000"
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/158974/6950376781062_1.jpg?v=638174402578300000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/158975/6950376781062_2.jpg?v=639167786975900000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/158976/6950376781062_3.jpg?v=639167786976200000"
    ],
    "variantes": [
     {
-     "sku": "81101",
+     "sku": "6950376781062",
      "opciones": {
-      "Capacidad": "120GB",
       "stockensucursal": "0"
      },
-     "precio": 42000.0,
+     "precio": 128100.0,
      "precio_anterior": null,
-     "disponible": false,
+     "disponible": true,
      "preorden": false,
-     "stock": 0,
-     "url": "https://www.diamondcomputacion.com.ar/disco-solido-ssd-netac-sa500-120gb/p?skuId=953"
+     "stock": 1,
+     "url": "https://www.diamondcomputacion.com.ar/watercooler-rgb-redragon-liquid-dual/p?skuId=774"
     }
    ]
   },
@@ -59869,7 +59868,7 @@
       "Capacidad": "32GB Negro",
       "stockensucursal": "0"
      },
-     "precio": 12300.0,
+     "precio": 11300.0,
      "precio_anterior": null,
      "disponible": false,
      "preorden": false,
@@ -60124,7 +60123,7 @@
     "Cantidad de botones": "3",
     "Peso": "85 g"
    },
-   "precio_desde": 5700.0,
+   "precio_desde": 6055.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -60178,7 +60177,7 @@
       "Color": "Negro",
       "stockensucursal": "0"
      },
-     "precio": 5700.0,
+     "precio": 6100.0,
      "precio_anterior": null,
      "disponible": false,
      "preorden": false,
@@ -62853,6 +62852,51 @@
      "preorden": false,
      "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/teclado-genius-kb-118-negro/p?skuId=299"
+    }
+   ]
+  },
+  {
+   "titulo": "Motherboard Gigabyte H610M-S2H DDR4 LGA1700",
+   "url": "https://www.diamondcomputacion.com.ar/mother-gigabyte-h610m-s2h/p",
+   "marca": "Gigabyte",
+   "categorias": [
+    "Componentes de PC",
+    "Motherboards",
+    "Intel"
+   ],
+   "descripcion": "Armá tu PC con la Gigabyte H610 M-S2H. Admite procesadores para zócalo LGA1700 y memoria DDR4.\n\nArmá tu PC con la Gigabyte H610M-S2H, una placa madre con zócalo LGA1700 y chipset Intel® H610.\n\nTiene 2 ranuras para memorias DDR4.\n\nMarca Gigabyte\n\nModelo H610M-S2H\n\nZócalo LGA1700\n\nChipset Intel® H610\n\nDiseño Micro-ATX\n\nRAM DDR4\n\nSlots RAM 2\n\nInterfaz de almacenamiento 1x M.2, 4x SATA\n\nLAN 1 Ethernet Realtek de 1 Gb\n\nWireless No",
+   "caracteristicas": {
+    "Procesador": "Intel® Socket LGA1700 para procesadores Intel® Core™ de 13.ª generación y procesadores Intel® Core ™, Pentium® Gold y Celeron® de 12.ª generación* Compatible con la tecnología Intel® Turbo Boost 2.0 y la tecnología Intel® Turbo Boost Max 3.0",
+    "Chipset": "Intel® H610",
+    "RAM": "DDR4",
+    "LAN": "1 Ethernet Realtek de 1 Gb",
+    "Wireless": "No",
+    "Diseño": "Micro-ATX",
+    "Zocalo": "LGA1700",
+    "Slots RAM": "2",
+    "IVA": "10.5%",
+    "Interfaz de almacenamiento": "1x M.2, 4x SATA"
+   },
+   "precio_desde": 233500.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/156333/4719331830427_1.jpg?v=638013507106070000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/156334/4719331830427_2.jpg?v=639167807788600000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/156335/4719331830427_3.jpg?v=639167807788900000"
+   ],
+   "variantes": [
+    {
+     "sku": "4719331830427",
+     "opciones": {
+      "stockensucursal": "0"
+     },
+     "precio": 233500.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 1,
+     "url": "https://www.diamondcomputacion.com.ar/mother-gigabyte-h610m-s2h/p?skuId=266"
     }
    ]
   },
