@@ -16688,7 +16688,7 @@ Características:
     </item>
     <item>
       <g:id>1540-0</g:id>
-      <g:title>Cortina Mosquitero Netqueen Magnético Milhome</g:title>
+      <g:title>Cortina Mosquitero Netqueen Magnético MilGenial</g:title>
       <g:description>💨 Aire fresco sí, mosquitos no
 
 ⭐️ Dejá la puerta abierta sin que entren insectos, sin usar productos químicos ni cerrar el ambiente.
@@ -114076,17 +114076,117 @@ Características:
       <g:id>2235-1</g:id>
       <g:item_group_id>9759129272634</g:item_group_id>
       <g:title>Sombrilla de Playa 2m con Protección UV Calidad Superior - Azul</g:title>
-      <g:description>🏖️ Sombra amplia, protección real y comodidad todo el día
+      <g:description>.mg-sombrilla {
 
-.
+--mg-green: #0D8B48;
 
-La Sombrilla de Playa 2m con Protección UV es el accesorio ideal para disfrutar del verano sin preocuparte por el sol. Resistente, estable y con cobertura superior, te acompaña en playa, jardín o camping con máxima protección y estilo.
+--mg-text: #222222;
 
-➡️ ¿Por qué elegirla?
+--mg-secondary: #626262;
 
-✅ Diámetro de 2 metros: sombra amplia para toda la familia o para descansar con mayor comodidad. ✅ Protección UV de calidad superior: bloquea los rayos dañinos del sol y cuida tu piel durante horas. ✅ Materiales duraderos: tela resistente al sol y estructura firme para soportar viento y uso frecuente. ✅ Diseño estable: incluye puntal reforzado y sistema de anclaje seguro para distintos tipos de terreno. ✅ Liviana y fácil de transportar: ideal para llevar en el auto, a la playa o al parque. ✅ Estilo moderno: colores vibrantes y diseño atractivo que queda bien en cualquier entorno.
+--mg-light: #F5F6F5; font-family: 'Nunito', Arial, sans-serif; color: var(--mg-text); max-width: 950px; margin: 0 auto; line-height: 1.65; box-sizing: border-box;
 
-✨ Disfrutá el verano con sombra segura y estilo. Pedila hoy y creá tu propio refugio fresco donde sea que vayas.</g:description>
+}
+
+.mg-sombrilla *,
+
+.mg-sombrilla h2,
+
+.mg-sombrilla h3,
+
+/* ENCABEZADO PRINCIPAL */
+
+.mg-sombrilla.mg-hero h2 { font-size: clamp(29px, 4.6vw, 46px); font-weight: 900; letter-spacing: -1.4px; line-height: 1.16; max-width: 760px; margin: 0 auto 19px;
+
+.mg-sombrilla.mg-hero p { font-size: 17px; color: var(--mg-secondary); max-width: 640px; margin: 0 auto; line-height: 1.7;
+
+/* VIDEO CORREGIDO */
+
+.mg-sombrilla.mg-video-container { position: relative; width: 100%; max-width: 680px; margin: 0 auto 48px; overflow: hidden; border-radius: 16px; background: transparent; line-height: 0;
+
+.mg-sombrilla.mg-video-container video { display: block; width: 100%; height: auto; object-fit: contain; border: 0; outline: 0; margin: 0; padding: 0; pointer-events: none;
+
+/* BENEFICIOS DESTACADOS */
+
+.mg-sombrilla.mg-highlights { display: grid; grid-template-columns: repeat(3, 1fr); padding: 30px 16px; border-top: 1px solid #E5E7E5; border-bottom: 1px solid #E5E7E5;
+
+.mg-sombrilla.mg-highlight { display: flex; align-items: center; flex-direction: column; justify-content: center; text-align: center; padding: 4px 18px;
+
+.mg-sombrilla.mg-highlight +.mg-highlight { border-left: 1px solid #E5E7E5;
+
+.mg-sombrilla.mg-highlight svg { width: 32px; height: 32px; stroke: var(--mg-green); stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; fill: none; margin-bottom: 12px;
+
+.mg-sombrilla.mg-highlight strong { font-size: 17px; font-weight: 800; line-height: 1.25;
+
+.mg-sombrilla.mg-highlight span { font-size: 13px; color: var(--mg-secondary); margin-top: 5px;
+
+/* SECCIONES COMERCIALES */
+
+.mg-sombrilla.mg-section h3 { font-size: clamp(24px, 3.8vw, 34px); font-weight: 850; letter-spacing: -.7px; line-height: 1.25; margin-bottom: 15px;
+
+.mg-sombrilla.mg-section +.mg-section { border-top: 1px solid #EEEEEE;
+
+/* PROTECCIÓN UV */
+
+.mg-sombrilla.mg-protection { background: var(--mg-light); border-radius: 18px; text-align: center; padding: 45px 24px; margin: 0 0 8px;
+
+.mg-sombrilla.mg-protection-icon { width: 60px; height: 60px; margin: 0 auto 18px; display: flex; justify-content: center; align-items: center;
+
+.mg-sombrilla.mg-protection-icon svg { width: 48px; height: 48px; fill: none; stroke: var(--mg-green); stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round;
+
+.mg-sombrilla.mg-protection h3 { font-size: clamp(24px, 3.8vw, 34px); font-weight: 850; letter-spacing: -.7px; line-height: 1.25; margin-bottom: 15px;
+
+.mg-sombrilla.mg-protection p { font-size: 16px; color: var(--mg-secondary); max-width: 600px; margin: 0 auto;
+
+/* SISTEMA DE TIRABUZÓN */
+
+.mg-sombrilla.mg-anchor-steps { display: grid; grid-template-columns: repeat(3, 1fr); max-width: 620px; margin: 32px auto 0;
+
+.mg-sombrilla.mg-step:not(:last-child)::after { content: ""; position: absolute; top: 22px; left: calc(50% + 30px); width: calc(100% - 60px); height: 1px; background: #CEDBD3;
+
+.mg-sombrilla.mg-step-number { display: flex; align-items: center; justify-content: center; width: 44px; height: 44px; border: 1.5px solid var(--mg-green); border-radius: 50%; color: var(--mg-green); font-size: 18px; font-weight: 800; margin: 0 auto 12px;
+
+.mg-sombrilla.mg-step small { color: var(--mg-secondary); font-size: 12px; line-height: 1.4; display: block; margin-top: 4px;
+
+/* COLORES DISPONIBLES */
+
+.mg-sombrilla.mg-colors h3 { font-size: clamp(24px, 3.8vw, 32px); font-weight: 850; letter-spacing: -.6px; line-height: 1.25; margin-bottom: 12px;
+
+.mg-sombrilla.mg-color-list { display: flex; align-items: flex-start; justify-content: center; gap: 30px; margin-top: 28px;
+
+.mg-sombrilla.mg-color-dot { display: block; width: 43px; height: 43px; border-radius: 50%; border: 1px solid rgba(0,0,0,.08);
+
+/* ESPECIFICACIONES TÉCNICAS */
+
+.mg-sombrilla.mg-specs h3 { font-size: 25px; font-weight: 850; text-align: center; letter-spacing: -.5px; margin-bottom: 24px;
+
+.mg-sombrilla.mg-spec-row { display: flex; justify-content: space-between; align-items: center; gap: 20px; padding: 15px 0; border-bottom: 1px solid #DEE3DF;
+
+/* CIERRE EMOCIONAL */
+
+.mg-sombrilla.mg-closing h3 { font-size: clamp(25px, 4vw, 36px); line-height: 1.25; font-weight: 900; letter-spacing: -.8px; max-width: 600px; margin: 0 auto;
+
+/* ADAPTACIÓN MÓVIL */
+
+.mg-sombrilla.mg-video-container { margin-bottom: 32px; border-radius: 12px;
+
+.mg-sombrilla.mg-highlight strong { font-size: 13px;
+
+.mg-sombrilla.mg-highlight span { font-size: 11px; line-height: 1.4;
+
+.mg-sombrilla.mg-section p,
+
+.mg-sombrilla.mg-protection p,
+
+.mg-sombrilla.mg-anchor-steps { margin-top: 26px;
+
+.mg-sombrilla.mg-spec-label,
+
+Que el sol no decida cuándo termina tu día de playa.
+
+Disfrutá del verano con una sombra amplia, protección UV y la comodidad de tener tu propio espacio para descansar y compartir.
+
+2</g:description>
       <g:link>https://milgenialuruguay.com/products/sombrilla-2-metros-con-proteccion-uv-con-tirabuzon?variant=50372743856442</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/540_2_e1024c48-7c8e-4b58-b3b7-92e12ec06fa4.webp?v=1764696102</g:image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/323123sombrilla.jpg?v=1739216817</g:additional_image_link>
@@ -114102,22 +114202,152 @@ La Sombrilla de Playa 2m con Protección UV es el accesorio ideal para disfrutar
       <g:condition>new</g:condition>
       <g:product_type>Jardín</g:product_type>
       <g:color>Azul</g:color>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-sombrilla *</g:attribute_name><g:attribute_value>:before</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-sombrilla p { font-family</g:attribute_name><g:attribute_value>inherit; margin: 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-sombrilla.mg-green { color</g:attribute_name><g:attribute_value>var(--mg-green)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-sombrilla.mg-hero { text-align</g:attribute_name><g:attribute_value>center; padding: 42px 24px 30px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-sombrilla video</g:attribute_name><g:attribute_value>:-webkit-media-controls { display: none!important</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-sombrilla.mg-section { text-align</g:attribute_name><g:attribute_value>center; padding: 48px 24px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-sombrilla.mg-section p { font-size</g:attribute_name><g:attribute_value>16px; color: var(--mg-secondary); max-width: 630px; margin: 0 auto</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-sombrilla.mg-step { text-align</g:attribute_name><g:attribute_value>center; position: relative; padding: 0 8px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-sombrilla.mg-step strong { font-size</g:attribute_name><g:attribute_value>15px; font-weight: 800; display: block</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-sombrilla.mg-colors { text-align</g:attribute_name><g:attribute_value>center; padding: 45px 20px; border-top: 1px solid #E5E7E5</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-sombrilla.mg-colors p { color</g:attribute_name><g:attribute_value>var(--mg-secondary); font-size: 16px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-sombrilla.mg-color-item { display</g:attribute_name><g:attribute_value>flex; flex-direction: column; align-items: center; gap: 9px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-sombrilla.mg-color-item span</g:attribute_name><g:attribute_value>last-child { font-size: 13px; font-weight: 700</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-sombrilla.mg-specs { padding</g:attribute_name><g:attribute_value>38px 30px; background: var(--mg-light); border-radius: 16px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-sombrilla.mg-spec-row</g:attribute_name><g:attribute_value>last-child { border-bottom: none; padding-bottom: 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-sombrilla.mg-spec-label { color</g:attribute_name><g:attribute_value>var(--mg-secondary); font-size: 14px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-sombrilla.mg-spec-value { font-size</g:attribute_name><g:attribute_value>14px; font-weight: 800; text-align: right</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-sombrilla.mg-closing { text-align</g:attribute_name><g:attribute_value>center; padding: 48px 20px 38px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-sombrilla.mg-closing p { font-size</g:attribute_name><g:attribute_value>15px; color: var(--mg-secondary); margin-top: 14px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>@media screen and (max-width</g:attribute_name><g:attribute_value>600px) {</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-sombrilla.mg-hero { padding</g:attribute_name><g:attribute_value>38px 16px 25px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-sombrilla.mg-hero h2 { font-size</g:attribute_name><g:attribute_value>31px; letter-spacing: -.9px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-sombrilla.mg-hero p { font-size</g:attribute_name><g:attribute_value>15px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-sombrilla.mg-highlights { padding</g:attribute_name><g:attribute_value>24px 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-sombrilla.mg-highlight { padding</g:attribute_name><g:attribute_value>0 7px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-sombrilla.mg-highlight svg { width</g:attribute_name><g:attribute_value>28px; height: 28px; margin-bottom: 10px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-sombrilla.mg-section { padding</g:attribute_name><g:attribute_value>38px 16px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-sombrilla.mg-colors p { font-size</g:attribute_name><g:attribute_value>15px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-sombrilla.mg-protection { padding</g:attribute_name><g:attribute_value>38px 18px; border-radius: 14px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-sombrilla.mg-step { padding</g:attribute_name><g:attribute_value>0 5px</g:attribute_value></g:product_detail>
     </item>
     <item>
       <g:id>2235-2</g:id>
       <g:item_group_id>9759129272634</g:item_group_id>
       <g:title>Sombrilla de Playa 2m con Protección UV Calidad Superior - Roja</g:title>
-      <g:description>🏖️ Sombra amplia, protección real y comodidad todo el día
+      <g:description>.mg-sombrilla {
 
-.
+--mg-green: #0D8B48;
 
-La Sombrilla de Playa 2m con Protección UV es el accesorio ideal para disfrutar del verano sin preocuparte por el sol. Resistente, estable y con cobertura superior, te acompaña en playa, jardín o camping con máxima protección y estilo.
+--mg-text: #222222;
 
-➡️ ¿Por qué elegirla?
+--mg-secondary: #626262;
 
-✅ Diámetro de 2 metros: sombra amplia para toda la familia o para descansar con mayor comodidad. ✅ Protección UV de calidad superior: bloquea los rayos dañinos del sol y cuida tu piel durante horas. ✅ Materiales duraderos: tela resistente al sol y estructura firme para soportar viento y uso frecuente. ✅ Diseño estable: incluye puntal reforzado y sistema de anclaje seguro para distintos tipos de terreno. ✅ Liviana y fácil de transportar: ideal para llevar en el auto, a la playa o al parque. ✅ Estilo moderno: colores vibrantes y diseño atractivo que queda bien en cualquier entorno.
+--mg-light: #F5F6F5; font-family: 'Nunito', Arial, sans-serif; color: var(--mg-text); max-width: 950px; margin: 0 auto; line-height: 1.65; box-sizing: border-box;
 
-✨ Disfrutá el verano con sombra segura y estilo. Pedila hoy y creá tu propio refugio fresco donde sea que vayas.</g:description>
+}
+
+.mg-sombrilla *,
+
+.mg-sombrilla h2,
+
+.mg-sombrilla h3,
+
+/* ENCABEZADO PRINCIPAL */
+
+.mg-sombrilla.mg-hero h2 { font-size: clamp(29px, 4.6vw, 46px); font-weight: 900; letter-spacing: -1.4px; line-height: 1.16; max-width: 760px; margin: 0 auto 19px;
+
+.mg-sombrilla.mg-hero p { font-size: 17px; color: var(--mg-secondary); max-width: 640px; margin: 0 auto; line-height: 1.7;
+
+/* VIDEO CORREGIDO */
+
+.mg-sombrilla.mg-video-container { position: relative; width: 100%; max-width: 680px; margin: 0 auto 48px; overflow: hidden; border-radius: 16px; background: transparent; line-height: 0;
+
+.mg-sombrilla.mg-video-container video { display: block; width: 100%; height: auto; object-fit: contain; border: 0; outline: 0; margin: 0; padding: 0; pointer-events: none;
+
+/* BENEFICIOS DESTACADOS */
+
+.mg-sombrilla.mg-highlights { display: grid; grid-template-columns: repeat(3, 1fr); padding: 30px 16px; border-top: 1px solid #E5E7E5; border-bottom: 1px solid #E5E7E5;
+
+.mg-sombrilla.mg-highlight { display: flex; align-items: center; flex-direction: column; justify-content: center; text-align: center; padding: 4px 18px;
+
+.mg-sombrilla.mg-highlight +.mg-highlight { border-left: 1px solid #E5E7E5;
+
+.mg-sombrilla.mg-highlight svg { width: 32px; height: 32px; stroke: var(--mg-green); stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; fill: none; margin-bottom: 12px;
+
+.mg-sombrilla.mg-highlight strong { font-size: 17px; font-weight: 800; line-height: 1.25;
+
+.mg-sombrilla.mg-highlight span { font-size: 13px; color: var(--mg-secondary); margin-top: 5px;
+
+/* SECCIONES COMERCIALES */
+
+.mg-sombrilla.mg-section h3 { font-size: clamp(24px, 3.8vw, 34px); font-weight: 850; letter-spacing: -.7px; line-height: 1.25; margin-bottom: 15px;
+
+.mg-sombrilla.mg-section +.mg-section { border-top: 1px solid #EEEEEE;
+
+/* PROTECCIÓN UV */
+
+.mg-sombrilla.mg-protection { background: var(--mg-light); border-radius: 18px; text-align: center; padding: 45px 24px; margin: 0 0 8px;
+
+.mg-sombrilla.mg-protection-icon { width: 60px; height: 60px; margin: 0 auto 18px; display: flex; justify-content: center; align-items: center;
+
+.mg-sombrilla.mg-protection-icon svg { width: 48px; height: 48px; fill: none; stroke: var(--mg-green); stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round;
+
+.mg-sombrilla.mg-protection h3 { font-size: clamp(24px, 3.8vw, 34px); font-weight: 850; letter-spacing: -.7px; line-height: 1.25; margin-bottom: 15px;
+
+.mg-sombrilla.mg-protection p { font-size: 16px; color: var(--mg-secondary); max-width: 600px; margin: 0 auto;
+
+/* SISTEMA DE TIRABUZÓN */
+
+.mg-sombrilla.mg-anchor-steps { display: grid; grid-template-columns: repeat(3, 1fr); max-width: 620px; margin: 32px auto 0;
+
+.mg-sombrilla.mg-step:not(:last-child)::after { content: ""; position: absolute; top: 22px; left: calc(50% + 30px); width: calc(100% - 60px); height: 1px; background: #CEDBD3;
+
+.mg-sombrilla.mg-step-number { display: flex; align-items: center; justify-content: center; width: 44px; height: 44px; border: 1.5px solid var(--mg-green); border-radius: 50%; color: var(--mg-green); font-size: 18px; font-weight: 800; margin: 0 auto 12px;
+
+.mg-sombrilla.mg-step small { color: var(--mg-secondary); font-size: 12px; line-height: 1.4; display: block; margin-top: 4px;
+
+/* COLORES DISPONIBLES */
+
+.mg-sombrilla.mg-colors h3 { font-size: clamp(24px, 3.8vw, 32px); font-weight: 850; letter-spacing: -.6px; line-height: 1.25; margin-bottom: 12px;
+
+.mg-sombrilla.mg-color-list { display: flex; align-items: flex-start; justify-content: center; gap: 30px; margin-top: 28px;
+
+.mg-sombrilla.mg-color-dot { display: block; width: 43px; height: 43px; border-radius: 50%; border: 1px solid rgba(0,0,0,.08);
+
+/* ESPECIFICACIONES TÉCNICAS */
+
+.mg-sombrilla.mg-specs h3 { font-size: 25px; font-weight: 850; text-align: center; letter-spacing: -.5px; margin-bottom: 24px;
+
+.mg-sombrilla.mg-spec-row { display: flex; justify-content: space-between; align-items: center; gap: 20px; padding: 15px 0; border-bottom: 1px solid #DEE3DF;
+
+/* CIERRE EMOCIONAL */
+
+.mg-sombrilla.mg-closing h3 { font-size: clamp(25px, 4vw, 36px); line-height: 1.25; font-weight: 900; letter-spacing: -.8px; max-width: 600px; margin: 0 auto;
+
+/* ADAPTACIÓN MÓVIL */
+
+.mg-sombrilla.mg-video-container { margin-bottom: 32px; border-radius: 12px;
+
+.mg-sombrilla.mg-highlight strong { font-size: 13px;
+
+.mg-sombrilla.mg-highlight span { font-size: 11px; line-height: 1.4;
+
+.mg-sombrilla.mg-section p,
+
+.mg-sombrilla.mg-protection p,
+
+.mg-sombrilla.mg-anchor-steps { margin-top: 26px;
+
+.mg-sombrilla.mg-spec-label,
+
+Que el sol no decida cuándo termina tu día de playa.
+
+Disfrutá del verano con una sombra amplia, protección UV y la comodidad de tener tu propio espacio para descansar y compartir.
+
+2</g:description>
       <g:link>https://milgenialuruguay.com/products/sombrilla-2-metros-con-proteccion-uv-con-tirabuzon?variant=50372744511802</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/f1.jpg?v=1739216817</g:image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/323123sombrilla.jpg?v=1739216817</g:additional_image_link>
@@ -114133,22 +114363,152 @@ La Sombrilla de Playa 2m con Protección UV es el accesorio ideal para disfrutar
       <g:condition>new</g:condition>
       <g:product_type>Jardín</g:product_type>
       <g:color>Roja</g:color>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-sombrilla *</g:attribute_name><g:attribute_value>:before</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-sombrilla p { font-family</g:attribute_name><g:attribute_value>inherit; margin: 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-sombrilla.mg-green { color</g:attribute_name><g:attribute_value>var(--mg-green)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-sombrilla.mg-hero { text-align</g:attribute_name><g:attribute_value>center; padding: 42px 24px 30px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-sombrilla video</g:attribute_name><g:attribute_value>:-webkit-media-controls { display: none!important</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-sombrilla.mg-section { text-align</g:attribute_name><g:attribute_value>center; padding: 48px 24px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-sombrilla.mg-section p { font-size</g:attribute_name><g:attribute_value>16px; color: var(--mg-secondary); max-width: 630px; margin: 0 auto</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-sombrilla.mg-step { text-align</g:attribute_name><g:attribute_value>center; position: relative; padding: 0 8px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-sombrilla.mg-step strong { font-size</g:attribute_name><g:attribute_value>15px; font-weight: 800; display: block</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-sombrilla.mg-colors { text-align</g:attribute_name><g:attribute_value>center; padding: 45px 20px; border-top: 1px solid #E5E7E5</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-sombrilla.mg-colors p { color</g:attribute_name><g:attribute_value>var(--mg-secondary); font-size: 16px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-sombrilla.mg-color-item { display</g:attribute_name><g:attribute_value>flex; flex-direction: column; align-items: center; gap: 9px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-sombrilla.mg-color-item span</g:attribute_name><g:attribute_value>last-child { font-size: 13px; font-weight: 700</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-sombrilla.mg-specs { padding</g:attribute_name><g:attribute_value>38px 30px; background: var(--mg-light); border-radius: 16px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-sombrilla.mg-spec-row</g:attribute_name><g:attribute_value>last-child { border-bottom: none; padding-bottom: 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-sombrilla.mg-spec-label { color</g:attribute_name><g:attribute_value>var(--mg-secondary); font-size: 14px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-sombrilla.mg-spec-value { font-size</g:attribute_name><g:attribute_value>14px; font-weight: 800; text-align: right</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-sombrilla.mg-closing { text-align</g:attribute_name><g:attribute_value>center; padding: 48px 20px 38px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-sombrilla.mg-closing p { font-size</g:attribute_name><g:attribute_value>15px; color: var(--mg-secondary); margin-top: 14px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>@media screen and (max-width</g:attribute_name><g:attribute_value>600px) {</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-sombrilla.mg-hero { padding</g:attribute_name><g:attribute_value>38px 16px 25px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-sombrilla.mg-hero h2 { font-size</g:attribute_name><g:attribute_value>31px; letter-spacing: -.9px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-sombrilla.mg-hero p { font-size</g:attribute_name><g:attribute_value>15px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-sombrilla.mg-highlights { padding</g:attribute_name><g:attribute_value>24px 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-sombrilla.mg-highlight { padding</g:attribute_name><g:attribute_value>0 7px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-sombrilla.mg-highlight svg { width</g:attribute_name><g:attribute_value>28px; height: 28px; margin-bottom: 10px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-sombrilla.mg-section { padding</g:attribute_name><g:attribute_value>38px 16px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-sombrilla.mg-colors p { font-size</g:attribute_name><g:attribute_value>15px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-sombrilla.mg-protection { padding</g:attribute_name><g:attribute_value>38px 18px; border-radius: 14px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-sombrilla.mg-step { padding</g:attribute_name><g:attribute_value>0 5px</g:attribute_value></g:product_detail>
     </item>
     <item>
       <g:id>2235-3</g:id>
       <g:item_group_id>9759129272634</g:item_group_id>
       <g:title>Sombrilla de Playa 2m con Protección UV Calidad Superior - Bordo</g:title>
-      <g:description>🏖️ Sombra amplia, protección real y comodidad todo el día
+      <g:description>.mg-sombrilla {
 
-.
+--mg-green: #0D8B48;
 
-La Sombrilla de Playa 2m con Protección UV es el accesorio ideal para disfrutar del verano sin preocuparte por el sol. Resistente, estable y con cobertura superior, te acompaña en playa, jardín o camping con máxima protección y estilo.
+--mg-text: #222222;
 
-➡️ ¿Por qué elegirla?
+--mg-secondary: #626262;
 
-✅ Diámetro de 2 metros: sombra amplia para toda la familia o para descansar con mayor comodidad. ✅ Protección UV de calidad superior: bloquea los rayos dañinos del sol y cuida tu piel durante horas. ✅ Materiales duraderos: tela resistente al sol y estructura firme para soportar viento y uso frecuente. ✅ Diseño estable: incluye puntal reforzado y sistema de anclaje seguro para distintos tipos de terreno. ✅ Liviana y fácil de transportar: ideal para llevar en el auto, a la playa o al parque. ✅ Estilo moderno: colores vibrantes y diseño atractivo que queda bien en cualquier entorno.
+--mg-light: #F5F6F5; font-family: 'Nunito', Arial, sans-serif; color: var(--mg-text); max-width: 950px; margin: 0 auto; line-height: 1.65; box-sizing: border-box;
 
-✨ Disfrutá el verano con sombra segura y estilo. Pedila hoy y creá tu propio refugio fresco donde sea que vayas.</g:description>
+}
+
+.mg-sombrilla *,
+
+.mg-sombrilla h2,
+
+.mg-sombrilla h3,
+
+/* ENCABEZADO PRINCIPAL */
+
+.mg-sombrilla.mg-hero h2 { font-size: clamp(29px, 4.6vw, 46px); font-weight: 900; letter-spacing: -1.4px; line-height: 1.16; max-width: 760px; margin: 0 auto 19px;
+
+.mg-sombrilla.mg-hero p { font-size: 17px; color: var(--mg-secondary); max-width: 640px; margin: 0 auto; line-height: 1.7;
+
+/* VIDEO CORREGIDO */
+
+.mg-sombrilla.mg-video-container { position: relative; width: 100%; max-width: 680px; margin: 0 auto 48px; overflow: hidden; border-radius: 16px; background: transparent; line-height: 0;
+
+.mg-sombrilla.mg-video-container video { display: block; width: 100%; height: auto; object-fit: contain; border: 0; outline: 0; margin: 0; padding: 0; pointer-events: none;
+
+/* BENEFICIOS DESTACADOS */
+
+.mg-sombrilla.mg-highlights { display: grid; grid-template-columns: repeat(3, 1fr); padding: 30px 16px; border-top: 1px solid #E5E7E5; border-bottom: 1px solid #E5E7E5;
+
+.mg-sombrilla.mg-highlight { display: flex; align-items: center; flex-direction: column; justify-content: center; text-align: center; padding: 4px 18px;
+
+.mg-sombrilla.mg-highlight +.mg-highlight { border-left: 1px solid #E5E7E5;
+
+.mg-sombrilla.mg-highlight svg { width: 32px; height: 32px; stroke: var(--mg-green); stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; fill: none; margin-bottom: 12px;
+
+.mg-sombrilla.mg-highlight strong { font-size: 17px; font-weight: 800; line-height: 1.25;
+
+.mg-sombrilla.mg-highlight span { font-size: 13px; color: var(--mg-secondary); margin-top: 5px;
+
+/* SECCIONES COMERCIALES */
+
+.mg-sombrilla.mg-section h3 { font-size: clamp(24px, 3.8vw, 34px); font-weight: 850; letter-spacing: -.7px; line-height: 1.25; margin-bottom: 15px;
+
+.mg-sombrilla.mg-section +.mg-section { border-top: 1px solid #EEEEEE;
+
+/* PROTECCIÓN UV */
+
+.mg-sombrilla.mg-protection { background: var(--mg-light); border-radius: 18px; text-align: center; padding: 45px 24px; margin: 0 0 8px;
+
+.mg-sombrilla.mg-protection-icon { width: 60px; height: 60px; margin: 0 auto 18px; display: flex; justify-content: center; align-items: center;
+
+.mg-sombrilla.mg-protection-icon svg { width: 48px; height: 48px; fill: none; stroke: var(--mg-green); stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round;
+
+.mg-sombrilla.mg-protection h3 { font-size: clamp(24px, 3.8vw, 34px); font-weight: 850; letter-spacing: -.7px; line-height: 1.25; margin-bottom: 15px;
+
+.mg-sombrilla.mg-protection p { font-size: 16px; color: var(--mg-secondary); max-width: 600px; margin: 0 auto;
+
+/* SISTEMA DE TIRABUZÓN */
+
+.mg-sombrilla.mg-anchor-steps { display: grid; grid-template-columns: repeat(3, 1fr); max-width: 620px; margin: 32px auto 0;
+
+.mg-sombrilla.mg-step:not(:last-child)::after { content: ""; position: absolute; top: 22px; left: calc(50% + 30px); width: calc(100% - 60px); height: 1px; background: #CEDBD3;
+
+.mg-sombrilla.mg-step-number { display: flex; align-items: center; justify-content: center; width: 44px; height: 44px; border: 1.5px solid var(--mg-green); border-radius: 50%; color: var(--mg-green); font-size: 18px; font-weight: 800; margin: 0 auto 12px;
+
+.mg-sombrilla.mg-step small { color: var(--mg-secondary); font-size: 12px; line-height: 1.4; display: block; margin-top: 4px;
+
+/* COLORES DISPONIBLES */
+
+.mg-sombrilla.mg-colors h3 { font-size: clamp(24px, 3.8vw, 32px); font-weight: 850; letter-spacing: -.6px; line-height: 1.25; margin-bottom: 12px;
+
+.mg-sombrilla.mg-color-list { display: flex; align-items: flex-start; justify-content: center; gap: 30px; margin-top: 28px;
+
+.mg-sombrilla.mg-color-dot { display: block; width: 43px; height: 43px; border-radius: 50%; border: 1px solid rgba(0,0,0,.08);
+
+/* ESPECIFICACIONES TÉCNICAS */
+
+.mg-sombrilla.mg-specs h3 { font-size: 25px; font-weight: 850; text-align: center; letter-spacing: -.5px; margin-bottom: 24px;
+
+.mg-sombrilla.mg-spec-row { display: flex; justify-content: space-between; align-items: center; gap: 20px; padding: 15px 0; border-bottom: 1px solid #DEE3DF;
+
+/* CIERRE EMOCIONAL */
+
+.mg-sombrilla.mg-closing h3 { font-size: clamp(25px, 4vw, 36px); line-height: 1.25; font-weight: 900; letter-spacing: -.8px; max-width: 600px; margin: 0 auto;
+
+/* ADAPTACIÓN MÓVIL */
+
+.mg-sombrilla.mg-video-container { margin-bottom: 32px; border-radius: 12px;
+
+.mg-sombrilla.mg-highlight strong { font-size: 13px;
+
+.mg-sombrilla.mg-highlight span { font-size: 11px; line-height: 1.4;
+
+.mg-sombrilla.mg-section p,
+
+.mg-sombrilla.mg-protection p,
+
+.mg-sombrilla.mg-anchor-steps { margin-top: 26px;
+
+.mg-sombrilla.mg-spec-label,
+
+Que el sol no decida cuándo termina tu día de playa.
+
+Disfrutá del verano con una sombra amplia, protección UV y la comodidad de tener tu propio espacio para descansar y compartir.
+
+2</g:description>
       <g:link>https://milgenialuruguay.com/products/sombrilla-2-metros-con-proteccion-uv-con-tirabuzon?variant=50634375921978</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/540_1.webp?v=1739216512</g:image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/323123sombrilla.jpg?v=1739216817</g:additional_image_link>
@@ -114164,22 +114524,152 @@ La Sombrilla de Playa 2m con Protección UV es el accesorio ideal para disfrutar
       <g:condition>new</g:condition>
       <g:product_type>Jardín</g:product_type>
       <g:color>Bordo</g:color>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-sombrilla *</g:attribute_name><g:attribute_value>:before</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-sombrilla p { font-family</g:attribute_name><g:attribute_value>inherit; margin: 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-sombrilla.mg-green { color</g:attribute_name><g:attribute_value>var(--mg-green)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-sombrilla.mg-hero { text-align</g:attribute_name><g:attribute_value>center; padding: 42px 24px 30px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-sombrilla video</g:attribute_name><g:attribute_value>:-webkit-media-controls { display: none!important</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-sombrilla.mg-section { text-align</g:attribute_name><g:attribute_value>center; padding: 48px 24px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-sombrilla.mg-section p { font-size</g:attribute_name><g:attribute_value>16px; color: var(--mg-secondary); max-width: 630px; margin: 0 auto</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-sombrilla.mg-step { text-align</g:attribute_name><g:attribute_value>center; position: relative; padding: 0 8px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-sombrilla.mg-step strong { font-size</g:attribute_name><g:attribute_value>15px; font-weight: 800; display: block</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-sombrilla.mg-colors { text-align</g:attribute_name><g:attribute_value>center; padding: 45px 20px; border-top: 1px solid #E5E7E5</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-sombrilla.mg-colors p { color</g:attribute_name><g:attribute_value>var(--mg-secondary); font-size: 16px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-sombrilla.mg-color-item { display</g:attribute_name><g:attribute_value>flex; flex-direction: column; align-items: center; gap: 9px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-sombrilla.mg-color-item span</g:attribute_name><g:attribute_value>last-child { font-size: 13px; font-weight: 700</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-sombrilla.mg-specs { padding</g:attribute_name><g:attribute_value>38px 30px; background: var(--mg-light); border-radius: 16px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-sombrilla.mg-spec-row</g:attribute_name><g:attribute_value>last-child { border-bottom: none; padding-bottom: 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-sombrilla.mg-spec-label { color</g:attribute_name><g:attribute_value>var(--mg-secondary); font-size: 14px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-sombrilla.mg-spec-value { font-size</g:attribute_name><g:attribute_value>14px; font-weight: 800; text-align: right</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-sombrilla.mg-closing { text-align</g:attribute_name><g:attribute_value>center; padding: 48px 20px 38px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-sombrilla.mg-closing p { font-size</g:attribute_name><g:attribute_value>15px; color: var(--mg-secondary); margin-top: 14px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>@media screen and (max-width</g:attribute_name><g:attribute_value>600px) {</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-sombrilla.mg-hero { padding</g:attribute_name><g:attribute_value>38px 16px 25px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-sombrilla.mg-hero h2 { font-size</g:attribute_name><g:attribute_value>31px; letter-spacing: -.9px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-sombrilla.mg-hero p { font-size</g:attribute_name><g:attribute_value>15px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-sombrilla.mg-highlights { padding</g:attribute_name><g:attribute_value>24px 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-sombrilla.mg-highlight { padding</g:attribute_name><g:attribute_value>0 7px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-sombrilla.mg-highlight svg { width</g:attribute_name><g:attribute_value>28px; height: 28px; margin-bottom: 10px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-sombrilla.mg-section { padding</g:attribute_name><g:attribute_value>38px 16px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-sombrilla.mg-colors p { font-size</g:attribute_name><g:attribute_value>15px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-sombrilla.mg-protection { padding</g:attribute_name><g:attribute_value>38px 18px; border-radius: 14px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-sombrilla.mg-step { padding</g:attribute_name><g:attribute_value>0 5px</g:attribute_value></g:product_detail>
     </item>
     <item>
       <g:id>2235-4</g:id>
       <g:item_group_id>9759129272634</g:item_group_id>
       <g:title>Sombrilla de Playa 2m con Protección UV Calidad Superior - Verde</g:title>
-      <g:description>🏖️ Sombra amplia, protección real y comodidad todo el día
+      <g:description>.mg-sombrilla {
 
-.
+--mg-green: #0D8B48;
 
-La Sombrilla de Playa 2m con Protección UV es el accesorio ideal para disfrutar del verano sin preocuparte por el sol. Resistente, estable y con cobertura superior, te acompaña en playa, jardín o camping con máxima protección y estilo.
+--mg-text: #222222;
 
-➡️ ¿Por qué elegirla?
+--mg-secondary: #626262;
 
-✅ Diámetro de 2 metros: sombra amplia para toda la familia o para descansar con mayor comodidad. ✅ Protección UV de calidad superior: bloquea los rayos dañinos del sol y cuida tu piel durante horas. ✅ Materiales duraderos: tela resistente al sol y estructura firme para soportar viento y uso frecuente. ✅ Diseño estable: incluye puntal reforzado y sistema de anclaje seguro para distintos tipos de terreno. ✅ Liviana y fácil de transportar: ideal para llevar en el auto, a la playa o al parque. ✅ Estilo moderno: colores vibrantes y diseño atractivo que queda bien en cualquier entorno.
+--mg-light: #F5F6F5; font-family: 'Nunito', Arial, sans-serif; color: var(--mg-text); max-width: 950px; margin: 0 auto; line-height: 1.65; box-sizing: border-box;
 
-✨ Disfrutá el verano con sombra segura y estilo. Pedila hoy y creá tu propio refugio fresco donde sea que vayas.</g:description>
+}
+
+.mg-sombrilla *,
+
+.mg-sombrilla h2,
+
+.mg-sombrilla h3,
+
+/* ENCABEZADO PRINCIPAL */
+
+.mg-sombrilla.mg-hero h2 { font-size: clamp(29px, 4.6vw, 46px); font-weight: 900; letter-spacing: -1.4px; line-height: 1.16; max-width: 760px; margin: 0 auto 19px;
+
+.mg-sombrilla.mg-hero p { font-size: 17px; color: var(--mg-secondary); max-width: 640px; margin: 0 auto; line-height: 1.7;
+
+/* VIDEO CORREGIDO */
+
+.mg-sombrilla.mg-video-container { position: relative; width: 100%; max-width: 680px; margin: 0 auto 48px; overflow: hidden; border-radius: 16px; background: transparent; line-height: 0;
+
+.mg-sombrilla.mg-video-container video { display: block; width: 100%; height: auto; object-fit: contain; border: 0; outline: 0; margin: 0; padding: 0; pointer-events: none;
+
+/* BENEFICIOS DESTACADOS */
+
+.mg-sombrilla.mg-highlights { display: grid; grid-template-columns: repeat(3, 1fr); padding: 30px 16px; border-top: 1px solid #E5E7E5; border-bottom: 1px solid #E5E7E5;
+
+.mg-sombrilla.mg-highlight { display: flex; align-items: center; flex-direction: column; justify-content: center; text-align: center; padding: 4px 18px;
+
+.mg-sombrilla.mg-highlight +.mg-highlight { border-left: 1px solid #E5E7E5;
+
+.mg-sombrilla.mg-highlight svg { width: 32px; height: 32px; stroke: var(--mg-green); stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; fill: none; margin-bottom: 12px;
+
+.mg-sombrilla.mg-highlight strong { font-size: 17px; font-weight: 800; line-height: 1.25;
+
+.mg-sombrilla.mg-highlight span { font-size: 13px; color: var(--mg-secondary); margin-top: 5px;
+
+/* SECCIONES COMERCIALES */
+
+.mg-sombrilla.mg-section h3 { font-size: clamp(24px, 3.8vw, 34px); font-weight: 850; letter-spacing: -.7px; line-height: 1.25; margin-bottom: 15px;
+
+.mg-sombrilla.mg-section +.mg-section { border-top: 1px solid #EEEEEE;
+
+/* PROTECCIÓN UV */
+
+.mg-sombrilla.mg-protection { background: var(--mg-light); border-radius: 18px; text-align: center; padding: 45px 24px; margin: 0 0 8px;
+
+.mg-sombrilla.mg-protection-icon { width: 60px; height: 60px; margin: 0 auto 18px; display: flex; justify-content: center; align-items: center;
+
+.mg-sombrilla.mg-protection-icon svg { width: 48px; height: 48px; fill: none; stroke: var(--mg-green); stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round;
+
+.mg-sombrilla.mg-protection h3 { font-size: clamp(24px, 3.8vw, 34px); font-weight: 850; letter-spacing: -.7px; line-height: 1.25; margin-bottom: 15px;
+
+.mg-sombrilla.mg-protection p { font-size: 16px; color: var(--mg-secondary); max-width: 600px; margin: 0 auto;
+
+/* SISTEMA DE TIRABUZÓN */
+
+.mg-sombrilla.mg-anchor-steps { display: grid; grid-template-columns: repeat(3, 1fr); max-width: 620px; margin: 32px auto 0;
+
+.mg-sombrilla.mg-step:not(:last-child)::after { content: ""; position: absolute; top: 22px; left: calc(50% + 30px); width: calc(100% - 60px); height: 1px; background: #CEDBD3;
+
+.mg-sombrilla.mg-step-number { display: flex; align-items: center; justify-content: center; width: 44px; height: 44px; border: 1.5px solid var(--mg-green); border-radius: 50%; color: var(--mg-green); font-size: 18px; font-weight: 800; margin: 0 auto 12px;
+
+.mg-sombrilla.mg-step small { color: var(--mg-secondary); font-size: 12px; line-height: 1.4; display: block; margin-top: 4px;
+
+/* COLORES DISPONIBLES */
+
+.mg-sombrilla.mg-colors h3 { font-size: clamp(24px, 3.8vw, 32px); font-weight: 850; letter-spacing: -.6px; line-height: 1.25; margin-bottom: 12px;
+
+.mg-sombrilla.mg-color-list { display: flex; align-items: flex-start; justify-content: center; gap: 30px; margin-top: 28px;
+
+.mg-sombrilla.mg-color-dot { display: block; width: 43px; height: 43px; border-radius: 50%; border: 1px solid rgba(0,0,0,.08);
+
+/* ESPECIFICACIONES TÉCNICAS */
+
+.mg-sombrilla.mg-specs h3 { font-size: 25px; font-weight: 850; text-align: center; letter-spacing: -.5px; margin-bottom: 24px;
+
+.mg-sombrilla.mg-spec-row { display: flex; justify-content: space-between; align-items: center; gap: 20px; padding: 15px 0; border-bottom: 1px solid #DEE3DF;
+
+/* CIERRE EMOCIONAL */
+
+.mg-sombrilla.mg-closing h3 { font-size: clamp(25px, 4vw, 36px); line-height: 1.25; font-weight: 900; letter-spacing: -.8px; max-width: 600px; margin: 0 auto;
+
+/* ADAPTACIÓN MÓVIL */
+
+.mg-sombrilla.mg-video-container { margin-bottom: 32px; border-radius: 12px;
+
+.mg-sombrilla.mg-highlight strong { font-size: 13px;
+
+.mg-sombrilla.mg-highlight span { font-size: 11px; line-height: 1.4;
+
+.mg-sombrilla.mg-section p,
+
+.mg-sombrilla.mg-protection p,
+
+.mg-sombrilla.mg-anchor-steps { margin-top: 26px;
+
+.mg-sombrilla.mg-spec-label,
+
+Que el sol no decida cuándo termina tu día de playa.
+
+Disfrutá del verano con una sombra amplia, protección UV y la comodidad de tener tu propio espacio para descansar y compartir.
+
+2</g:description>
       <g:link>https://milgenialuruguay.com/products/sombrilla-2-metros-con-proteccion-uv-con-tirabuzon?variant=50634376151354</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/540_3.webp?v=1739216512</g:image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/323123sombrilla.jpg?v=1739216817</g:additional_image_link>
@@ -114195,6 +114685,36 @@ La Sombrilla de Playa 2m con Protección UV es el accesorio ideal para disfrutar
       <g:condition>new</g:condition>
       <g:product_type>Jardín</g:product_type>
       <g:color>Verde</g:color>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-sombrilla *</g:attribute_name><g:attribute_value>:before</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-sombrilla p { font-family</g:attribute_name><g:attribute_value>inherit; margin: 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-sombrilla.mg-green { color</g:attribute_name><g:attribute_value>var(--mg-green)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-sombrilla.mg-hero { text-align</g:attribute_name><g:attribute_value>center; padding: 42px 24px 30px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-sombrilla video</g:attribute_name><g:attribute_value>:-webkit-media-controls { display: none!important</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-sombrilla.mg-section { text-align</g:attribute_name><g:attribute_value>center; padding: 48px 24px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-sombrilla.mg-section p { font-size</g:attribute_name><g:attribute_value>16px; color: var(--mg-secondary); max-width: 630px; margin: 0 auto</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-sombrilla.mg-step { text-align</g:attribute_name><g:attribute_value>center; position: relative; padding: 0 8px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-sombrilla.mg-step strong { font-size</g:attribute_name><g:attribute_value>15px; font-weight: 800; display: block</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-sombrilla.mg-colors { text-align</g:attribute_name><g:attribute_value>center; padding: 45px 20px; border-top: 1px solid #E5E7E5</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-sombrilla.mg-colors p { color</g:attribute_name><g:attribute_value>var(--mg-secondary); font-size: 16px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-sombrilla.mg-color-item { display</g:attribute_name><g:attribute_value>flex; flex-direction: column; align-items: center; gap: 9px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-sombrilla.mg-color-item span</g:attribute_name><g:attribute_value>last-child { font-size: 13px; font-weight: 700</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-sombrilla.mg-specs { padding</g:attribute_name><g:attribute_value>38px 30px; background: var(--mg-light); border-radius: 16px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-sombrilla.mg-spec-row</g:attribute_name><g:attribute_value>last-child { border-bottom: none; padding-bottom: 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-sombrilla.mg-spec-label { color</g:attribute_name><g:attribute_value>var(--mg-secondary); font-size: 14px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-sombrilla.mg-spec-value { font-size</g:attribute_name><g:attribute_value>14px; font-weight: 800; text-align: right</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-sombrilla.mg-closing { text-align</g:attribute_name><g:attribute_value>center; padding: 48px 20px 38px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-sombrilla.mg-closing p { font-size</g:attribute_name><g:attribute_value>15px; color: var(--mg-secondary); margin-top: 14px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>@media screen and (max-width</g:attribute_name><g:attribute_value>600px) {</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-sombrilla.mg-hero { padding</g:attribute_name><g:attribute_value>38px 16px 25px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-sombrilla.mg-hero h2 { font-size</g:attribute_name><g:attribute_value>31px; letter-spacing: -.9px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-sombrilla.mg-hero p { font-size</g:attribute_name><g:attribute_value>15px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-sombrilla.mg-highlights { padding</g:attribute_name><g:attribute_value>24px 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-sombrilla.mg-highlight { padding</g:attribute_name><g:attribute_value>0 7px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-sombrilla.mg-highlight svg { width</g:attribute_name><g:attribute_value>28px; height: 28px; margin-bottom: 10px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-sombrilla.mg-section { padding</g:attribute_name><g:attribute_value>38px 16px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-sombrilla.mg-colors p { font-size</g:attribute_name><g:attribute_value>15px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-sombrilla.mg-protection { padding</g:attribute_name><g:attribute_value>38px 18px; border-radius: 14px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-sombrilla.mg-step { padding</g:attribute_name><g:attribute_value>0 5px</g:attribute_value></g:product_detail>
     </item>
     <item>
       <g:id>2152-0</g:id>
@@ -117705,7 +118225,7 @@ Te brindan seguridad en el uso diario, donde se presentan jalones o movimientos 
     </item>
     <item>
       <g:id>2108-0</g:id>
-      <g:title>Tabla Protectora de Acero Inoxidable Milhome</g:title>
+      <g:title>Tabla Protectora de Acero Inoxidable MilGenial</g:title>
       <g:description>@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800;900&amp;display=swap');
 
 .mg-acero {

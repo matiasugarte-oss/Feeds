@@ -1,7 +1,7 @@
 {
  "tienda": "Milgenialuruguay",
  "url": "https://milgenialuruguay.com",
- "generado": "2026-12-07T17:24:42+00:00",
+ "generado": "2026-12-07T18:27:05+00:00",
  "total": 1607,
  "productos": [
   {
@@ -6187,7 +6187,7 @@
    ]
   },
   {
-   "titulo": "Cortina Mosquitero Netqueen Magnético Milhome",
+   "titulo": "Cortina Mosquitero Netqueen Magnético MilGenial",
    "url": "https://milgenialuruguay.com/products/mosquitero-magnetico-netqueen",
    "marca": "MilGenial Uruguay",
    "categorias": [
@@ -47181,8 +47181,47 @@
    "categorias": [
     "Jardín"
    ],
-   "descripcion": "🏖️ Sombra amplia, protección real y comodidad todo el día\n\n.\n\nLa Sombrilla de Playa 2m con Protección UV es el accesorio ideal para disfrutar del verano sin preocuparte por el sol. Resistente, estable y con cobertura superior, te acompaña en playa, jardín o camping con máxima protección y estilo.\n\n➡️ ¿Por qué elegirla?\n\n✅ Diámetro de 2 metros: sombra amplia para toda la familia o para descansar con mayor comodidad. ✅ Protección UV de calidad superior: bloquea los rayos dañinos del sol y cuida tu piel durante horas. ✅ Materiales duraderos: tela resistente al sol y estructura firme para soportar viento y uso frecuente. ✅ Diseño estable: incluye puntal reforzado y sistema de anclaje seguro para distintos tipos de terreno. ✅ Liviana y fácil de transportar: ideal para llevar en el auto, a la playa o al parque. ✅ Estilo moderno: colores vibrantes y diseño atractivo que queda bien en cualquier entorno.\n\n✨ Disfrutá el verano con sombra segura y estilo. Pedila hoy y creá tu propio refugio fresco donde sea que vayas.",
-   "caracteristicas": {},
+   "descripcion": ".mg-sombrilla {\n\n--mg-green: #0D8B48;\n\n--mg-text: #222222;\n\n--mg-secondary: #626262;\n\n--mg-light: #F5F6F5; font-family: 'Nunito', Arial, sans-serif; color: var(--mg-text); max-width: 950px; margin: 0 auto; line-height: 1.65; box-sizing: border-box;\n\n}\n\n.mg-sombrilla *,\n\n.mg-sombrilla h2,\n\n.mg-sombrilla h3,\n\n/* ENCABEZADO PRINCIPAL */\n\n.mg-sombrilla.mg-hero h2 { font-size: clamp(29px, 4.6vw, 46px); font-weight: 900; letter-spacing: -1.4px; line-height: 1.16; max-width: 760px; margin: 0 auto 19px;\n\n.mg-sombrilla.mg-hero p { font-size: 17px; color: var(--mg-secondary); max-width: 640px; margin: 0 auto; line-height: 1.7;\n\n/* VIDEO CORREGIDO */\n\n.mg-sombrilla.mg-video-container { position: relative; width: 100%; max-width: 680px; margin: 0 auto 48px; overflow: hidden; border-radius: 16px; background: transparent; line-height: 0;\n\n.mg-sombrilla.mg-video-container video { display: block; width: 100%; height: auto; object-fit: contain; border: 0; outline: 0; margin: 0; padding: 0; pointer-events: none;\n\n/* BENEFICIOS DESTACADOS */\n\n.mg-sombrilla.mg-highlights { display: grid; grid-template-columns: repeat(3, 1fr); padding: 30px 16px; border-top: 1px solid #E5E7E5; border-bottom: 1px solid #E5E7E5;\n\n.mg-sombrilla.mg-highlight { display: flex; align-items: center; flex-direction: column; justify-content: center; text-align: center; padding: 4px 18px;\n\n.mg-sombrilla.mg-highlight +.mg-highlight { border-left: 1px solid #E5E7E5;\n\n.mg-sombrilla.mg-highlight svg { width: 32px; height: 32px; stroke: var(--mg-green); stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; fill: none; margin-bottom: 12px;\n\n.mg-sombrilla.mg-highlight strong { font-size: 17px; font-weight: 800; line-height: 1.25;\n\n.mg-sombrilla.mg-highlight span { font-size: 13px; color: var(--mg-secondary); margin-top: 5px;\n\n/* SECCIONES COMERCIALES */\n\n.mg-sombrilla.mg-section h3 { font-size: clamp(24px, 3.8vw, 34px); font-weight: 850; letter-spacing: -.7px; line-height: 1.25; margin-bottom: 15px;\n\n.mg-sombrilla.mg-section +.mg-section { border-top: 1px solid #EEEEEE;\n\n/* PROTECCIÓN UV */\n\n.mg-sombrilla.mg-protection { background: var(--mg-light); border-radius: 18px; text-align: center; padding: 45px 24px; margin: 0 0 8px;\n\n.mg-sombrilla.mg-protection-icon { width: 60px; height: 60px; margin: 0 auto 18px; display: flex; justify-content: center; align-items: center;\n\n.mg-sombrilla.mg-protection-icon svg { width: 48px; height: 48px; fill: none; stroke: var(--mg-green); stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round;\n\n.mg-sombrilla.mg-protection h3 { font-size: clamp(24px, 3.8vw, 34px); font-weight: 850; letter-spacing: -.7px; line-height: 1.25; margin-bottom: 15px;\n\n.mg-sombrilla.mg-protection p { font-size: 16px; color: var(--mg-secondary); max-width: 600px; margin: 0 auto;\n\n/* SISTEMA DE TIRABUZÓN */\n\n.mg-sombrilla.mg-anchor-steps { display: grid; grid-template-columns: repeat(3, 1fr); max-width: 620px; margin: 32px auto 0;\n\n.mg-sombrilla.mg-step:not(:last-child)::after { content: \"\"; position: absolute; top: 22px; left: calc(50% + 30px); width: calc(100% - 60px); height: 1px; background: #CEDBD3;\n\n.mg-sombrilla.mg-step-number { display: flex; align-items: center; justify-content: center; width: 44px; height: 44px; border: 1.5px solid var(--mg-green); border-radius: 50%; color: var(--mg-green); font-size: 18px; font-weight: 800; margin: 0 auto 12px;\n\n.mg-sombrilla.mg-step small { color: var(--mg-secondary); font-size: 12px; line-height: 1.4; display: block; margin-top: 4px;\n\n/* COLORES DISPONIBLES */\n\n.mg-sombrilla.mg-colors h3 { font-size: clamp(24px, 3.8vw, 32px); font-weight: 850; letter-spacing: -.6px; line-height: 1.25; margin-bottom: 12px;\n\n.mg-sombrilla.mg-color-list { display: flex; align-items: flex-start; justify-content: center; gap: 30px; margin-top: 28px;\n\n.mg-sombrilla.mg-color-dot { display: block; width: 43px; height: 43px; border-radius: 50%; border: 1px solid rgba(0,0,0,.08);\n\n/* ESPECIFICACIONES TÉCNICAS */\n\n.mg-sombrilla.mg-specs h3 { font-size: 25px; font-weight: 850; text-align: center; letter-spacing: -.5px; margin-bottom: 24px;\n\n.mg-sombrilla.mg-spec-row { display: flex; justify-content: space-between; align-items: center; gap: 20px; padding: 15px 0; border-bottom: 1px solid #DEE3DF;\n\n/* CIERRE EMOCIONAL */\n\n.mg-sombrilla.mg-closing h3 { font-size: clamp(25px, 4vw, 36px); line-height: 1.25; font-weight: 900; letter-spacing: -.8px; max-width: 600px; margin: 0 auto;\n\n/* ADAPTACIÓN MÓVIL */\n\n.mg-sombrilla.mg-video-container { margin-bottom: 32px; border-radius: 12px;\n\n.mg-sombrilla.mg-highlight strong { font-size: 13px;\n\n.mg-sombrilla.mg-highlight span { font-size: 11px; line-height: 1.4;\n\n.mg-sombrilla.mg-section p,\n\n.mg-sombrilla.mg-protection p,\n\n.mg-sombrilla.mg-anchor-steps { margin-top: 26px;\n\n.mg-sombrilla.mg-spec-label,\n\nQue el sol no decida cuándo termina tu día de playa.\n\nDisfrutá del verano con una sombra amplia, protección UV y la comodidad de tener tu propio espacio para descansar y compartir.\n\n2 metros\n\nSombra amplia\n\nProtección UV\n\nCobertura solar\n\nCon tirabuzón\n\nFácil instalación\n\nMás sombra.\n\nMás momentos juntos.\n\nSus 2 metros de diámetro te permiten disfrutar de un espacio amplio para compartir unos mates, descansar o pasar la tarde en familia.\n\nPorque los mejores momentos del verano se disfrutan juntos.\n\nDisfrutá del sol sin descuidar tu piel.\n\nSu tela con protección UV ayuda a reducir la exposición directa a los rayos solares, brindándote un espacio de sombra para disfrutar del aire libre.\n\nMenos esfuerzo para instalarla.\n\nMás tiempo para disfrutar.\n\nSu sistema de anclaje con tirabuzón facilita la instalación en la arena y proporciona una fijación más firme.\n\n1\n\nColocá\n\nSobre la arena\n\n2\n\nGirá\n\nPara fijar la base\n\n3\n\nDisfrutá\n\nDe tu espacio\n\nAdaptá la sombra a tu comodidad.\n\nSu sistema de altura regulable te permite ajustar la posición de la sombrilla según cómo prefieras disfrutar de tu descanso.\n\nLlevá tu sombra donde quieras.\n\nLiviana, práctica y fácil de transportar.\n\nIdeal para tus días de playa, escapadas de camping o tardes en el jardín.\n\nElegí tu color favorito.\n\nCuatro colores para acompañar tu verano.\n\nAzul\n\nRojo\n\nBordó\n\nVerde\n\nDiámetro\n\nProtección solar\n\nTela con protección UV\n\nSistema de anclaje\n\nTirabuzón\n\nAltura\n\nRegulable\n\nEstructura\n\nReforzada\n\nColores\n\nAzul, rojo, bordó y verde\n\nEste verano, preocupate menos y disfrutá más.\n\nTu lugar para descansar, compartir y disfrutar del verano.\n\n(function () { function initSombrillaVideos() { const videos = document.querySelectorAll(\n\n'.mg-sombrilla.mg-video-container video'\n\n); videos.forEach(function (video) { if (video.dataset.mgInitialized === 'true') { return;\n\n} video.dataset.mgInitialized = 'true'; video.muted = true; video.defaultMuted = true; video.volume = 0; video.loop = true; video.controls = false; video.playsInline = true; video.setAttribute('muted', ''); video.setAttribute('playsinline', ''); video.setAttribute('autoplay', ''); video.setAttribute('loop', ''); video.removeAttribute('controls'); function playVideo() { video.muted = true; const promise = video.play(); if (promise!== undefined) { promise.catch(function () {});\n\n} if ('IntersectionObserver' in window) { const observer = new IntersectionObserver( function (entries) { entries.forEach(function (entry) { if (entry.isIntersecting) { playVideo();\n\n} else { video.pause();\n\n});\n\n},\n\n); observer.observe(video);\n\n} else { playVideo();\n\n} if (document.readyState === 'loading') { document.addEventListener(\n\n'DOMContentLoaded', initSombrillaVideos\n\n);\n\n} else { initSombrillaVideos();\n\n} document.addEventListener(\n\n})();",
+   "caracteristicas": {
+    ".mg-sombrilla *": ":before,",
+    ".mg-sombrilla p { font-family": "inherit; margin: 0;",
+    ".mg-sombrilla.mg-green { color": "var(--mg-green);",
+    ".mg-sombrilla.mg-hero { text-align": "center; padding: 42px 24px 30px;",
+    ".mg-sombrilla video": ":-webkit-media-controls { display: none!important;",
+    ".mg-sombrilla.mg-section { text-align": "center; padding: 48px 24px;",
+    ".mg-sombrilla.mg-section p { font-size": "16px; color: var(--mg-secondary); max-width: 630px; margin: 0 auto;",
+    ".mg-sombrilla.mg-step { text-align": "center; position: relative; padding: 0 8px;",
+    ".mg-sombrilla.mg-step strong { font-size": "15px; font-weight: 800; display: block;",
+    ".mg-sombrilla.mg-colors { text-align": "center; padding: 45px 20px; border-top: 1px solid #E5E7E5;",
+    ".mg-sombrilla.mg-colors p { color": "var(--mg-secondary); font-size: 16px;",
+    ".mg-sombrilla.mg-color-item { display": "flex; flex-direction: column; align-items: center; gap: 9px;",
+    ".mg-sombrilla.mg-color-item span": "last-child { font-size: 13px; font-weight: 700;",
+    ".mg-sombrilla.mg-specs { padding": "38px 30px; background: var(--mg-light); border-radius: 16px;",
+    ".mg-sombrilla.mg-spec-row": "last-child { border-bottom: none; padding-bottom: 0;",
+    ".mg-sombrilla.mg-spec-label { color": "var(--mg-secondary); font-size: 14px;",
+    ".mg-sombrilla.mg-spec-value { font-size": "14px; font-weight: 800; text-align: right;",
+    ".mg-sombrilla.mg-closing { text-align": "center; padding: 48px 20px 38px;",
+    ".mg-sombrilla.mg-closing p { font-size": "15px; color: var(--mg-secondary); margin-top: 14px;",
+    "@media screen and (max-width": "600px) {",
+    ".mg-sombrilla.mg-hero { padding": "38px 16px 25px;",
+    ".mg-sombrilla.mg-hero h2 { font-size": "31px; letter-spacing: -.9px;",
+    ".mg-sombrilla.mg-hero p { font-size": "15px;",
+    ".mg-sombrilla.mg-highlights { padding": "24px 0;",
+    ".mg-sombrilla.mg-highlight { padding": "0 7px;",
+    ".mg-sombrilla.mg-highlight svg { width": "28px; height: 28px; margin-bottom: 10px;",
+    ".mg-sombrilla.mg-section { padding": "38px 16px;",
+    ".mg-sombrilla.mg-colors p { font-size": "15px;",
+    ".mg-sombrilla.mg-protection { padding": "38px 18px; border-radius: 14px;",
+    ".mg-sombrilla.mg-step { padding": "0 5px;",
+    ".mg-sombrilla.mg-step small { font-size": "11px;",
+    ".mg-sombrilla.mg-colors { padding": "38px 16px;",
+    ".mg-sombrilla.mg-color-list { gap": "22px;",
+    ".mg-sombrilla.mg-color-dot { width": "38px; height: 38px;",
+    ".mg-sombrilla.mg-specs h3 { font-size": "23px; margin-bottom: 16px;",
+    ".mg-sombrilla.mg-closing { padding": "48px 16px 38px;",
+    "{ threshold": "0.2",
+    "'shopify": "section:load', initSombrillaVideos"
+   },
    "precio_desde": 2990.0,
    "moneda": "UYU",
    "disponible": true,
@@ -49195,7 +49234,7 @@
    ]
   },
   {
-   "titulo": "Tabla Protectora de Acero Inoxidable Milhome",
+   "titulo": "Tabla Protectora de Acero Inoxidable MilGenial",
    "url": "https://milgenialuruguay.com/products/tabla-protectora-de-acero-inoxidable-para-cocina",
    "marca": "MilGenial Uruguay",
    "categorias": [
