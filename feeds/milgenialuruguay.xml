@@ -34936,39 +34936,115 @@ Dejar el producto en un lugar fresco, seco y fuera del alcance de los niños par
     <item>
       <g:id>1275-0</g:id>
       <g:title>Bidet Higiénico Adaptable a Inodoro WC</g:title>
-      <g:description>Accesorio práctico y conveniente que se puede instalar fácilmente en la mayoría de los inodoros existentes.
+      <g:description>#mg-bidet {
 
-Este dispositivo consta de una boquilla doble que se conecta a la tubería de agua y se puede ajustar para proporcionar dos corrientes de agua diferentes.
+--mg-green: #0D8B48;
 
-La boquilla doble del bidet desmontable ofrece versatilidad en cuanto a la intensidad y dirección del flujo de agua.
+--mg-text: #222222;
 
-Esto permite al usuario seleccionar entre una corriente suave y relajante para una limpieza suave o una corriente más fuerte para una limpieza más profunda y efectiva.
+--mg-muted: #626262;
 
-La instalación y desmontaje del bidet desmontable es sencillo, lo que lo convierte en una opción práctica para aquellos que desean disfrutar de los beneficios de un bidet sin realizar modificaciones permanentes en su baño.
+--mg-border: #E8E8E8; width: 100%; max-width: 920px; margin: 0 auto; padding: 38px 24px 48px; box-sizing: border-box; font-family: 'Nunito', sans-serif; color: var(--mg-text); background: #FFFFFF; line-height: 1.6;
 
-Incluye manual de montaje.
+}
 
-Accesorios Inlcuidos
+#mg-bidet h2,
 
-1 colilla
+#mg-bidet h3,
 
-1 bidet
+#mg-bidet.mg-title { font-size: clamp(27px, 4vw, 38px); font-weight: 600; line-height: 1.2; letter-spacing: -1.1px; color: var(--mg-text);
 
-Conector T
+#mg-bidet.mg-subtitle { margin-top: 12px; font-size: 16px; font-weight: 400; line-height: 1.65; color: var(--mg-muted);
 
-Teflon topes de altura</g:description>
+#mg-bidet.mg-media { width: 100%; max-width: 480px; margin: 0 auto; overflow: hidden; border-radius: 14px; background: #F6F6F6;
+
+#mg-bidet.mg-secondary-title { font-size: clamp(24px, 3.5vw, 31px); font-weight: 600; line-height: 1.25; letter-spacing: -0.7px; color: var(--mg-text);
+
+#mg-bidet.mg-benefit { display: flex; align-items: flex-start; gap: 18px; padding: 24px 0; border-bottom: 1px solid var(--mg-border);
+
+#mg-bidet.mg-icon { display: flex; align-items: center; justify-content: center; flex: 0 0 42px; width: 42px; height: 42px; color: var(--mg-green); background: #F0F8F3; border-radius: 12px;
+
+#mg-bidet.mg-icon svg { width: 23px; height: 23px; fill: none; stroke: currentColor; stroke-width: 1.65; stroke-linecap: round; stroke-linejoin: round;
+
+#mg-bidet.mg-benefit-content h3 { font-size: 18px; font-weight: 600; line-height: 1.35; color: var(--mg-text); margin-bottom: 5px;
+
+#mg-bidet.mg-benefit-content p { font-size: 15px; line-height: 1.6; color: var(--mg-muted);
+
+#mg-bidet.mg-reveal.mg-pending { opacity: 0; transform: translateY(16px); transition opacity 0.65s ease, transform 0.65s ease;
+
+#mg-bidet.mg-benefit-content h3 { font-size: 17px;
+
+#mg-bidet.mg-benefit-content p { font-size: 14px;
+
+#mg-bidet.mg-reveal.mg-pending,
+
+Convertí tu inodoro en un bidet.
+
+Disfrutá de la comodidad de higienizarte con agua directamente desde tu inodoro, sin necesidad de instalar otro sanitario.
+
+Regulá la intensidad del agua
+
+Seleccioná la salida de agua y ajustá la presión según tus preferencias.
+
+Dos boquillas de limpieza
+
+Elegí entre dos salidas de agua según tus necesidades de higiene personal.
+
+Sin ocupar espacio adicional
+
+Se instala debajo del asiento de tu inodoro, aprovechando el espacio que ya tenés en el baño.
+
+Conexión directa al agua
+
+Utiliza la toma de agua del baño para funcionar directamente desde tu inodoro.
+
+Accesorios de instalación incluidos
+
+Incluye los accesorios de conexión y un manual para realizar el montaje.
+
+(function () { const root = document.getElementById('mg-bidet'); if (!root || root.dataset.initialized === 'true') return; root.dataset.initialized = 'true'; const elements = root.querySelectorAll('.mg-reveal'); const reducedMotion = window.matchMedia(
+
+).matches; if (reducedMotion ||!('IntersectionObserver' in window)) { return;
+
+} const observer = new IntersectionObserver( function (entries) { entries.forEach(function (entry) { if (entry.isIntersecting) { entry.target.classList.add('mg-visible'); observer.unobserve(entry.target);
+
+});
+
+},
+
+); elements.forEach(function (element) { element.classList.add('mg-pending'); observer.observe(element);
+
+})();
+
+Características:
+- @import url('https: //fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700&amp;display=swap')
+- #mg-bidet * { box-sizing: border-box
+- #mg-bidet p { margin: 0; font-family: inherit; letter-spacing: normal; text-transform: none
+- #mg-bidet.mg-section { margin-bottom: 56px
+- #mg-bidet.mg-heading { text-align: center; max-width: 650px; margin: 0 auto 24px
+- #mg-bidet.mg-highlight { color: var(--mg-green)
+- #mg-bidet.mg-media img { display: block; width: 100%; height: auto; margin: 0; object-fit: contain
+- #mg-bidet.mg-benefits { max-width: 650px; margin: 0 auto
+- #mg-bidet.mg-benefit: last-child { border-bottom: none; padding-bottom: 0
+- #mg-bidet.mg-benefit-content { flex: 1; padding-top: 1px
+- #mg-bidet.mg-reveal.mg-visible { opacity: 1; transform: translateY(0)
+- @media (max-width: 600px) {
+- #mg-bidet { padding: 38px 16px 48px
+- #mg-bidet.mg-heading { margin-bottom: 20px
+- #mg-bidet.mg-title { font-size: 29px; letter-spacing: -0.8px
+- #mg-bidet.mg-subtitle { font-size: 15px; margin-top: 10px
+- #mg-bidet.mg-secondary-title { font-size: 25px
+- #mg-bidet.mg-media { max-width: 100%; border-radius: 12px
+- #mg-bidet.mg-benefit { gap: 13px; padding: 20px 0
+- #mg-bidet.mg-icon { width: 38px; height: 38px; flex-basis: 38px; border-radius: 10px
+- @media (prefers-reduced-motion: reduce) {
+- '(prefers-reduced-motion: reduce)'
+- { threshold: 0.08, rootMargin: '0px 0px -15px 0px'</g:description>
       <g:link>https://milgenialuruguay.com/products/bidet-con-adaptacion-para-water-doble-boquilla?variant=50165452603706</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/71d6f25303efcbad42355bf27782e4ea.jpg?v=1731103494</g:image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/9be3fd58c9dc7e320a3c4a72b39e830f.jpg?v=1731103497</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/3eb1b1102c2282c05b8676daa92a795c.jpg?v=1731103500</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/med_b8b3dda1-d569-44e8-b92f-4884a80dd094.jpg?v=1752185217</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/med_b88689b8-f7c2-490a-9d9f-ef47fcf30e48.jpg?v=1752325731</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/med_15dd0259-9a12-4d86-a274-47b07ef17e40.jpg?v=1752332745</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/med_b8fd358a-c393-416d-aede-e258093df168.jpg?v=1752333001</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/med_e6eb76f9-5553-4501-987e-06d21528de31.jpg?v=1752343511</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/med_d077496b-847a-476b-97f7-160c12d6bec8.jpg?v=1752415531</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/med_db66d344-dcf8-4daa-a354-91cfbe421775.jpg?v=1752534397</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/med_61ad8a65-93e6-42d5-b14d-600c082dee06.jpg?v=1746557220</g:additional_image_link>
       <g:availability>in_stock</g:availability>
       <g:price>2590.00 UYU</g:price>
       <g:sale_price>1790.00 UYU</g:sale_price>
@@ -34976,6 +35052,30 @@ Teflon topes de altura</g:description>
       <g:mpn>1275-0</g:mpn>
       <g:condition>new</g:condition>
       <g:product_type>Otros (Baño)</g:product_type>
+      <g:color>var(--mg-green)</g:color>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>@import url('https</g:attribute_name><g:attribute_value>//fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700&amp;display=swap')</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-bidet * { box-sizing</g:attribute_name><g:attribute_value>border-box</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-bidet p { margin</g:attribute_name><g:attribute_value>0; font-family: inherit; letter-spacing: normal; text-transform: none</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-bidet.mg-section { margin-bottom</g:attribute_name><g:attribute_value>56px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-bidet.mg-heading { text-align</g:attribute_name><g:attribute_value>center; max-width: 650px; margin: 0 auto 24px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-bidet.mg-highlight { color</g:attribute_name><g:attribute_value>var(--mg-green)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-bidet.mg-media img { display</g:attribute_name><g:attribute_value>block; width: 100%; height: auto; margin: 0; object-fit: contain</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-bidet.mg-benefits { max-width</g:attribute_name><g:attribute_value>650px; margin: 0 auto</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-bidet.mg-benefit</g:attribute_name><g:attribute_value>last-child { border-bottom: none; padding-bottom: 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-bidet.mg-benefit-content { flex</g:attribute_name><g:attribute_value>1; padding-top: 1px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-bidet.mg-reveal.mg-visible { opacity</g:attribute_name><g:attribute_value>1; transform: translateY(0)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>@media (max-width</g:attribute_name><g:attribute_value>600px) {</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-bidet { padding</g:attribute_name><g:attribute_value>38px 16px 48px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-bidet.mg-heading { margin-bottom</g:attribute_name><g:attribute_value>20px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-bidet.mg-title { font-size</g:attribute_name><g:attribute_value>29px; letter-spacing: -0.8px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-bidet.mg-subtitle { font-size</g:attribute_name><g:attribute_value>15px; margin-top: 10px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-bidet.mg-secondary-title { font-size</g:attribute_name><g:attribute_value>25px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-bidet.mg-media { max-width</g:attribute_name><g:attribute_value>100%; border-radius: 12px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-bidet.mg-benefit { gap</g:attribute_name><g:attribute_value>13px; padding: 20px 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-bidet.mg-icon { width</g:attribute_name><g:attribute_value>38px; height: 38px; flex-basis: 38px; border-radius: 10px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>@media (prefers-reduced-motion</g:attribute_name><g:attribute_value>reduce) {</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>'(prefers-reduced-motion</g:attribute_name><g:attribute_value>reduce)'</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>{ threshold</g:attribute_name><g:attribute_value>0.08, rootMargin: '0px 0px -15px 0px'</g:attribute_value></g:product_detail>
     </item>
     <item>
       <g:id>2994-0</g:id>
@@ -79355,23 +79455,116 @@ Medida: 5 m de largo x 4.5 cm de ancho</g:description>
     <item>
       <g:id>2462-0</g:id>
       <g:title>Papelera Slim de 10L con Tapa</g:title>
-      <g:description>🚮 La solución práctica para espacios reducidos.
+      <g:description>.mg-slim {
 
-¿Tenés poco espacio y necesitás una solución práctica?
+--mg-green: #0D8B48;
 
-La Papelera Slim de 10L con Tapa es ideal para mantener tu cocina, baño u oficina limpia y ordenada sin ocupar de más.
+--mg-dark: #222222;
 
-💡 ¿Por qué elegirla?.
+--mg-gray: #666666; font-family: 'Nunito', sans-serif; max-width: 960px; margin: 0 auto; padding: 48px 24px; color: var(--mg-dark); background: #ffffff; box-sizing: border-box;
 
-✅ Porta bolsa interno para evitar derrames o desbordes. ✅ Capacidad de 10L: justa para el uso diario. ✅ Fácil de vaciar y limpiar.
+}
 
-🔥 Simplificá la limpieza de tu casa con una papelera práctica y funcional. Pedila hoy mismo.</g:description>
+.mg-slim *,
+
+/* ENCABEZADO */
+
+.mg-slim-header h2 { font-family: inherit; font-size: clamp(28px, 4vw, 42px); font-weight: 600; line-height: 1.15; letter-spacing: -1.3px; margin: 0 0 16px; color: var(--mg-dark);
+
+.mg-slim-header p { max-width: 560px; margin: 0 auto; font-size: 17px; line-height: 1.65; font-weight: 400; color: var(--mg-gray);
+
+/* VIDEO DEMOSTRATIVO */
+
+.mg-slim-video { width: 100%; max-width: 740px; margin: 0 auto; overflow: hidden; border-radius: 14px; background: #f6f6f6; aspect-ratio: 16 / 9;
+
+.mg-slim-video video { display: block; width: 100%; height: 100%; object-fit: contain; margin: 0; pointer-events: none;
+
+/* BENEFICIOS */
+
+.mg-slim-benefits h3 { font-family: inherit; font-size: clamp(24px, 3vw, 30px); font-weight: 600; letter-spacing: -0.7px; line-height: 1.25; text-align: center; color: var(--mg-dark); margin: 0 0 30px;
+
+.mg-slim-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 32px; row-gap: 28px;
+
+.mg-slim-benefit { display: flex; align-items: flex-start; gap: 15px; padding: 0 0 24px; border-bottom: 1px solid #eaeaea;
+
+.mg-slim-icon { width: 43px; height: 43px; flex: 0 0 43px; display: flex; align-items: center; justify-content: center; border-radius: 12px; background: #edf7f1; color: var(--mg-green);
+
+.mg-slim-icon svg { width: 23px; height: 23px; fill: none; stroke: currentColor; stroke-width: 1.65; stroke-linecap: round; stroke-linejoin: round;
+
+.mg-slim-content h4 { font-family: inherit; font-size: 17px; font-weight: 600; line-height: 1.3; letter-spacing: -0.2px; color: var(--mg-dark); margin: 0 0 6px;
+
+/* ANIMACIONES */
+
+.mg-slim.mg-animated.mg-reveal { opacity: 0; transform: translateY(16px); transition opacity 0.65s ease, transform 0.65s ease; transition-delay: var(--delay, 0ms);
+
+.mg-slim.mg-animated.mg-reveal.mg-visible { opacity: 1; transform: translateY(0);
+
+/* MOBILE */
+
+El orden también cabe en los espacios pequeños.
+
+Aprovechá cada rincón de tu casa con una papelera diseñada para ocupar menos espacio y simplificar tu rutina.
+
+Pequeños detalles que hacen la diferencia.
+
+Aprovechá cada rincón
+
+Su diseño estrecho permite colocarla en esos espacios donde una papelera convencional ocupa demasiado lugar.
+
+La bolsa, siempre en su lugar
+
+Su sujetador interno ayuda a evitar que la bolsa se deslice hacia adentro mientras la usás.
+
+Residuos fuera de la vista
+
+Su tapa mantiene los residuos ocultos para que tus ambientes se vean más limpios y ordenados.
+
+10 litros de capacidad
+
+Un tamaño práctico para los residuos cotidianos del baño, la cocina o tu espacio de trabajo.
+
+(function () { function initSlimLanding() { document.querySelectorAll('.mg-slim').forEach(function (section) { if (section.dataset.initialized === 'true') return; section.dataset.initialized = 'true'; const video = section.querySelector('video'); if (video) { video.muted = true; video.defaultMuted = true; video.controls = false; const playVideo = function () { const playback = video.play(); if (playback &amp;&amp; typeof playback.catch === 'function') { playback.catch(function () {});
+
+}; video.addEventListener('loadeddata', playVideo, { once: true
+
+}); playVideo();
+
+} const reducedMotion = window.matchMedia(
+
+).matches; if ('IntersectionObserver' in window &amp;&amp;!reducedMotion) { section.classList.add('mg-animated'); const observer = new IntersectionObserver(function (entries) { entries.forEach(function (entry) { if (entry.isIntersecting) { entry.target.classList.add('mg-visible'); observer.unobserve(entry.target);
+
+});
+
+}); section.querySelectorAll('.mg-reveal').forEach(function (element) { observer.observe(element);
+
+} initSlimLanding(); if (document.readyState === 'loading') { document.addEventListener('DOMContentLoaded', initSlimLanding);
+
+})();
+
+Características:
+- @import url('https: //fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700&amp;display=swap')
+- .mg-slim *: :before
+- .mg-slim-header { max-width: 700px; margin: 0 auto 28px; text-align: center
+- .mg-slim-header h2 span { color: var(--mg-green)
+- .mg-slim-benefits { max-width: 740px; margin: 48px auto 0
+- .mg-slim-content p { font-size: 15px; font-weight: 400; line-height: 1.6; color: var(--mg-gray); margin: 0
+- @media (max-width: 600px) {
+- .mg-slim { padding: 38px 16px 48px
+- .mg-slim-header { margin-bottom: 24px
+- .mg-slim-header h2 { font-size: 30px; line-height: 1.18; letter-spacing: -0.8px; margin-bottom: 12px
+- .mg-slim-header p { font-size: 15px; line-height: 1.6
+- .mg-slim-video { border-radius: 10px
+- .mg-slim-benefits { margin-top: 38px
+- .mg-slim-benefits h3 { font-size: 25px; margin-bottom: 26px
+- .mg-slim-grid { grid-template-columns: 1fr; gap: 20px
+- .mg-slim-benefit { gap: 14px; padding-bottom: 20px
+- .mg-slim-content h4 { font-size: 17px
+- .mg-slim-benefit: last-child { bo</g:description>
       <g:link>https://milgenialuruguay.com/products/papelera-slim-de-15l-con-tapa-y-porta-bolsa?variant=51515076280634</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/1_1_11zon_039195d5-0262-4bd0-a67d-7b4a08bb45c2.webp?v=1751632192</g:image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/2_2_11zon_049eeed9-62db-4bda-be4c-8a36181f2227.webp?v=1751632192</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/5_5_11zon_a74e7c11-bbc4-4516-981c-8d4af5d139a7.webp?v=1751633037</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/3_3_11zon_a5fad549-3d4f-48b1-914d-12c5f498cc97.webp?v=1751633037</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/4_4_11zon_34b6a84b-8efb-42fe-b62b-d9af9c019a6f.webp?v=1751633037</g:additional_image_link>
+      <g:image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/portada_fd54009e-fc82-4f80-b16a-9bb30ae2c7ec.png?v=1796755810</g:image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo1_79b8cc49-ae83-4688-9822-524e9dbc4e53.png?v=1796755810</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo2_7924d6b6-5488-4e51-8aef-d59589fa984c.png?v=1796755810</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo3_f6778660-786c-41a0-97de-f75e9552ed6b.png?v=1796755810</g:additional_image_link>
       <g:availability>in_stock</g:availability>
       <g:price>1090.00 UYU</g:price>
       <g:sale_price>990.00 UYU</g:sale_price>
@@ -79380,6 +79573,30 @@ La Papelera Slim de 10L con Tapa es ideal para mantener tu cocina, baño u ofici
       <g:mpn>2462-0</g:mpn>
       <g:condition>new</g:condition>
       <g:product_type>Gravado Tasa Básica</g:product_type>
+      <g:color>var(--mg-green)</g:color>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>@import url('https</g:attribute_name><g:attribute_value>//fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700&amp;display=swap')</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-slim *</g:attribute_name><g:attribute_value>:before</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-slim-header { max-width</g:attribute_name><g:attribute_value>700px; margin: 0 auto 28px; text-align: center</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-slim-header h2 span { color</g:attribute_name><g:attribute_value>var(--mg-green)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-slim-benefits { max-width</g:attribute_name><g:attribute_value>740px; margin: 48px auto 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-slim-content p { font-size</g:attribute_name><g:attribute_value>15px; font-weight: 400; line-height: 1.6; color: var(--mg-gray); margin: 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>@media (max-width</g:attribute_name><g:attribute_value>600px) {</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-slim { padding</g:attribute_name><g:attribute_value>38px 16px 48px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-slim-header { margin-bottom</g:attribute_name><g:attribute_value>24px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-slim-header h2 { font-size</g:attribute_name><g:attribute_value>30px; line-height: 1.18; letter-spacing: -0.8px; margin-bottom: 12px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-slim-header p { font-size</g:attribute_name><g:attribute_value>15px; line-height: 1.6</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-slim-video { border-radius</g:attribute_name><g:attribute_value>10px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-slim-benefits { margin-top</g:attribute_name><g:attribute_value>38px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-slim-benefits h3 { font-size</g:attribute_name><g:attribute_value>25px; margin-bottom: 26px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-slim-grid { grid-template-columns</g:attribute_name><g:attribute_value>1fr; gap: 20px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-slim-benefit { gap</g:attribute_name><g:attribute_value>14px; padding-bottom: 20px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-slim-content h4 { font-size</g:attribute_name><g:attribute_value>17px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-slim-benefit</g:attribute_name><g:attribute_value>last-child { border-bottom: none; padding-bottom: 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>@media (prefers-reduced-motion</g:attribute_name><g:attribute_value>reduce) {</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-slim.mg-animated.mg-reveal { opacity</g:attribute_name><g:attribute_value>1; transform: none; transition: none</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>'(prefers-reduced-motion</g:attribute_name><g:attribute_value>reduce)'</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>}, { threshold</g:attribute_name><g:attribute_value>0.12</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>} document.addEventListener('shopify</g:attribute_name><g:attribute_value>section:load', initSlimLanding)</g:attribute_value></g:product_detail>
     </item>
     <item>
       <g:id>2445-0</g:id>
@@ -93014,15 +93231,11 @@ MEDIDAS ANIMADAS
 
 #mg-pillow.mg-height-line::after { content: ''; position: absolute; left: -4px; width: 9px; height: 1.5</g:description>
       <g:link>https://milgenialuruguay.com/products/protector-pillow-para-colchon-super-suave?variant=50586436698426</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/2plazas_2_11zon.webp?v=1772634927</g:image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/port-2_3351c409-70e1-4fc5-a1df-2489e036afca.jpg?v=1772634927</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/port-1_ec25c334-4cc2-4745-abdb-829f10a66e73.jpg?v=1772634927</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/port-3_568633a2-2147-4757-b542-8333636db989.jpg?v=1772634927</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/port-2_747402b1-36ca-4d76-beff-0e6ac61f2c0f.jpg?v=1772634927</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/port-1_609471ce-2dd7-40ad-bbb5-d47b47c8f9bc.jpg?v=1772634927</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/c2_8dd2494b-7a80-4935-ab29-9ead7a86b2e7.jpg?v=1772634927</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/c4_cd220b36-96ec-475c-a8b9-1ec60d0efa49.jpg?v=1772634927</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/c3_8ea3681a-d27e-417d-8e12-34faf0ec7053.jpg?v=1772634927</g:additional_image_link>
+      <g:image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/portada_4ae7d8a2-52da-4d28-bf78-3ade4aeb5602.png?v=1796756841</g:image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo2_3bc77214-1b31-4017-aaa6-4acc3601a520.png?v=1796756440</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo4_78d2114c-7f1d-46d9-95d7-37f9da199157.png?v=1796756440</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo3_77f8b9ca-ca46-4e89-88d6-a03c8fd36cd9.png?v=1796756440</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo5_338fcd84-e0c5-436d-880a-f8417b89c2c6.png?v=1796756439</g:additional_image_link>
       <g:availability>in_stock</g:availability>
       <g:price>1890.00 UYU</g:price>
       <g:sale_price>1690.00 UYU</g:sale_price>
@@ -93209,15 +93422,11 @@ MEDIDAS ANIMADAS
 
 #mg-pillow.mg-height-line::after { content: ''; position: absolute; left: -4px; width: 9px; height: 1.5</g:description>
       <g:link>https://milgenialuruguay.com/products/protector-pillow-para-colchon-super-suave?variant=50586437091642</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/2plazas_2_11zon.webp?v=1772634927</g:image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/port-2_3351c409-70e1-4fc5-a1df-2489e036afca.jpg?v=1772634927</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/port-1_ec25c334-4cc2-4745-abdb-829f10a66e73.jpg?v=1772634927</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/port-3_568633a2-2147-4757-b542-8333636db989.jpg?v=1772634927</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/port-2_747402b1-36ca-4d76-beff-0e6ac61f2c0f.jpg?v=1772634927</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/port-1_609471ce-2dd7-40ad-bbb5-d47b47c8f9bc.jpg?v=1772634927</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/c2_8dd2494b-7a80-4935-ab29-9ead7a86b2e7.jpg?v=1772634927</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/c4_cd220b36-96ec-475c-a8b9-1ec60d0efa49.jpg?v=1772634927</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/c3_8ea3681a-d27e-417d-8e12-34faf0ec7053.jpg?v=1772634927</g:additional_image_link>
+      <g:image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/portada_4ae7d8a2-52da-4d28-bf78-3ade4aeb5602.png?v=1796756841</g:image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo2_3bc77214-1b31-4017-aaa6-4acc3601a520.png?v=1796756440</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo4_78d2114c-7f1d-46d9-95d7-37f9da199157.png?v=1796756440</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo3_77f8b9ca-ca46-4e89-88d6-a03c8fd36cd9.png?v=1796756440</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo5_338fcd84-e0c5-436d-880a-f8417b89c2c6.png?v=1796756439</g:additional_image_link>
       <g:availability>in_stock</g:availability>
       <g:price>1990.00 UYU</g:price>
       <g:sale_price>1790.00 UYU</g:sale_price>
@@ -93404,15 +93613,11 @@ MEDIDAS ANIMADAS
 
 #mg-pillow.mg-height-line::after { content: ''; position: absolute; left: -4px; width: 9px; height: 1.5</g:description>
       <g:link>https://milgenialuruguay.com/products/protector-pillow-para-colchon-super-suave?variant=51514927743290</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/2plazas_2_11zon.webp?v=1772634927</g:image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/port-2_3351c409-70e1-4fc5-a1df-2489e036afca.jpg?v=1772634927</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/port-1_ec25c334-4cc2-4745-abdb-829f10a66e73.jpg?v=1772634927</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/port-3_568633a2-2147-4757-b542-8333636db989.jpg?v=1772634927</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/port-2_747402b1-36ca-4d76-beff-0e6ac61f2c0f.jpg?v=1772634927</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/port-1_609471ce-2dd7-40ad-bbb5-d47b47c8f9bc.jpg?v=1772634927</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/c2_8dd2494b-7a80-4935-ab29-9ead7a86b2e7.jpg?v=1772634927</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/c4_cd220b36-96ec-475c-a8b9-1ec60d0efa49.jpg?v=1772634927</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/c3_8ea3681a-d27e-417d-8e12-34faf0ec7053.jpg?v=1772634927</g:additional_image_link>
+      <g:image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/portada_4ae7d8a2-52da-4d28-bf78-3ade4aeb5602.png?v=1796756841</g:image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo2_3bc77214-1b31-4017-aaa6-4acc3601a520.png?v=1796756440</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo4_78d2114c-7f1d-46d9-95d7-37f9da199157.png?v=1796756440</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo3_77f8b9ca-ca46-4e89-88d6-a03c8fd36cd9.png?v=1796756440</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo5_338fcd84-e0c5-436d-880a-f8417b89c2c6.png?v=1796756439</g:additional_image_link>
       <g:availability>in_stock</g:availability>
       <g:price>1990.00 UYU</g:price>
       <g:sale_price>1890.00 UYU</g:sale_price>
@@ -93599,15 +93804,11 @@ MEDIDAS ANIMADAS
 
 #mg-pillow.mg-height-line::after { content: ''; position: absolute; left: -4px; width: 9px; height: 1.5</g:description>
       <g:link>https://milgenialuruguay.com/products/protector-pillow-para-colchon-super-suave?variant=51514931478842</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/2plazas_2_11zon.webp?v=1772634927</g:image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/port-2_3351c409-70e1-4fc5-a1df-2489e036afca.jpg?v=1772634927</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/port-1_ec25c334-4cc2-4745-abdb-829f10a66e73.jpg?v=1772634927</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/port-3_568633a2-2147-4757-b542-8333636db989.jpg?v=1772634927</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/port-2_747402b1-36ca-4d76-beff-0e6ac61f2c0f.jpg?v=1772634927</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/port-1_609471ce-2dd7-40ad-bbb5-d47b47c8f9bc.jpg?v=1772634927</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/c2_8dd2494b-7a80-4935-ab29-9ead7a86b2e7.jpg?v=1772634927</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/c4_cd220b36-96ec-475c-a8b9-1ec60d0efa49.jpg?v=1772634927</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/c3_8ea3681a-d27e-417d-8e12-34faf0ec7053.jpg?v=1772634927</g:additional_image_link>
+      <g:image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/portada_4ae7d8a2-52da-4d28-bf78-3ade4aeb5602.png?v=1796756841</g:image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo2_3bc77214-1b31-4017-aaa6-4acc3601a520.png?v=1796756440</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo4_78d2114c-7f1d-46d9-95d7-37f9da199157.png?v=1796756440</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo3_77f8b9ca-ca46-4e89-88d6-a03c8fd36cd9.png?v=1796756440</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo5_338fcd84-e0c5-436d-880a-f8417b89c2c6.png?v=1796756439</g:additional_image_link>
       <g:availability>in_stock</g:availability>
       <g:price>2190.00 UYU</g:price>
       <g:sale_price>1990.00 UYU</g:sale_price>
@@ -158586,7 +158787,7 @@ Regalales un lugar solo para ellos. Pedilo hoy</g:description>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/peluche-panda2.webp?v=1731082371</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/peluche-unicornio.webp?v=1731082374</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/peluche-beige.webp?v=1731082379</g:additional_image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>1690.00 UYU</g:price>
       <g:sale_price>1190.00 UYU</g:sale_price>
       <g:brand>Mil Genial Uruguay</g:brand>
@@ -161594,7 +161795,7 @@ Transformá tus viajes en experiencias cómodas. Tu espalda te lo va a agradecer
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/img4_201fc9e9-0e08-4ac6-8b1f-94b05c2f09d9.webp?v=1749825258</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/nueva_1.jpg?v=1780495995</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/nueva_2.jpg?v=1780495995</g:additional_image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>1390.00 UYU</g:price>
       <g:sale_price>490.00 UYU</g:sale_price>
       <g:brand>Mil Genial Uruguay</g:brand>

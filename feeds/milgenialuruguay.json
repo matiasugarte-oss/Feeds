@@ -1,7 +1,7 @@
 {
  "tienda": "Milgenialuruguay",
  "url": "https://milgenialuruguay.com",
- "generado": "2026-12-08T18:12:05+00:00",
+ "generado": "2026-12-08T19:25:27+00:00",
  "total": 1607,
  "productos": [
   {
@@ -14611,8 +14611,32 @@
    "categorias": [
     "Otros (Baño)"
    ],
-   "descripcion": "Accesorio práctico y conveniente que se puede instalar fácilmente en la mayoría de los inodoros existentes.\n\nEste dispositivo consta de una boquilla doble que se conecta a la tubería de agua y se puede ajustar para proporcionar dos corrientes de agua diferentes.\n\nLa boquilla doble del bidet desmontable ofrece versatilidad en cuanto a la intensidad y dirección del flujo de agua.\n\nEsto permite al usuario seleccionar entre una corriente suave y relajante para una limpieza suave o una corriente más fuerte para una limpieza más profunda y efectiva.\n\nLa instalación y desmontaje del bidet desmontable es sencillo, lo que lo convierte en una opción práctica para aquellos que desean disfrutar de los beneficios de un bidet sin realizar modificaciones permanentes en su baño.\n\nIncluye manual de montaje.\n\nAccesorios Inlcuidos\n\n1 colilla\n\n1 bidet\n\nConector T\n\nTeflon topes de altura",
-   "caracteristicas": {},
+   "descripcion": "#mg-bidet {\n\n--mg-green: #0D8B48;\n\n--mg-text: #222222;\n\n--mg-muted: #626262;\n\n--mg-border: #E8E8E8; width: 100%; max-width: 920px; margin: 0 auto; padding: 38px 24px 48px; box-sizing: border-box; font-family: 'Nunito', sans-serif; color: var(--mg-text); background: #FFFFFF; line-height: 1.6;\n\n}\n\n#mg-bidet h2,\n\n#mg-bidet h3,\n\n#mg-bidet.mg-title { font-size: clamp(27px, 4vw, 38px); font-weight: 600; line-height: 1.2; letter-spacing: -1.1px; color: var(--mg-text);\n\n#mg-bidet.mg-subtitle { margin-top: 12px; font-size: 16px; font-weight: 400; line-height: 1.65; color: var(--mg-muted);\n\n#mg-bidet.mg-media { width: 100%; max-width: 480px; margin: 0 auto; overflow: hidden; border-radius: 14px; background: #F6F6F6;\n\n#mg-bidet.mg-secondary-title { font-size: clamp(24px, 3.5vw, 31px); font-weight: 600; line-height: 1.25; letter-spacing: -0.7px; color: var(--mg-text);\n\n#mg-bidet.mg-benefit { display: flex; align-items: flex-start; gap: 18px; padding: 24px 0; border-bottom: 1px solid var(--mg-border);\n\n#mg-bidet.mg-icon { display: flex; align-items: center; justify-content: center; flex: 0 0 42px; width: 42px; height: 42px; color: var(--mg-green); background: #F0F8F3; border-radius: 12px;\n\n#mg-bidet.mg-icon svg { width: 23px; height: 23px; fill: none; stroke: currentColor; stroke-width: 1.65; stroke-linecap: round; stroke-linejoin: round;\n\n#mg-bidet.mg-benefit-content h3 { font-size: 18px; font-weight: 600; line-height: 1.35; color: var(--mg-text); margin-bottom: 5px;\n\n#mg-bidet.mg-benefit-content p { font-size: 15px; line-height: 1.6; color: var(--mg-muted);\n\n#mg-bidet.mg-reveal.mg-pending { opacity: 0; transform: translateY(16px); transition opacity 0.65s ease, transform 0.65s ease;\n\n#mg-bidet.mg-benefit-content h3 { font-size: 17px;\n\n#mg-bidet.mg-benefit-content p { font-size: 14px;\n\n#mg-bidet.mg-reveal.mg-pending,\n\nConvertí tu inodoro en un bidet.\n\nDisfrutá de la comodidad de higienizarte con agua directamente desde tu inodoro, sin necesidad de instalar otro sanitario.\n\nRegulá la intensidad del agua\n\nSeleccioná la salida de agua y ajustá la presión según tus preferencias.\n\nDos boquillas de limpieza\n\nElegí entre dos salidas de agua según tus necesidades de higiene personal.\n\nSin ocupar espacio adicional\n\nSe instala debajo del asiento de tu inodoro, aprovechando el espacio que ya tenés en el baño.\n\nConexión directa al agua\n\nUtiliza la toma de agua del baño para funcionar directamente desde tu inodoro.\n\nAccesorios de instalación incluidos\n\nIncluye los accesorios de conexión y un manual para realizar el montaje.\n\n(function () { const root = document.getElementById('mg-bidet'); if (!root || root.dataset.initialized === 'true') return; root.dataset.initialized = 'true'; const elements = root.querySelectorAll('.mg-reveal'); const reducedMotion = window.matchMedia(\n\n).matches; if (reducedMotion ||!('IntersectionObserver' in window)) { return;\n\n} const observer = new IntersectionObserver( function (entries) { entries.forEach(function (entry) { if (entry.isIntersecting) { entry.target.classList.add('mg-visible'); observer.unobserve(entry.target);\n\n});\n\n},\n\n); elements.forEach(function (element) { element.classList.add('mg-pending'); observer.observe(element);\n\n})();",
+   "caracteristicas": {
+    "@import url('https": "//fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700&display=swap');",
+    "#mg-bidet * { box-sizing": "border-box;",
+    "#mg-bidet p { margin": "0; font-family: inherit; letter-spacing: normal; text-transform: none;",
+    "#mg-bidet.mg-section { margin-bottom": "56px;",
+    "#mg-bidet.mg-heading { text-align": "center; max-width: 650px; margin: 0 auto 24px;",
+    "#mg-bidet.mg-highlight { color": "var(--mg-green);",
+    "#mg-bidet.mg-media img { display": "block; width: 100%; height: auto; margin: 0; object-fit: contain;",
+    "#mg-bidet.mg-benefits { max-width": "650px; margin: 0 auto;",
+    "#mg-bidet.mg-benefit": "last-child { border-bottom: none; padding-bottom: 0;",
+    "#mg-bidet.mg-benefit-content { flex": "1; padding-top: 1px;",
+    "#mg-bidet.mg-reveal.mg-visible { opacity": "1; transform: translateY(0);",
+    "@media (max-width": "600px) {",
+    "#mg-bidet { padding": "38px 16px 48px;",
+    "#mg-bidet.mg-heading { margin-bottom": "20px;",
+    "#mg-bidet.mg-title { font-size": "29px; letter-spacing: -0.8px;",
+    "#mg-bidet.mg-subtitle { font-size": "15px; margin-top: 10px;",
+    "#mg-bidet.mg-secondary-title { font-size": "25px;",
+    "#mg-bidet.mg-media { max-width": "100%; border-radius: 12px;",
+    "#mg-bidet.mg-benefit { gap": "13px; padding: 20px 0;",
+    "#mg-bidet.mg-icon { width": "38px; height: 38px; flex-basis: 38px; border-radius: 10px;",
+    "@media (prefers-reduced-motion": "reduce) {",
+    "'(prefers-reduced-motion": "reduce)'",
+    "{ threshold": "0.08, rootMargin: '0px 0px -15px 0px'"
+   },
    "precio_desde": 1790.0,
    "moneda": "UYU",
    "disponible": true,
@@ -33936,15 +33960,39 @@
    "categorias": [
     "Gravado Tasa Básica"
    ],
-   "descripcion": "🚮 La solución práctica para espacios reducidos.\n\n¿Tenés poco espacio y necesitás una solución práctica?\n\nLa Papelera Slim de 10L con Tapa es ideal para mantener tu cocina, baño u oficina limpia y ordenada sin ocupar de más.\n\n💡 ¿Por qué elegirla?.\n\n✅ Porta bolsa interno para evitar derrames o desbordes. ✅ Capacidad de 10L: justa para el uso diario. ✅ Fácil de vaciar y limpiar.\n\n🔥 Simplificá la limpieza de tu casa con una papelera práctica y funcional. Pedila hoy mismo.",
-   "caracteristicas": {},
+   "descripcion": ".mg-slim {\n\n--mg-green: #0D8B48;\n\n--mg-dark: #222222;\n\n--mg-gray: #666666; font-family: 'Nunito', sans-serif; max-width: 960px; margin: 0 auto; padding: 48px 24px; color: var(--mg-dark); background: #ffffff; box-sizing: border-box;\n\n}\n\n.mg-slim *,\n\n/* ENCABEZADO */\n\n.mg-slim-header h2 { font-family: inherit; font-size: clamp(28px, 4vw, 42px); font-weight: 600; line-height: 1.15; letter-spacing: -1.3px; margin: 0 0 16px; color: var(--mg-dark);\n\n.mg-slim-header p { max-width: 560px; margin: 0 auto; font-size: 17px; line-height: 1.65; font-weight: 400; color: var(--mg-gray);\n\n/* VIDEO DEMOSTRATIVO */\n\n.mg-slim-video { width: 100%; max-width: 740px; margin: 0 auto; overflow: hidden; border-radius: 14px; background: #f6f6f6; aspect-ratio: 16 / 9;\n\n.mg-slim-video video { display: block; width: 100%; height: 100%; object-fit: contain; margin: 0; pointer-events: none;\n\n/* BENEFICIOS */\n\n.mg-slim-benefits h3 { font-family: inherit; font-size: clamp(24px, 3vw, 30px); font-weight: 600; letter-spacing: -0.7px; line-height: 1.25; text-align: center; color: var(--mg-dark); margin: 0 0 30px;\n\n.mg-slim-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 32px; row-gap: 28px;\n\n.mg-slim-benefit { display: flex; align-items: flex-start; gap: 15px; padding: 0 0 24px; border-bottom: 1px solid #eaeaea;\n\n.mg-slim-icon { width: 43px; height: 43px; flex: 0 0 43px; display: flex; align-items: center; justify-content: center; border-radius: 12px; background: #edf7f1; color: var(--mg-green);\n\n.mg-slim-icon svg { width: 23px; height: 23px; fill: none; stroke: currentColor; stroke-width: 1.65; stroke-linecap: round; stroke-linejoin: round;\n\n.mg-slim-content h4 { font-family: inherit; font-size: 17px; font-weight: 600; line-height: 1.3; letter-spacing: -0.2px; color: var(--mg-dark); margin: 0 0 6px;\n\n/* ANIMACIONES */\n\n.mg-slim.mg-animated.mg-reveal { opacity: 0; transform: translateY(16px); transition opacity 0.65s ease, transform 0.65s ease; transition-delay: var(--delay, 0ms);\n\n.mg-slim.mg-animated.mg-reveal.mg-visible { opacity: 1; transform: translateY(0);\n\n/* MOBILE */\n\nEl orden también cabe en los espacios pequeños.\n\nAprovechá cada rincón de tu casa con una papelera diseñada para ocupar menos espacio y simplificar tu rutina.\n\nPequeños detalles que hacen la diferencia.\n\nAprovechá cada rincón\n\nSu diseño estrecho permite colocarla en esos espacios donde una papelera convencional ocupa demasiado lugar.\n\nLa bolsa, siempre en su lugar\n\nSu sujetador interno ayuda a evitar que la bolsa se deslice hacia adentro mientras la usás.\n\nResiduos fuera de la vista\n\nSu tapa mantiene los residuos ocultos para que tus ambientes se vean más limpios y ordenados.\n\n10 litros de capacidad\n\nUn tamaño práctico para los residuos cotidianos del baño, la cocina o tu espacio de trabajo.\n\n(function () { function initSlimLanding() { document.querySelectorAll('.mg-slim').forEach(function (section) { if (section.dataset.initialized === 'true') return; section.dataset.initialized = 'true'; const video = section.querySelector('video'); if (video) { video.muted = true; video.defaultMuted = true; video.controls = false; const playVideo = function () { const playback = video.play(); if (playback && typeof playback.catch === 'function') { playback.catch(function () {});\n\n}; video.addEventListener('loadeddata', playVideo, { once: true\n\n}); playVideo();\n\n} const reducedMotion = window.matchMedia(\n\n).matches; if ('IntersectionObserver' in window &&!reducedMotion) { section.classList.add('mg-animated'); const observer = new IntersectionObserver(function (entries) { entries.forEach(function (entry) { if (entry.isIntersecting) { entry.target.classList.add('mg-visible'); observer.unobserve(entry.target);\n\n});\n\n}); section.querySelectorAll('.mg-reveal').forEach(function (element) { observer.observe(element);\n\n} initSlimLanding(); if (document.readyState === 'loading') { document.addEventListener('DOMContentLoaded', initSlimLanding);\n\n})();",
+   "caracteristicas": {
+    "@import url('https": "//fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700&display=swap');",
+    ".mg-slim *": ":before,",
+    ".mg-slim-header { max-width": "700px; margin: 0 auto 28px; text-align: center;",
+    ".mg-slim-header h2 span { color": "var(--mg-green);",
+    ".mg-slim-benefits { max-width": "740px; margin: 48px auto 0;",
+    ".mg-slim-content p { font-size": "15px; font-weight: 400; line-height: 1.6; color: var(--mg-gray); margin: 0;",
+    "@media (max-width": "600px) {",
+    ".mg-slim { padding": "38px 16px 48px;",
+    ".mg-slim-header { margin-bottom": "24px;",
+    ".mg-slim-header h2 { font-size": "30px; line-height: 1.18; letter-spacing: -0.8px; margin-bottom: 12px;",
+    ".mg-slim-header p { font-size": "15px; line-height: 1.6;",
+    ".mg-slim-video { border-radius": "10px;",
+    ".mg-slim-benefits { margin-top": "38px;",
+    ".mg-slim-benefits h3 { font-size": "25px; margin-bottom: 26px;",
+    ".mg-slim-grid { grid-template-columns": "1fr; gap: 20px;",
+    ".mg-slim-benefit { gap": "14px; padding-bottom: 20px;",
+    ".mg-slim-content h4 { font-size": "17px;",
+    ".mg-slim-benefit": "last-child { border-bottom: none; padding-bottom: 0;",
+    "@media (prefers-reduced-motion": "reduce) {",
+    ".mg-slim.mg-animated.mg-reveal { opacity": "1; transform: none; transition: none;",
+    "'(prefers-reduced-motion": "reduce)'",
+    "}, { threshold": "0.12",
+    "} document.addEventListener('shopify": "section:load', initSlimLanding);"
+   },
    "precio_desde": 990.0,
    "moneda": "UYU",
    "disponible": true,
    "imagenes": [
-    "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/1_1_11zon_039195d5-0262-4bd0-a67d-7b4a08bb45c2.webp?v=1751632192",
-    "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/2_2_11zon_049eeed9-62db-4bda-be4c-8a36181f2227.webp?v=1751632192",
-    "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/5_5_11zon_a74e7c11-bbc4-4516-981c-8d4af5d139a7.webp?v=1751633037"
+    "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/portada_fd54009e-fc82-4f80-b16a-9bb30ae2c7ec.png?v=1796755810",
+    "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo1_79b8cc49-ae83-4688-9822-524e9dbc4e53.png?v=1796755810",
+    "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo2_7924d6b6-5488-4e51-8aef-d59589fa984c.png?v=1796755810"
    ],
    "variantes": [
     {
@@ -40637,9 +40685,9 @@
    "moneda": "UYU",
    "disponible": true,
    "imagenes": [
-    "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/2plazas_2_11zon.webp?v=1772634927",
-    "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/port-2_3351c409-70e1-4fc5-a1df-2489e036afca.jpg?v=1772634927",
-    "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/port-1_ec25c334-4cc2-4745-abdb-829f10a66e73.jpg?v=1772634927"
+    "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/portada_4ae7d8a2-52da-4d28-bf78-3ade4aeb5602.png?v=1796756841",
+    "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo2_3bc77214-1b31-4017-aaa6-4acc3601a520.png?v=1796756440",
+    "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo4_78d2114c-7f1d-46d9-95d7-37f9da199157.png?v=1796756440"
    ],
    "variantes": [
     {
@@ -67898,7 +67946,7 @@
    "caracteristicas": {},
    "precio_desde": 1190.0,
    "moneda": "UYU",
-   "disponible": true,
+   "disponible": false,
    "imagenes": [
     "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/pufs.webp?v=1731082362",
     "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/peluche-beige2.webp?v=1731082365",
@@ -67924,7 +67972,7 @@
      },
      "precio": 1190.0,
      "precio_anterior": 1690.0,
-     "disponible": true,
+     "disponible": false,
      "preorden": false,
      "stock": null,
      "url": "https://milgenialuruguay.com/products/puff-animales?variant=45049842663738"
@@ -69730,7 +69778,7 @@
    "caracteristicas": {},
    "precio_desde": 490.0,
    "moneda": "UYU",
-   "disponible": true,
+   "disponible": false,
    "imagenes": [
     "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/img6_fb835f4d-4ab5-4558-8d31-0ec881a4d732.webp?v=1749825263",
     "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/img7_2fe37edb-9847-42a1-831c-186348a9f154.webp?v=1749825263",
@@ -69742,7 +69790,7 @@
      "opciones": {},
      "precio": 490.0,
      "precio_anterior": 1390.0,
-     "disponible": true,
+     "disponible": false,
      "preorden": false,
      "stock": null,
      "url": "https://milgenialuruguay.com/products/cojin-bambu?variant=45049831751994"
