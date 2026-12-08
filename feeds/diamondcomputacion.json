@@ -1,8 +1,8 @@
 {
  "tienda": "Diamond Computacion",
  "url": "https://www.diamondcomputacion.com.ar",
- "generado": "2026-12-08T12:26:23+00:00",
- "total": 1456,
+ "generado": "2026-12-08T14:39:35+00:00",
+ "total": 1451,
  "productos": [
   {
    "titulo": "Carry Disk Netmak NM-CASEAL 2.5\" SATA",
@@ -842,7 +842,7 @@
     "Compatible con PS4": "Sí",
     "Compatible con Nintendo Switch": "Sí"
    },
-   "precio_desde": 78900.0,
+   "precio_desde": 72999.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -852,8 +852,8 @@
     {
      "sku": "6950376732361",
      "opciones": {},
-     "precio": 78900.0,
-     "precio_anterior": null,
+     "precio": 72999.0,
+     "precio_anterior": 78900.0,
      "disponible": true,
      "preorden": false,
      "stock": 1,
@@ -1907,7 +1907,7 @@
     "Peso neto (kg)": "1",
     "IVA": "21%"
    },
-   "precio_desde": 23100.0,
+   "precio_desde": 23900.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -2000,7 +2000,7 @@
       "Color": "Beige",
       "stockensucursal": "0"
      },
-     "precio": 23100.0,
+     "precio": 24600.0,
      "precio_anterior": null,
      "disponible": false,
      "preorden": false,
@@ -11667,6 +11667,42 @@
    ]
   },
   {
+   "titulo": "Power Bank INTCO B-100A 10000mAh",
+   "url": "https://www.diamondcomputacion.com.ar/power-bank-intco-b-100a-10000mah/p",
+   "marca": "Genérico",
+   "categorias": [
+    "Accesorios Celulares",
+    "Powerbanks"
+   ],
+   "descripcion": "Power Bank INTCO B-100A 10000mAh tiene una batería de 10000 para recargar dispositivos.\n\nLos datos eléctricos de esta versión son 100A.\n\nCapacidad nominal (mAh) 10000\n\nTipos de entrada USB-C, Micro-USB\n\nCapacidad 10000mAh\n\nCorriente 100A",
+   "caracteristicas": {
+    "Capacidad nominal (mAh)": "10000",
+    "Tipos de entrada": "USB-C, Micro-USB",
+    "stockensucursal": "0",
+    "IVA": "21%"
+   },
+   "precio_desde": 17600.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/170629/sku3474foto01.png?v=639323329693370000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/170630/sku3474foto02.png?v=639323329733300000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/170631/sku3474foto03.png?v=639323329804030000"
+   ],
+   "variantes": [
+    {
+     "sku": "2500154475",
+     "opciones": {},
+     "precio": 17600.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 10,
+     "url": "https://www.diamondcomputacion.com.ar/power-bank-intco-b-100a-10000mah/p?skuId=3474"
+    }
+   ]
+  },
+  {
    "titulo": "Power Bank Netmak NM-PB12 20000mAh",
    "url": "https://www.diamondcomputacion.com.ar/power-bank-netmak-nm-pb12-20000mah/p",
    "marca": "Netmak",
@@ -12209,7 +12245,7 @@
     "Compatibilidad": "PC / Mac / Celulares / Nintendo Switch / PlayStation / Xbox",
     "Patron Polar": "Omnidireccional"
    },
-   "precio_desde": 65800.0,
+   "precio_desde": 59999.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -12223,8 +12259,8 @@
      "opciones": {
       "stockensucursal": "0"
      },
-     "precio": 65800.0,
-     "precio_anterior": null,
+     "precio": 59999.0,
+     "precio_anterior": 65800.0,
      "disponible": true,
      "preorden": false,
      "stock": 100,
@@ -14333,7 +14369,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/fuente-msi-a550bn-550w-80-bronze/p?skuId=3395"
     }
    ]
@@ -16452,7 +16488,7 @@
     "Acabado": "Silk",
     "IVA": "21%"
    },
-   "precio_desde": 24200.0,
+   "precio_desde": 26300.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -16467,7 +16503,7 @@
       "Color": "Cobre Rojo",
       "stockensucursal": "0"
      },
-     "precio": 24200.0,
+     "precio": 26300.0,
      "precio_anterior": null,
      "disponible": false,
      "preorden": false,
@@ -19685,7 +19721,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/tp-link-deco-x10-mesh-ax1500-gigabit-pack-1/p?skuId=3187"
     }
    ]
@@ -19783,6 +19819,51 @@
      "preorden": false,
      "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/access-point-tp-link-eap653-ax3000-ceiling-wall-sin-fuente/p?skuId=3183"
+    }
+   ]
+  },
+  {
+   "titulo": "Tablet Lenovo 10.1 pulgadas WUXGA 4GB 64GB Kids",
+   "url": "https://www.diamondcomputacion.com.ar/tablet-lenovo-10-1-pulgadas-wuxga-4gb-64gb-kids/p",
+   "marca": "Lenovo",
+   "categorias": [
+    "Tablets y Digitalizadoras",
+    "Tablets"
+   ],
+   "descripcion": "Leé apuntes o mirá videos en la Lenovo 10.1 pulgadas WUXGA Kids, con una pantalla de 10,1 pulgadas. Tiene 64 para tus aplicaciones y archivos.\n\nMarca Lenovo\n\nModelo 10.1 pulgadas WUXGA Kids\n\nTamaño de pantalla (pulgadas) 10.1\n\nResolución de pantalla 1920 x 1200\n\nSistema operativo Android\n\nAlmacenamiento (GB) 64\n\nRAM (GB) 4\n\nModelo de procesador MediaTek Helio G85\n\nCapacidad nominal de batería (mAh) 5100\n\nLápiz incluido Sí",
+   "caracteristicas": {
+    "Almacenamiento (GB)": "64",
+    "Capacidad nominal de batería (mAh)": "5100",
+    "Conectividad móvil": "Sin conectividad móvil",
+    "Estándar Wi-Fi": "Wi-Fi 5",
+    "Expansión por tarjeta": "Sí",
+    "Lápices compatibles": "Lápiz pasivo",
+    "Lápiz incluido": "Sí",
+    "Modelo de procesador": "MediaTek Helio G85",
+    "RAM (GB)": "4",
+    "Resolución de pantalla": "1920 x 1200",
+    "Sistema operativo": "Android",
+    "Tamaño de pantalla (pulgadas)": "10.1",
+    "stockensucursal": "0",
+    "IVA": "10.5%"
+   },
+   "precio_desde": 476600.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/170627/sku3182foto01.png?v=639323329547930000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/170628/sku3182foto02.png?v=639323329610630000"
+   ],
+   "variantes": [
+    {
+     "sku": "198154669232",
+     "opciones": {},
+     "precio": 476600.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 10,
+     "url": "https://www.diamondcomputacion.com.ar/tablet-lenovo-10-1-pulgadas-wuxga-4gb-64gb-kids/p?skuId=3182"
     }
    ]
   },
@@ -26650,6 +26731,61 @@
      "preorden": false,
      "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/mini-pc-kelyx-amd-r5-7430u-16g-m2-512g-w11pro/p?skuId=2824"
+    }
+   ]
+  },
+  {
+   "titulo": "Mini PC Android Noga PC Live",
+   "url": "https://www.diamondcomputacion.com.ar/mini-pc-android-noga-pc-live/p",
+   "marca": "Kelyx",
+   "categorias": [
+    "PCs Armadas",
+    "Intel"
+   ],
+   "descripcion": "MINI PC ANDROID NOGA PC LIVE combina un SSD de 256 GB.\n\nLa configuración incluye Windows 11 Home.\n\nMarca Kelyx\n\nAlmacenamiento SSD 256 GB\n\nTipo de memoria DDR4\n\nGráficos integrados No\n\nSistema Operativo Windows 11 Home",
+   "caracteristicas": {
+    "Capacidad SSD": "256 GB",
+    "Capacidad HDD": "1 TB",
+    "IVA": "10.5",
+    "Capacidad": "8 GB",
+    "Tipo": "DDR4",
+    "Marca": "Intel",
+    "Modelo": "i3-1115G4 de 11va generación",
+    "Núcleos": "2",
+    "Integrados": "No",
+    "Memoria VRAM": "8 GB",
+    "HDMI": "1",
+    "Displayport": "1",
+    "USB Tipo A": "1",
+    "USB Tipo C": "1",
+    "Tarjeta SD": "No",
+    "Ethernet": "No",
+    "Jack 3.5mm": "No",
+    "Sistema Operativo": "Windows 11 Home",
+    "Color": "Blanco",
+    "Wifi": "No",
+    "Bluetooth": "No",
+    "Micrófono": "No"
+   },
+   "precio_desde": 109200.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/170622/sku2823foto01.png?v=639323329021200000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/170623/sku2823foto02.png?v=639323329135130000"
+   ],
+   "variantes": [
+    {
+     "sku": "70014142800",
+     "opciones": {
+      "stockensucursal": "0"
+     },
+     "precio": 109200.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 1,
+     "url": "https://www.diamondcomputacion.com.ar/mini-pc-android-noga-pc-live/p?skuId=2823"
     }
    ]
   },
@@ -33672,7 +33808,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/placa-de-red-usb-d-link-dwa-185-ac1200-db-cant/p?skuId=2487"
     }
    ]
@@ -38970,116 +39106,6 @@
      "preorden": false,
      "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/memoria-microsd-kingston-high-endurance/p?skuId=2241"
-    }
-   ]
-  },
-  {
-   "titulo": "Pendrive Kingston DT70",
-   "url": "https://www.diamondcomputacion.com.ar/pendrive-kingston-dt70/p",
-   "marca": "Kingston",
-   "categorias": [
-    "Almacenamiento",
-    "Pendrives"
-   ],
-   "descripcion": "Kingston DT70 se conecta mediante USB 3.2 Gen 1.\n\nLa capacidad depende de la variante seleccionada.\n\nMarca Kingston\n\nModelo DT70\n\nCompatibilidad Windows® 11, 10, 8.1, macOS (v10.15.x o superior) y Linux\n\nInterfaz USB 3.2 Gen 1\n\nVariantes\n\n32 GB\n\n64 GB\n\n256 GB",
-   "caracteristicas": {
-    "Velocidad": "USB 3.2 Gen 1",
-    "Compatibilidad": "Windows® 11, 10, 8.1,  macOS (v10.15.x o superior) y Linux",
-    "Peso": "7g",
-    "Garantía": "5 años (limitada)",
-    "IVA": "21"
-   },
-   "precio_desde": 5600.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/162310/ktc-product-usb-dt70-32gb-3-zm-lg.webp.webp?v=638804998786330000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/162311/ktc-product-usb-dt70-32gb-1-zm-lg.webp.webp?v=638804998786500000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/165076/ktc-dt70-64gb-pc-hr.jpg?v=638987363481030000"
-   ],
-   "variantes": [
-    {
-     "sku": "564122126",
-     "opciones": {
-      "Capacidad": "32GB",
-      "stockensucursal": "0"
-     },
-     "precio": 5600.0,
-     "precio_anterior": null,
-     "disponible": false,
-     "preorden": false,
-     "stock": 0,
-     "url": "https://www.diamondcomputacion.com.ar/pendrive-kingston-dt70/p?skuId=1548"
-    },
-    {
-     "sku": "740617305302",
-     "opciones": {
-      "Capacidad": "64GB",
-      "stockensucursal": "0"
-     },
-     "precio": 21940.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 100,
-     "url": "https://www.diamondcomputacion.com.ar/pendrive-kingston-dt70/p?skuId=2240"
-    },
-    {
-     "sku": "740617331233",
-     "opciones": {
-      "Capacidad": "256GB",
-      "stockensucursal": "0"
-     },
-     "precio": 75900.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://www.diamondcomputacion.com.ar/pendrive-kingston-dt70/p?skuId=2245"
-    }
-   ]
-  },
-  {
-   "titulo": "Water Cooler Evolabs Cryogene Pro 240 AIO",
-   "url": "https://www.diamondcomputacion.com.ar/water-cooler-evolabs-aio-cryogene-pro-240/p",
-   "marca": "Evolabs",
-   "categorias": [
-    "Componentes de PC",
-    "Coolers",
-    "Procesador"
-   ],
-   "descripcion": "Evolabs Cryogene Pro 240 AIO disipa el calor del procesador y es compatible con LGA1851 / LGA1700 / LGA1200 / AM5 / AM4.\n\nLa medida del ventilador es 120 x 120 x 25 mm. El ventilador gira a 2000 RPM. El modelo incorpora iluminación ARGB.\n\nMarca Evolabs\n\nModelo Cryogene Pro 240 AIO\n\nZócalo LGA1851 / LGA1700 / LGA1200 / AM5 / AM4\n\nTDP 250\n\nDimensión del ventilador 120 x 120 x 25 mm\n\nConexión 3 Pines\n\nVelocidad del ventilador 2000 RPM\n\nNivel de ruido 37.5 dBA\n\nIluminación ARGB",
-   "caracteristicas": {
-    "Zocalo": "LGA1851 / LGA1700 / LGA1200 / AM5 / AM4",
-    "Material": "Aluminio / Cobre",
-    "Dimensión del ventilador": "120 x 120 x 25 mm",
-    "Nivel de ruido": "37.5 dBA",
-    "IVA": "10.5%",
-    "Conexión": "3 Pines",
-    "TDP": "250",
-    "Velocidad del ventilador": "2000 RPM",
-    "Iluminación": "ARGB"
-   },
-   "precio_desde": 131300.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/165052/3--6-.jpg?v=639167787451670000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/165053/1--8-.jpg?v=639167787451970000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/165054/2--8-.jpg?v=639167787451970000"
-   ],
-   "variantes": [
-    {
-     "sku": "7798436900201",
-     "opciones": {
-      "stockensucursal": "0"
-     },
-     "precio": 131300.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://www.diamondcomputacion.com.ar/water-cooler-evolabs-aio-cryogene-pro-240/p?skuId=2236"
     }
    ]
   },
@@ -50561,115 +50587,6 @@
    ]
   },
   {
-   "titulo": "Teclado Raptor Fireclaw M104 Mecánico",
-   "url": "https://www.diamondcomputacion.com.ar/teclado-raptor-fireclaw-m104-mecanico/p",
-   "marca": "Raptor",
-   "categorias": [
-    "Perifericos",
-    "Teclados"
-   ],
-   "descripcion": "Cargá números y trabajá con planillas con el Raptor Fireclaw M104 Mecánico. Tiene formato completo y conserva el teclado numérico. Usa switches Red.\n\nRaptor Fireclaw M104 Mecánico usa switches Red en un teclado de formato 100%.\n\nTiene distribución en español latinoamérica.\n\nMarca Raptor\n\nModelo Fireclaw M104 Mecánico\n\nTipo de teclado Mecánico\n\nTamaño 100%\n\nIdioma Español Latinoamérica\n\nTipo de switch Red\n\nTipo de conector USB\n\nInalámbrico No\n\nCompatibilidad Pc\n\nVariantes\n\nColores · Negro, Blanco",
-   "caracteristicas": {
-    "Garantía": "6 meses",
-    "Compatibilidad": "Pc",
-    "Tipo de switch": "Red",
-    "Operación": "Lineal",
-    "IVA": "10.5%",
-    "Inalámbrico": "No",
-    "Color de la retroiluminación": "RGB",
-    "Tipo de conector": "USB",
-    "Peso": "730 g",
-    "Dimensiones": "426 x 121 x 37 mm",
-    "Largo del Cable": "1.8 m",
-    "Tipo de teclado": "Mecánico",
-    "Idioma": "Español Latinoamérica",
-    "Tamaño": "100%",
-    "Reposa muñecas": "No",
-    "Resistente a salpicaduras": "No",
-    "Antighosting": "Sí"
-   },
-   "precio_desde": 40300.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/162447/dd7c0b775193467db00212affdff1aa6.webp.webp?v=638809201189230000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/162448/da319f3016b24dceb686388d7759c948.webp.webp?v=638809201189530000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/162449/2b7f2cccfc8748918993a1a0b027abba.webp.webp?v=638809201189530000"
-   ],
-   "variantes": [
-    {
-     "sku": "417093",
-     "opciones": {
-      "Color": "Negro",
-      "stockensucursal": "0"
-     },
-     "precio": 40300.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 100,
-     "url": "https://www.diamondcomputacion.com.ar/teclado-raptor-fireclaw-m104-mecanico/p?skuId=1580"
-    },
-    {
-     "sku": "417783",
-     "opciones": {
-      "Color": "Blanco",
-      "stockensucursal": "0"
-     },
-     "precio": 44100.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 10,
-     "url": "https://www.diamondcomputacion.com.ar/teclado-raptor-fireclaw-m104-mecanico/p?skuId=2558"
-    }
-   ]
-  },
-  {
-   "titulo": "Teclado Netmak NM-KB250 USB",
-   "url": "https://www.diamondcomputacion.com.ar/teclado-netmak-numerico-nm-kb250/p",
-   "marca": "Netmak",
-   "categorias": [
-    "Perifericos",
-    "Teclados"
-   ],
-   "descripcion": "Escribí y trabajá con el teclado de membrana Netmak NM-KB250 USB.\n\nTiene distribución en español latinoamérica, conexión USB 2.0.\n\nMarca Netmak\n\nModelo NM-KB250 USB\n\nTipo de teclado Membrana\n\nIdioma Español Latinoamérica\n\nTipo de conector USB 2.0\n\nInalámbrico No\n\nColor de la retroiluminación No\n\nConexión USB",
-   "caracteristicas": {
-    "IVA": "10.5%",
-    "Inalámbrico": "No",
-    "Color del teclado": "Negro",
-    "Color de la retroiluminación": "No",
-    "Tipo de conector": "USB 2.0",
-    "Dimensiones": "146 x 90 x 19 mm",
-    "Largo del Cable": "0.8 m",
-    "Tipo de teclado": "Membrana",
-    "Idioma": "Español Latinoamérica",
-    "Reposa muñecas": "No"
-   },
-   "precio_desde": 8700.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/162456/teclado-usb-numerico-nm-kb250-netmak.jpg.jpg?v=638809206639000000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/162457/Netmak-Teclado-Numerico-USB-NM-KB250.jpg.jpg?v=639172945790170000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/162458/Netmak-Teclado-Numerico-USB-NM-KB250-2.jpg.jpg?v=639172945790800000"
-   ],
-   "variantes": [
-    {
-     "sku": "376203762",
-     "opciones": {
-      "stockensucursal": "0"
-     },
-     "precio": 8700.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://www.diamondcomputacion.com.ar/teclado-netmak-numerico-nm-kb250/p?skuId=1577"
-    }
-   ]
-  },
-  {
    "titulo": "Teclado Logitech K650 Graphite Inalámbrico",
    "url": "https://www.diamondcomputacion.com.ar/teclado-logitech-inal-k650-graphite/p",
    "marca": "Logitech",
@@ -53510,7 +53427,7 @@
     "Tamaño": "100%",
     "Reposa muñecas": "No"
    },
-   "precio_desde": 73000.0,
+   "precio_desde": 69999.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -53524,8 +53441,8 @@
      "opciones": {
       "stockensucursal": "0"
      },
-     "precio": 73000.0,
-     "precio_anterior": null,
+     "precio": 69999.0,
+     "precio_anterior": 73000.0,
      "disponible": true,
      "preorden": false,
      "stock": 1,
@@ -58304,51 +58221,6 @@
    ]
   },
   {
-   "titulo": "SSD 120GB Netac SA500",
-   "url": "https://www.diamondcomputacion.com.ar/disco-solido-ssd-netac-sa500-120gb/p",
-   "marca": "Netac",
-   "categorias": [
-    "Componentes de PC",
-    "Discos Rígidos",
-    "Sólidos"
-   ],
-   "descripcion": "Renová tu PC o notebook con el Netac SA500. Este SSD se instala en una bahía de 2,5 pulgadas y usa una conexión SATA III.\n\nNetac SA500 es un SSD interno en formato 2.5 pulgadas con interfaz SATA III de 120 GB.\n\nAlcanza hasta 500 MB/s en lectura y 400 MB/s en escritura. Puede alojar el sistema, programas o archivos.\n\nMarca Netac\n\nModelo SA500\n\nInterfaz SATA III\n\nFactor de forma 2.5 pulgadas\n\nCapacidad 120 GB\n\nMáxima velocidad de lectura 500 MB/s\n\nMáxima velocidad de escritura 400 MB/s\n\nDimensiones 100 x 69.85 x 7 mm",
-   "caracteristicas": {
-    "Marca": "Netac",
-    "Interfaz": "SATA III",
-    "Garantía": "3 años",
-    "IVA": "10.5",
-    "Dimensiones": "100 x 69.85 x 7 mm",
-    "Factor de forma": "2.5 pulgadas",
-    "Máxima velocidad de lectura": "500MB/s",
-    "Máxima velocidad de escritura": "400MB/s",
-    "MTTF": "1.500.000 horas"
-   },
-   "precio_desde": 56300.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/159587/50025120_1.jpg?v=638300437533130000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/159588/50025120_2.jpg?v=639294073957600000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/159589/50025120_3.jpg?v=639294073957670000"
-   ],
-   "variantes": [
-    {
-     "sku": "81101",
-     "opciones": {
-      "Capacidad": "120GB",
-      "stockensucursal": "0"
-     },
-     "precio": 56300.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 100,
-     "url": "https://www.diamondcomputacion.com.ar/disco-solido-ssd-netac-sa500-120gb/p?skuId=953"
-    }
-   ]
-  },
-  {
    "titulo": "Router TP-Link Archer C80 AC1900",
    "url": "https://www.diamondcomputacion.com.ar/router-wifi-tp-link-archer-c80/p",
    "marca": "TP Link",
@@ -60277,81 +60149,6 @@
    ]
   },
   {
-   "titulo": "Kit Logitech MK120 Teclado y Mouse USB",
-   "url": "https://www.diamondcomputacion.com.ar/teclado-y-mouse-logitech-mk120/p",
-   "marca": "Logitech",
-   "categorias": [
-    "Perifericos",
-    "Kits"
-   ],
-   "descripcion": "Equipá tu escritorio con el Logitech MK120, que reúne teclado y mouse en un solo combo.\n\nLogitech MK120 reúne un teclado de tamaño completo con pad numérico y un mouse óptico para el escritorio.\n\nLos dos periféricos se conectan por USB con sus propios cables.\n\nMarca Logitech\n\nModelo MK120\n\nTipo de conexión USB\n\nComponentes Teclado completo y mouse óptico\n\nConexión USB por cable",
-   "caracteristicas": {
-    "Componentes incluidos y cantidad": "Teclado: 1\nMouse: 1",
-    "Conexión de cada componente": "Teclado: USB\nMouse: USB",
-    "Mouse / Resolución (DPI)": "1000",
-    "IVA": "10.5%",
-    "stockensucursal": "0"
-   },
-   "precio_desde": 23800.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/158776/97855088802_1.jpg?v=638165670700630000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/158777/97855088802_2.jpg?v=639172968624430000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/158778/97855088802_3.jpg?v=639172968624600000"
-   ],
-   "variantes": [
-    {
-     "sku": "97855088802",
-     "opciones": {},
-     "precio": 23800.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 100,
-     "url": "https://www.diamondcomputacion.com.ar/teclado-y-mouse-logitech-mk120/p?skuId=733"
-    }
-   ]
-  },
-  {
-   "titulo": "Kit Genius KM-8200 Teclado y Mouse Inalámbrico",
-   "url": "https://www.diamondcomputacion.com.ar/teclado-y-mouse-genius-km8200/p",
-   "marca": "Genius",
-   "categorias": [
-    "Perifericos",
-    "Kits"
-   ],
-   "descripcion": "Dejá el escritorio más despejado con el Genius KM-8200. El combo trae teclado y mouse con conexión inalámbrica.\n\nGenius KM-8200 reúne un teclado de perfil bajo con 12 atajos multimedia y un mouse óptico de 1200 DPI.\n\nAmbos periféricos se conectan a un receptor USB por radiofrecuencia de 2,4 GHz.\n\nMarca Genius\n\nModelo KM-8200\n\nComponentes teclado y mouse\n\nTipo de conexión Inalámbrica\n\nConexión 2,4 GHz por receptor USB\n\nMouse Óptico, 1200 DPI\n\nTeclado 12 atajos multimedia",
-   "caracteristicas": {
-    "Componentes incluidos y cantidad": "Teclado: 1\nMouse: 1",
-    "Conexión de cada componente": "Teclado: RF 2,4 GHz\nMouse: RF 2,4 GHz",
-    "Mouse / Resolución (DPI)": "1200",
-    "Receptor compartido": "Sí",
-    "IVA": "10.5%",
-    "stockensucursal": "0"
-   },
-   "precio_desde": 36200.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/158773/36409_1.jpg?v=638165664580470000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/158774/36409_2.jpg?v=639172968736500000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/158775/36409_3.jpg?v=639172968736500000"
-   ],
-   "variantes": [
-    {
-     "sku": "36409",
-     "opciones": {},
-     "precio": 36200.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 100,
-     "url": "https://www.diamondcomputacion.com.ar/teclado-y-mouse-genius-km8200/p?skuId=732"
-    }
-   ]
-  },
-  {
    "titulo": "Kit Genius KM-200 Teclado y Mouse USB",
    "url": "https://www.diamondcomputacion.com.ar/teclado-y-mouse-genius-km200/p",
    "marca": "Genius",
@@ -61678,7 +61475,7 @@
       "Capacidad": "32GB Negro",
       "stockensucursal": "0"
      },
-     "precio": 11300.0,
+     "precio": 12300.0,
      "precio_anterior": null,
      "disponible": false,
      "preorden": false,
@@ -61933,7 +61730,7 @@
     "Cantidad de botones": "3",
     "Peso": "85 g"
    },
-   "precio_desde": 5700.0,
+   "precio_desde": 6055.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -61987,7 +61784,7 @@
       "Color": "Negro",
       "stockensucursal": "0"
      },
-     "precio": 5700.0,
+     "precio": 6100.0,
      "precio_anterior": null,
      "disponible": false,
      "preorden": false,
@@ -62546,7 +62343,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/adaptador-hdmi-a-microhdmi/p?skuId=578"
     }
    ]
@@ -64845,91 +64642,47 @@
    ]
   },
   {
-   "titulo": "Procesador AMD Ryzen 7 5700X 4.6 Ghz",
-   "url": "https://www.diamondcomputacion.com.ar/procesador-amd-ryzen-7-5700x-46-ghz/p",
+   "titulo": "Procesador AMD Ryzen 5 4500 4.1 Ghz",
+   "url": "https://www.diamondcomputacion.com.ar/procesador-amd-ryzen-5-4500-41-ghz/p",
    "marca": "AMD",
    "categorias": [
     "Componentes de PC",
     "Procesadores",
     "AMD"
    ],
-   "descripcion": "Armá una PC para alternar entre aplicaciones exigentes con el AMD Ryzen 7 5700X. Tiene 8 núcleos y 16 hilos para aprovechar el trabajo en paralelo.\n\nUsa el zócalo AM4 y alcanza hasta 4.6 GHz.\n\nMarca AMD\n\nModelo Ryzen 7 5700X\n\nZócalo AM4\n\nCantidad de núcleos 8\n\nCantidad de subprocesos 16\n\nVelocidad máxima 4.6 GHz\n\nGráficos integrados No\n\nCooler incluido No\n\nTDP 65 W",
+   "descripcion": "Armá tu PC con el AMD Ryzen 5 4500 y sus 6 núcleos y 12 hilos. Es una base para navegar, trabajar con documentos y alternar entre aplicaciones.\n\nUsa el zócalo AM4 y alcanza hasta 4.1 GHz.\n\nMarca AMD\n\nModelo Ryzen 5 4500\n\nZócalo AM4\n\nCantidad de núcleos 6\n\nCantidad de subprocesos 12\n\nVelocidad máxima 4.1 GHz\n\nGráficos integrados No\n\nCooler incluido Si\n\nTDP 65 W",
    "caracteristicas": {
-    "Modelo": "Ryzen 7 5700X",
-    "Velocidad mínima": "3.4 GHz",
-    "Velocidad máxima": "4.6 GHz",
-    "Cantidad de núcleos": "8",
-    "Cantidad de subprocesos": "16",
-    "Cooler Stock": "No",
+    "Modelo": "Ryzen 5 4500",
+    "Velocidad mínima": "3.6 GHz",
+    "Velocidad máxima": "4.1 GHz",
+    "Cantidad de núcleos": "6",
+    "Cantidad de subprocesos": "12",
+    "Cooler Stock": "Si",
     "IVA": "10.5%",
     "Graficos Integrados": "No",
-    "stockensucursal": "1",
-    "Caché": "32MB",
+    "stockensucursal": "0",
+    "Caché": "8MB",
     "TDP": "65 W",
     "Zocalo": "AM4"
    },
-   "precio_desde": 463300.0,
+   "precio_desde": 180400.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/155975/57005770_3.jpg?v=638013505194400000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/155976/57005770_4.jpg?v=639159150912370000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/155977/57005770_5.jpg?v=639159150912670000"
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/155926/730143314114_1.jpg?v=638013504926370000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/155927/730143314114_2.jpg?v=639159151494970000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/155928/730143314114_3.jpg?v=639159151495130000"
    ],
    "variantes": [
     {
-     "sku": "57005770",
+     "sku": "730143314114",
      "opciones": {},
-     "precio": 463300.0,
+     "precio": 180400.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
-     "url": "https://www.diamondcomputacion.com.ar/procesador-amd-ryzen-7-5700x-46-ghz/p?skuId=189"
-    }
-   ]
-  },
-  {
-   "titulo": "Procesador AMD Ryzen 7 5700G 4.6 Ghz",
-   "url": "https://www.diamondcomputacion.com.ar/procesador-amd-ryzen-7-5700g/p",
-   "marca": "AMD",
-   "categorias": [
-    "Componentes de PC",
-    "Procesadores",
-    "AMD"
-   ],
-   "descripcion": "Armá una PC para alternar entre aplicaciones exigentes con el AMD Ryzen 7 5700G. Tiene 8 núcleos y 16 hilos para aprovechar el trabajo en paralelo.\n\nUsa el zócalo AM4 y alcanza hasta 4.6 GHz. Integra gráficos en el procesador.\n\nMarca AMD\n\nModelo Ryzen 7 5700G\n\nZócalo AM4\n\nCantidad de núcleos 8\n\nCantidad de subprocesos 16\n\nFrecuencia Base 2000 MHz\n\nVelocidad máxima 4.6 GHz\n\nGráficos integrados Si\n\nCooler incluido Si\n\nTDP 45 - 65 W",
-   "caracteristicas": {
-    "Modelo": "Ryzen 7 5700G",
-    "Velocidad mínima": "3.8 GHz",
-    "Velocidad máxima": "4.6 GHz",
-    "Cantidad de núcleos": "8",
-    "Cantidad de subprocesos": "16",
-    "Cooler Stock": "Si",
-    "IVA": "10.5%",
-    "Graficos Integrados": "Si",
-    "Frecuencia Base": "2000 MHz",
-    "stockensucursal": "0",
-    "Caché": "16MB",
-    "TDP": "45 - 65 W",
-    "Zocalo": "AM4"
-   },
-   "precio_desde": 450400.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/155972/57007_1.jpg?v=638013505179900000"
-   ],
-   "variantes": [
-    {
-     "sku": "57007",
-     "opciones": {},
-     "precio": 450400.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://www.diamondcomputacion.com.ar/procesador-amd-ryzen-7-5700g/p?skuId=188"
+     "stock": 10,
+     "url": "https://www.diamondcomputacion.com.ar/procesador-amd-ryzen-5-4500-41-ghz/p?skuId=178"
     }
    ]
   },
