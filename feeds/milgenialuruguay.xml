@@ -1719,7 +1719,7 @@ Características:
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/pack-1_5c0e9c47-1ff5-43c3-9855-ef20488444ef.jpg?v=1731089314</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/S50cd3e89fd8244829a4aace7bd285193X_80000716-c393-44fb-8096-64061ba77c0c.webp?v=1731089317</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/S1b31a90799164c06a68662a715a16120z_efcb86e9-e559-4bb3-baae-c8632fb6bcf9.webp?v=1731089320</g:additional_image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>1590.00 UYU</g:price>
       <g:sale_price>1290.00 UYU</g:sale_price>
       <g:brand>MilGenial Uruguay</g:brand>
@@ -21070,7 +21070,7 @@ Si cada vez que abrís la alacena tenés que mover todo para encontrar algo, el 
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/2_d402dd94-0826-4155-a980-777867ffcf52.jpg?v=1784331166</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/grande.png?v=1784834797</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/3_57e8a00d-874e-4f33-80c5-2fc57ed6b81d.jpg?v=1784331166</g:additional_image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>1490.00 UYU</g:price>
       <g:sale_price>1290.00 UYU</g:sale_price>
       <g:brand>MilGenial Uruguay</g:brand>
@@ -42104,7 +42104,7 @@ Características:
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/5_5_11zon_8626489c-2805-46a4-8998-3d271bf440e1.webp?v=1767717937</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/3_3_11zon_380b4ff5-ba58-4fab-a9d6-91c6547b0abb.webp?v=1767717937</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/2_2_11zon_a922be38-5129-4951-9e8e-37282a47cd39.webp?v=1767717937</g:additional_image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>1790.00 UYU</g:price>
       <g:sale_price>1690.00 UYU</g:sale_price>
       <g:brand>MilGenial Uruguay</g:brand>
@@ -67017,7 +67017,7 @@ Elegí el tamañ</g:description>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/detalle-rattan-6305eeb3-991d-4b78-9f7b-27c2b23fb45c.jpg?v=1795095371</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo3_0625a586-4f05-4dd9-b3f9-49fcba686621.png?v=1795100536</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/medidas_420932bf-2a01-4fde-8943-e9b01660a218.png?v=1795100551</g:additional_image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>2490.00 UYU</g:price>
       <g:sale_price>2190.00 UYU</g:sale_price>
       <g:brand>MilGenial Uruguay</g:brand>
@@ -78535,25 +78535,159 @@ Con personajes y elementos de los cuentos, es ideal para compartir en familia y 
     <item>
       <g:id>903-0</g:id>
       <g:title>Mini Linterna Portátil de Bolsillo con Clip</g:title>
-      <g:description>Nueva Mini Linterna Portátil de Bolsillo con Clip
+      <g:description>#mg-mini-linterna {
 
-Esta linterna de bolsillo tiene un potente LED para brindar 500 lúmenes de iluminación máxima, además mantiene un tamaño portátil y un diseño minimalista.
+--green: #0D8B48;
 
-Nuestra linterna con llavero tiene modos de iluminación: modo bajo, modo medio, modo estroboscópico.
+--black: #222222;
 
-La linterna recargable USB funciona con una batería recargable integrada de gran capacidad.
+--gray: #626262;
 
-Medidas
+--light: #F6F7F6;
 
-Datos
+--border: #E4E8E5;
 
-Características:
-- Tipo de fuente de luz: Lámpara COB 30
-- Tiempo de carga: 1,5-3 horas
-- Método de carga: carga tipo C
-- Tiempo de iluminación: (1,5-4 horas)
-- Lúmenes: 500-1800 lúmenes
-- Capacidad de la batería: 200MAH</g:description>
+--font: 'Nunito', sans-serif; width: 100%; max-width: 920px; margin: 0 auto; background: #fff; color: var(--black); line-height: 1.6;
+
+-webkit-font-smoothing: antialiased;
+
+-moz-osx-font-smoothing: grayscale;
+
+}
+
+#mg-mini-linterna,
+
+#mg-mini-linterna h2,
+
+#mg-mini-linterna h3,
+
+#mg-mini-linterna.mg-heading { max-width: 680px; margin: 0 auto 14px; color: var(--black); font-size: clamp(26px, 4vw, 36px); font-weight: 800; line-height: 1.2; letter-spacing: -.8px; text-align: center;
+
+#mg-mini-linterna.mg-description { max-width: 560px; margin: 0 auto; color: var(--gray); font-size: 16px; font-weight: 500; line-height: 1.7; letter-spacing: 0; text-align: center;
+
+/* HERO */
+
+#mg-mini-linterna.mg-media { width: 100%; max-width: 280px; margin: 28px auto 0; border-radius: 16px; overflow: hidden; line-height: 0;
+
+/* BENEFICIOS */
+
+#mg-mini-linterna.mg-benefits { background: var(--light); border-radius: 20px;
+
+#mg-mini-linterna.mg-benefits-list { max-width: 650px; margin: 32px auto 0;
+
+#mg-mini-linterna.mg-benefit { display: flex; align-items: center; gap: 18px; padding: 22px 0; border-bottom: 1px solid var(--border);
+
+#mg-mini-linterna.mg-icon { width: 54px; height: 54px; flex: 0 0 54px; display: flex; align-items: center; justify-content: center; color: var(--green); background: #fff; border: 1px solid var(--border); border-radius: 14px;
+
+#mg-mini-linterna.mg-icon svg { width: 27px; height: 27px; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round;
+
+#mg-mini-linterna.mg-benefit h3 { margin-bottom: 5px; color: var(--black); font-size: 18px; font-weight: 700; line-height: 1.35; letter-spacing: -.2px;
+
+#mg-mini-linterna.mg-benefit p { color: var(--gray); font-size: 15px; font-weight: 400; line-height: 1.6; letter-spacing: 0;
+
+/* IMAGEN REPRESENTATIVA */
+
+#mg-mini-linterna.mg-product-image { width: 100%; max-width: 600px; margin: 24px auto 0; border-radius: 16px; overflow: hidden;
+
+#mg-mini-linterna.mg-product-image img { display: block; width: 100%; height: auto; margin: 0;
+
+/* CARACTERÍSTICAS TÉCNICAS */
+
+#mg-mini-linterna.mg-specs-table { width: 100%; max-width: 650px; margin: 28px auto 0; border-collapse: collapse; border: none; background: transparent; box-shadow: none;
+
+#mg-mini-linterna.mg-specs-table tr { border-bottom: 1px solid var(--border); background: transparent;
+
+#mg-mini-linterna.mg-specs-table td { padding: 16px 8px; font-size: 15px; line-height: 1.5; letter-spacing: 0; vertical-align: middle; border: none; background: transparent;
+
+#mg-mini-linterna.mg-note { max-width: 650px; margin: 18px auto 0; color: #777; font-size: 12px; font-weight: 400; line-height: 1.6; text-align: center;
+
+/* ANIMACIONES */
+
+@keyframes mgLinternaReveal { from { opacity: 0; transform: translateY(12px);
+
+/* RESPONSIVE */
+
+#mg-mini-linterna.mg-description { font-size: 15px; line-height: 1.6;
+
+#mg-mini-linterna.mg-benefits { border-radius: 16px;
+
+#mg-mini-linterna.mg-benefits-list { margin-top: 26px;
+
+#mg-mini-linterna.mg-benefit h3 { font-size: 16px;
+
+#mg-mini-linterna.mg-benefit p { font-size: 14px;
+
+#mg-mini-linterna.mg-specs-table td { padding: 14px 2px; font-size: 13px;
+
+Nunca sabés cuándo vas a necesitar un poco de luz.
+
+Encontrar algo debajo del asiento, abrir la puerta de casa de noche o resolver un imprevisto.
+
+Una pequeña linterna que podés llevar siempre con vos.
+
+Pequeña para llevar.
+
+Útil cuando la necesitás.
+
+Iluminá lo que no podés ver.
+
+Su tecnología LED COB te ayuda a encontrar lo que buscás en espacios poco iluminados.
+
+Llevala siempre con vos.
+
+Su tamaño compacto y clip de sujeción permiten llevarla junto a tus llaves sin ocupar demasiado espacio.
+
+Una luz para cada situación.
+
+Elegí entre sus tres modos de iluminación según lo que necesites en el momento.
+
+Recargala y volvé a utilizarla.
+
+Gracias a su conexión USB-C, no necesitás comprar pilas cada vez que se queda sin batería.
+
+Que la oscuridad no te agarre desprevenido.
+
+Un pequeño accesorio que hace la diferencia cuando realmente lo necesitás.
+
+Características técnicas
+
+Iluminación
+
+LED COB
+
+Modos de luz
+
+Bajo, medio y estroboscópico
+
+Batería
+
+200 mAh
+
+Autonomía
+
+1,5 a 4 horas
+
+Tiempo de carga
+
+1,5 a 3 horas
+
+Conexión de carga
+
+USB-C
+
+Diseño
+
+Compacto con clip
+
+La autonomía puede variar según el modo de iluminación y las condiciones de uso.
+
+(function () { const root = document.getElementById('mg-mini-linterna'); if (!root || root.dataset.initialized) return; root.dataset.initialized = 'true';
+
+/* Activación de la imagen representativa */ const lifestyle = root.querySelector('.mg-lifestyle'); const image = lifestyle?.querySelector('img'); const imageURL = image?.dataset.src || ''; if (image &amp;&amp; /^https?:\/\//i.test(imageURL)) { image.addEventListener('load', function () { lifestyle.hidden = false;
+
+/* Animaciones al desplazarse */ const reducedMotion = window.matchMedia(
+
+).matches; if (!('Interse</g:description>
       <g:link>https://milgenialuruguay.com/products/mini-linterna-portatil?variant=45049773261114</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/per.webp?v=1731080057</g:image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/potencia.webp?v=1731080060</g:additional_image_link>
@@ -78570,12 +78704,29 @@ Características:
       <g:mpn>903-0</g:mpn>
       <g:condition>new</g:condition>
       <g:product_type>Portátil</g:product_type>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>Tipo de fuente de luz</g:attribute_name><g:attribute_value>Lámpara COB 30</g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>Tiempo de carga</g:attribute_name><g:attribute_value>1,5-3 horas</g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>Método de carga</g:attribute_name><g:attribute_value>carga tipo C</g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>Tiempo de iluminación</g:attribute_name><g:attribute_value>(1,5-4 horas)</g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>Lúmenes</g:attribute_name><g:attribute_value>500-1800 lúmenes</g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>Capacidad de la batería</g:attribute_name><g:attribute_value>200MAH</g:attribute_value></g:product_detail>
+      <g:color>var(--green); font-weight: inherit</g:color>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-mini-linterna * { box-sizing</g:attribute_name><g:attribute_value>border-box; font-family: var(--font)!important</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-mini-linterna p { margin</g:attribute_name><g:attribute_value>0; padding: 0; text-transform: none</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-mini-linterna.mg-section { padding</g:attribute_name><g:attribute_value>48px 24px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-mini-linterna.mg-green { color</g:attribute_name><g:attribute_value>var(--green); font-weight: inherit</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-mini-linterna.mg-hero { padding-top</g:attribute_name><g:attribute_value>32px; padding-bottom: 48px; text-align: center</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-mini-linterna.mg-media img { display</g:attribute_name><g:attribute_value>block; width: 100%; height: auto; margin: 0; object-fit: contain</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-mini-linterna.mg-benefit</g:attribute_name><g:attribute_value>first-child { padding-top: 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-mini-linterna.mg-lifestyle { padding</g:attribute_name><g:attribute_value>48px 24px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-mini-linterna [hidden] { display</g:attribute_name><g:attribute_value>none!important</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-mini-linterna.mg-specs-table tr</g:attribute_name><g:attribute_value>last-child { border-bottom: none</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-mini-linterna.mg-specs-table td</g:attribute_name><g:attribute_value>first-child { width: 46%; color: var(--gray); font-weight: 500</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-mini-linterna.mg-visible { animation</g:attribute_name><g:attribute_value>mgLinternaReveal.55s ease both</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>} to { opacity</g:attribute_name><g:attribute_value>1; transform: translateY(0)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>@media (max-width</g:attribute_name><g:attribute_value>600px) {</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-mini-linterna.mg-heading { font-size</g:attribute_name><g:attribute_value>27px; line-height: 1.22; letter-spacing: -.6px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-mini-linterna.mg-media { max-width</g:attribute_name><g:attribute_value>260px; margin-top: 22px; border-radius: 12px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-mini-linterna.mg-benefit { gap</g:attribute_name><g:attribute_value>13px; padding: 19px 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-mini-linterna.mg-icon { width</g:attribute_name><g:attribute_value>46px; height: 46px; flex-basis: 46px; border-radius: 12px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-mini-linterna.mg-icon svg { width</g:attribute_name><g:attribute_value>24px; height: 24px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>@media (prefers-reduced-motion</g:attribute_name><g:attribute_value>reduce) {</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>}, { once</g:attribute_name><g:attribute_value>true }); image.src = imageURL</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>'(prefers-reduced-motion</g:attribute_name><g:attribute_value>reduce)'</g:attribute_value></g:product_detail>
     </item>
     <item>
       <g:id>2512-1</g:id>
@@ -147764,25 +147915,129 @@ Medidas</g:description>
     <item>
       <g:id>1627-0</g:id>
       <g:title>Mopa Plana con Aspersor + 2 Repuestos de Regalo MilGenial</g:title>
-      <g:description>🧼 Limpiás en minutos, sin balde ni vueltas
+      <g:description>.mg-mopa,
 
-✨ Rociás, pasás y listo: limpieza rápida, práctica y sin esfuerzo.
+}
 
-👉🏼 La Mopa Plana con Aspersor + 2 Repuestos de Regalo MilGenial te permite limpiar tus pisos de forma cómoda y eficiente, sin cargar baldes ni ensuciarte las manos.
+.mg-mopa {
 
-🫠 Querés limpiar… pero te da pereza todo el proceso
+--mg-green: #0D8B48;
 
-❌ Ir y venir con agua. ❌ Escurrir el trapo. ❌ Piso mojado demasiado tiempo.
+--mg-text: #252525;
 
-✅ Rociás, pasás y el piso queda pronto
+--mg-secondary: #656565;
 
-✔ Spray integrado en el mango. ✔ Humedece justo lo necesario. ✔ Limpieza más rápida. ✔ No deja charcos.
+--mg-border: #e8e8e8; width: 100%; max-width: 860px; margin: 0 auto; padding: 38px 24px 48px; background: #ffffff; color: var(--mg-text); font-family: 'Nunito Sans', sans-serif!important;
 
-🧠 No necesitás balde, ni esfuerzo extra
+-webkit-font-smoothing: antialiased; line-height: 1.65;
 
-✔ No cargás peso. ✔ No te agachás. ✔ Ideal para uso diario.
+.mg-mopa h2,
 
-Envíos rápidos a todo Uruguay (24–72 h) y garantía de devolución 100%.</g:description>
+.mg-mopa h3,
+
+.mg-mopa p,
+
+.mg-mopa h3 { margin: 0; font-weight: 600!important; letter-spacing: -0.45px; color: var(--mg-text); text-transform: none;
+
+/* ENCABEZADO PRINCIPAL */
+
+/* DEMOSTRACIÓN ANIMADA */
+
+.mg-mopa.mg-demo { width: 100%; max-width: 560px; margin: 0 auto 48px; border-radius: 14px; overflow: hidden; background: #f7f7f7;
+
+/* SECCIONES DE TEXTO */
+
+/* BENEFICIOS */
+
+.mg-mopa.mg-benefits { max-width: 650px; margin: 0 auto 48px; padding: 4px 26px; border-radius: 16px; background: #f8f9f8;
+
+.mg-mopa.mg-benefit +.mg-benefit { border-top: 1px solid #e5e8e5;
+
+.mg-mopa.mg-icon { display: flex; align-items: center; justify-content: center; flex: 0 0 40px; width: 40px; height: 40px; border-radius: 10px; background: #eaf3ed; color: var(--mg-green);
+
+.mg-mopa.mg-icon svg { display: block; width: 22px; height: 22px; stroke: currentColor; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; fill: none;
+
+/* IMAGEN REPRESENTATIVA */
+
+.mg-mopa.mg-image { width: 100%; max-width: 600px; margin: 0 auto 44px; border-radius: 14px; overflow: hidden;
+
+/* REPUESTOS */
+
+.mg-mopa.mg-replacements { max-width: 620px; margin: 0 auto 44px; display: flex; align-items: center; gap: 24px; padding: 26px; border: 1px solid #dfe7e1; border-radius: 14px; background: #ffffff;
+
+.mg-mopa.mg-number { flex: 0 0 76px; font-size: 44px; font-weight: 500!important; letter-spacing: -1.5px; line-height: 1; color: var(--mg-green); text-align: center;
+
+/* CIERRE EMOCIONAL */
+
+.mg-mopa.mg-closing { max-width: 620px; margin: 0 auto; padding-top: 38px; border-top: 1px solid var(--mg-border); text-align: center;
+
+.mg-mopa.mg-closing h3 { font-size: clamp(26px, 4vw, 34px); line-height: 1.3; letter-spacing: -0.55px; margin-bottom: 15px;
+
+/* ADAPTACIÓN A CELULARES */
+
+Que limpiar tu casa no signifique terminar el día sin energía.
+
+Cargar baldes pesados, agacharte y escurrir el trapo una y otra vez. Limpiar tu casa no debería ser tan agotador.
+
+Dejá el peso del balde atrás.
+
+Con su aspersor incorporado, podés limpiar sin cargar un balde de una habitación a otra.
+
+Rociá y limpiá desde el mango.
+
+Humedecé el piso cuando lo necesites, sin preparar un balde con agua cada vez que vas a limpiar.
+
+Menos esfuerzo en cada pasada.
+
+Limpiá con mayor comodidad, sin agacharte constantemente para escurrir el trapo.
+
+Siempre lista para el día a día.
+
+Resolvé las pequeñas manchas sin convertirlas en otra tarea pesada.
+
+Que una pequeña mancha no se convierta en otra tarea pesada.
+
+Mantené tu casa limpia sin hacer más esfuerzo del necesario.
+
+--&gt;
+
++2
+
+Más repuestos, menos interrupciones.
+
+Incluye dos paños adicionales para que puedas alternarlos cuando necesites continuar limpiando.
+
+Una casa limpia.
+
+Y energía para disfrutarla.
+
+Porque mantener tu casa limpia no debería dejarte sin ganas de disfrutar el resto del día.
+
+Características:
+- @import url('https: //fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;500;600&amp;display=swap')
+- .mg-mopa * { box-sizing: border-box
+- .mg-mopa span { font-family: 'Nunito Sans', sans-serif!important
+- .mg-mopa p { margin: 0; font-weight: 400!important; color: var(--mg-secondary); letter-spacing: 0
+- .mg-mopa.mg-green { color: var(--mg-green); font-weight: inherit!important
+- .mg-mopa.mg-hero { max-width: 660px; margin: 0 auto 30px; text-align: center
+- .mg-mopa.mg-hero h2 { font-size: clamp(28px, 4.5vw, 38px); line-height: 1.25; margin-bottom: 17px
+- .mg-mopa.mg-hero p { max-width: 530px; margin: 0 auto; font-size: 16px; line-height: 1.75
+- .mg-mopa.mg-demo img { display: block; width: 100%; height: auto; margin: 0; border: none
+- .mg-mopa.mg-section { max-width: 620px; margin: 0 auto 36px; text-align: center
+- .mg-mopa.mg-section h3 { font-size: clamp(23px, 3.5vw, 29px); line-height: 1.3; margin-bottom: 12px
+- .mg-mopa.mg-section p { max-width: 520px; margin: 0 auto; font-size: 16px; line-height: 1.75
+- .mg-mopa.mg-benefit { display: flex; align-items: flex-start; gap: 17px; padding: 24px 0
+- .mg-mopa.mg-benefit-content { flex: 1; min-width: 0
+- .mg-mopa.mg-benefit h3 { font-size: 18px; line-height: 1.4; letter-spacing: -0.15px; margin-bottom: 6px
+- .mg-mopa.mg-benefit p { font-size: 15px; line-height: 1.7
+- .mg-mopa.mg-image img { display: block; width: 100%; height: auto; margin: 0
+- .mg-mopa.mg-replacements h3 { font-size: 19px; line-height: 1.4; letter-spacing: -0.2px; margin-bottom: 7px
+- .mg-mopa.mg-replacements p { font-size: 15px; line-height: 1.7
+- .mg-mopa.mg-closing p { max-width: 440px; margin: 0 auto; font-size: 16px; line-height: 1.75
+- @media (max-width: 600px) {
+- .mg-mopa { padding: 38px 16px 48px
+- .mg-mopa.mg-hero { margin-bottom: 26px
+- .mg-mopa.m</g:description>
       <g:link>https://milgenialuruguay.com/products/mopa-plana-con-aspersor-3-repuestos?variant=47178106896698</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/mopaspray_2e3f0246-faf0-4728-813c-9b573716025d.jpg?v=1752258889</g:image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/mopaspray.jpg?v=1731088585</g:additional_image_link>
@@ -147798,6 +148053,37 @@ Envíos rápidos a todo Uruguay (24–72 h) y garantía de devolución 100%.</g:
       <g:mpn>1627-0</g:mpn>
       <g:condition>new</g:condition>
       <g:product_type>Accesorios de limpieza</g:product_type>
+      <g:color>var(--mg-green); font-weight: inherit!important</g:color>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>@import url('https</g:attribute_name><g:attribute_value>//fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;500;600&amp;display=swap')</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-mopa * { box-sizing</g:attribute_name><g:attribute_value>border-box</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-mopa span { font-family</g:attribute_name><g:attribute_value>'Nunito Sans', sans-serif!important</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-mopa p { margin</g:attribute_name><g:attribute_value>0; font-weight: 400!important; color: var(--mg-secondary); letter-spacing: 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-mopa.mg-green { color</g:attribute_name><g:attribute_value>var(--mg-green); font-weight: inherit!important</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-mopa.mg-hero { max-width</g:attribute_name><g:attribute_value>660px; margin: 0 auto 30px; text-align: center</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-mopa.mg-hero h2 { font-size</g:attribute_name><g:attribute_value>clamp(28px, 4.5vw, 38px); line-height: 1.25; margin-bottom: 17px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-mopa.mg-hero p { max-width</g:attribute_name><g:attribute_value>530px; margin: 0 auto; font-size: 16px; line-height: 1.75</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-mopa.mg-demo img { display</g:attribute_name><g:attribute_value>block; width: 100%; height: auto; margin: 0; border: none</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-mopa.mg-section { max-width</g:attribute_name><g:attribute_value>620px; margin: 0 auto 36px; text-align: center</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-mopa.mg-section h3 { font-size</g:attribute_name><g:attribute_value>clamp(23px, 3.5vw, 29px); line-height: 1.3; margin-bottom: 12px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-mopa.mg-section p { max-width</g:attribute_name><g:attribute_value>520px; margin: 0 auto; font-size: 16px; line-height: 1.75</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-mopa.mg-benefit { display</g:attribute_name><g:attribute_value>flex; align-items: flex-start; gap: 17px; padding: 24px 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-mopa.mg-benefit-content { flex</g:attribute_name><g:attribute_value>1; min-width: 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-mopa.mg-benefit h3 { font-size</g:attribute_name><g:attribute_value>18px; line-height: 1.4; letter-spacing: -0.15px; margin-bottom: 6px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-mopa.mg-benefit p { font-size</g:attribute_name><g:attribute_value>15px; line-height: 1.7</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-mopa.mg-image img { display</g:attribute_name><g:attribute_value>block; width: 100%; height: auto; margin: 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-mopa.mg-replacements h3 { font-size</g:attribute_name><g:attribute_value>19px; line-height: 1.4; letter-spacing: -0.2px; margin-bottom: 7px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-mopa.mg-replacements p { font-size</g:attribute_name><g:attribute_value>15px; line-height: 1.7</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-mopa.mg-closing p { max-width</g:attribute_name><g:attribute_value>440px; margin: 0 auto; font-size: 16px; line-height: 1.75</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>@media (max-width</g:attribute_name><g:attribute_value>600px) {</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-mopa { padding</g:attribute_name><g:attribute_value>38px 16px 48px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-mopa.mg-hero { margin-bottom</g:attribute_name><g:attribute_value>26px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-mopa.mg-hero p { font-size</g:attribute_name><g:attribute_value>15px; line-height: 1.7</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-mopa.mg-demo { margin-bottom</g:attribute_name><g:attribute_value>36px; border-radius: 12px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-mopa.mg-section { margin-bottom</g:attribute_name><g:attribute_value>28px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-mopa.mg-section p { font-size</g:attribute_name><g:attribute_value>15px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-mopa.mg-benefits { padding</g:attribute_name><g:attribute_value>2px 18px; margin-bottom: 36px; border-radius: 14px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-mopa.mg-benefit { padding</g:attribute_name><g:attribute_value>21px 0; gap: 13px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-mopa.mg-icon { flex-basis</g:attribute_name><g:attribute_value>35px; width: 35px; height: 35px; border-radius: 8px</g:attribute_value></g:product_detail>
     </item>
     <item>
       <g:id>1632-1</g:id>
@@ -152170,7 +152456,7 @@ Con la alfombra RuloMat Milh, puedes disfrutar de una ducha segura y relajante s
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/EDIT-1.jpg?v=1731087361</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/oport-1.jpg?v=1731087364</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/oport-2.jpg?v=1731087367</g:additional_image_link>
-      <g:availability>out_of_stock</g:availability>
+      <g:availability>in_stock</g:availability>
       <g:price>690.00 UYU</g:price>
       <g:sale_price>590.00 UYU</g:sale_price>
       <g:brand>MilGenial Uruguay</g:brand>
