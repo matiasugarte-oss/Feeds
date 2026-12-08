@@ -1,8 +1,8 @@
 {
  "tienda": "Diamond Computacion",
  "url": "https://www.diamondcomputacion.com.ar",
- "generado": "2026-12-08T09:33:19+00:00",
- "total": 1457,
+ "generado": "2026-12-08T11:22:28+00:00",
+ "total": 1448,
  "productos": [
   {
    "titulo": "Carry Disk Netmak NM-CASEAL 2.5\" SATA",
@@ -8698,7 +8698,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/fuente-asus-prime-650w-80-plus-650b-bronce-black/p?skuId=3644"
     }
    ]
@@ -10591,7 +10591,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/auricular-t-dagger-sona-t-rgh304w-white/p?skuId=3507"
     }
    ]
@@ -16452,7 +16452,7 @@
     "Acabado": "Silk",
     "IVA": "21%"
    },
-   "precio_desde": 24200.0,
+   "precio_desde": 26300.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -16467,7 +16467,7 @@
       "Color": "Cobre Rojo",
       "stockensucursal": "0"
      },
-     "precio": 24200.0,
+     "precio": 26300.0,
      "precio_anterior": null,
      "disponible": false,
      "preorden": false,
@@ -26938,6 +26938,52 @@
    ]
   },
   {
+   "titulo": "Escritorio Gamer Raptor Glow Station SE RGB",
+   "url": "https://www.diamondcomputacion.com.ar/escritorio-gamer-raptor-glow-station-se-rgb/p",
+   "marca": "Raptor",
+   "categorias": [
+    "Sillas y Escritorios",
+    "Escritorios"
+   ],
+   "descripcion": "Escritorio Gamer Raptor Glow Station SE RGB. La superficie o estructura usa madera mdf. Mide 120 x 60 x 75 cm.\n\nMarca Raptor\n\nMedidas 120 x 60 x 75 cm\n\nMaterial de la tapa Madera MDF\n\nMaterial de la estructura Metal\n\nPasacables Sí\n\nRegulación de altura No\n\nSoporte para monitor No",
+   "caracteristicas": {
+    "Tipo de escritorio": "Gamer",
+    "Material de la tapa": "Madera MDF",
+    "Material de la estructura": "Metal",
+    "Color": "Negro",
+    "Medidas": "120 x 60 x 75 cm",
+    "Peso": "15 kg",
+    "IVA": "21%",
+    "Pasacables": "Sí",
+    "Soporte para monitor": "No",
+    "Soporte para CPU": "No",
+    "Gancho para auriculares": "Sí",
+    "Iluminación RGB": "Sí",
+    "Regulación de altura": "No",
+    "stockensucursal": "0"
+   },
+   "precio_desde": 158900.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167076/0000000000418176000351252RAP-ESC-SE-RGB-005---1-.jpg?v=639172308177670000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167077/0000000000418176000251252RAP-ESC-SE-RGB-005---2-.jpg?v=639172308178030000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167078/0000000000418176000151251RAP-ESC-SE-RGB-005---3-.jpg?v=639172308178070000"
+   ],
+   "variantes": [
+    {
+     "sku": "418176",
+     "opciones": {},
+     "precio": 158900.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 10,
+     "url": "https://www.diamondcomputacion.com.ar/escritorio-gamer-raptor-glow-station-se-rgb/p?skuId=2812"
+    }
+   ]
+  },
+  {
    "titulo": "Placa de video MSI GeForce RTX 5050 Ventus 2X OC 8GB",
    "url": "https://www.diamondcomputacion.com.ar/placa-de-video-msi-rtx-5050-ventus-2x-oc-8g/p",
    "marca": "MSI",
@@ -27148,6 +27194,52 @@
      "preorden": false,
      "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/placa-de-video-msi-gt1030-4g-lp-ddr4-oc/p?skuId=2804"
+    }
+   ]
+  },
+  {
+   "titulo": "Escritorio Gamer Raptor Glow Station RGB",
+   "url": "https://www.diamondcomputacion.com.ar/escritorio-gamer-raptor-glow-station-rgb/p",
+   "marca": "Raptor",
+   "categorias": [
+    "Sillas y Escritorios",
+    "Escritorios"
+   ],
+   "descripcion": "Escritorio Gamer Raptor Glow Station RGB. La superficie o estructura usa madera mdf. Mide 120 x 60 x 75 cm.\n\nMarca Raptor\n\nMedidas 120 x 60 x 75 cm\n\nMaterial de la tapa Madera MDF\n\nMaterial de la estructura Metal\n\nPasacables Sí\n\nRegulación de altura No\n\nSoporte para monitor No",
+   "caracteristicas": {
+    "Tipo de escritorio": "Gamer",
+    "Material de la tapa": "Madera MDF",
+    "Material de la estructura": "Metal",
+    "Color": "Negro",
+    "Medidas": "120 x 60 x 75 cm",
+    "Peso": "15 kg",
+    "IVA": "21%",
+    "Pasacables": "Sí",
+    "Soporte para monitor": "No",
+    "Soporte para CPU": "No",
+    "Gancho para auriculares": "Sí",
+    "Iluminación RGB": "Sí",
+    "Regulación de altura": "No",
+    "stockensucursal": "0"
+   },
+   "precio_desde": 425500.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167079/000000000041817753015RAP-ESC-SE-RGB-005---1-.jpg?v=639172309276970000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167080/0000000000418177000253100RAP-ESC-SE-RGB-005---3-.jpg?v=639172309276970000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167081/0000000000418177000353100RAP-ESC-SE-RGB-005---2-.jpg?v=639172309276970000"
+   ],
+   "variantes": [
+    {
+     "sku": "418177",
+     "opciones": {},
+     "precio": 425500.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 10,
+     "url": "https://www.diamondcomputacion.com.ar/escritorio-gamer-raptor-glow-station-rgb/p?skuId=2803"
     }
    ]
   },
@@ -28606,98 +28698,6 @@
      "preorden": false,
      "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/cartucho-alternativo-hp-564/p?skuId=2723"
-    }
-   ]
-  },
-  {
-   "titulo": "Escritorio Gamer Raptor Glow Station SE RGB",
-   "url": "https://www.diamondcomputacion.com.ar/escritorio-gamer-raptor-glow-station-se-rgb/p",
-   "marca": "Raptor",
-   "categorias": [
-    "Sillas y Escritorios",
-    "Escritorios"
-   ],
-   "descripcion": "Escritorio Gamer Raptor Glow Station SE RGB. La superficie o estructura usa madera mdf. Mide 120 x 60 x 75 cm.\n\nMarca Raptor\n\nMedidas 120 x 60 x 75 cm\n\nMaterial de la tapa Madera MDF\n\nMaterial de la estructura Metal\n\nPasacables Sí\n\nRegulación de altura No\n\nSoporte para monitor No",
-   "caracteristicas": {
-    "Tipo de escritorio": "Gamer",
-    "Material de la tapa": "Madera MDF",
-    "Material de la estructura": "Metal",
-    "Color": "Negro",
-    "Medidas": "120 x 60 x 75 cm",
-    "Peso": "15 kg",
-    "IVA": "21%",
-    "Pasacables": "Sí",
-    "Soporte para monitor": "No",
-    "Soporte para CPU": "No",
-    "Gancho para auriculares": "Sí",
-    "Iluminación RGB": "Sí",
-    "Regulación de altura": "No",
-    "stockensucursal": "0"
-   },
-   "precio_desde": 149100.0,
-   "moneda": "ARS",
-   "disponible": false,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167076/0000000000418176000351252RAP-ESC-SE-RGB-005---1-.jpg?v=639172308177670000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167077/0000000000418176000251252RAP-ESC-SE-RGB-005---2-.jpg?v=639172308178030000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167078/0000000000418176000151251RAP-ESC-SE-RGB-005---3-.jpg?v=639172308178070000"
-   ],
-   "variantes": [
-    {
-     "sku": "418176",
-     "opciones": {},
-     "precio": 149100.0,
-     "precio_anterior": null,
-     "disponible": false,
-     "preorden": false,
-     "stock": 0,
-     "url": "https://www.diamondcomputacion.com.ar/escritorio-gamer-raptor-glow-station-se-rgb/p?skuId=2812"
-    }
-   ]
-  },
-  {
-   "titulo": "Escritorio Gamer Raptor Glow Station RGB",
-   "url": "https://www.diamondcomputacion.com.ar/escritorio-gamer-raptor-glow-station-rgb/p",
-   "marca": "Raptor",
-   "categorias": [
-    "Sillas y Escritorios",
-    "Escritorios"
-   ],
-   "descripcion": "Escritorio Gamer Raptor Glow Station RGB. La superficie o estructura usa madera mdf. Mide 120 x 60 x 75 cm.\n\nMarca Raptor\n\nMedidas 120 x 60 x 75 cm\n\nMaterial de la tapa Madera MDF\n\nMaterial de la estructura Metal\n\nPasacables Sí\n\nRegulación de altura No\n\nSoporte para monitor No",
-   "caracteristicas": {
-    "Tipo de escritorio": "Gamer",
-    "Material de la tapa": "Madera MDF",
-    "Material de la estructura": "Metal",
-    "Color": "Negro",
-    "Medidas": "120 x 60 x 75 cm",
-    "Peso": "15 kg",
-    "IVA": "21%",
-    "Pasacables": "Sí",
-    "Soporte para monitor": "No",
-    "Soporte para CPU": "No",
-    "Gancho para auriculares": "Sí",
-    "Iluminación RGB": "Sí",
-    "Regulación de altura": "No",
-    "stockensucursal": "0"
-   },
-   "precio_desde": 418600.0,
-   "moneda": "ARS",
-   "disponible": false,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167079/000000000041817753015RAP-ESC-SE-RGB-005---1-.jpg?v=639172309276970000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167080/0000000000418177000253100RAP-ESC-SE-RGB-005---3-.jpg?v=639172309276970000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167081/0000000000418177000353100RAP-ESC-SE-RGB-005---2-.jpg?v=639172309276970000"
-   ],
-   "variantes": [
-    {
-     "sku": "418177",
-     "opciones": {},
-     "precio": 418600.0,
-     "precio_anterior": null,
-     "disponible": false,
-     "preorden": false,
-     "stock": 0,
-     "url": "https://www.diamondcomputacion.com.ar/escritorio-gamer-raptor-glow-station-rgb/p?skuId=2803"
     }
    ]
   },
@@ -32802,142 +32802,6 @@
    ]
   },
   {
-   "titulo": "Mouse Logitech M185 Inalámbrico",
-   "url": "https://www.diamondcomputacion.com.ar/mouse-logitech-m185-inalambrico/p",
-   "marca": "Logitech",
-   "categorias": [
-    "Perifericos",
-    "Mouse"
-   ],
-   "descripcion": "Logitech M185 combina un formato compacto de uso ambidiestro con un receptor USB pequeño para llevarlo con la notebook.\n\nTiene sensor óptico, rueda central y se alimenta con una pila AA.\n\nMarca Logitech\n\nModelo M185\n\nTipo de mouse Oficina\n\nSensor Óptico\n\nInalámbrico Sí\n\nCantidad de botones 3\n\nForma Estándar\n\nDiseño Compacto ambidiestro\n\nConexión Inalámbrica por receptor USB\n\nAlimentación 1 pila AA\n\nVariantes\n\nColores · Rojo, Azul, Gris",
-   "caracteristicas": {
-    "Tipo de mouse": "Oficina",
-    "Inalámbrico": "Sí",
-    "Iluminación": "No",
-    "Sensor": "Óptico",
-    "IVA": "10.5",
-    "Forma": "Estándar",
-    "Cantidad de botones": "3"
-   },
-   "precio_desde": 16700.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/165934/000000000040697769243910-003635.png?v=639039949435330000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/165935/0000000000406977000169232910-003635---1-.png?v=639172334775570000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/165936/0000000000406977000369237910-003635---3-.png?v=639172334775900000"
-   ],
-   "variantes": [
-    {
-     "sku": "406977",
-     "opciones": {
-      "Color": "Rojo",
-      "stockensucursal": "0"
-     },
-     "precio": 17000.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://www.diamondcomputacion.com.ar/mouse-logitech-m185-inalambrico/p?skuId=2516"
-    },
-    {
-     "sku": "406978",
-     "opciones": {
-      "Color": "Azul",
-      "stockensucursal": "0"
-     },
-     "precio": 16700.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 10,
-     "url": "https://www.diamondcomputacion.com.ar/mouse-logitech-m185-inalambrico/p?skuId=2517"
-    },
-    {
-     "sku": "97855074126",
-     "opciones": {
-      "Color": "Gris",
-      "stockensucursal": "1"
-     },
-     "precio": 17200.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://www.diamondcomputacion.com.ar/mouse-logitech-m185-inalambrico/p?skuId=2518"
-    }
-   ]
-  },
-  {
-   "titulo": "Mouse Logitech M190 Inalámbrico",
-   "url": "https://www.diamondcomputacion.com.ar/mouse-logitech-m190-inalambrico/p",
-   "marca": "Logitech",
-   "categorias": [
-    "Perifericos",
-    "Mouse"
-   ],
-   "descripcion": "Logitech M190 es un mouse inalámbrico de tamaño completo con carcasa contorneada para manos medianas o grandes.\n\nUsa un receptor USB y su forma simétrica permite manejarlo con la mano derecha o izquierda.\n\nMarca Logitech\n\nModelo M190\n\nTipo de mouse Oficina\n\nSensor Óptico\n\nInalámbrico Sí\n\nCantidad de botones 3\n\nForma Estándar\n\nDiseño Tamaño completo, ambidiestro\n\nConexión Inalámbrica por receptor USB\n\nVariantes\n\nColores · Negro y Rojo, Negro y Gris, Negro y Azul",
-   "caracteristicas": {
-    "Tipo de mouse": "Oficina",
-    "Inalámbrico": "Sí",
-    "Iluminación": "No",
-    "Sensor": "Óptico",
-    "IVA": "10.5",
-    "Forma": "Estándar",
-    "Cantidad de botones": "3"
-   },
-   "precio_desde": 17600.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/165925/353539_mouse_ptico_4.jpg?v=639039245279370000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/165926/75b0a9d06fc0866404ce241fbecdb45b.jpg?v=639039245279800000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/165927/PS0101567_sidea_1200x.jpg?v=639039245279970000"
-   ],
-   "variantes": [
-    {
-     "sku": "412789",
-     "opciones": {
-      "Color": "Negro y Rojo",
-      "stockensucursal": "1"
-     },
-     "precio": 18000.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://www.diamondcomputacion.com.ar/mouse-logitech-m190-inalambrico/p?skuId=2513"
-    },
-    {
-     "sku": "412787",
-     "opciones": {
-      "Color": "Negro y Gris",
-      "stockensucursal": "0"
-     },
-     "precio": 17600.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 100,
-     "url": "https://www.diamondcomputacion.com.ar/mouse-logitech-m190-inalambrico/p?skuId=2514"
-    },
-    {
-     "sku": "412788",
-     "opciones": {
-      "Color": "Negro y Azul",
-      "stockensucursal": "0"
-     },
-     "precio": 17900.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 10,
-     "url": "https://www.diamondcomputacion.com.ar/mouse-logitech-m190-inalambrico/p?skuId=2515"
-    }
-   ]
-  },
-  {
    "titulo": "Mouse Logitech M280 Wireless",
    "url": "https://www.diamondcomputacion.com.ar/mouse-logitech-m280-wireless/p",
    "marca": "Logitech",
@@ -33599,7 +33463,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/placa-de-red-d-link-pci-e-dwa-548-wifi4-n300-2-ant/p?skuId=2489"
     }
    ]
@@ -41204,72 +41068,6 @@
    ]
   },
   {
-   "titulo": "Soporte Para Auricular Netmak NM-HS430 RGB",
-   "url": "https://www.diamondcomputacion.com.ar/soporte-para-auriculares-netmak-rgb-nm-hs430/p",
-   "marca": "Netmak",
-   "categorias": [
-    "Soportes y Accesorios"
-   ],
-   "descripcion": "Netmak NM-HS430 RGB deja un lugar fijo para apoyar el auricular en el escritorio e incorpora iluminación RGB.\n\nMarca Netmak\n\nModelo NM-HS430 RGB\n\nIluminación RGB",
-   "caracteristicas": {
-    "stockensucursal": "0",
-    "IVA": "21%"
-   },
-   "precio_desde": 10800.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169515/Netmak-Soporte-Auricular-RGB-Negro-NM-HS430.jpg?v=639275831005970000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169516/Netmak-Soporte-Auricular-RGB-Negro-NM-HS430-2.jpg?v=639275831006430000"
-   ],
-   "variantes": [
-    {
-     "sku": "258741142258",
-     "opciones": {},
-     "precio": 10800.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 100,
-     "url": "https://www.diamondcomputacion.com.ar/soporte-para-auriculares-netmak-rgb-nm-hs430/p?skuId=2157"
-    }
-   ]
-  },
-  {
-   "titulo": "Soporte Monitor Notebook Netmak ST20 Elevador",
-   "url": "https://www.diamondcomputacion.com.ar/soporte-netmak-elevador-de-monitor-o-notebook-st20/p",
-   "marca": "Netmak",
-   "categorias": [
-    "Accesorios Notebooks",
-    "Soportes y Bases"
-   ],
-   "descripcion": "Netmak ST20 Elevador tiene un diseño elevador pensado para ubicar el equipo sobre el soporte.\n\nMarca Netmak\n\nModelo ST20 Elevador\n\nDiseño Elevador",
-   "caracteristicas": {
-    "stockensucursal": "0",
-    "IVA": "21%"
-   },
-   "precio_desde": 19000.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/164741/descarga--32-.png?v=638950985509530000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/164742/descarga--34-.png?v=638950985509830000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/164743/descarga--35-.png?v=638950985509830000"
-   ],
-   "variantes": [
-    {
-     "sku": "20121501",
-     "opciones": {},
-     "precio": 19000.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 10,
-     "url": "https://www.diamondcomputacion.com.ar/soporte-netmak-elevador-de-monitor-o-notebook-st20/p?skuId=2156"
-    }
-   ]
-  },
-  {
    "titulo": "Base Notebook Netmak NM-N134 Celular",
    "url": "https://www.diamondcomputacion.com.ar/base-notebook-netmak-nm-n134-soporte-celular/p",
    "marca": "Netmak",
@@ -42033,7 +41831,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/ups-lyonn-ctb/p?skuId=1378"
     }
    ]
@@ -44398,7 +44196,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 99999,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/pasta-termica-raptor-ice-conductividad-8-3wm-k/p?skuId=1983"
     }
    ]
@@ -46079,115 +45877,6 @@
      "preorden": false,
      "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/ram-4gb-ddr4-2666mhz-kingston/p?skuId=1909"
-    }
-   ]
-  },
-  {
-   "titulo": "Memoria RAM 16GB DDR5 5600MHz Kingston Fury Beast",
-   "url": "https://www.diamondcomputacion.com.ar/memoria-ram-16gb-ddr5-5600mhz-kingston-fury-beast/p",
-   "marca": "Kingston",
-   "categorias": [
-    "Componentes de PC",
-    "Memorias Ram",
-    "PC"
-   ],
-   "descripcion": "Kingston FURY Beast es una memoria DDR5 con disipador de perfil bajo para PCs de escritorio.\n\nSu velocidad nominal es de 5600 MT/s.\n\nMarca Kingston\n\nModelo FURY Beast\n\nTipo de memoria DDR5\n\nCapacidad 16 GB\n\nVelocidad 5600 MT/s\n\nVariantes\n\nSin RGB\n\nCon RGB",
-   "caracteristicas": {
-    "Marca": "Kingston",
-    "Capacidad": "16GB",
-    "IVA": "10.5",
-    "Tipo": "DDR5",
-    "Velocidad": "5600MHZ"
-   },
-   "precio_desde": 715000.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/163624/memoria-16gb-ddr5-5600-kingston-fury-beast-0.jpg?v=638848275792030000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/163625/memoria-16gb-ddr5-5600-kingston-fury-beast-1.jpg?v=638848275792370000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/163626/memoria-16gb-ddr5-5600-kingston-fury-beast-3.jpg?v=638848275792500000"
-   ],
-   "variantes": [
-    {
-     "sku": "560016154",
-     "opciones": {
-      "Iluminación": "Sin RGB",
-      "stockensucursal": "0"
-     },
-     "precio": 717400.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://www.diamondcomputacion.com.ar/memoria-ram-16gb-ddr5-5600mhz-kingston-fury-beast/p?skuId=1900"
-    },
-    {
-     "sku": "740617328585",
-     "opciones": {
-      "Iluminación": "Con RGB",
-      "stockensucursal": "0"
-     },
-     "precio": 715000.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://www.diamondcomputacion.com.ar/memoria-ram-16gb-ddr5-5600mhz-kingston-fury-beast/p?skuId=1901"
-    }
-   ]
-  },
-  {
-   "titulo": "Memoria RAM DDR5 5600MHz ADATA",
-   "url": "https://www.diamondcomputacion.com.ar/memoria-ram-ddr5-5600mhz-adata/p",
-   "marca": "Adata",
-   "categorias": [
-    "Componentes de PC",
-    "Memorias Ram",
-    "PC"
-   ],
-   "descripcion": "Memoria RAM DDR5 5600MHz ADATA es un módulo DDR5 para una PC de escritorio.\n\nFunciona a 5600 MHz.\n\nMarca Adata\n\nTipo de memoria DDR5\n\nVelocidad 5600 MHZ\n\nVariantes\n\n16 GB\n\n8 GB",
-   "caracteristicas": {
-    "Marca": "Adata",
-    "Modelo": "DDR5 Standard",
-    "IVA": "10.5",
-    "Tipo": "DDR5",
-    "Velocidad": "5600MHZ"
-   },
-   "precio_desde": 316100.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169902/78241_1.png?v=639301028157270000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/163631/p_ddr5_5600_bk_24gb_01.png?v=638848281290230000"
-   ],
-   "variantes": [
-    {
-     "sku": "78241",
-     "opciones": {
-      "Capacidad": "8GB",
-      "Iluminación": "Sin RGB",
-      "stockensucursal": "0"
-     },
-     "precio": 316100.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 10,
-     "url": "https://www.diamondcomputacion.com.ar/memoria-ram-ddr5-5600mhz-adata/p?skuId=3643"
-    },
-    {
-     "sku": "4711085939234",
-     "opciones": {
-      "Capacidad": "16GB",
-      "Iluminación": "Sin RGB",
-      "stockensucursal": "0"
-     },
-     "precio": 672600.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://www.diamondcomputacion.com.ar/memoria-ram-ddr5-5600mhz-adata/p?skuId=1897"
     }
    ]
   },
@@ -49904,7 +49593,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/router-tp-link-archer-ax53-ax3000-wir-dualband/p?skuId=1610"
     }
    ]
@@ -57731,110 +57420,6 @@
    ]
   },
   {
-   "titulo": "Toner Alternativo HP CF279A 79A",
-   "url": "https://www.diamondcomputacion.com.ar/toner-alternativo-hp-cf279a/p",
-   "marca": "Genérico",
-   "categorias": [
-    "Insumos Alternativos",
-    "Toners Alternativos"
-   ],
-   "descripcion": "Tóner alternativo CF279A (79A) repone el tóner negro de impresoras HP LaserJet Pro de las series M12 y M26 que usan el cartucho 79A.\n\nLa referencia CF279A corresponde a modelos como la M12w y la multifunción M26nw.\n\nModelo CF279A (79A)\n\nTipo Tóner alternativo\n\nColor Negro\n\nCompatibilidad HP LaserJet Pro M12 y M26",
-   "caracteristicas": {
-    "IVA": "21%",
-    "Compatible con": "HP"
-   },
-   "precio_desde": 10900.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/168834/toner_alternativo_fondo_transparente.png?v=639204132784070000"
-   ],
-   "variantes": [
-    {
-     "sku": "429429279",
-     "opciones": {
-      "stockensucursal": "0"
-     },
-     "precio": 10900.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 100,
-     "url": "https://www.diamondcomputacion.com.ar/toner-alternativo-hp-cf279a/p?skuId=1024"
-    }
-   ]
-  },
-  {
-   "titulo": "Sistema WiFi Mesh TP-Link Deco E4 AC1200",
-   "url": "https://www.diamondcomputacion.com.ar/sistema-wifi-mesh-tp-link-deco-e4-ac1200/p",
-   "marca": "TP Link",
-   "categorias": [
-    "Conectividad",
-    "Access Points"
-   ],
-   "descripcion": "TP-Link Deco E4 coordina las unidades Deco en una red Wi-Fi 5 mesh de doble banda para moverse entre ambientes con un solo nombre de red.\n\nCada unidad trae dos puertos Fast Ethernet. La red se configura desde la aplicación Deco.\n\nMarca TP-Link\n\nModelo Deco E4\n\nWi-Fi Wi-Fi 5 AC1200\n\nEthernet 2 puertos de 10/100 Mb/s por unidad\n\nVariantes\n\n3 unidades\n\n1 unidad\n\n2 unidades",
-   "caracteristicas": {
-    "Bandas Wi-Fi": "2,4 GHz, 5 GHz",
-    "Cantidad de puertos Ethernet": "2",
-    "Estándar Wi-Fi": "Wi-Fi 5",
-    "Gestión y controlador compatible": "Aplicación TP-Link Deco",
-    "Velocidad Wi-Fi en 2,4 GHz (Mbps)": "300",
-    "Velocidad Wi-Fi en 5 GHz (Mbps)": "867",
-    "Velocidad máxima Ethernet (Mbps)": "100",
-    "Velocidad por grupo Ethernet (Mbps)": "2 x 100",
-    "IVA": "21%"
-   },
-   "precio_desde": 61700.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/163673/000000000041292919736412929.jpg?v=638850738740600000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/163674/0000000000412929000119718412929--1-.jpg?v=638850738741200000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/163675/000000000041182320516411823.jpg?v=638850742091770000"
-   ],
-   "variantes": [
-    {
-     "sku": "412929",
-     "opciones": {
-      "Pack": "1 unidad",
-      "stockensucursal": "0"
-     },
-     "precio": 61700.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 10,
-     "url": "https://www.diamondcomputacion.com.ar/sistema-wifi-mesh-tp-link-deco-e4-ac1200/p?skuId=1958"
-    },
-    {
-     "sku": "411823",
-     "opciones": {
-      "Pack": "2 unidades",
-      "stockensucursal": "0"
-     },
-     "precio": 117000.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 100,
-     "url": "https://www.diamondcomputacion.com.ar/sistema-wifi-mesh-tp-link-deco-e4-ac1200/p?skuId=1959"
-    },
-    {
-     "sku": "412930",
-     "opciones": {
-      "Pack": "3 unidades",
-      "stockensucursal": "0"
-     },
-     "precio": 168100.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 100,
-     "url": "https://www.diamondcomputacion.com.ar/sistema-wifi-mesh-tp-link-deco-e4-ac1200/p?skuId=1017"
-    }
-   ]
-  },
-  {
    "titulo": "Procesador Intel Pentium Gold G7400 3.7 Ghz",
    "url": "https://www.diamondcomputacion.com.ar/procesador-intel-pentium-gold-g7400-12va-generacion/p",
    "marca": "Intel",
@@ -58300,51 +57885,6 @@
      "preorden": false,
      "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/fuente-para-pc-noga-650w/p?skuId=958"
-    }
-   ]
-  },
-  {
-   "titulo": "SSD 120GB Netac SA500",
-   "url": "https://www.diamondcomputacion.com.ar/disco-solido-ssd-netac-sa500-120gb/p",
-   "marca": "Netac",
-   "categorias": [
-    "Componentes de PC",
-    "Discos Rígidos",
-    "Sólidos"
-   ],
-   "descripcion": "Renová tu PC o notebook con el Netac SA500. Este SSD se instala en una bahía de 2,5 pulgadas y usa una conexión SATA III.\n\nNetac SA500 es un SSD interno en formato 2.5 pulgadas con interfaz SATA III de 120 GB.\n\nAlcanza hasta 500 MB/s en lectura y 400 MB/s en escritura. Puede alojar el sistema, programas o archivos.\n\nMarca Netac\n\nModelo SA500\n\nInterfaz SATA III\n\nFactor de forma 2.5 pulgadas\n\nCapacidad 120 GB\n\nMáxima velocidad de lectura 500 MB/s\n\nMáxima velocidad de escritura 400 MB/s\n\nDimensiones 100 x 69.85 x 7 mm",
-   "caracteristicas": {
-    "Marca": "Netac",
-    "Interfaz": "SATA III",
-    "Garantía": "3 años",
-    "IVA": "10.5",
-    "Dimensiones": "100 x 69.85 x 7 mm",
-    "Factor de forma": "2.5 pulgadas",
-    "Máxima velocidad de lectura": "500MB/s",
-    "Máxima velocidad de escritura": "400MB/s",
-    "MTTF": "1.500.000 horas"
-   },
-   "precio_desde": 56300.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/159587/50025120_1.jpg?v=638300437533130000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/159588/50025120_2.jpg?v=639294073957600000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/159589/50025120_3.jpg?v=639294073957670000"
-   ],
-   "variantes": [
-    {
-     "sku": "81101",
-     "opciones": {
-      "Capacidad": "120GB",
-      "stockensucursal": "0"
-     },
-     "precio": 56300.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 100,
-     "url": "https://www.diamondcomputacion.com.ar/disco-solido-ssd-netac-sa500-120gb/p?skuId=953"
     }
    ]
   },
@@ -58887,7 +58427,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/cartucho-alternativo-epson-t062-t063/p?skuId=862"
     }
    ]
@@ -59626,7 +59166,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/cartucho-alternativo-hp-122-xl/p?skuId=815"
     },
     {
@@ -63055,7 +62595,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/impresora-multifuncion-hp-smart-tank-530/p?skuId=474"
     }
    ]
