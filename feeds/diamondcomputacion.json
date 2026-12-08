@@ -1,8 +1,8 @@
 {
  "tienda": "Diamond Computacion",
  "url": "https://www.diamondcomputacion.com.ar",
- "generado": "2026-12-08T01:40:24+00:00",
- "total": 1447,
+ "generado": "2026-12-08T03:22:10+00:00",
+ "total": 1448,
  "productos": [
   {
    "titulo": "Carry Disk Netmak NM-CASEAL 2.5\" SATA",
@@ -1939,7 +1939,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/filamento-elegoo-pla-1-75mm-1kg/p?skuId=3108"
     },
     {
@@ -10291,6 +10291,61 @@
    ]
   },
   {
+   "titulo": "Notebook Lenovo ThinkBook 16 Intel Core 5 210H 8GB 512GB",
+   "url": "https://www.diamondcomputacion.com.ar/notebook-lenovo-thinkbook-16-intel-core-5-210h-8gb-512gb/p",
+   "marca": "Lenovo",
+   "categorias": [
+    "Notebooks",
+    "Intel"
+   ],
+   "descripcion": "Notebook Lenovo ThinkBook 16 Intel Core 5 210H 8GB 512 GB combina 8 GB de RAM y un SSD de 512 GB.\n\nLa configuración incluye una pantalla de 16 pulgadas.\n\nMarca Lenovo\n\nMarca del procesador Intel\n\nMemoria RAM 8 GB\n\nAlmacenamiento SSD 512 GB\n\nTamaño 16 pulgadas\n\nResolución 1920 x 1200",
+   "caracteristicas": {
+    "Tamaño": "16 pulgadas",
+    "Tipo": "IPS",
+    "Tasa de refresco": "60 Hz",
+    "Resolución": "1920 x 1200",
+    "IVA": "10.5%",
+    "stockensucursal": "0",
+    "Capacidad SSD": "512 GB",
+    "Capacidad": "8 GB",
+    "Marca Procesador": "Intel",
+    "Modelo": "Core 5 210H",
+    "Núcleos": "8 (4 P-core + 4 E-core)",
+    "Integrados": "Sí",
+    "Marca": "Intel",
+    "HDMI": "1 x HDMI, hasta 4096 x 2160 a 60 Hz",
+    "USB Tipo A": "2 x USB-A de 5 Gbps; uno Always On",
+    "USB Tipo C": "1 x USB-C de 10 Gbps con PD 45 - 65 W y DisplayPort 1.4\n1 x Thunderbolt 4",
+    "Tarjeta SD": "Lector SD",
+    "Ethernet": "1 x RJ45",
+    "Jack 3.5mm": "1 x combinado de auriculares y micrófono de 3.5 mm",
+    "Wifi": "Sí",
+    "Bluetooth": "Sí",
+    "Cámara Web": "Full HD 1080p con obturador de privacidad",
+    "Micrófono": "Sí, doble micrófono"
+   },
+   "precio_desde": 1787804.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169704/sku3515foto01.png?v=639281929498900000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169705/sku3515foto02.png?v=639281929500630000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169706/sku3515foto03.png?v=639281929502970000"
+   ],
+   "variantes": [
+    {
+     "sku": "198155963377",
+     "opciones": {},
+     "precio": 1787804.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 100,
+     "url": "https://www.diamondcomputacion.com.ar/notebook-lenovo-thinkbook-16-intel-core-5-210h-8gb-512gb/p?skuId=3515"
+    }
+   ]
+  },
+  {
    "titulo": "Placa de video Arktek Radeon RX 550 4GB",
    "url": "https://www.diamondcomputacion.com.ar/placa-de-video-arktek-radeon-rx-550-4gb/p",
    "marca": "Genérico",
@@ -10416,7 +10471,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/ssd-aimerican-immortality-sata/p?skuId=3511"
     },
     {
@@ -12819,7 +12874,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/procesador-amd-ryzen-5-5600ge/p?skuId=3436"
     }
    ]
@@ -15251,7 +15306,7 @@
     "Conectores internos E/S": "ATX_PWR; CPU_PWR; CPU FAN; 3 SYS FAN; 2 JFP; intrusión; audio frontal; 2 ARGB V2; RGB; TPM 2.0; USB frontal",
     "Conectores del panel trasero": "DisplayPort; HDMI; USB-A 5 Gb/s; USB-C 5 Gb/s; USB 2.0; LAN 2,5G; antenas Wi-Fi/Bluetooth; audio; Flash BIOS"
    },
-   "precio_desde": 250200.0,
+   "precio_desde": 249100.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -15265,7 +15320,7 @@
      "opciones": {
       "stockensucursal": "0"
      },
-     "precio": 250200.0,
+     "precio": 249100.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
@@ -16397,7 +16452,7 @@
     "Acabado": "Silk",
     "IVA": "21%"
    },
-   "precio_desde": 26300.0,
+   "precio_desde": 24200.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -16412,7 +16467,7 @@
       "Color": "Cobre Rojo",
       "stockensucursal": "0"
      },
-     "precio": 26300.0,
+     "precio": 24200.0,
      "precio_anterior": null,
      "disponible": false,
      "preorden": false,
@@ -19248,6 +19303,58 @@
    ]
   },
   {
+   "titulo": "Impresora Epson EcoTank L4360 WiFi Sistema Continuo",
+   "url": "https://www.diamondcomputacion.com.ar/impresora-epson-ecotank-l4360-wifi-sistema-continuo/p",
+   "marca": "Epson",
+   "categorias": [
+    "Impresoras",
+    "Sistema continuo"
+   ],
+   "descripcion": "Epson EcoTank L4360 WiFi Sistema Continuo imprime mediante tecnología inyección de tinta micropiezo® de 4 colores (cmyk), con tecnología de inyección bajo demanda y cabezal de impresión precisioncore® 1s.\n\nLa conexión Wi-Fi permite enviar trabajos de impresión de forma inalámbrica.\n\nMarca Epson\n\nModelo EcoTank L4360 WiFi Sistema Continuo\n\nTecnología Inyección de tinta MicroPiezo® de 4 colores (CMYK), con tecnología de inyección bajo demanda y cabezal de impresión PrecisionCore® 1S\n\nVelocidad ISO 15,0 ISO ppm (negro), 8,0 ISO ppm (color), 11 ISO (negro), 5,5 ISO cpm (color)\n\nConexión WiFi",
+   "caracteristicas": {
+    "Tecnología": "Inyección de tinta MicroPiezo® de 4 colores (CMYK), con tecnología de inyección bajo demanda y cabezal de impresión PrecisionCore® 1S",
+    "Resolución": "4800 x 1200 (Maxima)",
+    "Velocidad ISO": "15,0 ISO ppm (negro), 8,0 ISO ppm (color)",
+    "stockensucursal": "0",
+    "IVA": "21%",
+    "Sistemas": "Windows® 11 (64-bit), Windows 10 (64-bit), Windows 8, 8.1 (32-bit, 64-bit), Windows 7 (32-bit, 64-bit), Mac® OS X®¹¹ 10.9.5 – macOS®¹² 14.x, ChromeOS",
+    "Dimensiones": "375 x 580 x 265 mm",
+    "Peso": "5.2 kg",
+    "País": "Filipinas",
+    "Tamaño maximo": "8.5\" x 11\"",
+    "Tipo": "Cama plana / sensor CIS color",
+    "Resolución Óptica": "2400 dpi",
+    "Profundidad bit de color": "Entrada: 48 bits / salida: 24 bits (RGB total)",
+    "Tamaños": "88.9 x 127 mm, 101.6 x 152.4 mm, 127 x 177.8 mm, 203.2 x 254 mm, 215.9 x 279.4 mm, 215.9 x 355.6 mm, A4, A6, media carta, legal, ejecutivo",
+    "Tamaño Máximo": "215.9 x 355.6 mm",
+    "Tipos": "Papel Normal, Blanco Brillante, Papel Fotográfico Brillante, Papel Fotográfico Premium Brillante, Papel Fotográfico Premium Semi-Brillante, Papel Fotográfico Ultra Premium Brillante, Papel para Presentaciones Mate, Papel Premium para Presentaciones Mate, Papel Premium para Presentaciones Mate a Doble Cara, Sobre",
+    "Capacidad": "Alimentación Trasera: 100 hojas de papel normal, 20 hojas de papel fotográfico, 10 sobres",
+    "Voltaje Nominal": "AC 100 V – 240 V",
+    "Frecuencia Nominal": "50 Hz – 60 Hz",
+    "Consumo de Energía": "Aprox. 13 W ISO 24712 (impresión de copia independiente), Aprox. 0.1 W (apagada)"
+   },
+   "precio_desde": 740015.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/168886/198390000981_1.jpg?v=639209348607030000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/168887/198390000981_2.jpg?v=639209348607200000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/168888/198390000981_3.jpg?v=639209348607370000"
+   ],
+   "variantes": [
+    {
+     "sku": "198390000981",
+     "opciones": {},
+     "precio": 740015.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 10,
+     "url": "https://www.diamondcomputacion.com.ar/impresora-epson-ecotank-l4360-wifi-sistema-continuo/p?skuId=3199"
+    }
+   ]
+  },
+  {
    "titulo": "Fuente Thermaltake Smart BX1 650W 80 Plus Bronze",
    "url": "https://www.diamondcomputacion.com.ar/fuente-thermaltake-smart-bx1-650w-80-plus-bronze/p",
    "marca": "Thermaltake",
@@ -19584,6 +19691,55 @@
    ]
   },
   {
+   "titulo": "Auricular JBL Quantum 50C",
+   "url": "https://www.diamondcomputacion.com.ar/auricular-jbl-quantum-50c/p",
+   "marca": "JBL",
+   "categorias": [
+    "Accesorios Celulares",
+    "Auriculares"
+   ],
+   "descripcion": "JBL Quantum 50C combina auriculares intraurales con parlantes de 8,6 mm y adaptador USB-C para jugar con equipos compatibles.\n\nEl cable incorpora controles de audio y micrófono.\n\nMarca JBL\n\nModelo Quantum 50C\n\nDriver 8,6 mm\n\nFormato In-ear\n\nConexión 3,5 mm con adaptador USB-C incluido\n\nVariantes\n\nColores · Negro, Blanco",
+   "caracteristicas": {
+    "IVA": "21%"
+   },
+   "precio_desde": 76700.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167095/1200130015496_7.png?v=639098841231530000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167096/1200130015496_6.png?v=639098841231870000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167097/1200130015496_5.png?v=639098841231870000"
+   ],
+   "variantes": [
+    {
+     "sku": "1200130015496",
+     "opciones": {
+      "Color": "Negro",
+      "stockensucursal": "0"
+     },
+     "precio": 77500.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 100,
+     "url": "https://www.diamondcomputacion.com.ar/auricular-jbl-quantum-50c/p?skuId=2811"
+    },
+    {
+     "sku": "1200130015502",
+     "opciones": {
+      "Color": "Blanco",
+      "stockensucursal": "0"
+     },
+     "precio": 76700.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 100,
+     "url": "https://www.diamondcomputacion.com.ar/auricular-jbl-quantum-50c/p?skuId=3184"
+    }
+   ]
+  },
+  {
    "titulo": "Access Point TP-Link EAP653 AX3000 Ceiling Wall sin fuente",
    "url": "https://www.diamondcomputacion.com.ar/access-point-tp-link-eap653-ax3000-ceiling-wall-sin-fuente/p",
    "marca": "TP-Link",
@@ -19627,6 +19783,99 @@
      "preorden": false,
      "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/access-point-tp-link-eap653-ax3000-ceiling-wall-sin-fuente/p?skuId=3183"
+    }
+   ]
+  },
+  {
+   "titulo": "Placa de video Gigabyte Radeon RX 9070 XT OC ICE 16GB",
+   "url": "https://www.diamondcomputacion.com.ar/placa-de-video-gigabyte-radeon-rx-9070-xt-oc-ice-16gb/p",
+   "marca": "Gigabyte",
+   "categorias": [
+    "Componentes de PC",
+    "Placas de Video",
+    "AMD"
+   ],
+   "descripcion": "Sumá gráficos dedicados a tu PC con la Gigabyte Radeon RX 9070 XT OC ICE. Tiene 16 GB de memoria de video para juegos y aplicaciones compatibles.\n\nGigabyte Radeon RX 9070 XT OC ICE lleva 16 GB de memoria de video para el procesamiento gráfico.\n\nLa alimentación de la placa usa 3 x PCIe 8 pines.\n\nMarca Gigabyte\n\nModelo Radeon RX 9070 XT OC ICE\n\nMemoria de video 16 GB\n\nBus Standard 256 bits\n\nConectores de alimentación 3 x PCIe 8 pines\n\nFuente recomendada 850 W\n\nDimensiones 288 x 132 x 56 mm",
+   "caracteristicas": {
+    "Modelo": "Radeon RX 9070 XT Gaming OC ICE 16G",
+    "Resolución máxima": "7680 x 4320",
+    "Fuente recomendada": "850 W",
+    "Conectores de alimentación": "3 x PCIe 8 pines",
+    "OpenGL": "4.6",
+    "Dimensiones": "288 x 132 x 56 mm",
+    "IVA": "10.5%",
+    "stockensucursal": "0",
+    "Bus Standard": "256 bits",
+    "Memoria de video": "16GB",
+    "Engine Clock": "3060 MHz",
+    "Procesos de flujo": "4096",
+    "Velocidad de memoria": "20 Gbps",
+    "Interfaz de memoria": "GDDR6"
+   },
+   "precio_desde": 2758231.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/168688/1773674673_placa_de_video_gigabyte_amd_radeon_rx_9070_xt_gaming_oc_ice_16gb_gddr6png.png?v=639202520869600000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/168689/1773674673_placa_de_video_gigabyte_amd_radeon_rx_9070_xt_gaming_oc_ice_16gb_gddr6-2png.png?v=639202520869770000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/168690/1773674673_placa_de_video_gigabyte_amd_radeon_rx_9070_xt_gaming_oc_ice_16gb_gddr6-4png.png?v=639202520869930000"
+   ],
+   "variantes": [
+    {
+     "sku": "4719331357030",
+     "opciones": {},
+     "precio": 2758231.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 10,
+     "url": "https://www.diamondcomputacion.com.ar/placa-de-video-gigabyte-radeon-rx-9070-xt-oc-ice-16gb/p?skuId=3180"
+    }
+   ]
+  },
+  {
+   "titulo": "Placa de video Gigabyte Radeon RX 9070 Gaming 16GB",
+   "url": "https://www.diamondcomputacion.com.ar/placa-de-video-gigabyte-radeon-rx-9070-gaming-16gb/p",
+   "marca": "Gigabyte",
+   "categorias": [
+    "Componentes de PC",
+    "Placas de Video",
+    "AMD"
+   ],
+   "descripcion": "Sumá gráficos dedicados a tu PC con la Gigabyte Radeon RX 9070 Gaming. Tiene GDDR6 16 GB de memoria de video para juegos y aplicaciones compatibles.\n\nGigabyte Radeon RX 9070 Gaming lleva GDDR6 16 GB de memoria de video para el procesamiento gráfico.\n\nLa alimentación de la placa usa 2 x PCIe 8 pines.\n\nMarca Gigabyte\n\nModelo Radeon RX 9070 Gaming\n\nMemoria de video GDDR6 16 GB\n\nBus Standard 256 bits\n\nConectores de alimentación 2 x PCIe 8 pines\n\nFuente recomendada 750 W\n\nDimensiones 288 x 132 x 50 mm",
+   "caracteristicas": {
+    "Modelo": "Radeon RX 9070 Gaming OC 16G",
+    "Resolución máxima": "7680 x 4320",
+    "Fuente recomendada": "750 W",
+    "Conectores de alimentación": "2 x PCIe 8 pines",
+    "OpenGL": "4.6",
+    "Dimensiones": "288 x 132 x 50 mm",
+    "IVA": "10.5%",
+    "stockensucursal": "0",
+    "Bus Standard": "256 bits",
+    "Memoria de video": "GDDR6 16GB",
+    "Engine Clock": "2700 MHz",
+    "Procesos de flujo": "3584",
+    "Velocidad de memoria": "20 Gbps"
+   },
+   "precio_desde": 2456539.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/168684/1741956324_4.png?v=639202519493800000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/168685/1741956324_3.png?v=639202519493970000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/168686/1741956324_5.png?v=639202519494130000"
+   ],
+   "variantes": [
+    {
+     "sku": "4719331356156",
+     "opciones": {},
+     "precio": 2456539.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 10,
+     "url": "https://www.diamondcomputacion.com.ar/placa-de-video-gigabyte-radeon-rx-9070-gaming-16gb/p?skuId=3179"
     }
    ]
   },
@@ -21359,7 +21608,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/cable-hdmi-2-1-8k-2-metros-certificado/p?skuId=3084"
     }
    ]
@@ -23225,6 +23474,57 @@
    ]
   },
   {
+   "titulo": "Motherboard Gigabyte B860M D3HP DDR5 LGA1851",
+   "url": "https://www.diamondcomputacion.com.ar/mother-gigabyte-b860m-d3hp-ddr5-1851/p",
+   "marca": "Gigabyte",
+   "categorias": [
+    "Componentes de PC",
+    "Motherboards",
+    "Intel"
+   ],
+   "descripcion": "Armá tu PC sobre la Gigabyte B860 M D3HP. Usa zócalo LGA1851 y tiene 4 ranuras DDR5 para distribuir la memoria del equipo.\n\nGigabyte B860M D3HP combina el zócalo LGA1851 y el chipset B860 en la placa madre.\n\nTiene 4 ranuras para memorias DDR5.\n\nMarca Gigabyte\n\nModelo B860M D3HP\n\nZócalo LGA1851\n\nChipset B860\n\nDiseño Micro-ATX\n\nRAM DDR5\n\nSlots RAM 4\n\nInterfaz de almacenamiento 2x M.2, 4x SATA\n\nPuertos de expansión 1x PCIe 5.0 x16, 2x PCIe 3.0 x1\n\nLAN Realtek GbE LAN 1Gbps/100Mbps/10Mbps",
+   "caracteristicas": {
+    "Recursos compartidos y restricciones de almacenamiento": "2x M.2 PCIe 4.0 x4/x2 2280, 4x SATA 6Gb/s",
+    "Procesador": "Intel Core Ultra",
+    "Chipset": "B860",
+    "RAM": "DDR5",
+    "Audio": "Realtek Audio CODEC / 7.1 canales",
+    "LAN": "Realtek GbE LAN 1Gbps/100Mbps/10Mbps",
+    "Wireless": "No",
+    "BIOS": "AMI UEFI",
+    "Diseño": "Micro-ATX",
+    "Zocalo": "LGA1851",
+    "Slots RAM": "4",
+    "IVA": "10.5%",
+    "Puertos de expansión": "1x PCIe 5.0 x16, 2x PCIe 3.0 x1",
+    "Conectores internos E/S": "Alimentación, fans, ARGB/RGB, M.2, SATA, panel frontal, audio frontal, USB, TPM, COM y Clear CMOS",
+    "Interfaz de almacenamiento": "2x M.2, 4x SATA",
+    "Conectores del panel trasero": "USB 2.0, PS/2, DisplayPort, HDMI, USB 3.2 Gen 1, RJ-45 y audio"
+   },
+   "precio_desde": 269497.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167781/B860M-D3HP_01.png?v=639169630633730000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167782/B860M-D3HP_02.png?v=639169630633900000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167783/B860M-D3HP_03.png?v=639169630633900000"
+   ],
+   "variantes": [
+    {
+     "sku": "4719331866860",
+     "opciones": {
+      "stockensucursal": "0"
+     },
+     "precio": 269497.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 10,
+     "url": "https://www.diamondcomputacion.com.ar/mother-gigabyte-b860m-d3hp-ddr5-1851/p?skuId=3008"
+    }
+   ]
+  },
+  {
    "titulo": "Motherboard MSI H810M-B Pro DDR5 LGA1851",
    "url": "https://www.diamondcomputacion.com.ar/mother-msi-h810m-b-pro-ddr5-1851/p",
    "marca": "MSI",
@@ -23514,6 +23814,45 @@
      "preorden": false,
      "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/repetidor-tp-link-re305-dual-band-ac1200/p?skuId=2995"
+    }
+   ]
+  },
+  {
+   "titulo": "Memoria Ram Sodimm 16GB DDR5 5600MHZ Adata",
+   "url": "https://www.diamondcomputacion.com.ar/ram-16gb-ddr5-5600mhz-adata-sodimm/p",
+   "marca": "Adata",
+   "categorias": [
+    "Componentes de PC",
+    "Memorias Ram",
+    "Notebook"
+   ],
+   "descripcion": "Dale más espacio a tus aplicaciones con la ADATA AD5S560016G-S. Suma 16 GB DDR5 a tu notebook compatible y trabaja a 5.600 MT/s.\n\nADATA AD5S560016G-S ofrece 16 GB DDR5 a 5.600 MT/s en un módulo SO-DIMM compacto.\n\nLa referencia corresponde a la versión de 16 GB de la serie para notebooks y mini PC con ranura DDR5 SO-DIMM.\n\nMarca ADATA\n\nModelo AD5S560016G-S\n\nTipo de memoria DDR5\n\nCapacidad 16 GB\n\nVelocidad 5.600 MT/s\n\nFormato SO-DIMM",
+   "caracteristicas": {
+    "Marca": "ADATA",
+    "Capacidad": "16GB",
+    "IVA": "10.5%",
+    "Tipo": "DDR5",
+    "Velocidad": "5600MHz",
+    "RGB": "No"
+   },
+   "precio_desde": 642225.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167687/4711085941107_1.png?v=639162855186000000"
+   ],
+   "variantes": [
+    {
+     "sku": "4711085941107",
+     "opciones": {
+      "stockensucursal": "0"
+     },
+     "precio": 642225.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 100,
+     "url": "https://www.diamondcomputacion.com.ar/ram-16gb-ddr5-5600mhz-adata-sodimm/p?skuId=2994"
     }
    ]
   },
@@ -24005,6 +24344,48 @@
      "preorden": false,
      "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/protector-de-voltaje-forza-fvp-1202-900j-1800w/p?skuId=2963"
+    }
+   ]
+  },
+  {
+   "titulo": "Mouse Genius DX-123 Y USB Negro y Gris",
+   "url": "https://www.diamondcomputacion.com.ar/mouse-genius-dx-123-usb-black-grey/p",
+   "marca": "Genius",
+   "categorias": [
+    "Perifericos",
+    "Mouse"
+   ],
+   "descripcion": "Genius DX-123 Y USB es un mouse con un sensor de 1200 DPI.\n\nViene en color negro y gris.\n\nMarca Genius\n\nModelo DX-123 Y USB\n\nTipo de mouse Oficina\n\nSensor Óptico\n\nResolución 1200 DPI\n\nCantidad de botones 3\n\nLongitud del cable 1.5 m\n\nConexión USB\n\nColor Negro y gris",
+   "caracteristicas": {
+    "Tipo de mouse": "Oficina",
+    "Sensor": "Óptico",
+    "Resolución": "1200 DPI",
+    "Longitud del cable": "1.5 m",
+    "IVA": "10.5%",
+    "Tamaño": "60 x 105 x 37 mm",
+    "Cantidad de botones": "3",
+    "Peso": "Aprox. 85 g"
+   },
+   "precio_desde": 5900.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167544/4710268262349_1.png?v=639156639466100000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167545/4710268262349_2.png?v=639156639466400000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167546/4710268262349_3.png?v=639156639466400000"
+   ],
+   "variantes": [
+    {
+     "sku": "4710268262349",
+     "opciones": {
+      "stockensucursal": "0"
+     },
+     "precio": 5900.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 100,
+     "url": "https://www.diamondcomputacion.com.ar/mouse-genius-dx-123-usb-black-grey/p?skuId=2960"
     }
    ]
   },
@@ -25794,13 +26175,13 @@
      "sku": "97855142719",
      "opciones": {
       "Color": "Gris",
-      "stockensucursal": "1"
+      "stockensucursal": "0"
      },
      "precio": 10700.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/mouse-logitech-m110/p?skuId=2870"
     },
     {
@@ -26441,7 +26822,7 @@
     "HDMI": "1",
     "Displayport": "3"
    },
-   "precio_desde": 1374400.0,
+   "precio_desde": 1210700.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -26453,11 +26834,11 @@
      "opciones": {
       "stockensucursal": "0"
      },
-     "precio": 1374400.0,
+     "precio": 1210700.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/placa-de-video-msi-rtx-5050-shadow-2x-oc-8g/p?skuId=2815"
     }
    ]
@@ -28229,6 +28610,98 @@
    ]
   },
   {
+   "titulo": "Escritorio Gamer Raptor Glow Station SE RGB",
+   "url": "https://www.diamondcomputacion.com.ar/escritorio-gamer-raptor-glow-station-se-rgb/p",
+   "marca": "Raptor",
+   "categorias": [
+    "Sillas y Escritorios",
+    "Escritorios"
+   ],
+   "descripcion": "Escritorio Gamer Raptor Glow Station SE RGB. La superficie o estructura usa madera mdf. Mide 120 x 60 x 75 cm.\n\nMarca Raptor\n\nMedidas 120 x 60 x 75 cm\n\nMaterial de la tapa Madera MDF\n\nMaterial de la estructura Metal\n\nPasacables Sí\n\nRegulación de altura No\n\nSoporte para monitor No",
+   "caracteristicas": {
+    "Tipo de escritorio": "Gamer",
+    "Material de la tapa": "Madera MDF",
+    "Material de la estructura": "Metal",
+    "Color": "Negro",
+    "Medidas": "120 x 60 x 75 cm",
+    "Peso": "15 kg",
+    "IVA": "21%",
+    "Pasacables": "Sí",
+    "Soporte para monitor": "No",
+    "Soporte para CPU": "No",
+    "Gancho para auriculares": "Sí",
+    "Iluminación RGB": "Sí",
+    "Regulación de altura": "No",
+    "stockensucursal": "0"
+   },
+   "precio_desde": 149100.0,
+   "moneda": "ARS",
+   "disponible": false,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167076/0000000000418176000351252RAP-ESC-SE-RGB-005---1-.jpg?v=639172308177670000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167077/0000000000418176000251252RAP-ESC-SE-RGB-005---2-.jpg?v=639172308178030000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167078/0000000000418176000151251RAP-ESC-SE-RGB-005---3-.jpg?v=639172308178070000"
+   ],
+   "variantes": [
+    {
+     "sku": "418176",
+     "opciones": {},
+     "precio": 149100.0,
+     "precio_anterior": null,
+     "disponible": false,
+     "preorden": false,
+     "stock": 0,
+     "url": "https://www.diamondcomputacion.com.ar/escritorio-gamer-raptor-glow-station-se-rgb/p?skuId=2812"
+    }
+   ]
+  },
+  {
+   "titulo": "Escritorio Gamer Raptor Glow Station RGB",
+   "url": "https://www.diamondcomputacion.com.ar/escritorio-gamer-raptor-glow-station-rgb/p",
+   "marca": "Raptor",
+   "categorias": [
+    "Sillas y Escritorios",
+    "Escritorios"
+   ],
+   "descripcion": "Escritorio Gamer Raptor Glow Station RGB. La superficie o estructura usa madera mdf. Mide 120 x 60 x 75 cm.\n\nMarca Raptor\n\nMedidas 120 x 60 x 75 cm\n\nMaterial de la tapa Madera MDF\n\nMaterial de la estructura Metal\n\nPasacables Sí\n\nRegulación de altura No\n\nSoporte para monitor No",
+   "caracteristicas": {
+    "Tipo de escritorio": "Gamer",
+    "Material de la tapa": "Madera MDF",
+    "Material de la estructura": "Metal",
+    "Color": "Negro",
+    "Medidas": "120 x 60 x 75 cm",
+    "Peso": "15 kg",
+    "IVA": "21%",
+    "Pasacables": "Sí",
+    "Soporte para monitor": "No",
+    "Soporte para CPU": "No",
+    "Gancho para auriculares": "Sí",
+    "Iluminación RGB": "Sí",
+    "Regulación de altura": "No",
+    "stockensucursal": "0"
+   },
+   "precio_desde": 418600.0,
+   "moneda": "ARS",
+   "disponible": false,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167079/000000000041817753015RAP-ESC-SE-RGB-005---1-.jpg?v=639172309276970000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167080/0000000000418177000253100RAP-ESC-SE-RGB-005---3-.jpg?v=639172309276970000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167081/0000000000418177000353100RAP-ESC-SE-RGB-005---2-.jpg?v=639172309276970000"
+   ],
+   "variantes": [
+    {
+     "sku": "418177",
+     "opciones": {},
+     "precio": 418600.0,
+     "precio_anterior": null,
+     "disponible": false,
+     "preorden": false,
+     "stock": 0,
+     "url": "https://www.diamondcomputacion.com.ar/escritorio-gamer-raptor-glow-station-rgb/p?skuId=2803"
+    }
+   ]
+  },
+  {
    "titulo": "Mochila Notebook X-Tech XTB-221 15.6\" Gris",
    "url": "https://www.diamondcomputacion.com.ar/mochila-156-x-tech-xtb-221-gris/p",
    "marca": "BMAX",
@@ -29065,7 +29538,7 @@
     "Modelo": "C270",
     "Resolución máxima de video": "HD",
     "IVA": "21%",
-    "stockensucursal": "1",
+    "stockensucursal": "0",
     "Con micrófono": "Sí"
    },
    "precio_desde": 43900.0,
@@ -29084,7 +29557,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/webcam-c270-logitech-color-negro-hd/p?skuId=2680"
     }
    ]
@@ -32815,48 +33288,6 @@
      "preorden": false,
      "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/mouse-hyperx-pulsefire-saga-black-a2pb3aa/p?skuId=2497"
-    }
-   ]
-  },
-  {
-   "titulo": "Procesador AMD Ryzen 9 9950X3D 5.7 Ghz",
-   "url": "https://www.diamondcomputacion.com.ar/procesador-amd-ryzen-9-9950x3d-am5-16n-y-32h-57ghz/p",
-   "marca": "AMD",
-   "categorias": [
-    "Componentes de PC",
-    "Procesadores",
-    "AMD"
-   ],
-   "descripcion": "Armá una PC para alternar entre aplicaciones exigentes con el AMD Ryzen 9 9950X3D. Tiene 16 núcleos para aprovechar el trabajo en paralelo.\n\nUsa el zócalo AM5 y alcanza hasta 5.7 GHz.\n\nMarca AMD\n\nModelo Ryzen 9 9950X3D\n\nZócalo AM5\n\nCantidad de núcleos 16\n\nVelocidad máxima 5.7 GHz\n\nGráficos integrados No\n\nCooler incluido No",
-   "caracteristicas": {
-    "Modelo": "Ryzen 9 9950X3D",
-    "Velocidad mínima": "4.3 GHz",
-    "Velocidad máxima": "5.7 GHz",
-    "Cantidad de núcleos": "16",
-    "Cooler Stock": "No",
-    "IVA": "10.5%",
-    "Graficos Integrados": "No",
-    "stockensucursal": "0",
-    "Zocalo": "AM5"
-   },
-   "precio_desde": 1069200.0,
-   "moneda": "ARS",
-   "disponible": false,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/166208/Image-3.jpg?v=639044331869630000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/166209/Image-4.jpg?v=639044331870030000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/166210/Image-2.jpg?v=639044331870030000"
-   ],
-   "variantes": [
-    {
-     "sku": "730143315555",
-     "opciones": {},
-     "precio": 1069200.0,
-     "precio_anterior": null,
-     "disponible": false,
-     "preorden": false,
-     "stock": 0,
-     "url": "https://www.diamondcomputacion.com.ar/procesador-amd-ryzen-9-9950x3d-am5-16n-y-32h-57ghz/p?skuId=2602"
     }
    ]
   },
@@ -38048,7 +38479,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/pasta-termica-pastermax-para-cpu-g60-gris/p?skuId=2267"
     }
    ]
@@ -43967,7 +44398,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 99999,
      "url": "https://www.diamondcomputacion.com.ar/pasta-termica-raptor-ice-conductividad-8-3wm-k/p?skuId=1983"
     }
    ]
@@ -48395,6 +48826,75 @@
    ]
   },
   {
+   "titulo": "Teclado Redragon Dragonborn K630 Mecánico RGB",
+   "url": "https://www.diamondcomputacion.com.ar/teclado-redragon-dragonborn-k630-mecanico-rgb/p",
+   "marca": "Redragon",
+   "categorias": [
+    "Perifericos",
+    "Teclados"
+   ],
+   "descripcion": "Dejá más espacio para mover el mouse con el Redragon Dragonborn K630 Mecánico RGB. Su formato 60% ocupa menos que un teclado completo y usa switches Redragon Red.\n\nTiene formato 60%, distribución en español latinoamérica, conexión USB-C.\n\nMarca Redragon\n\nModelo Dragonborn K630 Mecánico RGB\n\nTipo de teclado Mecánico\n\nTamaño 60%\n\nIdioma Español Latinoamérica\n\nTipo de switch Redragon Red\n\nTipo de conector USB-C\n\nInalámbrico No\n\nCompatibilidad Windows, macOS, Linux\n\nVariantes\n\nColores · Negro, Blanco",
+   "caracteristicas": {
+    "Garantía": "1 año con el fabricante",
+    "Compatibilidad": "Windows, macOS, Linux",
+    "Tipo de switch": "Redragon Red",
+    "Operación": "Lineal",
+    "Fuerza": "45 g",
+    "Punto de acción": "2 mm",
+    "Distancia total": "4 mm",
+    "IVA": "10.5%",
+    "Inalámbrico": "No",
+    "Color de la retroiluminación": "RGB",
+    "Tipo de conector": "USB-C",
+    "Peso": "430 g",
+    "Dimensiones": "291 x 101 x 36 mm",
+    "Largo del Cable": "1.5 m",
+    "Tipo de teclado": "Mecánico",
+    "Idioma": "Español Latinoamérica",
+    "Tamaño": "60%",
+    "Reposa muñecas": "No",
+    "Resistente a salpicaduras": "No",
+    "Antighosting": "Sí",
+    "Rollover": "N-key rollover"
+   },
+   "precio_desde": 52969.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/162777/DRAGONBORN-1.png?v=638839584018000000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/162778/1736793742_22.jpg?v=638839584018300000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/162779/K630RGB-PNGWEB-10.png?v=638839584018470000"
+   ],
+   "variantes": [
+    {
+     "sku": "6950376713117",
+     "opciones": {
+      "Color": "Negro",
+      "stockensucursal": "0"
+     },
+     "precio": 52969.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 1,
+     "url": "https://www.diamondcomputacion.com.ar/teclado-redragon-dragonborn-k630-mecanico-rgb/p?skuId=1675"
+    },
+    {
+     "sku": "6950376714909",
+     "opciones": {
+      "Color": "Blanco",
+      "stockensucursal": "0"
+     },
+     "precio": 69200.0,
+     "precio_anterior": null,
+     "disponible": false,
+     "preorden": false,
+     "stock": 0,
+     "url": "https://www.diamondcomputacion.com.ar/teclado-redragon-dragonborn-k630-mecanico-rgb/p?skuId=1676"
+    }
+   ]
+  },
+  {
    "titulo": "Teclado GTC KBG-207 USB",
    "url": "https://www.diamondcomputacion.com.ar/teclado-gtc-kbg-207-usb/p",
    "marca": "GTC",
@@ -48484,7 +48984,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/teclado-genius-numerico-1000-inal-/p?skuId=1664"
     }
    ]
@@ -49752,7 +50252,7 @@
     "Conexión de cada componente": "Teclado: RF 2,4 GHz\nMouse: RF 2,4 GHz",
     "Receptor compartido": "Sí",
     "IVA": "10.5",
-    "stockensucursal": "1"
+    "stockensucursal": "0"
    },
    "precio_desde": 37300.0,
    "moneda": "ARS",
@@ -49770,7 +50270,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/teclado-y-mouse-logitech-inal-mk235/p?skuId=1595"
     }
    ]
@@ -54306,7 +54806,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/memoria-ram-ddr4-3200mhz-hiksemi-future-rgb/p?skuId=1239"
     },
     {
@@ -57804,6 +58304,51 @@
    ]
   },
   {
+   "titulo": "SSD 120GB Netac SA500",
+   "url": "https://www.diamondcomputacion.com.ar/disco-solido-ssd-netac-sa500-120gb/p",
+   "marca": "Netac",
+   "categorias": [
+    "Componentes de PC",
+    "Discos Rígidos",
+    "Sólidos"
+   ],
+   "descripcion": "Renová tu PC o notebook con el Netac SA500. Este SSD se instala en una bahía de 2,5 pulgadas y usa una conexión SATA III.\n\nNetac SA500 es un SSD interno en formato 2.5 pulgadas con interfaz SATA III de 120 GB.\n\nAlcanza hasta 500 MB/s en lectura y 400 MB/s en escritura. Puede alojar el sistema, programas o archivos.\n\nMarca Netac\n\nModelo SA500\n\nInterfaz SATA III\n\nFactor de forma 2.5 pulgadas\n\nCapacidad 120 GB\n\nMáxima velocidad de lectura 500 MB/s\n\nMáxima velocidad de escritura 400 MB/s\n\nDimensiones 100 x 69.85 x 7 mm",
+   "caracteristicas": {
+    "Marca": "Netac",
+    "Interfaz": "SATA III",
+    "Garantía": "3 años",
+    "IVA": "10.5",
+    "Dimensiones": "100 x 69.85 x 7 mm",
+    "Factor de forma": "2.5 pulgadas",
+    "Máxima velocidad de lectura": "500MB/s",
+    "Máxima velocidad de escritura": "400MB/s",
+    "MTTF": "1.500.000 horas"
+   },
+   "precio_desde": 56300.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/159587/50025120_1.jpg?v=638300437533130000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/159588/50025120_2.jpg?v=639294073957600000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/159589/50025120_3.jpg?v=639294073957670000"
+   ],
+   "variantes": [
+    {
+     "sku": "81101",
+     "opciones": {
+      "Capacidad": "120GB",
+      "stockensucursal": "0"
+     },
+     "precio": 56300.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 100,
+     "url": "https://www.diamondcomputacion.com.ar/disco-solido-ssd-netac-sa500-120gb/p?skuId=953"
+    }
+   ]
+  },
+  {
    "titulo": "Router TP-Link Archer C80 AC1900",
    "url": "https://www.diamondcomputacion.com.ar/router-wifi-tp-link-archer-c80/p",
    "marca": "TP Link",
@@ -59868,7 +60413,7 @@
     "Resistente a salpicaduras": "No",
     "Antighosting": "No"
    },
-   "precio_desde": 17033.0,
+   "precio_desde": 15800.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -59882,11 +60427,11 @@
      "opciones": {
       "stockensucursal": "0"
      },
-     "precio": 17033.0,
+     "precio": 15800.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 99999,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/teclado-logitech-k120/p?skuId=730"
     }
    ]
@@ -60995,13 +61540,13 @@
      "sku": "97855155986",
      "opciones": {
       "Color": "Blanco",
-      "stockensucursal": "1"
+      "stockensucursal": "0"
      },
      "precio": 35700.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/mouse-gamer-logitech-g203-lightsync/p?skuId=1939"
     }
    ]
@@ -61185,7 +61730,7 @@
       "Capacidad": "128GB Negro/Rojo",
       "stockensucursal": "0"
      },
-     "precio": 29800.0,
+     "precio": 27400.0,
      "precio_anterior": null,
      "disponible": false,
      "preorden": false,
@@ -62360,7 +62905,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/auricular-logitech-h111-conector-de-35-mm-con-microfono-y-sonido-estereo/p?skuId=499"
     }
    ]
@@ -64389,594 +64934,6 @@
    ]
   },
   {
-   "titulo": "Procesador AMD Ryzen 5 4500 4.1 Ghz",
-   "url": "https://www.diamondcomputacion.com.ar/procesador-amd-ryzen-5-4500-41-ghz/p",
-   "marca": "AMD",
-   "categorias": [
-    "Componentes de PC",
-    "Procesadores",
-    "AMD"
-   ],
-   "descripcion": "Armá tu PC con el AMD Ryzen 5 4500 y sus 6 núcleos y 12 hilos. Es una base para navegar, trabajar con documentos y alternar entre aplicaciones.\n\nUsa el zócalo AM4 y alcanza hasta 4.1 GHz.\n\nMarca AMD\n\nModelo Ryzen 5 4500\n\nZócalo AM4\n\nCantidad de núcleos 6\n\nCantidad de subprocesos 12\n\nVelocidad máxima 4.1 GHz\n\nGráficos integrados No\n\nCooler incluido Si\n\nTDP 65 W",
-   "caracteristicas": {
-    "Modelo": "Ryzen 5 4500",
-    "Velocidad mínima": "3.6 GHz",
-    "Velocidad máxima": "4.1 GHz",
-    "Cantidad de núcleos": "6",
-    "Cantidad de subprocesos": "12",
-    "Cooler Stock": "Si",
-    "IVA": "10.5%",
-    "Graficos Integrados": "No",
-    "stockensucursal": "0",
-    "Caché": "8MB",
-    "TDP": "65 W",
-    "Zocalo": "AM4"
-   },
-   "precio_desde": 180400.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/155926/730143314114_1.jpg?v=638013504926370000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/155927/730143314114_2.jpg?v=639159151494970000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/155928/730143314114_3.jpg?v=639159151495130000"
-   ],
-   "variantes": [
-    {
-     "sku": "730143314114",
-     "opciones": {},
-     "precio": 180400.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 10,
-     "url": "https://www.diamondcomputacion.com.ar/procesador-amd-ryzen-5-4500-41-ghz/p?skuId=178"
-    }
-   ]
-  },
-  {
-   "titulo": "Silla Gamer Corsair T3 Rush Charcoal",
-   "url": "https://www.diamondcomputacion.com.ar/silla-gamer-corsair-t3-rush-charcoal/p",
-   "marca": "Corsair",
-   "categorias": [
-    "Sillas y Escritorios",
-    "Sillas"
-   ],
-   "descripcion": "Corsair T3 Rush Charcoal combina un asiento para escritorio con tapizado de tela.\n\nViene en color charcoal.\n\nMarca Corsair\n\nModelo T3 Rush Charcoal\n\nColor Charcoal\n\nMaterial de tapizado Tela",
-   "caracteristicas": {
-    "IVA": "21%"
-   },
-   "precio_desde": 745000.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/155907/9010029_1.jpg?v=638013504854700000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/155908/9010029_2.jpg?v=639021072915370000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/155909/9010029_1.jpg?v=639021072915370000"
-   ],
-   "variantes": [
-    {
-     "sku": "9010029",
-     "opciones": {
-      "stockensucursal": "0"
-     },
-     "precio": 745000.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://www.diamondcomputacion.com.ar/silla-gamer-corsair-t3-rush-charcoal/p?skuId=175"
-    }
-   ]
-  },
-  {
-   "titulo": "Pendrive Kingston Exodia DTX",
-   "url": "https://www.diamondcomputacion.com.ar/pendrive-kingston-exodia-dtx/p",
-   "marca": "Kingston",
-   "categorias": [
-    "Almacenamiento",
-    "Pendrives"
-   ],
-   "descripcion": "Kingston DataTraveler Exodia (DTX) es un pendrive con conector USB-A, interfaz USB 3.2 Gen 1 y tapa protectora.\n\nLa capacidad depende de la variante seleccionada.\n\nMarca Kingston\n\nModelo DataTraveler Exodia (DTX)\n\nCompatibilidad Windows, Linux, macOS, ChromeOS\n\nInterfaz USB 3.2 Gen 1\n\nConector USB-A\n\nVariantes\n\n128 GB Negro\n\n64 GB Negro\n\n64 GB Rojo\n\n64 GB Azul\n\n64 GB Blanco\n\n256 GB Negro",
-   "caracteristicas": {
-    "Velocidad": "USB 3.2 Gen 1",
-    "Compatibilidad": "Windows, Linux, macOS, ChromeOS",
-    "Peso": "11 g",
-    "Garantía": "5 años",
-    "IVA": "21"
-   },
-   "precio_desde": 20000.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/155780/3335422_1.jpg?v=638013504365570000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/155781/3335422_2.jpg?v=638986463729100000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/155782/3335422_3.jpg?v=638986463729100000"
-   ],
-   "variantes": [
-    {
-     "sku": "3335422",
-     "opciones": {
-      "Capacidad": "128GB Negro",
-      "stockensucursal": "0"
-     },
-     "precio": 33700.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://www.diamondcomputacion.com.ar/pendrive-kingston-exodia-dtx/p?skuId=151"
-    },
-    {
-     "sku": "740617309829",
-     "opciones": {
-      "Capacidad": "64GB Negro",
-      "stockensucursal": "0"
-     },
-     "precio": 20000.0,
-     "precio_anterior": null,
-     "disponible": false,
-     "preorden": false,
-     "stock": 0,
-     "url": "https://www.diamondcomputacion.com.ar/pendrive-kingston-exodia-dtx/p?skuId=160"
-    },
-    {
-     "sku": "6477415426",
-     "opciones": {
-      "Capacidad": "64GB Rojo",
-      "stockensucursal": "1"
-     },
-     "precio": 22500.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://www.diamondcomputacion.com.ar/pendrive-kingston-exodia-dtx/p?skuId=1542"
-    },
-    {
-     "sku": "64232325454",
-     "opciones": {
-      "Capacidad": "64GB Azul",
-      "stockensucursal": "0"
-     },
-     "precio": 22300.0,
-     "precio_anterior": null,
-     "disponible": false,
-     "preorden": false,
-     "stock": 0,
-     "url": "https://www.diamondcomputacion.com.ar/pendrive-kingston-exodia-dtx/p?skuId=1661"
-    },
-    {
-     "sku": "643251045",
-     "opciones": {
-      "Capacidad": "64GB Blanco",
-      "stockensucursal": "0"
-     },
-     "precio": 21600.0,
-     "precio_anterior": null,
-     "disponible": false,
-     "preorden": false,
-     "stock": 0,
-     "url": "https://www.diamondcomputacion.com.ar/pendrive-kingston-exodia-dtx/p?skuId=1662"
-    },
-    {
-     "sku": "123634123133",
-     "opciones": {
-      "Capacidad": "256GB Negro",
-      "stockensucursal": "0"
-     },
-     "precio": 77400.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 100,
-     "url": "https://www.diamondcomputacion.com.ar/pendrive-kingston-exodia-dtx/p?skuId=2774"
-    }
-   ]
-  },
-  {
-   "titulo": "Memoria MicroSD Kingston Canvas Select Plus",
-   "url": "https://www.diamondcomputacion.com.ar/memoria-microsd-kingston-canvas-select-plus/p",
-   "marca": "Kingston",
-   "categorias": [
-    "Almacenamiento",
-    "Micro SD"
-   ],
-   "descripcion": "Kingston Canvas Select Plus. Usa el sistema de archivos exFAT.\n\nMarca Kingston\n\nModelo Canvas Select Plus\n\nFormato exFAT\n\nNorma MicroSDXC\n\nVariantes\n\n32 GB\n\n64 GB\n\n128 GB\n\n256 GB",
-   "caracteristicas": {
-    "Rendimiento": "100 MB/s en lectura, clase de velocidad UHS-I, U1, V10",
-    "Formato": "exFAT",
-    "Norma": "MicroSDXC",
-    "Garantia": "De por vida",
-    "IVA": "10.5%"
-   },
-   "precio_desde": 8100.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/155755/2977_1.jpg?v=638013504239700000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/155756/2977_2.jpg?v=638986463850000000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/155757/2977_3.jpg?v=638986463850000000"
-   ],
-   "variantes": [
-    {
-     "sku": "2977",
-     "opciones": {
-      "Capacidad": "32GB",
-      "stockensucursal": "0"
-     },
-     "precio": 8100.0,
-     "precio_anterior": null,
-     "disponible": false,
-     "preorden": false,
-     "stock": 0,
-     "url": "https://www.diamondcomputacion.com.ar/memoria-microsd-kingston-canvas-select-plus/p?skuId=145"
-    },
-    {
-     "sku": "2978",
-     "opciones": {
-      "Capacidad": "64GB",
-      "stockensucursal": "0"
-     },
-     "precio": 35600.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 10,
-     "url": "https://www.diamondcomputacion.com.ar/memoria-microsd-kingston-canvas-select-plus/p?skuId=148"
-    },
-    {
-     "sku": "28128545",
-     "opciones": {
-      "Capacidad": "128GB",
-      "stockensucursal": "0"
-     },
-     "precio": 17000.0,
-     "precio_anterior": null,
-     "disponible": false,
-     "preorden": false,
-     "stock": 0,
-     "url": "https://www.diamondcomputacion.com.ar/memoria-microsd-kingston-canvas-select-plus/p?skuId=139"
-    },
-    {
-     "sku": "412474",
-     "opciones": {
-      "Capacidad": "256GB",
-      "stockensucursal": "0"
-     },
-     "precio": 78000.0,
-     "precio_anterior": null,
-     "disponible": false,
-     "preorden": false,
-     "stock": 0,
-     "url": "https://www.diamondcomputacion.com.ar/memoria-microsd-kingston-canvas-select-plus/p?skuId=1549"
-    }
-   ]
-  },
-  {
-   "titulo": "Disco externo Toshiba Canvio Basics",
-   "url": "https://www.diamondcomputacion.com.ar/disco-externo-toshiba-canvio-basics/p",
-   "marca": "Toshiba",
-   "categorias": [
-    "Almacenamiento",
-    "Discos Externos"
-   ],
-   "descripcion": "Toshiba Canvio Basics es un disco rígido portátil que recibe alimentación por el mismo cable USB con el que transfiere archivos.\n\nLa interfaz USB 3.2 Gen 1 permite usarlo como unidad externa para copias y archivos de trabajo.\n\nMarca Toshiba\n\nModelo Canvio Basics\n\nInterfaz USB 3.2 Gen 1\n\nDimensiones 78 x 109 x 14 mm\n\nPeso 149 g\n\nTecnología de almacenamiento HDD\n\nAlimentación Por USB\n\nVariantes\n\n4 TB\n\n1 TB",
-   "caracteristicas": {
-    "Interfaz": "USB 3.2",
-    "Peso": "149 g",
-    "Dimensiones": "78 x 109 x 14 mm",
-    "IVA": "10.5"
-   },
-   "precio_desde": 267500.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/160054/413712_2.jpg?v=638485409654730000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/160055/413712_3.jpg?v=639294072177730000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/160056/413712_4.jpg?v=639294072178130000"
-   ],
-   "variantes": [
-    {
-     "sku": "413712",
-     "opciones": {
-      "Capacidad": "4TB",
-      "stockensucursal": "0"
-     },
-     "precio": 468300.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 100,
-     "url": "https://www.diamondcomputacion.com.ar/disco-externo-toshiba-canvio-basics/p?skuId=1031"
-    },
-    {
-     "sku": "723844001339",
-     "opciones": {
-      "Capacidad": "1TB",
-      "stockensucursal": "0"
-     },
-     "precio": 267500.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 100,
-     "url": "https://www.diamondcomputacion.com.ar/disco-externo-toshiba-canvio-basics/p?skuId=3620"
-    }
-   ]
-  },
-  {
-   "titulo": "Disco externo ADATA HV320",
-   "url": "https://www.diamondcomputacion.com.ar/disco-externo-adata-hv320/p",
-   "marca": "Adata",
-   "categorias": [
-    "Almacenamiento",
-    "Discos Externos"
-   ],
-   "descripcion": "Adata HV320. La unidad se conecta al equipo por USB 3.0.\n\nMarca Adata\n\nModelo HV320\n\nInterfaz USB 3.0\n\nVariantes\n\n1 TB\n\n2 TB\n\n4 TB",
-   "caracteristicas": {
-    "Interfaz": "USB 3.0",
-    "IVA": "21%"
-   },
-   "precio_desde": 225000.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/155670/484561_1.jpg?v=638013503806000000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/155671/484561_2.jpg?v=639286136646800000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/155672/484561_3.jpg?v=639286136646800000"
-   ],
-   "variantes": [
-    {
-     "sku": "484561",
-     "opciones": {
-      "Capacidad": "1TB",
-      "stockensucursal": "1"
-     },
-     "precio": 225000.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://www.diamondcomputacion.com.ar/disco-externo-adata-hv320/p?skuId=121"
-    },
-    {
-     "sku": "6544",
-     "opciones": {
-      "Capacidad": "2TB",
-      "stockensucursal": "0"
-     },
-     "precio": 283800.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 100,
-     "url": "https://www.diamondcomputacion.com.ar/disco-externo-adata-hv320/p?skuId=115"
-    },
-    {
-     "sku": "4320431",
-     "opciones": {
-      "Capacidad": "4TB",
-      "stockensucursal": "0"
-     },
-     "precio": 428900.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://www.diamondcomputacion.com.ar/disco-externo-adata-hv320/p?skuId=3185"
-    }
-   ]
-  },
-  {
-   "titulo": "Disco externo WD Elements",
-   "url": "https://www.diamondcomputacion.com.ar/disco-externo-wd-elements/p",
-   "marca": "Western Digital",
-   "categorias": [
-    "Almacenamiento",
-    "Discos Externos"
-   ],
-   "descripcion": "Western Digital Elements. La unidad se conecta al equipo por USB 3.0.\n\nMarca Western Digital\n\nModelo Elements\n\nInterfaz USB 3.0\n\nVariantes\n\n1 TB\n\n2 TB\n\n4 TB\n\n5 TB\n\n6 TB",
-   "caracteristicas": {
-    "Interfaz": "USB 3.0",
-    "IVA": "21%"
-   },
-   "precio_desde": 285700.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/155714/718037807911_1.jpg?v=638013503990400000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/155715/718037807911_2.jpg?v=638814543464570000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/155716/718037807911_3.jpg?v=638814543464570000"
-   ],
-   "variantes": [
-    {
-     "sku": "718037807911",
-     "opciones": {
-      "Capacidad": "1TB",
-      "stockensucursal": "0"
-     },
-     "precio": 293500.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 10,
-     "url": "https://www.diamondcomputacion.com.ar/disco-externo-wd-elements/p?skuId=136"
-    },
-    {
-     "sku": "3985",
-     "opciones": {
-      "Capacidad": "2TB",
-      "stockensucursal": "0"
-     },
-     "precio": 389900.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 10,
-     "url": "https://www.diamondcomputacion.com.ar/disco-externo-wd-elements/p?skuId=113"
-    },
-    {
-     "sku": "60040545",
-     "opciones": {
-      "Capacidad": "4TB",
-      "stockensucursal": "0"
-     },
-     "precio": 640100.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 10,
-     "url": "https://www.diamondcomputacion.com.ar/disco-externo-wd-elements/p?skuId=128"
-    },
-    {
-     "sku": "718037871899",
-     "opciones": {
-      "Capacidad": "5TB",
-      "stockensucursal": "0"
-     },
-     "precio": 285700.0,
-     "precio_anterior": null,
-     "disponible": false,
-     "preorden": false,
-     "stock": 0,
-     "url": "https://www.diamondcomputacion.com.ar/disco-externo-wd-elements/p?skuId=2419"
-    },
-    {
-     "sku": "718037904313",
-     "opciones": {
-      "Capacidad": "6TB",
-      "stockensucursal": "0"
-     },
-     "precio": 320000.0,
-     "precio_anterior": null,
-     "disponible": false,
-     "preorden": false,
-     "stock": 0,
-     "url": "https://www.diamondcomputacion.com.ar/disco-externo-wd-elements/p?skuId=2420"
-    }
-   ]
-  },
-  {
-   "titulo": "Disco Duro Seagate Barracuda",
-   "url": "https://www.diamondcomputacion.com.ar/disco-duro-seagate-barracuda/p",
-   "marca": "Seagate",
-   "categorias": [
-    "Componentes de PC",
-    "Discos Rígidos",
-    "Mecánicos"
-   ],
-   "descripcion": "Seagate Barracuda es un disco rígido interno.\n\nUsa interfaz SATA y tiene formato de 2.5 pulgadas.\n\nMarca Seagate\n\nModelo Barracuda\n\nInterfaz SATA\n\nFactor de forma 2.5 pulgadas\n\nVariantes\n\n1 TB\n\n2 TB\n\n4 TB",
-   "caracteristicas": {
-    "Marca": "Seagate",
-    "Interfaz": "SATA",
-    "Factor de forma": "2.5 pulgadas",
-    "IVA": "10.5"
-   },
-   "precio_desde": 175000.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/155438/2101025_1.jpg?v=638013502674130000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/155439/2101025_2.jpg?v=639178202764330000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/155440/2101025_3.jpg?v=639178202768700000"
-   ],
-   "variantes": [
-    {
-     "sku": "2101025",
-     "opciones": {
-      "Capacidad": "1TB",
-      "stockensucursal": "0"
-     },
-     "precio": 175000.0,
-     "precio_anterior": null,
-     "disponible": false,
-     "preorden": false,
-     "stock": 0,
-     "url": "https://www.diamondcomputacion.com.ar/disco-duro-seagate-barracuda/p?skuId=14"
-    },
-    {
-     "sku": "2006",
-     "opciones": {
-      "Capacidad": "2TB",
-      "stockensucursal": "1"
-     },
-     "precio": 356400.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://www.diamondcomputacion.com.ar/disco-duro-seagate-barracuda/p?skuId=5"
-    },
-    {
-     "sku": "404710",
-     "opciones": {
-      "Capacidad": "4TB",
-      "stockensucursal": "0"
-     },
-     "precio": 467800.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://www.diamondcomputacion.com.ar/disco-duro-seagate-barracuda/p?skuId=1124"
-    }
-   ]
-  },
-  {
-   "titulo": "Disco duro Western Digital Blue",
-   "url": "https://www.diamondcomputacion.com.ar/disco-duro-western-digital-blue/p",
-   "marca": "Western Digital",
-   "categorias": [
-    "Componentes de PC",
-    "Discos Rígidos",
-    "Mecánicos"
-   ],
-   "descripcion": "Western Digital Blue es un disco rígido interno.\n\nUsa interfaz SATA y tiene formato de 3.5 pulgadas.\n\nMarca Western Digital\n\nModelo Blue\n\nInterfaz SATA\n\nFactor de forma 3.5 pulgadas\n\nTamaño de caché 64MB\n\nVariantes\n\n4 TB\n\n2 TB",
-   "caracteristicas": {
-    "Marca": "Western Digital",
-    "Interfaz": "SATA",
-    "Factor de forma": "3.5 pulgadas",
-    "Tamaño de caché": "64MB",
-    "IVA": "10.5"
-   },
-   "precio_desde": 370100.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/155432/2064_1.jpg?v=638013502649800000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/155433/2064_2.jpg?v=639147943757530000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/155434/2064_3.jpg?v=639147943757830000"
-   ],
-   "variantes": [
-    {
-     "sku": "2064",
-     "opciones": {
-      "Capacidad": "2TB",
-      "stockensucursal": "0"
-     },
-     "precio": 370100.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 99999,
-     "url": "https://www.diamondcomputacion.com.ar/disco-duro-western-digital-blue/p?skuId=13"
-    },
-    {
-     "sku": "40100",
-     "opciones": {
-      "Capacidad": "4TB",
-      "stockensucursal": "0"
-     },
-     "precio": 438100.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 10,
-     "url": "https://www.diamondcomputacion.com.ar/disco-duro-western-digital-blue/p?skuId=10"
-    }
-   ]
-  },
-  {
    "titulo": "Disco duro Seagate SkyHawk",
    "url": "https://www.diamondcomputacion.com.ar/disco-duro-seagate-skyhawk/p",
    "marca": "Seagate",
@@ -65093,52 +65050,6 @@
      "preorden": false,
      "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/disco-duro-western-digital-purple/p?skuId=1472"
-    }
-   ]
-  },
-  {
-   "titulo": "Placa de video Gigabyte Radeon RX 9070 Gaming 16GB",
-   "url": "https://www.diamondcomputacion.com.ar/placa-de-video-gigabyte-radeon-rx-9070-gaming-16gb/p",
-   "marca": "Gigabyte",
-   "categorias": [
-    "Componentes de PC",
-    "Placas de Video",
-    "AMD"
-   ],
-   "descripcion": "Sumá gráficos dedicados a tu PC con la Gigabyte Radeon RX 9070 Gaming. Tiene GDDR6 16 GB de memoria de video para juegos y aplicaciones compatibles.\n\nGigabyte Radeon RX 9070 Gaming lleva GDDR6 16 GB de memoria de video para el procesamiento gráfico.\n\nLa alimentación de la placa usa 2 x PCIe 8 pines.\n\nMarca Gigabyte\n\nModelo Radeon RX 9070 Gaming\n\nMemoria de video GDDR6 16 GB\n\nBus Standard 256 bits\n\nConectores de alimentación 2 x PCIe 8 pines\n\nFuente recomendada 750 W\n\nDimensiones 288 x 132 x 50 mm",
-   "caracteristicas": {
-    "Modelo": "Radeon RX 9070 Gaming OC 16G",
-    "Resolución máxima": "7680 x 4320",
-    "Fuente recomendada": "750 W",
-    "Conectores de alimentación": "2 x PCIe 8 pines",
-    "OpenGL": "4.6",
-    "Dimensiones": "288 x 132 x 50 mm",
-    "IVA": "10.5%",
-    "stockensucursal": "0",
-    "Bus Standard": "256 bits",
-    "Memoria de video": "GDDR6 16GB",
-    "Engine Clock": "2700 MHz",
-    "Procesos de flujo": "3584",
-    "Velocidad de memoria": "20 Gbps"
-   },
-   "precio_desde": 2456539.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/168684/1741956324_4.png?v=639202519493800000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/168685/1741956324_3.png?v=639202519493970000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/168686/1741956324_5.png?v=639202519494130000"
-   ],
-   "variantes": [
-    {
-     "sku": "4719331356156",
-     "opciones": {},
-     "precio": 2456539.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 10,
-     "url": "https://www.diamondcomputacion.com.ar/placa-de-video-gigabyte-radeon-rx-9070-gaming-16gb/p?skuId=3179"
     }
    ]
   },
