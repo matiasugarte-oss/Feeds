@@ -1,8 +1,8 @@
 {
  "tienda": "Diamond Computacion",
  "url": "https://www.diamondcomputacion.com.ar",
- "generado": "2026-12-08T03:22:10+00:00",
- "total": 1448,
+ "generado": "2026-12-08T04:32:34+00:00",
+ "total": 1454,
  "productos": [
   {
    "titulo": "Carry Disk Netmak NM-CASEAL 2.5\" SATA",
@@ -1939,7 +1939,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/filamento-elegoo-pla-1-75mm-1kg/p?skuId=3108"
     },
     {
@@ -8560,9 +8560,9 @@
      },
      "precio": 59900.0,
      "precio_anterior": null,
-     "disponible": true,
+     "disponible": false,
      "preorden": false,
-     "stock": 1,
+     "stock": 0,
      "url": "https://www.diamondcomputacion.com.ar/teclado-aula-f75-mecanico-usb-rainbow-rgb/p?skuId=3674"
     }
    ]
@@ -16247,7 +16247,7 @@
    "caracteristicas": {
     "IVA": "21%"
    },
-   "precio_desde": 24800.0,
+   "precio_desde": 26400.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -16261,7 +16261,7 @@
       "Color": "Oro Rosado",
       "stockensucursal": "0"
      },
-     "precio": 24800.0,
+     "precio": 26400.0,
      "precio_anterior": null,
      "disponible": false,
      "preorden": false,
@@ -21608,7 +21608,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/cable-hdmi-2-1-8k-2-metros-certificado/p?skuId=3084"
     }
    ]
@@ -28606,98 +28606,6 @@
      "preorden": false,
      "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/cartucho-alternativo-hp-564/p?skuId=2723"
-    }
-   ]
-  },
-  {
-   "titulo": "Escritorio Gamer Raptor Glow Station SE RGB",
-   "url": "https://www.diamondcomputacion.com.ar/escritorio-gamer-raptor-glow-station-se-rgb/p",
-   "marca": "Raptor",
-   "categorias": [
-    "Sillas y Escritorios",
-    "Escritorios"
-   ],
-   "descripcion": "Escritorio Gamer Raptor Glow Station SE RGB. La superficie o estructura usa madera mdf. Mide 120 x 60 x 75 cm.\n\nMarca Raptor\n\nMedidas 120 x 60 x 75 cm\n\nMaterial de la tapa Madera MDF\n\nMaterial de la estructura Metal\n\nPasacables Sí\n\nRegulación de altura No\n\nSoporte para monitor No",
-   "caracteristicas": {
-    "Tipo de escritorio": "Gamer",
-    "Material de la tapa": "Madera MDF",
-    "Material de la estructura": "Metal",
-    "Color": "Negro",
-    "Medidas": "120 x 60 x 75 cm",
-    "Peso": "15 kg",
-    "IVA": "21%",
-    "Pasacables": "Sí",
-    "Soporte para monitor": "No",
-    "Soporte para CPU": "No",
-    "Gancho para auriculares": "Sí",
-    "Iluminación RGB": "Sí",
-    "Regulación de altura": "No",
-    "stockensucursal": "0"
-   },
-   "precio_desde": 149100.0,
-   "moneda": "ARS",
-   "disponible": false,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167076/0000000000418176000351252RAP-ESC-SE-RGB-005---1-.jpg?v=639172308177670000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167077/0000000000418176000251252RAP-ESC-SE-RGB-005---2-.jpg?v=639172308178030000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167078/0000000000418176000151251RAP-ESC-SE-RGB-005---3-.jpg?v=639172308178070000"
-   ],
-   "variantes": [
-    {
-     "sku": "418176",
-     "opciones": {},
-     "precio": 149100.0,
-     "precio_anterior": null,
-     "disponible": false,
-     "preorden": false,
-     "stock": 0,
-     "url": "https://www.diamondcomputacion.com.ar/escritorio-gamer-raptor-glow-station-se-rgb/p?skuId=2812"
-    }
-   ]
-  },
-  {
-   "titulo": "Escritorio Gamer Raptor Glow Station RGB",
-   "url": "https://www.diamondcomputacion.com.ar/escritorio-gamer-raptor-glow-station-rgb/p",
-   "marca": "Raptor",
-   "categorias": [
-    "Sillas y Escritorios",
-    "Escritorios"
-   ],
-   "descripcion": "Escritorio Gamer Raptor Glow Station RGB. La superficie o estructura usa madera mdf. Mide 120 x 60 x 75 cm.\n\nMarca Raptor\n\nMedidas 120 x 60 x 75 cm\n\nMaterial de la tapa Madera MDF\n\nMaterial de la estructura Metal\n\nPasacables Sí\n\nRegulación de altura No\n\nSoporte para monitor No",
-   "caracteristicas": {
-    "Tipo de escritorio": "Gamer",
-    "Material de la tapa": "Madera MDF",
-    "Material de la estructura": "Metal",
-    "Color": "Negro",
-    "Medidas": "120 x 60 x 75 cm",
-    "Peso": "15 kg",
-    "IVA": "21%",
-    "Pasacables": "Sí",
-    "Soporte para monitor": "No",
-    "Soporte para CPU": "No",
-    "Gancho para auriculares": "Sí",
-    "Iluminación RGB": "Sí",
-    "Regulación de altura": "No",
-    "stockensucursal": "0"
-   },
-   "precio_desde": 418600.0,
-   "moneda": "ARS",
-   "disponible": false,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167079/000000000041817753015RAP-ESC-SE-RGB-005---1-.jpg?v=639172309276970000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167080/0000000000418177000253100RAP-ESC-SE-RGB-005---3-.jpg?v=639172309276970000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167081/0000000000418177000353100RAP-ESC-SE-RGB-005---2-.jpg?v=639172309276970000"
-   ],
-   "variantes": [
-    {
-     "sku": "418177",
-     "opciones": {},
-     "precio": 418600.0,
-     "precio_anterior": null,
-     "disponible": false,
-     "preorden": false,
-     "stock": 0,
-     "url": "https://www.diamondcomputacion.com.ar/escritorio-gamer-raptor-glow-station-rgb/p?skuId=2803"
     }
    ]
   },
@@ -58304,51 +58212,6 @@
    ]
   },
   {
-   "titulo": "SSD 120GB Netac SA500",
-   "url": "https://www.diamondcomputacion.com.ar/disco-solido-ssd-netac-sa500-120gb/p",
-   "marca": "Netac",
-   "categorias": [
-    "Componentes de PC",
-    "Discos Rígidos",
-    "Sólidos"
-   ],
-   "descripcion": "Renová tu PC o notebook con el Netac SA500. Este SSD se instala en una bahía de 2,5 pulgadas y usa una conexión SATA III.\n\nNetac SA500 es un SSD interno en formato 2.5 pulgadas con interfaz SATA III de 120 GB.\n\nAlcanza hasta 500 MB/s en lectura y 400 MB/s en escritura. Puede alojar el sistema, programas o archivos.\n\nMarca Netac\n\nModelo SA500\n\nInterfaz SATA III\n\nFactor de forma 2.5 pulgadas\n\nCapacidad 120 GB\n\nMáxima velocidad de lectura 500 MB/s\n\nMáxima velocidad de escritura 400 MB/s\n\nDimensiones 100 x 69.85 x 7 mm",
-   "caracteristicas": {
-    "Marca": "Netac",
-    "Interfaz": "SATA III",
-    "Garantía": "3 años",
-    "IVA": "10.5",
-    "Dimensiones": "100 x 69.85 x 7 mm",
-    "Factor de forma": "2.5 pulgadas",
-    "Máxima velocidad de lectura": "500MB/s",
-    "Máxima velocidad de escritura": "400MB/s",
-    "MTTF": "1.500.000 horas"
-   },
-   "precio_desde": 56300.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/159587/50025120_1.jpg?v=638300437533130000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/159588/50025120_2.jpg?v=639294073957600000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/159589/50025120_3.jpg?v=639294073957670000"
-   ],
-   "variantes": [
-    {
-     "sku": "81101",
-     "opciones": {
-      "Capacidad": "120GB",
-      "stockensucursal": "0"
-     },
-     "precio": 56300.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 100,
-     "url": "https://www.diamondcomputacion.com.ar/disco-solido-ssd-netac-sa500-120gb/p?skuId=953"
-    }
-   ]
-  },
-  {
    "titulo": "Router TP-Link Archer C80 AC1900",
    "url": "https://www.diamondcomputacion.com.ar/router-wifi-tp-link-archer-c80/p",
    "marca": "TP Link",
@@ -61678,7 +61541,7 @@
       "Capacidad": "32GB Negro",
       "stockensucursal": "0"
      },
-     "precio": 11300.0,
+     "precio": 12300.0,
      "precio_anterior": null,
      "disponible": false,
      "preorden": false,
@@ -64930,6 +64793,594 @@
      "preorden": false,
      "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/procesador-amd-ryzen-7-5700g/p?skuId=188"
+    }
+   ]
+  },
+  {
+   "titulo": "Procesador AMD Ryzen 5 4500 4.1 Ghz",
+   "url": "https://www.diamondcomputacion.com.ar/procesador-amd-ryzen-5-4500-41-ghz/p",
+   "marca": "AMD",
+   "categorias": [
+    "Componentes de PC",
+    "Procesadores",
+    "AMD"
+   ],
+   "descripcion": "Armá tu PC con el AMD Ryzen 5 4500 y sus 6 núcleos y 12 hilos. Es una base para navegar, trabajar con documentos y alternar entre aplicaciones.\n\nUsa el zócalo AM4 y alcanza hasta 4.1 GHz.\n\nMarca AMD\n\nModelo Ryzen 5 4500\n\nZócalo AM4\n\nCantidad de núcleos 6\n\nCantidad de subprocesos 12\n\nVelocidad máxima 4.1 GHz\n\nGráficos integrados No\n\nCooler incluido Si\n\nTDP 65 W",
+   "caracteristicas": {
+    "Modelo": "Ryzen 5 4500",
+    "Velocidad mínima": "3.6 GHz",
+    "Velocidad máxima": "4.1 GHz",
+    "Cantidad de núcleos": "6",
+    "Cantidad de subprocesos": "12",
+    "Cooler Stock": "Si",
+    "IVA": "10.5%",
+    "Graficos Integrados": "No",
+    "stockensucursal": "0",
+    "Caché": "8MB",
+    "TDP": "65 W",
+    "Zocalo": "AM4"
+   },
+   "precio_desde": 180400.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/155926/730143314114_1.jpg?v=638013504926370000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/155927/730143314114_2.jpg?v=639159151494970000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/155928/730143314114_3.jpg?v=639159151495130000"
+   ],
+   "variantes": [
+    {
+     "sku": "730143314114",
+     "opciones": {},
+     "precio": 180400.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 10,
+     "url": "https://www.diamondcomputacion.com.ar/procesador-amd-ryzen-5-4500-41-ghz/p?skuId=178"
+    }
+   ]
+  },
+  {
+   "titulo": "Silla Gamer Corsair T3 Rush Charcoal",
+   "url": "https://www.diamondcomputacion.com.ar/silla-gamer-corsair-t3-rush-charcoal/p",
+   "marca": "Corsair",
+   "categorias": [
+    "Sillas y Escritorios",
+    "Sillas"
+   ],
+   "descripcion": "Corsair T3 Rush Charcoal combina un asiento para escritorio con tapizado de tela.\n\nViene en color charcoal.\n\nMarca Corsair\n\nModelo T3 Rush Charcoal\n\nColor Charcoal\n\nMaterial de tapizado Tela",
+   "caracteristicas": {
+    "IVA": "21%"
+   },
+   "precio_desde": 745000.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/155907/9010029_1.jpg?v=638013504854700000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/155908/9010029_2.jpg?v=639021072915370000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/155909/9010029_1.jpg?v=639021072915370000"
+   ],
+   "variantes": [
+    {
+     "sku": "9010029",
+     "opciones": {
+      "stockensucursal": "0"
+     },
+     "precio": 745000.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 1,
+     "url": "https://www.diamondcomputacion.com.ar/silla-gamer-corsair-t3-rush-charcoal/p?skuId=175"
+    }
+   ]
+  },
+  {
+   "titulo": "Pendrive Kingston Exodia DTX",
+   "url": "https://www.diamondcomputacion.com.ar/pendrive-kingston-exodia-dtx/p",
+   "marca": "Kingston",
+   "categorias": [
+    "Almacenamiento",
+    "Pendrives"
+   ],
+   "descripcion": "Kingston DataTraveler Exodia (DTX) es un pendrive con conector USB-A, interfaz USB 3.2 Gen 1 y tapa protectora.\n\nLa capacidad depende de la variante seleccionada.\n\nMarca Kingston\n\nModelo DataTraveler Exodia (DTX)\n\nCompatibilidad Windows, Linux, macOS, ChromeOS\n\nInterfaz USB 3.2 Gen 1\n\nConector USB-A\n\nVariantes\n\n128 GB Negro\n\n64 GB Negro\n\n64 GB Rojo\n\n64 GB Azul\n\n64 GB Blanco\n\n256 GB Negro",
+   "caracteristicas": {
+    "Velocidad": "USB 3.2 Gen 1",
+    "Compatibilidad": "Windows, Linux, macOS, ChromeOS",
+    "Peso": "11 g",
+    "Garantía": "5 años",
+    "IVA": "21"
+   },
+   "precio_desde": 20000.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/155780/3335422_1.jpg?v=638013504365570000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/155781/3335422_2.jpg?v=638986463729100000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/155782/3335422_3.jpg?v=638986463729100000"
+   ],
+   "variantes": [
+    {
+     "sku": "3335422",
+     "opciones": {
+      "Capacidad": "128GB Negro",
+      "stockensucursal": "0"
+     },
+     "precio": 33700.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 1,
+     "url": "https://www.diamondcomputacion.com.ar/pendrive-kingston-exodia-dtx/p?skuId=151"
+    },
+    {
+     "sku": "740617309829",
+     "opciones": {
+      "Capacidad": "64GB Negro",
+      "stockensucursal": "0"
+     },
+     "precio": 20000.0,
+     "precio_anterior": null,
+     "disponible": false,
+     "preorden": false,
+     "stock": 0,
+     "url": "https://www.diamondcomputacion.com.ar/pendrive-kingston-exodia-dtx/p?skuId=160"
+    },
+    {
+     "sku": "6477415426",
+     "opciones": {
+      "Capacidad": "64GB Rojo",
+      "stockensucursal": "1"
+     },
+     "precio": 22500.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 1,
+     "url": "https://www.diamondcomputacion.com.ar/pendrive-kingston-exodia-dtx/p?skuId=1542"
+    },
+    {
+     "sku": "64232325454",
+     "opciones": {
+      "Capacidad": "64GB Azul",
+      "stockensucursal": "0"
+     },
+     "precio": 22300.0,
+     "precio_anterior": null,
+     "disponible": false,
+     "preorden": false,
+     "stock": 0,
+     "url": "https://www.diamondcomputacion.com.ar/pendrive-kingston-exodia-dtx/p?skuId=1661"
+    },
+    {
+     "sku": "643251045",
+     "opciones": {
+      "Capacidad": "64GB Blanco",
+      "stockensucursal": "0"
+     },
+     "precio": 21600.0,
+     "precio_anterior": null,
+     "disponible": false,
+     "preorden": false,
+     "stock": 0,
+     "url": "https://www.diamondcomputacion.com.ar/pendrive-kingston-exodia-dtx/p?skuId=1662"
+    },
+    {
+     "sku": "123634123133",
+     "opciones": {
+      "Capacidad": "256GB Negro",
+      "stockensucursal": "0"
+     },
+     "precio": 77400.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 100,
+     "url": "https://www.diamondcomputacion.com.ar/pendrive-kingston-exodia-dtx/p?skuId=2774"
+    }
+   ]
+  },
+  {
+   "titulo": "Memoria MicroSD Kingston Canvas Select Plus",
+   "url": "https://www.diamondcomputacion.com.ar/memoria-microsd-kingston-canvas-select-plus/p",
+   "marca": "Kingston",
+   "categorias": [
+    "Almacenamiento",
+    "Micro SD"
+   ],
+   "descripcion": "Kingston Canvas Select Plus. Usa el sistema de archivos exFAT.\n\nMarca Kingston\n\nModelo Canvas Select Plus\n\nFormato exFAT\n\nNorma MicroSDXC\n\nVariantes\n\n32 GB\n\n64 GB\n\n128 GB\n\n256 GB",
+   "caracteristicas": {
+    "Rendimiento": "100 MB/s en lectura, clase de velocidad UHS-I, U1, V10",
+    "Formato": "exFAT",
+    "Norma": "MicroSDXC",
+    "Garantia": "De por vida",
+    "IVA": "10.5%"
+   },
+   "precio_desde": 8100.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/155755/2977_1.jpg?v=638013504239700000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/155756/2977_2.jpg?v=638986463850000000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/155757/2977_3.jpg?v=638986463850000000"
+   ],
+   "variantes": [
+    {
+     "sku": "2977",
+     "opciones": {
+      "Capacidad": "32GB",
+      "stockensucursal": "0"
+     },
+     "precio": 8100.0,
+     "precio_anterior": null,
+     "disponible": false,
+     "preorden": false,
+     "stock": 0,
+     "url": "https://www.diamondcomputacion.com.ar/memoria-microsd-kingston-canvas-select-plus/p?skuId=145"
+    },
+    {
+     "sku": "2978",
+     "opciones": {
+      "Capacidad": "64GB",
+      "stockensucursal": "0"
+     },
+     "precio": 35600.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 10,
+     "url": "https://www.diamondcomputacion.com.ar/memoria-microsd-kingston-canvas-select-plus/p?skuId=148"
+    },
+    {
+     "sku": "28128545",
+     "opciones": {
+      "Capacidad": "128GB",
+      "stockensucursal": "0"
+     },
+     "precio": 17000.0,
+     "precio_anterior": null,
+     "disponible": false,
+     "preorden": false,
+     "stock": 0,
+     "url": "https://www.diamondcomputacion.com.ar/memoria-microsd-kingston-canvas-select-plus/p?skuId=139"
+    },
+    {
+     "sku": "412474",
+     "opciones": {
+      "Capacidad": "256GB",
+      "stockensucursal": "0"
+     },
+     "precio": 78000.0,
+     "precio_anterior": null,
+     "disponible": false,
+     "preorden": false,
+     "stock": 0,
+     "url": "https://www.diamondcomputacion.com.ar/memoria-microsd-kingston-canvas-select-plus/p?skuId=1549"
+    }
+   ]
+  },
+  {
+   "titulo": "Disco externo Toshiba Canvio Basics",
+   "url": "https://www.diamondcomputacion.com.ar/disco-externo-toshiba-canvio-basics/p",
+   "marca": "Toshiba",
+   "categorias": [
+    "Almacenamiento",
+    "Discos Externos"
+   ],
+   "descripcion": "Toshiba Canvio Basics es un disco rígido portátil que recibe alimentación por el mismo cable USB con el que transfiere archivos.\n\nLa interfaz USB 3.2 Gen 1 permite usarlo como unidad externa para copias y archivos de trabajo.\n\nMarca Toshiba\n\nModelo Canvio Basics\n\nInterfaz USB 3.2 Gen 1\n\nDimensiones 78 x 109 x 14 mm\n\nPeso 149 g\n\nTecnología de almacenamiento HDD\n\nAlimentación Por USB\n\nVariantes\n\n4 TB\n\n1 TB",
+   "caracteristicas": {
+    "Interfaz": "USB 3.2",
+    "Peso": "149 g",
+    "Dimensiones": "78 x 109 x 14 mm",
+    "IVA": "10.5"
+   },
+   "precio_desde": 267500.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/160054/413712_2.jpg?v=638485409654730000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/160055/413712_3.jpg?v=639294072177730000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/160056/413712_4.jpg?v=639294072178130000"
+   ],
+   "variantes": [
+    {
+     "sku": "413712",
+     "opciones": {
+      "Capacidad": "4TB",
+      "stockensucursal": "0"
+     },
+     "precio": 468300.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 100,
+     "url": "https://www.diamondcomputacion.com.ar/disco-externo-toshiba-canvio-basics/p?skuId=1031"
+    },
+    {
+     "sku": "723844001339",
+     "opciones": {
+      "Capacidad": "1TB",
+      "stockensucursal": "0"
+     },
+     "precio": 267500.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 100,
+     "url": "https://www.diamondcomputacion.com.ar/disco-externo-toshiba-canvio-basics/p?skuId=3620"
+    }
+   ]
+  },
+  {
+   "titulo": "Disco externo ADATA HV320",
+   "url": "https://www.diamondcomputacion.com.ar/disco-externo-adata-hv320/p",
+   "marca": "Adata",
+   "categorias": [
+    "Almacenamiento",
+    "Discos Externos"
+   ],
+   "descripcion": "Adata HV320. La unidad se conecta al equipo por USB 3.0.\n\nMarca Adata\n\nModelo HV320\n\nInterfaz USB 3.0\n\nVariantes\n\n1 TB\n\n2 TB\n\n4 TB",
+   "caracteristicas": {
+    "Interfaz": "USB 3.0",
+    "IVA": "21%"
+   },
+   "precio_desde": 225000.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/155670/484561_1.jpg?v=638013503806000000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/155671/484561_2.jpg?v=639286136646800000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/155672/484561_3.jpg?v=639286136646800000"
+   ],
+   "variantes": [
+    {
+     "sku": "484561",
+     "opciones": {
+      "Capacidad": "1TB",
+      "stockensucursal": "1"
+     },
+     "precio": 225000.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 1,
+     "url": "https://www.diamondcomputacion.com.ar/disco-externo-adata-hv320/p?skuId=121"
+    },
+    {
+     "sku": "6544",
+     "opciones": {
+      "Capacidad": "2TB",
+      "stockensucursal": "0"
+     },
+     "precio": 283800.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 100,
+     "url": "https://www.diamondcomputacion.com.ar/disco-externo-adata-hv320/p?skuId=115"
+    },
+    {
+     "sku": "4320431",
+     "opciones": {
+      "Capacidad": "4TB",
+      "stockensucursal": "0"
+     },
+     "precio": 428900.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 1,
+     "url": "https://www.diamondcomputacion.com.ar/disco-externo-adata-hv320/p?skuId=3185"
+    }
+   ]
+  },
+  {
+   "titulo": "Disco externo WD Elements",
+   "url": "https://www.diamondcomputacion.com.ar/disco-externo-wd-elements/p",
+   "marca": "Western Digital",
+   "categorias": [
+    "Almacenamiento",
+    "Discos Externos"
+   ],
+   "descripcion": "Western Digital Elements. La unidad se conecta al equipo por USB 3.0.\n\nMarca Western Digital\n\nModelo Elements\n\nInterfaz USB 3.0\n\nVariantes\n\n1 TB\n\n2 TB\n\n4 TB\n\n5 TB\n\n6 TB",
+   "caracteristicas": {
+    "Interfaz": "USB 3.0",
+    "IVA": "21%"
+   },
+   "precio_desde": 285700.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/155714/718037807911_1.jpg?v=638013503990400000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/155715/718037807911_2.jpg?v=638814543464570000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/155716/718037807911_3.jpg?v=638814543464570000"
+   ],
+   "variantes": [
+    {
+     "sku": "718037807911",
+     "opciones": {
+      "Capacidad": "1TB",
+      "stockensucursal": "0"
+     },
+     "precio": 293500.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 10,
+     "url": "https://www.diamondcomputacion.com.ar/disco-externo-wd-elements/p?skuId=136"
+    },
+    {
+     "sku": "3985",
+     "opciones": {
+      "Capacidad": "2TB",
+      "stockensucursal": "0"
+     },
+     "precio": 389900.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 10,
+     "url": "https://www.diamondcomputacion.com.ar/disco-externo-wd-elements/p?skuId=113"
+    },
+    {
+     "sku": "60040545",
+     "opciones": {
+      "Capacidad": "4TB",
+      "stockensucursal": "0"
+     },
+     "precio": 640100.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 10,
+     "url": "https://www.diamondcomputacion.com.ar/disco-externo-wd-elements/p?skuId=128"
+    },
+    {
+     "sku": "718037871899",
+     "opciones": {
+      "Capacidad": "5TB",
+      "stockensucursal": "0"
+     },
+     "precio": 285700.0,
+     "precio_anterior": null,
+     "disponible": false,
+     "preorden": false,
+     "stock": 0,
+     "url": "https://www.diamondcomputacion.com.ar/disco-externo-wd-elements/p?skuId=2419"
+    },
+    {
+     "sku": "718037904313",
+     "opciones": {
+      "Capacidad": "6TB",
+      "stockensucursal": "0"
+     },
+     "precio": 320000.0,
+     "precio_anterior": null,
+     "disponible": false,
+     "preorden": false,
+     "stock": 0,
+     "url": "https://www.diamondcomputacion.com.ar/disco-externo-wd-elements/p?skuId=2420"
+    }
+   ]
+  },
+  {
+   "titulo": "Disco Duro Seagate Barracuda",
+   "url": "https://www.diamondcomputacion.com.ar/disco-duro-seagate-barracuda/p",
+   "marca": "Seagate",
+   "categorias": [
+    "Componentes de PC",
+    "Discos Rígidos",
+    "Mecánicos"
+   ],
+   "descripcion": "Seagate Barracuda es un disco rígido interno.\n\nUsa interfaz SATA y tiene formato de 2.5 pulgadas.\n\nMarca Seagate\n\nModelo Barracuda\n\nInterfaz SATA\n\nFactor de forma 2.5 pulgadas\n\nVariantes\n\n1 TB\n\n2 TB\n\n4 TB",
+   "caracteristicas": {
+    "Marca": "Seagate",
+    "Interfaz": "SATA",
+    "Factor de forma": "2.5 pulgadas",
+    "IVA": "10.5"
+   },
+   "precio_desde": 175000.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/155438/2101025_1.jpg?v=638013502674130000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/155439/2101025_2.jpg?v=639178202764330000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/155440/2101025_3.jpg?v=639178202768700000"
+   ],
+   "variantes": [
+    {
+     "sku": "2101025",
+     "opciones": {
+      "Capacidad": "1TB",
+      "stockensucursal": "0"
+     },
+     "precio": 175000.0,
+     "precio_anterior": null,
+     "disponible": false,
+     "preorden": false,
+     "stock": 0,
+     "url": "https://www.diamondcomputacion.com.ar/disco-duro-seagate-barracuda/p?skuId=14"
+    },
+    {
+     "sku": "2006",
+     "opciones": {
+      "Capacidad": "2TB",
+      "stockensucursal": "1"
+     },
+     "precio": 356400.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 1,
+     "url": "https://www.diamondcomputacion.com.ar/disco-duro-seagate-barracuda/p?skuId=5"
+    },
+    {
+     "sku": "404710",
+     "opciones": {
+      "Capacidad": "4TB",
+      "stockensucursal": "0"
+     },
+     "precio": 467800.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 1,
+     "url": "https://www.diamondcomputacion.com.ar/disco-duro-seagate-barracuda/p?skuId=1124"
+    }
+   ]
+  },
+  {
+   "titulo": "Disco duro Western Digital Blue",
+   "url": "https://www.diamondcomputacion.com.ar/disco-duro-western-digital-blue/p",
+   "marca": "Western Digital",
+   "categorias": [
+    "Componentes de PC",
+    "Discos Rígidos",
+    "Mecánicos"
+   ],
+   "descripcion": "Western Digital Blue es un disco rígido interno.\n\nUsa interfaz SATA y tiene formato de 3.5 pulgadas.\n\nMarca Western Digital\n\nModelo Blue\n\nInterfaz SATA\n\nFactor de forma 3.5 pulgadas\n\nTamaño de caché 64MB\n\nVariantes\n\n4 TB\n\n2 TB",
+   "caracteristicas": {
+    "Marca": "Western Digital",
+    "Interfaz": "SATA",
+    "Factor de forma": "3.5 pulgadas",
+    "Tamaño de caché": "64MB",
+    "IVA": "10.5"
+   },
+   "precio_desde": 370100.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/155432/2064_1.jpg?v=638013502649800000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/155433/2064_2.jpg?v=639147943757530000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/155434/2064_3.jpg?v=639147943757830000"
+   ],
+   "variantes": [
+    {
+     "sku": "2064",
+     "opciones": {
+      "Capacidad": "2TB",
+      "stockensucursal": "0"
+     },
+     "precio": 370100.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 99999,
+     "url": "https://www.diamondcomputacion.com.ar/disco-duro-western-digital-blue/p?skuId=13"
+    },
+    {
+     "sku": "40100",
+     "opciones": {
+      "Capacidad": "4TB",
+      "stockensucursal": "0"
+     },
+     "precio": 438100.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 10,
+     "url": "https://www.diamondcomputacion.com.ar/disco-duro-western-digital-blue/p?skuId=10"
     }
    ]
   },
