@@ -1,8 +1,8 @@
 {
  "tienda": "Diamond Computacion",
  "url": "https://www.diamondcomputacion.com.ar",
- "generado": "2026-12-09T12:02:20+00:00",
- "total": 1454,
+ "generado": "2026-12-09T14:04:26+00:00",
+ "total": 1448,
  "productos": [
   {
    "titulo": "Carry Disk Netmak NM-CASEAL 2.5\" SATA",
@@ -2019,15 +2019,28 @@
     "Peso neto (kg)": "1",
     "IVA": "21%"
    },
-   "precio_desde": 23100.0,
+   "precio_desde": 23900.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/168469/6932704900284_1.png?v=639180081846800000",
     "https://diamondsystemar.vteximg.com.br/arquivos/ids/168464/502030068_1.png?v=639180072474500000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/168465/502030108_1.png?v=639180074160630000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/168467/502030105_1.png?v=639180077220800000"
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/168465/502030108_1.png?v=639180074160630000"
    ],
    "variantes": [
+    {
+     "sku": "6932704900284",
+     "opciones": {
+      "Color": "Gris",
+      "stockensucursal": "0"
+     },
+     "precio": 24000.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 10,
+     "url": "https://www.diamondcomputacion.com.ar/filamento-elegoo-pla-1-75mm-1kg/p?skuId=3113"
+    },
     {
      "sku": "502030068",
      "opciones": {
@@ -2051,7 +2064,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/filamento-elegoo-pla-1-75mm-1kg/p?skuId=3108"
     },
     {
@@ -2068,32 +2081,6 @@
      "url": "https://www.diamondcomputacion.com.ar/filamento-elegoo-pla-1-75mm-1kg/p?skuId=3110"
     },
     {
-     "sku": "6976021762606",
-     "opciones": {
-      "Color": "Negro",
-      "stockensucursal": "0"
-     },
-     "precio": 23900.0,
-     "precio_anterior": null,
-     "disponible": false,
-     "preorden": false,
-     "stock": 0,
-     "url": "https://www.diamondcomputacion.com.ar/filamento-elegoo-pla-1-75mm-1kg/p?skuId=3112"
-    },
-    {
-     "sku": "6932704900284",
-     "opciones": {
-      "Color": "Gris",
-      "stockensucursal": "0"
-     },
-     "precio": 24000.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 10,
-     "url": "https://www.diamondcomputacion.com.ar/filamento-elegoo-pla-1-75mm-1kg/p?skuId=3113"
-    },
-    {
      "sku": "502030044",
      "opciones": {
       "Color": "Amarillo",
@@ -2107,19 +2094,6 @@
      "url": "https://www.diamondcomputacion.com.ar/filamento-elegoo-pla-1-75mm-1kg/p?skuId=3114"
     },
     {
-     "sku": "6932704912577",
-     "opciones": {
-      "Color": "Beige",
-      "stockensucursal": "0"
-     },
-     "precio": 23100.0,
-     "precio_anterior": null,
-     "disponible": false,
-     "preorden": false,
-     "stock": 0,
-     "url": "https://www.diamondcomputacion.com.ar/filamento-elegoo-pla-1-75mm-1kg/p?skuId=3307"
-    },
-    {
      "sku": "502030067",
      "opciones": {
       "Color": "Naranja",
@@ -2131,19 +2105,6 @@
      "preorden": false,
      "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/filamento-elegoo-pla-1-75mm-1kg/p?skuId=3329"
-    },
-    {
-     "sku": "502030069",
-     "opciones": {
-      "Color": "Verde Claro",
-      "stockensucursal": "0"
-     },
-     "precio": 24300.0,
-     "precio_anterior": null,
-     "disponible": false,
-     "preorden": false,
-     "stock": 0,
-     "url": "https://www.diamondcomputacion.com.ar/filamento-elegoo-pla-1-75mm-1kg/p?skuId=3331"
     },
     {
      "sku": "502030107",
@@ -2170,6 +2131,45 @@
      "preorden": false,
      "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/filamento-elegoo-pla-1-75mm-1kg/p?skuId=3587"
+    },
+    {
+     "sku": "6932704912577",
+     "opciones": {
+      "Color": "Beige",
+      "stockensucursal": "0"
+     },
+     "precio": 24600.0,
+     "precio_anterior": null,
+     "disponible": false,
+     "preorden": false,
+     "stock": 0,
+     "url": "https://www.diamondcomputacion.com.ar/filamento-elegoo-pla-1-75mm-1kg/p?skuId=3307"
+    },
+    {
+     "sku": "502030069",
+     "opciones": {
+      "Color": "Verde Claro",
+      "stockensucursal": "0"
+     },
+     "precio": 24300.0,
+     "precio_anterior": null,
+     "disponible": false,
+     "preorden": false,
+     "stock": 0,
+     "url": "https://www.diamondcomputacion.com.ar/filamento-elegoo-pla-1-75mm-1kg/p?skuId=3331"
+    },
+    {
+     "sku": "6976021762606",
+     "opciones": {
+      "Color": "Negro",
+      "stockensucursal": "0"
+     },
+     "precio": 23900.0,
+     "precio_anterior": null,
+     "disponible": false,
+     "preorden": false,
+     "stock": 0,
+     "url": "https://www.diamondcomputacion.com.ar/filamento-elegoo-pla-1-75mm-1kg/p?skuId=3112"
     }
    ]
   },
@@ -2328,7 +2328,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/extensor-de-rango-tp-link-para-pared-tl-wa850re-v7/p?skuId=2675"
     }
    ]
@@ -3058,7 +3058,7 @@
     "Peso": "285 g",
     "Largo del Cable": "2 m"
    },
-   "precio_desde": 36200.0,
+   "precio_desde": 32999.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -3073,8 +3073,8 @@
       "Color": "Negro",
       "stockensucursal": "0"
      },
-     "precio": 36200.0,
-     "precio_anterior": null,
+     "precio": 32999.0,
+     "precio_anterior": 36200.0,
      "disponible": true,
      "preorden": false,
      "stock": 100,
@@ -3525,6 +3525,42 @@
      "preorden": false,
      "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/auricular-redragon-lamia-2-h320-rgb/p?skuId=505"
+    }
+   ]
+  },
+  {
+   "titulo": "Auricular Noga Aris NG-A208BT Bluetooth",
+   "url": "https://www.diamondcomputacion.com.ar/auricular-noga-aris-ng-a208bt-bluetooth/p",
+   "marca": "Noga",
+   "categorias": [
+    "Accesorios Celulares",
+    "Auriculares"
+   ],
+   "descripcion": "El Noga Aris NG-A208BT es un auricular de vincha ajustable y plegable para escuchar música y atender llamadas desde un teléfono o una tablet.\n\nSe conecta por Bluetooth 5.0 o mediante un cable estéreo de 3,5 mm. Tiene micrófono integrado para manos libres y controles de reproducción y volumen en el auricular.",
+   "caracteristicas": {
+    "IVA": "21%",
+    "Inalámbrico": "Sí"
+   },
+   "precio_desde": 11200.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/170659/sku3824foto01.png?v=639324180489970000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/170662/sku3824foto02.png?v=639324180490100000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/170661/sku3825foto01.png?v=639324180490230000"
+   ],
+   "variantes": [
+    {
+     "sku": "208335433",
+     "opciones": {
+      "Color": "Rosa"
+     },
+     "precio": 11200.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 1,
+     "url": "https://www.diamondcomputacion.com.ar/auricular-noga-aris-ng-a208bt-bluetooth/p?skuId=3825"
     }
    ]
   },
@@ -4964,6 +5000,18 @@
      "preorden": false,
      "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/auriculares-bluetooth-havit-tw888-tws/p?skuId=3821"
+    },
+    {
+     "sku": "88845485",
+     "opciones": {
+      "Color": "Blanco"
+     },
+     "precio": 24500.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 1,
+     "url": "https://www.diamondcomputacion.com.ar/auriculares-bluetooth-havit-tw888-tws/p?skuId=3822"
     }
    ]
   },
@@ -8584,46 +8632,6 @@
    ]
   },
   {
-   "titulo": "Teclado AULA Hero 68 Magnético Dragon King",
-   "url": "https://www.diamondcomputacion.com.ar/teclado-aula-hero-68-magnetico-dragon-king/p",
-   "marca": "AULA",
-   "categorias": [
-    "Perifericos",
-    "Teclados"
-   ],
-   "descripcion": "Ganale lugar al mouse con un teclado compacto de formato 65% (68 teclas). AULA Hero 68 Magnético Dragon King usa un sistema de teclas magnético.\n\nTiene formato 65% (68 teclas), conexión USB-C.\n\nMarca AULA\n\nModelo Hero 68 Magnético Dragon King\n\nTipo de teclado Magnético\n\nTamaño 65% (68 teclas)\n\nTipo de conector USB-C\n\nInalámbrico No\n\nColor de la retroiluminación RGB",
-   "caracteristicas": {
-    "IVA": "10.5%",
-    "Inalámbrico": "No",
-    "Color de la retroiluminación": "RGB",
-    "Tipo de conector": "USB-C",
-    "Tipo de teclado": "Magnético",
-    "Tamaño": "65% (68 teclas)"
-   },
-   "precio_desde": 109400.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169909/6978080504203_1.png?v=639301916805400000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169927/sku3649foto01.png?v=639301990949670000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169928/sku3649foto03.png?v=639301990980370000"
-   ],
-   "variantes": [
-    {
-     "sku": "6978080504203",
-     "opciones": {
-      "stockensucursal": "0"
-     },
-     "precio": 109400.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 10,
-     "url": "https://www.diamondcomputacion.com.ar/teclado-aula-hero-68-magnetico-dragon-king/p?skuId=3649"
-    }
-   ]
-  },
-  {
    "titulo": "Teclado AULA Hero 99 Magnético Wing Chun",
    "url": "https://www.diamondcomputacion.com.ar/teclado-aula-hero-99-magnetico-wing-chun/p",
    "marca": "AULA",
@@ -9015,14 +9023,14 @@
    ]
   },
   {
-   "titulo": "Auricular Aula S6 Blanco BT",
+   "titulo": "Auricular AULA S6 Bluetooth",
    "url": "https://www.diamondcomputacion.com.ar/auricular-aula-s6-white-bt/p",
    "marca": "AULA",
    "categorias": [
     "Accesorios Celulares",
     "Auriculares"
    ],
-   "descripcion": "AULA S6 combina sonido estéreo, parlantes de 40 mm y micrófono omnidireccional integrado para escuchar el juego y hablar con tu equipo.\n\nSe conecta por Bluetooth, radiofrecuencia de 2,4 GHz o por cable. La batería ofrece hasta 22 horas de autonomía.\n\nMarca AULA\n\nModelo S6\n\nColor Blanco\n\nParlantes 40 mm\n\nConexión Bluetooth, RF de 2,4 GHz y por cable\n\nMicrófono Integrado, omnidireccional\n\nAutonomía Hasta 22 horas",
+   "descripcion": "AULA S6 combina sonido estéreo, parlantes de 40 mm y micrófono omnidireccional integrado para escuchar el juego y hablar con tu equipo.\n\nSe conecta por Bluetooth, radiofrecuencia de 2,4 GHz o por cable. La batería ofrece hasta 22 horas de autonomía.\n\nMarca AULA\n\nModelo S6\n\nParlantes 40 mm\n\nConexión Bluetooth, RF de 2,4 GHz y por cable\n\nMicrófono Integrado, omnidireccional\n\nAutonomía Hasta 22 horas",
    "caracteristicas": {
     "IVA": "21%",
     "Inalámbrico": "Si"
@@ -9031,9 +9039,9 @@
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169872/6948391235561_1.png?v=639295903500170000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169873/6948391235561_2.png?v=639295903500500000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169874/6948391235561_3.png?v=639295903500500000"
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/170720/sku3844foto01.png?v=639324195742000000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/170721/sku3844foto02.png?v=639324195790230000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/170722/sku3844foto03.png?v=639324195827800000"
    ],
    "variantes": [
     {
@@ -12733,14 +12741,14 @@
    ]
   },
   {
-   "titulo": "Teclado INTCO RDK-904 Bluetooth Negro",
+   "titulo": "Teclado INTCO RDK-904 Bluetooth",
    "url": "https://www.diamondcomputacion.com.ar/teclado-intco-rdk-904-bluetooth-negro/p",
    "marca": "Genérico",
    "categorias": [
     "Perifericos",
     "Teclados"
    ],
-   "descripcion": "Escribí y trabajá con el teclado de membrana Teclado INTCO RDK-904 Bluetooth Negro.\n\nTiene formato Compacto (78 teclas), distribución en español, conexión USB-C (carga).\n\nTipo de teclado Membrana\n\nTamaño Compacto (78 teclas)\n\nIdioma Español\n\nTipo de conector USB-C (carga)\n\nInalámbrico Sí\n\nCompatibilidad Android Windows iOS\n\nConexión Bluetooth\n\nColor Negro",
+   "descripcion": "Escribí y trabajá con el teclado de membrana Teclado INTCO RDK-904 Bluetooth.\n\nTiene formato Compacto (78 teclas), distribución en español, conexión USB-C (carga).\n\nTipo de teclado Membrana\n\nTamaño Compacto (78 teclas)\n\nIdioma Español\n\nTipo de conector USB-C (carga)\n\nInalámbrico Sí\n\nCompatibilidad Android Windows iOS\n\nConexión Bluetooth\n\nColor Negro",
    "caracteristicas": {
     "Compatibilidad": "Android\nWindows\niOS",
     "IVA": "10.5%",
@@ -12756,7 +12764,9 @@
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169596/RDKM-906-B-2.jpg -1-.jpg?v=639277670290200000"
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169596/RDKM-906-B-2.jpg -1-.jpg?v=639277670290200000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/170702/sku3838foto01.png?v=639324194950230000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/170703/sku3838foto02.png?v=639324194992030000"
    ],
    "variantes": [
     {
@@ -15418,7 +15428,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/impresora-canon-pixma-g3110-multifuncion-sistema-continuo/p?skuId=3351"
     }
    ]
@@ -15656,24 +15666,11 @@
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169147/502030225_1.jpg?v=639247385961630000",
     "https://diamondsystemar.vteximg.com.br/arquivos/ids/169989/sku3591foto01.png?v=639306074920770000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169990/sku3592foto01.png?v=639306074922570000"
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169990/sku3592foto01.png?v=639306074922570000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169147/502030225_1.jpg?v=639247385961630000"
    ],
    "variantes": [
-    {
-     "sku": "502030225",
-     "opciones": {
-      "Color": "Marrón",
-      "stockensucursal": "0"
-     },
-     "precio": 19800.0,
-     "precio_anterior": null,
-     "disponible": false,
-     "preorden": false,
-     "stock": 0,
-     "url": "https://www.diamondcomputacion.com.ar/filamento-elegoo-petg-rapido-1-75mm-1kg/p?skuId=3336"
-    },
     {
      "sku": "502030222",
      "opciones": {
@@ -15699,6 +15696,19 @@
      "preorden": false,
      "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/filamento-elegoo-petg-rapido-1-75mm-1kg/p?skuId=3592"
+    },
+    {
+     "sku": "502030225",
+     "opciones": {
+      "Color": "Marrón",
+      "stockensucursal": "0"
+     },
+     "precio": 19800.0,
+     "precio_anterior": null,
+     "disponible": false,
+     "preorden": false,
+     "stock": 0,
+     "url": "https://www.diamondcomputacion.com.ar/filamento-elegoo-petg-rapido-1-75mm-1kg/p?skuId=3336"
     }
    ]
   },
@@ -15758,23 +15768,10 @@
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169152/502030251_1.jpg?v=639247421533600000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169997/sku3575foto01.png?v=639306074942500000"
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169997/sku3575foto01.png?v=639306074942500000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169152/502030251_1.jpg?v=639247421533600000"
    ],
    "variantes": [
-    {
-     "sku": "502030251",
-     "opciones": {
-      "Color": "Blanco",
-      "stockensucursal": "0"
-     },
-     "precio": 27200.0,
-     "precio_anterior": null,
-     "disponible": false,
-     "preorden": false,
-     "stock": 0,
-     "url": "https://www.diamondcomputacion.com.ar/filamento-elegoo-pla-matte-1-75mm-1kg/p?skuId=3330"
-    },
     {
      "sku": "502030255",
      "opciones": {
@@ -15787,6 +15784,19 @@
      "preorden": false,
      "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/filamento-elegoo-pla-matte-1-75mm-1kg/p?skuId=3575"
+    },
+    {
+     "sku": "502030251",
+     "opciones": {
+      "Color": "Blanco",
+      "stockensucursal": "0"
+     },
+     "precio": 27200.0,
+     "precio_anterior": null,
+     "disponible": false,
+     "preorden": false,
+     "stock": 0,
+     "url": "https://www.diamondcomputacion.com.ar/filamento-elegoo-pla-matte-1-75mm-1kg/p?skuId=3330"
     }
    ]
   },
@@ -15811,24 +15821,11 @@
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169154/502030199_1.jpg?v=639247429521330000",
     "https://diamondsystemar.vteximg.com.br/arquivos/ids/169980/sku3561foto01.png?v=639306074909770000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169981/sku3562foto01.png?v=639306074911000000"
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169981/sku3562foto01.png?v=639306074911000000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169982/sku3563foto01.png?v=639306074912430000"
    ],
    "variantes": [
-    {
-     "sku": "502030199",
-     "opciones": {
-      "Color": "Blanco",
-      "stockensucursal": "0"
-     },
-     "precio": 23700.0,
-     "precio_anterior": null,
-     "disponible": false,
-     "preorden": false,
-     "stock": 0,
-     "url": "https://www.diamondcomputacion.com.ar/filamento-elegoo-petg-pro-1-75mm-1kg/p?skuId=3328"
-    },
     {
      "sku": "502030204",
      "opciones": {
@@ -15867,19 +15864,6 @@
      "preorden": false,
      "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/filamento-elegoo-petg-pro-1-75mm-1kg/p?skuId=3563"
-    },
-    {
-     "sku": "502030205",
-     "opciones": {
-      "Color": "Gris",
-      "stockensucursal": "0"
-     },
-     "precio": 26000.0,
-     "precio_anterior": null,
-     "disponible": false,
-     "preorden": false,
-     "stock": 0,
-     "url": "https://www.diamondcomputacion.com.ar/filamento-elegoo-petg-pro-1-75mm-1kg/p?skuId=3564"
     },
     {
      "sku": "502030207",
@@ -15945,6 +15929,32 @@
      "preorden": false,
      "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/filamento-elegoo-petg-pro-1-75mm-1kg/p?skuId=3569"
+    },
+    {
+     "sku": "502030205",
+     "opciones": {
+      "Color": "Gris",
+      "stockensucursal": "0"
+     },
+     "precio": 26000.0,
+     "precio_anterior": null,
+     "disponible": false,
+     "preorden": false,
+     "stock": 0,
+     "url": "https://www.diamondcomputacion.com.ar/filamento-elegoo-petg-pro-1-75mm-1kg/p?skuId=3564"
+    },
+    {
+     "sku": "502030199",
+     "opciones": {
+      "Color": "Blanco",
+      "stockensucursal": "0"
+     },
+     "precio": 23700.0,
+     "precio_anterior": null,
+     "disponible": false,
+     "preorden": false,
+     "stock": 0,
+     "url": "https://www.diamondcomputacion.com.ar/filamento-elegoo-petg-pro-1-75mm-1kg/p?skuId=3328"
     }
    ]
   },
@@ -15964,23 +15974,23 @@
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169157/6937120331483_1.png?v=639247460675670000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169787/6937120330066_1.png?v=639288959616600000",
     "https://diamondsystemar.vteximg.com.br/arquivos/ids/169155/6937120330059_1.png?v=639247444698830000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169787/6937120330066_1.png?v=639288959616600000"
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169788/6937120331476_1.png?v=639288960948830000"
    ],
    "variantes": [
     {
-     "sku": "6937120331483",
+     "sku": "6937120330066",
      "opciones": {
-      "Color": "Verde",
+      "Color": "Negro",
       "stockensucursal": "0"
      },
      "precio": 25800.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
-     "url": "https://www.diamondcomputacion.com.ar/filamento-flashforge-petg-basic-1-75mm/p?skuId=3325"
+     "stock": 10,
+     "url": "https://www.diamondcomputacion.com.ar/filamento-flashforge-petg-basic-1-75mm/p?skuId=3597"
     },
     {
      "sku": "6937120330059",
@@ -15996,19 +16006,6 @@
      "url": "https://www.diamondcomputacion.com.ar/filamento-flashforge-petg-basic-1-75mm/p?skuId=3327"
     },
     {
-     "sku": "6937120330066",
-     "opciones": {
-      "Color": "Negro",
-      "stockensucursal": "0"
-     },
-     "precio": 25800.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 10,
-     "url": "https://www.diamondcomputacion.com.ar/filamento-flashforge-petg-basic-1-75mm/p?skuId=3597"
-    },
-    {
      "sku": "6937120331476",
      "opciones": {
       "Color": "Amarillo",
@@ -16020,6 +16017,19 @@
      "preorden": false,
      "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/filamento-flashforge-petg-basic-1-75mm/p?skuId=3598"
+    },
+    {
+     "sku": "6937120331483",
+     "opciones": {
+      "Color": "Verde",
+      "stockensucursal": "0"
+     },
+     "precio": 25800.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 1,
+     "url": "https://www.diamondcomputacion.com.ar/filamento-flashforge-petg-basic-1-75mm/p?skuId=3325"
     },
     {
      "sku": "6937120331506",
@@ -16135,23 +16145,36 @@
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169156/502030190_1.jpg?v=639247449548130000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169998/sku3556foto01.png?v=639306074947570000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169999/sku3557foto01.png?v=639306074948670000"
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169999/sku3557foto01.png?v=639306074948670000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/170260/sku3658foto01.png?v=639312963541830000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169998/sku3556foto01.png?v=639306074947570000"
    ],
    "variantes": [
     {
-     "sku": "502030190",
+     "sku": "502030188",
      "opciones": {
-      "Color": "Rojo Borgoña",
+      "Color": "Negro",
       "stockensucursal": "0"
      },
-     "precio": 29300.0,
+     "precio": 28600.0,
      "precio_anterior": null,
-     "disponible": false,
+     "disponible": true,
      "preorden": false,
-     "stock": 0,
-     "url": "https://www.diamondcomputacion.com.ar/filamento-elegoo-pla-pro-1-75mm-1kg/p?skuId=3326"
+     "stock": 100,
+     "url": "https://www.diamondcomputacion.com.ar/filamento-elegoo-pla-pro-1-75mm-1kg/p?skuId=3557"
+    },
+    {
+     "sku": "502030189",
+     "opciones": {
+      "Color": "Blanco",
+      "stockensucursal": "0"
+     },
+     "precio": 28600.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 10,
+     "url": "https://www.diamondcomputacion.com.ar/filamento-elegoo-pla-pro-1-75mm-1kg/p?skuId=3658"
     },
     {
      "sku": "502030195",
@@ -16165,19 +16188,6 @@
      "preorden": false,
      "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/filamento-elegoo-pla-pro-1-75mm-1kg/p?skuId=3556"
-    },
-    {
-     "sku": "502030188",
-     "opciones": {
-      "Color": "Negro",
-      "stockensucursal": "0"
-     },
-     "precio": 28600.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 100,
-     "url": "https://www.diamondcomputacion.com.ar/filamento-elegoo-pla-pro-1-75mm-1kg/p?skuId=3557"
     },
     {
      "sku": "502030197",
@@ -16219,17 +16229,17 @@
      "url": "https://www.diamondcomputacion.com.ar/filamento-elegoo-pla-pro-1-75mm-1kg/p?skuId=3560"
     },
     {
-     "sku": "502030189",
+     "sku": "502030190",
      "opciones": {
-      "Color": "Blanco",
+      "Color": "Rojo Borgoña",
       "stockensucursal": "0"
      },
-     "precio": 28600.0,
+     "precio": 29300.0,
      "precio_anterior": null,
-     "disponible": true,
+     "disponible": false,
      "preorden": false,
-     "stock": 10,
-     "url": "https://www.diamondcomputacion.com.ar/filamento-elegoo-pla-pro-1-75mm-1kg/p?skuId=3658"
+     "stock": 0,
+     "url": "https://www.diamondcomputacion.com.ar/filamento-elegoo-pla-pro-1-75mm-1kg/p?skuId=3326"
     }
    ]
   },
@@ -16249,23 +16259,10 @@
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169161/6937120318460_1.png?v=639250829955700000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169800/6937120317456_1.png?v=639292437454370000"
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169800/6937120317456_1.png?v=639292437454370000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169161/6937120318460_1.png?v=639250829955700000"
    ],
    "variantes": [
-    {
-     "sku": "6937120318460",
-     "opciones": {
-      "Color": "Oro Rosado",
-      "stockensucursal": "0"
-     },
-     "precio": 24800.0,
-     "precio_anterior": null,
-     "disponible": false,
-     "preorden": false,
-     "stock": 0,
-     "url": "https://www.diamondcomputacion.com.ar/filamento-flashforge-silk-pla-1-75mm/p?skuId=3321"
-    },
     {
      "sku": "6937120317456",
      "opciones": {
@@ -16278,6 +16275,19 @@
      "preorden": false,
      "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/filamento-flashforge-silk-pla-1-75mm/p?skuId=3610"
+    },
+    {
+     "sku": "6937120318460",
+     "opciones": {
+      "Color": "Oro Rosado",
+      "stockensucursal": "0"
+     },
+     "precio": 24800.0,
+     "precio_anterior": null,
+     "disponible": false,
+     "preorden": false,
+     "stock": 0,
+     "url": "https://www.diamondcomputacion.com.ar/filamento-flashforge-silk-pla-1-75mm/p?skuId=3321"
     }
    ]
   },
@@ -16297,11 +16307,50 @@
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169227/6937120325925_1.png?v=639251834097270000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169160/6937120325932_1.png?v=639250824861770000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169454/repuestos-12--1-.png?v=639288951364200000"
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169799/6937120325659_1.png?v=639292434385230000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169792/6937120325949_1.png?v=639288968870570000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169785/6937120325642_1.png?v=639288955173200000"
    ],
    "variantes": [
+    {
+     "sku": "6937120325659",
+     "opciones": {
+      "Color": "Negro",
+      "stockensucursal": "0"
+     },
+     "precio": 26600.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 100,
+     "url": "https://www.diamondcomputacion.com.ar/filamento-flashforge-pla-lite-1-75mm/p?skuId=3609"
+    },
+    {
+     "sku": "6937120325949",
+     "opciones": {
+      "Color": "Gris",
+      "stockensucursal": "0"
+     },
+     "precio": 27400.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 10,
+     "url": "https://www.diamondcomputacion.com.ar/filamento-flashforge-pla-lite-1-75mm/p?skuId=3602"
+    },
+    {
+     "sku": "6937120325642",
+     "opciones": {
+      "Color": "Blanco",
+      "stockensucursal": "0"
+     },
+     "precio": 24700.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 10,
+     "url": "https://www.diamondcomputacion.com.ar/filamento-flashforge-pla-lite-1-75mm/p?skuId=3595"
+    },
     {
      "sku": "6937120325925",
      "opciones": {
@@ -16342,32 +16391,6 @@
      "url": "https://www.diamondcomputacion.com.ar/filamento-flashforge-pla-lite-1-75mm/p?skuId=3365"
     },
     {
-     "sku": "6937120325888",
-     "opciones": {
-      "Color": "Amarillo",
-      "stockensucursal": "0"
-     },
-     "precio": 25900.0,
-     "precio_anterior": null,
-     "disponible": false,
-     "preorden": false,
-     "stock": 0,
-     "url": "https://www.diamondcomputacion.com.ar/filamento-flashforge-pla-lite-1-75mm/p?skuId=3594"
-    },
-    {
-     "sku": "6937120325642",
-     "opciones": {
-      "Color": "Blanco",
-      "stockensucursal": "0"
-     },
-     "precio": 24700.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 10,
-     "url": "https://www.diamondcomputacion.com.ar/filamento-flashforge-pla-lite-1-75mm/p?skuId=3595"
-    },
-    {
      "sku": "6937120325901",
      "opciones": {
       "Color": "Verde",
@@ -16379,19 +16402,6 @@
      "preorden": false,
      "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/filamento-flashforge-pla-lite-1-75mm/p?skuId=3596"
-    },
-    {
-     "sku": "6937120325949",
-     "opciones": {
-      "Color": "Gris",
-      "stockensucursal": "0"
-     },
-     "precio": 27400.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 10,
-     "url": "https://www.diamondcomputacion.com.ar/filamento-flashforge-pla-lite-1-75mm/p?skuId=3602"
     },
     {
      "sku": "6937120325895",
@@ -16420,17 +16430,17 @@
      "url": "https://www.diamondcomputacion.com.ar/filamento-flashforge-pla-lite-1-75mm/p?skuId=3608"
     },
     {
-     "sku": "6937120325659",
+     "sku": "6937120325888",
      "opciones": {
-      "Color": "Negro",
+      "Color": "Amarillo",
       "stockensucursal": "0"
      },
-     "precio": 26600.0,
+     "precio": 27600.0,
      "precio_anterior": null,
-     "disponible": true,
+     "disponible": false,
      "preorden": false,
-     "stock": 100,
-     "url": "https://www.diamondcomputacion.com.ar/filamento-flashforge-pla-lite-1-75mm/p?skuId=3609"
+     "stock": 0,
+     "url": "https://www.diamondcomputacion.com.ar/filamento-flashforge-pla-lite-1-75mm/p?skuId=3594"
     }
    ]
   },
@@ -16450,27 +16460,27 @@
     "Acabado": "Silk",
     "IVA": "21%"
    },
-   "precio_desde": 24200.0,
+   "precio_desde": 26300.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169226/502030309_1.png?v=639251826839970000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169222/502030110_1.png?v=639251816105970000",
     "https://diamondsystemar.vteximg.com.br/arquivos/ids/169217/502030285_1.png?v=639251806546500000",
     "https://diamondsystemar.vteximg.com.br/arquivos/ids/169225/502030286_1.png?v=639251825045630000"
    ],
    "variantes": [
     {
-     "sku": "502030309",
+     "sku": "502030110",
      "opciones": {
-      "Color": "Cobre Rojo",
-      "stockensucursal": "0"
+      "Color": "Negro Galáctico",
+      "stockensucursal": "1"
      },
-     "precio": 24200.0,
+     "precio": 39500.0,
      "precio_anterior": null,
-     "disponible": false,
+     "disponible": true,
      "preorden": false,
-     "stock": 0,
-     "url": "https://www.diamondcomputacion.com.ar/filamento-elegoo-silk-pla-1-75mm-1kg/p?skuId=3306"
+     "stock": 1,
+     "url": "https://www.diamondcomputacion.com.ar/filamento-elegoo-silk-pla-1-75mm-1kg/p?skuId=3315"
     },
     {
      "sku": "502030285",
@@ -16506,36 +16516,10 @@
      },
      "precio": 30100.0,
      "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://www.diamondcomputacion.com.ar/filamento-elegoo-silk-pla-1-75mm-1kg/p?skuId=3313"
-    },
-    {
-     "sku": "502030110",
-     "opciones": {
-      "Color": "Negro Galáctico",
-      "stockensucursal": "0"
-     },
-     "precio": 39500.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 10,
-     "url": "https://www.diamondcomputacion.com.ar/filamento-elegoo-silk-pla-1-75mm-1kg/p?skuId=3315"
-    },
-    {
-     "sku": "502030091",
-     "opciones": {
-      "Color": "Dorado",
-      "stockensucursal": "0"
-     },
-     "precio": 28900.0,
-     "precio_anterior": null,
      "disponible": false,
      "preorden": false,
      "stock": 0,
-     "url": "https://www.diamondcomputacion.com.ar/filamento-elegoo-silk-pla-1-75mm-1kg/p?skuId=3316"
+     "url": "https://www.diamondcomputacion.com.ar/filamento-elegoo-silk-pla-1-75mm-1kg/p?skuId=3313"
     },
     {
      "sku": "502030693",
@@ -16551,19 +16535,6 @@
      "url": "https://www.diamondcomputacion.com.ar/filamento-elegoo-silk-pla-1-75mm-1kg/p?skuId=3317"
     },
     {
-     "sku": "502030261",
-     "opciones": {
-      "Color": "Azul Galáctico",
-      "stockensucursal": "0"
-     },
-     "precio": 37000.0,
-     "precio_anterior": null,
-     "disponible": false,
-     "preorden": false,
-     "stock": 0,
-     "url": "https://www.diamondcomputacion.com.ar/filamento-elegoo-silk-pla-1-75mm-1kg/p?skuId=3318"
-    },
-    {
      "sku": "502030230",
      "opciones": {
       "Color": "Púrpura Galáctico",
@@ -16575,6 +16546,58 @@
      "preorden": false,
      "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/filamento-elegoo-silk-pla-1-75mm-1kg/p?skuId=3324"
+    },
+    {
+     "sku": "502030261",
+     "opciones": {
+      "Color": "Azul Galáctico",
+      "stockensucursal": "0"
+     },
+     "precio": 39400.0,
+     "precio_anterior": null,
+     "disponible": false,
+     "preorden": false,
+     "stock": 0,
+     "url": "https://www.diamondcomputacion.com.ar/filamento-elegoo-silk-pla-1-75mm-1kg/p?skuId=3318"
+    },
+    {
+     "sku": "502030338",
+     "opciones": {
+      "Color": "Rojo",
+      "stockensucursal": "0"
+     },
+     "precio": 30100.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 10,
+     "url": "https://www.diamondcomputacion.com.ar/filamento-elegoo-silk-pla-1-75mm-1kg/p?skuId=3590"
+    },
+    {
+     "sku": "502030091",
+     "opciones": {
+      "Color": "Dorado",
+      "stockensucursal": "0"
+     },
+     "precio": 28900.0,
+     "precio_anterior": null,
+     "disponible": false,
+     "preorden": false,
+     "stock": 0,
+     "url": "https://www.diamondcomputacion.com.ar/filamento-elegoo-silk-pla-1-75mm-1kg/p?skuId=3316"
+    },
+    {
+     "sku": "502030309",
+     "opciones": {
+      "Color": "Cobre Rojo",
+      "stockensucursal": "0"
+     },
+     "precio": 26300.0,
+     "precio_anterior": null,
+     "disponible": false,
+     "preorden": false,
+     "stock": 0,
+     "url": "https://www.diamondcomputacion.com.ar/filamento-elegoo-silk-pla-1-75mm-1kg/p?skuId=3306"
     }
    ]
   },
@@ -16600,7 +16623,7 @@
    "disponible": true,
    "imagenes": [
     "https://diamondsystemar.vteximg.com.br/arquivos/ids/169216/6976021764266_1.png?v=639251804966100000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169158/6976021764280_1.jpg?v=639247491851330000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/170010/sku3581foto01.png?v=639306074961170000",
     "https://diamondsystemar.vteximg.com.br/arquivos/ids/170008/sku3579foto01.png?v=639306074958830000"
    ],
    "variantes": [
@@ -16618,17 +16641,17 @@
      "url": "https://www.diamondcomputacion.com.ar/filamento-elegoo-pla-plus-rapido-1-75mm-1kg/p?skuId=3314"
     },
     {
-     "sku": "6976021764280",
+     "sku": "502030116",
      "opciones": {
-      "Color": "Negro",
+      "Color": "Gris",
       "stockensucursal": "0"
      },
      "precio": 26000.0,
      "precio_anterior": null,
-     "disponible": false,
+     "disponible": true,
      "preorden": false,
-     "stock": 0,
-     "url": "https://www.diamondcomputacion.com.ar/filamento-elegoo-pla-plus-rapido-1-75mm-1kg/p?skuId=3323"
+     "stock": 10,
+     "url": "https://www.diamondcomputacion.com.ar/filamento-elegoo-pla-plus-rapido-1-75mm-1kg/p?skuId=3581"
     },
     {
      "sku": "502030121",
@@ -16655,19 +16678,6 @@
      "preorden": false,
      "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/filamento-elegoo-pla-plus-rapido-1-75mm-1kg/p?skuId=3580"
-    },
-    {
-     "sku": "502030116",
-     "opciones": {
-      "Color": "Gris",
-      "stockensucursal": "0"
-     },
-     "precio": 26000.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 10,
-     "url": "https://www.diamondcomputacion.com.ar/filamento-elegoo-pla-plus-rapido-1-75mm-1kg/p?skuId=3581"
     },
     {
      "sku": "502030120",
@@ -16720,6 +16730,19 @@
      "preorden": false,
      "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/filamento-elegoo-pla-plus-rapido-1-75mm-1kg/p?skuId=3585"
+    },
+    {
+     "sku": "6976021764280",
+     "opciones": {
+      "Color": "Negro",
+      "stockensucursal": "0"
+     },
+     "precio": 26000.0,
+     "precio_anterior": null,
+     "disponible": false,
+     "preorden": false,
+     "stock": 0,
+     "url": "https://www.diamondcomputacion.com.ar/filamento-elegoo-pla-plus-rapido-1-75mm-1kg/p?skuId=3323"
     }
    ]
   },
@@ -16744,49 +16767,23 @@
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/170017/sku3308foto01.png?v=639306074971500000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169218/502030518_1.png?v=639251810232970000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169594/rosa-4cb4d4bb4abd64548417349198112604-1024-1024--1-.jpg?v=639293315519270000"
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/170016/sku3573foto01.png?v=639306074969330000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/170004/sku3570foto01.png?v=639306074954900000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169218/502030518_1.png?v=639251810232970000"
    ],
    "variantes": [
     {
-     "sku": "502030235",
+     "sku": "502030071",
      "opciones": {
-      "Color": "Beige",
+      "Color": "Verde Claro",
       "stockensucursal": "0"
      },
-     "precio": 26100.0,
-     "precio_anterior": null,
-     "disponible": false,
-     "preorden": false,
-     "stock": 0,
-     "url": "https://www.diamondcomputacion.com.ar/filamento-elegoo-pla-plus-1-75mm-1kg/p?skuId=3308"
-    },
-    {
-     "sku": "502030518",
-     "opciones": {
-      "Color": "Natural",
-      "stockensucursal": "1"
-     },
-     "precio": 27700.0,
+     "precio": 26000.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
-     "url": "https://www.diamondcomputacion.com.ar/filamento-elegoo-pla-plus-1-75mm-1kg/p?skuId=3309"
-    },
-    {
-     "sku": "502030233",
-     "opciones": {
-      "Color": "Rosa",
-      "stockensucursal": "0"
-     },
-     "precio": 25900.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 100,
-     "url": "https://www.diamondcomputacion.com.ar/filamento-elegoo-pla-plus-1-75mm-1kg/p?skuId=3448"
+     "stock": 10,
+     "url": "https://www.diamondcomputacion.com.ar/filamento-elegoo-pla-plus-1-75mm-1kg/p?skuId=3573"
     },
     {
      "sku": "502030163",
@@ -16802,6 +16799,19 @@
      "url": "https://www.diamondcomputacion.com.ar/filamento-elegoo-pla-plus-1-75mm-1kg/p?skuId=3570"
     },
     {
+     "sku": "502030518",
+     "opciones": {
+      "Color": "Natural",
+      "stockensucursal": "1"
+     },
+     "precio": 27700.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 1,
+     "url": "https://www.diamondcomputacion.com.ar/filamento-elegoo-pla-plus-1-75mm-1kg/p?skuId=3309"
+    },
+    {
      "sku": "502030313",
      "opciones": {
       "Color": "Marrón",
@@ -16813,6 +16823,19 @@
      "preorden": false,
      "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/filamento-elegoo-pla-plus-1-75mm-1kg/p?skuId=3571"
+    },
+    {
+     "sku": "502030233",
+     "opciones": {
+      "Color": "Rosa",
+      "stockensucursal": "0"
+     },
+     "precio": 25900.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 100,
+     "url": "https://www.diamondcomputacion.com.ar/filamento-elegoo-pla-plus-1-75mm-1kg/p?skuId=3448"
     },
     {
      "sku": "502030234",
@@ -16828,19 +16851,6 @@
      "url": "https://www.diamondcomputacion.com.ar/filamento-elegoo-pla-plus-1-75mm-1kg/p?skuId=3572"
     },
     {
-     "sku": "502030071",
-     "opciones": {
-      "Color": "Verde Claro",
-      "stockensucursal": "0"
-     },
-     "precio": 26000.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 10,
-     "url": "https://www.diamondcomputacion.com.ar/filamento-elegoo-pla-plus-1-75mm-1kg/p?skuId=3573"
-    },
-    {
      "sku": "502030162",
      "opciones": {
       "Color": "Verde Marino",
@@ -16852,6 +16862,19 @@
      "preorden": false,
      "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/filamento-elegoo-pla-plus-1-75mm-1kg/p?skuId=3574"
+    },
+    {
+     "sku": "502030235",
+     "opciones": {
+      "Color": "Beige",
+      "stockensucursal": "0"
+     },
+     "precio": 26100.0,
+     "precio_anterior": null,
+     "disponible": false,
+     "preorden": false,
+     "stock": 0,
+     "url": "https://www.diamondcomputacion.com.ar/filamento-elegoo-pla-plus-1-75mm-1kg/p?skuId=3308"
     }
    ]
   },
@@ -18251,39 +18274,6 @@
      "preorden": false,
      "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/fuente-gigabyte-650w-pg5-80-gold/p?skuId=3248"
-    }
-   ]
-  },
-  {
-   "titulo": "Cable USB-C a USB-C 3 metros",
-   "url": "https://www.diamondcomputacion.com.ar/cable-usb-c-a-usb-c-3-metros/p",
-   "marca": "Genérico",
-   "categorias": [
-    "Conectividad",
-    "Cables"
-   ],
-   "descripcion": "Cable USB-C a USB-C 3 metros es un cable USB-C de 3 metros.\n\nConexión USB-C",
-   "caracteristicas": {
-    "IVA": "21%"
-   },
-   "precio_desde": 3500.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169070/69331422_1.png?v=639234585428870000"
-   ],
-   "variantes": [
-    {
-     "sku": "69331422",
-     "opciones": {
-      "stockensucursal": "0"
-     },
-     "precio": 3500.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://www.diamondcomputacion.com.ar/cable-usb-c-a-usb-c-3-metros/p?skuId=3247"
     }
    ]
   },
@@ -21652,14 +21642,14 @@
    ]
   },
   {
-   "titulo": "Mouse GTC MIG-122V Inalámbrico Verde",
+   "titulo": "Mouse GTC MIG-122 Inalámbrico",
    "url": "https://www.diamondcomputacion.com.ar/mouse-gtc-mig-122v-inal-mbrico-verde/p",
    "marca": "GTC",
    "categorias": [
     "Perifericos",
     "Mouse"
    ],
-   "descripcion": "GTC MIG-122V usa un sensor oficina con resolución de 1600 DPI.\n\nTiene 3 botones y conexión inalámbrica.\n\nMarca GTC\n\nModelo MIG-122V\n\nTipo de mouse Oficina\n\nSensor Oficina\n\nResolución 1600 DPI\n\nInalámbrico Sí\n\nBluetooth No\n\nCantidad de botones 3\n\nForma Ambidiestro\n\nColor Verde",
+   "descripcion": "El GTC MIG-122 es un mouse inalámbrico con receptor USB para usar con una computadora compatible. Tiene tres botones y permite ajustar la resolución hasta 1600 DPI.",
    "caracteristicas": {
     "Tipo de mouse": "Oficina",
     "Inalámbrico": "Sí",
@@ -24466,40 +24456,6 @@
      "preorden": false,
      "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/tira-led-tp-link-tapo-l930-5-multicolor-wifi/p?skuId=2954"
-    }
-   ]
-  },
-  {
-   "titulo": "Adaptador TP-Link UC400 USB-C a USB-A",
-   "url": "https://www.diamondcomputacion.com.ar/adaptador-tp-link-uc400-usb-c-a-usb-a/p",
-   "marca": "TP-Link",
-   "categorias": [
-    "Conectividad",
-    "Adaptadores"
-   ],
-   "descripcion": "Conectá equipos con puertos compatibles usando el TP-Link UC400 USB-C a USB-A.\n\nMarca TP-Link\n\nModelo UC400 USB-C a USB-A\n\nConexión USB-C / USB-A",
-   "caracteristicas": {
-    "IVA": "21%",
-    "stockensucursal": "0"
-   },
-   "precio_desde": 16800.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167505/6935364096151_1.jpg?v=639155952122600000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167506/6935364096151_2.jpg?v=639155952122870000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167507/6935364096151_3.jpg?v=639155952123030000"
-   ],
-   "variantes": [
-    {
-     "sku": "6935364096151",
-     "opciones": {},
-     "precio": 16800.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 100,
-     "url": "https://www.diamondcomputacion.com.ar/adaptador-tp-link-uc400-usb-c-a-usb-a/p?skuId=2949"
     }
    ]
   },
@@ -30504,39 +30460,6 @@
    ]
   },
   {
-   "titulo": "Cable USB-C a Iphone",
-   "url": "https://www.diamondcomputacion.com.ar/cable-tipo-c-a-iphone/p",
-   "marca": "Genérico",
-   "categorias": [
-    "Conectividad",
-    "Cables"
-   ],
-   "descripcion": "El Cable USB-C a Lightning tiene un extremo USB-C macho y otro Lightning macho.\n\nGenérico Cable USB-C a Lightning conecta un iPhone con entrada Lightning a un cargador con salida USB-C.\n\nTiene USB-C del lado del cargador y Lightning del lado del teléfono.\n\nMarca Genérico\n\nModelo Cable USB-C a Lightning\n\nExtremo para el cargador USB-C macho\n\nExtremo para el teléfono Lightning macho",
-   "caracteristicas": {
-    "IVA": "21%"
-   },
-   "precio_desde": 3800.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/166508/-MUQ93AM-A- Apple Cable USB-C a Lightning -1 m- -1-.jpg?v=639050385561400000"
-   ],
-   "variantes": [
-    {
-     "sku": "52154845",
-     "opciones": {
-      "stockensucursal": "0"
-     },
-     "precio": 3800.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://www.diamondcomputacion.com.ar/cable-tipo-c-a-iphone/p?skuId=2634"
-    }
-   ]
-  },
-  {
    "titulo": "Cargador Celular Noga con Cable",
    "url": "https://www.diamondcomputacion.com.ar/cargador-de-celulares-con-cable-noga-ng-633/p",
    "marca": "Noga",
@@ -31608,14 +31531,14 @@
    ]
   },
   {
-   "titulo": "Auricular Noga NG-918 BT Azul",
+   "titulo": "Auricular Noga NG-918 BT",
    "url": "https://www.diamondcomputacion.com.ar/auricular-noga-ng-918-bt-vincha-azul/p",
    "marca": "Noga",
    "categorias": [
     "Accesorios Celulares",
     "Auriculares"
    ],
-   "descripcion": "Noga NG-918 reproduce el audio a través de Bluetooth.\n\nViene en color azul.\n\nMarca Noga\n\nModelo NG-918\n\nInalámbrico Sí\n\nColor Azul\n\nConexión Bluetooth",
+   "descripcion": "El Noga NG-918 BT es un auricular de vincha ajustable para música y llamadas. Se conecta por Bluetooth o mediante un cable estéreo de 3,5 mm. Tiene micrófono integrado y controles para ajustar la reproducción y el volumen.",
    "caracteristicas": {
     "IVA": "21%",
     "Inalámbrico": "Sí"
@@ -31624,7 +31547,9 @@
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/166187/91845456_1.png?v=639044317539970000"
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/166187/91845456_1.png?v=639044317539970000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/170726/sku3846foto01.png?v=639324197393530000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/170759/sku3856foto01.png?v=639324199923200000"
    ],
    "variantes": [
     {
@@ -31638,6 +31563,30 @@
      "preorden": false,
      "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/auricular-noga-ng-918-bt-vincha-azul/p?skuId=2582"
+    },
+    {
+     "sku": "918487833",
+     "opciones": {
+      "Color": "Rosa"
+     },
+     "precio": 15600.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 10,
+     "url": "https://www.diamondcomputacion.com.ar/auricular-noga-ng-918-bt-vincha-azul/p?skuId=3846"
+    },
+    {
+     "sku": "918115487",
+     "opciones": {
+      "Color": "Blanco"
+     },
+     "precio": 15600.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 1,
+     "url": "https://www.diamondcomputacion.com.ar/auricular-noga-ng-918-bt-vincha-azul/p?skuId=3856"
     }
    ]
   },
@@ -35020,52 +34969,6 @@
      "preorden": false,
      "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/placa-de-red-inal-usb-tp-link-ac600-t2u-nano/p?skuId=2428"
-    }
-   ]
-  },
-  {
-   "titulo": "Micrófono Netmak NM-MC7 Dinámico Black",
-   "url": "https://www.diamondcomputacion.com.ar/microfono-netmak-dinamico-black-nm-mc7/p",
-   "marca": "Netmak",
-   "categorias": [
-    "Perifericos",
-    "Micrófono"
-   ],
-   "descripcion": "Netmak NM-MC7. Su patrón de captación es unidireccional. Se conecta mediante USB.\n\nMarca Netmak\n\nModelo NM-MC7\n\nTipo de conexión USB\n\nPatrón polar Unidireccional\n\nLargo del cable 2.5 m",
-   "caracteristicas": {
-    "Marca": "Netmak",
-    "Modelo": "NM-MC7",
-    "Garantía": "6 meses",
-    "IVA": "21%",
-    "Frecuencia": "100 Hz - 12 kHz",
-    "Impedancia": "600 Ω",
-    "Sensibilidad": "-56 ± 3 dB",
-    "RMS": "Dinámico (salida 6.3 mm + adaptador 3.5 mm)",
-    "Patron Polar": "Unidireccional",
-    "stockensucursal": "0",
-    "Peso": "No especificado",
-    "Largo del cable": "2.5 m",
-    "Tipo de conexión": "USB",
-    "Bluetooth": "No",
-    "RGB": "No"
-   },
-   "precio_desde": 8200.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/165667/754540210_1.png?v=639035723155670000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/165668/754540210_2.png?v=639035723155830000"
-   ],
-   "variantes": [
-    {
-     "sku": "754540210",
-     "opciones": {},
-     "precio": 8200.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 10,
-     "url": "https://www.diamondcomputacion.com.ar/microfono-netmak-dinamico-black-nm-mc7/p?skuId=2418"
     }
    ]
   },
@@ -48386,37 +48289,6 @@
    ]
   },
   {
-   "titulo": "Soporte TV OneBox OB-F24 Fijo",
-   "url": "https://www.diamondcomputacion.com.ar/soporte-tv-fijo-onebox-ob-f24-23--a-42-/p",
-   "marca": "OneBox",
-   "categorias": [
-    "Soportes y Accesorios"
-   ],
-   "descripcion": "OneBox OB-F24 Fijo tiene un diseño fijo pensado para ubicar el equipo sobre el soporte.\n\nMarca OneBox\n\nModelo OB-F24 Fijo\n\nDiseño Fijo",
-   "caracteristicas": {
-    "stockensucursal": "1",
-    "IVA": "21%"
-   },
-   "precio_desde": 11200.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/162900/158208-1600-auto.webp?v=638840464019070000"
-   ],
-   "variantes": [
-    {
-     "sku": "5645613",
-     "opciones": {},
-     "precio": 11200.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://www.diamondcomputacion.com.ar/soporte-tv-fijo-onebox-ob-f24-23--a-42-/p?skuId=1704"
-    }
-   ]
-  },
-  {
    "titulo": "Monitor Gigabyte GS32QCA 32\" QHD 180Hz IPS",
    "url": "https://www.diamondcomputacion.com.ar/monitor-32-gigabyte-gs32qca-qhd-ips-180hz-1ms/p",
    "marca": "Gigabyte",
@@ -49095,7 +48967,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/motherboard-asus-prime-h610m-k-lga1700/p?skuId=1638"
     },
     {
@@ -49483,7 +49355,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 99999,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/impresora-hp-mf-580-smart-tank/p?skuId=1624"
     }
    ]
@@ -54704,7 +54576,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/memoria-ram-ddr4-3200mhz-hiksemi-future-rgb/p?skuId=1239"
     },
     {
@@ -55798,7 +55670,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/auricular-redragon-ire-pro-inalambrico/p?skuId=1181"
     }
    ]
@@ -57944,7 +57816,7 @@
       "Capacidad": "64GB",
       "stockensucursal": "0"
      },
-     "precio": 30052.0,
+     "precio": 27357.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
@@ -64250,7 +64122,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/teclado-redragon-shiva-k512-rgb/p?skuId=318"
     },
     {
@@ -64863,111 +64735,6 @@
      "preorden": false,
      "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/silla-gamer-corsair-t3-rush-charcoal/p?skuId=175"
-    }
-   ]
-  },
-  {
-   "titulo": "Pendrive Kingston Exodia DTX",
-   "url": "https://www.diamondcomputacion.com.ar/pendrive-kingston-exodia-dtx/p",
-   "marca": "Kingston",
-   "categorias": [
-    "Almacenamiento",
-    "Pendrives"
-   ],
-   "descripcion": "Kingston DataTraveler Exodia (DTX) es un pendrive con conector USB-A, interfaz USB 3.2 Gen 1 y tapa protectora.\n\nLa capacidad depende de la variante seleccionada.\n\nMarca Kingston\n\nModelo DataTraveler Exodia (DTX)\n\nCompatibilidad Windows, Linux, macOS, ChromeOS\n\nInterfaz USB 3.2 Gen 1\n\nConector USB-A\n\nVariantes\n\n128 GB Negro\n\n64 GB Negro\n\n64 GB Rojo\n\n64 GB Azul\n\n64 GB Blanco\n\n256 GB Negro",
-   "caracteristicas": {
-    "Velocidad": "USB 3.2 Gen 1",
-    "Compatibilidad": "Windows, Linux, macOS, ChromeOS",
-    "Peso": "11 g",
-    "Garantía": "5 años",
-    "IVA": "21"
-   },
-   "precio_desde": 20000.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/155780/3335422_1.jpg?v=638013504365570000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/155781/3335422_2.jpg?v=638986463729100000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/155782/3335422_3.jpg?v=638986463729100000"
-   ],
-   "variantes": [
-    {
-     "sku": "3335422",
-     "opciones": {
-      "Capacidad": "128GB Negro",
-      "stockensucursal": "0"
-     },
-     "precio": 33700.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://www.diamondcomputacion.com.ar/pendrive-kingston-exodia-dtx/p?skuId=151"
-    },
-    {
-     "sku": "740617309829",
-     "opciones": {
-      "Capacidad": "64GB Negro",
-      "stockensucursal": "0"
-     },
-     "precio": 20000.0,
-     "precio_anterior": null,
-     "disponible": false,
-     "preorden": false,
-     "stock": 0,
-     "url": "https://www.diamondcomputacion.com.ar/pendrive-kingston-exodia-dtx/p?skuId=160"
-    },
-    {
-     "sku": "6477415426",
-     "opciones": {
-      "Capacidad": "64GB Rojo",
-      "stockensucursal": "1"
-     },
-     "precio": 22500.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://www.diamondcomputacion.com.ar/pendrive-kingston-exodia-dtx/p?skuId=1542"
-    },
-    {
-     "sku": "64232325454",
-     "opciones": {
-      "Capacidad": "64GB Azul",
-      "stockensucursal": "0"
-     },
-     "precio": 22300.0,
-     "precio_anterior": null,
-     "disponible": false,
-     "preorden": false,
-     "stock": 0,
-     "url": "https://www.diamondcomputacion.com.ar/pendrive-kingston-exodia-dtx/p?skuId=1661"
-    },
-    {
-     "sku": "643251045",
-     "opciones": {
-      "Capacidad": "64GB Blanco",
-      "stockensucursal": "0"
-     },
-     "precio": 21600.0,
-     "precio_anterior": null,
-     "disponible": false,
-     "preorden": false,
-     "stock": 0,
-     "url": "https://www.diamondcomputacion.com.ar/pendrive-kingston-exodia-dtx/p?skuId=1662"
-    },
-    {
-     "sku": "123634123133",
-     "opciones": {
-      "Capacidad": "256GB Negro",
-      "stockensucursal": "0"
-     },
-     "precio": 77400.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 100,
-     "url": "https://www.diamondcomputacion.com.ar/pendrive-kingston-exodia-dtx/p?skuId=2774"
     }
    ]
   },

@@ -1,7 +1,7 @@
 {
  "tienda": "Milgenialuruguay",
  "url": "https://milgenialuruguay.com",
- "generado": "2026-12-09T12:01:43+00:00",
+ "generado": "2026-12-09T14:03:58+00:00",
  "total": 1607,
  "productos": [
   {
@@ -41677,7 +41677,7 @@
    "caracteristicas": {},
    "precio_desde": 1290.0,
    "moneda": "UYU",
-   "disponible": true,
+   "disponible": false,
    "imagenes": [
     "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/7_d19786f6-ad9a-437e-ade5-327e2086f415.jpg?v=1739212886",
     "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/5_22f87899-0823-4b30-8b39-bab47f55943d.jpg?v=1739212886",
@@ -41744,7 +41744,7 @@
      },
      "precio": 1290.0,
      "precio_anterior": 1390.0,
-     "disponible": true,
+     "disponible": false,
      "preorden": false,
      "stock": null,
      "url": "https://milgenialuruguay.com/products/faja-moldeadora-elastica-en-licra-sin-costuras?variant=50316847055162"
@@ -64091,21 +64091,38 @@
    ]
   },
   {
-   "titulo": "Aceitero y Condimentero Oilspray con Aspersor Milhome",
+   "titulo": "Aceitero y Condimentero Oilspray con Aspersor MilGenial",
    "url": "https://milgenialuruguay.com/products/aceitero-y-condimentero-con-aspersor-de-210ml",
    "marca": "Mil Genial Uruguay",
    "categorias": [
     "Utensillos"
    ],
-   "descripcion": "🍳 Condimentá con precisión y sin desperdicio\n\n⭐️ Control total de lo que agregás — gota a gota, sin exceso ni residuos.\n\n👉🏼 El Aceitero y Condimentero Oilspray con Aspersor Milhome te permite rociar aceite, vinagre y salsas de forma uniforme, limpia y sin goteos.\n\n💡 Qué problema te resuelve\n\n✔ Aceite que chorrea y ensucia la mesa. ✔ Exceso de condimentos en tus platos.\n\n✔ Limpieza incómoda después de cocinar.\n\n🍶 Beneficios\n\n✔ Aspersor preciso — controla cada gota. ✔ 210 ml — tamaño ideal para uso diario. ✔ Tapa segura — sin olores ni derrames.\n\n🍽️ Cómo se usa\n\n1️⃣ Llenalo con aceite, vinagre o salsa 2️⃣ Rociá directamente sobre tus comidas 3️⃣ Ajustá la cantidad con un movimiento simple\n\n👉 Sin goteos, sin desperdicio y con más control.\n\nPedilo hoy y disfrutá de un sabor más puro en cada plato.\n\nEnvíos rápidos a todo Uruguay (24–72 h) y garantía de devolución 100%.",
-   "caracteristicas": {},
+   "descripcion": ".oilspray {\n\n--green: #0D8B48;\n\n--text: #222222;\n\n--muted: #626262; width: 100%; max-width: 850px; margin: 0 auto; font-family: 'Nunito', sans-serif; color: var(--text); box-sizing: border-box;\n\n}\n\n.oilspray-hero h2 { margin: 0 0 16px; font-size: clamp(27px, 4vw, 38px); font-weight: 600; line-height: 1.18; letter-spacing: -1.2px;\n\n.oilspray-hero p { max-width: 610px; margin: 0 auto; font-size: 16px; font-weight: 400; line-height: 1.7; color: var(--muted);\n\n.oilspray-benefits h3 { max-width: 600px; margin: 0 auto 30px; text-align: center; font-size: clamp(23px, 3vw, 30px); line-height: 1.3; font-weight: 600; letter-spacing: -0.7px;\n\n.oilspray-item { display: flex; align-items: flex-start; gap: 14px; padding: 19px 0; border-bottom: 1px solid #EAEAEA;\n\n.oilspray-check { flex-shrink: 0; display: flex; align-items: center; justify-content: center; width: 27px; height: 27px; border-radius: 50%; background: #EAF6EF; color: var(--green);\n\n.oilspray-item h4 { margin: 0 0 5px; font-size: 16px; font-weight: 600; line-height: 1.4; color: var(--text);\n\nEl toque justo para cada comida.\n\nControlá la cantidad de aceite que utilizás y distribuí tus condimentos de manera uniforme con Oilspray de MilGenial.\n\n-->\n\nPequeños cambios que facilitan tu cocina.\n\nMayor control de la cantidad\n\nAgregá aceite sin necesidad de verterlo directamente desde la botella.\n\nDistribución más uniforme\n\nRociá tus alimentos sin concentrar todo el aceite en un mismo lugar.\n\nVersatilidad en cada preparación\n\nUtilizalo para condimentar ensaladas, preparar alimentos en la freidora de aire o aceitar la sartén antes de cocinar.\n\nCapacidad de 210 ml\n\nUn formato práctico para tener tus condimentos siempre a mano.",
+   "caracteristicas": {
+    ".oilspray * { box-sizing": "border-box;",
+    ".oilspray-hero { padding": "38px 20px 28px; text-align: center;",
+    ".oilspray-highlight { color": "var(--green);",
+    ".oilspray-video { width": "100%; max-width: 620px; margin: 0 auto; overflow: hidden; border-radius: 14px;",
+    ".oilspray-video video { display": "block; width: 100%; height: auto; object-fit: contain;",
+    ".oilspray-benefits { padding": "44px 22px 30px;",
+    ".oilspray-list { max-width": "620px; margin: 0 auto;",
+    ".oilspray-item": "last-child { border-bottom: none;",
+    ".oilspray-check svg { width": "15px; height: 15px;",
+    ".oilspray-item p { margin": "0; font-size: 15px; font-weight: 400; line-height: 1.65; color: var(--muted);",
+    "@media (max-width": "600px) {",
+    ".oilspray-hero h2 { font-size": "29px; letter-spacing: -0.8px;",
+    ".oilspray-hero p { font-size": "15px;",
+    ".oilspray-benefits h3 { margin-bottom": "18px; font-size: 25px;",
+    ".oilspray-item { gap": "12px; padding: 16px 0;",
+    ".oilspray-item p { font-size": "14px;"
+   },
    "precio_desde": 347.0,
    "moneda": "UYU",
    "disponible": true,
    "imagenes": [
-    "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/port-1_1c8af01f-32c5-4dd5-a4d1-997705f7646e.jpg?v=1759940628",
-    "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/Sf442824046f345848cfdb5e21fd21f080_jpg_2200x2200q79_jpg_480x480_a437fc09-a24e-4f07-8351-9688e4f9bdbb.webp?v=1759940628",
-    "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/D_NQ_NP_2X_794186-MLU69447074235_052023-F.webp?v=1759940628"
+    "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/portada_b258e426-c964-4221-b866-a37128deef88.png?v=1796823703",
+    "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo2_9f3608d3-d33d-43ba-8b6f-df63ea30fe30.png?v=1796824753",
+    "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo3_d5436a42-2358-492d-9865-0b6b4cc03f0d.png?v=1796824754"
    ],
    "variantes": [
     {
@@ -67604,14 +67621,35 @@
    ]
   },
   {
-   "titulo": "Cubierta para Drenaje Milhome en Silicona",
+   "titulo": "Cubierta para Drenaje MilGenial en Silicona",
    "url": "https://milgenialuruguay.com/products/desodorizador-de-drenaje-ecoco-en-silicona",
    "marca": "Mil Genial Uruguay",
    "categorias": [
     "Otros (Baño)"
    ],
-   "descripcion": "🚿 Drenajes sin malos olores ni sorpresas\n\n☑️ Bloquea olores, insectos y residuos desde el desagüe.\n\n👉🏼 La Cubierta para Drenaje Milhome en Silicona evita que los malos olores y residuos suban por el drenaje, manteniendo tu baño o cocina más limpio y fresco.\n\n💡 Qué problema te resuelve\n\n✔ Adiós a los olores molestos. ✔ No más insectos que salen del desagüe. ✔ Reduce acumulación de residuos. ✔ Ambiente más fresco sin químicos ni mantenimiento.\n\n💪 Por qué funciona mejor\n\n✔ Silicona flexible y duradera. ✔ Se adapta a diferentes diámetros de desagüe. ✔ No requiere montaje ni herramientas.\n\n✨ Menos olores, más higiene y sin gastar en insecticida.\n\nEnvíos rápidos a todo Uruguay (24–72 h) y garantía de devolución 100%.",
-   "caracteristicas": {},
+   "descripcion": ".mg-drenaje {\n\n--mg-green: #0D8B48;\n\n--mg-text: #222222;\n\n--mg-secondary: #626262; width: 100%; max-width: 780px; margin: 0 auto; padding: 38px 16px 48px; box-sizing: border-box; font-family: 'Nunito', sans-serif; color: var(--mg-text); background: #ffffff;\n\n}\n\n/* ENCABEZADO */\n\n.mg-drenaje-title { margin: 0 0 16px; font-size: clamp(27px, 4vw, 38px); font-weight: 600; line-height: 1.2; letter-spacing: -0.8px; color: var(--mg-text);\n\n.mg-drenaje-description { max-width: 550px; margin: 0 auto; color: var(--mg-secondary); font-size: 16px; font-weight: 400; line-height: 1.75;\n\n/* VIDEO */\n\n.mg-drenaje-video { width: 100%; max-width: 420px; margin: 0 auto 34px; overflow: hidden; border-radius: 16px; background: #f5f5f5;\n\n.mg-drenaje-video video { display: block; width: 100%; height: auto; margin: 0; border: none; outline: none; object-fit: contain; pointer-events: none;\n\n/* BENEFICIOS */\n\n.mg-drenaje-benefit { display: flex; align-items: center; gap: 13px; padding: 15px 0; border-bottom: 1px solid #ededed;\n\n.mg-drenaje-check { display: flex; align-items: center; justify-content: center; width: 27px; height: 27px; flex: 0 0 27px; border-radius: 50%; background: #edf7f1; color: var(--mg-green);\n\n.mg-drenaje-check svg { display: block; width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round;\n\n/* ANIMACIONES */\n\n.mg-drenaje.mg-ready.mg-reveal { opacity: 0; transform: translateY(14px); transition opacity 0.65s ease, transform 0.65s ease;\n\n.mg-drenaje.mg-ready.mg-reveal.mg-visible { opacity: 1; transform: translateY(0);\n\n/* RESPONSIVE */\n\nTu baño limpio debería oler a limpio.\n\nAyudá a bloquear los malos olores del desagüe con una cubierta de silicona que simplemente se coloca sobre la rejilla.\n\nSin adhesivos ni instalaciones complicadas.\n\nAyuda a bloquear los malos olores del desagüe.\n\nLimita el ingreso de insectos por la rejilla.\n\nSilicona antideslizante que ayuda a mantenerla en su lugar.\n\nFácil de retirar, lavar y volver a colocar.\n\n(function () { function initDrenaje() { document.querySelectorAll('.mg-drenaje').forEach(function (section) { if (section.dataset.initialized === 'true') return; section.dataset.initialized = 'true'; const video = section.querySelector('video'); const elements = section.querySelectorAll('.mg-reveal');\n\n/* REPRODUCCIÓN AUTOMÁTICA */ if (video) { video.muted = true; video.defaultMuted = true; video.loop = true; video.playsInline = true; video.controls = false; function playVideo() { const playback = video.play(); if (playback && playback.catch) { playback.catch(function () {});\n\n} playVideo(); if ('IntersectionObserver' in window) { const videoObserver = new IntersectionObserver( function (entries) { entries.forEach(function (entry) { if (entry.isIntersecting) { playVideo();\n\n} else { video.pause();\n\n});\n\n},\n\n); videoObserver.observe(video);\n\n/* ANIMACIONES AL HACER SCROLL */ if (\n\n'IntersectionObserver' in window &&\n\n!window.matchMedia('(prefers-reduced-motion: reduce)').matches\n\n) { section.classList.add('mg-ready'); const revealObserver = new IntersectionObserver( function (entries) { entries.forEach(function (entry) { if (entry.isIntersecting) { entry.target.classList.add('mg-visible'); revealObserver.unobserve(entry.target);\n\n); elements.forEach(function (element) { revealObserver.observe(element);\n\n} if (document.readyState === 'loading') { document.addEventListener('DOMContentLoaded', initDrenaje);\n\n} else { initDrenaje();\n\n})();",
+   "caracteristicas": {
+    ".mg-drenaje * { box-sizing": "border-box;",
+    ".mg-drenaje-header { max-width": "620px; margin: 0 auto 28px; text-align: center;",
+    ".mg-drenaje-title span { color": "var(--mg-green);",
+    ".mg-drenaje-description strong { color": "var(--mg-text); font-weight: 600;",
+    ".mg-drenaje-video video": ":-webkit-media-controls { display: none!important;",
+    ".mg-drenaje-benefits { max-width": "540px; margin: 0 auto;",
+    ".mg-drenaje-benefit": "last-child { border-bottom: none;",
+    ".mg-drenaje-benefit p { margin": "0; color: #383838; font-size: 15px; font-weight: 500; line-height: 1.5;",
+    "@media (max-width": "600px) {",
+    ".mg-drenaje { padding": "38px 16px 48px;",
+    ".mg-drenaje-header { margin-bottom": "24px;",
+    ".mg-drenaje-title { font-size": "28px; letter-spacing: -0.6px; line-height: 1.25; margin-bottom: 14px;",
+    ".mg-drenaje-description { font-size": "15px; line-height: 1.65;",
+    ".mg-drenaje-video { max-width": "100%; margin-bottom: 24px; border-radius: 12px;",
+    ".mg-drenaje-benefit { gap": "11px; padding: 13px 0;",
+    ".mg-drenaje-benefit p { font-size": "14px;",
+    "@media (prefers-reduced-motion": "reduce) {",
+    ".mg-drenaje.mg-ready.mg-reveal { opacity": "1; transform: none; transition: none;",
+    "{ threshold": "0.15 }",
+    "} document.addEventListener('shopify": "section:load', initDrenaje);"
+   },
    "precio_desde": 290.0,
    "moneda": "UYU",
    "disponible": true,
