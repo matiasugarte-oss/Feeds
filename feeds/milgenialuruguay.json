@@ -1,7 +1,7 @@
 {
  "tienda": "Milgenialuruguay",
  "url": "https://milgenialuruguay.com",
- "generado": "2026-12-09T16:03:19+00:00",
+ "generado": "2026-12-09T17:53:09+00:00",
  "total": 1607,
  "productos": [
   {
@@ -3135,9 +3135,9 @@
    "moneda": "UYU",
    "disponible": true,
    "imagenes": [
-    "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/por.webp?v=1731084884",
-    "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/Corrector-de-postura-img-2.webp?v=1731084887",
-    "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/Corrector-de-postura-img-1.webp?v=1731084891"
+    "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/portada_56a6de2a-c81e-4824-939f-04daf348a1e6.png?v=1796833644",
+    "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo2_19fe1228-8e63-4e88-8526-c409b5a52b41.png?v=1796833644",
+    "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo1_9ec27127-f229-44b6-8a86-ae9f47b64eba.png?v=1796833644"
    ],
    "variantes": [
     {
@@ -5575,7 +5575,7 @@
    },
    "precio_desde": 1790.0,
    "moneda": "UYU",
-   "disponible": true,
+   "disponible": false,
    "imagenes": [
     "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/portada_e9583d2b-b83c-4d5d-a1ca-d48b9818d4ff.png?v=1791386984",
     "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo1_48267b08-f4f9-4402-a9ea-49d980fc7571.png?v=1791392012",
@@ -5587,7 +5587,7 @@
      "opciones": {},
      "precio": 1790.0,
      "precio_anterior": 1990.0,
-     "disponible": true,
+     "disponible": false,
      "preorden": false,
      "stock": null,
      "url": "https://milgenialuruguay.com/products/plancha-de-viaje-a-vapor-steam-iron?variant=51103288099130"
@@ -6218,8 +6218,37 @@
    "categorias": [
     "Jardín"
    ],
-   "descripcion": "💨 Aire fresco sí, mosquitos no\n\n⭐️ Dejá la puerta abierta sin que entren insectos, sin usar productos químicos ni cerrar el ambiente.\n\n👉🏼 La Cortina Mosquitero Netqueen Magnético Milhome bloquea la entrada de mosquitos e insectos mientras deja pasar el aire, con un sistema de cierre automático que se abre al paso y se cierra solo.\n\n💡 Qué problema te resuelve\n\n✔ Mosquitos y bichos entrando por puertas abiertas.\n\n✔ Tener que cerrar todo para evitar insectos.\n\n✔ Uso constante de repelentes o insecticidas.\n\n✅ Por qué elegirlo\n\n✔ Cierre automático con imanes — se abre y se cierra solo.\n\n✔ Instalación sin taladro — lo colocás en minutos.\n\n✔ Permite ventilación — entra aire, no insectos.\n\n🧠 Ideal para…\n\n✔ Puertas de patio.\n\n✔ Balcones.\n\n✔ Casas con mascotas.\n\nEnvíos rápidos a todo Uruguay (24–72 h) y garantía de devolución 100%.",
-   "caracteristicas": {},
+   "descripcion": ".nq-landing {\n\n--nq-green: #0D8B48;\n\n--nq-text: #222222;\n\n--nq-muted: #626762;\n\n--nq-border: #e5e9e6;\n\n--nq-soft: #f5f7f5; width: 100%; max-width: 900px; margin: 0 auto; padding: 38px 24px 48px; font-family: 'Nunito', sans-serif; color: var(--nq-text); line-height: 1.6; box-sizing: border-box;\n\n}\n\n.nq-landing *,\n\n.nq-landing h2,\n\n.nq-landing h3,\n\n.nq-landing.nq-title { font-size: clamp(27px, 4vw, 38px); line-height: 1.2; font-weight: 600; letter-spacing: -0.9px; color: var(--nq-text); text-wrap: balance;\n\n.nq-landing.nq-description { font-size: 16px; line-height: 1.7; font-weight: 400; color: var(--nq-muted); max-width: 570px; margin: 15px auto 0; text-wrap: pretty;\n\n.nq-media { position: relative; width: 100%; overflow: hidden; border-radius: 16px; background: var(--nq-soft); isolation: isolate;\n\n.nq-media img,\n\n.nq-media video { width: 100%; height: auto; display: block; border: 0; border-radius: inherit; margin: 0; object-fit: contain;\n\n.nq-separator { width: 100%; max-width: 720px; height: 1px; background: var(--nq-border); margin: 0 auto 52px;\n\n.nq-benefits { max-width: 720px; margin: 30px auto 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px;\n\n.nq-benefit { padding: 24px; border: 1px solid var(--nq-border); border-radius: 14px; background: #fff; transition background.25s ease, border-color.25s ease, transform.25s ease;\n\n.nq-icon { display: flex; align-items: center; justify-content: center; width: 46px; height: 46px; border-radius: 12px; background: #edf6f0; color: var(--nq-green); margin-bottom: 16px;\n\n.nq-icon svg { display: block; width: 25px; height: 25px; fill: none; stroke: currentColor; stroke-width: 1.65; stroke-linecap: round; stroke-linejoin: round;\n\n.nq-landing.nq-benefit h3 { font-size: 18px; font-weight: 600; line-height: 1.35; letter-spacing: -.25px; color: var(--nq-text); margin-bottom: 8px;\n\n.nq-landing.nq-motion.nq-reveal { opacity: 0; transform: translateY(14px); transition opacity.65s ease, transform.65s cubic-bezier(.2,.7,.2,1);\n\n.nq-landing.nq-motion.nq-reveal.nq-visible { opacity: 1; transform: translateY(0);\n\n.nq-landing.nq-motion.nq-reveal { opacity: 1; transform: none; transition: none;\n\nQue los mosquitos no te obliguen a encerrarte.\n\nDejá la puerta abierta y disfrutá del aire fresco sin dejarles el paso libre a los insectos. Viví el verano con más tranquilidad.\n\nVos pasás.\n\nNetqueen se cierra.\n\nSu cierre magnético automático vuelve a unir la cortina después de cada paso, incluso cuando tenés las manos ocupadas.\n\nPequeños detalles que mejoran tu verano.\n\nAire fresco, menos insectos.\n\nVentilá tu hogar mientras la malla ayuda a impedir el ingreso de mosquitos.\n\nEntrá y salí sin detenerte.\n\nPasá cómodamente sin tener que cerrar la cortina con las manos.\n\nMás libertad para tus mascotas.\n\nPueden entrar y salir sin que tengas que abrirles constantemente.\n\nSin taladros ni complicaciones.\n\nUna instalación sencilla, sin necesidad de perforar el marco de la puerta.\n\n(function () { const landings = document.querySelectorAll(\n\n'[data-netqueen]'\n\n); landings.forEach(function (landing) { if (landing.dataset.initialized === 'true') return; landing.dataset.initialized = 'true'; const videos = landing.querySelectorAll('video'); videos.forEach(function (video) { video.muted = true; video.defaultMuted = true; video.loop = true; video.playsInline = true; video.controls = false; video.removeAttribute('controls'); function startVideo() { const playback = video.play(); if (playback!== undefined) { playback.catch(function () {});\n\n} if ('IntersectionObserver' in window) { const videoObserver = new IntersectionObserver( function (entries) { entries.forEach(function (entry) { if (entry.isIntersecting) { startVideo();\n\n} else { video.pause();\n\n});\n\n},\n\n); videoObserver.observe(video);\n\n} else { startVideo();\n\n}); const reducedMotion = window.matchMedia(\n\n).matches; if (\n\n!reducedMotion &&\n\n'IntersectionObserver' in window\n\n) { landing.classList.add('nq-motion'); const elements = landing.querySelectorAll(\n\n'.nq-reveal'\n\n); const revealObserver = new IntersectionObserver( function (entries) { entries.forEach(function (entry) { if (entry.isIntersecting) { entry.target.classList.add('nq-visible'); revealObserver.unobserve(entry.target);\n\n); elements.forEach(function (element) { revealObserver.observe(element);\n\n})();",
+   "caracteristicas": {
+    "@import url('https": "//fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700&display=swap');",
+    ".nq-landing *": ":before,",
+    ".nq-landing p { font-family": "inherit; margin: 0; padding: 0; text-transform: none; letter-spacing: normal;",
+    ".nq-section { margin-bottom": "52px;",
+    ".nq-section": "last-child { margin-bottom: 0;",
+    ".nq-heading { max-width": "640px; margin: 0 auto 24px; text-align: center;",
+    ".nq-landing.nq-title span { color": "var(--nq-green);",
+    ".nq-media--hero { max-width": "540px; margin: 0 auto;",
+    ".nq-media--video { max-width": "720px; margin: 0 auto;",
+    ".nq-landing.nq-benefit p { font-size": "15px; font-weight: 400; line-height: 1.6; color: var(--nq-muted);",
+    "@media (hover": "hover) {",
+    ".nq-benefit": "hover { background: #fafcfb; border-color: #b8d9c6; transform: translateY(-3px);",
+    "@media (max-width": "600px) {",
+    ".nq-landing { padding": "38px 16px 48px;",
+    ".nq-heading { margin-bottom": "20px;",
+    ".nq-landing.nq-title { font-size": "28px; letter-spacing: -.65px;",
+    ".nq-landing.nq-description { font-size": "15px; margin-top: 12px; line-height: 1.65;",
+    ".nq-media { border-radius": "12px;",
+    ".nq-separator { margin-bottom": "38px;",
+    ".nq-benefits { gap": "10px; margin-top: 24px;",
+    ".nq-benefit { padding": "17px 14px; border-radius: 12px;",
+    ".nq-icon { width": "40px; height: 40px; border-radius: 10px; margin-bottom: 12px;",
+    ".nq-icon svg { width": "22px; height: 22px;",
+    ".nq-landing.nq-benefit h3 { font-size": "16px;",
+    "@media (prefers-reduced-motion": "reduce) {",
+    ".nq-benefit { transition": "none;",
+    "{ threshold": "0.15 }",
+    "'(prefers-reduced-motion": "reduce)'"
+   },
    "precio_desde": 890.0,
    "moneda": "UYU",
    "disponible": true,
@@ -15927,21 +15956,45 @@
    "categorias": [
     "Ducha"
    ],
-   "descripcion": "🛁 Disfrutá de un baño a tu medida..\n\nTe metés a la ducha esperando un momento de relax, pero la presión del agua no es la mejor y limpiar ciertas áreas se vuelve complicado. Al final, el baño no es tan placentero como debería.\n\nCon el Cabezal de Ducha Okome 5 en 1, todo cambia. Su manguera extensible y base adhesiva permiten mayor comodidad y fácil instalación sin romper nada.\n\nMás comodidad y flexibilidad cada vez que lo usas.\n\n¿Por qué elegirlo?\n\n✅ Ideal para toda la familia: perfecto para bañar niños o cuidar a personas mayores.\n\nInstalalo en minutos, disfrutalo siempre. Pedí el tuyo hoy.\n\nMedidas",
+   "descripcion": ".okome-landing {\n\n--ok-green: #0D8B48;\n\n--ok-text: #222222;\n\n--ok-muted: #656565;\n\n--ok-background: #F6F7F6; width: 100%; max-width: 920px; margin: 0 auto; padding: 38px 16px 48px; font-family: 'Nunito', sans-serif; color: var(--ok-text); box-sizing: border-box; background: #FFFFFF;\n\n}\n\n/* ENCABEZADO */\n\n.okome-header h2 { font-size: clamp(28px, 4vw, 38px); font-weight: 600; line-height: 1.2; letter-spacing: -0.8px; margin: 0 0 16px; color: var(--ok-text);\n\n.okome-header p { max-width: 580px; margin: 0 auto; font-size: 16px; font-weight: 400; line-height: 1.7; color: var(--ok-muted);\n\n/* VIDEO */\n\n.okome-video { width: 100%; max-width: 460px; margin: 0 auto; border-radius: 16px; overflow: hidden; background: var(--ok-background); isolation: isolate;\n\n/* BENEFICIOS */\n\n.okome-section-title { text-align: center; font-size: clamp(23px, 3vw, 30px); font-weight: 600; letter-spacing: -0.5px; line-height: 1.3; margin: 0 0 28px; color: var(--ok-text);\n\n.okome-benefit { display: flex; align-items: flex-start; gap: 16px; padding: 23px 20px; border: 1px solid #EAEDEA; border-radius: 14px; background: var(--ok-background); transition background 0.25s ease, border-color 0.25s ease, transform 0.25s ease;\n\n.okome-icon { width: 42px; height: 42px; min-width: 42px; display: flex; justify-content: center; align-items: center; color: var(--ok-green);\n\n.okome-icon svg { display: block; width: 32px; height: 32px; fill: none; stroke: currentColor; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round;\n\n.okome-benefit-content h3 { margin: 0 0 6px; font-size: 16px; font-weight: 700; line-height: 1.4; color: var(--ok-text);\n\n/* CONTENIDO DEL PAQUETE */\n\n.okome-included h3 { font-size: 21px; font-weight: 600; text-align: center; margin: 0 0 22px; color: var(--ok-text);\n\n.okome-included-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px 24px; max-width: 570px; margin: 0 auto;\n\n.okome-included-item { display: flex; align-items: center; gap: 10px; font-size: 14px; line-height: 1.5; color: var(--ok-muted);\n\n.okome-check { width: 22px; height: 22px; min-width: 22px; border-radius: 50%; background: #E8F4EC; color: var(--ok-green); display: flex; align-items: center; justify-content: center;\n\n.okome-check svg { width: 13px; height: 13px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round;\n\n/* ANIMACIONES */\n\n.okome-landing.okome-animated.okome-reveal { opacity: 0; transform: translateY(18px); transition opacity 0.65s ease, transform 0.65s cubic-bezier(.2,.65,.3,1);\n\n.okome-landing.okome-animated.okome-reveal.okome-visible { opacity: 1; transform: translateY(0);\n\n/* RESPONSIVE */\n\n.okome-benefits-grid { grid-template-columns: 1fr; gap: 10px;\n\n.okome-included-grid { grid-template-columns: 1fr; gap: 13px; max-width: 280px;\n\n.okome-landing.okome-animated.okome-reveal { opacity: 1; transform: none; transition: none;\n\nTu momento de desconexión empieza en la ducha.\n\nDespués de un día largo, disfrutá de un momento solo para vos. Con Okome 5 en 1, renová tu ducha y elegí cómo disfrutarla cada día.\n\nPequeños cambios que mejoran tu día a día.\n\nCinco modos de agua\n\nElegí el tipo de chorro que prefieras para disfrutar cada ducha a tu manera.\n\nMayor libertad de movimiento\n\nSu manguera extensible te permite dirigir el agua hacia donde la necesitás.\n\nRenová tu ducha, no tu baño\n\nColocá el soporte adhesivo a una altura cómoda sin necesidad de perforar los azulejos.\n\nSistema de filtración\n\nAyuda a retener partículas presentes en el agua e incluye tres filtros.\n\n¿Qué incluye?\n\nCabezal Okome 5 en 1\n\nManguera extensible\n\nSoporte adhesivo\n\n3 filtros\n\n(function () { function initOkome() { document.querySelectorAll('.okome-landing').forEach(function (landing) { if (landing.dataset.initialized === 'true') return; landing.dataset.initialized = 'true'; const video = landing.querySelector('video'); if (video) { video.muted = true; video.defaultMuted = true; video.controls = false; video.loop = true; video.playsInline = true; const playback = video.play(); if (playback!== undefined) { playback.catch(function () { landing.addEventListener('pointerdown', function () { video.play().catch(function () {});\n\n});\n\n} const reducedMotion = window.matchMedia(\n\n).matches; if ('IntersectionObserver' in window &&!reducedMotion) { landing.classList.add('okome-animated'); const observer = new IntersectionObserver(function (entries) { entries.forEach(function (entry) { if (entry.isIntersecting) { entry.target.classList.add('okome-visible'); observer.unobserve(entry.target);\n\n}); landing.querySelectorAll('.okome-reveal').forEach(function (element) { observer.observe(element);\n\n} if (document.readyState === 'loading') { document.addEventListener('DOMContentLoaded', initOkome);\n\n} else { initOkome();\n\n})();",
    "caracteristicas": {
-    "✅ 5 modos de riego": "lluvia intensa, masaje, neblina, chorro focalizado y ahorro de agua.",
-    "✅ Manguera extensible": "más maniobrabilidad para mayor comodidad.",
-    "✅ Fácil instalación": "sin perforaciones ni herramientas.",
-    "✅ Filtro de agua incluido": "ducha más pura y saludable.",
-    "Incluye": "Cabezal + manguera + base adhesiva + 3 filtros de agua."
+    "@import url('https": "//fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700&display=swap');",
+    ".okome-landing * { box-sizing": "border-box;",
+    ".okome-header { max-width": "680px; margin: 0 auto 28px; text-align: center;",
+    ".okome-landing.okome-accent { color": "var(--ok-green);",
+    ".okome-video video { display": "block; width: 100%; height: auto; object-fit: contain; border: 0; margin: 0;",
+    ".okome-benefits { max-width": "760px; margin: 48px auto 0;",
+    ".okome-benefits-grid { display": "grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px;",
+    ".okome-benefit-content p { font-size": "14px; font-weight: 400; line-height: 1.6; margin: 0; color: var(--ok-muted);",
+    ".okome-included { max-width": "760px; margin: 38px auto 0; padding: 26px 0 0; border-top: 1px solid #E8EBE8;",
+    "@media (hover": "hover) {",
+    ".okome-benefit": "hover { background: #F0F7F2; border-color: #C8E4D2; transform: translateY(-3px);",
+    "@media (max-width": "600px) {",
+    ".okome-landing { padding": "38px 16px 48px;",
+    ".okome-header { margin-bottom": "24px;",
+    ".okome-header h2 { font-size": "28px; letter-spacing: -0.6px;",
+    ".okome-header p { font-size": "15px;",
+    ".okome-video { max-width": "100%; border-radius: 12px;",
+    ".okome-benefits { margin-top": "38px;",
+    ".okome-section-title { font-size": "25px; margin-bottom: 22px;",
+    ".okome-benefit { padding": "18px 16px; gap: 13px;",
+    ".okome-icon { width": "36px; min-width: 36px; height: 36px;",
+    ".okome-icon svg { width": "29px; height: 29px;",
+    ".okome-included { margin-top": "32px;",
+    "@media (prefers-reduced-motion": "reduce) {",
+    ".okome-benefit { transition": "none;",
+    "}, { once": "true });",
+    "'(prefers-reduced-motion": "reduce)'",
+    "}, { threshold": "0.12",
+    "} document.addEventListener('shopify": "section:load', initOkome);"
    },
    "precio_desde": 890.0,
    "moneda": "UYU",
    "disponible": true,
    "imagenes": [
-    "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/2ebc91e0-d714-4f45-bde7-5a4210daaa42.png?v=1759508246",
-    "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/port-3_9ce426f9-71af-4794-94c3-512b91df5242.jpg?v=1759509083",
-    "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/PORT-5_fe0df414-237f-41b7-8cdd-9c860cedbb45.jpg?v=1759509083"
+    "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/portada_35086371-cff1-44c5-ab9a-9d3c214753d6.png?v=1796838412",
+    "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo3_0d5dc204-757e-45c9-9560-cdd5aa4e5fd2.png?v=1796838418",
+    "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo2_5cd7e0e0-4097-49b9-ad2a-2451b1b3c2d7.png?v=1796838412"
    ],
    "variantes": [
     {
@@ -18274,7 +18327,7 @@
    },
    "precio_desde": 790.0,
    "moneda": "UYU",
-   "disponible": true,
+   "disponible": false,
    "imagenes": [
     "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/1_1_11zon_8dd14b5e-63da-4394-be05-1fda4f1a4aae.webp?v=1769711872",
     "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/4_4_11zon_8a0c1245-c6aa-4608-b98c-8311be2f1f43.webp?v=1769711896",
@@ -18286,7 +18339,7 @@
      "opciones": {},
      "precio": 790.0,
      "precio_anterior": 990.0,
-     "disponible": true,
+     "disponible": false,
      "preorden": false,
      "stock": null,
      "url": "https://milgenialuruguay.com/products/lampara-de-pared-con-sensor-de-movimiento-con-energia-solar?variant=52509830512954"
@@ -68031,9 +68084,9 @@
    "moneda": "UYU",
    "disponible": true,
    "imagenes": [
-    "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/portada-leisel-2.jpg?v=1731083429",
-    "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/IMG_3306.jpg?v=1731083432",
-    "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/IMG_3305-1.jpg?v=1731083441"
+    "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/portada_a46e751b-958f-49a6-9f54-15367c846086.png?v=1796833056",
+    "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo2_b20bd354-7848-4231-9e08-50a0f6686af6.png?v=1796833055",
+    "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo4_87ba4caf-1468-402e-bfec-6f02360d87ae.png?v=1796833056"
    ],
    "variantes": [
     {
