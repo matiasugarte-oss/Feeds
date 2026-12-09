@@ -1,8 +1,8 @@
 {
  "tienda": "Diamond Computacion",
  "url": "https://www.diamondcomputacion.com.ar",
- "generado": "2026-12-09T19:31:32+00:00",
- "total": 1506,
+ "generado": "2026-12-09T21:31:30+00:00",
+ "total": 1524,
  "productos": [
   {
    "titulo": "Carry Disk Netmak NM-CASEAL 2.5\" SATA",
@@ -3466,11 +3466,11 @@
       "Iluminación": "Con RGB",
       "stockensucursal": "0"
      },
-     "precio": 467800.0,
+     "precio": 468500.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/memoria-ram-ddr4-3200mhz-kingston-fury-beast/p?skuId=549"
     },
     {
@@ -11857,7 +11857,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/tinta-alt-hp-sistema-continuo-250ml/p?skuId=3637"
     },
     {
@@ -11870,7 +11870,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/tinta-alt-hp-sistema-continuo-250ml/p?skuId=3638"
     },
     {
@@ -12540,6 +12540,40 @@
      "preorden": false,
      "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/filamento-flashforge-pla-1-75mm/p?skuId=3614"
+    }
+   ]
+  },
+  {
+   "titulo": "Filamento Flashforge PLA LW 1.75mm",
+   "url": "https://www.diamondcomputacion.com.ar/filamento-flashforge-pla-lw-1-75mm/p",
+   "marca": "Flashforge",
+   "categorias": [
+    "Insumos Impresión 3D",
+    "Filamentos"
+   ],
+   "descripcion": "Imprimí tus piezas con el filamento Flashforge PLA LW 1.75 mm. Es para impresoras compatibles con filamento de 1.75 mm.\n\nFlashforge PLA LW 1.75mm es un filamento PLA LW de 1,75 mm para impresión 3D por extrusión.\n\nMarca Flashforge\n\nModelo PLA LW 1.75mm\n\nMaterial PLA\n\nDiámetro 1.75 mm\n\nVariante del material PLA LW",
+   "caracteristicas": {
+    "IVA": "21%"
+   },
+   "precio_desde": 40000.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169803/6937120325741_1.png?v=639293085052630000"
+   ],
+   "variantes": [
+    {
+     "sku": "6937120325741",
+     "opciones": {
+      "Color": "Natural",
+      "stockensucursal": "0"
+     },
+     "precio": 40000.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 10,
+     "url": "https://www.diamondcomputacion.com.ar/filamento-flashforge-pla-lw-1-75mm/p?skuId=3613"
     }
    ]
   },
@@ -13693,7 +13727,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/impresora-epson-ecotank-l3352-wifi-multifuncion/p?skuId=3504"
     }
    ]
@@ -18388,7 +18422,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/impresora-canon-pixma-g3110-multifuncion-sistema-continuo/p?skuId=3351"
     }
    ]
@@ -21557,7 +21591,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/ssd-960gb-kingston-dc600m-sedc600m/p?skuId=3234"
     }
    ]
@@ -21583,7 +21617,7 @@
     "Máxima velocidad de escritura": "Hasta 530 MB/s",
     "MTTF": "2.000.000 horas"
    },
-   "precio_desde": 6122701.0,
+   "precio_desde": 6196916.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -21598,7 +21632,7 @@
       "Capacidad": "3840GB",
       "stockensucursal": "0"
      },
-     "precio": 6122701.0,
+     "precio": 6196916.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
@@ -23252,7 +23286,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 99999,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/monitor-global-office-fhd/p?skuId=3220"
     },
     {
@@ -24608,99 +24642,6 @@
      "preorden": false,
      "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/mouse-gtc-mig-122v-inal-mbrico-verde/p?skuId=3863"
-    }
-   ]
-  },
-  {
-   "titulo": "Placa de video Gigabyte Radeon RX 9070 XT OC ICE 16GB",
-   "url": "https://www.diamondcomputacion.com.ar/placa-de-video-gigabyte-radeon-rx-9070-xt-oc-ice-16gb/p",
-   "marca": "Gigabyte",
-   "categorias": [
-    "Componentes de PC",
-    "Placas de Video",
-    "AMD"
-   ],
-   "descripcion": "Sumá gráficos dedicados a tu PC con la Gigabyte Radeon RX 9070 XT OC ICE. Tiene 16 GB de memoria de video para juegos y aplicaciones compatibles.\n\nGigabyte Radeon RX 9070 XT OC ICE lleva 16 GB de memoria de video para el procesamiento gráfico.\n\nLa alimentación de la placa usa 3 x PCIe 8 pines.\n\nMarca Gigabyte\n\nModelo Radeon RX 9070 XT OC ICE\n\nMemoria de video 16 GB\n\nBus Standard 256 bits\n\nConectores de alimentación 3 x PCIe 8 pines\n\nFuente recomendada 850 W\n\nDimensiones 288 x 132 x 56 mm",
-   "caracteristicas": {
-    "Modelo": "Radeon RX 9070 XT Gaming OC ICE 16G",
-    "Resolución máxima": "7680 x 4320",
-    "Fuente recomendada": "850 W",
-    "Conectores de alimentación": "3 x PCIe 8 pines",
-    "OpenGL": "4.6",
-    "Dimensiones": "288 x 132 x 56 mm",
-    "IVA": "10.5%",
-    "stockensucursal": "0",
-    "Bus Standard": "256 bits",
-    "Memoria de video": "16GB",
-    "Engine Clock": "3060 MHz",
-    "Procesos de flujo": "4096",
-    "Velocidad de memoria": "20 Gbps",
-    "Interfaz de memoria": "GDDR6"
-   },
-   "precio_desde": 2021400.0,
-   "moneda": "ARS",
-   "disponible": false,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/168688/1773674673_placa_de_video_gigabyte_amd_radeon_rx_9070_xt_gaming_oc_ice_16gb_gddr6png.png?v=639202520869600000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/168689/1773674673_placa_de_video_gigabyte_amd_radeon_rx_9070_xt_gaming_oc_ice_16gb_gddr6-2png.png?v=639202520869770000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/168690/1773674673_placa_de_video_gigabyte_amd_radeon_rx_9070_xt_gaming_oc_ice_16gb_gddr6-4png.png?v=639202520869930000"
-   ],
-   "variantes": [
-    {
-     "sku": "4719331357030",
-     "opciones": {},
-     "precio": 2021400.0,
-     "precio_anterior": null,
-     "disponible": false,
-     "preorden": false,
-     "stock": 0,
-     "url": "https://www.diamondcomputacion.com.ar/placa-de-video-gigabyte-radeon-rx-9070-xt-oc-ice-16gb/p?skuId=3180"
-    }
-   ]
-  },
-  {
-   "titulo": "Placa de video Gigabyte Radeon RX 9070 Gaming 16GB",
-   "url": "https://www.diamondcomputacion.com.ar/placa-de-video-gigabyte-radeon-rx-9070-gaming-16gb/p",
-   "marca": "Gigabyte",
-   "categorias": [
-    "Componentes de PC",
-    "Placas de Video",
-    "AMD"
-   ],
-   "descripcion": "Sumá gráficos dedicados a tu PC con la Gigabyte Radeon RX 9070 Gaming. Tiene GDDR6 16 GB de memoria de video para juegos y aplicaciones compatibles.\n\nGigabyte Radeon RX 9070 Gaming lleva GDDR6 16 GB de memoria de video para el procesamiento gráfico.\n\nLa alimentación de la placa usa 2 x PCIe 8 pines.\n\nMarca Gigabyte\n\nModelo Radeon RX 9070 Gaming\n\nMemoria de video GDDR6 16 GB\n\nBus Standard 256 bits\n\nConectores de alimentación 2 x PCIe 8 pines\n\nFuente recomendada 750 W\n\nDimensiones 288 x 132 x 50 mm",
-   "caracteristicas": {
-    "Modelo": "Radeon RX 9070 Gaming OC 16G",
-    "Resolución máxima": "7680 x 4320",
-    "Fuente recomendada": "750 W",
-    "Conectores de alimentación": "2 x PCIe 8 pines",
-    "OpenGL": "4.6",
-    "Dimensiones": "288 x 132 x 50 mm",
-    "IVA": "10.5%",
-    "stockensucursal": "0",
-    "Bus Standard": "256 bits",
-    "Memoria de video": "GDDR6 16GB",
-    "Engine Clock": "2700 MHz",
-    "Procesos de flujo": "3584",
-    "Velocidad de memoria": "20 Gbps"
-   },
-   "precio_desde": 1771400.0,
-   "moneda": "ARS",
-   "disponible": false,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/168684/1741956324_4.png?v=639202519493800000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/168685/1741956324_3.png?v=639202519493970000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/168686/1741956324_5.png?v=639202519494130000"
-   ],
-   "variantes": [
-    {
-     "sku": "4719331356156",
-     "opciones": {},
-     "precio": 1771400.0,
-     "precio_anterior": null,
-     "disponible": false,
-     "preorden": false,
-     "stock": 0,
-     "url": "https://www.diamondcomputacion.com.ar/placa-de-video-gigabyte-radeon-rx-9070-gaming-16gb/p?skuId=3179"
     }
    ]
   },
@@ -26784,6 +26725,47 @@
      "preorden": false,
      "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/cable-patchcord-cat6/p?skuId=2996"
+    }
+   ]
+  },
+  {
+   "titulo": "Repetidor WiFi TP-Link RE305 AC1200 Dual Band",
+   "url": "https://www.diamondcomputacion.com.ar/repetidor-tp-link-re305-dual-band-ac1200/p",
+   "marca": "TP-Link",
+   "categorias": [
+    "Conectividad",
+    "Repetidores"
+   ],
+   "descripcion": "TP-Link RE305 amplía una red de doble banda hasta la clase AC1200 y usa dos antenas externas.\n\nPuede extender Wi-Fi desde el router o funcionar como punto de acceso conectado por Ethernet.\n\nMarca TP-Link\n\nModelo RE305\n\nTipo de frecuencia Doble banda\n\nVelocidad Wi-Fi 5 GHz (867 Mbps) y 2,4 GHz (300 Mbps).\n\nPuertos Ethernet 1 puerto Ethernet de 10/100 Mbps (RJ45)\n\nWi-Fi AC1200, 2,4 y 5 GHz\n\nAntenas 2 externas",
+   "caracteristicas": {
+    "Marca": "TP-Link",
+    "Modelo": "RE305 Dual Band AC1200",
+    "Color": "Blanco",
+    "Tipo de frecuencia": "Doble banda",
+    "Velocidad Wi-Fi": "5 GHz (867 Mbps) y 2,4 GHz (300 Mbps).",
+    "Puertos Ethernet": "1 puerto Ethernet de 10/100 Mbps (RJ45)",
+    "Medidas": "80 x 78 x 77 mm",
+    "IVA": "10.5%",
+    "stockensucursal": "0"
+   },
+   "precio_desde": 53000.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167688/6935364097974_1.jpg?v=639162858428730000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167689/6935364097974_2.jpg?v=639162858429030000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167690/6935364097974_3.jpg?v=639162858429100000"
+   ],
+   "variantes": [
+    {
+     "sku": "6935364097974",
+     "opciones": {},
+     "precio": 53000.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 100,
+     "url": "https://www.diamondcomputacion.com.ar/repetidor-tp-link-re305-dual-band-ac1200/p?skuId=2995"
     }
    ]
   },
@@ -29963,6 +29945,52 @@
    ]
   },
   {
+   "titulo": "Escritorio Gamer Raptor Glow Station SE RGB",
+   "url": "https://www.diamondcomputacion.com.ar/escritorio-gamer-raptor-glow-station-se-rgb/p",
+   "marca": "Raptor",
+   "categorias": [
+    "Sillas y Escritorios",
+    "Escritorios"
+   ],
+   "descripcion": "Escritorio Gamer Raptor Glow Station SE RGB. La superficie o estructura usa madera mdf. Mide 120 x 60 x 75 cm.\n\nMarca Raptor\n\nMedidas 120 x 60 x 75 cm\n\nMaterial de la tapa Madera MDF\n\nMaterial de la estructura Metal\n\nPasacables Sí\n\nRegulación de altura No\n\nSoporte para monitor No",
+   "caracteristicas": {
+    "Tipo de escritorio": "Gamer",
+    "Material de la tapa": "Madera MDF",
+    "Material de la estructura": "Metal",
+    "Color": "Negro",
+    "Medidas": "120 x 60 x 75 cm",
+    "Peso": "15 kg",
+    "IVA": "21%",
+    "Pasacables": "Sí",
+    "Soporte para monitor": "No",
+    "Soporte para CPU": "No",
+    "Gancho para auriculares": "Sí",
+    "Iluminación RGB": "Sí",
+    "Regulación de altura": "No",
+    "stockensucursal": "0"
+   },
+   "precio_desde": 158900.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167076/0000000000418176000351252RAP-ESC-SE-RGB-005---1-.jpg?v=639172308177670000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167077/0000000000418176000251252RAP-ESC-SE-RGB-005---2-.jpg?v=639172308178030000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167078/0000000000418176000151251RAP-ESC-SE-RGB-005---3-.jpg?v=639172308178070000"
+   ],
+   "variantes": [
+    {
+     "sku": "418176",
+     "opciones": {},
+     "precio": 158900.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 10,
+     "url": "https://www.diamondcomputacion.com.ar/escritorio-gamer-raptor-glow-station-se-rgb/p?skuId=2812"
+    }
+   ]
+  },
+  {
    "titulo": "Placa de video MSI GeForce RTX 5050 Ventus 2X OC 8GB",
    "url": "https://www.diamondcomputacion.com.ar/placa-de-video-msi-rtx-5050-ventus-2x-oc-8g/p",
    "marca": "MSI",
@@ -30173,6 +30201,52 @@
      "preorden": false,
      "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/placa-de-video-msi-gt1030-4g-lp-ddr4-oc/p?skuId=2804"
+    }
+   ]
+  },
+  {
+   "titulo": "Escritorio Gamer Raptor Glow Station RGB",
+   "url": "https://www.diamondcomputacion.com.ar/escritorio-gamer-raptor-glow-station-rgb/p",
+   "marca": "Raptor",
+   "categorias": [
+    "Sillas y Escritorios",
+    "Escritorios"
+   ],
+   "descripcion": "Escritorio Gamer Raptor Glow Station RGB. La superficie o estructura usa madera mdf. Mide 120 x 60 x 75 cm.\n\nMarca Raptor\n\nMedidas 120 x 60 x 75 cm\n\nMaterial de la tapa Madera MDF\n\nMaterial de la estructura Metal\n\nPasacables Sí\n\nRegulación de altura No\n\nSoporte para monitor No",
+   "caracteristicas": {
+    "Tipo de escritorio": "Gamer",
+    "Material de la tapa": "Madera MDF",
+    "Material de la estructura": "Metal",
+    "Color": "Negro",
+    "Medidas": "120 x 60 x 75 cm",
+    "Peso": "15 kg",
+    "IVA": "21%",
+    "Pasacables": "Sí",
+    "Soporte para monitor": "No",
+    "Soporte para CPU": "No",
+    "Gancho para auriculares": "Sí",
+    "Iluminación RGB": "Sí",
+    "Regulación de altura": "No",
+    "stockensucursal": "0"
+   },
+   "precio_desde": 425500.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167079/000000000041817753015RAP-ESC-SE-RGB-005---1-.jpg?v=639172309276970000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167080/0000000000418177000253100RAP-ESC-SE-RGB-005---3-.jpg?v=639172309276970000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167081/0000000000418177000353100RAP-ESC-SE-RGB-005---2-.jpg?v=639172309276970000"
+   ],
+   "variantes": [
+    {
+     "sku": "418177",
+     "opciones": {},
+     "precio": 425500.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 10,
+     "url": "https://www.diamondcomputacion.com.ar/escritorio-gamer-raptor-glow-station-rgb/p?skuId=2803"
     }
    ]
   },
@@ -30602,6 +30676,43 @@
    ]
   },
   {
+   "titulo": "Gabinete Kelyx KIT LC727-08A Slim + Fuente 500W",
+   "url": "https://www.diamondcomputacion.com.ar/kit-de-pc-gabinete-slim-fuente-500w-kelyx-teclado-/p",
+   "marca": "Kelyx",
+   "categorias": [
+    "Componentes de PC",
+    "Gabinetes"
+   ],
+   "descripcion": "Armá tu PC en el Kelyx KIT LC727-08A Slim + Fuente 500 W. El gabinete admite placas madre Micro ATX / Mini ITX.\n\nMarca Kelyx\n\nModelo KIT LC727-08A Slim + Fuente 500W\n\nFormato de placa madre admitido Micro ATX / Mini ITX\n\nFuente incluida Si",
+   "caracteristicas": {
+    "IVA": "10.5",
+    "Tamaño de mother": "Micro ATX / Mini ITX",
+    "Fuente": "Si"
+   },
+   "precio_desde": 49100.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/166883/Image-1.jpg?v=639093658092830000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/166884/Image-2.jpg?v=639093658093000000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/166885/Image-3.jpg?v=639093658093000000"
+   ],
+   "variantes": [
+    {
+     "sku": "409206",
+     "opciones": {
+      "stockensucursal": "0"
+     },
+     "precio": 49100.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 10,
+     "url": "https://www.diamondcomputacion.com.ar/kit-de-pc-gabinete-slim-fuente-500w-kelyx-teclado-/p?skuId=2780"
+    }
+   ]
+  },
+  {
    "titulo": "Router TP-Link Deco X50 V1 AX3000 WiFi 6 Mesh",
    "url": "https://www.diamondcomputacion.com.ar/sistema-wi-fi-6-mesh-tp-link-deco-x50-ax3000-v1-bl/p",
    "marca": "TP-Link",
@@ -30778,7 +30889,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/drum-unidad-de-imagen-alt-brother-dr63023402540/p?skuId=2753"
     }
    ]
@@ -30881,6 +30992,41 @@
      "preorden": false,
      "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/toner-hp-48a-cf248a/p?skuId=2749"
+    }
+   ]
+  },
+  {
+   "titulo": "Toner HP 150A W1500A",
+   "url": "https://www.diamondcomputacion.com.ar/toner-hp-150a-w1500a/p",
+   "marca": "HP",
+   "categorias": [
+    "Insumos Originales",
+    "Toners Originales"
+   ],
+   "descripcion": "Reponé el consumible de tu impresora compatible con W1500A. El color es Negro.\n\nHP 150A W1500A. Reponé el consumible con la referencia W1500A. Viene en color negro. El rendimiento es de 975.\n\nMarca HP\n\nModelo 150A W1500A\n\nCódigo de tóner HP 150A\n\nColor Negro\n\nRendimiento (páginas) 975\n\nReferencia W1500A",
+   "caracteristicas": {
+    "Color": "Negro",
+    "Código de tóner": "HP 150A",
+    "Rendimiento (páginas)": "975",
+    "stockensucursal": "1",
+    "IVA": "21%"
+   },
+   "precio_desde": 143600.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/166928/194850740633_1.jpg?v=639093760392670000"
+   ],
+   "variantes": [
+    {
+     "sku": "194850740633",
+     "opciones": {},
+     "precio": 143600.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 1,
+     "url": "https://www.diamondcomputacion.com.ar/toner-hp-150a-w1500a/p?skuId=2748"
     }
    ]
   },
@@ -31205,7 +31351,7 @@
     "IVA": "21%",
     "Compatible con": "HP"
    },
-   "precio_desde": 29300.0,
+   "precio_desde": 29700.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -31217,11 +31363,11 @@
      "opciones": {
       "stockensucursal": "0"
      },
-     "precio": 29300.0,
+     "precio": 29700.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/toner-alt-hp-ce255a/p?skuId=2737"
     }
    ]
@@ -33914,7 +34060,7 @@
     "IVA": "10.5%",
     "Compatible con": "HP"
    },
-   "precio_desde": 33600.0,
+   "precio_desde": 33900.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -33941,7 +34087,7 @@
       "Color": "Negro",
       "stockensucursal": "0"
      },
-     "precio": 33600.0,
+     "precio": 33900.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
@@ -35234,7 +35380,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/pad-mouse-raptor-ultra-glide-s-260x210x3mm/p?skuId=2549"
     }
    ]
@@ -39222,6 +39368,48 @@
      "preorden": false,
      "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/carry-disk-hiksemi-m2-satanvme-usbc-32-md202/p?skuId=2366"
+    }
+   ]
+  },
+  {
+   "titulo": "Carry Disk Noga UB2 2.5\" SATA USB",
+   "url": "https://www.diamondcomputacion.com.ar/carry-disk-extsata-usb-25-noga-ub25/p",
+   "marca": "Noga",
+   "categorias": [
+    "Almacenamiento",
+    "Carry disk y Caddy"
+   ],
+   "descripcion": "Noga UB2 permite usar una unidad 2,5 pulgadas con interfaz SATA como almacenamiento externo.\n\nLa carcasa se conecta al equipo por USB 2.0.\n\nMarca Noga\n\nModelo UB2\n\nTipo de producto Carry disk externo\n\nCompatibilidad de tamaño 2.5 pulgadas\n\nCompatibilidad de interfaz de disco SATA\n\nInterfaz de salida USB 2.0\n\nVelocidad de transferencia Hasta 480 Mbps\n\nUso Almacenamiento externo portátil",
+   "caracteristicas": {
+    "Tipo de producto": "Carry disk externo",
+    "Uso": "Almacenamiento externo portátil",
+    "Compatibilidad de tamaño": "2.5 pulgadas",
+    "Compatibilidad de interfaz de disco": "SATA",
+    "Interfaz de salida": "USB 2.0",
+    "Velocidad de transferencia": "Hasta 480 Mbps",
+    "Material": "ABS",
+    "Dimensiones": "12.9 x 6.2 x 1.3 cm",
+    "Peso": "50 g",
+    "IVA": "10.5%",
+    "stockensucursal": "0"
+   },
+   "precio_desde": 7200.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/165509/442_2.jpg?v=639033123368670000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/165510/442_1.jpg?v=639033123369000000"
+   ],
+   "variantes": [
+    {
+     "sku": "878645345343",
+     "opciones": {},
+     "precio": 7200.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 1,
+     "url": "https://www.diamondcomputacion.com.ar/carry-disk-extsata-usb-25-noga-ub25/p?skuId=2365"
     }
    ]
   },
@@ -43266,6 +43454,43 @@
    ]
   },
   {
+   "titulo": "Placa de red D-Link AC13U ( , 5) USB AC1300 WiFi",
+   "url": "https://www.diamondcomputacion.com.ar/placa-de-red-d-link-usb-ac13u-ac1300-wifi5/p",
+   "marca": "D-Link",
+   "categorias": [
+    "Conectividad",
+    "Placas de red"
+   ],
+   "descripcion": "Sumá conectividad a tu computadora con el D-Link AC1300.\n\nSe conecta por USB y ofrece una tasa de transferencia de 2,4 GHz: hasta 400 Mbps - 5 GHz: hasta 867 Mbps.\n\nMarca D-Link\n\nModelo AC1300\n\nTecnología de conectividad Ethernet\n\nInterfaz USB\n\nTasa de transferencia de datos 2,4 GHz: hasta 400 Mbps - 5 GHz: hasta 867 Mbps",
+   "caracteristicas": {
+    "Tecnología de conectividad": "Ethernet",
+    "Tasa de transferencia de datos": "2,4 GHz: hasta 400 Mbps - 5 GHz: hasta 867 Mbps",
+    "Interfaz": "USB",
+    "stockensucursal": "0",
+    "IVA": "10.5%"
+   },
+   "precio_desde": 31000.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/164833/-AC13U- Adaptador USB D-Link AC1300 Wi-Fi 5 AC13U.png?v=638961392104300000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/164834/D-Link C13U - USB WIFI 5 AC1300 -2-.png?v=638961392104600000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/164835/D-Link C13U - USB WIFI 5 AC1300 -1-.png?v=638961392104600000"
+   ],
+   "variantes": [
+    {
+     "sku": "790069475832",
+     "opciones": {},
+     "precio": 31000.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 100,
+     "url": "https://www.diamondcomputacion.com.ar/placa-de-red-d-link-usb-ac13u-ac1300-wifi5/p?skuId=2184"
+    }
+   ]
+  },
+  {
    "titulo": "Gabinete Sentey M40WHT-SF White",
    "url": "https://www.diamondcomputacion.com.ar/gabinete-sentey-m40wht-sf-white/p",
    "marca": "Sentey",
@@ -47230,7 +47455,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 99999,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/pasta-termica-raptor-ice-conductividad-8-3wm-k/p?skuId=1983"
     }
    ]
@@ -48725,7 +48950,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/mouse-genius-nx-7015-inalambrico/p?skuId=1922"
     },
     {
@@ -49101,11 +49326,11 @@
       "Color": "Tricolor",
       "stockensucursal": "0"
      },
-     "precio": 37700.0,
+     "precio": 38300.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/cartucho-alternativo-hp-667-xl/p?skuId=824"
     },
     {
@@ -53628,7 +53853,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 99999,
      "url": "https://www.diamondcomputacion.com.ar/pendrive-hiksemi-m200r/p?skuId=3362"
     },
     {
@@ -53676,7 +53901,7 @@
     "Garantía": "5 años (limitada)",
     "IVA": "21"
    },
-   "precio_desde": 13900.0,
+   "precio_desde": 12800.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -53691,7 +53916,7 @@
       "Capacidad": "32GB",
       "stockensucursal": "0"
      },
-     "precio": 13900.0,
+     "precio": 12800.0,
      "precio_anterior": null,
      "disponible": false,
      "preorden": false,
@@ -58347,7 +58572,7 @@
     "Elemento": "Condensador electret",
     "Patron Polar": "Unidireccional"
    },
-   "precio_desde": 105400.0,
+   "precio_desde": 95900.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -58362,7 +58587,7 @@
       "Color": "Negro",
       "stockensucursal": "0"
      },
-     "precio": 121400.0,
+     "precio": 95900.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
@@ -59305,7 +59530,7 @@
     "IVA": "21%",
     "Compatible con": "Ricoh"
    },
-   "precio_desde": 24700.0,
+   "precio_desde": 24900.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -59317,7 +59542,7 @@
      "opciones": {
       "stockensucursal": "0"
      },
-     "precio": 24700.0,
+     "precio": 24900.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
@@ -59509,7 +59734,7 @@
     "IVA": "21%",
     "Compatible con": "HP"
    },
-   "precio_desde": 21800.0,
+   "precio_desde": 21700.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -59521,11 +59746,11 @@
      "opciones": {
       "stockensucursal": "0"
      },
-     "precio": 21800.0,
+     "precio": 21700.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/toner-alternativo-hp-87a-cf287a/p?skuId=1092"
     }
    ]
@@ -59543,7 +59768,7 @@
     "IVA": "21%",
     "Compatible con": "HP"
    },
-   "precio_desde": 49800.0,
+   "precio_desde": 43100.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -59555,11 +59780,11 @@
      "opciones": {
       "stockensucursal": "0"
      },
-     "precio": 49800.0,
+     "precio": 43100.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/toner-alternativo-hp-64a-cc364a/p?skuId=1090"
     }
    ]
@@ -59781,7 +60006,7 @@
     "IVA": "21%",
     "Compatible con": "HP"
    },
-   "precio_desde": 25600.0,
+   "precio_desde": 25700.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -59793,7 +60018,7 @@
      "opciones": {
       "stockensucursal": "0"
      },
-     "precio": 25600.0,
+     "precio": 25700.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
@@ -60458,7 +60683,7 @@
     "IVA": "21%",
     "Compatible con": "HP"
    },
-   "precio_desde": 10900.0,
+   "precio_desde": 11100.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -60470,7 +60695,7 @@
      "opciones": {
       "stockensucursal": "0"
      },
-     "precio": 10900.0,
+     "precio": 11100.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
@@ -61557,7 +61782,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/cartucho-alternativo-epson-t062-t063/p?skuId=862"
     }
    ]
@@ -62209,7 +62434,7 @@
     "Compatible con": "HP",
     "Color": "Color"
    },
-   "precio_desde": 34300.0,
+   "precio_desde": 35600.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -62221,11 +62446,11 @@
      "opciones": {
       "stockensucursal": "0"
      },
-     "precio": 34300.0,
+     "precio": 35600.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/cartucho-alt-hp-22-xl-color/p?skuId=818"
     }
    ]
@@ -64753,49 +64978,6 @@
    ]
   },
   {
-   "titulo": "Fuente Redragon 500W GC-PS001 80+ Bronze",
-   "url": "https://www.diamondcomputacion.com.ar/fuente-para-pc-500w-redragon/p",
-   "marca": "Redragon",
-   "categorias": [
-    "Componentes de PC",
-    "Fuentes"
-   ],
-   "descripcion": "Alimentá tu PC con la Redragon GC-PS001 80+ Bronze de 500 W. Cuenta con certificación 80 PLUS Bronze.\n\nRedragon GC-PS001 80+ Bronze es una fuente de alimentación de 500 W para PC de escritorio.\n\nSus conectores incluyen 24 Pines (20+4) x1, Molex, x2,SATA x6, PCI-E 8P (6+2) x2, CPU 8P (4+4) x1.\n\nMarca Redragon\n\nModelo GC-PS001 80+ Bronze\n\nPotencia 500 W\n\nCertificación 80 PLUS Bronze\n\nVersión ATX ATX 12V 2.30\n\nConectores 24 Pines (20+4) x1, Molex, x2,SATA x6, PCI-E 8P (6+2) x2, CPU 8P (4+4) x1\n\nTamaño del ventilador 140 mm",
-   "caracteristicas": {
-    "Watts": "500 W",
-    "Certificación": "80 PLUS Bronze",
-    "Color": "Negro",
-    "Atx Versión": "ATX 12V 2.30",
-    "Dimensiones": "160 x 150 x 86 mm",
-    "IVA": "21",
-    "Tamaño del ventilador": "140 mm",
-    "Salida máxima": "+3.3V: 25A, +12V: 32A, -12V: 0.5A, +5V: 15A y +5Vsb: 3A",
-    "Conectores": "24 Pines (20+4) x1, Molex, x2,SATA x6, PCI-E 8P (6+2) x2, CPU 8P (4+4) x1"
-   },
-   "precio_desde": 69500.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/158245/21771_1.jpg?v=638157919183200000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/158246/21771_2.jpg?v=639168700447730000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/158247/21771_3.jpg?v=639168700448030000"
-   ],
-   "variantes": [
-    {
-     "sku": "21771",
-     "opciones": {
-      "stockensucursal": "0"
-     },
-     "precio": 69500.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://www.diamondcomputacion.com.ar/fuente-para-pc-500w-redragon/p?skuId=629"
-    }
-   ]
-  },
-  {
    "titulo": "Webcam Redragon Hitman GW800 FHD",
    "url": "https://www.diamondcomputacion.com.ar/webcam-streaming-redragon-hitman-gw800-fhd-1080p/p",
    "marca": "Redragon",
@@ -65754,7 +65936,7 @@
     "stockensucursal": "0",
     "IVA": "21"
    },
-   "precio_desde": 405585.0,
+   "precio_desde": 410501.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -65766,7 +65948,7 @@
     {
      "sku": "6936358016995",
      "opciones": {},
-     "precio": 405585.0,
+     "precio": 410501.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
@@ -66644,150 +66826,725 @@
    ]
   },
   {
-   "titulo": "Teclado Genérico Membrana USB Negro",
-   "url": "https://www.diamondcomputacion.com.ar/teclado-generico-usb-negro-membrana-espanol/p",
-   "marca": "Genérico",
-   "categorias": [
-    "Perifericos",
-    "Teclados"
-   ],
-   "descripcion": "Cargá números y trabajá con planillas con el Teclado Genérico Membrana USB Negro. Tiene formato completo y conserva el teclado numérico.\n\nEscribí y trabajá con el teclado de membrana Teclado Genérico Membrana USB Negro.\n\nTiene formato 100%, distribución en español, conexión USB.\n\nTipo de teclado Membrana\n\nTamaño 100%\n\nIdioma Español\n\nTipo de conector USB\n\nInalámbrico No\n\nColor de la retroiluminación No\n\nConexión USB\n\nColor Negro",
-   "caracteristicas": {
-    "Garantía": "1 año",
-    "IVA": "10.5%",
-    "Inalámbrico": "No",
-    "Color del teclado": "Negro",
-    "Color de la retroiluminación": "No",
-    "Tipo de conector": "USB",
-    "Tipo de teclado": "Membrana",
-    "Idioma": "Español",
-    "Tamaño": "100%",
-    "Reposa muñecas": "No",
-    "Resistente a salpicaduras": "No",
-    "Antighosting": "No"
-   },
-   "precio_desde": 5500.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/163984/D_NQ_NP_2X_876618-MLU75807939498_042024-F.jpg?v=638911267691270000"
-   ],
-   "variantes": [
-    {
-     "sku": "7798137381699",
-     "opciones": {
-      "stockensucursal": "0"
-     },
-     "precio": 5500.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://www.diamondcomputacion.com.ar/teclado-generico-usb-negro-membrana-espanol/p?skuId=335"
-    }
-   ]
-  },
-  {
-   "titulo": "Teclado Redragon Fizz Pro K616 Mecánico RGB",
-   "url": "https://www.diamondcomputacion.com.ar/teclado-redragon-fizz-pro-k616-mecanico-rgb/p",
+   "titulo": "Teclado Redragon Diti RK585 Mecánico RGB",
+   "url": "https://www.diamondcomputacion.com.ar/teclado-redragon-diti-rk585/p",
    "marca": "Redragon",
    "categorias": [
     "Perifericos",
     "Teclados"
    ],
-   "descripcion": "Dejá más espacio para mover el mouse con el Redragon Fizz Pro K616 Mecánico RGB. Su formato 60% ocupa menos que un teclado completo y usa switches Redragon Red.\n\nTiene formato 60%, distribución en inglés, conexión USB-C.\n\nMarca Redragon\n\nModelo Fizz Pro K616 Mecánico RGB\n\nTipo de teclado Mecánico\n\nTamaño 60%\n\nIdioma Inglés\n\nTipo de switch Redragon Red\n\nTipo de conector USB-C\n\nInalámbrico Sí\n\nVariantes\n\nColores · Rosa y Blanco, Gris y Blanco, Blanco y Rosa, Negro, Blanco y Gris",
+   "descripcion": "Dejá más espacio para mover el mouse con el Redragon Diti RK585 Mecánico RGB. Su formato 60% ocupa menos que un teclado completo y usa switches Redragon Brown.\n\nTiene formato 60%, distribución en español, conexión USB-C.\n\nMarca Redragon\n\nModelo Diti RK585 Mecánico RGB\n\nTipo de teclado Mecánico\n\nTamaño 60%\n\nIdioma Español\n\nTipo de switch Redragon Brown\n\nTipo de conector USB-C\n\nInalámbrico No\n\nColor de la retroiluminación RGB",
+   "caracteristicas": {
+    "Garantía": "1 año",
+    "Tipo de switch": "Redragon Brown",
+    "IVA": "10.5%",
+    "Inalámbrico": "No",
+    "Color del teclado": "Negro",
+    "Color de la retroiluminación": "RGB",
+    "Tipo de conector": "USB-C",
+    "Peso": "370 g",
+    "Dimensiones": "280 x 230 x 50 mm",
+    "Tipo de teclado": "Mecánico",
+    "Idioma": "Español",
+    "Tamaño": "60%",
+    "Reposa muñecas": "Sí",
+    "Resistente a salpicaduras": "Sí",
+    "Antighosting": "No",
+    "Rollover": "42 key"
+   },
+   "precio_desde": 66400.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/156724/21577_1.jpg?v=638024361087230000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/156725/21577_2.jpg?v=639172953488230000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/156726/21577_3.jpg?v=639172953488230000"
+   ],
+   "variantes": [
+    {
+     "sku": "21577",
+     "opciones": {
+      "stockensucursal": "0"
+     },
+     "precio": 66400.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 10,
+     "url": "https://www.diamondcomputacion.com.ar/teclado-redragon-diti-rk585/p?skuId=329"
+    }
+   ]
+  },
+  {
+   "titulo": "Teclado Redragon Kumara K552 Mecánico RGB Switch Red",
+   "url": "https://www.diamondcomputacion.com.ar/teclado-redragon-kumara-rgb-k552/p",
+   "marca": "Redragon",
+   "categorias": [
+    "Perifericos",
+    "Teclados"
+   ],
+   "descripcion": "Dejá más espacio para mover el mouse con el Redragon Kumara K552 Mecánico RGB Switch. Su formato TKL ocupa menos que un teclado completo y usa switches Redragon Red.\n\nTiene formato TKL, distribución en español, conexión USB.\n\nMarca Redragon\n\nModelo Kumara K552 Mecánico RGB Switch\n\nTipo de teclado Mecánico\n\nTamaño TKL\n\nIdioma Español\n\nTipo de switch Redragon Red\n\nTipo de conector USB\n\nInalámbrico No\n\nVariantes\n\nColores · Blanco, Negro",
    "caracteristicas": {
     "Garantía": "1 año",
     "Tipo de switch": "Redragon Red",
     "Operación": "Lineal",
-    "Fuerza": "45 g",
     "IVA": "10.5%",
-    "Inalámbrico": "Sí",
+    "Inalámbrico": "No",
+    "Color del teclado": "Blanco",
     "Color de la retroiluminación": "RGB",
-    "Tipo de conector": "USB-C",
-    "Peso": "474 g",
-    "Dimensiones": "297 x 106 x 35 mm",
+    "Tipo de conector": "USB",
+    "Peso": "1060 g",
+    "Dimensiones": "375 x 155 x 43 mm",
     "Tipo de teclado": "Mecánico",
-    "Idioma": "Inglés",
-    "Tamaño": "60%",
+    "Idioma": "Español",
+    "Tamaño": "TKL",
     "Reposa muñecas": "No",
     "Resistente a salpicaduras": "Sí",
     "Antighosting": "Sí",
-    "Rollover": "61 key"
+    "Rollover": "Full Key"
    },
-   "precio_desde": 82900.0,
+   "precio_desde": 62000.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/156736/6950376706683_1.jpg?v=638024361153500000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/156737/6950376706683_2.jpg?v=639172953197700000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/156738/6950376706683_3.jpg?v=639172953197700000"
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/156713/5524449454_1.jpg?v=638024361029070000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/156714/5524449454_2.jpg?v=639172953630600000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/156715/5524449454_3.jpg?v=639172953630600000"
    ],
    "variantes": [
     {
-     "sku": "6950376706683",
+     "sku": "5524449454",
      "opciones": {
-      "Color": "Rosa y Blanco",
+      "Color": "Blanco",
       "stockensucursal": "0"
      },
-     "precio": 84300.0,
+     "precio": 74100.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
-     "url": "https://www.diamondcomputacion.com.ar/teclado-redragon-fizz-pro-k616-mecanico-rgb/p?skuId=333"
+     "stock": 100,
+     "url": "https://www.diamondcomputacion.com.ar/teclado-redragon-kumara-rgb-k552/p?skuId=325"
     },
     {
-     "sku": "6950376706706",
-     "opciones": {
-      "Color": "Gris y Blanco",
-      "stockensucursal": "0"
-     },
-     "precio": 82900.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 10,
-     "url": "https://www.diamondcomputacion.com.ar/teclado-redragon-fizz-pro-k616-mecanico-rgb/p?skuId=747"
-    },
-    {
-     "sku": "6950376706676",
-     "opciones": {
-      "Color": "Blanco y Rosa",
-      "stockensucursal": "0"
-     },
-     "precio": 85500.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://www.diamondcomputacion.com.ar/teclado-redragon-fizz-pro-k616-mecanico-rgb/p?skuId=748"
-    },
-    {
-     "sku": "69503767066690",
-     "opciones": {
-      "Color": "Blanco y Gris",
-      "stockensucursal": "0"
-     },
-     "precio": 85400.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 10,
-     "url": "https://www.diamondcomputacion.com.ar/teclado-redragon-fizz-pro-k616-mecanico-rgb/p?skuId=2783"
-    },
-    {
-     "sku": "6950376706669",
+     "sku": "2566332",
      "opciones": {
       "Color": "Negro",
       "stockensucursal": "0"
      },
-     "precio": 85400.0,
+     "precio": 62000.0,
      "precio_anterior": null,
-     "disponible": false,
+     "disponible": true,
      "preorden": false,
-     "stock": 0,
-     "url": "https://www.diamondcomputacion.com.ar/teclado-redragon-fizz-pro-k616-mecanico-rgb/p?skuId=1588"
+     "stock": 100,
+     "url": "https://www.diamondcomputacion.com.ar/teclado-redragon-kumara-rgb-k552/p?skuId=327"
+    }
+   ]
+  },
+  {
+   "titulo": "Teclado Redragon Kumara K552 Rainbow Mecánico Switch Red",
+   "url": "https://www.diamondcomputacion.com.ar/teclado-redragon-kumara-rainbow-k552/p",
+   "marca": "Redragon",
+   "categorias": [
+    "Perifericos",
+    "Teclados"
+   ],
+   "descripcion": "Dejá más espacio para mover el mouse con el Redragon Kumara K552 Rainbow Mecánico Switch. Su formato TKL ocupa menos que un teclado completo y usa switches Redragon Red.\n\nTiene formato TKL, distribución en español, conexión USB.\n\nMarca Redragon\n\nModelo Kumara K552 Rainbow Mecánico Switch\n\nTipo de teclado Mecánico\n\nTamaño TKL\n\nIdioma Español\n\nTipo de switch Redragon Red\n\nTipo de conector USB\n\nInalámbrico No\n\nVariantes\n\nColores · Negro, Blanco",
+   "caracteristicas": {
+    "Garantía": "1 año",
+    "Tipo de switch": "Redragon Red",
+    "Operación": "Lineal",
+    "IVA": "10.5%",
+    "Inalámbrico": "No",
+    "Color del teclado": "Negro",
+    "Color de la retroiluminación": "Rainbow",
+    "Tipo de conector": "USB",
+    "Peso": "1060 g",
+    "Dimensiones": "375 x 155 x 43 mm",
+    "Tipo de teclado": "Mecánico",
+    "Idioma": "Español",
+    "Tamaño": "TKL",
+    "Reposa muñecas": "No",
+    "Resistente a salpicaduras": "Sí",
+    "Antighosting": "Sí",
+    "Rollover": "Full Key"
+   },
+   "precio_desde": 64600.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/156687/5643213125442_1.jpg?v=638024360891930000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/156688/5643213125442_2.jpg?v=639172953725600000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/156689/5643213125442_3.jpg?v=639172953725600000"
+   ],
+   "variantes": [
+    {
+     "sku": "5643213125442",
+     "opciones": {
+      "Color": "Negro",
+      "stockensucursal": "0"
+     },
+     "precio": 64600.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 100,
+     "url": "https://www.diamondcomputacion.com.ar/teclado-redragon-kumara-rainbow-k552/p?skuId=321"
+    },
+    {
+     "sku": "324565646313",
+     "opciones": {
+      "Color": "Blanco",
+      "stockensucursal": "0"
+     },
+     "precio": 65800.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 100,
+     "url": "https://www.diamondcomputacion.com.ar/teclado-redragon-kumara-rainbow-k552/p?skuId=322"
+    }
+   ]
+  },
+  {
+   "titulo": "Teclado Redragon Yama K550-W Mecánico Blanco",
+   "url": "https://www.diamondcomputacion.com.ar/teclado-redragon-yama-k550-blanco/p",
+   "marca": "Redragon",
+   "categorias": [
+    "Perifericos",
+    "Teclados"
+   ],
+   "descripcion": "Cargá números y trabajá con planillas con el Redragon Yama K550-W Mecánico. Tiene formato completo y conserva el teclado numérico. Usa switches Redragon Purple.\n\nTiene formato 100%, distribución en español, conexión USB.\n\nMarca Redragon\n\nModelo Yama K550-W Mecánico\n\nTipo de teclado Mecánico\n\nTamaño 100%\n\nIdioma Español\n\nTipo de switch Redragon Purple\n\nTipo de conector USB\n\nInalámbrico No\n\nColor de la retroiluminación RGB\n\nColor Blanco",
+   "caracteristicas": {
+    "Garantía": "1 año",
+    "Tipo de switch": "Redragon Purple",
+    "Operación": "Táctil",
+    "Fuerza": "62 g",
+    "IVA": "10.5%",
+    "Inalámbrico": "No",
+    "Color del teclado": "Blanco",
+    "Color de la retroiluminación": "RGB",
+    "Tipo de conector": "USB",
+    "Peso": "1500 g",
+    "Dimensiones": "455 x 224 x 26 mm",
+    "Tipo de teclado": "Mecánico",
+    "Idioma": "Español",
+    "Tamaño": "100%",
+    "Reposa muñecas": "Sí",
+    "Resistente a salpicaduras": "Sí",
+    "Antighosting": "Sí",
+    "Rollover": "Full Key"
+   },
+   "precio_desde": 111700.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/164000/36500_2-1-.jpg?v=638911315111400000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/164001/36500_1-1-.jpg?v=638911315111730000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/164002/36500_5-1-.jpg?v=638911315111730000"
+   ],
+   "variantes": [
+    {
+     "sku": "55054578",
+     "opciones": {
+      "stockensucursal": "0"
+     },
+     "precio": 111700.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 100,
+     "url": "https://www.diamondcomputacion.com.ar/teclado-redragon-yama-k550-blanco/p?skuId=319"
+    }
+   ]
+  },
+  {
+   "titulo": "Teclado Redragon Shiva K512 RGB",
+   "url": "https://www.diamondcomputacion.com.ar/teclado-redragon-shiva-k512-rgb/p",
+   "marca": "Redragon",
+   "categorias": [
+    "Perifericos",
+    "Teclados"
+   ],
+   "descripcion": "Cargá números y trabajá con planillas con el Redragon Shiva K512 RGB. Tiene formato completo y conserva el teclado numérico.\n\nRedragon Shiva K512 RGB trae un apoyo para las muñecas que deja las manos más cerca de la altura de las teclas.\n\nEl diseño cuenta con protección frente a salpicaduras accidentales.\n\nMarca Redragon\n\nModelo Shiva K512 RGB\n\nTipo de teclado Membrana\n\nTamaño 100%\n\nIdioma Español\n\nTipo de conector USB\n\nInalámbrico No\n\nReposamuñecas Sí\n\nVariantes\n\nColores · Negro, Blanco",
+   "caracteristicas": {
+    "Garantía": "1 año",
+    "IVA": "10.5%",
+    "Inalámbrico": "No",
+    "Color de la retroiluminación": "RGB",
+    "Tipo de conector": "USB",
+    "Peso": "1090 g",
+    "Dimensiones": "440 x 153 x 32 mm",
+    "Tipo de teclado": "Membrana",
+    "Idioma": "Español",
+    "Tamaño": "100%",
+    "Reposa muñecas": "Sí",
+    "Resistente a salpicaduras": "Sí",
+    "Antighosting": "Sí",
+    "Rollover": "26 key"
+   },
+   "precio_desde": 48800.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/156672/5412520_1.jpg?v=638024360814530000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/156673/5412520_3.jpg?v=639172953979800000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/156674/5412520_4.jpg?v=639172953979970000"
+   ],
+   "variantes": [
+    {
+     "sku": "5412520",
+     "opciones": {
+      "Color": "Negro",
+      "stockensucursal": "0"
+     },
+     "precio": 48800.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 10,
+     "url": "https://www.diamondcomputacion.com.ar/teclado-redragon-shiva-k512-rgb/p?skuId=318"
+    },
+    {
+     "sku": "5456423322",
+     "opciones": {
+      "Color": "Blanco",
+      "stockensucursal": "0"
+     },
+     "precio": 54500.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 10,
+     "url": "https://www.diamondcomputacion.com.ar/teclado-redragon-shiva-k512-rgb/p?skuId=1293"
+    }
+   ]
+  },
+  {
+   "titulo": "Teclado Redragon Dyaus 2 K509",
+   "url": "https://www.diamondcomputacion.com.ar/teclado-redragon-dyaus-2-k509/p",
+   "marca": "Redragon",
+   "categorias": [
+    "Perifericos",
+    "Teclados"
+   ],
+   "descripcion": "Cargá números y trabajá con planillas con el Redragon Dyaus 2 K509. Tiene formato completo y conserva el teclado numérico.\n\nRedragon Dyaus 2 K509 incorpora retroiluminación RGB en un teclado de membrana de formato 100%.\n\nMarca Redragon\n\nModelo Dyaus 2 K509\n\nTipo de teclado Membrana\n\nTamaño 100%\n\nIdioma Español\n\nTipo de conector USB\n\nInalámbrico No\n\nColor de la retroiluminación RGB",
+   "caracteristicas": {
+    "Garantía": "1 año",
+    "IVA": "10.5%",
+    "Inalámbrico": "No",
+    "Color del teclado": "Negro",
+    "Color de la retroiluminación": "RGB",
+    "Tipo de conector": "USB",
+    "Peso": "950 g",
+    "Dimensiones": "400 x 133 x 30 mm",
+    "Tipo de teclado": "Membrana",
+    "Idioma": "Español",
+    "Tamaño": "100%",
+    "Reposa muñecas": "No",
+    "Resistente a salpicaduras": "No",
+    "Antighosting": "Sí",
+    "Rollover": "25 key"
+   },
+   "precio_desde": 36500.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/163847/compragamer_Imganen_general_33398_Teclado_Redragon_K509_Dyaus_Espa__ol_Retroiluminado_7_Colores_8b303511-grn.jpg?v=638881966290000000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/163848/compragamer_Imganen_general_13622_Teclado_Redragon_K509_Dyaus_Espa__ol_Retroiluminado_7_Colores_de8bfbb0-grn.jpg?v=638881966290130000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/163849/compragamer_Imganen_general_13625_Teclado_Redragon_K509_Dyaus_Espa__ol_Retroiluminado_7_Colores_1d64c45b-grn.jpg?v=638881966290130000"
+   ],
+   "variantes": [
+    {
+     "sku": "21449",
+     "opciones": {
+      "stockensucursal": "0"
+     },
+     "precio": 36500.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 10,
+     "url": "https://www.diamondcomputacion.com.ar/teclado-redragon-dyaus-2-k509/p?skuId=317"
+    }
+   ]
+  },
+  {
+   "titulo": "Teclado Logitech K400 Plus Inalámbrico Negro",
+   "url": "https://www.diamondcomputacion.com.ar/teclado-inalambrico-logitech-k400-plus-espanol-2-4-ghz-negro-con-touchpad/p",
+   "marca": "Logitech",
+   "categorias": [
+    "Perifericos",
+    "Teclados"
+   ],
+   "descripcion": "Ganale lugar al mouse con un teclado compacto de formato 60%. Escribí y trabajá con el teclado de membrana Logitech K400 Plus.\n\nTiene formato 60%, distribución en español, conexión USB (receptor Unifying).\n\nMarca Logitech\n\nModelo K400 Plus\n\nTipo de teclado Membrana\n\nTamaño 60%\n\nIdioma Español\n\nTipo de conector USB (receptor Unifying)\n\nInalámbrico Sí\n\nColor de la retroiluminación No\n\nColor Negro",
+   "caracteristicas": {
+    "IVA": "10.5%",
+    "Inalámbrico": "Sí",
+    "Color del teclado": "Negro",
+    "Color de la retroiluminación": "No",
+    "Tipo de conector": "USB (receptor Unifying)",
+    "Tipo de teclado": "Membrana",
+    "Idioma": "Español",
+    "Tamaño": "60%",
+    "Reposa muñecas": "No",
+    "Resistente a salpicaduras": "No"
+   },
+   "precio_desde": 47900.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/156630/97855115324_1.jpg?v=638024360589630000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/156631/97855115324_2.jpg?v=639172954145100000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/156632/97855115324_3.jpg?v=639172954145570000"
+   ],
+   "variantes": [
+    {
+     "sku": "97855115324",
+     "opciones": {
+      "stockensucursal": "0"
+     },
+     "precio": 47900.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 10,
+     "url": "https://www.diamondcomputacion.com.ar/teclado-inalambrico-logitech-k400-plus-espanol-2-4-ghz-negro-con-touchpad/p?skuId=310"
+    }
+   ]
+  },
+  {
+   "titulo": "Teclado HyperX Alloy Origins 60 Mecánico",
+   "url": "https://www.diamondcomputacion.com.ar/teclado-gamer-hyperx-alloy-origins-60-red/p",
+   "marca": "HyperX",
+   "categorias": [
+    "Perifericos",
+    "Teclados"
+   ],
+   "descripcion": "Dejá más espacio para mover el mouse con el HyperX Alloy Origins 60 Mecánico. Su formato 60% ocupa menos que un teclado completo y usa switches HyperX Red.\n\nTiene formato 60%, distribución en español, conexión USB-C.\n\nMarca HyperX\n\nModelo Alloy Origins 60 Mecánico\n\nTipo de teclado Mecánico\n\nTamaño 60%\n\nIdioma Español\n\nTipo de switch HyperX Red\n\nTipo de conector USB-C\n\nInalámbrico No\n\nColor de la retroiluminación RGB\n\nCompatibilidad Windows® 11, 10, 8.1, 8, 7",
+   "caracteristicas": {
+    "Garantía": "2 años",
+    "Compatibilidad": "Windows® 11, 10, 8.1, 8, 7",
+    "Tipo de switch": "HyperX Red",
+    "Operación": "Lineal",
+    "Fuerza": "45 g",
+    "Punto de acción": "1.8 mm",
+    "Distancia total": "3.8 mm",
+    "IVA": "10.5%",
+    "Inalámbrico": "No",
+    "Color del teclado": "Negro",
+    "Color de la retroiluminación": "RGB",
+    "Tipo de conector": "USB-C",
+    "Peso": "780 g",
+    "Dimensiones": "36.9 x 296 x 105.5 mm",
+    "Largo del Cable": "1.8 m",
+    "Tipo de teclado": "Mecánico",
+    "Idioma": "Español",
+    "Tamaño": "60%",
+    "Reposa muñecas": "No",
+    "Resistente a salpicaduras": "No",
+    "Antighosting": "Sí",
+    "Rollover": "N-key rollover"
+   },
+   "precio_desde": 151500.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/156590/740617313208_1.jpg?v=638024360387570000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/156591/740617313208_2.jpg?v=639172949997600000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/156592/740617313208_3.jpg?v=639172949997970000"
+   ],
+   "variantes": [
+    {
+     "sku": "740617313208",
+     "opciones": {
+      "stockensucursal": "0"
+     },
+     "precio": 151500.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 100,
+     "url": "https://www.diamondcomputacion.com.ar/teclado-gamer-hyperx-alloy-origins-60-red/p?skuId=304"
+    }
+   ]
+  },
+  {
+   "titulo": "Teclado HyperX Alloy Core RGB",
+   "url": "https://www.diamondcomputacion.com.ar/teclado-gamer-hyperx-alloy-core/p",
+   "marca": "HyperX",
+   "categorias": [
+    "Perifericos",
+    "Teclados"
+   ],
+   "descripcion": "Cargá números y trabajá con planillas con el HyperX Alloy Core RGB. Tiene formato completo y conserva el teclado numérico. Usa switches Membrana.\n\nTiene formato 100%, distribución en inglés, conexión USB.\n\nMarca HyperX\n\nModelo Alloy Core RGB\n\nTipo de teclado Membrana\n\nTamaño 100%\n\nIdioma Inglés\n\nTipo de switch Membrana\n\nTipo de conector USB\n\nInalámbrico No\n\nColor de la retroiluminación RGB\n\nCompatibilidad Windows® 11,10, 8.1, 8, 7",
+   "caracteristicas": {
+    "Garantía": "2 años",
+    "Compatibilidad": "Windows® 11,10, 8.1, 8, 7",
+    "Tipo de switch": "Membrana",
+    "IVA": "10.5%",
+    "Inalámbrico": "No",
+    "Color del teclado": "Negro",
+    "Color de la retroiluminación": "RGB",
+    "Tipo de conector": "USB",
+    "Peso": "1120 g",
+    "Dimensiones": "35.68 x 443.2 x 175.31 mm",
+    "Largo del Cable": "1.79 m",
+    "Tipo de teclado": "Membrana",
+    "Idioma": "Inglés",
+    "Tamaño": "100%",
+    "Reposa muñecas": "No",
+    "Resistente a salpicaduras": "Sí",
+    "Antighosting": "Sí"
+   },
+   "precio_desde": 61200.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/156567/58784658777_1.jpg?v=638024360268730000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/156568/58784658777_2.jpg?v=638802335962600000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/156569/58784658777_3.jpg?v=638802335962770000"
+   ],
+   "variantes": [
+    {
+     "sku": "58784658777",
+     "opciones": {
+      "stockensucursal": "0"
+     },
+     "precio": 61200.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 99999,
+     "url": "https://www.diamondcomputacion.com.ar/teclado-gamer-hyperx-alloy-core/p?skuId=300"
+    }
+   ]
+  },
+  {
+   "titulo": "Teclado Genius KB-118 Negro",
+   "url": "https://www.diamondcomputacion.com.ar/teclado-genius-kb-118-negro/p",
+   "marca": "Genius",
+   "categorias": [
+    "Perifericos",
+    "Teclados"
+   ],
+   "descripcion": "Cargá números y trabajá con planillas con el Genius KB-118. Tiene formato completo y conserva el teclado numérico.\n\nGenius KB-118 ocupa 461.5 x 167.45 x 26 mm sobre el escritorio y se conecta mediante USB.\n\nMarca Genius\n\nModelo KB-118\n\nTipo de teclado Membrana\n\nTamaño 100%\n\nIdioma Español Latinoamérica\n\nTipo de conector USB\n\nInalámbrico No\n\nColor de la retroiluminación No\n\nCompatibilidad Windows® 11, 10, 8.1, 8, 7\n\nColor Negro\n\nDimensiones 461.5 x 167.45 x 26 mm",
+   "caracteristicas": {
+    "Garantía": "1 año",
+    "Compatibilidad": "Windows® 11, 10, 8.1, 8, 7",
+    "IVA": "10.5%",
+    "Inalámbrico": "No",
+    "Color del teclado": "Negro",
+    "Color de la retroiluminación": "No",
+    "Tipo de conector": "USB",
+    "Peso": "467 g",
+    "Dimensiones": "461.5 x 167.45 x 26 mm",
+    "Largo del Cable": "1.4 m",
+    "Tipo de teclado": "Membrana",
+    "Idioma": "Español Latinoamérica",
+    "Tamaño": "100%",
+    "Reposa muñecas": "No",
+    "Resistente a salpicaduras": "No",
+    "Antighosting": "No"
+   },
+   "precio_desde": 13000.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/156564/4710268255659_1.jpg?v=638024360256800000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/156565/4710268255659_2.jpg?v=638024360260070000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/156566/4710268255659_3.jpg?v=638024360264530000"
+   ],
+   "variantes": [
+    {
+     "sku": "4710268255659",
+     "opciones": {
+      "stockensucursal": "0"
+     },
+     "precio": 13000.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 1,
+     "url": "https://www.diamondcomputacion.com.ar/teclado-genius-kb-118-negro/p?skuId=299"
+    }
+   ]
+  },
+  {
+   "titulo": "Motherboard Gigabyte H610M-S2H DDR4 LGA1700",
+   "url": "https://www.diamondcomputacion.com.ar/mother-gigabyte-h610m-s2h/p",
+   "marca": "Gigabyte",
+   "categorias": [
+    "Componentes de PC",
+    "Motherboards",
+    "Intel"
+   ],
+   "descripcion": "Armá tu PC con la Gigabyte H610 M-S2H. Admite procesadores para zócalo LGA1700 y memoria DDR4.\n\nArmá tu PC con la Gigabyte H610M-S2H, una placa madre con zócalo LGA1700 y chipset Intel® H610.\n\nTiene 2 ranuras para memorias DDR4.\n\nMarca Gigabyte\n\nModelo H610M-S2H\n\nZócalo LGA1700\n\nChipset Intel® H610\n\nDiseño Micro-ATX\n\nRAM DDR4\n\nSlots RAM 2\n\nInterfaz de almacenamiento 1x M.2, 4x SATA\n\nLAN 1 Ethernet Realtek de 1 Gb\n\nWireless No",
+   "caracteristicas": {
+    "Procesador": "Intel® Socket LGA1700 para procesadores Intel® Core™ de 13.ª generación y procesadores Intel® Core ™, Pentium® Gold y Celeron® de 12.ª generación* Compatible con la tecnología Intel® Turbo Boost 2.0 y la tecnología Intel® Turbo Boost Max 3.0",
+    "Chipset": "Intel® H610",
+    "RAM": "DDR4",
+    "LAN": "1 Ethernet Realtek de 1 Gb",
+    "Wireless": "No",
+    "Diseño": "Micro-ATX",
+    "Zocalo": "LGA1700",
+    "Slots RAM": "2",
+    "IVA": "10.5%",
+    "Interfaz de almacenamiento": "1x M.2, 4x SATA"
+   },
+   "precio_desde": 233500.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/156333/4719331830427_1.jpg?v=638013507106070000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/156334/4719331830427_2.jpg?v=639167807788600000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/156335/4719331830427_3.jpg?v=639167807788900000"
+   ],
+   "variantes": [
+    {
+     "sku": "4719331830427",
+     "opciones": {
+      "stockensucursal": "0"
+     },
+     "precio": 233500.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 1,
+     "url": "https://www.diamondcomputacion.com.ar/mother-gigabyte-h610m-s2h/p?skuId=266"
+    }
+   ]
+  },
+  {
+   "titulo": "Procesador Intel i5 10400 4.3 Ghz",
+   "url": "https://www.diamondcomputacion.com.ar/procesador-intel-core-i5-10400-43-ghz-10ma-generacion/p",
+   "marca": "Intel",
+   "categorias": [
+    "Componentes de PC",
+    "Procesadores",
+    "Intel"
+   ],
+   "descripcion": "Armá tu PC con el Intel i5 10400 y sus 6 núcleos y 12 hilos. Es una base para navegar, trabajar con documentos y alternar entre aplicaciones.\n\nUsa el zócalo LGA1200 y alcanza hasta 1.10 GHz. Integra gráficos en el procesador.\n\nMarca Intel\n\nModelo i5 10400\n\nZócalo LGA1200\n\nCantidad de núcleos 6\n\nCantidad de subprocesos 12\n\nFrecuencia Base 350 MHz\n\nFrecuencia Boost 1.10 GHz\n\nVelocidad máxima 4.3 GHz\n\nGráficos integrados Si\n\nCooler incluido Si",
+   "caracteristicas": {
+    "Modelo": "Core i5-10400",
+    "Velocidad mínima": "2.9 GHz",
+    "Velocidad máxima": "4.3 GHz",
+    "Cantidad de núcleos": "6",
+    "Cantidad de subprocesos": "12",
+    "Graficos Integrados": "Si",
+    "Frecuencia Base": "350 MHz",
+    "Frecuencia Boost": "1.10 GHz",
+    "OpenGL": "4.5",
+    "Cooler Stock": "Si",
+    "stockensucursal": "1",
+    "IVA": "10.5%",
+    "Caché": "12MB",
+    "TDP": "65 W",
+    "Zocalo": "LGA1200"
+   },
+   "precio_desde": 579200.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/161607/WhatsApp-Image-2025-03-07-at-12.51.18.png.png?v=638769611453370000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/161608/510400_1.jpg?v=638769611453700000"
+   ],
+   "variantes": [
+    {
+     "sku": "510400",
+     "opciones": {},
+     "precio": 579200.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 1,
+     "url": "https://www.diamondcomputacion.com.ar/procesador-intel-core-i5-10400-43-ghz-10ma-generacion/p?skuId=206"
+    }
+   ]
+  },
+  {
+   "titulo": "Procesador Intel i3 12100 4.3 Ghz",
+   "url": "https://www.diamondcomputacion.com.ar/procesador-intel-core-i3-12100-43-ghz-12va-generacion/p",
+   "marca": "Intel",
+   "categorias": [
+    "Componentes de PC",
+    "Procesadores",
+    "Intel"
+   ],
+   "descripcion": "Armá tu PC con el Intel i3 12100 y sus 4 núcleos y 8 hilos. Es una base para navegar, trabajar con documentos y alternar entre aplicaciones.\n\nUsa el zócalo LGA1700 y alcanza hasta 4.3 GHz. Integra gráficos en el procesador.\n\nMarca Intel\n\nModelo i3 12100\n\nZócalo LGA1700\n\nCantidad de núcleos 4\n\nCantidad de subprocesos 8\n\nVelocidad máxima 4.3 GHz\n\nGráficos integrados Si\n\nCooler incluido Si",
+   "caracteristicas": {
+    "Modelo": "Core i3-12100",
+    "Velocidad mínima": "3.3 GHz",
+    "Velocidad máxima": "4.3 GHz",
+    "Cantidad de núcleos": "4",
+    "Cantidad de subprocesos": "8",
+    "Graficos Integrados": "Si",
+    "Cooler Stock": "Si",
+    "stockensucursal": "0",
+    "IVA": "10.5%",
+    "Caché": "12MB",
+    "Zocalo": "LGA1700"
+   },
+   "precio_desde": 329100.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/156024/2110013_1.jpg?v=638013505466730000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/156025/2110013_2.jpg?v=639155889756200000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/156026/2110013_3.jpg?v=639155889756270000"
+   ],
+   "variantes": [
+    {
+     "sku": "2110013",
+     "opciones": {},
+     "precio": 329100.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 1,
+     "url": "https://www.diamondcomputacion.com.ar/procesador-intel-core-i3-12100-43-ghz-12va-generacion/p?skuId=203"
+    }
+   ]
+  },
+  {
+   "titulo": "Procesador Intel Celeron G6900 3.40 Ghz",
+   "url": "https://www.diamondcomputacion.com.ar/procesador-intel-celeron-g6900-340-ghz/p",
+   "marca": "Intel",
+   "categorias": [
+    "Componentes de PC",
+    "Procesadores",
+    "Intel"
+   ],
+   "descripcion": "Armá una PC para tareas de todos los días con el Intel Celeron G6900. Tiene 2 núcleos y 2 hilos y usa el zócalo LGA1700.\n\nIntegra gráficos en el procesador.\n\nMarca Intel\n\nModelo Celeron G6900\n\nZócalo LGA1700\n\nCantidad de núcleos 2\n\nCantidad de subprocesos 2\n\nGráficos integrados Si\n\nCooler incluido Si",
+   "caracteristicas": {
+    "Modelo": "Celeron G6900",
+    "Velocidad mínima": "3.4 GHz",
+    "Cantidad de núcleos": "2",
+    "Cantidad de subprocesos": "2",
+    "Graficos Integrados": "Si",
+    "Cooler Stock": "Si",
+    "stockensucursal": "1",
+    "IVA": "10.5%",
+    "Caché": "4MB",
+    "Zocalo": "LGA1700"
+   },
+   "precio_desde": 75500.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/156002/6900_1.jpg?v=638013505333600000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/156003/6900_2.jpg?v=639155889920970000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/156004/6900_3.jpg?v=639155889921030000"
+   ],
+   "variantes": [
+    {
+     "sku": "6900",
+     "opciones": {},
+     "precio": 75500.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 1,
+     "url": "https://www.diamondcomputacion.com.ar/procesador-intel-celeron-g6900-340-ghz/p?skuId=198"
     }
    ]
   },
@@ -66861,7 +67618,7 @@
     "TDP": "45 - 65 W",
     "Zocalo": "AM4"
    },
-   "precio_desde": 450400.0,
+   "precio_desde": 477100.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -66871,7 +67628,7 @@
     {
      "sku": "57007",
      "opciones": {},
-     "precio": 450400.0,
+     "precio": 477100.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
@@ -67390,13 +68147,13 @@
      "sku": "2006",
      "opciones": {
       "Capacidad": "2TB",
-      "stockensucursal": "1"
+      "stockensucursal": "0"
      },
-     "precio": 356400.0,
+     "precio": 358400.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/disco-duro-seagate-barracuda/p?skuId=5"
     },
     {
@@ -67585,6 +68342,52 @@
      "preorden": false,
      "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/disco-duro-western-digital-purple/p?skuId=1472"
+    }
+   ]
+  },
+  {
+   "titulo": "Placa de video Gigabyte Radeon RX 9070 Gaming 16GB",
+   "url": "https://www.diamondcomputacion.com.ar/placa-de-video-gigabyte-radeon-rx-9070-gaming-16gb/p",
+   "marca": "Gigabyte",
+   "categorias": [
+    "Componentes de PC",
+    "Placas de Video",
+    "AMD"
+   ],
+   "descripcion": "Sumá gráficos dedicados a tu PC con la Gigabyte Radeon RX 9070 Gaming. Tiene GDDR6 16 GB de memoria de video para juegos y aplicaciones compatibles.\n\nGigabyte Radeon RX 9070 Gaming lleva GDDR6 16 GB de memoria de video para el procesamiento gráfico.\n\nLa alimentación de la placa usa 2 x PCIe 8 pines.\n\nMarca Gigabyte\n\nModelo Radeon RX 9070 Gaming\n\nMemoria de video GDDR6 16 GB\n\nBus Standard 256 bits\n\nConectores de alimentación 2 x PCIe 8 pines\n\nFuente recomendada 750 W\n\nDimensiones 288 x 132 x 50 mm",
+   "caracteristicas": {
+    "Modelo": "Radeon RX 9070 Gaming OC 16G",
+    "Resolución máxima": "7680 x 4320",
+    "Fuente recomendada": "750 W",
+    "Conectores de alimentación": "2 x PCIe 8 pines",
+    "OpenGL": "4.6",
+    "Dimensiones": "288 x 132 x 50 mm",
+    "IVA": "10.5%",
+    "stockensucursal": "0",
+    "Bus Standard": "256 bits",
+    "Memoria de video": "GDDR6 16GB",
+    "Engine Clock": "2700 MHz",
+    "Procesos de flujo": "3584",
+    "Velocidad de memoria": "20 Gbps"
+   },
+   "precio_desde": 1771400.0,
+   "moneda": "ARS",
+   "disponible": false,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/168684/1741956324_4.png?v=639202519493800000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/168685/1741956324_3.png?v=639202519493970000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/168686/1741956324_5.png?v=639202519494130000"
+   ],
+   "variantes": [
+    {
+     "sku": "4719331356156",
+     "opciones": {},
+     "precio": 1771400.0,
+     "precio_anterior": null,
+     "disponible": false,
+     "preorden": false,
+     "stock": 0,
+     "url": "https://www.diamondcomputacion.com.ar/placa-de-video-gigabyte-radeon-rx-9070-gaming-16gb/p?skuId=3179"
     }
    ]
   },
