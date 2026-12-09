@@ -8575,33 +8575,101 @@ Características:
       <g:id>1403-1</g:id>
       <g:item_group_id>8315744190778</g:item_group_id>
       <g:title>Soporte de Espalda PerfectBack - Talle L</g:title>
-      <g:description>Soporte de espalda PerfectBack de Wilma
+      <g:description>#mg-perfectback {
 
-Un soporte externo para la espalda, con ajuste regulable y diseño transpirable. Elegí el talle midiendo el contorno de tu pecho y comparándolo con la guía de medidas.
+--pb-green: #0D8B48;
 
-El PerfectBack de Wilma se coloca y ajusta según las indicaciones del fabricante. Antes de usarlo, revisá la colocación y las recomendaciones de cuidado del producto.
+--pb-dark: #222222;
 
-✅ Soporte externo para la zona de la espalda.
+--pb-muted: #626262;
 
-✅ Ajuste regulable para adaptar su colocación dentro del rango de cada talle.
+--pb-border: #E6E8E7;
 
-✅ Diseño transpirable.
+--pb-soft: #F6F8F7; font-family: 'Nunito', sans-serif; color: var(--pb-dark); max-width: 860px; width: 100%; margin: 0 auto; padding: 38px 24px 48px; box-sizing: border-box; font-size: 16px; line-height: 1.65;
 
-✅ Modelo unisex, en talles L y XL.
+-webkit-font-smoothing: antialiased;
 
-✅ Selección del talle según el contorno de pecho.
+}
 
-✅ Consultá las indicaciones de colocación y cuidado antes de usarlo.
+#mg-perfectback h2,
 
-Guía de talles — contorno de pecho
+#mg-perfectback h3,
 
-L: de 80 a 110 cm.
+#mg-perfectback h2 { font-size: clamp(29px, 4vw, 39px); font-weight: 600; line-height: 1.18; letter-spacing: -1.1px; color: var(--pb-dark);
 
-💡 Medí el contorno de tu pecho antes de elegir. Si tu medida coincide con ambos rangos, consultá antes de comprar para revisar qué talle corresponde.
+#mg-perfectback h3 { font-size: clamp(23px, 3vw, 29px); font-weight: 600; line-height: 1.3; letter-spacing: -0.6px;
 
-Características:
-- Incluye: 1 soporte de espalda Wilma PerfectBack
-- XL: de 105 a 125 cm</g:description>
+#mg-perfectback.pb-heading p { margin-top: 14px;
+
+/* IDENTIDAD DEL PRODUCTO */
+
+#mg-perfectback.pb-eyebrow { display: inline-flex; align-items: center; gap: 9px; font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 2.2px; color: var(--pb-green); margin-bottom: 17px;
+
+#mg-perfectback.pb-eyebrow::after { content: ""; display: block; width: 22px; height: 1px; background: var(--pb-green); opacity:.45;
+
+/* RECURSOS ANIMADOS */
+
+#mg-perfectback.pb-media { width: 100%; max-width: 570px; margin: 26px auto 0; border-radius: 16px; overflow: hidden; background: var(--pb-soft); isolation: isolate;
+
+#mg-perfectback.pb-media img { display: block; width: 100%; height: auto; aspect-ratio: 800 / 698; object-fit: contain; margin: 0; border: 0; border-radius: 16px;
+
+/* BENEFICIOS */
+
+#mg-perfectback.pb-benefits { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin-top: 26px;
+
+#mg-perfectback.pb-benefit { position: relative; display: flex; align-items: flex-start; gap: 15px; padding: 23px 20px; background: var(--pb-soft); border: 1px solid var(--pb-border); border-radius: 13px; transition: border-color.25s ease, background.25s ease;
+
+#mg-perfectback.pb-icon { flex: 0 0 40px; display: flex; align-items: center; justify-content: center; width: 40px; height: 40px; background: #E6F2EB; border-radius: 10px; color: var(--pb-green);
+
+#mg-perfectback.pb-icon svg { display: block; width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-width: 1.55; stroke-linecap: round; stroke-linejoin: round;
+
+#mg-perfectback.pb-benefit-title { display: block; font-size: 16px; line-height: 1.4; font-weight: 700; color: var(--pb-dark); margin-bottom: 5px;
+
+/* GUÍA DE TALLES */
+
+#mg-perfectback.pb-size-card { margin-top: 25px; border: 1px solid var(--pb-border); border-radius: 16px; overflow: hidden; background: #FFFFFF;
+
+#mg-perfectback.pb-size-intro { display: flex; flex-direction: column; align-items: center; padding: 26px 22px 22px; text-align: center; background: var(--pb-soft);
+
+#mg-perfectback.pb-measure-illustration { width: 142px; height: 145px; margin-bottom: 12px;
+
+#mg-perfectback.pb-size-intro strong { font-size: 16px; font-weight: 700;
+
+#mg-perfectback.pb-size-intro p { font-size: 14px; max-width: 390px; margin-top: 6px;
+
+#mg-perfectback.pb-table { width: 100%; border-collapse: collapse; border-spacing: 0; border: 0; margin: 0; table-layout: fixed; background: #FFFFFF;
+
+#mg-perfectback.pb-table th { background: #EAF4EE; padding: 15px 12px; font-size: 13px; font-weight: 700; color: #276542; text-align: center; border: 0;
+
+#mg-perfectback.pb-table td { padding: 20px 12px; font-size: 17px; color: var(--pb-dark); text-align: center; border: 0; border-bottom: 1px solid var(--pb-border);
+
+#mg-perfectback.pb-size-label { display: inline-flex; align-items: center; justify-content: center; min-width: 48px; height: 34px; padding: 0 14px; border-radius: 7px; background: var(--pb-soft); border: 1px solid var(--pb-border); font-weight: 700; font-size: 15px;
+
+#mg-perfectback.pb-size-note { display: flex; align-items: flex-start; gap: 11px; margin-top: 14px; padding: 15px 17px; background: #F0F7F3; border-radius: 10px;
+
+#mg-perfectback.pb-size-note svg { flex: 0 0 19px; width: 19px; height: 19px; margin-top: 2px; color: var(--pb-green); fill: none; stroke: currentColor; stroke-width: 1.65; stroke-linecap: round; stroke-linejoin: round;
+
+#mg-perfectback.pb-size-note p { font-size: 13px; line-height: 1.65; color: #41614E;
+
+/* RECOMENDACIONES DE USO */
+
+#mg-perfectback.pb-care { border-top: 1px solid var(--pb-border); padding-top: 24px; margin-top: 32px; display: flex; align-items: flex-start; gap: 14px;
+
+#mg-perfectback.pb-care svg { flex: 0 0 24px; width: 24px; height: 24px; margin-top: 2px; fill: none; stroke: var(--pb-green); stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round;
+
+/* ANIMACIONES */
+
+#mg-perfectback.pb-ready.pb-reveal { opacity: 0; transform: translateY(14px); transition: opacity.65s ease, transform.65s cubic-bezier(.2,.65,.3,1);
+
+#mg-perfectback.pb-ready.pb-reveal.pb-visible { opacity: 1; transform: translateY(0);
+
+#mg-perfectback.pb-measure-line { stroke-dasharray: 190; stroke-dashoffset: 0;
+
+#mg-perfectback.pb-ready
+
+#mg-perfectback.pb-visible.pb-measure-line { animation: pbMeasureDraw 1.2s ease.3s both;
+
+@keyf</g:description>
       <g:link>https://milgenialuruguay.com/products/perfectback-corrector-de-postura-marca-wilma?variant=45250531393850</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/por.webp?v=1731084884</g:image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/Corrector-de-postura-img-2.webp?v=1731084887</g:additional_image_link>
@@ -8617,41 +8685,135 @@ Características:
       <g:mpn>1403-1</g:mpn>
       <g:condition>new</g:condition>
       <g:product_type>Otros (Bienestar)</g:product_type>
+      <g:color>var(--pb-green)</g:color>
       <g:size>Talle L</g:size>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>Incluye</g:attribute_name><g:attribute_value>1 soporte de espalda Wilma PerfectBack</g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>XL</g:attribute_name><g:attribute_value>de 105 a 125 cm</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-perfectback * { box-sizing</g:attribute_name><g:attribute_value>border-box</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-perfectback p { margin</g:attribute_name><g:attribute_value>0; font-family: inherit</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-perfectback p { font-size</g:attribute_name><g:attribute_value>16px; font-weight: 400; color: var(--pb-muted); line-height: 1.7</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-perfectback.pb-green { color</g:attribute_name><g:attribute_value>var(--pb-green)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-perfectback.pb-section { margin-top</g:attribute_name><g:attribute_value>48px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-perfectback.pb-heading { text-align</g:attribute_name><g:attribute_value>center; max-width: 620px; margin: 0 auto</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-perfectback.pb-eyebrow</g:attribute_name><g:attribute_value>:before</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-perfectback.pb-benefit p { font-size</g:attribute_name><g:attribute_value>14px; line-height: 1.55</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>@media (hover</g:attribute_name><g:attribute_value>hover) {</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-perfectback.pb-benefit</g:attribute_name><g:attribute_value>hover { border-color: #ACCFB9; background: #F1F7F3</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-perfectback.pb-table tbody tr</g:attribute_name><g:attribute_value>last-child td { border-bottom: 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-perfectback.pb-care strong { display</g:attribute_name><g:attribute_value>block; font-weight: 700; font-size: 15px; margin-bottom: 5px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-perfectback.pb-care p { font-size</g:attribute_name><g:attribute_value>13px; line-height: 1.65</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.pb-reveal</g:attribute_name><g:attribute_value>not(.pb-visible).pb-measure-line { stroke-dashoffset: 190</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>@media (max-width</g:attribute_name><g:attribute_value>600px) {</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-perfectback { padding</g:attribute_name><g:attribute_value>38px 16px 48px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-perfectback h2 { font-size</g:attribute_name><g:attribute_value>30px; letter-spacing: -.8px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-perfectback h3 { font-size</g:attribute_name><g:attribute_value>25px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-perfectback.pb-media { margin-top</g:attribute_name><g:attribute_value>22px; border-radius: 12px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-perfectback.pb-benefit { padding</g:attribute_name><g:attribute_value>17px 15px; gap: 13px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-perfectback.pb-table td { padding</g:attribute_name><g:attribute_value>17px 10px; font-size: 16px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>@media (prefers-reduced-motion</g:attribute_name><g:attribute_value>reduce) {</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-perfectback.pb-reveal { opacity</g:attribute_name><g:attribute_value>1!important; transform: none!important; transition: none!important</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>'(prefers-reduced-motion</g:attribute_name><g:attribute_value>reduce)'</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>{ threshold</g:attribute_name><g:attribute_value>0.08, rootMargin: '0px 0px -15px 0px'</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>{ once</g:attribute_name><g:attribute_value>true }</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>'shopify</g:attribute_name><g:attribute_value>section:load', initPerfectBack</g:attribute_value></g:product_detail>
     </item>
     <item>
       <g:id>1403-2</g:id>
       <g:item_group_id>8315744190778</g:item_group_id>
       <g:title>Soporte de Espalda PerfectBack - Talle XL</g:title>
-      <g:description>Soporte de espalda PerfectBack de Wilma
+      <g:description>#mg-perfectback {
 
-Un soporte externo para la espalda, con ajuste regulable y diseño transpirable. Elegí el talle midiendo el contorno de tu pecho y comparándolo con la guía de medidas.
+--pb-green: #0D8B48;
 
-El PerfectBack de Wilma se coloca y ajusta según las indicaciones del fabricante. Antes de usarlo, revisá la colocación y las recomendaciones de cuidado del producto.
+--pb-dark: #222222;
 
-✅ Soporte externo para la zona de la espalda.
+--pb-muted: #626262;
 
-✅ Ajuste regulable para adaptar su colocación dentro del rango de cada talle.
+--pb-border: #E6E8E7;
 
-✅ Diseño transpirable.
+--pb-soft: #F6F8F7; font-family: 'Nunito', sans-serif; color: var(--pb-dark); max-width: 860px; width: 100%; margin: 0 auto; padding: 38px 24px 48px; box-sizing: border-box; font-size: 16px; line-height: 1.65;
 
-✅ Modelo unisex, en talles L y XL.
+-webkit-font-smoothing: antialiased;
 
-✅ Selección del talle según el contorno de pecho.
+}
 
-✅ Consultá las indicaciones de colocación y cuidado antes de usarlo.
+#mg-perfectback h2,
 
-Guía de talles — contorno de pecho
+#mg-perfectback h3,
 
-L: de 80 a 110 cm.
+#mg-perfectback h2 { font-size: clamp(29px, 4vw, 39px); font-weight: 600; line-height: 1.18; letter-spacing: -1.1px; color: var(--pb-dark);
 
-💡 Medí el contorno de tu pecho antes de elegir. Si tu medida coincide con ambos rangos, consultá antes de comprar para revisar qué talle corresponde.
+#mg-perfectback h3 { font-size: clamp(23px, 3vw, 29px); font-weight: 600; line-height: 1.3; letter-spacing: -0.6px;
 
-Características:
-- Incluye: 1 soporte de espalda Wilma PerfectBack
-- XL: de 105 a 125 cm</g:description>
+#mg-perfectback.pb-heading p { margin-top: 14px;
+
+/* IDENTIDAD DEL PRODUCTO */
+
+#mg-perfectback.pb-eyebrow { display: inline-flex; align-items: center; gap: 9px; font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 2.2px; color: var(--pb-green); margin-bottom: 17px;
+
+#mg-perfectback.pb-eyebrow::after { content: ""; display: block; width: 22px; height: 1px; background: var(--pb-green); opacity:.45;
+
+/* RECURSOS ANIMADOS */
+
+#mg-perfectback.pb-media { width: 100%; max-width: 570px; margin: 26px auto 0; border-radius: 16px; overflow: hidden; background: var(--pb-soft); isolation: isolate;
+
+#mg-perfectback.pb-media img { display: block; width: 100%; height: auto; aspect-ratio: 800 / 698; object-fit: contain; margin: 0; border: 0; border-radius: 16px;
+
+/* BENEFICIOS */
+
+#mg-perfectback.pb-benefits { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin-top: 26px;
+
+#mg-perfectback.pb-benefit { position: relative; display: flex; align-items: flex-start; gap: 15px; padding: 23px 20px; background: var(--pb-soft); border: 1px solid var(--pb-border); border-radius: 13px; transition: border-color.25s ease, background.25s ease;
+
+#mg-perfectback.pb-icon { flex: 0 0 40px; display: flex; align-items: center; justify-content: center; width: 40px; height: 40px; background: #E6F2EB; border-radius: 10px; color: var(--pb-green);
+
+#mg-perfectback.pb-icon svg { display: block; width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-width: 1.55; stroke-linecap: round; stroke-linejoin: round;
+
+#mg-perfectback.pb-benefit-title { display: block; font-size: 16px; line-height: 1.4; font-weight: 700; color: var(--pb-dark); margin-bottom: 5px;
+
+/* GUÍA DE TALLES */
+
+#mg-perfectback.pb-size-card { margin-top: 25px; border: 1px solid var(--pb-border); border-radius: 16px; overflow: hidden; background: #FFFFFF;
+
+#mg-perfectback.pb-size-intro { display: flex; flex-direction: column; align-items: center; padding: 26px 22px 22px; text-align: center; background: var(--pb-soft);
+
+#mg-perfectback.pb-measure-illustration { width: 142px; height: 145px; margin-bottom: 12px;
+
+#mg-perfectback.pb-size-intro strong { font-size: 16px; font-weight: 700;
+
+#mg-perfectback.pb-size-intro p { font-size: 14px; max-width: 390px; margin-top: 6px;
+
+#mg-perfectback.pb-table { width: 100%; border-collapse: collapse; border-spacing: 0; border: 0; margin: 0; table-layout: fixed; background: #FFFFFF;
+
+#mg-perfectback.pb-table th { background: #EAF4EE; padding: 15px 12px; font-size: 13px; font-weight: 700; color: #276542; text-align: center; border: 0;
+
+#mg-perfectback.pb-table td { padding: 20px 12px; font-size: 17px; color: var(--pb-dark); text-align: center; border: 0; border-bottom: 1px solid var(--pb-border);
+
+#mg-perfectback.pb-size-label { display: inline-flex; align-items: center; justify-content: center; min-width: 48px; height: 34px; padding: 0 14px; border-radius: 7px; background: var(--pb-soft); border: 1px solid var(--pb-border); font-weight: 700; font-size: 15px;
+
+#mg-perfectback.pb-size-note { display: flex; align-items: flex-start; gap: 11px; margin-top: 14px; padding: 15px 17px; background: #F0F7F3; border-radius: 10px;
+
+#mg-perfectback.pb-size-note svg { flex: 0 0 19px; width: 19px; height: 19px; margin-top: 2px; color: var(--pb-green); fill: none; stroke: currentColor; stroke-width: 1.65; stroke-linecap: round; stroke-linejoin: round;
+
+#mg-perfectback.pb-size-note p { font-size: 13px; line-height: 1.65; color: #41614E;
+
+/* RECOMENDACIONES DE USO */
+
+#mg-perfectback.pb-care { border-top: 1px solid var(--pb-border); padding-top: 24px; margin-top: 32px; display: flex; align-items: flex-start; gap: 14px;
+
+#mg-perfectback.pb-care svg { flex: 0 0 24px; width: 24px; height: 24px; margin-top: 2px; fill: none; stroke: var(--pb-green); stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round;
+
+/* ANIMACIONES */
+
+#mg-perfectback.pb-ready.pb-reveal { opacity: 0; transform: translateY(14px); transition: opacity.65s ease, transform.65s cubic-bezier(.2,.65,.3,1);
+
+#mg-perfectback.pb-ready.pb-reveal.pb-visible { opacity: 1; transform: translateY(0);
+
+#mg-perfectback.pb-measure-line { stroke-dasharray: 190; stroke-dashoffset: 0;
+
+#mg-perfectback.pb-ready
+
+#mg-perfectback.pb-visible.pb-measure-line { animation: pbMeasureDraw 1.2s ease.3s both;
+
+@keyf</g:description>
       <g:link>https://milgenialuruguay.com/products/perfectback-corrector-de-postura-marca-wilma?variant=45250532639034</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/por.webp?v=1731084884</g:image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/Corrector-de-postura-img-2.webp?v=1731084887</g:additional_image_link>
@@ -8667,9 +8829,35 @@ Características:
       <g:mpn>1403-2</g:mpn>
       <g:condition>new</g:condition>
       <g:product_type>Otros (Bienestar)</g:product_type>
+      <g:color>var(--pb-green)</g:color>
       <g:size>Talle XL</g:size>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>Incluye</g:attribute_name><g:attribute_value>1 soporte de espalda Wilma PerfectBack</g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>XL</g:attribute_name><g:attribute_value>de 105 a 125 cm</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-perfectback * { box-sizing</g:attribute_name><g:attribute_value>border-box</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-perfectback p { margin</g:attribute_name><g:attribute_value>0; font-family: inherit</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-perfectback p { font-size</g:attribute_name><g:attribute_value>16px; font-weight: 400; color: var(--pb-muted); line-height: 1.7</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-perfectback.pb-green { color</g:attribute_name><g:attribute_value>var(--pb-green)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-perfectback.pb-section { margin-top</g:attribute_name><g:attribute_value>48px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-perfectback.pb-heading { text-align</g:attribute_name><g:attribute_value>center; max-width: 620px; margin: 0 auto</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-perfectback.pb-eyebrow</g:attribute_name><g:attribute_value>:before</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-perfectback.pb-benefit p { font-size</g:attribute_name><g:attribute_value>14px; line-height: 1.55</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>@media (hover</g:attribute_name><g:attribute_value>hover) {</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-perfectback.pb-benefit</g:attribute_name><g:attribute_value>hover { border-color: #ACCFB9; background: #F1F7F3</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-perfectback.pb-table tbody tr</g:attribute_name><g:attribute_value>last-child td { border-bottom: 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-perfectback.pb-care strong { display</g:attribute_name><g:attribute_value>block; font-weight: 700; font-size: 15px; margin-bottom: 5px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-perfectback.pb-care p { font-size</g:attribute_name><g:attribute_value>13px; line-height: 1.65</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.pb-reveal</g:attribute_name><g:attribute_value>not(.pb-visible).pb-measure-line { stroke-dashoffset: 190</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>@media (max-width</g:attribute_name><g:attribute_value>600px) {</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-perfectback { padding</g:attribute_name><g:attribute_value>38px 16px 48px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-perfectback h2 { font-size</g:attribute_name><g:attribute_value>30px; letter-spacing: -.8px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-perfectback h3 { font-size</g:attribute_name><g:attribute_value>25px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-perfectback.pb-media { margin-top</g:attribute_name><g:attribute_value>22px; border-radius: 12px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-perfectback.pb-benefit { padding</g:attribute_name><g:attribute_value>17px 15px; gap: 13px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-perfectback.pb-table td { padding</g:attribute_name><g:attribute_value>17px 10px; font-size: 16px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>@media (prefers-reduced-motion</g:attribute_name><g:attribute_value>reduce) {</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-perfectback.pb-reveal { opacity</g:attribute_name><g:attribute_value>1!important; transform: none!important; transition: none!important</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>'(prefers-reduced-motion</g:attribute_name><g:attribute_value>reduce)'</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>{ threshold</g:attribute_name><g:attribute_value>0.08, rootMargin: '0px 0px -15px 0px'</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>{ once</g:attribute_name><g:attribute_value>true }</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>'shopify</g:attribute_name><g:attribute_value>section:load', initPerfectBack</g:attribute_value></g:product_detail>
     </item>
     <item>
       <g:id>2053-0</g:id>
@@ -9373,7 +9561,7 @@ Características:
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/3_11b1edca-d31e-467c-87e8-399b2b7f0638.jpg?v=1752085753</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/4_b8fab687-8bda-492a-b60f-8d39b54cf2df.jpg?v=1752085753</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/lum-rec-3_6cddcb7b-3c68-4222-9266-fc2f0b6c3b2f.jpg?v=1752085753</g:additional_image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>990.00 UYU</g:price>
       <g:sale_price>711.00 UYU</g:sale_price>
       <g:brand>MilGenial Uruguay</g:brand>
@@ -16669,7 +16857,7 @@ Características:
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/info_cef01e7a-f7c6-48e0-bafe-78e0026b0594.png?v=1792426766</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/info2.png?v=1792426958</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/use_50de6a3d-b819-4653-a495-e05b5ec8de47.png?v=1792427341</g:additional_image_link>
-      <g:availability>out_of_stock</g:availability>
+      <g:availability>in_stock</g:availability>
       <g:price>1190.00 UYU</g:price>
       <g:sale_price>998.00 UYU</g:sale_price>
       <g:brand>MilGenial Uruguay</g:brand>
@@ -17213,7 +17401,7 @@ Características:
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/6_00c4101f-72f8-4ebf-a420-886f48656917.webp?v=1791619442</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/4_7f3a5604-92f5-47ac-a223-c9a4865fabe9.webp?v=1791619442</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/8_92c0f730-6576-4753-97d6-4d8b3f0e4d69.webp?v=1791619442</g:additional_image_link>
-      <g:availability>out_of_stock</g:availability>
+      <g:availability>in_stock</g:availability>
       <g:price>990.00 UYU</g:price>
       <g:sale_price>499.00 UYU</g:sale_price>
       <g:brand>MilGenial Uruguay</g:brand>
@@ -60243,7 +60431,7 @@ Medidas: 32 x 19 x 10 cm
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/masajeador-corporal-infrarrojo-chm-8028-masajeador-de-cuello-8028-almohada-ap_1.webp?v=1763649442</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/masajeador-corporal-infrarrojo-chm-8028-masajeador-de-cuello-8028-almohada-ap_2.webp?v=1763649442</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/masajeador-corporal-infrarrojo-chm-8028-masajeador-de-cuello-8028-almohada-ap.webp?v=1763649442</g:additional_image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>1390.00 UYU</g:price>
       <g:sale_price>990.00 UYU</g:sale_price>
       <g:brand>MilGenial Uruguay</g:brand>
@@ -62955,7 +63143,7 @@ Características:
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/Luces-solares-RGB-para-exteriores-l-mpara-LED-cambiante-de-tierra-para-c-sped-impermeable-IP65.webp?v=1760118383</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/var913-600x597.png?v=1760355946</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/var914.png?v=1760355970</g:additional_image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>1990.00 UYU</g:price>
       <g:sale_price>690.00 UYU</g:sale_price>
       <g:brand>Mil Genial Uruguay</g:brand>
@@ -103744,7 +103932,7 @@ Características:
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modo_uso2_5b78289b-7f29-4df2-a016-b6a96f27e8e9.png?v=1790360518</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/Modelo_uno2.png?v=1790347640</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/2_b83ed9d5-1019-4086-9657-113497d5738b.jpg?v=1778849499</g:additional_image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>1790.00 UYU</g:price>
       <g:sale_price>1490.00 UYU</g:sale_price>
       <g:brand>MilGenial Uruguay</g:brand>
@@ -150778,69 +150966,139 @@ RESPONSIVE
     <item>
       <g:id>1277-0</g:id>
       <g:title>Aceitero y Condimentero Oilspray con Aspersor MilGenial</g:title>
-      <g:description>.oilspray {
+      <g:description>.mg-oilspray {
 
 --green: #0D8B48;
 
 --text: #222222;
 
---muted: #626262; width: 100%; max-width: 850px; margin: 0 auto; font-family: 'Nunito', sans-serif; color: var(--text); box-sizing: border-box;
+--muted: #626262;
+
+--border: #E8E8E8; width: 100%; max-width: 900px; margin: 0 auto; font-family: 'Nunito', sans-serif; color: var(--text); box-sizing: border-box;
 
 }
 
-.oilspray-hero h2 { margin: 0 0 16px; font-size: clamp(27px, 4vw, 38px); font-weight: 600; line-height: 1.18; letter-spacing: -1.2px;
+.mg-oilspray *,
 
-.oilspray-hero p { max-width: 610px; margin: 0 auto; font-size: 16px; font-weight: 400; line-height: 1.7; color: var(--muted);
+.mg-oilspray h2,
 
-.oilspray-benefits h3 { max-width: 600px; margin: 0 auto 30px; text-align: center; font-size: clamp(23px, 3vw, 30px); line-height: 1.3; font-weight: 600; letter-spacing: -0.7px;
+.mg-oilspray h3,
 
-.oilspray-item { display: flex; align-items: flex-start; gap: 14px; padding: 19px 0; border-bottom: 1px solid #EAEAEA;
+.mg-oilspray h4,
 
-.oilspray-check { flex-shrink: 0; display: flex; align-items: center; justify-content: center; width: 27px; height: 27px; border-radius: 50%; background: #EAF6EF; color: var(--green);
+/* INTRODUCCIÓN */
 
-.oilspray-item h4 { margin: 0 0 5px; font-size: 16px; font-weight: 600; line-height: 1.4; color: var(--text);
+.mg-os-hero h2 { max-width: 740px; margin: 0 auto 20px; font-size: clamp(30px, 4.5vw, 42px); font-weight: 600; line-height: 1.18; letter-spacing: -1.2px;
 
-El toque justo para cada comida.
+.mg-oilspray.mg-os-question { max-width: 600px; margin: 0 auto 14px; font-size: 17px; font-weight: 500; line-height: 1.65; color: var(--text);
 
-Controlá la cantidad de aceite que utilizás y distribuí tus condimentos de manera uniforme con Oilspray de MilGenial.
+.mg-oilspray.mg-os-description { max-width: 620px; margin: 0 auto; font-size: 16px; line-height: 1.75; color: var(--muted);
 
---&gt;
+/* COMPARATIVA */
 
-Pequeños cambios que facilitan tu cocina.
+.mg-oilspray.mg-os-comparison { position: relative; display: block; width: calc(100% - 40px); max-width: 780px; height: auto; margin: 0 auto; padding: 0; border: 0; border-radius: 14px; overflow: hidden; background: transparent; box-shadow: none; isolation: isolate; line-height: 0;
 
-Mayor control de la cantidad
+.mg-oilspray.mg-os-comparison &gt; img { display: block; position: static; width: 100%; max-width: none; height: auto; min-height: 0; aspect-ratio: auto; margin: 0; padding: 0; border: 0; border-radius: 0; background: transparent; box-shadow: none; object-fit: fill;
 
-Agregá aceite sin necesidad de verterlo directamente desde la botella.
+/* INDICADORES TRANSLÚCIDOS */
 
-Distribución más uniforme
+.mg-os-indicator { position: absolute; display: grid; place-items: center; width: clamp(38px, 7vw, 56px); height: clamp(38px, 7vw, 56px); border-radius: 50%; z-index: 2; pointer-events: none;
 
-Rociá tus alimentos sin concentrar todo el aceite en un mismo lugar.
+-webkit-backdrop-filter: blur(9px); backdrop-filter: blur(9px); box-shadow: 0 3px 14px rgba(0,0,0,0.12); border: 1px solid rgba(255,255,255,0.65); opacity: 1; transform: scale(1);
 
-Versatilidad en cada preparación
+.mg-os-indicator svg { display: block; width: 52%; height: 52%; margin: 0; fill: none; stroke: currentColor; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round;
 
-Utilizalo para condimentar ensaladas, preparar alimentos en la freidora de aire o aceitar la sartén antes de cocinar.
+/* ESTADO PREVIO A LA ANIMACIÓN */
 
-Capacidad de 210 ml
+.mg-os-comparison.is-ready.mg-os-indicator { opacity: 0; transform: translateY(8px) scale(0.75);
 
-Un formato práctico para tener tus condimentos siempre a mano.
+/* ANIMACIÓN DE LA CRUZ */
 
-Características:
-- .oilspray * { box-sizing: border-box
-- .oilspray-hero { padding: 38px 20px 28px; text-align: center
-- .oilspray-highlight { color: var(--green)
-- .oilspray-video { width: 100%; max-width: 620px; margin: 0 auto; overflow: hidden; border-radius: 14px
-- .oilspray-video video { display: block; width: 100%; height: auto; object-fit: contain
-- .oilspray-benefits { padding: 44px 22px 30px
-- .oilspray-list { max-width: 620px; margin: 0 auto
-- .oilspray-item: last-child { border-bottom: none
-- .oilspray-check svg { width: 15px; height: 15px
-- .oilspray-item p { margin: 0; font-size: 15px; font-weight: 400; line-height: 1.65; color: var(--muted)
-- @media (max-width: 600px) {
-- .oilspray-hero h2 { font-size: 29px; letter-spacing: -0.8px
-- .oilspray-hero p { font-size: 15px
-- .oilspray-benefits h3 { margin-bottom: 18px; font-size: 25px
-- .oilspray-item { gap: 12px; padding: 16px 0
-- .oilspray-item p { font-size: 14px</g:description>
+.mg-os-comparison.is-ready.is-visible
+
+0.55s 0.25s cubic-bezier(0.22, 1, 0.36, 1) both;
+
+/* ANIMACIÓN DEL CHECK */
+
+0.75s 0.9s cubic-bezier(0.22, 1, 0.36, 1) both;
+
+@keyframes mgOsWrongAppear { from { opacity: 0; transform: translateY(8px) scale(0.75);
+
+@keyframes mgOsCorrectAppear {
+
+/* DIBUJADO DEL CHECK */
+
+.mg-os-indicator--correct svg path { stroke-dasharray: 30; stroke-dashoffset: 0;
+
+.mg-os-comparison.is-ready
+
+.mg-os-indicator--correct svg path { stroke-dashoffset: 30;
+
+.mg-os-indicator--correct svg path { animation: mgOsDrawCheck
+
+0.55s 1.1s ease both;
+
+@keyframes mgOsDrawCheck { to { stroke-dashoffset: 0;
+
+/* TEXTO DE LA COMPARATIVA */
+
+.mg-oilspray.mg-os-comparison-caption { max-width: 640px; margin: 0 auto; padding: 16px 24px 0; text-align: center; font-size: 14px; line-height: 1.65; color: var(--muted);
+
+/* BENEFICIOS */
+
+.mg-os-benefits h3 { max-width: 580px; margin: 0 auto 32px; text-align: center; font-size: clamp(25px, 3.5vw, 32px); font-weight: 600; line-height: 1.3; letter-spacing: -0.7px;
+
+.mg-os-benefit { display: flex; align-items: flex-start; gap: 18px; padding: 22px 0; border-bottom: 1px solid var(--border);
+
+.mg-os-benefit-icon { flex: 0 0 42px; width: 42px; height: 42px; display: grid; place-items: center; border-radius: 11px; background: #F0F7F3; color: var(--green);
+
+.mg-os-benefit-icon svg { display: block; width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 1.65; stroke-linecap: round; stroke-linejoin: round;
+
+.mg-os-benefit h4 { margin: 0 0 5px; font-size: 18px; font-weight: 600; line-height: 1.4; letter-spacing: -0.25px;
+
+/* CIERRE EMOCIONAL */
+
+.mg-os-closing h3 { max-width: 570px; margin: 0 auto 10px; font-size: clamp(24px, 3.3vw, 30px); font-weight: 600; line-height: 1.3; letter-spacing: -0.65px;
+
+/* ADAPTACIÓN A CELULARES */
+
+.mg-oilspray.mg-os-description { font-size: 15px; line-height: 1.7;
+
+.mg-oilspray.mg-os-comparison-caption { padding: 12px 16px 0; font-size: 12.5px;
+
+/* ACCESIBILIDAD */
+
+.mg-os-comparison.is-ready.mg-os-indicator,
+
+.mg-os-indicator--correct svg path { animation: none; stroke-dashoffset: 0;
+
+Todo el sabor, sin aceite de más.
+
+¿Cuántas veces quisiste agregar apenas un poco de aceite y terminaste poniendo más de lo necesario?
+
+Con Oilspray de MilGenial, vos decidís cuánto agregar. Su pulverización fina te permite distribuir el aceite de manera más uniforme sobre tus alimentos.
+
+Una aplicación más uniforme, sin concentrar todo el aceite en un solo lugar.
+
+Un pequeño cambio en tu forma de cocinar.
+
+Evitá los excesos.
+
+Agregá aceite poco a poco, sin necesidad de empapar tus preparaciones.
+
+Aprovechá cada gota.
+
+Distribuí el aceite sobre una superficie más amplia, sin concentrarlo en un solo lugar.
+
+Cociná a tu manera.
+
+Desde una ensalada rápida hasta tus recetas favoritas en la freidora de aire, la sartén o el horno.
+
+Tu aceite, siempre a mano.
+
+Rellená su recipiente transparente de
+
+210 ml con el aceite que utilizás habitu</g:description>
       <g:link>https://milgenialuruguay.com/products/aceitero-y-condimentero-con-aspersor-de-210ml?variant=45049621414202</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/portada_b258e426-c964-4221-b866-a37128deef88.png?v=1796823703</g:image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo2_9f3608d3-d33d-43ba-8b6f-df63ea30fe30.png?v=1796824753</g:additional_image_link>
@@ -150856,22 +151114,36 @@ Características:
       <g:condition>new</g:condition>
       <g:product_type>Utensillos</g:product_type>
       <g:color>var(--green)</g:color>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.oilspray * { box-sizing</g:attribute_name><g:attribute_value>border-box</g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.oilspray-hero { padding</g:attribute_name><g:attribute_value>38px 20px 28px; text-align: center</g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.oilspray-highlight { color</g:attribute_name><g:attribute_value>var(--green)</g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.oilspray-video { width</g:attribute_name><g:attribute_value>100%; max-width: 620px; margin: 0 auto; overflow: hidden; border-radius: 14px</g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.oilspray-video video { display</g:attribute_name><g:attribute_value>block; width: 100%; height: auto; object-fit: contain</g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.oilspray-benefits { padding</g:attribute_name><g:attribute_value>44px 22px 30px</g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.oilspray-list { max-width</g:attribute_name><g:attribute_value>620px; margin: 0 auto</g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.oilspray-item</g:attribute_name><g:attribute_value>last-child { border-bottom: none</g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.oilspray-check svg { width</g:attribute_name><g:attribute_value>15px; height: 15px</g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.oilspray-item p { margin</g:attribute_name><g:attribute_value>0; font-size: 15px; font-weight: 400; line-height: 1.65; color: var(--muted)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-oilspray *</g:attribute_name><g:attribute_value>:before</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-oilspray p { margin</g:attribute_name><g:attribute_value>0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-oilspray.mg-green { color</g:attribute_name><g:attribute_value>var(--green)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-os-hero { padding</g:attribute_name><g:attribute_value>48px 24px 30px; text-align: center</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>/* CRUZ</g:attribute_name><g:attribute_value>ABAJO A LA IZQUIERDA */</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-os-indicator--wrong { left</g:attribute_name><g:attribute_value>18px; bottom: 18px; color: #FFFFFF; background: rgba(190, 55, 55, 0.68)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>/* CHECK</g:attribute_name><g:attribute_value>ABAJO A LA DERECHA */</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-os-indicator--correct { right</g:attribute_name><g:attribute_value>18px; bottom: 18px; color: #FFFFFF; background: rgba(13, 139, 72, 0.76)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-os-indicator--wrong { animation</g:attribute_name><g:attribute_value>mgOsWrongAppear</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-os-indicator--correct { animation</g:attribute_name><g:attribute_value>mgOsCorrectAppear</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>} to { opacity</g:attribute_name><g:attribute_value>1; transform: translateY(0) scale(1)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>0% { opacity</g:attribute_name><g:attribute_value>0; transform: translateY(8px) scale(0.75)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>65% { opacity</g:attribute_name><g:attribute_value>1; transform: translateY(0) scale(1.12)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>100% { opacity</g:attribute_name><g:attribute_value>1; transform: translateY(0) scale(1)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-os-benefits { max-width</g:attribute_name><g:attribute_value>740px; margin: 0 auto; padding: 52px 24px 28px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-os-benefit</g:attribute_name><g:attribute_value>first-child { padding-top: 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-os-benefit-content { flex</g:attribute_name><g:attribute_value>1; min-width: 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-os-benefit p { font-size</g:attribute_name><g:attribute_value>15px; line-height: 1.7; color: var(--muted)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-os-closing { max-width</g:attribute_name><g:attribute_value>700px; margin: 16px auto 0; padding: 34px 24px 42px; text-align: center</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-os-closing p { font-size</g:attribute_name><g:attribute_value>16px; line-height: 1.65; color: var(--muted)</g:attribute_value></g:product_detail>
       <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>@media (max-width</g:attribute_name><g:attribute_value>600px) {</g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.oilspray-hero h2 { font-size</g:attribute_name><g:attribute_value>29px; letter-spacing: -0.8px</g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.oilspray-hero p { font-size</g:attribute_name><g:attribute_value>15px</g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.oilspray-benefits h3 { margin-bottom</g:attribute_name><g:attribute_value>18px; font-size: 25px</g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.oilspray-item { gap</g:attribute_name><g:attribute_value>12px; padding: 16px 0</g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.oilspray-item p { font-size</g:attribute_name><g:attribute_value>14px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-os-hero h2 { font-size</g:attribute_name><g:attribute_value>30px; letter-spacing: -0.85px; margin-bottom: 18px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-oilspray.mg-os-question { font-size</g:attribute_name><g:attribute_value>15px; margin-bottom: 12px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-oilspray.mg-os-comparison { width</g:attribute_name><g:attribute_value>calc(100% - 32px); border-radius: 10px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-os-indicator { width</g:attribute_name><g:attribute_value>36px; height: 36px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-os-benefits { padding</g:attribute_name><g:attribute_value>48px 16px 16px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-os-benefits h3 { font-size</g:attribute_name><g:attribute_value>26px; margin-bottom: 26px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-os-benefit { gap</g:attribute_name><g:attribute_value>13px; padding: 18px 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-os-benefit-icon { flex-basis</g:attribute_name><g:attribute_value>38px; width: 38px; height: 38px; border-radius: 10px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-os-benefit-icon svg { width</g:attribute_name><g:attribute_value>20px; height: 20px</g:attribute_value></g:product_detail>
     </item>
     <item>
       <g:id>1611-0</g:id>
@@ -158452,12 +158724,11 @@ Características:
 - { threshold: 0.15 }
 - } document.addEventListener('shopify: section:load', initDrenaje)</g:description>
       <g:link>https://milgenialuruguay.com/products/desodorizador-de-drenaje-ecoco-en-silicona?variant=45049609257274</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/cub.jpg?v=1731105045</g:image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/lan_1_76f855ab-ddce-4b25-b2ee-30bd3c4da07a.jpg?v=1752090595</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/lan_4_a2ff725b-a00c-40e4-a9ec-aa21d828f726.jpg?v=1752090595</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/lan_2_f5b4f4f0-cd46-44e3-90b4-a7c3eb39983a.jpg?v=1752090595</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/lan_3_9c7b8109-4dd3-4e5c-99d5-5b7757b88c6d.jpg?v=1752090595</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/deso02.webp?v=1747789638</g:additional_image_link>
+      <g:image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/portada_327e38fa-6a0c-4421-a3d4-467778e62ebd.png?v=1796824711</g:image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo3_14ea16c8-704a-4e3f-b487-ee6f7d63f9c6.png?v=1796824711</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo2_2f4538a8-64fb-4a8b-87f1-fb025654d4a8.png?v=1796824711</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo4_4eb8f581-0998-4a1b-a491-6ccd0da191fe.png?v=1796824711</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo1_bc00bb35-43c8-487f-b621-67c296aa06e3.png?v=1796824711</g:additional_image_link>
       <g:availability>in_stock</g:availability>
       <g:price>490.00 UYU</g:price>
       <g:sale_price>290.00 UYU</g:sale_price>
@@ -158831,27 +159102,128 @@ Porque es una solución práctica y de gran usabilidad, encontrarás un soporte 
     <item>
       <g:id>1389-0</g:id>
       <g:title>Cinta de Doble Faz Transparente Pegamucho de 5m Leisel</g:title>
-      <g:description>Repara y pega cualquier cualquier objeto con facilidad.
+      <g:description>.mg-pega {
 
-¡No es una cinta mas! Su resistencia y características la convierten en una cinta única, práctica y aliada del hogar.
+--mg-green: #0D8B48;
 
-✅ Reutilizable
+--mg-text: #222222;
 
-✅ Soporta 1kg
+--mg-muted: #666666;
 
-✅ A prueba de agua
+--mg-border: #E7EAE8; font-family: 'Nunito', sans-serif; color: var(--mg-text); max-width: 900px; margin: 0 auto; padding: 40px 24px; box-sizing: border-box;
 
-✅ Gran resistencia
+}
 
-✅ Doble Faz
+.mg-pega *,
 
-¿Por qué eligen tanto esta cinta?.
+/* Encabezado */
 
-Porque es ideal para reparar o colgar cosas en tu hogar. Este tipo de circustancias se presentan todo el tiempo y gracias a esta cinta podrás resolverlo.
+.mg-pega.mg-hero h2 { font-size: clamp(29px, 4.5vw, 43px); font-weight: 600; line-height: 1.17; letter-spacing: -1.4px; color: var(--mg-text); margin: 0 0 15px;
+
+.mg-pega.mg-hero p { font-size: 17px; font-weight: 400; line-height: 1.65; color: var(--mg-muted); max-width: 540px; margin: 0 auto;
+
+/* Video */
+
+.mg-pega.mg-video { position: relative; width: 100%; max-width: 490px; margin: 0 auto; aspect-ratio: 1 / 1; border-radius: 18px; overflow: hidden; background: #F4F5F4;
+
+.mg-pega.mg-video video { display: block; width: 100%; height: 100%; object-fit: cover; border: 0; pointer-events: none;
+
+/* Beneficios */
+
+.mg-pega.mg-section-title { font-size: clamp(24px, 3.5vw, 30px); font-weight: 600; letter-spacing: -0.7px; line-height: 1.25; text-align: center; color: var(--mg-text); margin: 0 0 30px;
+
+.mg-pega.mg-benefit { background: #F7F8F7; border: 1px solid #EEF0EE; border-radius: 16px; padding: 24px 22px; transition: border-color.3s ease, transform.3s ease, background.3s ease;
+
+.mg-pega.mg-icon { display: flex; align-items: center; justify-content: center; width: 42px; height: 42px; border-radius: 12px; background: #E6F2EB; color: var(--mg-green); margin-bottom: 15px;
+
+.mg-pega.mg-icon svg { width: 23px; height: 23px; fill: none; stroke: currentColor; stroke-width: 1.65; stroke-linecap: round; stroke-linejoin: round;
+
+.mg-pega.mg-benefit h3 { font-size: 17px; font-weight: 600; line-height: 1.35; letter-spacing: -0.2px; color: var(--mg-text); margin: 0 0 7px;
+
+/* Características */
+
+.mg-pega.mg-specs { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); max-width: 680px; margin: 34px auto 0; padding: 26px 0; border-top: 1px solid var(--mg-border); border-bottom: 1px solid var(--mg-border);
+
+.mg-pega.mg-spec { text-align: center; padding: 2px 10px; display: flex; flex-direction: column; justify-content: center; align-items: center; gap: 5px;
+
+.mg-pega.mg-spec-value { font-size: clamp(19px, 3vw, 27px); font-weight: 600; letter-spacing: -0.7px; line-height: 1.2; color: var(--mg-green);
+
+/* Animaciones */
+
+.mg-pega.mg-ready.mg-reveal { opacity: 0; transform: translateY(16px); transition: opacity.65s ease, transform.65s cubic-bezier(.2,.7,.2,1); transition-delay: var(--mg-delay, 0s);
+
+.mg-pega.mg-ready.mg-reveal.mg-visible { opacity: 1; transform: translateY(0);
+
+/* Mobile */
+
+.mg-pega.mg-ready.mg-reveal { animation: none!important; transition: none!important; opacity: 1!important; transform: none!important;
+
+No todo necesita un tornillo.
+
+Fijá, organizá y solucioná pequeños problemas del hogar sin complicarte con herramientas.
+
+Una cinta. Muchas soluciones.
+
+Fijá sin perforar
+
+Colocá objetos livianos sin hacer agujeros innecesarios en superficies compatibles.
+
+Terminaciones discretas
+
+Su diseño transparente ayuda a mantener una fijación limpia y poco visible.
+
+Volvé a utilizarla
+
+Aprovechá nuevamente la cinta en lugar de descartarla después de un solo uso.
+
+Resistente al agua
+
+También podés utilizarla en superficies compatibles de la cocina y el baño.
+
+5 m
+
+De longitud
+
+Doble faz
+
+Adhesiva
+
+Leisel
+
+Marca
+
+(function () { document.querySelectorAll('.mg-pega').forEach(function (section) { if (section.dataset.initialized === 'true') return; section.dataset.initialized = 'true'; const video = section.querySelector('video'); if (video) { video.muted = true; video.defaultMuted = true; video.controls = false; video.loop = true; video.playsInline = true; const playVideo = function () { const playback = video.play(); if (playback &amp;&amp; typeof playback.catch === 'function') { playback.catch(function () {});
+
+}; if ('IntersectionObserver' in window) { const videoObserver = new IntersectionObserver( function (entries) { entries.forEach(function (entry) { if (entry.isIntersecting) { playVideo();
+
+} else { video.pause();
+
+});
+
+},
+
+); videoObserver.observe(video);
+
+} else { playVideo();
+
+} const reducedMotion = window.matchMedia(
+
+).matches; if ('IntersectionObserver' in window &amp;&amp;!reducedMotion) { section.classList.add('mg-ready'); const revealObserver = new IntersectionObserver( function (entries) { entries.forEach(function (entry) { if (entry.isIntersecting) { entry.target.classList.add('mg-visible'); revealObserver.unobserve(entry.target);
+
+); section.querySelectorAll('.mg-reveal').forEach( function (element) { revealObserver.observe(element);
+
+);
+
+})();
 
 Características:
-- Beneficios: 
-- ☑️ Medidas: 13,5 cm de diámetro</g:description>
+- .mg-pega *: :before
+- .mg-pega.mg-hero { text-align: center; margin-bottom: 30px
+- .mg-pega.mg-hero h2 span { color: var(--mg-green)
+- .mg-pega.mg-benefits { max-width: 680px; margin: 52px auto 0
+- .mg-pega.mg-benefit-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px
+- @media (hover: hover) {
+- .mg-pega.mg-benefit: hover { transform: translateY(-3px);</g:description>
       <g:link>https://milgenialuruguay.com/products/cinta-pega-mucho-5m-marca-leisel?variant=45180048605498</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/portada-leisel-2.jpg?v=1731083429</g:image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/IMG_3306.jpg?v=1731083432</g:additional_image_link>
@@ -158870,8 +159242,35 @@ Características:
       <g:mpn>1389-0</g:mpn>
       <g:condition>new</g:condition>
       <g:product_type>Cintas y pegamento</g:product_type>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>Beneficios</g:attribute_name><g:attribute_value></g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>☑️ Medidas</g:attribute_name><g:attribute_value>13,5 cm de diámetro</g:attribute_value></g:product_detail>
+      <g:color>var(--mg-green)</g:color>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-pega *</g:attribute_name><g:attribute_value>:before</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-pega.mg-hero { text-align</g:attribute_name><g:attribute_value>center; margin-bottom: 30px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-pega.mg-hero h2 span { color</g:attribute_name><g:attribute_value>var(--mg-green)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-pega.mg-benefits { max-width</g:attribute_name><g:attribute_value>680px; margin: 52px auto 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-pega.mg-benefit-grid { display</g:attribute_name><g:attribute_value>grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>@media (hover</g:attribute_name><g:attribute_value>hover) {</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-pega.mg-benefit</g:attribute_name><g:attribute_value>hover { transform: translateY(-3px); border-color: #C7E3D3; background: #F4F8F5</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-pega.mg-benefit p { font-size</g:attribute_name><g:attribute_value>14px; font-weight: 400; line-height: 1.65; color: var(--mg-muted); margin: 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-pega.mg-spec +.mg-spec { border-left</g:attribute_name><g:attribute_value>1px solid var(--mg-border)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-pega.mg-spec-label { font-size</g:attribute_name><g:attribute_value>13px; font-weight: 400; color: var(--mg-muted); line-height: 1.4</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>@media (max-width</g:attribute_name><g:attribute_value>600px) {</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-pega { padding</g:attribute_name><g:attribute_value>38px 16px 48px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-pega.mg-hero { margin-bottom</g:attribute_name><g:attribute_value>24px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-pega.mg-hero h2 { font-size</g:attribute_name><g:attribute_value>31px; letter-spacing: -0.9px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-pega.mg-hero p { font-size</g:attribute_name><g:attribute_value>15px; line-height: 1.6</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-pega.mg-video { border-radius</g:attribute_name><g:attribute_value>14px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-pega.mg-benefits { margin-top</g:attribute_name><g:attribute_value>38px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-pega.mg-section-title { font-size</g:attribute_name><g:attribute_value>25px; margin-bottom: 22px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-pega.mg-benefit-grid { gap</g:attribute_name><g:attribute_value>10px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-pega.mg-benefit { padding</g:attribute_name><g:attribute_value>18px 14px; border-radius: 13px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-pega.mg-benefit h3 { font-size</g:attribute_name><g:attribute_value>15px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-pega.mg-icon { width</g:attribute_name><g:attribute_value>37px; height: 37px; margin-bottom: 12px; border-radius: 10px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-pega.mg-icon svg { width</g:attribute_name><g:attribute_value>21px; height: 21px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-pega.mg-specs { margin-top</g:attribute_name><g:attribute_value>26px; padding: 21px 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-pega.mg-spec-value { font-size</g:attribute_name><g:attribute_value>20px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>@media (prefers-reduced-motion</g:attribute_name><g:attribute_value>reduce) {</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>{ threshold</g:attribute_name><g:attribute_value>0.15 }</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>'(prefers-reduced-motion</g:attribute_name><g:attribute_value>reduce)'</g:attribute_value></g:product_detail>
     </item>
     <item>
       <g:id>720-1</g:id>
