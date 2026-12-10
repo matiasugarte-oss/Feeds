@@ -8,40 +8,138 @@
       <g:id>2142-1</g:id>
       <g:item_group_id>9723374698810</g:item_group_id>
       <g:title>Burbujero Automatico Rocket - Azul</g:title>
-      <g:description>Diviértete con burbujas sin limites 🫧.
+      <g:description>.rocket-landing {
 
-Este burbujero no cuenta con plato, lo que significa que su funcionamiento es automático. ¡Aprieta el gatillo y diviértete!
+--rocket-green: #0D8B48;
 
-✅ Automática
+--rocket-dark: #222222;
 
-✅ Material ABS
+--rocket-gray: #646464; font-family: 'Fredoka', sans-serif; color: var(--rocket-dark); background: #ffffff; max-width: 780px; margin: 0 auto; padding: 38px 24px 48px; box-sizing: border-box; font-weight: 400;
 
-✅ A prueba de fugas
+-webkit-font-smoothing: antialiased;
 
-✅ 8 orificios de salida
+}
 
-✅ Mas de +5000 burbujas por minuto
+/* ENCABEZADO */
 
-¿Por qué es la preferida de niños y padres?.
+.rocket-landing.rocket-title { font-family: inherit; font-size: clamp(28px, 4.5vw, 40px); font-weight: 500; letter-spacing: -0.7px; line-height: 1.15; color: var(--rocket-dark); margin: 0 0 16px;
 
-Porque brinda un entretenimiento constante y no es necesario cargar en un plato, volviéndola mas practica y fácil de usar para los niños y mas segura para que los padres estén mas tranquilos.
+.rocket-landing.rocket-title span { display: block; color: var(--rocket-green);
 
-☑️Funciona con 4 pilas AA (no incluidas)
+.rocket-landing.rocket-intro { max-width: 590px; margin: 0 auto; font-size: 17px; font-weight: 400; line-height: 1.65; color: var(--rocket-gray);
 
-Características:
-- Beneficios: 
-- ☑️ Diseño: sin rebarba o filos peligrosos, material no tóxico
-- Medidas: 
-- Incluye: 1 Burbujero y una recarga de liquido</g:description>
+/* VIDEO ANIMADO */
+
+.rocket-landing.rocket-media { width: 100%; max-width: 540px; margin: 0 auto 34px; overflow: hidden; border-radius: 18px; background: #ffffff;
+
+.rocket-landing.rocket-media img { display: block; width: 100%; height: auto; margin: 0; border: 0;
+
+/* DESCRIPCIÓN */
+
+.rocket-landing.rocket-description { text-align: center; max-width: 580px; margin: 0 auto 36px;
+
+.rocket-landing.rocket-subtitle { font-family: inherit; font-size: clamp(23px, 3.5vw, 29px); line-height: 1.25; font-weight: 500; letter-spacing: -0.4px; margin: 0 0 12px; color: var(--rocket-dark);
+
+.rocket-landing.rocket-subtitle span { color: var(--rocket-green);
+
+.rocket-landing.rocket-description p { font-size: 16px; line-height: 1.65; color: var(--rocket-gray); margin: 0;
+
+/* BENEFICIOS */
+
+.rocket-landing.rocket-benefits { max-width: 600px; margin: 0 auto 36px; display: flex; flex-direction: column;
+
+.rocket-landing.rocket-benefit { display: flex; align-items: flex-start; gap: 16px; padding: 19px 0; border-bottom: 1px solid #eeeeee;
+
+.rocket-landing.rocket-icon { flex: 0 0 44px; width: 44px; height: 44px; display: flex; align-items: center; justify-content: center; background: #edf7f1; color: var(--rocket-green); border-radius: 13px;
+
+.rocket-landing.rocket-icon svg { width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round;
+
+.rocket-landing.rocket-benefit-content { flex: 1; padding-top: 1px;
+
+.rocket-landing.rocket-benefit h3 { font-family: inherit; font-size: 18px; font-weight: 500; line-height: 1.3; margin: 0 0 5px; color: var(--rocket-dark);
+
+.rocket-landing.rocket-benefit p { font-size: 15px; line-height: 1.55; color: var(--rocket-gray); margin: 0;
+
+/* CARACTERÍSTICAS */
+
+.rocket-landing.rocket-specs { background: #f7f8f7; border-radius: 18px; padding: 26px; max-width: 600px; margin: 0 auto;
+
+.rocket-landing.rocket-specs h2 { font-family: inherit; font-size: 24px; font-weight: 500; text-align: center; letter-spacing: -0.4px; line-height: 1.25; margin: 0 0 22px; color: var(--rocket-dark);
+
+.rocket-landing.rocket-spec-row { display: flex; justify-content: space-between; align-items: flex-start; gap: 20px; padding: 13px 0; font-size: 15px; line-height: 1.5; border-bottom: 1px solid #e5e8e5;
+
+.rocket-landing.rocket-spec-label { color: var(--rocket-gray);
+
+.rocket-landing.rocket-spec-value { color: var(--rocket-dark); text-align: right; font-weight: 500;
+
+/* ANIMACIONES */
+
+.rocket-landing.rocket-reveal.is-pending { opacity: 0; transform: translateY(14px); transition: opacity 0.55s ease, transform 0.55s ease;
+
+.rocket-landing.rocket-reveal.is-visible { opacity: 1; transform: translateY(0);
+
+/* MOBILE */
+
+.rocket-landing.rocket-media { border-radius: 14px; margin-bottom: 28px;
+
+.rocket-landing.rocket-benefit h3 { font-size: 17px;
+
+.rocket-landing.rocket-spec-row { font-size: 14px; gap: 14px;
+
+.rocket-landing.rocket-reveal.is-pending,
+
+.rocket-landing.rocket-reveal.is-visible { opacity: 1; transform: none; transition: none;
+
+Llená el aire de burbujas.
+
+Y sus tardes de diversión.
+
+Convertí cualquier tarde en un momento de diversión con Rocket, el burbujero automático que llena el aire de burbujas con solo presionar el gatillo.
+
+Más burbujas. Menos interrupciones.
+
+Sin platos ni necesidad de sumergirlo constantemente en líquido. Solo apretar el gatillo y seguir disfrutando de la diversión.
+
+Una lluvia de burbujas
+
+Sus 8 orificios generan múltiples burbujas simultáneamente para hacer el juego todavía más divertido.
+
+Sin necesidad de platos
+
+Su sistema automático evita tener que sumergir el burbujero en líquido a cada momento.
+
+Tan fácil como apretar y jugar
+
+Con solo presionar el gatillo, comienza a producir burbujas automáticamente.
+
+Más momentos lejos de las pantallas
+
+Una alternativa divertida para disfrutar tardes al aire libre, cumpleaños y momentos en familia.
+
+Funcionamiento Automático
+
+Salidas de burbujas 8 orificios
+
+Material ABS
+
+Alimentación 4 pilas AA (no incluidas)
+
+Colores Azul y rosa
+
+Incluye Burbujero y recarga de líquido
+
+(function () { if (!('IntersectionObserver' in window)) return; if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) { return;
+
+} var elements = document.querySelec</g:description>
       <g:link>https://milgenialuruguay.com/products/burbujero-automatico-rocket?variant=50173219799354</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/1_f0f65cf7-4c0d-4954-a331-9d0c930a362c.jpg?v=1731523029</g:image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/71wLd9jFl2L._AC_SL1500.jpg?v=1735657403</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/2_63e6ae1c-aa37-420c-881f-d8ba3b19148b.jpg?v=1731523029</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/4_949876cd-706e-464c-a23a-b6b5902e4556.jpg?v=1735657323</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/5_e3287b77-e398-4de2-a710-ac575f13ed1f.jpg?v=1735657323</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/7_8c44ef4c-4f52-414e-a68c-dbe410ff18f1.jpg?v=1735657323</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/8_c01f3b1e-56db-40dc-af19-121938ad66e4.jpg?v=1735657323</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/9_4b6d3841-4f14-471d-9b14-2c7546fac54b.jpg?v=1735657323</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/71wLd9jFl2L._AC_SL1500.jpg?v=1735657403</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/3_00ee163b-6dae-4823-abed-fe1754cd3896.jpg?v=1735657403</g:additional_image_link>
       <g:availability>in_stock</g:availability>
       <g:price>1390.00 UYU</g:price>
@@ -53,40 +151,146 @@ Características:
       <g:product_type>Juguetes</g:product_type>
       <g:age_group>kids</g:age_group>
       <g:color>Azul</g:color>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>Beneficios</g:attribute_name><g:attribute_value></g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>☑️ Diseño</g:attribute_name><g:attribute_value>sin rebarba o filos peligrosos, material no tóxico</g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>Medidas</g:attribute_name><g:attribute_value></g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>Incluye</g:attribute_name><g:attribute_value>1 Burbujero y una recarga de liquido</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>@import url('https</g:attribute_name><g:attribute_value>//fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600&amp;display=swap')</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.rocket-landing * { box-sizing</g:attribute_name><g:attribute_value>border-box</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.rocket-landing.rocket-hero { text-align</g:attribute_name><g:attribute_value>center; margin-bottom: 28px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.rocket-landing.rocket-benefit</g:attribute_name><g:attribute_value>last-child { border-bottom: 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.rocket-landing.rocket-spec-row</g:attribute_name><g:attribute_value>last-child { border-bottom: 0; padding-bottom: 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>@media (max-width</g:attribute_name><g:attribute_value>600px) {</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.rocket-landing { padding</g:attribute_name><g:attribute_value>38px 16px 48px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.rocket-landing.rocket-intro { font-size</g:attribute_name><g:attribute_value>16px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.rocket-landing.rocket-benefit { gap</g:attribute_name><g:attribute_value>13px; padding: 17px 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.rocket-landing.rocket-specs { padding</g:attribute_name><g:attribute_value>22px 18px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>@media (prefers-reduced-motion</g:attribute_name><g:attribute_value>reduce) {</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>{ threshold</g:attribute_name><g:attribute_value>0.08</g:attribute_value></g:product_detail>
     </item>
     <item>
       <g:id>2142-2</g:id>
       <g:item_group_id>9723374698810</g:item_group_id>
       <g:title>Burbujero Automatico Rocket - Rosa</g:title>
-      <g:description>Diviértete con burbujas sin limites 🫧.
+      <g:description>.rocket-landing {
 
-Este burbujero no cuenta con plato, lo que significa que su funcionamiento es automático. ¡Aprieta el gatillo y diviértete!
+--rocket-green: #0D8B48;
 
-✅ Automática
+--rocket-dark: #222222;
 
-✅ Material ABS
+--rocket-gray: #646464; font-family: 'Fredoka', sans-serif; color: var(--rocket-dark); background: #ffffff; max-width: 780px; margin: 0 auto; padding: 38px 24px 48px; box-sizing: border-box; font-weight: 400;
 
-✅ A prueba de fugas
+-webkit-font-smoothing: antialiased;
 
-✅ 8 orificios de salida
+}
 
-✅ Mas de +5000 burbujas por minuto
+/* ENCABEZADO */
 
-¿Por qué es la preferida de niños y padres?.
+.rocket-landing.rocket-title { font-family: inherit; font-size: clamp(28px, 4.5vw, 40px); font-weight: 500; letter-spacing: -0.7px; line-height: 1.15; color: var(--rocket-dark); margin: 0 0 16px;
 
-Porque brinda un entretenimiento constante y no es necesario cargar en un plato, volviéndola mas practica y fácil de usar para los niños y mas segura para que los padres estén mas tranquilos.
+.rocket-landing.rocket-title span { display: block; color: var(--rocket-green);
 
-☑️Funciona con 4 pilas AA (no incluidas)
+.rocket-landing.rocket-intro { max-width: 590px; margin: 0 auto; font-size: 17px; font-weight: 400; line-height: 1.65; color: var(--rocket-gray);
 
-Características:
-- Beneficios: 
-- ☑️ Diseño: sin rebarba o filos peligrosos, material no tóxico
-- Medidas: 
-- Incluye: 1 Burbujero y una recarga de liquido</g:description>
+/* VIDEO ANIMADO */
+
+.rocket-landing.rocket-media { width: 100%; max-width: 540px; margin: 0 auto 34px; overflow: hidden; border-radius: 18px; background: #ffffff;
+
+.rocket-landing.rocket-media img { display: block; width: 100%; height: auto; margin: 0; border: 0;
+
+/* DESCRIPCIÓN */
+
+.rocket-landing.rocket-description { text-align: center; max-width: 580px; margin: 0 auto 36px;
+
+.rocket-landing.rocket-subtitle { font-family: inherit; font-size: clamp(23px, 3.5vw, 29px); line-height: 1.25; font-weight: 500; letter-spacing: -0.4px; margin: 0 0 12px; color: var(--rocket-dark);
+
+.rocket-landing.rocket-subtitle span { color: var(--rocket-green);
+
+.rocket-landing.rocket-description p { font-size: 16px; line-height: 1.65; color: var(--rocket-gray); margin: 0;
+
+/* BENEFICIOS */
+
+.rocket-landing.rocket-benefits { max-width: 600px; margin: 0 auto 36px; display: flex; flex-direction: column;
+
+.rocket-landing.rocket-benefit { display: flex; align-items: flex-start; gap: 16px; padding: 19px 0; border-bottom: 1px solid #eeeeee;
+
+.rocket-landing.rocket-icon { flex: 0 0 44px; width: 44px; height: 44px; display: flex; align-items: center; justify-content: center; background: #edf7f1; color: var(--rocket-green); border-radius: 13px;
+
+.rocket-landing.rocket-icon svg { width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round;
+
+.rocket-landing.rocket-benefit-content { flex: 1; padding-top: 1px;
+
+.rocket-landing.rocket-benefit h3 { font-family: inherit; font-size: 18px; font-weight: 500; line-height: 1.3; margin: 0 0 5px; color: var(--rocket-dark);
+
+.rocket-landing.rocket-benefit p { font-size: 15px; line-height: 1.55; color: var(--rocket-gray); margin: 0;
+
+/* CARACTERÍSTICAS */
+
+.rocket-landing.rocket-specs { background: #f7f8f7; border-radius: 18px; padding: 26px; max-width: 600px; margin: 0 auto;
+
+.rocket-landing.rocket-specs h2 { font-family: inherit; font-size: 24px; font-weight: 500; text-align: center; letter-spacing: -0.4px; line-height: 1.25; margin: 0 0 22px; color: var(--rocket-dark);
+
+.rocket-landing.rocket-spec-row { display: flex; justify-content: space-between; align-items: flex-start; gap: 20px; padding: 13px 0; font-size: 15px; line-height: 1.5; border-bottom: 1px solid #e5e8e5;
+
+.rocket-landing.rocket-spec-label { color: var(--rocket-gray);
+
+.rocket-landing.rocket-spec-value { color: var(--rocket-dark); text-align: right; font-weight: 500;
+
+/* ANIMACIONES */
+
+.rocket-landing.rocket-reveal.is-pending { opacity: 0; transform: translateY(14px); transition: opacity 0.55s ease, transform 0.55s ease;
+
+.rocket-landing.rocket-reveal.is-visible { opacity: 1; transform: translateY(0);
+
+/* MOBILE */
+
+.rocket-landing.rocket-media { border-radius: 14px; margin-bottom: 28px;
+
+.rocket-landing.rocket-benefit h3 { font-size: 17px;
+
+.rocket-landing.rocket-spec-row { font-size: 14px; gap: 14px;
+
+.rocket-landing.rocket-reveal.is-pending,
+
+.rocket-landing.rocket-reveal.is-visible { opacity: 1; transform: none; transition: none;
+
+Llená el aire de burbujas.
+
+Y sus tardes de diversión.
+
+Convertí cualquier tarde en un momento de diversión con Rocket, el burbujero automático que llena el aire de burbujas con solo presionar el gatillo.
+
+Más burbujas. Menos interrupciones.
+
+Sin platos ni necesidad de sumergirlo constantemente en líquido. Solo apretar el gatillo y seguir disfrutando de la diversión.
+
+Una lluvia de burbujas
+
+Sus 8 orificios generan múltiples burbujas simultáneamente para hacer el juego todavía más divertido.
+
+Sin necesidad de platos
+
+Su sistema automático evita tener que sumergir el burbujero en líquido a cada momento.
+
+Tan fácil como apretar y jugar
+
+Con solo presionar el gatillo, comienza a producir burbujas automáticamente.
+
+Más momentos lejos de las pantallas
+
+Una alternativa divertida para disfrutar tardes al aire libre, cumpleaños y momentos en familia.
+
+Funcionamiento Automático
+
+Salidas de burbujas 8 orificios
+
+Material ABS
+
+Alimentación 4 pilas AA (no incluidas)
+
+Colores Azul y rosa
+
+Incluye Burbujero y recarga de líquido
+
+(function () { if (!('IntersectionObserver' in window)) return; if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) { return;
+
+} var elements = document.querySelec</g:description>
       <g:link>https://milgenialuruguay.com/products/burbujero-automatico-rocket?variant=50173219930426</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/71wLd9jFl2L._AC_SL1500.jpg?v=1735657403</g:image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/1_f0f65cf7-4c0d-4954-a331-9d0c930a362c.jpg?v=1731523029</g:additional_image_link>
@@ -107,10 +311,18 @@ Características:
       <g:product_type>Juguetes</g:product_type>
       <g:age_group>kids</g:age_group>
       <g:color>Rosa</g:color>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>Beneficios</g:attribute_name><g:attribute_value></g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>☑️ Diseño</g:attribute_name><g:attribute_value>sin rebarba o filos peligrosos, material no tóxico</g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>Medidas</g:attribute_name><g:attribute_value></g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>Incluye</g:attribute_name><g:attribute_value>1 Burbujero y una recarga de liquido</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>@import url('https</g:attribute_name><g:attribute_value>//fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600&amp;display=swap')</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.rocket-landing * { box-sizing</g:attribute_name><g:attribute_value>border-box</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.rocket-landing.rocket-hero { text-align</g:attribute_name><g:attribute_value>center; margin-bottom: 28px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.rocket-landing.rocket-benefit</g:attribute_name><g:attribute_value>last-child { border-bottom: 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.rocket-landing.rocket-spec-row</g:attribute_name><g:attribute_value>last-child { border-bottom: 0; padding-bottom: 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>@media (max-width</g:attribute_name><g:attribute_value>600px) {</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.rocket-landing { padding</g:attribute_name><g:attribute_value>38px 16px 48px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.rocket-landing.rocket-intro { font-size</g:attribute_name><g:attribute_value>16px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.rocket-landing.rocket-benefit { gap</g:attribute_name><g:attribute_value>13px; padding: 17px 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.rocket-landing.rocket-specs { padding</g:attribute_name><g:attribute_value>22px 18px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>@media (prefers-reduced-motion</g:attribute_name><g:attribute_value>reduce) {</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>{ threshold</g:attribute_name><g:attribute_value>0.08</g:attribute_value></g:product_detail>
     </item>
     <item>
       <g:id>3085-0</g:id>
@@ -45743,7 +45955,7 @@ Características:
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/6_11zon_3_427368b5-9211-463b-b4c7-ac777dd45801.webp?v=1769539374</g:additional_image_link>
       <g:availability>in_stock</g:availability>
       <g:price>1490.00 UYU</g:price>
-      <g:sale_price>690.00 UYU</g:sale_price>
+      <g:sale_price>890.00 UYU</g:sale_price>
       <g:brand>MilGenial Uruguay</g:brand>
       <g:mpn>2926-0</g:mpn>
       <g:condition>new</g:condition>
@@ -71514,6 +71726,7 @@ Características:
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo1_3c9c7445-f548-4807-893a-d3b0b0b5198d.png?v=1795446588</g:additional_image_link>
       <g:availability>in_stock</g:availability>
       <g:price>1790.00 UYU</g:price>
+      <g:sale_price>1390.00 UYU</g:sale_price>
       <g:brand>MilGenial Uruguay</g:brand>
       <g:gtin>8900202466678</g:gtin>
       <g:mpn>1677-0</g:mpn>
@@ -85217,17 +85430,11 @@ A partir de 3 años
 
 (function () { function initLaberinto() { document.querySelectorAll('.mg-laberinto').forEach(function (root) { if (root.dataset.initialized === 'true') return; root.dataset.initialized = 'true'; var video = root.querySelector('.mg-video'); if (video) { video.muted = true; video.defaultMuted = true; video.controls = false; video.loop = true; video.playsInline = true; var playback = video.play(); if (playb</g:description>
       <g:link>https://milgenialuruguay.com/products/juego-tablero-laberinto-magnetico-en-madera?variant=51351991910714</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/porte-1_2bfb28a5-44b6-46bd-9244-bf689d98665f.jpg?v=1752165266</g:image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/porte-2_6e37d8ce-2ef0-4e92-9223-4ec5135179d8.jpg?v=1752165266</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/porte-3_6712fb8f-966c-4711-b016-0629340a2c7a.jpg?v=1752165266</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/porte-4_e83f4465-c43a-427a-8596-ecd500fb9bc3.jpg?v=1752165266</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/porte-1_1599de42-a5d4-40ee-8cf8-541d8603c933.jpg?v=1752179534</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/porte-2_a29f5bea-e66f-470d-b9f8-8d6b7056a423.jpg?v=1752179534</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/porte-3_ba49d383-7211-4e8c-a79a-3db16f22e12f.jpg?v=1752179534</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/porte-4_adfad383-6ff4-4ff5-bdee-111a4dc4b1dd.jpg?v=1752179534</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/porte-1_d427c85a-4aac-4680-a1fa-10f1042fbea4.jpg?v=1749224722</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/porte-2_4b8e10d8-af46-462d-ac7c-c7368daca66a.jpg?v=1749224722</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/porte-3.jpg?v=1749224722</g:additional_image_link>
+      <g:image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/portada_ee7e0fa8-a5eb-4ad7-aabb-e9d47546c608.png?v=1796924314</g:image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo2_e83a525a-80d3-4e4d-b73a-c802ea6dc4e2.png?v=1796924314</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo3_1ab9805a-b9a3-4379-a96e-e78a890f1eba.png?v=1796924314</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo4_306e1188-242a-4159-9e82-fc2485897dc1.png?v=1796924315</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo1_941b0c67-87c1-4c7d-abde-1221f096de41.png?v=1796924314</g:additional_image_link>
       <g:availability>in_stock</g:availability>
       <g:price>1490.00 UYU</g:price>
       <g:sale_price>1390.00 UYU</g:sale_price>
@@ -119998,21 +120205,135 @@ Características:
       <g:id>2133-1</g:id>
       <g:item_group_id>9717298561338</g:item_group_id>
       <g:title>Triciclo Monopatin 3 en 1 con Pedales - Naranja</g:title>
-      <g:description>Diversión 3 en 1 para los niños 😍.
+      <g:description>@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600&amp;family=Nunito:wght@400;500;600;700&amp;display=swap');
 
-Este Triciclo Monopatín es muy versátil y maleable para adaptarlo de 3 maneras diferentes. Esto permite que sea adaptado para brindar una mayor comodidad a los niños.
+#mg-triciclo {
 
-✅ Materiales resistentes
+--mg-green: #0D8B48;
 
-✅ Funcionalidad 3 en 1
+--mg-dark: #222222;
 
-✅ Fácil de armar
+--mg-gray: #606060;
 
-¿Por qué lo eligen tanto los papis?.
+--mg-light: #f6f7f6;
 
-Porque prácticamente están comprando un solo elemento que se adapta en altura, comodidad y funcionalidad de muchas maneras. Los niños suelen aburrirse mas rápido, este Triciclo Monopatín le ofrece muchas alternativas y diversión.
+--mg-border: #e8ebe9; max-width: 920px; margin: 0 auto; padding: 36px 24px; background: #ffffff; color: var(--mg-dark); font-family: 'Nunito', sans-serif; box-sizing: border-box;
 
-Importante: la caja de este artículo es genérica, por lo cual no representa el diseño original, no incluye el manubrio de empuje trasero para direccionar el triciclo.</g:description>
+-webkit-font-smoothing: antialiased;
+
+}
+
+#mg-triciclo *,
+
+#mg-triciclo h2,
+
+#mg-triciclo h3,
+
+/* ENCABEZADO */
+
+#mg-triciclo.mg-hero-title { font-family: 'Fredoka', sans-serif; font-size: clamp(30px, 4.5vw, 44px); font-weight: 500; line-height: 1.15; letter-spacing: -0.6px; color: var(--mg-dark); margin-bottom: 18px;
+
+#mg-triciclo.mg-hero-description { max-width: 620px; margin: 0 auto; font-size: 17px; font-weight: 400; line-height: 1.75; color: var(--mg-gray);
+
+/* VIDEO DEMOSTRATIVO */
+
+#mg-triciclo.mg-media { max-width: 680px; margin: 30px auto 0; overflow: hidden; border-radius: 16px; background: var(--mg-light);
+
+/* SEGUNDO ARGUMENTO COMERCIAL */
+
+#mg-triciclo.mg-section-title { font-family: 'Fredoka', sans-serif; font-size: clamp(26px, 3.5vw, 34px); font-weight: 500; line-height: 1.2; letter-spacing: -0.3px; color: var(--mg-dark);
+
+#mg-triciclo.mg-versatility p { max-width: 570px; margin: 14px auto 0; color: var(--mg-gray); font-size: 16px; line-height: 1.75;
+
+/* BENEFICIOS */
+
+#mg-triciclo.mg-benefits-header { text-align: center; margin-bottom: 26px;
+
+#mg-triciclo.mg-benefit { display: grid; grid-template-columns: 52px minmax(0, 1fr); align-items: center; gap: 18px; padding: 21px 4px; border-bottom: 1px solid var(--mg-border);
+
+#mg-triciclo.mg-icon { width: 52px; height: 52px; display: flex; align-items: center; justify-content: center; background: #edf7f1; border-radius: 15px; color: var(--mg-green); transition: transform 0.3s ease, background 0.3s ease;
+
+#mg-triciclo.mg-icon svg { width: 27px; height: 27px; fill: none; stroke: currentColor; stroke-width: 1.65; stroke-linecap: round; stroke-linejoin: round;
+
+#mg-triciclo.mg-benefit h3 { font-family: 'Fredoka', sans-serif; font-weight: 500; font-size: 21px; line-height: 1.3; color: var(--mg-dark); margin-bottom: 4px;
+
+/* COLORES DISPONIBLES */
+
+#mg-triciclo.mg-colors { margin: 42px auto 0; padding: 26px 20px; max-width: 700px; border-radius: 16px; background: var(--mg-light); text-align: center;
+
+#mg-triciclo.mg-color-option { display: flex; flex-direction: column; align-items: center; gap: 9px; color: var(--mg-gray); font-size: 14px; font-weight: 600;
+
+#mg-triciclo.mg-swatch { width: 39px; height: 39px; border-radius: 50%; border: 3px solid #ffffff; box-shadow: 0 0 0 1px #dce2de;
+
+/* ACLARACIÓN */
+
+#mg-triciclo.mg-note { max-width: 700px; margin: 22px auto 0; display: flex; align-items: flex-start; justify-content: center; gap: 8px; color: #737373; font-size: 13px; line-height: 1.6;
+
+#mg-triciclo.mg-note svg { flex-shrink: 0; width: 17px; height: 17px; margin-top: 2px; fill: none; stroke: currentColor; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round;
+
+/* ANIMACIONES */
+
+#mg-triciclo.mg-js-ready.mg-reveal { opacity: 0; transform: translateY(18px); transition opacity 0.65s ease, transform 0.65s cubic-bezier(0.22, 1, 0.36, 1); transition-delay: var(--mg-delay, 0ms);
+
+#mg-triciclo.mg-js-ready.mg-reveal.mg-visible { opacity: 1; transform: translateY(0);
+
+/* VERSIÓN MÓVIL */
+
+#mg-triciclo.mg-hero-description { font-size: 15.5px; line-height: 1.7;
+
+#mg-triciclo.mg-section-title { font-size: 27px;
+
+#mg-triciclo.mg-versatility p { font-size: 15.5px;
+
+#mg-triciclo.mg-benefits-header { margin-bottom: 16px;
+
+#mg-triciclo.mg-benefit { grid-template-columns: 46px minmax(0, 1fr); gap: 13px; padding: 19px 0;
+
+#mg-triciclo.mg-js-ready.mg-reveal { opacity: 1; transform: none; transition: none;
+
+Sus aventuras crecen con ellos.
+
+Desde sus primeros paseos hasta descubrir nuevas formas de moverse, el Triciclo Monopatín 3 en 1 acompaña cada nueva aventura mientras gana confianza e independencia.
+
+Tres formas de jugar.
+
+Una sola compra.
+
+Cambiá su configuración a medida que descubre nuevas maneras de divertirse, sin tener que comprar un juguete diferente para cada etapa.
+
+Mucho más que un paseo.
+
+Diseño convertible 3 en 1
+
+Diferentes modalidades de juego para que pueda seguir disfrutando del mismo producto.
+
+Se adapta a su crecimiento
+
+Su altura ajustable permite adaptar el monopatín a medida que el niño crece.
+
+Aprende mientras juega
+
+Favorece el desarrollo del equilibrio, la coordinación y la confianza en sus movimientos.
+
+Más tiempo al aire libre
+
+Una invitación a dejar las pantallas de lado, salir a explorar y disfrutar del movimiento.
+
+Fácil de armar
+
+Un montaje sencillo para empezar a disfrutar de sus primeras aventuras.
+
+Su próxima aventura, en su color favorito.
+
+Naranja
+
+Celeste
+
+No incluye manubrio de empuje trasero.
+
+Utilizar bajo supervisión de un adulto.
+
+(function () { function initTriciclo() { const root = document.getElementById('mg-tri</g:description>
       <g:link>https://milgenialuruguay.com/products/triciclo-monopatin-2-en-1-con-pedales?variant=50145168458042</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/7_3e89dc41-d351-41ff-920b-881a2220d57c.jpg?v=1752232748</g:image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/9_2a5c33e7-e147-404a-b6b7-04a75acbea72.jpg?v=1752232748</g:additional_image_link>
@@ -120033,28 +120354,169 @@ Importante: la caja de este artículo es genérica, por lo cual no representa el
       <g:product_type>Juguetes</g:product_type>
       <g:age_group>kids</g:age_group>
       <g:color>Naranja</g:color>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>Beneficios</g:attribute_name><g:attribute_value></g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>Medidas</g:attribute_name><g:attribute_value></g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-triciclo *</g:attribute_name><g:attribute_value>:before</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-triciclo p { margin</g:attribute_name><g:attribute_value>0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-triciclo.mg-accent { color</g:attribute_name><g:attribute_value>var(--mg-green)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-triciclo.mg-hero { text-align</g:attribute_name><g:attribute_value>center; max-width: 700px; margin: 0 auto</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-triciclo.mg-media img { display</g:attribute_name><g:attribute_value>block; width: 100%; height: auto; margin: 0; border: none</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-triciclo.mg-versatility { max-width</g:attribute_name><g:attribute_value>650px; margin: 38px auto 0; text-align: center</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-triciclo.mg-benefits { margin</g:attribute_name><g:attribute_value>48px auto 0; max-width: 700px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-triciclo.mg-benefit-list { display</g:attribute_name><g:attribute_value>flex; flex-direction: column</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-triciclo.mg-benefit</g:attribute_name><g:attribute_value>last-child { border-bottom: none</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-triciclo.mg-benefit p { font-size</g:attribute_name><g:attribute_value>15.5px; line-height: 1.6; font-weight: 400; color: var(--mg-gray)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-triciclo.mg-colors h3 { font-family</g:attribute_name><g:attribute_value>'Fredoka', sans-serif; font-weight: 500; font-size: 23px; line-height: 1.3</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-triciclo.mg-color-options { display</g:attribute_name><g:attribute_value>flex; justify-content: center; align-items: center; gap: 36px; margin-top: 22px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-triciclo.mg-orange { background</g:attribute_name><g:attribute_value>#ee8b31</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-triciclo.mg-blue { background</g:attribute_name><g:attribute_value>#69bfdc</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>@media (max-width</g:attribute_name><g:attribute_value>600px) {</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-triciclo { padding</g:attribute_name><g:attribute_value>28px 16px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-triciclo.mg-hero-title { font-size</g:attribute_name><g:attribute_value>32px; margin-bottom: 16px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-triciclo.mg-media { margin-top</g:attribute_name><g:attribute_value>26px; border-radius: 12px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-triciclo.mg-versatility { margin-top</g:attribute_name><g:attribute_value>38px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-triciclo.mg-benefits { margin-top</g:attribute_name><g:attribute_value>48px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-triciclo.mg-icon { width</g:attribute_name><g:attribute_value>46px; height: 46px; border-radius: 13px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-triciclo.mg-icon svg { width</g:attribute_name><g:attribute_value>25px; height: 25px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-triciclo.mg-benefit h3 { font-size</g:attribute_name><g:attribute_value>19px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-triciclo.mg-colors { margin-top</g:attribute_name><g:attribute_value>38px; padding: 23px 16px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-triciclo.mg-note { font-size</g:attribute_name><g:attribute_value>12.5px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>@media (prefers-reduced-motion</g:attribute_name><g:attribute_value>reduce) {</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-triciclo.mg-icon { transition</g:attribute_name><g:attribute_value>none</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>'(prefers-reduced-motion</g:attribute_name><g:attribute_value>reduce)'</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>{ threshold</g:attribute_name><g:attribute_value>0.1, rootMargin: '0px 0px 0px 0px'</g:attribute_value></g:product_detail>
     </item>
     <item>
       <g:id>2133-2</g:id>
       <g:item_group_id>9717298561338</g:item_group_id>
       <g:title>Triciclo Monopatin 3 en 1 con Pedales - Celeste</g:title>
-      <g:description>Diversión 3 en 1 para los niños 😍.
+      <g:description>@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600&amp;family=Nunito:wght@400;500;600;700&amp;display=swap');
 
-Este Triciclo Monopatín es muy versátil y maleable para adaptarlo de 3 maneras diferentes. Esto permite que sea adaptado para brindar una mayor comodidad a los niños.
+#mg-triciclo {
 
-✅ Materiales resistentes
+--mg-green: #0D8B48;
 
-✅ Funcionalidad 3 en 1
+--mg-dark: #222222;
 
-✅ Fácil de armar
+--mg-gray: #606060;
 
-¿Por qué lo eligen tanto los papis?.
+--mg-light: #f6f7f6;
 
-Porque prácticamente están comprando un solo elemento que se adapta en altura, comodidad y funcionalidad de muchas maneras. Los niños suelen aburrirse mas rápido, este Triciclo Monopatín le ofrece muchas alternativas y diversión.
+--mg-border: #e8ebe9; max-width: 920px; margin: 0 auto; padding: 36px 24px; background: #ffffff; color: var(--mg-dark); font-family: 'Nunito', sans-serif; box-sizing: border-box;
 
-Importante: la caja de este artículo es genérica, por lo cual no representa el diseño original, no incluye el manubrio de empuje trasero para direccionar el triciclo.</g:description>
+-webkit-font-smoothing: antialiased;
+
+}
+
+#mg-triciclo *,
+
+#mg-triciclo h2,
+
+#mg-triciclo h3,
+
+/* ENCABEZADO */
+
+#mg-triciclo.mg-hero-title { font-family: 'Fredoka', sans-serif; font-size: clamp(30px, 4.5vw, 44px); font-weight: 500; line-height: 1.15; letter-spacing: -0.6px; color: var(--mg-dark); margin-bottom: 18px;
+
+#mg-triciclo.mg-hero-description { max-width: 620px; margin: 0 auto; font-size: 17px; font-weight: 400; line-height: 1.75; color: var(--mg-gray);
+
+/* VIDEO DEMOSTRATIVO */
+
+#mg-triciclo.mg-media { max-width: 680px; margin: 30px auto 0; overflow: hidden; border-radius: 16px; background: var(--mg-light);
+
+/* SEGUNDO ARGUMENTO COMERCIAL */
+
+#mg-triciclo.mg-section-title { font-family: 'Fredoka', sans-serif; font-size: clamp(26px, 3.5vw, 34px); font-weight: 500; line-height: 1.2; letter-spacing: -0.3px; color: var(--mg-dark);
+
+#mg-triciclo.mg-versatility p { max-width: 570px; margin: 14px auto 0; color: var(--mg-gray); font-size: 16px; line-height: 1.75;
+
+/* BENEFICIOS */
+
+#mg-triciclo.mg-benefits-header { text-align: center; margin-bottom: 26px;
+
+#mg-triciclo.mg-benefit { display: grid; grid-template-columns: 52px minmax(0, 1fr); align-items: center; gap: 18px; padding: 21px 4px; border-bottom: 1px solid var(--mg-border);
+
+#mg-triciclo.mg-icon { width: 52px; height: 52px; display: flex; align-items: center; justify-content: center; background: #edf7f1; border-radius: 15px; color: var(--mg-green); transition: transform 0.3s ease, background 0.3s ease;
+
+#mg-triciclo.mg-icon svg { width: 27px; height: 27px; fill: none; stroke: currentColor; stroke-width: 1.65; stroke-linecap: round; stroke-linejoin: round;
+
+#mg-triciclo.mg-benefit h3 { font-family: 'Fredoka', sans-serif; font-weight: 500; font-size: 21px; line-height: 1.3; color: var(--mg-dark); margin-bottom: 4px;
+
+/* COLORES DISPONIBLES */
+
+#mg-triciclo.mg-colors { margin: 42px auto 0; padding: 26px 20px; max-width: 700px; border-radius: 16px; background: var(--mg-light); text-align: center;
+
+#mg-triciclo.mg-color-option { display: flex; flex-direction: column; align-items: center; gap: 9px; color: var(--mg-gray); font-size: 14px; font-weight: 600;
+
+#mg-triciclo.mg-swatch { width: 39px; height: 39px; border-radius: 50%; border: 3px solid #ffffff; box-shadow: 0 0 0 1px #dce2de;
+
+/* ACLARACIÓN */
+
+#mg-triciclo.mg-note { max-width: 700px; margin: 22px auto 0; display: flex; align-items: flex-start; justify-content: center; gap: 8px; color: #737373; font-size: 13px; line-height: 1.6;
+
+#mg-triciclo.mg-note svg { flex-shrink: 0; width: 17px; height: 17px; margin-top: 2px; fill: none; stroke: currentColor; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round;
+
+/* ANIMACIONES */
+
+#mg-triciclo.mg-js-ready.mg-reveal { opacity: 0; transform: translateY(18px); transition opacity 0.65s ease, transform 0.65s cubic-bezier(0.22, 1, 0.36, 1); transition-delay: var(--mg-delay, 0ms);
+
+#mg-triciclo.mg-js-ready.mg-reveal.mg-visible { opacity: 1; transform: translateY(0);
+
+/* VERSIÓN MÓVIL */
+
+#mg-triciclo.mg-hero-description { font-size: 15.5px; line-height: 1.7;
+
+#mg-triciclo.mg-section-title { font-size: 27px;
+
+#mg-triciclo.mg-versatility p { font-size: 15.5px;
+
+#mg-triciclo.mg-benefits-header { margin-bottom: 16px;
+
+#mg-triciclo.mg-benefit { grid-template-columns: 46px minmax(0, 1fr); gap: 13px; padding: 19px 0;
+
+#mg-triciclo.mg-js-ready.mg-reveal { opacity: 1; transform: none; transition: none;
+
+Sus aventuras crecen con ellos.
+
+Desde sus primeros paseos hasta descubrir nuevas formas de moverse, el Triciclo Monopatín 3 en 1 acompaña cada nueva aventura mientras gana confianza e independencia.
+
+Tres formas de jugar.
+
+Una sola compra.
+
+Cambiá su configuración a medida que descubre nuevas maneras de divertirse, sin tener que comprar un juguete diferente para cada etapa.
+
+Mucho más que un paseo.
+
+Diseño convertible 3 en 1
+
+Diferentes modalidades de juego para que pueda seguir disfrutando del mismo producto.
+
+Se adapta a su crecimiento
+
+Su altura ajustable permite adaptar el monopatín a medida que el niño crece.
+
+Aprende mientras juega
+
+Favorece el desarrollo del equilibrio, la coordinación y la confianza en sus movimientos.
+
+Más tiempo al aire libre
+
+Una invitación a dejar las pantallas de lado, salir a explorar y disfrutar del movimiento.
+
+Fácil de armar
+
+Un montaje sencillo para empezar a disfrutar de sus primeras aventuras.
+
+Su próxima aventura, en su color favorito.
+
+Naranja
+
+Celeste
+
+No incluye manubrio de empuje trasero.
+
+Utilizar bajo supervisión de un adulto.
+
+(function () { function initTriciclo() { const root = document.getElementById('mg-tri</g:description>
       <g:link>https://milgenialuruguay.com/products/triciclo-monopatin-2-en-1-con-pedales?variant=50145168687418</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/mono_0374004b-5e0d-42e1-9613-8a883e8a13c1.jpg?v=1752232748</g:image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/7_3e89dc41-d351-41ff-920b-881a2220d57c.jpg?v=1752232748</g:additional_image_link>
@@ -120075,8 +120537,35 @@ Importante: la caja de este artículo es genérica, por lo cual no representa el
       <g:product_type>Juguetes</g:product_type>
       <g:age_group>kids</g:age_group>
       <g:color>Celeste</g:color>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>Beneficios</g:attribute_name><g:attribute_value></g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>Medidas</g:attribute_name><g:attribute_value></g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-triciclo *</g:attribute_name><g:attribute_value>:before</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-triciclo p { margin</g:attribute_name><g:attribute_value>0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-triciclo.mg-accent { color</g:attribute_name><g:attribute_value>var(--mg-green)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-triciclo.mg-hero { text-align</g:attribute_name><g:attribute_value>center; max-width: 700px; margin: 0 auto</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-triciclo.mg-media img { display</g:attribute_name><g:attribute_value>block; width: 100%; height: auto; margin: 0; border: none</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-triciclo.mg-versatility { max-width</g:attribute_name><g:attribute_value>650px; margin: 38px auto 0; text-align: center</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-triciclo.mg-benefits { margin</g:attribute_name><g:attribute_value>48px auto 0; max-width: 700px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-triciclo.mg-benefit-list { display</g:attribute_name><g:attribute_value>flex; flex-direction: column</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-triciclo.mg-benefit</g:attribute_name><g:attribute_value>last-child { border-bottom: none</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-triciclo.mg-benefit p { font-size</g:attribute_name><g:attribute_value>15.5px; line-height: 1.6; font-weight: 400; color: var(--mg-gray)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-triciclo.mg-colors h3 { font-family</g:attribute_name><g:attribute_value>'Fredoka', sans-serif; font-weight: 500; font-size: 23px; line-height: 1.3</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-triciclo.mg-color-options { display</g:attribute_name><g:attribute_value>flex; justify-content: center; align-items: center; gap: 36px; margin-top: 22px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-triciclo.mg-orange { background</g:attribute_name><g:attribute_value>#ee8b31</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-triciclo.mg-blue { background</g:attribute_name><g:attribute_value>#69bfdc</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>@media (max-width</g:attribute_name><g:attribute_value>600px) {</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-triciclo { padding</g:attribute_name><g:attribute_value>28px 16px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-triciclo.mg-hero-title { font-size</g:attribute_name><g:attribute_value>32px; margin-bottom: 16px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-triciclo.mg-media { margin-top</g:attribute_name><g:attribute_value>26px; border-radius: 12px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-triciclo.mg-versatility { margin-top</g:attribute_name><g:attribute_value>38px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-triciclo.mg-benefits { margin-top</g:attribute_name><g:attribute_value>48px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-triciclo.mg-icon { width</g:attribute_name><g:attribute_value>46px; height: 46px; border-radius: 13px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-triciclo.mg-icon svg { width</g:attribute_name><g:attribute_value>25px; height: 25px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-triciclo.mg-benefit h3 { font-size</g:attribute_name><g:attribute_value>19px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-triciclo.mg-colors { margin-top</g:attribute_name><g:attribute_value>38px; padding: 23px 16px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-triciclo.mg-note { font-size</g:attribute_name><g:attribute_value>12.5px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>@media (prefers-reduced-motion</g:attribute_name><g:attribute_value>reduce) {</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-triciclo.mg-icon { transition</g:attribute_name><g:attribute_value>none</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>'(prefers-reduced-motion</g:attribute_name><g:attribute_value>reduce)'</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>{ threshold</g:attribute_name><g:attribute_value>0.1, rootMargin: '0px 0px 0px 0px'</g:attribute_value></g:product_detail>
     </item>
     <item>
       <g:id>2131-1</g:id>
@@ -124542,26 +125031,142 @@ Porque brinda la facilidad y comodidad de aprovechar los tiempos libres para tra
     <item>
       <g:id>2107-0</g:id>
       <g:title>Set de 12 Lapices Coloreables Arcoíris</g:title>
-      <g:description>Realiza dibujos increíbles con estos Lápices.
+      <g:description>#mg-arcoiris {
 
-Un toque único a los dibujos. Los niños podrán explorar el mundo de los colores con un solo lápiz.
+--mg-green: #0D8B48;
 
-Beneficios:.
+--mg-dark: #222222;
 
-✅ Inspira la creatividad
+--mg-muted: #626262;
 
-✅ Madera dura
+--mg-line: #E9E9E9;
 
-✅ Mina resistente a impactos
+--mg-soft: #F7F8F7; width: 100%; max-width: 920px; margin: 0 auto; padding: 48px 24px; font-family: 'Fredoka', sans-serif; font-weight: 400; color: var(--mg-dark); background: #FFFFFF; box-sizing: border-box;
 
-Un excelente regalo 🎁.
+-webkit-font-smoothing: antialiased;
 
-El Set de 12 lápices es un regalo oportuno para sobrinos, nietos e hijos. Facilitan el coloreado y inspiran la creatividad de los niños. Seguro conoces a alguien q quién estos lápices le fascinarán.</g:description>
+}
+
+#mg-arcoiris *,
+
+#mg-arcoiris h2,
+
+#mg-arcoiris h3,
+
+/* INTRODUCCIÓN */
+
+#mg-arcoiris.mg-palette { display: flex; justify-content: center; align-items: center; gap: 7px; margin-bottom: 23px;
+
+#mg-arcoiris.mg-main-title { font-size: clamp(32px, 5vw, 47px); font-weight: 500; line-height: 1.13; letter-spacing: -0.8px; margin-bottom: 20px;
+
+#mg-arcoiris.mg-main-description { max-width: 600px; margin: 0 auto; font-size: 17px; line-height: 1.75; color: var(--mg-muted);
+
+/* SEPARADOR */
+
+/* BENEFICIOS */
+
+#mg-arcoiris.mg-section-title { text-align: center; font-size: clamp(26px, 4vw, 34px); font-weight: 500; line-height: 1.2; letter-spacing: -0.4px; margin-bottom: 32px;
+
+#mg-arcoiris.mg-benefits { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 34px; row-gap: 0; max-width: 760px; margin: 0 auto;
+
+#mg-arcoiris.mg-benefit { display: flex; align-items: flex-start; gap: 16px; padding: 25px 4px; border-bottom: 1px solid var(--mg-line); transition: transform 0.3s ease;
+
+#mg-arcoiris.mg-benefit:nth-child(5) { grid-column: 1 / -1; max-width: 365px; width: 100%; justify-self: center; border-bottom: none;
+
+#mg-arcoiris.mg-icon { display: flex; justify-content: center; align-items: center; width: 49px; height: 49px; flex: 0 0 49px; border-radius: 15px; background: #EDF6F0; color: var(--mg-green); transition transform 0.35s ease, background 0.35s ease, color 0.35s ease;
+
+#mg-arcoiris.mg-icon svg { width: 26px; height: 26px; display: block; fill: none; stroke: currentColor; stroke-width: 1.55; stroke-linecap: round; stroke-linejoin: round;
+
+#mg-arcoiris.mg-benefit:hover.mg-icon { background: var(--mg-green); color: #FFFFFF; transform: rotate(-5deg);
+
+/* CIERRE EMOCIONAL */
+
+#mg-arcoiris.mg-closing { position: relative; overflow: hidden; margin-top: 35px; padding: 38px 25px; text-align: center; border: 1px solid #E5EBE6; border-radius: 22px; background: var(--mg-soft);
+
+#mg-arcoiris.mg-closing-icon { width: 38px; height: 38px; display: block; margin: 0 auto 18px; color: var(--mg-green); fill: none; stroke: currentColor; stroke-width: 1.35; stroke-linecap: round; stroke-linejoin: round;
+
+#mg-arcoiris.mg-closing h2 { font-size: clamp(25px, 4vw, 33px); font-weight: 500; line-height: 1.2; margin-bottom: 15px; letter-spacing: -0.4px;
+
+#mg-arcoiris.mg-closing p { max-width: 530px; margin: 0 auto; font-size: 16px; line-height: 1.7; color: var(--mg-muted);
+
+/* ANIMACIONES */
+
+#mg-arcoiris.mg-enhanced.mg-reveal { opacity: 0; transform: translateY(16px); transition opacity 0.65s ease, transform 0.65s cubic-bezier(0.22, 1, 0.36, 1); transition-delay: var(--mg-delay, 0ms);
+
+#mg-arcoiris.mg-enhanced.mg-reveal.mg-visible { opacity: 1; transform: translateY(0);
+
+/* ADAPTACIÓN MÓVIL */
+
+#mg-arcoiris.mg-main-description { font-size: 16px; line-height: 1.65;
+
+#mg-arcoiris.mg-section-title { font-size: 27px; margin-bottom: 13px;
+
+#mg-arcoiris.mg-benefits { grid-template-columns: 1fr;
+
+#mg-arcoiris.mg-enhanced.mg-reveal { opacity: 1; transform: none;
+
+Un solo trazo.
+
+Un mundo de colores.
+
+Transformá cada dibujo en una nueva aventura.
+
+Con sus minas multicolor, los lápices Arcoíris permiten descubrir distintas tonalidades mientras dibujan, colorean y dejan volar su imaginación.
+
+Una manera diferente de crear.
+
+Colores que sorprenden
+
+Distintas tonalidades en un mismo trazo, para darle un toque diferente a cada dibujo.
+
+Imaginación sin límites
+
+Libertad para experimentar, combinar colores y descubrir nuevas formas de expresarse.
+
+Cuerpo de madera dura
+
+Una estructura firme para acompañar sus momentos de dibujo y creatividad.
+
+Minas resistentes
+
+Resistentes a impactos, pensadas para acompañar la creatividad de todos los días.
+
+Diversión sin pantallas
+
+Una actividad para desconectar de la tecnología y disfrutar creando con sus propias manos.
+
+Pequeños regalos.
+
+Grandes creaciones.
+
+Sorprendé a los más pequeños con 12 lápices que los invitan a imaginar, experimentar y llenar de color sus propias historias.
+
+(function () { var root = document.getElementById('mg-arcoiris'); if (!root || root.dataset.mgInitialized === 'true') { return;
+
+} root.dataset.mgInitialized = 'true'; if (
+
+!('IntersectionObserver' in window) || window.matchMedia('(prefers-reduced-motion: reduce)').matches
+
+) { return;
+
+} var elements = root.querySelectorAll('.mg-reveal'); var observer = new IntersectionObserver( function (entries) { entries.forEach(function (entry) { if (entry.isIntersecting) { entry.target.classList.add('mg-visible'); observer.unobserve(entry.target);
+
+});
+
+},
+
+); root.classList.add('mg-enhanced'); elements.forEach(function (element) { observer.observe(element);
+
+})();
+
+Características:
+-</g:description>
       <g:link>https://milgenialuruguay.com/products/set-de-12-lapices-coloreables-arcoiris?variant=49364424229178</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/H40ebb4bbb3064655a91c3d46465bd5f2S.jpg?v=1731440848</g:image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/H8038e9ab9c4a4a4b89f8b35740a57fbbF.jpg?v=1731440854</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/4_d42f8375-55a5-43a1-9485-43234a3a42c6.jpg?v=1731104787</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/5_b099d486-3514-4fe2-b816-aadc4477721e.jpg?v=1731104792</g:additional_image_link>
+      <g:image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/portada_1dab9146-2191-45aa-b22a-06ffa85b66fb.png?v=1796922276</g:image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo1_ab819900-ab8b-4132-8d71-088161ea9e50.png?v=1796922277</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo3_a961c316-d0e0-4792-88e1-3225649466e0.png?v=1796922277</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo4_62276a4f-ed23-4c66-bca7-25817ee8342e.png?v=1796922277</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo2_e83e7a34-544d-4d20-beee-ce28cc166ba9.png?v=1796922276</g:additional_image_link>
       <g:availability>in_stock</g:availability>
       <g:price>790.00 UYU</g:price>
       <g:sale_price>174.00 UYU</g:sale_price>
@@ -124571,6 +125176,31 @@ El Set de 12 lápices es un regalo oportuno para sobrinos, nietos e hijos. Facil
       <g:condition>new</g:condition>
       <g:product_type>Marcadores</g:product_type>
       <g:age_group>kids</g:age_group>
+      <g:color>var(--mg-green)</g:color>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>@import url('https</g:attribute_name><g:attribute_value>//fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600&amp;display=swap')</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-arcoiris *</g:attribute_name><g:attribute_value>:before</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-arcoiris p { font-family</g:attribute_name><g:attribute_value>inherit; margin: 0; letter-spacing: normal; text-transform: none</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-arcoiris.mg-accent { color</g:attribute_name><g:attribute_value>var(--mg-green)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-arcoiris.mg-intro { max-width</g:attribute_name><g:attribute_value>690px; margin: 0 auto; text-align: center</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-arcoiris.mg-palette span { display</g:attribute_name><g:attribute_value>block; width: 10px; height: 10px; border-radius: 50%</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-arcoiris.mg-palette span</g:attribute_name><g:attribute_value>nth-child(1) { background: #E57770</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-arcoiris.mg-divider { width</g:attribute_name><g:attribute_value>100%; height: 1px; background: var(--mg-line); margin: 44px 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-arcoiris.mg-benefit-content { flex</g:attribute_name><g:attribute_value>1; min-width: 0; padding-top: 2px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-arcoiris.mg-benefit h3 { font-size</g:attribute_name><g:attribute_value>19px; line-height: 1.3; font-weight: 500; margin-bottom: 7px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-arcoiris.mg-benefit p { font-size</g:attribute_name><g:attribute_value>15px; line-height: 1.6; color: var(--mg-muted)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>@media (hover</g:attribute_name><g:attribute_value>hover) {</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-arcoiris.mg-benefit</g:attribute_name><g:attribute_value>hover { transform: translateY(-3px)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>@media (max-width</g:attribute_name><g:attribute_value>600px) {</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-arcoiris { padding</g:attribute_name><g:attribute_value>38px 16px 48px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-arcoiris.mg-main-title { font-size</g:attribute_name><g:attribute_value>34px; letter-spacing: -0.5px; margin-bottom: 17px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-arcoiris.mg-divider { margin</g:attribute_name><g:attribute_value>33px 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-arcoiris.mg-benefit { padding</g:attribute_name><g:attribute_value>21px 0; gap: 14px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-arcoiris.mg-icon { width</g:attribute_name><g:attribute_value>46px; height: 46px; flex-basis: 46px; border-radius: 13px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-arcoiris.mg-closing { margin-top</g:attribute_name><g:attribute_value>22px; padding: 30px 19px; border-radius: 18px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-arcoiris.mg-closing h2 { font-size</g:attribute_name><g:attribute_value>27px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-arcoiris.mg-closing p { font-size</g:attribute_name><g:attribute_value>15px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>@media (prefers-reduced-motion</g:attribute_name><g:attribute_value>reduce) {</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>{ threshold</g:attribute_name><g:attribute_value>0.08, rootMargin: '0px 0px -15px 0px'</g:attribute_value></g:product_detail>
     </item>
     <item>
       <g:id>1839-0</g:id>
