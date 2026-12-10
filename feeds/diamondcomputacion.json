@@ -1,8 +1,8 @@
 {
  "tienda": "Diamond Computacion",
  "url": "https://www.diamondcomputacion.com.ar",
- "generado": "2026-12-09T23:30:35+00:00",
- "total": 1524,
+ "generado": "2026-12-10T02:04:57+00:00",
+ "total": 1525,
  "productos": [
   {
    "titulo": "Carry Disk Netmak NM-CASEAL 2.5\" SATA",
@@ -365,9 +365,9 @@
      },
      "precio": 25100.0,
      "precio_anterior": null,
-     "disponible": true,
+     "disponible": false,
      "preorden": false,
-     "stock": 1,
+     "stock": 0,
      "url": "https://www.diamondcomputacion.com.ar/tinta-epson-544/p?skuId=795"
     },
     {
@@ -395,6 +395,62 @@
      "preorden": false,
      "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/tinta-epson-544/p?skuId=797"
+    }
+   ]
+  },
+  {
+   "titulo": "Teclado AULA F75 Mecánico USB Rainbow RGB",
+   "url": "https://www.diamondcomputacion.com.ar/teclado-aula-f75-mecanico-usb-rainbow-rgb/p",
+   "marca": "AULA",
+   "categorias": [
+    "Perifericos",
+    "Teclados"
+   ],
+   "descripcion": "Dejá más espacio para mover el mouse con el AULA F75 Mecánico USB Rainbow RGB. Su formato 75% ocupa menos que un teclado completo y usa switches Red.\n\nTiene distribución en inglés.\n\nMarca AULA\n\nModelo F75 Mecánico USB Rainbow RGB\n\nTipo de teclado Mecánico\n\nTamaño 75%\n\nIdioma Inglés\n\nTipo de switch Red\n\nTipo de conector USB-C\n\nInalámbrico No\n\nConexión USB\n\nVariantes\n\nColores · Blanco, Negro",
+   "caracteristicas": {
+    "Tipo de switch": "Red",
+    "IVA": "10.5%",
+    "Inalámbrico": "No",
+    "Color de la retroiluminación": "Rainbow",
+    "Tipo de conector": "USB-C",
+    "Tipo de teclado": "Mecánico",
+    "Idioma": "Inglés",
+    "Tamaño": "75%"
+   },
+   "precio_desde": 59700.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169908/6948391203225_1.png?v=639301914852100000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169924/sku3648foto01.png?v=639312919958900000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169925/sku3648foto03.png?v=639312919959370000"
+   ],
+   "variantes": [
+    {
+     "sku": "6948391203225",
+     "opciones": {
+      "Color": "Blanco",
+      "stockensucursal": "0"
+     },
+     "precio": 59700.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 1,
+     "url": "https://www.diamondcomputacion.com.ar/teclado-aula-f75-mecanico-usb-rainbow-rgb/p?skuId=3648"
+    },
+    {
+     "sku": "6948391203218",
+     "opciones": {
+      "Color": "Negro",
+      "stockensucursal": "0"
+     },
+     "precio": 59900.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 1,
+     "url": "https://www.diamondcomputacion.com.ar/teclado-aula-f75-mecanico-usb-rainbow-rgb/p?skuId=3674"
     }
    ]
   },
@@ -941,58 +997,36 @@
    ]
   },
   {
-   "titulo": "Teclado AULA F75 Mecánico USB Rainbow RGB",
-   "url": "https://www.diamondcomputacion.com.ar/teclado-aula-f75-mecanico-usb-rainbow-rgb/p",
-   "marca": "AULA",
+   "titulo": "Filamento Flashforge PLA LW 1.75mm",
+   "url": "https://www.diamondcomputacion.com.ar/filamento-flashforge-pla-lw-1-75mm/p",
+   "marca": "Flashforge",
    "categorias": [
-    "Perifericos",
-    "Teclados"
+    "Insumos Impresión 3D",
+    "Filamentos"
    ],
-   "descripcion": "Dejá más espacio para mover el mouse con el AULA F75 Mecánico USB Rainbow RGB. Su formato 75% ocupa menos que un teclado completo y usa switches Red.\n\nTiene distribución en inglés.\n\nMarca AULA\n\nModelo F75 Mecánico USB Rainbow RGB\n\nTipo de teclado Mecánico\n\nTamaño 75%\n\nIdioma Inglés\n\nTipo de switch Red\n\nTipo de conector USB-C\n\nInalámbrico No\n\nConexión USB\n\nVariantes\n\nColores · Blanco, Negro",
+   "descripcion": "Imprimí tus piezas con el filamento Flashforge PLA LW 1.75 mm. Es para impresoras compatibles con filamento de 1.75 mm.\n\nFlashforge PLA LW 1.75mm es un filamento PLA LW de 1,75 mm para impresión 3D por extrusión.\n\nMarca Flashforge\n\nModelo PLA LW 1.75mm\n\nMaterial PLA\n\nDiámetro 1.75 mm\n\nVariante del material PLA LW",
    "caracteristicas": {
-    "Tipo de switch": "Red",
-    "IVA": "10.5%",
-    "Inalámbrico": "No",
-    "Color de la retroiluminación": "Rainbow",
-    "Tipo de conector": "USB-C",
-    "Tipo de teclado": "Mecánico",
-    "Idioma": "Inglés",
-    "Tamaño": "75%"
+    "IVA": "21%"
    },
-   "precio_desde": 59700.0,
+   "precio_desde": 40000.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169908/6948391203225_1.png?v=639301914852100000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169924/sku3648foto01.png?v=639312919958900000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169925/sku3648foto03.png?v=639312919959370000"
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169803/6937120325741_1.png?v=639293085052630000"
    ],
    "variantes": [
     {
-     "sku": "6948391203225",
+     "sku": "6937120325741",
      "opciones": {
-      "Color": "Blanco",
+      "Color": "Natural",
       "stockensucursal": "0"
      },
-     "precio": 59700.0,
+     "precio": 40000.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
-     "url": "https://www.diamondcomputacion.com.ar/teclado-aula-f75-mecanico-usb-rainbow-rgb/p?skuId=3648"
-    },
-    {
-     "sku": "6948391203218",
-     "opciones": {
-      "Color": "Negro",
-      "stockensucursal": "0"
-     },
-     "precio": 59900.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://www.diamondcomputacion.com.ar/teclado-aula-f75-mecanico-usb-rainbow-rgb/p?skuId=3674"
+     "stock": 10,
+     "url": "https://www.diamondcomputacion.com.ar/filamento-flashforge-pla-lw-1-75mm/p?skuId=3613"
     }
    ]
   },
@@ -1242,46 +1276,6 @@
    ]
   },
   {
-   "titulo": "Monitor Redragon Onyx RD-MP1601 16\" 144Hz",
-   "url": "https://www.diamondcomputacion.com.ar/monitor-16-redragon-portable-onyx-rd-mp1601-144hz/p",
-   "marca": "Redragon",
-   "categorias": [
-    "Monitores",
-    "Monitores Gamer"
-   ],
-   "descripcion": "Seguí movimientos rápidos durante una partida con el Redragon Onyx RD-MP1601. Su pantalla llega a 144 Hz en resolución Full HD.\n\nRedragon Onyx RD-MP1601 combina una pantalla IPS de 16 pulgadas con resolución Full HD.\n\nLa frecuencia de actualización es de 144 Hz.\n\nMarca Redragon\n\nModelo Onyx RD-MP1601\n\nPulgadas 16 pulgadas\n\nResolución Full HD\n\nPanel IPS\n\nTasa de refresco 144 Hz",
-   "caracteristicas": {
-    "Panel": "IPS",
-    "Resolución": "Full HD",
-    "Tasa de refresco": "144 Hz",
-    "Tecnologías": "AMD FreeSync",
-    "Parlantes": "Sí",
-    "IVA": "21%",
-    "Pulgadas": "16 pulgadas",
-    "USB Tipo C": "2"
-   },
-   "precio_desde": 250100.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/165772/698438560335_1.png?v=639038334656470000"
-   ],
-   "variantes": [
-    {
-     "sku": "698438560335",
-     "opciones": {
-      "stockensucursal": "0"
-     },
-     "precio": 250100.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://www.diamondcomputacion.com.ar/monitor-16-redragon-portable-onyx-rd-mp1601-144hz/p?skuId=2474"
-    }
-   ]
-  },
-  {
    "titulo": "Gabinete Raptor Vortex TG MT RGB Black",
    "url": "https://www.diamondcomputacion.com.ar/gabinete-raptor-vortex-tg-mt-rgb-black/p",
    "marca": "Raptor",
@@ -1410,6 +1404,53 @@
    ]
   },
   {
+   "titulo": "Monitor LG 24MS500 24\" FHD 100Hz",
+   "url": "https://www.diamondcomputacion.com.ar/monitor-24-lg-led-24ms500-borderless-100hz/p",
+   "marca": "LG",
+   "categorias": [
+    "Monitores",
+    "Monitores de Oficina"
+   ],
+   "descripcion": "Trabajá con documentos y mirá videos en el LG 24MS500. Tiene una pantalla IPS de 24 pulgadas con resolución Full HD.\n\nLG 24MS500 combina una pantalla IPS de 24 pulgadas con resolución Full HD.\n\nLa frecuencia de actualización es de 100 Hz.\n\nMarca LG\n\nModelo 24MS500\n\nPulgadas 24 pulgadas\n\nResolución Full HD\n\nPanel IPS\n\nTasa de refresco 100 Hz\n\nTiempo de respuesta 5 ms\n\nHDMI 2",
+   "caracteristicas": {
+    "Tipo": "Plano",
+    "Relación de aspecto": "16:9",
+    "Panel": "IPS",
+    "Tiempo de respuesta": "5 ms",
+    "Resolución": "Full HD",
+    "Tasa de refresco": "100 Hz",
+    "Tecnologías": "AMD FreeSync",
+    "Parlantes": "No",
+    "Pulgadas": "24 pulgadas",
+    "IVA": "21%",
+    "HDMI": "2",
+    "Jack 3.5mm": "Sí",
+    "Ethernet": "No"
+   },
+   "precio_desde": 205400.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/161388/416168_1.jpg?v=638657379219200000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/161389/416168_2.jpg?v=639168752442870000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/161390/416168_3.jpg?v=639168752442870000"
+   ],
+   "variantes": [
+    {
+     "sku": "416168",
+     "opciones": {
+      "stockensucursal": "0"
+     },
+     "precio": 205400.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 100,
+     "url": "https://www.diamondcomputacion.com.ar/monitor-24-lg-led-24ms500-borderless-100hz/p?skuId=1316"
+    }
+   ]
+  },
+  {
    "titulo": "Tablet Samsung Galaxy Tab A8 10.5\"",
    "url": "https://www.diamondcomputacion.com.ar/tablet-samsung-galaxy-tab-a8-silver-10-/p",
    "marca": "Samsung",
@@ -1484,6 +1525,40 @@
    ]
   },
   {
+   "titulo": "Cable SATA",
+   "url": "https://www.diamondcomputacion.com.ar/cable-de-datos-sata/p",
+   "marca": "Genérico",
+   "categorias": [
+    "Conectividad",
+    "Cables"
+   ],
+   "descripcion": "Conectá un disco SATA interno a una placa madre compatible con este cable de datos SATA.\n\nCon Sata podés conectar equipos por SATA.\n\nModelo Sata\n\nConexión SATA",
+   "caracteristicas": {
+    "IVA": "21%"
+   },
+   "precio_desde": 1500.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/158917/3124_1.jpg?v=638170954470830000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/158918/3124_2.jpg?v=638170954583700000"
+   ],
+   "variantes": [
+    {
+     "sku": "3124",
+     "opciones": {
+      "stockensucursal": "0"
+     },
+     "precio": 1500.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 99999,
+     "url": "https://www.diamondcomputacion.com.ar/cable-de-datos-sata/p?skuId=763"
+    }
+   ]
+  },
+  {
    "titulo": "Memoria RAM DDR4 3200MHz Kingston",
    "url": "https://www.diamondcomputacion.com.ar/memoria-ram-ddr4-3200mhz-kingston/p",
    "marca": "Kingston",
@@ -1548,6 +1623,69 @@
      "preorden": false,
      "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/memoria-ram-ddr4-3200mhz-kingston/p?skuId=1904"
+    }
+   ]
+  },
+  {
+   "titulo": "Auricular Redragon Lamia 2 H320 RGB",
+   "url": "https://www.diamondcomputacion.com.ar/auricular-redragon-lamia-2-h320-rgb/p",
+   "marca": "Redragon",
+   "categorias": [
+    "Perifericos",
+    "Auriculares"
+   ],
+   "descripcion": "Escuchá música o videos con el Redragon Lamia 2 H320. La conexión USB lleva el audio por cable.\n\nRedragon Lamia 2 H320 ofrece sonido envolvente virtual 7.1 por USB y trae un soporte para dejar los auriculares en el escritorio.\n\nEl micrófono flexible se puede acomodar para hablar durante el juego y las almohadillas rodean la oreja.\n\nMarca Redragon\n\nModelo Lamia 2 H320\n\nInalámbrico No\n\nBluetooth No\n\nDriver 40 mm\n\nForma Over-ear\n\nLargo del Cable 2 m\n\nCompatibilidad PC, MAC, PlayStation\n\nConexión USB\n\nAudio 7.1 virtual\n\nMicrófono Integrado con brazo flexible\n\nSoporte de escritorio Incluido\n\nVariantes\n\nColores · Negro, Blanco",
+   "caracteristicas": {
+    "Marca": "Redragon",
+    "Garantía": "1 año",
+    "Driver": "40mm",
+    "Forma": "Over-ear",
+    "Frecuencia": "20 Hz - 20000 Hz",
+    "Sensibilidad": "117 dB",
+    "Marco": "Metálico",
+    "Impedancia": "32 Ω",
+    "IVA": "21",
+    "Inalámbrico": "No",
+    "Bluetooth": "No",
+    "Peso": "360 g",
+    "Largo del Cable": "2 m",
+    "Compatibilidad": "PC, MAC, PlayStation",
+    "Patron Polar": "Omnidireccional"
+   },
+   "precio_desde": 60999.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/158155/21752_1.jpg?v=638151346311700000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/158156/21752_2.jpg?v=639172326319200000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/158157/21752_3.jpg?v=639172326320170000"
+   ],
+   "variantes": [
+    {
+     "sku": "21752",
+     "opciones": {
+      "Color": "Negro",
+      "stockensucursal": "0"
+     },
+     "precio": 60999.0,
+     "precio_anterior": 66200.0,
+     "disponible": true,
+     "preorden": false,
+     "stock": 99999,
+     "url": "https://www.diamondcomputacion.com.ar/auricular-redragon-lamia-2-h320-rgb/p?skuId=504"
+    },
+    {
+     "sku": "6950376778857",
+     "opciones": {
+      "Color": "Blanco",
+      "stockensucursal": "0"
+     },
+     "precio": 83900.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 10,
+     "url": "https://www.diamondcomputacion.com.ar/auricular-redragon-lamia-2-h320-rgb/p?skuId=505"
     }
    ]
   },
@@ -1657,7 +1795,7 @@
     "Factor de forma": "2.5 pulgadas",
     "Máxima velocidad de lectura": "500 MB/s"
    },
-   "precio_desde": 124500.0,
+   "precio_desde": 125100.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -1672,11 +1810,11 @@
       "Capacidad": "240GB",
       "stockensucursal": "0"
      },
-     "precio": 124500.0,
+     "precio": 125100.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/ssd-kingston-a400-sata/p?skuId=22"
     },
     {
@@ -1951,6 +2089,125 @@
      "preorden": false,
      "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/tablet-samsung-galaxy-tab-s10-lite-10-9-6gb-128gb/p?skuId=3353"
+    }
+   ]
+  },
+  {
+   "titulo": "Filamento Elegoo PLA Pro 1.75mm 1kg",
+   "url": "https://www.diamondcomputacion.com.ar/filamento-elegoo-pla-pro-1-75mm-1kg/p",
+   "marca": "Elegoo",
+   "categorias": [
+    "Insumos Impresión 3D",
+    "Filamentos"
+   ],
+   "descripcion": "Imprimí tus piezas con el filamento Elegoo PLA Pro 1.75 mm 1kg. Es para impresoras compatibles con filamento de 1.75 mm.\n\nLa bobina contiene 1 kg de filamento.\n\nMarca Elegoo\n\nModelo PLA Pro 1.75mm 1kg\n\nMaterial PLA\n\nDiámetro (mm) 1.75\n\nPeso neto (kg) 1\n\nTemperatura de extrusión recomendada 180 - 210 °C (recomendado 200 °C)\n\nTemperatura de cama recomendada 50 - 65 °C\n\nDiámetro 1.75 mm\n\nPeso neto 1kg\n\nVariantes\n\nColores · Rojo Borgoña, Gris, Negro, Plata, Púrpura, Verde, Blanco",
+   "caracteristicas": {
+    "Material": "PLA",
+    "Diámetro (mm)": "1.75",
+    "Peso neto (kg)": "1",
+    "Temperatura de extrusión recomendada": "180 - 210 °C (recomendado 200 °C)",
+    "Temperatura de cama recomendada": "50 - 65 °C",
+    "IVA": "21%"
+   },
+   "precio_desde": 28600.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169999/sku3557foto01.png?v=639306074948670000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/170260/sku3658foto01.png?v=639312963541830000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169998/sku3556foto01.png?v=639306074947570000"
+   ],
+   "variantes": [
+    {
+     "sku": "502030188",
+     "opciones": {
+      "Color": "Negro",
+      "stockensucursal": "0"
+     },
+     "precio": 28600.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 100,
+     "url": "https://www.diamondcomputacion.com.ar/filamento-elegoo-pla-pro-1-75mm-1kg/p?skuId=3557"
+    },
+    {
+     "sku": "502030189",
+     "opciones": {
+      "Color": "Blanco",
+      "stockensucursal": "0"
+     },
+     "precio": 28600.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 10,
+     "url": "https://www.diamondcomputacion.com.ar/filamento-elegoo-pla-pro-1-75mm-1kg/p?skuId=3658"
+    },
+    {
+     "sku": "502030195",
+     "opciones": {
+      "Color": "Gris",
+      "stockensucursal": "0"
+     },
+     "precio": 28600.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 100,
+     "url": "https://www.diamondcomputacion.com.ar/filamento-elegoo-pla-pro-1-75mm-1kg/p?skuId=3556"
+    },
+    {
+     "sku": "502030197",
+     "opciones": {
+      "Color": "Plata",
+      "stockensucursal": "0"
+     },
+     "precio": 28600.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 1,
+     "url": "https://www.diamondcomputacion.com.ar/filamento-elegoo-pla-pro-1-75mm-1kg/p?skuId=3558"
+    },
+    {
+     "sku": "502030196",
+     "opciones": {
+      "Color": "Púrpura",
+      "stockensucursal": "0"
+     },
+     "precio": 28600.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 10,
+     "url": "https://www.diamondcomputacion.com.ar/filamento-elegoo-pla-pro-1-75mm-1kg/p?skuId=3559"
+    },
+    {
+     "sku": "502030193",
+     "opciones": {
+      "Color": "Verde",
+      "stockensucursal": "0"
+     },
+     "precio": 28600.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 10,
+     "url": "https://www.diamondcomputacion.com.ar/filamento-elegoo-pla-pro-1-75mm-1kg/p?skuId=3560"
+    },
+    {
+     "sku": "502030190",
+     "opciones": {
+      "Color": "Rojo Borgoña",
+      "stockensucursal": "0"
+     },
+     "precio": 29300.0,
+     "precio_anterior": null,
+     "disponible": false,
+     "preorden": false,
+     "stock": 0,
+     "url": "https://www.diamondcomputacion.com.ar/filamento-elegoo-pla-pro-1-75mm-1kg/p?skuId=3326"
     }
    ]
   },
@@ -2403,6 +2660,46 @@
    ]
   },
   {
+   "titulo": "Monitor Redragon Onyx RD-MP1601 16\" 144Hz",
+   "url": "https://www.diamondcomputacion.com.ar/monitor-16-redragon-portable-onyx-rd-mp1601-144hz/p",
+   "marca": "Redragon",
+   "categorias": [
+    "Monitores",
+    "Monitores Gamer"
+   ],
+   "descripcion": "Seguí movimientos rápidos durante una partida con el Redragon Onyx RD-MP1601. Su pantalla llega a 144 Hz en resolución Full HD.\n\nRedragon Onyx RD-MP1601 combina una pantalla IPS de 16 pulgadas con resolución Full HD.\n\nLa frecuencia de actualización es de 144 Hz.\n\nMarca Redragon\n\nModelo Onyx RD-MP1601\n\nPulgadas 16 pulgadas\n\nResolución Full HD\n\nPanel IPS\n\nTasa de refresco 144 Hz",
+   "caracteristicas": {
+    "Panel": "IPS",
+    "Resolución": "Full HD",
+    "Tasa de refresco": "144 Hz",
+    "Tecnologías": "AMD FreeSync",
+    "Parlantes": "Sí",
+    "IVA": "21%",
+    "Pulgadas": "16 pulgadas",
+    "USB Tipo C": "2"
+   },
+   "precio_desde": 250100.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/165772/698438560335_1.png?v=639038334656470000"
+   ],
+   "variantes": [
+    {
+     "sku": "698438560335",
+     "opciones": {
+      "stockensucursal": "0"
+     },
+     "precio": 250100.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 1,
+     "url": "https://www.diamondcomputacion.com.ar/monitor-16-redragon-portable-onyx-rd-mp1601-144hz/p?skuId=2474"
+    }
+   ]
+  },
+  {
    "titulo": "Cámara de seguridad TP-Link Tapo C200 Full HD WiFi",
    "url": "https://www.diamondcomputacion.com.ar/camara-ip-cloud-tp-link-tapo-c200-wifi-full-hd/p",
    "marca": "TP Link",
@@ -2481,40 +2778,6 @@
      "preorden": false,
      "stock": 99999,
      "url": "https://www.diamondcomputacion.com.ar/auricular-jbl-quantum-tws-air-black/p?skuId=2300"
-    }
-   ]
-  },
-  {
-   "titulo": "Base Notebook Genius M250 Plegable de Aluminio",
-   "url": "https://www.diamondcomputacion.com.ar/base-notebook-plegable-genius-aluminio-m250/p",
-   "marca": "Genius",
-   "categorias": [
-    "Accesorios Notebooks",
-    "Soportes y Bases"
-   ],
-   "descripcion": "Genius M250 Plegable de Aluminio tiene un diseño plegable pensado para ubicar el equipo sobre el soporte.\n\nMarca Genius\n\nModelo M250 Plegable de Aluminio\n\nDiseño Plegable",
-   "caracteristicas": {
-    "stockensucursal": "0",
-    "IVA": "21%"
-   },
-   "precio_desde": 28900.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/165123/PIC_2025021449_9c5305067.png?v=639002044827600000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/165124/PIC_2025021449_8117b1684.png?v=639002044827900000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/165125/PIC_2025021450_9baf48347.png?v=639002044828070000"
-   ],
-   "variantes": [
-    {
-     "sku": "4710268262114",
-     "opciones": {},
-     "precio": 28900.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 10,
-     "url": "https://www.diamondcomputacion.com.ar/base-notebook-plegable-genius-aluminio-m250/p?skuId=2259"
     }
    ]
   },
@@ -2936,7 +3199,7 @@
       "Capacidad": "2TB",
       "stockensucursal": "0"
      },
-     "precio": 629900.0,
+     "precio": 670500.0,
      "precio_anterior": null,
      "disponible": false,
      "preorden": false,
@@ -3393,6 +3656,52 @@
    ]
   },
   {
+   "titulo": "Monitor DS MF240A 24\"",
+   "url": "https://www.diamondcomputacion.com.ar/monitor-ds-24-mf240a/p",
+   "marca": "DS",
+   "categorias": [
+    "Monitores",
+    "Monitores Gamer"
+   ],
+   "descripcion": "Trabajá con documentos y mirá videos en el MF240A. Tiene una pantalla IPS de 24 pulgadas con resolución Full HD.\n\nDS MF240A combina una pantalla IPS de 24 pulgadas con resolución Full HD.\n\nLa frecuencia de actualización es de 75 Hz.\n\nMarca DS\n\nModelo MF240A\n\nPulgadas 24 pulgadas\n\nResolución Full HD\n\nPanel IPS\n\nTasa de refresco 75 Hz\n\nTiempo de respuesta 5 ms\n\nHDMI 1\n\nMontaje VESA 100 x 100 mm (M4 x 10 mm)",
+   "caracteristicas": {
+    "Tipo": "Plano",
+    "Relación de aspecto": "16:9",
+    "Panel": "IPS",
+    "Tiempo de respuesta": "5 ms",
+    "Resolución": "Full HD",
+    "Tasa de refresco": "75 Hz",
+    "Parlantes": "No",
+    "IVA": "21%",
+    "Pulgadas": "24 pulgadas",
+    "HDMI": "1",
+    "VGA": "1",
+    "Montaje VESA": "100 x 100 mm (M4 x 10 mm)"
+   },
+   "precio_desde": 142600.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/165412/1.jpg?v=639032337975200000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/165413/2.jpg?v=639032337975530000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/165414/3.jpg?v=639032337975670000"
+   ],
+   "variantes": [
+    {
+     "sku": "6970462901242",
+     "opciones": {
+      "stockensucursal": "0"
+     },
+     "precio": 142600.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 100,
+     "url": "https://www.diamondcomputacion.com.ar/monitor-ds-24-mf240a/p?skuId=710"
+    }
+   ]
+  },
+  {
    "titulo": "Memoria RAM DDR4 3200MHz Kingston Fury Beast",
    "url": "https://www.diamondcomputacion.com.ar/memoria-ram-ddr4-3200mhz-kingston-fury-beast/p",
    "marca": "Kingston",
@@ -3500,69 +3809,6 @@
      "preorden": false,
      "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/memoria-ram-ddr4-3200mhz-kingston-fury-beast/p?skuId=1241"
-    }
-   ]
-  },
-  {
-   "titulo": "Auricular Redragon Lamia 2 H320 RGB",
-   "url": "https://www.diamondcomputacion.com.ar/auricular-redragon-lamia-2-h320-rgb/p",
-   "marca": "Redragon",
-   "categorias": [
-    "Perifericos",
-    "Auriculares"
-   ],
-   "descripcion": "Escuchá música o videos con el Redragon Lamia 2 H320. La conexión USB lleva el audio por cable.\n\nRedragon Lamia 2 H320 ofrece sonido envolvente virtual 7.1 por USB y trae un soporte para dejar los auriculares en el escritorio.\n\nEl micrófono flexible se puede acomodar para hablar durante el juego y las almohadillas rodean la oreja.\n\nMarca Redragon\n\nModelo Lamia 2 H320\n\nInalámbrico No\n\nBluetooth No\n\nDriver 40 mm\n\nForma Over-ear\n\nLargo del Cable 2 m\n\nCompatibilidad PC, MAC, PlayStation\n\nConexión USB\n\nAudio 7.1 virtual\n\nMicrófono Integrado con brazo flexible\n\nSoporte de escritorio Incluido\n\nVariantes\n\nColores · Negro, Blanco",
-   "caracteristicas": {
-    "Marca": "Redragon",
-    "Garantía": "1 año",
-    "Driver": "40mm",
-    "Forma": "Over-ear",
-    "Frecuencia": "20 Hz - 20000 Hz",
-    "Sensibilidad": "117 dB",
-    "Marco": "Metálico",
-    "Impedancia": "32 Ω",
-    "IVA": "21",
-    "Inalámbrico": "No",
-    "Bluetooth": "No",
-    "Peso": "360 g",
-    "Largo del Cable": "2 m",
-    "Compatibilidad": "PC, MAC, PlayStation",
-    "Patron Polar": "Omnidireccional"
-   },
-   "precio_desde": 60999.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/158155/21752_1.jpg?v=638151346311700000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/158156/21752_2.jpg?v=639172326319200000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/158157/21752_3.jpg?v=639172326320170000"
-   ],
-   "variantes": [
-    {
-     "sku": "21752",
-     "opciones": {
-      "Color": "Negro",
-      "stockensucursal": "0"
-     },
-     "precio": 60999.0,
-     "precio_anterior": 66200.0,
-     "disponible": true,
-     "preorden": false,
-     "stock": 99999,
-     "url": "https://www.diamondcomputacion.com.ar/auricular-redragon-lamia-2-h320-rgb/p?skuId=504"
-    },
-    {
-     "sku": "6950376778857",
-     "opciones": {
-      "Color": "Blanco",
-      "stockensucursal": "0"
-     },
-     "precio": 83900.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 10,
-     "url": "https://www.diamondcomputacion.com.ar/auricular-redragon-lamia-2-h320-rgb/p?skuId=505"
     }
    ]
   },
@@ -6525,7 +6771,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 99999,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/memoria-microsd-hiksemi-neo-sin-adaptador-1/p?skuId=2617"
     },
     {
@@ -10332,40 +10578,6 @@
    ]
   },
   {
-   "titulo": "Teclado Redragon Eisa LCD Pro K719RGB",
-   "url": "https://www.diamondcomputacion.com.ar/teclado-redragon-eisa-lcd-pro-k719rgb/p",
-   "marca": "Redragon",
-   "categorias": [
-    "Perifericos",
-    "Teclados"
-   ],
-   "descripcion": "Redragon Eisa LCD Pro K719RGB usa un sistema de teclas mecánico.\n\nMarca Redragon\n\nModelo Eisa LCD Pro K719RGB\n\nTipo de teclado Mecánico\n\nColor de la retroiluminación RGB",
-   "caracteristicas": {
-    "Color de la retroiluminación": "RGB",
-    "Tipo de teclado": "Mecánico"
-   },
-   "precio_desde": 115991.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/170237/sku3684foto01.png?v=639312963522800000"
-   ],
-   "variantes": [
-    {
-     "sku": "6950376737489",
-     "opciones": {
-      "stockensucursal": "0"
-     },
-     "precio": 115991.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://www.diamondcomputacion.com.ar/teclado-redragon-eisa-lcd-pro-k719rgb/p?skuId=3684"
-    }
-   ]
-  },
-  {
    "titulo": "Teclado T-Dagger Bora T-TGK313 Rainbow Español",
    "url": "https://www.diamondcomputacion.com.ar/teclado-t-dagger-bora-t-tgk313-rainbow-espanol/p",
    "marca": "T-Dagger",
@@ -10470,6 +10682,40 @@
      "preorden": false,
      "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/teclado-numerico-genius-125-usb/p?skuId=3680"
+    }
+   ]
+  },
+  {
+   "titulo": "Teclado Redragon Eisa LCD Pro K719RGB",
+   "url": "https://www.diamondcomputacion.com.ar/teclado-redragon-eisa-lcd-pro-k719rgb/p",
+   "marca": "Redragon",
+   "categorias": [
+    "Perifericos",
+    "Teclados"
+   ],
+   "descripcion": "Redragon Eisa LCD Pro K719RGB usa un sistema de teclas mecánico.\n\nMarca Redragon\n\nModelo Eisa LCD Pro K719RGB\n\nTipo de teclado Mecánico\n\nColor de la retroiluminación RGB",
+   "caracteristicas": {
+    "Color de la retroiluminación": "RGB",
+    "Tipo de teclado": "Mecánico"
+   },
+   "precio_desde": 113300.0,
+   "moneda": "ARS",
+   "disponible": false,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/170237/sku3684foto01.png?v=639312963522800000"
+   ],
+   "variantes": [
+    {
+     "sku": "6950376737489",
+     "opciones": {
+      "stockensucursal": "0"
+     },
+     "precio": 113300.0,
+     "precio_anterior": null,
+     "disponible": false,
+     "preorden": false,
+     "stock": 0,
+     "url": "https://www.diamondcomputacion.com.ar/teclado-redragon-eisa-lcd-pro-k719rgb/p?skuId=3684"
     }
    ]
   },
@@ -11732,7 +11978,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/fuente-asus-prime-650w-80-plus-650b-bronce-black/p?skuId=3644"
     }
    ]
@@ -12540,40 +12786,6 @@
      "preorden": false,
      "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/filamento-flashforge-pla-1-75mm/p?skuId=3614"
-    }
-   ]
-  },
-  {
-   "titulo": "Filamento Flashforge PLA LW 1.75mm",
-   "url": "https://www.diamondcomputacion.com.ar/filamento-flashforge-pla-lw-1-75mm/p",
-   "marca": "Flashforge",
-   "categorias": [
-    "Insumos Impresión 3D",
-    "Filamentos"
-   ],
-   "descripcion": "Imprimí tus piezas con el filamento Flashforge PLA LW 1.75 mm. Es para impresoras compatibles con filamento de 1.75 mm.\n\nFlashforge PLA LW 1.75mm es un filamento PLA LW de 1,75 mm para impresión 3D por extrusión.\n\nMarca Flashforge\n\nModelo PLA LW 1.75mm\n\nMaterial PLA\n\nDiámetro 1.75 mm\n\nVariante del material PLA LW",
-   "caracteristicas": {
-    "IVA": "21%"
-   },
-   "precio_desde": 40000.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169803/6937120325741_1.png?v=639293085052630000"
-   ],
-   "variantes": [
-    {
-     "sku": "6937120325741",
-     "opciones": {
-      "Color": "Natural",
-      "stockensucursal": "0"
-     },
-     "precio": 40000.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 10,
-     "url": "https://www.diamondcomputacion.com.ar/filamento-flashforge-pla-lw-1-75mm/p?skuId=3613"
     }
    ]
   },
@@ -18422,7 +18634,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/impresora-canon-pixma-g3110-multifuncion-sistema-continuo/p?skuId=3351"
     }
    ]
@@ -19115,125 +19327,6 @@
      "preorden": false,
      "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/filamento-flashforge-petg-basic-1-75mm/p?skuId=3606"
-    }
-   ]
-  },
-  {
-   "titulo": "Filamento Elegoo PLA Pro 1.75mm 1kg",
-   "url": "https://www.diamondcomputacion.com.ar/filamento-elegoo-pla-pro-1-75mm-1kg/p",
-   "marca": "Elegoo",
-   "categorias": [
-    "Insumos Impresión 3D",
-    "Filamentos"
-   ],
-   "descripcion": "Imprimí tus piezas con el filamento Elegoo PLA Pro 1.75 mm 1kg. Es para impresoras compatibles con filamento de 1.75 mm.\n\nLa bobina contiene 1 kg de filamento.\n\nMarca Elegoo\n\nModelo PLA Pro 1.75mm 1kg\n\nMaterial PLA\n\nDiámetro (mm) 1.75\n\nPeso neto (kg) 1\n\nTemperatura de extrusión recomendada 180 - 210 °C (recomendado 200 °C)\n\nTemperatura de cama recomendada 50 - 65 °C\n\nDiámetro 1.75 mm\n\nPeso neto 1kg\n\nVariantes\n\nColores · Rojo Borgoña, Gris, Negro, Plata, Púrpura, Verde, Blanco",
-   "caracteristicas": {
-    "Material": "PLA",
-    "Diámetro (mm)": "1.75",
-    "Peso neto (kg)": "1",
-    "Temperatura de extrusión recomendada": "180 - 210 °C (recomendado 200 °C)",
-    "Temperatura de cama recomendada": "50 - 65 °C",
-    "IVA": "21%"
-   },
-   "precio_desde": 28600.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169999/sku3557foto01.png?v=639306074948670000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/170260/sku3658foto01.png?v=639312963541830000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169998/sku3556foto01.png?v=639306074947570000"
-   ],
-   "variantes": [
-    {
-     "sku": "502030188",
-     "opciones": {
-      "Color": "Negro",
-      "stockensucursal": "0"
-     },
-     "precio": 28600.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 100,
-     "url": "https://www.diamondcomputacion.com.ar/filamento-elegoo-pla-pro-1-75mm-1kg/p?skuId=3557"
-    },
-    {
-     "sku": "502030189",
-     "opciones": {
-      "Color": "Blanco",
-      "stockensucursal": "0"
-     },
-     "precio": 28600.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 10,
-     "url": "https://www.diamondcomputacion.com.ar/filamento-elegoo-pla-pro-1-75mm-1kg/p?skuId=3658"
-    },
-    {
-     "sku": "502030195",
-     "opciones": {
-      "Color": "Gris",
-      "stockensucursal": "0"
-     },
-     "precio": 28600.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 100,
-     "url": "https://www.diamondcomputacion.com.ar/filamento-elegoo-pla-pro-1-75mm-1kg/p?skuId=3556"
-    },
-    {
-     "sku": "502030197",
-     "opciones": {
-      "Color": "Plata",
-      "stockensucursal": "0"
-     },
-     "precio": 28600.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://www.diamondcomputacion.com.ar/filamento-elegoo-pla-pro-1-75mm-1kg/p?skuId=3558"
-    },
-    {
-     "sku": "502030196",
-     "opciones": {
-      "Color": "Púrpura",
-      "stockensucursal": "0"
-     },
-     "precio": 28600.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 10,
-     "url": "https://www.diamondcomputacion.com.ar/filamento-elegoo-pla-pro-1-75mm-1kg/p?skuId=3559"
-    },
-    {
-     "sku": "502030193",
-     "opciones": {
-      "Color": "Verde",
-      "stockensucursal": "0"
-     },
-     "precio": 28600.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 10,
-     "url": "https://www.diamondcomputacion.com.ar/filamento-elegoo-pla-pro-1-75mm-1kg/p?skuId=3560"
-    },
-    {
-     "sku": "502030190",
-     "opciones": {
-      "Color": "Rojo Borgoña",
-      "stockensucursal": "0"
-     },
-     "precio": 29300.0,
-     "precio_anterior": null,
-     "disponible": false,
-     "preorden": false,
-     "stock": 0,
-     "url": "https://www.diamondcomputacion.com.ar/filamento-elegoo-pla-pro-1-75mm-1kg/p?skuId=3326"
     }
    ]
   },
@@ -21597,51 +21690,6 @@
    ]
   },
   {
-   "titulo": "SSD Kingston DC600M SATA",
-   "url": "https://www.diamondcomputacion.com.ar/ssd-kingston-dc600m-sata/p",
-   "marca": "Kingston",
-   "categorias": [
-    "Componentes de PC",
-    "Discos Rígidos",
-    "Sólidos"
-   ],
-   "descripcion": "Renová tu PC o notebook con el Kingston DC600 M. Este SSD se instala en una bahía de 2,5 pulgadas y usa una conexión SATA Rev. 3.0, 6 Gb/s.\n\nKingston DC600M es un SSD interno en formato 2.5 pulgadas con interfaz SATA Rev. 3.0, 6 Gb/s.\n\nPuede usarse como unidad principal para el sistema y los programas o como almacenamiento adicional.\n\nMarca Kingston\n\nModelo DC600M\n\nInterfaz SATA Rev. 3.0, 6 Gb/s\n\nFactor de forma 2.5 pulgadas\n\nDimensiones 69,9 x 100 x 7 mm\n\nVariantes\n\n3840 GB · Hasta 560 MB/s de lectura y 530 MB/s de escritura\n\n7680 GB · Hasta 560 MB/s de lectura y 530 MB/s de escritura\n\nLas velocidades máximas pueden variar según el equipo.",
-   "caracteristicas": {
-    "Marca": "Kingston",
-    "Interfaz": "SATA Rev. 3.0, 6 Gb/s",
-    "Garantía": "5 años (limitada)",
-    "IVA": "10.5%",
-    "Dimensiones": "69,9 x 100 x 7 mm",
-    "Factor de forma": "2.5 pulgadas",
-    "Máxima velocidad de lectura": "Hasta 560 MB/s",
-    "Máxima velocidad de escritura": "Hasta 530 MB/s",
-    "MTTF": "2.000.000 horas"
-   },
-   "precio_desde": 6196916.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/168917/SEDC600M_3840G_1-zm-lg.jpg?v=639226636545900000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/168918/SEDC600M_3840G_1_angle-zm-lg.jpg?v=639226636546200000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/168919/SEDC600M_3840G_1_pkg-zm-lg.jpg?v=639226636546200000"
-   ],
-   "variantes": [
-    {
-     "sku": "55566",
-     "opciones": {
-      "Capacidad": "3840GB",
-      "stockensucursal": "0"
-     },
-     "precio": 6196916.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 10,
-     "url": "https://www.diamondcomputacion.com.ar/ssd-kingston-dc600m-sata/p?skuId=3226"
-    }
-   ]
-  },
-  {
    "titulo": "Cámara de seguridad Imou Cue 2 C32EP 3MP",
    "url": "https://www.diamondcomputacion.com.ar/camara-de-seguridad-imou-cue-2-c32ep-3mp/p",
    "marca": "Imou",
@@ -22409,6 +22457,51 @@
      "preorden": false,
      "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/fuente-thermaltake-smart-bx1-650w-80-plus-bronze/p?skuId=3198"
+    }
+   ]
+  },
+  {
+   "titulo": "SSD Kingston DC600M SATA",
+   "url": "https://www.diamondcomputacion.com.ar/ssd-kingston-dc600m-sata/p",
+   "marca": "Kingston",
+   "categorias": [
+    "Componentes de PC",
+    "Discos Rígidos",
+    "Sólidos"
+   ],
+   "descripcion": "Renová tu PC o notebook con el Kingston DC600 M. Este SSD se instala en una bahía de 2,5 pulgadas y usa una conexión SATA Rev. 3.0, 6 Gb/s.\n\nKingston DC600M es un SSD interno en formato 2.5 pulgadas con interfaz SATA Rev. 3.0, 6 Gb/s.\n\nPuede usarse como unidad principal para el sistema y los programas o como almacenamiento adicional.\n\nMarca Kingston\n\nModelo DC600M\n\nInterfaz SATA Rev. 3.0, 6 Gb/s\n\nFactor de forma 2.5 pulgadas\n\nDimensiones 69,9 x 100 x 7 mm\n\nVariantes\n\n3840 GB · Hasta 560 MB/s de lectura y 530 MB/s de escritura\n\n7680 GB · Hasta 560 MB/s de lectura y 530 MB/s de escritura\n\nLas velocidades máximas pueden variar según el equipo.",
+   "caracteristicas": {
+    "Marca": "Kingston",
+    "Interfaz": "SATA Rev. 3.0, 6 Gb/s",
+    "Garantía": "5 años (limitada)",
+    "IVA": "10.5%",
+    "Dimensiones": "69,9 x 100 x 7 mm",
+    "Factor de forma": "2.5 pulgadas",
+    "Máxima velocidad de lectura": "Hasta 560 MB/s",
+    "Máxima velocidad de escritura": "Hasta 530 MB/s",
+    "MTTF": "2.000.000 horas"
+   },
+   "precio_desde": 6196916.0,
+   "moneda": "ARS",
+   "disponible": false,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/168917/SEDC600M_3840G_1-zm-lg.jpg?v=639226636545900000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/168918/SEDC600M_3840G_1_angle-zm-lg.jpg?v=639226636546200000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/168919/SEDC600M_3840G_1_pkg-zm-lg.jpg?v=639226636546200000"
+   ],
+   "variantes": [
+    {
+     "sku": "55566",
+     "opciones": {
+      "Capacidad": "3840GB",
+      "stockensucursal": "0"
+     },
+     "precio": 6196916.0,
+     "precio_anterior": null,
+     "disponible": false,
+     "preorden": false,
+     "stock": 0,
+     "url": "https://www.diamondcomputacion.com.ar/ssd-kingston-dc600m-sata/p?skuId=3226"
     }
    ]
   },
@@ -24536,7 +24629,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/cable-hdmi-2-1-8k-2-metros-certificado/p?skuId=3084"
     }
    ]
@@ -25148,6 +25241,55 @@
      "preorden": false,
      "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/teclado-gtc-kbg-206-office-touch/p?skuId=3064"
+    }
+   ]
+  },
+  {
+   "titulo": "Auricular Genius HS-505X",
+   "url": "https://www.diamondcomputacion.com.ar/auricular-genius-hs-505x/p",
+   "marca": "Genius",
+   "categorias": [
+    "Perifericos",
+    "Auriculares"
+   ],
+   "descripcion": "Genius HS-505X lleva parlantes de 40 mm.\n\nEl diseño de los auriculares incorpora over-ear / vincha.\n\nMarca Genius\n\nModelo HS-505X\n\nInalámbrico No\n\nBluetooth No\n\nDriver 40 mm\n\nForma Over-ear / vincha\n\nLargo del Cable 2 m\n\nCompatibilidad Dispositivos con jack 3.5 mm",
+   "caracteristicas": {
+    "Marca": "Genius",
+    "Modelo": "HS-M505X",
+    "Color": "Negro",
+    "Garantía": "6 meses",
+    "Driver": "40 mm",
+    "Forma": "Over-ear / vincha",
+    "Frecuencia": "20 Hz - 20 kHz",
+    "Sensibilidad": "115 dB ± 4 dB",
+    "Marco": "Diadema ajustable con acero inoxidable",
+    "IVA": "21%",
+    "Inalámbrico": "No",
+    "Bluetooth": "No",
+    "Peso": "319 g",
+    "Largo del Cable": "2 m",
+    "Compatibilidad": "Dispositivos con jack 3.5 mm",
+    "Elemento": "Micrófono incorporado en cable",
+    "Patron Polar": "Omnidireccional"
+   },
+   "precio_desde": 29700.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/168053/7SjF0_l -1-.jpg?v=639174800566170000"
+   ],
+   "variantes": [
+    {
+     "sku": "4710268245674",
+     "opciones": {
+      "stockensucursal": "0"
+     },
+     "precio": 29700.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 100,
+     "url": "https://www.diamondcomputacion.com.ar/auricular-genius-hs-505x/p?skuId=3063"
     }
    ]
   },
@@ -30731,7 +30873,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/auricular-jbl-quantum-100m2/p?skuId=2756"
     }
    ]
@@ -31327,7 +31469,7 @@
     "IVA": "21",
     "Compatible con": "HP"
    },
-   "precio_desde": 16400.0,
+   "precio_desde": 16500.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -31339,7 +31481,7 @@
      "opciones": {
       "stockensucursal": "0"
      },
-     "precio": 16400.0,
+     "precio": 16500.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
@@ -32305,7 +32447,7 @@
       "Color": "Blanco",
       "stockensucursal": "0"
      },
-     "precio": 29700.0,
+     "precio": 30300.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
@@ -35288,7 +35430,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/pad-mouse-raptor-ultra-glide-s-260x210x3mm/p?skuId=2549"
     }
    ]
@@ -41663,6 +41805,40 @@
    ]
   },
   {
+   "titulo": "Base Notebook Genius M250 Plegable de Aluminio",
+   "url": "https://www.diamondcomputacion.com.ar/base-notebook-plegable-genius-aluminio-m250/p",
+   "marca": "Genius",
+   "categorias": [
+    "Accesorios Notebooks",
+    "Soportes y Bases"
+   ],
+   "descripcion": "Genius M250 Plegable de Aluminio tiene un diseño plegable pensado para ubicar el equipo sobre el soporte.\n\nMarca Genius\n\nModelo M250 Plegable de Aluminio\n\nDiseño Plegable",
+   "caracteristicas": {
+    "stockensucursal": "0",
+    "IVA": "21%"
+   },
+   "precio_desde": 28900.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/165123/PIC_2025021449_9c5305067.png?v=639002044827600000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/165124/PIC_2025021449_8117b1684.png?v=639002044827900000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/165125/PIC_2025021450_9baf48347.png?v=639002044828070000"
+   ],
+   "variantes": [
+    {
+     "sku": "4710268262114",
+     "opciones": {},
+     "precio": 28900.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 10,
+     "url": "https://www.diamondcomputacion.com.ar/base-notebook-plegable-genius-aluminio-m250/p?skuId=2259"
+    }
+   ]
+  },
+  {
    "titulo": "Webcam Kelyx FHD",
    "url": "https://www.diamondcomputacion.com.ar/webcam-kelyx-1080p-full-hd-cmic/p",
    "marca": "Kelyx",
@@ -47363,7 +47539,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 99999,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/pasta-termica-raptor-ice-conductividad-8-3wm-k/p?skuId=1983"
     }
    ]
@@ -56764,53 +56940,6 @@
    ]
   },
   {
-   "titulo": "Monitor LG 24MS500 24\" FHD 100Hz",
-   "url": "https://www.diamondcomputacion.com.ar/monitor-24-lg-led-24ms500-borderless-100hz/p",
-   "marca": "LG",
-   "categorias": [
-    "Monitores",
-    "Monitores de Oficina"
-   ],
-   "descripcion": "Trabajá con documentos y mirá videos en el LG 24MS500. Tiene una pantalla IPS de 24 pulgadas con resolución Full HD.\n\nLG 24MS500 combina una pantalla IPS de 24 pulgadas con resolución Full HD.\n\nLa frecuencia de actualización es de 100 Hz.\n\nMarca LG\n\nModelo 24MS500\n\nPulgadas 24 pulgadas\n\nResolución Full HD\n\nPanel IPS\n\nTasa de refresco 100 Hz\n\nTiempo de respuesta 5 ms\n\nHDMI 2",
-   "caracteristicas": {
-    "Tipo": "Plano",
-    "Relación de aspecto": "16:9",
-    "Panel": "IPS",
-    "Tiempo de respuesta": "5 ms",
-    "Resolución": "Full HD",
-    "Tasa de refresco": "100 Hz",
-    "Tecnologías": "AMD FreeSync",
-    "Parlantes": "No",
-    "Pulgadas": "24 pulgadas",
-    "IVA": "21%",
-    "HDMI": "2",
-    "Jack 3.5mm": "Sí",
-    "Ethernet": "No"
-   },
-   "precio_desde": 205400.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/161388/416168_1.jpg?v=638657379219200000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/161389/416168_2.jpg?v=639168752442870000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/161390/416168_3.jpg?v=639168752442870000"
-   ],
-   "variantes": [
-    {
-     "sku": "416168",
-     "opciones": {
-      "stockensucursal": "0"
-     },
-     "precio": 205400.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 100,
-     "url": "https://www.diamondcomputacion.com.ar/monitor-24-lg-led-24ms500-borderless-100hz/p?skuId=1316"
-    }
-   ]
-  },
-  {
    "titulo": "Motherboard MSI H610M-S Pro DDR4 LGA1700",
    "url": "https://www.diamondcomputacion.com.ar/mother-msi-h610m-s-pro/p",
    "marca": "MSI",
@@ -57654,7 +57783,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/memoria-ram-ddr4-3200mhz-hiksemi-future-rgb/p?skuId=1239"
     },
     {
@@ -59234,7 +59363,7 @@
     "IVA": "21%",
     "Compatible con": "Xerox"
    },
-   "precio_desde": 14100.0,
+   "precio_desde": 14200.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -59246,7 +59375,7 @@
      "opciones": {
       "stockensucursal": "0"
      },
-     "precio": 14100.0,
+     "precio": 14200.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
@@ -59948,7 +60077,7 @@
     "IVA": "21%",
     "Compatible con": "HP"
    },
-   "precio_desde": 11000.0,
+   "precio_desde": 11100.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -59960,7 +60089,7 @@
      "opciones": {
       "stockensucursal": "0"
      },
-     "precio": 11000.0,
+     "precio": 11100.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
@@ -61690,7 +61819,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/cartucho-alternativo-epson-t062-t063/p?skuId=862"
     }
    ]
@@ -62972,40 +63101,6 @@
    ]
   },
   {
-   "titulo": "Cable SATA",
-   "url": "https://www.diamondcomputacion.com.ar/cable-de-datos-sata/p",
-   "marca": "Genérico",
-   "categorias": [
-    "Conectividad",
-    "Cables"
-   ],
-   "descripcion": "Conectá un disco SATA interno a una placa madre compatible con este cable de datos SATA.\n\nCon Sata podés conectar equipos por SATA.\n\nModelo Sata\n\nConexión SATA",
-   "caracteristicas": {
-    "IVA": "21%"
-   },
-   "precio_desde": 1500.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/158917/3124_1.jpg?v=638170954470830000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/158918/3124_2.jpg?v=638170954583700000"
-   ],
-   "variantes": [
-    {
-     "sku": "3124",
-     "opciones": {
-      "stockensucursal": "0"
-     },
-     "precio": 1500.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 99999,
-     "url": "https://www.diamondcomputacion.com.ar/cable-de-datos-sata/p?skuId=763"
-    }
-   ]
-  },
-  {
    "titulo": "Cable Alimentación 220V",
    "url": "https://www.diamondcomputacion.com.ar/cable-de-alimentacion-220v/p",
    "marca": "Genérico",
@@ -63510,7 +63605,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/switch-tplink-tlsf1008d/p?skuId=716"
     }
    ]
@@ -63560,52 +63655,6 @@
      "preorden": false,
      "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/auricular-logitech-h151/p?skuId=712"
-    }
-   ]
-  },
-  {
-   "titulo": "Monitor DS MF240A 24\"",
-   "url": "https://www.diamondcomputacion.com.ar/monitor-ds-24-mf240a/p",
-   "marca": "DS",
-   "categorias": [
-    "Monitores",
-    "Monitores Gamer"
-   ],
-   "descripcion": "Trabajá con documentos y mirá videos en el MF240A. Tiene una pantalla IPS de 24 pulgadas con resolución Full HD.\n\nDS MF240A combina una pantalla IPS de 24 pulgadas con resolución Full HD.\n\nLa frecuencia de actualización es de 75 Hz.\n\nMarca DS\n\nModelo MF240A\n\nPulgadas 24 pulgadas\n\nResolución Full HD\n\nPanel IPS\n\nTasa de refresco 75 Hz\n\nTiempo de respuesta 5 ms\n\nHDMI 1\n\nMontaje VESA 100 x 100 mm (M4 x 10 mm)",
-   "caracteristicas": {
-    "Tipo": "Plano",
-    "Relación de aspecto": "16:9",
-    "Panel": "IPS",
-    "Tiempo de respuesta": "5 ms",
-    "Resolución": "Full HD",
-    "Tasa de refresco": "75 Hz",
-    "Parlantes": "No",
-    "IVA": "21%",
-    "Pulgadas": "24 pulgadas",
-    "HDMI": "1",
-    "VGA": "1",
-    "Montaje VESA": "100 x 100 mm (M4 x 10 mm)"
-   },
-   "precio_desde": 142600.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/165412/1.jpg?v=639032337975200000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/165413/2.jpg?v=639032337975530000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/165414/3.jpg?v=639032337975670000"
-   ],
-   "variantes": [
-    {
-     "sku": "6970462901242",
-     "opciones": {
-      "stockensucursal": "0"
-     },
-     "precio": 142600.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 100,
-     "url": "https://www.diamondcomputacion.com.ar/monitor-ds-24-mf240a/p?skuId=710"
     }
    ]
   },
@@ -64736,7 +64785,7 @@
     "Cantidad de botones": "3",
     "Peso": "85 g"
    },
-   "precio_desde": 6100.0,
+   "precio_desde": 5700.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -64790,7 +64839,7 @@
       "Color": "Negro",
       "stockensucursal": "0"
      },
-     "precio": 6100.0,
+     "precio": 5700.0,
      "precio_anterior": null,
      "disponible": false,
      "preorden": false,
@@ -65306,7 +65355,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/adaptador-hdmi-a-microhdmi/p?skuId=578"
     }
    ]
@@ -66991,7 +67040,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 99999,
      "url": "https://www.diamondcomputacion.com.ar/teclado-redragon-kumara-rgb-k552/p?skuId=327"
     }
    ]
