@@ -1,7 +1,7 @@
 {
  "tienda": "Milgenialuruguay",
  "url": "https://milgenialuruguay.com",
- "generado": "2026-12-10T10:26:07+00:00",
+ "generado": "2026-12-10T12:52:57+00:00",
  "total": 1607,
  "productos": [
   {
@@ -25533,7 +25533,7 @@
      },
      "precio": 990.0,
      "precio_anterior": 1390.0,
-     "disponible": true,
+     "disponible": false,
      "preorden": false,
      "stock": null,
      "url": "https://milgenialuruguay.com/products/pistola-de-agua-electrica?variant=51979166974266"
@@ -31644,7 +31644,7 @@
    "categorias": [
     "Corte y desbaste"
    ],
-   "descripcion": "Eso que imaginaste, hecho por vos.\n\nUn nombre, una fecha o un diseño propio. Con el Lápiz de Tallado de Madera Inalámbrico, dale un toque personal a tus proyectos y disfrutá de decir: “Esto lo hice yo”.\n\nConcentrate en tu idea, sin un cable en el medio.\n\nSu formato compacto permite sujetarlo como un lápiz y moverte sin estar acomodando un cable mientras trabajás.\n\nElegí entre tres velocidades según la tarea y la punta que estés usando, para trabajar cada detalle a tu ritmo.\n\nQue se note que pensaste en esa persona.\n\nGrabá unas iniciales, una fecha que comparten o un detalle que solo ustedes entienden.\n\nTransformá una pieza de madera en un regalo con significado. Uno que muestre el tiempo que dedicaste a hacerlo especial.\n\nTu próximo proyecto empieza acá.\n\nIncluye 30 puntas diamantadas intercambiables, cable de carga USB-C y manual de uso. Elegí la punta adecuada para la tarea que quieras realizar y empezá a explorar tus ideas.\n\nCaracterística\n\nDetalle\n\nMedidas\n\n12 × 1,5 cm\n\nVelocidades aproximadas\n\n8.000, 15.000 y 21.000 rpm\n\nAlimentación\n\nBatería recargable\n\nCarga\n\nUSB-C\n\nPuntas incluidas\n\n30 diamantadas\n\nOtros accesorios\n\nCable de carga y manual\n\nProtección por sobrecarga\n\nApagado automático si la sobrecarga se mantiene durante 2 segundos\n\nAntes de empezar\n\nCargalo completamente antes del primer uso. Con el equipo apagado, colocá la punta y comprobá que quede firme. Encendelo y seleccioná la velocidad.\n\nUsá lentes de protección y no lo utilices mientras carga. Al terminar, apagalo y limpiá el polvo con un paño seco. Mantenelo alejado de líquidos y humedad.\n\nDale forma a tu próxima idea. Pedí el tuyo y empezá a crear algo propio.",
+   "descripcion": "Eso que imaginaste, hecho por vos.\n\nUn nombre, una fecha o un diseño propio. Con el Lápiz de Tallado de Madera Inalámbrico, dale un toque personal a tus proyectos y disfrutá de decir: “Esto lo hice yo”.\n\nConcentrate en tu idea, sin un cable en el medio.\n\nSu formato compacto permite sujetarlo como un lápiz y moverte sin estar acomodando un cable mientras trabajás.\n\nElegí entre tres velocidades según la tarea y la punta que estés usando, para trabajar cada detalle a tu ritmo.\n\nQue se note que pensaste en esa persona.\n\nGrabá unas iniciales, una fecha que comparten o un detalle que solo ustedes entienden.\n\nTransformá una pieza de madera en un regalo con significado. Uno que muestre el tiempo que dedicaste a hacerlo especial.\n\nTu próximo proyecto empieza acá.\n\nIncluye 30 puntas diamantadas intercambiables, cable de carga USB-C y manual de uso. Elegí la punta adecuada para la tarea que quieras realizar y empezá a explorar tus ideas.\n\nCaracterística\n\nDetalle\n\nMedidas\n\n12 × 1,5 cm\n\nVelocidades aproximadas\n\n8.000, 16.000 y 25.000 rpm\n\nPotencia\n\n10 W\n\nBatería\n\n500 mA\n\nAlimentación\n\nBatería recargable\n\nCarga\n\nUSB-C\n\nPuntas incluidas\n\n30 diamantadas\n\nOtros accesorios\n\nCable de carga y manual\n\nProtección por sobrecarga\n\nApagado automático si la sobrecarga se mantiene durante 2 segundos\n\nAntes de empezar\n\nCargalo completamente antes del primer uso. Con el equipo apagado, colocá la punta y comprobá que quede firme. Encendelo y seleccioná la velocidad.\n\nUsá lentes de protección y no lo utilices mientras carga. Al terminar, apagalo y limpiá el polvo con un paño seco. Mantenelo alejado de líquidos y humedad.\n\nDale forma a tu próxima idea. Pedí el tuyo y empezá a crear algo propio.",
    "caracteristicas": {},
    "precio_desde": 1990.0,
    "moneda": "UYU",
@@ -43510,7 +43510,7 @@
    },
    "precio_desde": 1290.0,
    "moneda": "UYU",
-   "disponible": true,
+   "disponible": false,
    "imagenes": [
     "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/0_56ba9c53-4ef7-4f9b-8c1d-106da0e10e8b.jpg?v=1789391569",
     "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/1_219a1980-c8d3-4de6-b076-53cadd3b7197.jpg?v=1789391569",
@@ -43536,7 +43536,7 @@
      },
      "precio": 1290.0,
      "precio_anterior": 1490.0,
-     "disponible": true,
+     "disponible": false,
      "preorden": false,
      "stock": null,
      "url": "https://milgenialuruguay.com/products/lampara-circular-magnetica-360-grados-negra?variant=51371906728250"
@@ -46644,36 +46644,54 @@
    "categorias": [
     "Fundas Protectoras"
    ],
-   "descripcion": ".mg-fundas {\n\n--mg-green: #0D8B48;\n\n--mg-dark: #222222;\n\n--mg-gray: #666666;\n\n--mg-line: #E6E8E6; font-family: 'Nunito', sans-serif; width: 100%; max-width: 860px; margin: 0 auto; padding: 38px 24px 48px; color: var(--mg-dark); box-sizing: border-box;\n\n}\n\n.mg-fundas *,\n\n/* ENCABEZADO */\n\n.mg-fundas-hero h2 { font-family: inherit; font-size: clamp(28px, 4.5vw, 39px); line-height: 1.25; letter-spacing: -1.1px; font-weight: 600; color: var(--mg-dark); margin: 0 0 22px; text-wrap: balance;\n\n.mg-fundas-hero p { max-width: 620px; margin: 0 auto; color: var(--mg-gray); font-size: 16px; line-height: 1.8; font-weight: 400;\n\n.mg-fundas-hero p + p { margin-top: 14px;\n\n/* SECCIÓN DE BENEFICIOS */\n\n.mg-fundas-benefits { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); margin-top: 40px; border-top: 1px solid var(--mg-line); border-bottom: 1px solid var(--mg-line);\n\n.mg-fundas-benefit { display: flex; align-items: flex-start; gap: 17px; padding: 30px 24px; min-width: 0; transition: background-color 0.3s ease;\n\n/* ICONOS */\n\n.mg-fundas-icon { display: flex; align-items: center; justify-content: center; flex: 0 0 44px; width: 44px; height: 44px; border-radius: 50%; color: var(--mg-green); background: #F0F7F2; transition background-color 0.3s ease, color 0.3s ease, transform 0.3s ease;\n\n.mg-fundas-icon svg { display: block; width: 23px; height: 23px; stroke: currentColor; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; fill: none;\n\n.mg-fundas-content h3 { font-family: inherit; font-size: 17px; line-height: 1.4; letter-spacing: -0.25px; font-weight: 600; color: var(--mg-dark); margin: 0 0 8px;\n\n.mg-fundas-benefit:hover.mg-fundas-icon { background-color: var(--mg-green); color: #FFFFFF; transform: translateY(-3px);\n\n/* ANIMACIONES */\n\n.mg-fundas.mg-ready [data-mg-animate] { opacity: 0; transform: translateY(16px); transition opacity 0.65s ease, transform 0.65s ease; transition-delay: var(--mg-delay, 0ms);\n\n.mg-fundas.mg-ready [data-mg-animate].mg-visible { opacity: 1; transform: translateY(0);\n\n/* RESPONSIVE */\n\n.mg-fundas-benefits { grid-template-columns: minmax(0, 1fr); margin-top: 32px;\n\n.mg-fundas.mg-ready [data-mg-animate] { opacity: 1; transform: none;\n\nNo hace falta comprar todo de nuevo para volver a enamorarte de tu casa.\n\nLas marcas del tiempo, las manchas y el desgaste no tienen por qué ser el final de tus sillas.\n\nCon las Fundas Protectoras MilGenial, recuperá ese comedor que tanto te gustaba, sin tener que gastar en muebles nuevos.\n\nVolvé a disfrutar de tu comedor.\n\nOcultá las marcas del tiempo y transformá la apariencia de tus sillas.\n\nMás sobremesas. Menos preocupaciones.\n\nAyudá a proteger tus tapizados de las manchas y el desgaste de cada día.\n\nComo si fueran hechas para tus sillas.\n\nSu tejido elástico se adapta a la forma del asiento y el respaldo de las sillas compatibles, logrando una terminación prolija.\n\nUn pequeño cambio que transforma todo.\n\nRenová los colores de tu comedor y volvé a sentirlo como ese lugar especial de tu casa.\n\n(function () { function initFundasLanding() { const sections = document.querySelectorAll('.mg-fundas'); sections.forEach(function (section) { if (section.dataset.mgInitialized === 'true') return; section.dataset.mgInitialized = 'true'; if (!('IntersectionObserver' in window)) return; if (window.matchMedia(\n\n).matches) return; const elements = section.querySelectorAll(\n\n'[data-mg-animate]'\n\n); const observer = new IntersectionObserver( function (entries) { entries.forEach(function (entry) { if (entry.isIntersecting) { entry.target.classList.add('mg-visible'); observer.unobserve(entry.target);\n\n});\n\n},\n\n); section.classList.add('mg-ready'); elements.forEach(function (element) { observer.observe(element);\n\n} if (document.readyState === 'loading') { document.addEventListener(\n\n'DOMContentLoaded', initFundasLanding\n\n);\n\n} else { initFundasLanding();\n\n} document.addEventListener(\n\n})();",
+   "descripcion": ".mg-chair-cover {\n\n--mg-green: #0D8B48;\n\n--mg-dark: #222222;\n\n--mg-gray: #777777;\n\n--mg-line: #B2B2B2; width: 100%; max-width: 860px; margin: 0 auto; padding: 38px 24px 48px; font-family: 'Nunito', sans-serif; color: var(--mg-dark); box-sizing: border-box;\n\n}\n\n.mg-chair-cover *,\n\n/* ==================================\n\nENCABEZADO PRINCIPAL\n\n================================== */\n\n.mg-cc-hero h2 { margin: 0 0 22px; font-family: inherit; font-size: clamp(28px, 4.5vw, 38px); font-weight: 600; line-height: 1.25; letter-spacing: -1px; color: var(--mg-dark); text-wrap: balance;\n\n.mg-cc-hero p { max-width: 610px; margin: 0 auto; font-size: 16px; font-weight: 400; line-height: 1.8; color: var(--mg-gray);\n\n.mg-cc-hero p + p { margin-top: 12px;\n\nSECCIÓN DE DETALLES\n\n.mg-cc-details { max-width: 680px; margin: 44px auto 0; padding: 35px 0 28px; border-top: 1px solid #E8E8E8; border-bottom: 1px solid #E8E8E8;\n\n.mg-cc-details-title { margin: 0 0 32px; text-align: center; font-family: inherit; font-size: clamp(22px, 3vw, 28px); line-height: 1.3; font-weight: 600; letter-spacing: -0.6px; color: var(--mg-dark);\n\nBENEFICIOS SUPERIORES\n\n.mg-cc-top-labels { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: start; column-gap: 25px; position: relative; z-index: 3;\n\n.mg-cc-label h3 { margin: 0 0 9px; font-family: inherit; font-size: 16px; font-weight: 600; line-height: 1.4; letter-spacing: -0.2px; color: var(--mg-dark);\n\n.mg-cc-label p { max-width: 225px; margin: 0 auto; font-size: 13px; line-height: 1.7; font-weight: 400; color: var(--mg-gray); text-wrap: balance;\n\nESCENARIO DEL PRODUCTO\n\n.mg-cc-stage { position: relative; width: 100%; aspect-ratio: 600 / 540; margin: 12px auto 0; isolation: isolate;\n\n.mg-cc-product { position: absolute; left: 21.67%; top: 7.4%; width: 56.66%; height: 78.7%; display: flex; align-items: center; justify-content: center; z-index: 1; pointer-events: none;\n\n.mg-cc-product img { display: block; width: 100%; height: 100%; max-width: none; object-fit: fill; margin: 0; border: 0; border-radius: 0; box-shadow: none; background: transparent;\n\nLÍNEAS INDICADORAS SVG\n\n.mg-cc-connections { position: absolute; inset: 0; display: block; width: 100%; height: 100%; overflow: visible; pointer-events: none; z-index: 2;\n\n.mg-cc-line-base { fill: none; stroke: var(--mg-line); stroke-width: 1.6; stroke-dasharray: 4 4; stroke-linecap: round; stroke-linejoin: round; vector-effect: non-scaling-stroke; opacity: 0.95;\n\n/* Segmento verde en movimiento */\n\n.mg-cc-line-flow { fill: none; stroke: var(--mg-green); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 13 87; stroke-dashoffset: 100; vector-effect: non-scaling-stroke;\n\n.mg-cc-details.mg-cc-active.mg-cc-line-flow { animation: mgCcLineTravel 3.8s linear infinite;\n\n@keyframes mgCcLineTravel {\n\nPUNTOS INTERACTIVOS\n\n.mg-cc-point { fill: var(--mg-green); stroke: #FFFFFF; stroke-width: 1.6; vector-effect: non-scaling-stroke;\n\n.mg-cc-point-ring { fill: none; stroke: var(--mg-green); stroke-width: 1.5; vector-effect: non-scaling-stroke; transform-box: fill-box; transform-origin: center; opacity: 0.4;\n\n.mg-cc-details.mg-cc-active.mg-cc-point-ring { animation: mgCcPulse 2.4s ease-out infinite;\n\n@keyframes mgCcPulse {\n\nBENEFICIO INFERIOR\n\nANIMACIONES AL HACER SCROLL\n\n.mg-chair-cover.mg-cc-ready [data-cc-reveal] { opacity: 0; transform: translateY(13px); transition opacity 0.7s ease, transform 0.7s cubic-bezier(0.22, 1, 0.36, 1); transition-delay: var(--cc-delay, 0ms);\n\n.mg-chair-cover.mg-cc-ready\n\n.mg-cc-details.mg-cc-connections { transition: opacity 0.8s ease;\n\nADAPTACIÓN A CELULAR\n\nACCESIBILIDAD\n\n.mg-chair-cover.mg-cc-ready [data-cc-reveal] { opacity: 1; transform: none;\n\nNo hace falta comprar todo de nuevo para volver a enamorarte de tu casa.\n\nLas marcas del tiempo, las manchas y el desgaste no tienen por qué ser el final de tus sillas.\n\nCon las Fundas Protectoras MilGenial, recuperá ese comedor que tanto te gustaba, sin tener que gastar en muebles nuevos.\n\nDetalles que hacen la diferencia\n\nSuavidad que se disfruta\n\nTextura aterciopelada y agradable al tacto para disfrutar de cada momento en tu comedor.\n\nSe adapta a tu silla\n\nTejido elástico que se ajusta a las sillas compatibles para una terminación prolija.\n\nUna segunda vida para tus sillas\n\nCubre las marcas del tiempo y el desgaste visible del asiento y el respaldo, sin cambiar tus muebles.\n\n(function () { function initChairCover() { const sections = document.querySelectorAll(\n\n'.mg-chair-cover'\n\n); sections.forEach(function (section) { if (section.dataset.ccInitialized === 'true') { return;\n\n} section.dataset.ccInitialized = 'true'; const details = section.querySelector(\n\n'.mg-cc-details'\n\n); const revealElements = section.querySelectorAll(\n\n'[data-cc-reveal]'\n\n); const reduceMotion = window.matchMedia(\n\n).matches; if (\n\n!('IntersectionObserver' in window) || reduceMotion\n\n) { if (details) { details.classList.add('mg-cc-active');\n\n} return;\n\n} section.classList.add('mg-cc-ready');\n\n/* Aparición progresiva */ const revealObserver = new IntersectionObserver( function (entries) { entries.forEach(function (entry) { if (entry.isIntersecting) { entry.target.classList.add(\n\n'mg-cc-visible'\n\n); revealObserver.unobserve( entry.target\n\n);\n\n});\n\n},\n\n); revealElements.forEach(function (element) { revealObserver.observe(element);\n\n/* Activación de líneas y puntos */ if (details) { const detailsObserver = new IntersectionObserver( function (entries) { entries.forEach(function (entry) { if (entry.isIntersecting) { entry.target.classList.add(\n\n'mg-cc-active'\n\n} else { entry.target.classList.remove(\n\n); detailsObserver.observe(details);\n\n} if (document.readyState === 'loading') { document.addEventListener(\n\n'DOMContentLoaded', initChairCover\n\n} else { initChairCover();\n\n} document.addEventListener(\n\n})();",
    "caracteristicas": {
-    ".mg-fundas *": ":before,",
-    ".mg-fundas-hero { max-width": "700px; margin: 0 auto; text-align: center;",
-    ".mg-fundas-hero h2 span { color": "var(--mg-green);",
-    ".mg-fundas-hero strong { font-weight": "600; color: var(--mg-dark);",
-    ".mg-fundas-benefit": "nth-child(odd) { border-right: 1px solid var(--mg-line);",
-    ".mg-fundas-content { flex": "1; min-width: 0;",
-    ".mg-fundas-content p { margin": "0; font-size: 14px; font-weight: 400; line-height: 1.75; color: var(--mg-gray);",
-    "@media (hover": "hover) {",
+    ".mg-chair-cover *": ":before,",
+    ".mg-cc-hero { max-width": "690px; margin: 0 auto; text-align: center;",
+    ".mg-cc-hero h2 span { color": "var(--mg-green);",
+    ".mg-cc-hero strong { font-weight": "600; color: var(--mg-dark);",
+    ".mg-cc-label { text-align": "center; max-width: 245px; width: 100%; margin: 0 auto;",
+    ".mg-cc-flow-2 { animation-delay": "-1.25s!important;",
+    ".mg-cc-flow-3 { animation-delay": "-2.5s!important;",
+    "0% { stroke-dashoffset": "100; opacity: 0;",
+    "8% { opacity": "1;",
+    "85% { opacity": "1;",
+    "100% { stroke-dashoffset": "0; opacity: 0;",
+    ".mg-cc-ring-2 { animation-delay": "0.8s!important;",
+    ".mg-cc-ring-3 { animation-delay": "1.6s!important;",
+    "0% { transform": "scale(0.75); opacity: 0.7;",
+    "75% { transform": "scale(1.9); opacity: 0;",
+    "100% { transform": "scale(1.9); opacity: 0;",
+    ".mg-cc-bottom-label { max-width": "330px; margin: 0 auto; padding: 0 12px;",
+    ".mg-cc-bottom-label p { max-width": "280px;",
+    "[data-cc-reveal].mg-cc-visible { opacity": "1; transform: translateY(0);",
+    ".mg-cc-details": "not(.mg-cc-active)",
+    ".mg-cc-connections { opacity": "0;",
     "@media (max-width": "600px) {",
-    ".mg-fundas { padding": "38px 16px 48px;",
-    ".mg-fundas-hero h2 { font-size": "29px; letter-spacing: -0.8px; line-height: 1.28; margin-bottom: 20px;",
-    ".mg-fundas-hero p { font-size": "15px; line-height: 1.75;",
-    ".mg-fundas-benefit { padding": "23px 4px; gap: 15px;",
-    ".mg-fundas-icon { width": "42px; height: 42px; flex-basis: 42px;",
-    ".mg-fundas-content h3 { font-size": "16px; margin-bottom: 6px;",
-    ".mg-fundas-content p { font-size": "14px; line-height: 1.65;",
+    ".mg-chair-cover { padding": "38px 16px 48px;",
+    ".mg-cc-hero h2 { font-size": "28px; line-height: 1.28; letter-spacing: -0.7px; margin-bottom: 19px;",
+    ".mg-cc-hero p { font-size": "15px; line-height: 1.75;",
+    ".mg-cc-details { margin-top": "34px; padding-top: 27px; padding-bottom: 24px;",
+    ".mg-cc-details-title { font-size": "23px; margin-bottom: 27px; letter-spacing: -0.55px;",
+    ".mg-cc-top-labels { column-gap": "14px;",
+    ".mg-cc-label h3 { font-size": "13px; line-height: 1.45; letter-spacing: -0.15px; margin-bottom: 7px;",
+    ".mg-cc-label p { font-size": "11.5px; line-height: 1.65; max-width: 175px;",
+    ".mg-cc-stage { margin-top": "10px;",
+    ".mg-cc-line-base { stroke-width": "1.3; stroke-dasharray: 3 3;",
+    ".mg-cc-line-flow { stroke-width": "1.8;",
     "@media (prefers-reduced-motion": "reduce) {",
+    ".mg-cc-line-flow { stroke-dashoffset": "24;",
     "'(prefers-reduced-motion": "reduce)'",
-    "{ threshold": "0.1",
-    "'shopify": "section:load', initFundasLanding"
+    "{ threshold": "0.08",
+    "'shopify": "section:load', initChairCover"
    },
    "precio_desde": 490.0,
    "moneda": "UYU",
    "disponible": true,
    "imagenes": [
-    "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/14_14_11zon.webp?v=1771425101",
-    "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/6_6_11zon_5f128c70-a350-42ff-9c16-8ba224af228c.webp?v=1771425101",
-    "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/5_5_11zon_e6ca64ed-09ac-4a50-961b-bfef7f645152.webp?v=1771425101"
+    "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/portada_a1003a68-e552-4c83-829d-806ee3fe364a.png?v=1796907042",
+    "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo1_e1f77278-20dd-4a4c-bf37-fd201b6599f9.png?v=1796907042",
+    "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo2_11f94b2c-ae9e-45c6-9fea-0b34c317c2bf.png?v=1796907043"
    ],
    "variantes": [
     {
@@ -47740,7 +47758,7 @@
    "caracteristicas": {},
    "precio_desde": 490.0,
    "moneda": "UYU",
-   "disponible": true,
+   "disponible": false,
    "imagenes": [
     "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/3_d7fffd28-9e09-47f7-9051-6ab98476eff5.jpg?v=1733858368",
     "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/124121.jpg?v=1733858929"
@@ -47751,7 +47769,7 @@
      "opciones": {},
      "precio": 490.0,
      "precio_anterior": 537.0,
-     "disponible": true,
+     "disponible": false,
      "preorden": false,
      "stock": null,
      "url": "https://milgenialuruguay.com/products/luces-led-x200-multicolor-con-control?variant=50242719121722"
