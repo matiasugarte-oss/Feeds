@@ -1,8 +1,8 @@
 {
  "tienda": "Diamond Computacion",
  "url": "https://www.diamondcomputacion.com.ar",
- "generado": "2026-12-10T04:01:53+00:00",
- "total": 1521,
+ "generado": "2026-12-10T06:05:27+00:00",
+ "total": 1522,
  "productos": [
   {
    "titulo": "Carry Disk Netmak NM-CASEAL 2.5\" SATA",
@@ -3199,7 +3199,7 @@
       "Capacidad": "2TB",
       "stockensucursal": "0"
      },
-     "precio": 670500.0,
+     "precio": 629900.0,
      "precio_anterior": null,
      "disponible": false,
      "preorden": false,
@@ -13760,7 +13760,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/auricular-t-dagger-sona-t-rgh304w-white/p?skuId=3507"
     }
    ]
@@ -47378,7 +47378,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 99999,
      "url": "https://www.diamondcomputacion.com.ar/pasta-termica-raptor-ice-conductividad-8-3wm-k/p?skuId=1983"
     }
    ]
@@ -53826,7 +53826,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 99999,
      "url": "https://www.diamondcomputacion.com.ar/pendrive-hiksemi-m200r/p?skuId=3362"
     },
     {
@@ -57672,7 +57672,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/memoria-ram-ddr4-3200mhz-hiksemi-future-rgb/p?skuId=1239"
     },
     {
@@ -64445,7 +64445,7 @@
       "Capacidad": "64GB Verde neón",
       "stockensucursal": "0"
      },
-     "precio": 10400.0,
+     "precio": 11300.0,
      "precio_anterior": null,
      "disponible": false,
      "preorden": false,
@@ -64647,6 +64647,93 @@
      "preorden": false,
      "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/fuente-para-pc-700w-aerocool/p?skuId=639"
+    }
+   ]
+  },
+  {
+   "titulo": "Mouse Genius DX-110 USB",
+   "url": "https://www.diamondcomputacion.com.ar/mouse-genius-dx-110-usb/p",
+   "marca": "Genius",
+   "categorias": [
+    "Perifericos",
+    "Mouse"
+   ],
+   "descripcion": "Genius DX-110 usa un sensor óptico de 1.000 DPI, tres botones y una rueda central para documentos y navegación.\n\nEl cable USB de 1,5 m da margen para conectarlo a un puerto del gabinete.\n\nMarca Genius\n\nModelo DX-110\n\nTipo de mouse Oficina\n\nSensor Óptico\n\nInalámbrico No\n\nBluetooth No\n\nCantidad de botones 3\n\nForma Diestro\n\nLongitud del cable 1,5 m\n\nTipo de conexión USB\n\nConexión USB por cable\n\nResolución 1.000 DPI\n\nVariantes\n\nColores · Azul, Rojo, Blanco, Negro",
+   "caracteristicas": {
+    "Tipo de mouse": "Oficina",
+    "Inalámbrico": "No",
+    "Bluetooth": "No",
+    "Iluminación": "No",
+    "Garantía": "6 meses",
+    "Sensor": "Óptico",
+    "Longitud del cable": "1.5 m",
+    "IVA": "10.5",
+    "Tamaño": "60 x 105 x 37 mm",
+    "Construcción": "Plástico",
+    "Forma": "Diestro",
+    "Cantidad de botones": "3",
+    "Peso": "85 g"
+   },
+   "precio_desde": 5700.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/158289/4710268251491_1.jpg?v=638158067076630000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/158290/4710268251491_2.jpg?v=639159312905230000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/158291/4710268251491_3.jpg?v=639159312905400000"
+   ],
+   "variantes": [
+    {
+     "sku": "4710268251491",
+     "opciones": {
+      "Color": "Azul",
+      "stockensucursal": "1"
+     },
+     "precio": 6400.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 1,
+     "url": "https://www.diamondcomputacion.com.ar/mouse-genius-dx-110-usb/p?skuId=637"
+    },
+    {
+     "sku": "4710268251507",
+     "opciones": {
+      "Color": "Rojo",
+      "stockensucursal": "0"
+     },
+     "precio": 6128.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 99999,
+     "url": "https://www.diamondcomputacion.com.ar/mouse-genius-dx-110-usb/p?skuId=643"
+    },
+    {
+     "sku": "4710268251484",
+     "opciones": {
+      "Color": "Blanco",
+      "stockensucursal": "1"
+     },
+     "precio": 6500.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 1,
+     "url": "https://www.diamondcomputacion.com.ar/mouse-genius-dx-110-usb/p?skuId=1950"
+    },
+    {
+     "sku": "4710268251477",
+     "opciones": {
+      "Color": "Negro",
+      "stockensucursal": "0"
+     },
+     "precio": 5700.0,
+     "precio_anterior": null,
+     "disponible": false,
+     "preorden": false,
+     "stock": 0,
+     "url": "https://www.diamondcomputacion.com.ar/mouse-genius-dx-110-usb/p?skuId=1951"
     }
    ]
   },
