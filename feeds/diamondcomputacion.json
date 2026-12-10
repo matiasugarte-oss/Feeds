@@ -1,8 +1,8 @@
 {
  "tienda": "Diamond Computacion",
  "url": "https://www.diamondcomputacion.com.ar",
- "generado": "2026-12-10T02:04:57+00:00",
- "total": 1525,
+ "generado": "2026-12-10T04:01:53+00:00",
+ "total": 1521,
  "productos": [
   {
    "titulo": "Carry Disk Netmak NM-CASEAL 2.5\" SATA",
@@ -361,7 +361,7 @@
      "sku": "544220",
      "opciones": {
       "Color": "Cian",
-      "stockensucursal": "1"
+      "stockensucursal": "0"
      },
      "precio": 25100.0,
      "precio_anterior": null,
@@ -10686,40 +10686,6 @@
    ]
   },
   {
-   "titulo": "Teclado Redragon Eisa LCD Pro K719RGB",
-   "url": "https://www.diamondcomputacion.com.ar/teclado-redragon-eisa-lcd-pro-k719rgb/p",
-   "marca": "Redragon",
-   "categorias": [
-    "Perifericos",
-    "Teclados"
-   ],
-   "descripcion": "Redragon Eisa LCD Pro K719RGB usa un sistema de teclas mecánico.\n\nMarca Redragon\n\nModelo Eisa LCD Pro K719RGB\n\nTipo de teclado Mecánico\n\nColor de la retroiluminación RGB",
-   "caracteristicas": {
-    "Color de la retroiluminación": "RGB",
-    "Tipo de teclado": "Mecánico"
-   },
-   "precio_desde": 113300.0,
-   "moneda": "ARS",
-   "disponible": false,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/170237/sku3684foto01.png?v=639312963522800000"
-   ],
-   "variantes": [
-    {
-     "sku": "6950376737489",
-     "opciones": {
-      "stockensucursal": "0"
-     },
-     "precio": 113300.0,
-     "precio_anterior": null,
-     "disponible": false,
-     "preorden": false,
-     "stock": 0,
-     "url": "https://www.diamondcomputacion.com.ar/teclado-redragon-eisa-lcd-pro-k719rgb/p?skuId=3684"
-    }
-   ]
-  },
-  {
    "titulo": "Memoria RAM 16GB DDR5 5600MHz Lexar",
    "url": "https://www.diamondcomputacion.com.ar/memoria-ram-16gb-ddr5-5600mhz-lexar/p",
    "marca": "Lexar",
@@ -13549,61 +13515,6 @@
    ]
   },
   {
-   "titulo": "Notebook Lenovo ThinkBook 16 Intel Core 5 210H 8GB 512GB",
-   "url": "https://www.diamondcomputacion.com.ar/notebook-lenovo-thinkbook-16-intel-core-5-210h-8gb-512gb/p",
-   "marca": "Lenovo",
-   "categorias": [
-    "Notebooks",
-    "Intel"
-   ],
-   "descripcion": "Notebook Lenovo ThinkBook 16 Intel Core 5 210H 8GB 512 GB combina 8 GB de RAM y un SSD de 512 GB.\n\nLa configuración incluye una pantalla de 16 pulgadas.\n\nMarca Lenovo\n\nMarca del procesador Intel\n\nMemoria RAM 8 GB\n\nAlmacenamiento SSD 512 GB\n\nTamaño 16 pulgadas\n\nResolución 1920 x 1200",
-   "caracteristicas": {
-    "Tamaño": "16 pulgadas",
-    "Tipo": "IPS",
-    "Tasa de refresco": "60 Hz",
-    "Resolución": "1920 x 1200",
-    "IVA": "10.5%",
-    "stockensucursal": "0",
-    "Capacidad SSD": "512 GB",
-    "Capacidad": "8 GB",
-    "Marca Procesador": "Intel",
-    "Modelo": "Core 5 210H",
-    "Núcleos": "8 (4 P-core + 4 E-core)",
-    "Integrados": "Sí",
-    "Marca": "Intel",
-    "HDMI": "1 x HDMI, hasta 4096 x 2160 a 60 Hz",
-    "USB Tipo A": "2 x USB-A de 5 Gbps; uno Always On",
-    "USB Tipo C": "1 x USB-C de 10 Gbps con PD 45 - 65 W y DisplayPort 1.4\n1 x Thunderbolt 4",
-    "Tarjeta SD": "Lector SD",
-    "Ethernet": "1 x RJ45",
-    "Jack 3.5mm": "1 x combinado de auriculares y micrófono de 3.5 mm",
-    "Wifi": "Sí",
-    "Bluetooth": "Sí",
-    "Cámara Web": "Full HD 1080p con obturador de privacidad",
-    "Micrófono": "Sí, doble micrófono"
-   },
-   "precio_desde": 1809475.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169704/sku3515foto01.png?v=639281929498900000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169705/sku3515foto02.png?v=639281929500630000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169706/sku3515foto03.png?v=639281929502970000"
-   ],
-   "variantes": [
-    {
-     "sku": "198155963377",
-     "opciones": {},
-     "precio": 1809475.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 10,
-     "url": "https://www.diamondcomputacion.com.ar/notebook-lenovo-thinkbook-16-intel-core-5-210h-8gb-512gb/p?skuId=3515"
-    }
-   ]
-  },
-  {
    "titulo": "Placa de video Arktek Radeon RX 550 4GB",
    "url": "https://www.diamondcomputacion.com.ar/placa-de-video-arktek-radeon-rx-550-4gb/p",
    "marca": "Genérico",
@@ -13849,7 +13760,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/auricular-t-dagger-sona-t-rgh304w-white/p?skuId=3507"
     }
    ]
@@ -22461,51 +22372,6 @@
    ]
   },
   {
-   "titulo": "SSD Kingston DC600M SATA",
-   "url": "https://www.diamondcomputacion.com.ar/ssd-kingston-dc600m-sata/p",
-   "marca": "Kingston",
-   "categorias": [
-    "Componentes de PC",
-    "Discos Rígidos",
-    "Sólidos"
-   ],
-   "descripcion": "Renová tu PC o notebook con el Kingston DC600 M. Este SSD se instala en una bahía de 2,5 pulgadas y usa una conexión SATA Rev. 3.0, 6 Gb/s.\n\nKingston DC600M es un SSD interno en formato 2.5 pulgadas con interfaz SATA Rev. 3.0, 6 Gb/s.\n\nPuede usarse como unidad principal para el sistema y los programas o como almacenamiento adicional.\n\nMarca Kingston\n\nModelo DC600M\n\nInterfaz SATA Rev. 3.0, 6 Gb/s\n\nFactor de forma 2.5 pulgadas\n\nDimensiones 69,9 x 100 x 7 mm\n\nVariantes\n\n3840 GB · Hasta 560 MB/s de lectura y 530 MB/s de escritura\n\n7680 GB · Hasta 560 MB/s de lectura y 530 MB/s de escritura\n\nLas velocidades máximas pueden variar según el equipo.",
-   "caracteristicas": {
-    "Marca": "Kingston",
-    "Interfaz": "SATA Rev. 3.0, 6 Gb/s",
-    "Garantía": "5 años (limitada)",
-    "IVA": "10.5%",
-    "Dimensiones": "69,9 x 100 x 7 mm",
-    "Factor de forma": "2.5 pulgadas",
-    "Máxima velocidad de lectura": "Hasta 560 MB/s",
-    "Máxima velocidad de escritura": "Hasta 530 MB/s",
-    "MTTF": "2.000.000 horas"
-   },
-   "precio_desde": 6196916.0,
-   "moneda": "ARS",
-   "disponible": false,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/168917/SEDC600M_3840G_1-zm-lg.jpg?v=639226636545900000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/168918/SEDC600M_3840G_1_angle-zm-lg.jpg?v=639226636546200000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/168919/SEDC600M_3840G_1_pkg-zm-lg.jpg?v=639226636546200000"
-   ],
-   "variantes": [
-    {
-     "sku": "55566",
-     "opciones": {
-      "Capacidad": "3840GB",
-      "stockensucursal": "0"
-     },
-     "precio": 6196916.0,
-     "precio_anterior": null,
-     "disponible": false,
-     "preorden": false,
-     "stock": 0,
-     "url": "https://www.diamondcomputacion.com.ar/ssd-kingston-dc600m-sata/p?skuId=3226"
-    }
-   ]
-  },
-  {
    "titulo": "Impresora multifunción HP DeskJet 2975 IA",
    "url": "https://www.diamondcomputacion.com.ar/impresora-multifunci-n-hp-deskjet-2975-ia/p",
    "marca": "HP",
@@ -22793,7 +22659,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/tp-link-deco-x10-mesh-ax1500-gigabit-pack-1/p?skuId=3187"
     }
    ]
@@ -22936,6 +22802,53 @@
      "preorden": false,
      "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/tablet-lenovo-10-1-pulgadas-wuxga-4gb-64gb-kids/p?skuId=3182"
+    }
+   ]
+  },
+  {
+   "titulo": "Placa de video Gigabyte Radeon RX 9070 XT OC ICE 16GB",
+   "url": "https://www.diamondcomputacion.com.ar/placa-de-video-gigabyte-radeon-rx-9070-xt-oc-ice-16gb/p",
+   "marca": "Gigabyte",
+   "categorias": [
+    "Componentes de PC",
+    "Placas de Video",
+    "AMD"
+   ],
+   "descripcion": "Sumá gráficos dedicados a tu PC con la Gigabyte Radeon RX 9070 XT OC ICE. Tiene 16 GB de memoria de video para juegos y aplicaciones compatibles.\n\nGigabyte Radeon RX 9070 XT OC ICE lleva 16 GB de memoria de video para el procesamiento gráfico.\n\nLa alimentación de la placa usa 3 x PCIe 8 pines.\n\nMarca Gigabyte\n\nModelo Radeon RX 9070 XT OC ICE\n\nMemoria de video 16 GB\n\nBus Standard 256 bits\n\nConectores de alimentación 3 x PCIe 8 pines\n\nFuente recomendada 850 W\n\nDimensiones 288 x 132 x 56 mm",
+   "caracteristicas": {
+    "Modelo": "Radeon RX 9070 XT Gaming OC ICE 16G",
+    "Resolución máxima": "7680 x 4320",
+    "Fuente recomendada": "850 W",
+    "Conectores de alimentación": "3 x PCIe 8 pines",
+    "OpenGL": "4.6",
+    "Dimensiones": "288 x 132 x 56 mm",
+    "IVA": "10.5%",
+    "stockensucursal": "0",
+    "Bus Standard": "256 bits",
+    "Memoria de video": "16GB",
+    "Engine Clock": "3060 MHz",
+    "Procesos de flujo": "4096",
+    "Velocidad de memoria": "20 Gbps",
+    "Interfaz de memoria": "GDDR6"
+   },
+   "precio_desde": 2791664.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/168688/1773674673_placa_de_video_gigabyte_amd_radeon_rx_9070_xt_gaming_oc_ice_16gb_gddr6png.png?v=639202520869600000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/168689/1773674673_placa_de_video_gigabyte_amd_radeon_rx_9070_xt_gaming_oc_ice_16gb_gddr6-2png.png?v=639202520869770000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/168690/1773674673_placa_de_video_gigabyte_amd_radeon_rx_9070_xt_gaming_oc_ice_16gb_gddr6-4png.png?v=639202520869930000"
+   ],
+   "variantes": [
+    {
+     "sku": "4719331357030",
+     "opciones": {},
+     "precio": 2791664.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 10,
+     "url": "https://www.diamondcomputacion.com.ar/placa-de-video-gigabyte-radeon-rx-9070-xt-oc-ice-16gb/p?skuId=3180"
     }
    ]
   },
@@ -26945,7 +26858,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/ram-16gb-ddr5-5600mhz-adata-sodimm/p?skuId=2994"
     }
    ]
@@ -30243,7 +30156,7 @@
     "HDMI": "1",
     "Displayport": "3"
    },
-   "precio_desde": 1448247.0,
+   "precio_desde": 1288400.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -30255,11 +30168,11 @@
      "opciones": {
       "stockensucursal": "0"
      },
-     "precio": 1448247.0,
+     "precio": 1288400.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/placa-de-video-msi-rtx-5060ti-gaming-trio-oc-8g/p?skuId=2805"
     }
    ]
@@ -30873,7 +30786,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/auricular-jbl-quantum-100m2/p?skuId=2756"
     }
    ]
@@ -34015,39 +33928,6 @@
      "preorden": false,
      "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/adaptador-tipo-c-netmak-3en1-hdmiusbc-nm-type/p?skuId=2620"
-    }
-   ]
-  },
-  {
-   "titulo": "Cable USB a Micro USB",
-   "url": "https://www.diamondcomputacion.com.ar/cable-usb-a-micro-usb/p",
-   "marca": "Genérico",
-   "categorias": [
-    "Conectividad",
-    "Cables"
-   ],
-   "descripcion": "Con Cable USB a Micro USB podés conectar equipos por USB a / Micro USB.\n\nConexión USB a / Micro USB",
-   "caracteristicas": {
-    "IVA": "21%"
-   },
-   "precio_desde": 1500.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/166316/9880_1.jpg?v=639046915991900000"
-   ],
-   "variantes": [
-    {
-     "sku": "9880",
-     "opciones": {
-      "stockensucursal": "0"
-     },
-     "precio": 1500.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://www.diamondcomputacion.com.ar/cable-usb-a-micro-usb/p?skuId=2618"
     }
    ]
   },
@@ -39460,47 +39340,6 @@
      "preorden": false,
      "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/carry-disk-extsata-usb-25-noga-ub25/p?skuId=2365"
-    }
-   ]
-  },
-  {
-   "titulo": "Carry Disk Noga CD1 2.5\" USB 3.0",
-   "url": "https://www.diamondcomputacion.com.ar/carry-disk-ext-usb-25-noga-cd1-30/p",
-   "marca": "Noga",
-   "categorias": [
-    "Almacenamiento",
-    "Carry disk y Caddy"
-   ],
-   "descripcion": "Noga CD1 permite usar una unidad 2,5 pulgadas con interfaz SATA como almacenamiento externo.\n\nLa carcasa se conecta al equipo por USB 3.0.\n\nMarca Noga\n\nModelo CD1\n\nTipo de producto Carry disk externo\n\nCompatibilidad de tamaño 2.5 pulgadas\n\nCompatibilidad de interfaz de disco SATA\n\nInterfaz de salida USB 3.0\n\nVelocidad de transferencia Hasta 5 Gbps\n\nUso Almacenamiento externo portátil",
-   "caracteristicas": {
-    "Tipo de producto": "Carry disk externo",
-    "Uso": "Almacenamiento externo portátil",
-    "Compatibilidad de tamaño": "2.5 pulgadas",
-    "Compatibilidad de interfaz de disco": "SATA",
-    "Interfaz de salida": "USB 3.0",
-    "Velocidad de transferencia": "Hasta 5 Gbps",
-    "Material": "Aluminio",
-    "Dimensiones": "12.3 x 6.99 x 0.7 cm",
-    "Peso": "90 g",
-    "IVA": "10.5%",
-    "stockensucursal": "1"
-   },
-   "precio_desde": 12000.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/165525/17868-1 -1-.jpg?v=639033130428600000"
-   ],
-   "variantes": [
-    {
-     "sku": "4687486764611",
-     "opciones": {},
-     "precio": 12000.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://www.diamondcomputacion.com.ar/carry-disk-ext-usb-25-noga-cd1-30/p?skuId=2363"
     }
    ]
   },
@@ -48721,13 +48560,13 @@
      "sku": "45546213213",
      "opciones": {
       "Color": "Negro",
-      "stockensucursal": "1"
+      "stockensucursal": "0"
      },
      "precio": 66700.0,
      "precio_anterior": null,
-     "disponible": true,
+     "disponible": false,
      "preorden": false,
-     "stock": 1,
+     "stock": 0,
      "url": "https://www.diamondcomputacion.com.ar/mouse-gamer-hyperx-pulsefire-haste-2-core-wireless/p?skuId=1619"
     },
     {
@@ -51147,7 +50986,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/mother-msi-b550m-a-pro-ddr4/p?skuId=1743"
     }
    ]
@@ -51346,6 +51185,56 @@
      "preorden": false,
      "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/placa-de-video-msi-rtx-3050-lp-6g-oc/p?skuId=1724"
+    }
+   ]
+  },
+  {
+   "titulo": "Placa de video Gigabyte GeForce RTX 5070 Eagle OC 12GB",
+   "url": "https://www.diamondcomputacion.com.ar/placa-de-video-gigabyte-rtx-5070-eagle-oc-12g/p",
+   "marca": "Gigabyte",
+   "categorias": [
+    "Componentes de PC",
+    "Placas de Video",
+    "Nvidia"
+   ],
+   "descripcion": "Sumá gráficos dedicados a tu PC con la Gigabyte RTX 5070. Tiene 12 GB de memoria de video para juegos y aplicaciones compatibles.\n\nGigabyte RTX 5070 lleva 12 GB GDDR7 de memoria de video para el procesamiento gráfico.\n\nSalidas de video: 1 x HDMI 2.1 y 3 x DisplayPort 2.1. La alimentación de la placa usa 1 x 16 pines.\n\nMarca Gigabyte\n\nModelo RTX 5070\n\nMemoria de video 12 GB\n\nTipo de memoria GDDR7\n\nBus Standard PCIe 5.0\n\nConectores de alimentación 1 x 16 pines\n\nFuente recomendada 750 W\n\nHDMI 1 x HDMI 2.1\n\nDisplayPort 3 x DisplayPort 2.1",
+   "caracteristicas": {
+    "Modelo": "RTX 5070",
+    "Memoria de video": "12GB",
+    "Tipo de memoria": "GDDR7",
+    "Velocidad de memoria": "28 Gbps",
+    "Interfaz de memoria": "256 bits",
+    "IVA": "10.5%",
+    "Resolución máxima": "7680 x 4320",
+    "Bus Standard": "PCIe 5.0",
+    "Fuente recomendada": "750 W",
+    "Conectores de alimentación": "1 x 16 pines",
+    "CUDA Cores": "6144",
+    "HDMI": "1 x HDMI 2.1",
+    "Displayport": "3 x DisplayPort 2.1",
+    "DVI": "x1 DVI-D",
+    "VGA": "x1 VGA"
+   },
+   "precio_desde": 2029500.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/162980/GeForce-RTX™-5070-EAGLE-OC-SFF-12G-01.png?v=638841213881970000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/162981/GeForce-RTX™-5070-EAGLE-OC-SFF-12G-04.png?v=638841213882300000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/162982/GeForce-RTX™-5070-EAGLE-OC-SFF-12G-02.png?v=638841213882300000"
+   ],
+   "variantes": [
+    {
+     "sku": "4719331355760",
+     "opciones": {
+      "stockensucursal": "0"
+     },
+     "precio": 2029500.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 10,
+     "url": "https://www.diamondcomputacion.com.ar/placa-de-video-gigabyte-rtx-5070-eagle-oc-12g/p?skuId=1718"
     }
    ]
   },
@@ -51760,7 +51649,7 @@
     "Cooler Stock": "Si",
     "IVA": "10.5%",
     "Graficos Integrados": "No",
-    "stockensucursal": "0",
+    "stockensucursal": "1",
     "TDP": "105 W",
     "Zocalo": "AM4"
    },
@@ -53937,7 +53826,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 99999,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/pendrive-hiksemi-m200r/p?skuId=3362"
     },
     {
@@ -56807,7 +56696,7 @@
     "Slots RAM": "2",
     "IVA": "10.5%"
    },
-   "precio_desde": 102400.0,
+   "precio_desde": 106800.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -56821,11 +56710,11 @@
      "opciones": {
       "stockensucursal": "0"
      },
-     "precio": 102400.0,
+     "precio": 106800.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/mother-msi-a520m-a-pro/p?skuId=1326"
     }
    ]
@@ -57783,7 +57672,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/memoria-ram-ddr4-3200mhz-hiksemi-future-rgb/p?skuId=1239"
     },
     {
@@ -58628,7 +58517,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 99999,
      "url": "https://www.diamondcomputacion.com.ar/auriculares-gamer-redragon-zeus-x/p?skuId=1176"
     },
     {
@@ -64762,93 +64651,6 @@
    ]
   },
   {
-   "titulo": "Mouse Genius DX-110 USB",
-   "url": "https://www.diamondcomputacion.com.ar/mouse-genius-dx-110-usb/p",
-   "marca": "Genius",
-   "categorias": [
-    "Perifericos",
-    "Mouse"
-   ],
-   "descripcion": "Genius DX-110 usa un sensor óptico de 1.000 DPI, tres botones y una rueda central para documentos y navegación.\n\nEl cable USB de 1,5 m da margen para conectarlo a un puerto del gabinete.\n\nMarca Genius\n\nModelo DX-110\n\nTipo de mouse Oficina\n\nSensor Óptico\n\nInalámbrico No\n\nBluetooth No\n\nCantidad de botones 3\n\nForma Diestro\n\nLongitud del cable 1,5 m\n\nTipo de conexión USB\n\nConexión USB por cable\n\nResolución 1.000 DPI\n\nVariantes\n\nColores · Azul, Rojo, Blanco, Negro",
-   "caracteristicas": {
-    "Tipo de mouse": "Oficina",
-    "Inalámbrico": "No",
-    "Bluetooth": "No",
-    "Iluminación": "No",
-    "Garantía": "6 meses",
-    "Sensor": "Óptico",
-    "Longitud del cable": "1.5 m",
-    "IVA": "10.5",
-    "Tamaño": "60 x 105 x 37 mm",
-    "Construcción": "Plástico",
-    "Forma": "Diestro",
-    "Cantidad de botones": "3",
-    "Peso": "85 g"
-   },
-   "precio_desde": 5700.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/158289/4710268251491_1.jpg?v=638158067076630000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/158290/4710268251491_2.jpg?v=639159312905230000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/158291/4710268251491_3.jpg?v=639159312905400000"
-   ],
-   "variantes": [
-    {
-     "sku": "4710268251491",
-     "opciones": {
-      "Color": "Azul",
-      "stockensucursal": "1"
-     },
-     "precio": 6400.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://www.diamondcomputacion.com.ar/mouse-genius-dx-110-usb/p?skuId=637"
-    },
-    {
-     "sku": "4710268251507",
-     "opciones": {
-      "Color": "Rojo",
-      "stockensucursal": "0"
-     },
-     "precio": 6128.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 99999,
-     "url": "https://www.diamondcomputacion.com.ar/mouse-genius-dx-110-usb/p?skuId=643"
-    },
-    {
-     "sku": "4710268251484",
-     "opciones": {
-      "Color": "Blanco",
-      "stockensucursal": "1"
-     },
-     "precio": 6500.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://www.diamondcomputacion.com.ar/mouse-genius-dx-110-usb/p?skuId=1950"
-    },
-    {
-     "sku": "4710268251477",
-     "opciones": {
-      "Color": "Negro",
-      "stockensucursal": "0"
-     },
-     "precio": 5700.0,
-     "precio_anterior": null,
-     "disponible": false,
-     "preorden": false,
-     "stock": 0,
-     "url": "https://www.diamondcomputacion.com.ar/mouse-genius-dx-110-usb/p?skuId=1951"
-    }
-   ]
-  },
-  {
    "titulo": "Mouse Gamer DS Inari",
    "url": "https://www.diamondcomputacion.com.ar/mouse-gamer-ds-inari/p",
    "marca": "DS",
@@ -65355,7 +65157,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/adaptador-hdmi-a-microhdmi/p?skuId=578"
     }
    ]
@@ -67737,7 +67539,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/procesador-amd-ryzen-7-5700g/p?skuId=188"
     }
    ]
