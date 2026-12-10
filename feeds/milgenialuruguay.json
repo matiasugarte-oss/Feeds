@@ -1,7 +1,7 @@
 {
  "tienda": "Milgenialuruguay",
  "url": "https://milgenialuruguay.com",
- "generado": "2026-12-10T18:47:54+00:00",
+ "generado": "2026-12-10T20:45:50+00:00",
  "total": 1608,
  "productos": [
   {
@@ -30,9 +30,9 @@
    "moneda": "UYU",
    "disponible": true,
    "imagenes": [
-    "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/1_f0f65cf7-4c0d-4954-a331-9d0c930a362c.jpg?v=1731523029",
-    "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/71wLd9jFl2L._AC_SL1500.jpg?v=1735657403",
-    "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/2_63e6ae1c-aa37-420c-881f-d8ba3b19148b.jpg?v=1731523029"
+    "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/portada_533e0440-1eab-44df-b3cb-1f35b0dc1eeb.png?v=1796929346",
+    "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo1_efd6ab51-bfc4-461e-96bb-37679199ff8d.png?v=1796929347",
+    "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo2_b7de4edd-c574-4e1e-b337-b062669492a5.png?v=1796929347"
    ],
    "variantes": [
     {
@@ -6068,7 +6068,7 @@
    },
    "precio_desde": 1290.0,
    "moneda": "UYU",
-   "disponible": true,
+   "disponible": false,
    "imagenes": [
     "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/2_78957f22-401a-4220-9d13-0c8ba80ffb66.png?v=1786038528",
     "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/1_1c537690-c106-473b-8938-f88c86524294.png?v=1786038528",
@@ -6080,7 +6080,7 @@
      "opciones": {},
      "precio": 1290.0,
      "precio_anterior": null,
-     "disponible": true,
+     "disponible": false,
      "preorden": false,
      "stock": null,
      "url": "https://milgenialuruguay.com/products/estantes-magneticos-para-heladera-pack-x4-organizadores?variant=53277403382074"
@@ -15851,7 +15851,7 @@
    "caracteristicas": {},
    "precio_desde": 390.0,
    "moneda": "UYU",
-   "disponible": false,
+   "disponible": true,
    "imagenes": [
     "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/D_NQ_NP_2X_605336-MLU101368785563_122025-F.webp?v=1773328439",
     "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/D_NQ_NP_2X_670254-MLU101368537115_122025-F.webp?v=1773328439",
@@ -15863,7 +15863,7 @@
      "opciones": {},
      "precio": 390.0,
      "precio_anterior": null,
-     "disponible": false,
+     "disponible": true,
      "preorden": false,
      "stock": null,
      "url": "https://milgenialuruguay.com/products/taza-de-vidrio-doble-pared-250-ml?variant=53135112175930"
@@ -16322,7 +16322,7 @@
    "caracteristicas": {},
    "precio_desde": 690.0,
    "moneda": "UYU",
-   "disponible": false,
+   "disponible": true,
    "imagenes": [
     "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/port-1_bba91e9a-f2ef-4d31-94e7-b5eedac8d56b.gif?v=1773328114",
     "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/port-1_de86df05-dd9c-4b88-b750-8cd24f608a8d.jpg?v=1773328114",
@@ -16334,7 +16334,7 @@
      "opciones": {},
      "precio": 690.0,
      "precio_anterior": 990.0,
-     "disponible": false,
+     "disponible": true,
      "preorden": false,
      "stock": null,
      "url": "https://milgenialuruguay.com/products/pack-de-4-bolsas-para-ropa-al-vacio-60-cm-x-80-cm?variant=53135125709114"
@@ -21480,19 +21480,59 @@
    "categorias": [
     "Tecnología"
    ],
-   "descripcion": "❄️ Refrescá tu hogar con aire potente y silencioso.\n\n✨ Decile adiós al calor agobiante, al ruido molesto y a los ventiladores que no llegan a cubrir toda la habitación.\n\n👉🏼 El Ventilador Vertical combina potencia, oscilación amplia y un funcionamiento ultra silencioso para mantener cualquier ambiente fresco, cómodo y agradable.\n\n¿Por qué elegirlo?.\n\n✅ Flujo de aire potente y estable: refresca el espacio en minutos sin ráfagas molestas. ✅ Oscilación de amplio ángulo: distribuye el aire de manera uniforme por toda la habitación. ✅ Ultra silencioso: ideal para dormir, trabajar o ver TV sin ruido de fondo. ✅ Diseño vertical y delgado: ocupa poco espacio y se integra perfectamente a cualquier ambiente.\n\n3 velocidades ajustables.\n\n✨ Hacé tus días y noches más frescos, cómodos y tranquilos. Pedí hoy tu ventilador vertical silencioso y disfrutá un ambiente ideal durante todo el año.",
+   "descripcion": ".mg-tower {\n\n--mg-green: #0D8B48;\n\n--mg-dark: #222222;\n\n--mg-text: #626262;\n\n--mg-gray: #f6f7f6;\n\n--mg-border: #e8ebe8; width: 100%; max-width: 860px; margin: 0 auto; color: var(--mg-dark); font-family: 'Nunito', sans-serif; font-size: 16px; line-height: 1.65;\n\n}\n\n.mg-tower *,\n\n.mg-tower h2,\n\n.mg-tower h3,\n\n/* INTRODUCCIÓN */\n\n.mg-tower.mg-eyebrow { display: inline-flex; align-items: center; gap: 8px; margin-bottom: 16px; color: var(--mg-green); font-size: 11px; font-weight: 700; letter-spacing: 2px; text-transform: uppercase;\n\n.mg-tower.mg-intro h2 { font-size: clamp(29px, 4.5vw, 43px); font-weight: 600; line-height: 1.16; letter-spacing: -1.5px; margin-bottom: 18px;\n\n/* VIDEO OPCIONAL */\n\n.mg-tower.mg-video { width: 100%; max-width: 640px; margin: 0 auto 42px; overflow: hidden; border-radius: 16px;\n\n/* BENEFICIOS */\n\n.mg-tower.mg-section-heading { text-align: center; margin-bottom: 32px;\n\n.mg-tower.mg-section-heading h2 { font-size: clamp(25px, 3.5vw, 33px); line-height: 1.25; font-weight: 600; letter-spacing: -0.8px;\n\n.mg-tower.mg-benefit { display: flex; align-items: flex-start; gap: 18px; padding: 22px 0; border-bottom: 1px solid var(--mg-border);\n\n.mg-tower.mg-icon { width: 48px; height: 48px; flex: 0 0 48px; display: flex; align-items: center; justify-content: center; border-radius: 14px; background: #edf6f0; color: var(--mg-green);\n\n.mg-tower.mg-icon svg { width: 25px; height: 25px; stroke: currentColor; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; fill: none;\n\n/* VELOCIDADES */\n\n.mg-tower.mg-speeds { margin: 0 0 42px; padding: 32px 20px; background: var(--mg-gray); border-radius: 18px; text-align: center;\n\n.mg-tower.mg-speeds h2 { font-size: clamp(24px, 3.5vw, 30px); font-weight: 600; line-height: 1.3; letter-spacing: -0.7px;\n\n.mg-tower.mg-speed-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); max-width: 500px; margin: 0 auto; gap: 12px;\n\n.mg-tower.mg-speed { min-width: 0; padding: 20px 8px; background: #ffffff; border: 1px solid var(--mg-border); border-radius: 12px;\n\n.mg-tower.mg-speed-icon { display: flex; align-items: flex-end; justify-content: center; gap: 5px; height: 29px; margin-bottom: 12px;\n\n.mg-tower.mg-speed-icon span.mg-active { background: var(--mg-green);\n\n/* CARACTERÍSTICAS TÉCNICAS */\n\n.mg-tower.mg-specs h2 { text-align: center; font-size: clamp(24px, 3.5vw, 30px); font-weight: 600; letter-spacing: -0.7px; margin-bottom: 24px;\n\n.mg-tower.mg-spec-row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; padding: 15px 18px; border-bottom: 1px solid var(--mg-border); font-size: 14px;\n\n.mg-tower.mg-color::before { content: ''; display: inline-block; width: 13px; height: 13px; border-radius: 50%; background: #222222;\n\n/* CIERRE */\n\n.mg-tower.mg-closing h2 { font-size: clamp(26px, 4vw, 35px); font-weight: 600; line-height: 1.25; letter-spacing: -0.9px; margin-bottom: 14px;\n\n/* ANIMACIONES */\n\n.mg-tower.mg-reveal { transition opacity 0.65s ease, transform 0.65s cubic-bezier(.22,1,.36,1);\n\n.mg-tower.mg-visible.mg-speed-icon.mg-active { animation: mgTowerSpeed 0.75s cubic-bezier(.22,1,.36,1) both; transform-origin: bottom;\n\n@keyframes mgTowerSpeed { from { transform: scaleY(0.15); opacity: 0.4;\n\n/* MOBILE */\n\nVentilador de torre\n\nQue el calor no interrumpa tus mejores momentos.\n\nDisfrutá de una brisa agradable mientras descansás, trabajás o compartís tiempo en casa. Su diseño vertical, funcionamiento silencioso y velocidad regulable te permiten disfrutar del verano con mayor comodidad, sin ocupar espacio de más.\n\n-->\n\nPensado para acompañar tu día a día.\n\nAire en más direcciones\n\nSu movimiento oscilante permite distribuir la brisa hacia distintos puntos del ambiente, sin mantenerla concentrada en un solo lugar.\n\nMás tranquilidad para descansar\n\nSu funcionamiento silencioso resulta ideal para acompañarte mientras dormís, estudiás o disfrutás de una película.\n\nMás espacio para vos\n\nSu estructura vertical y delgada permite ubicarlo junto a la cama, el escritorio o el sillón sin ocupar demasiado espacio.\n\nDescansá sin preocuparte por apagarlo\n\nProgramá su funcionamiento con el temporizador para disfrutar de la brisa y dejar que se apague automáticamente.\n\nCada momento tiene su intensidad.\n\nElegí entre tres velocidades según el calor y la cantidad de aire que prefieras.\n\nBaja\n\nMedia\n\nAlta\n\nCaracterísticas técnicas\n\nAltura 74 cm\n\nPotencia 45 W\n\nVelocidades 3 niveles\n\nOscilación lateral Sí\n\nTemporizador Sí\n\nAlimentación 220 V / 50 Hz\n\nColor Negro\n\n(function () { function initTowerLanding() { document.querySelectorAll('.mg-tower').forEach( function (root) { if (root.dataset.mgInitialized === 'true') { return;\n\n} root.dataset.mgInitialized = 'true'; var elements = root.querySelectorAll('.mg-reveal'); if (\n\n!('IntersectionObserver' in window) || window.matchMedia(\n\n).matches\n\n) { return;\n\n} var observer = new IntersectionObserver( function (entries) { entries.forEach(function (entry) { if (entry.isIntersecting) { entry.target.classList.remove('mg-pending'); entry.target.classList.add('mg-visible'); observer.unobserve(entry.target);\n\n});\n\n},\n\n); elements.forEach(function (element) { if ( element.getBoundingClientRect().top > window.innerHeight\n\n) { element.classList.add('mg-pending');\n\n} observer.observe(element);\n\n);\n\n} if (document.readyState === 'loading') { document.addEventListener(\n\n'DOMContentLoaded', initTowerLanding\n\n} else { initTowerLanding();\n\n} document.addEventListener(\n\n})();",
    "caracteristicas": {
-    "Potencia": "45W",
-    "Voltaje": "220V 50Hz",
-    "Medida": "74 cm"
+    "@import url('https": "//fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700&display=swap');",
+    ".mg-tower *": ":before,",
+    ".mg-tower p { margin": "0;",
+    ".mg-tower.mg-green { color": "var(--mg-green);",
+    ".mg-tower.mg-intro { padding": "38px 16px 42px; text-align: center;",
+    ".mg-tower.mg-eyebrow": ":before { content: ''; width: 20px; height: 1px; background: var(--mg-green);",
+    ".mg-tower.mg-intro p { max-width": "610px; margin: 0 auto; font-size: 16px; color: var(--mg-text); line-height: 1.8;",
+    ".mg-tower.mg-video video { display": "block; width: 100%; height: auto;",
+    ".mg-tower.mg-benefits { border-top": "1px solid var(--mg-border); padding: 38px 16px 42px;",
+    ".mg-tower.mg-section-heading p { color": "var(--mg-text); font-size: 15px; margin-top: 10px;",
+    ".mg-tower.mg-benefit": "last-child { border-bottom: 0; padding-bottom: 0;",
+    ".mg-tower.mg-benefit h3 { font-size": "18px; line-height: 1.4; font-weight: 700; margin-bottom: 5px;",
+    ".mg-tower.mg-benefit p { font-size": "15px; line-height: 1.65; color: var(--mg-text);",
+    ".mg-tower.mg-speeds > p { color": "var(--mg-text); font-size: 15px; margin: 12px auto 28px; max-width: 460px;",
+    ".mg-tower.mg-speed-icon span { width": "6px; background: #e1e5e2; border-radius: 4px;",
+    ".mg-tower.mg-speed-icon span": "nth-child(1) { height: 11px;",
+    ".mg-tower.mg-speed strong { font-size": "15px; font-weight: 700;",
+    ".mg-tower.mg-specs { padding": "6px 16px 42px;",
+    ".mg-tower.mg-spec-table { border": "1px solid var(--mg-border); border-radius: 14px; overflow: hidden;",
+    ".mg-tower.mg-spec-row": "nth-child(odd) { background: var(--mg-gray);",
+    ".mg-tower.mg-spec-label { color": "var(--mg-text);",
+    ".mg-tower.mg-spec-value { color": "var(--mg-dark); font-weight: 700; text-align: right;",
+    ".mg-tower.mg-color { display": "inline-flex; align-items: center; justify-content: flex-end; gap: 8px;",
+    ".mg-tower.mg-closing { text-align": "center; border-top: 1px solid var(--mg-border); padding: 36px 16px 38px;",
+    ".mg-tower.mg-closing p { max-width": "510px; margin: auto; font-size: 15px; color: var(--mg-text);",
+    ".mg-tower.mg-reveal.mg-pending { opacity": "0; transform: translateY(15px);",
+    ".mg-tower.mg-reveal.mg-visible { opacity": "1; transform: translateY(0);",
+    "} to { transform": "scaleY(1); opacity: 1;",
+    "@media (max-width": "600px) {",
+    ".mg-tower.mg-intro h2 { font-size": "31px; letter-spacing: -1px;",
+    ".mg-tower.mg-intro p { font-size": "15px;",
+    ".mg-tower.mg-benefits { padding": "32px 12px 36px;",
+    ".mg-tower.mg-benefit { gap": "14px; padding: 19px 0;",
+    ".mg-tower.mg-icon { width": "43px; height: 43px; flex-basis: 43px; border-radius: 12px;",
+    ".mg-tower.mg-icon svg { width": "23px; height: 23px;",
+    ".mg-tower.mg-speeds { padding": "28px 14px; margin-bottom: 36px;",
+    ".mg-tower.mg-speed-grid { gap": "8px;",
+    ".mg-tower.mg-speed { padding": "17px 5px;",
+    ".mg-tower.mg-spec-row { padding": "13px 14px; font-size: 13px;",
+    "@media (prefers-reduced-motion": "reduce) {",
+    "'(prefers-reduced-motion": "reduce)'",
+    "{ threshold": "0.08, rootMargin: '0px 0px -12px 0px'",
+    "'shopify": "section:load', initTowerLanding"
    },
    "precio_desde": 2490.0,
    "moneda": "UYU",
    "disponible": false,
    "imagenes": [
-    "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/port-2_91352f7a-6de8-43dd-8f90-6b761bb8a68a.jpg?v=1768418009",
-    "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/ea9054a7-0c01-47d3-8cc5-6c89aca647ba.jpg?v=1768418009",
-    "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/port-1_d50df9f2-2d26-4dec-87ec-42b0b718eebe.jpg?v=1768418009"
+    "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/portada_3be2964a-3c82-40d5-90fe-84a32229c7b3.png?v=1796935081",
+    "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo1_9a11c939-82bf-4363-b711-dfdd9bca637f.png?v=1796935081",
+    "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo3_f6c1c342-b12a-40f2-acda-0ee01418b60d.png?v=1796935081"
    ],
    "variantes": [
     {
@@ -48588,9 +48628,9 @@
    "moneda": "UYU",
    "disponible": true,
    "imagenes": [
-    "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/7_3e89dc41-d351-41ff-920b-881a2220d57c.jpg?v=1752232748",
-    "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/9_2a5c33e7-e147-404a-b6b7-04a75acbea72.jpg?v=1752232748",
-    "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/tripatin_90ae3913-3589-4ec6-927d-99b293ae285f.jpg?v=1752232748"
+    "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/portada_c510839c-0598-4472-8e15-47015153bf06.png?v=1796931302",
+    "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo1_8214f7c7-7bfb-45f2-9d79-ad3caa6bcb22.png?v=1796931302",
+    "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo2_4a5befcc-0034-49a5-a88e-2d65f8b742f1.png?v=1796931302"
    ],
    "variantes": [
     {
@@ -49223,7 +49263,7 @@
    "caracteristicas": {},
    "precio_desde": 690.0,
    "moneda": "UYU",
-   "disponible": false,
+   "disponible": true,
    "imagenes": [
     "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/tren-bloques-domino-con-accesorios-tren-bloques-domino-con-accesorios_1_644972a9-d911-452c-917f-0f2dc09c150a.webp?v=1752347029",
     "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/photo_2023-10-16_11-19-15_jpg_4ef09b34-7fe2-4e02-9cf8-833034da9e35.webp?v=1752347029",
@@ -49237,7 +49277,7 @@
      },
      "precio": 690.0,
      "precio_anterior": 990.0,
-     "disponible": false,
+     "disponible": true,
      "preorden": false,
      "stock": null,
      "url": "https://milgenialuruguay.com/products/tren-didactico-domino-con-musica-y-piezas?variant=50244930011450"
