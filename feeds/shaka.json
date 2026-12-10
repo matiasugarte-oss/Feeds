@@ -1,7 +1,7 @@
 {
  "tienda": "Shaka Cmmnty",
  "url": "https://sh-aka.com.ar",
- "generado": "2026-12-10T12:47:25+00:00",
+ "generado": "2026-12-10T15:03:35+00:00",
  "total": 549,
  "productos": [
   {
@@ -18920,7 +18920,7 @@
      "precio_anterior": 75000.0,
      "disponible": true,
      "preorden": false,
-     "stock": 13,
+     "stock": 12,
      "url": "https://sh-aka.com.ar/productos/3-waffle-tee-beige-1rmtq/?variant=1602867922"
     },
     {
@@ -19701,9 +19701,7 @@
    "variantes": [
     {
      "sku": "299",
-     "opciones": {
-      "Talle": "S"
-     },
+     "opciones": {},
      "precio": 15000.0,
      "precio_anterior": 30000.0,
      "disponible": false,
@@ -19713,9 +19711,7 @@
     },
     {
      "sku": "300",
-     "opciones": {
-      "Talle": "M"
-     },
+     "opciones": {},
      "precio": 15000.0,
      "precio_anterior": 30000.0,
      "disponible": false,
@@ -19725,9 +19721,7 @@
     },
     {
      "sku": "301",
-     "opciones": {
-      "Talle": "L"
-     },
+     "opciones": {},
      "precio": 15000.0,
      "precio_anterior": 30000.0,
      "disponible": false,
@@ -24009,7 +24003,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 5,
+     "stock": 4,
      "url": "https://sh-aka.com.ar/productos/fire-3-shirt-marron-1962n/?variant=1645756646"
     },
     {
@@ -29253,7 +29247,9 @@
    "variantes": [
     {
      "sku": "747",
-     "opciones": {},
+     "opciones": {
+      "Talle": "S"
+     },
      "precio": 15000.0,
      "precio_anterior": 30000.0,
      "disponible": false,
@@ -29263,7 +29259,9 @@
     },
     {
      "sku": "748",
-     "opciones": {},
+     "opciones": {
+      "Talle": "M"
+     },
      "precio": 15000.0,
      "precio_anterior": 30000.0,
      "disponible": false,
@@ -29273,7 +29271,9 @@
     },
     {
      "sku": "749",
-     "opciones": {},
+     "opciones": {
+      "Talle": "L"
+     },
      "precio": 15000.0,
      "precio_anterior": 30000.0,
      "disponible": false,
@@ -30937,7 +30937,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 41,
+     "stock": 37,
      "url": "https://sh-aka.com.ar/productos/shk-boxer/?variant=844275441"
     }
    ]
@@ -30953,7 +30953,7 @@
    "caracteristicas": {},
    "precio_desde": 38500.0,
    "moneda": "ARS",
-   "disponible": true,
+   "disponible": false,
    "imagenes": [
     "https://acdn-us.mitiendanube.com/stores/001/708/518/products/artboard-52-f5acef50d6df59cb8e17901154208799-1024-1024.webp",
     "https://acdn-us.mitiendanube.com/stores/001/708/518/products/artboard-50-0fbe2c9b09c23a7a0617901154208121-1024-1024.webp",
@@ -30979,9 +30979,9 @@
      },
      "precio": 38500.0,
      "precio_anterior": 55000.0,
-     "disponible": true,
+     "disponible": false,
      "preorden": false,
-     "stock": 1,
+     "stock": 0,
      "url": "https://sh-aka.com.ar/productos/shk-washed-tank-negra-1ps3t/?variant=1602841523"
     },
     {
