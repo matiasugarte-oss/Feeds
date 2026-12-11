@@ -1,8 +1,8 @@
 {
  "tienda": "Diamond Computacion",
  "url": "https://www.diamondcomputacion.com.ar",
- "generado": "2026-12-11T16:52:10+00:00",
- "total": 1514,
+ "generado": "2026-12-11T18:42:58+00:00",
+ "total": 1516,
  "productos": [
   {
    "titulo": "Carry Disk Netmak NM-CASEAL 2.5\" SATA",
@@ -3357,7 +3357,7 @@
       "Capacidad": "2TB",
       "stockensucursal": "0"
      },
-     "precio": 670500.0,
+     "precio": 629900.0,
      "precio_anterior": null,
      "disponible": false,
      "preorden": false,
@@ -3927,6 +3927,7 @@
    "caracteristicas": {
     "Propiedades relevantes": "Soplador inalámbrico con tres velocidades y modo turbo de hasta 130.000 RPM. Carga USB-C (5 V, 2 A) y luz LED frontal.",
     "Superficies y usos compatibles": "Carcasas, Teclados",
+    "stockensucursal": "0",
     "IVA": "21%"
    },
    "precio_desde": 20700.0,
@@ -5376,7 +5377,7 @@
    "descripcion": "Consola portátil Netmak de 8 bits con pantalla de 3 pulgadas, batería recargable, 500 juegos integrados y un control adicional para jugar de a dos.\n\nConsola portátil de 8 bits con 500 juegos integrados.\n\nPermite conectarla al televisor y trae un control adicional.\n\nIncluye cable de carga.",
    "caracteristicas": {
     "Alimentación": "Batería integrada",
-    "stockensucursal": "0",
+    "stockensucursal": "1",
     "IVA": "21%"
    },
    "precio_desde": 17500.0,
@@ -7258,44 +7259,6 @@
    ]
   },
   {
-   "titulo": "Impresora 3D Bambu Lab A2L",
-   "url": "https://www.diamondcomputacion.com.ar/impresora-3d-bambu-lab-a2l/p",
-   "marca": "Bambu Lab",
-   "categorias": [
-    "Impresoras 3D"
-   ],
-   "descripcion": "La Bambu Lab A2L ofrece un volumen de impresión de 330 × 320 × 325 mm para prototipos y piezas de formato grande.\n\nEl extrusor alcanza 300 °C y la cama, 80 °C. La compensación de vibraciones adapta el funcionamiento a las condiciones del trabajo.",
-   "caracteristicas": {
-    "Diámetro de boquilla": "0.4 mm",
-    "Temperatura máxima de boquilla": "300 °C",
-    "Temperatura máxima de cama": "80 °C",
-    "Volumen de impresión (ancho x profundidad x alto, mm)": "330 x 320 x 325 mm",
-    "stockensucursal": "0",
-    "IVA": "10.5%"
-   },
-   "precio_desde": 1146600.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/170592/sku3804foto01.png?v=639322537520800000"
-   ],
-   "variantes": [
-    {
-     "sku": "6937285513441",
-     "opciones": {
-      "Versión": "Estándar",
-      "Stockensucursal": "1"
-     },
-     "precio": 1146600.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://www.diamondcomputacion.com.ar/impresora-3d-bambu-lab-a2l/p?skuId=3804"
-    }
-   ]
-  },
-  {
    "titulo": "Soporte de Celular para Auto Netmak NM-HC44 con Carga Inalámbrica",
    "url": "https://www.diamondcomputacion.com.ar/soporte-de-celular-para-auto-netmak-nm-hc44-con-carga-inalambrica/p",
    "marca": "Netmak",
@@ -7781,7 +7744,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/parlantes-gtc-spg-154-usb-3-5mm-rgb/p?skuId=3787"
     }
    ]
@@ -15590,7 +15553,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/mouse-redragon-k1ng-ultra-m999-wireless/p?skuId=3454"
     }
    ]
@@ -17334,7 +17297,7 @@
     "Bahía 2.5\"": "1",
     "Puertos I/O": "1x USB 3.0 + 1x USB 2.0 + Audio HD"
    },
-   "precio_desde": 111900.0,
+   "precio_desde": 112500.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -17348,12 +17311,44 @@
      "opciones": {
       "stockensucursal": "0"
      },
-     "precio": 111900.0,
+     "precio": 112500.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
      "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/gabinete-evolabs-luma-x-evo-320ab-con-fan/p?skuId=3399"
+    }
+   ]
+  },
+  {
+   "titulo": "Combo Actualizacion Amd Ryzen 5 4500 + A520 + 8 Gb",
+   "url": "https://www.diamondcomputacion.com.ar/combo-actualizacion-amd-ryzen-5-4500-a520-8gb/p",
+   "marca": "AMD",
+   "categorias": [
+    "Componentes de PC"
+   ],
+   "descripcion": "Renová la base de tu PC en un solo paso con este combo que reúne el procesador AMD Ryzen 5 4500, una placa madre A520 y 8 GB de RAM.\n\nProcesador AMD Ryzen 5 4500\n\nPlaca madre MSI A520M-A Pro DDR4 AM4\n\nMemoria RAM 8 GB DDR4 3200 MHz Hiksemi Hiker",
+   "caracteristicas": {
+    "stockensucursal": "0"
+   },
+   "precio_desde": 441500.0,
+   "moneda": "ARS",
+   "disponible": false,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169512/combo-r5-4500-a520-8gb-procesador.jpg?v=639275018815530000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169513/combo-r5-4500-a520-8gb-motherboard.png?v=639275060186170000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169514/combo-r5-4500-a520-8gb-memoria.jpg?v=639275060186970000"
+   ],
+   "variantes": [
+    {
+     "sku": "COMBO-R5-4500-A520-8GB",
+     "opciones": {},
+     "precio": 441500.0,
+     "precio_anterior": null,
+     "disponible": false,
+     "preorden": false,
+     "stock": 0,
+     "url": "https://www.diamondcomputacion.com.ar/combo-actualizacion-amd-ryzen-5-4500-a520-8gb/p?skuId=3423"
     }
    ]
   },
@@ -17481,7 +17476,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/fuente-msi-a550bn-550w-80-bronze/p?skuId=3395"
     }
    ]
@@ -22340,7 +22335,7 @@
       "Color": "Negro",
       "stockensucursal": "0"
      },
-     "precio": 138200.0,
+     "precio": 137800.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
@@ -26725,7 +26720,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/ram-16gb-ddr5-5600mhz-adata-sodimm/p?skuId=2994"
     }
    ]
@@ -27848,7 +27843,7 @@
       "Potencia": "850W",
       "stockensucursal": "1"
      },
-     "precio": 207900.0,
+     "precio": 208900.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
@@ -28340,7 +28335,7 @@
     "Velocidad del ventilador": "PWM 800~1800 RPM",
     "Iluminación": "ARGB"
    },
-   "precio_desde": 65700.0,
+   "precio_desde": 66100.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -28354,7 +28349,7 @@
      "opciones": {
       "stockensucursal": "0"
      },
-     "precio": 65700.0,
+     "precio": 66100.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
@@ -28687,7 +28682,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/mouse-gamer-netmak-nm-expert/p?skuId=2535"
     },
     {
@@ -30779,6 +30774,98 @@
      "preorden": false,
      "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/toner-hp-48a-cf248a/p?skuId=2749"
+    }
+   ]
+  },
+  {
+   "titulo": "Escritorio Gamer Raptor Glow Station SE RGB",
+   "url": "https://www.diamondcomputacion.com.ar/escritorio-gamer-raptor-glow-station-se-rgb/p",
+   "marca": "Raptor",
+   "categorias": [
+    "Sillas y Escritorios",
+    "Escritorios"
+   ],
+   "descripcion": "Escritorio Gamer Raptor Glow Station SE RGB. La superficie o estructura usa madera mdf. Mide 120 x 60 x 75 cm.\n\nMarca Raptor\n\nMedidas 120 x 60 x 75 cm\n\nMaterial de la tapa Madera MDF\n\nMaterial de la estructura Metal\n\nPasacables Sí\n\nRegulación de altura No\n\nSoporte para monitor No",
+   "caracteristicas": {
+    "Tipo de escritorio": "Gamer",
+    "Material de la tapa": "Madera MDF",
+    "Material de la estructura": "Metal",
+    "Color": "Negro",
+    "Medidas": "120 x 60 x 75 cm",
+    "Peso": "15 kg",
+    "IVA": "21%",
+    "Pasacables": "Sí",
+    "Soporte para monitor": "No",
+    "Soporte para CPU": "No",
+    "Gancho para auriculares": "Sí",
+    "Iluminación RGB": "Sí",
+    "Regulación de altura": "No",
+    "stockensucursal": "0"
+   },
+   "precio_desde": 149100.0,
+   "moneda": "ARS",
+   "disponible": false,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167076/0000000000418176000351252RAP-ESC-SE-RGB-005---1-.jpg?v=639172308177670000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167077/0000000000418176000251252RAP-ESC-SE-RGB-005---2-.jpg?v=639172308178030000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167078/0000000000418176000151251RAP-ESC-SE-RGB-005---3-.jpg?v=639172308178070000"
+   ],
+   "variantes": [
+    {
+     "sku": "418176",
+     "opciones": {},
+     "precio": 149100.0,
+     "precio_anterior": null,
+     "disponible": false,
+     "preorden": false,
+     "stock": 0,
+     "url": "https://www.diamondcomputacion.com.ar/escritorio-gamer-raptor-glow-station-se-rgb/p?skuId=2812"
+    }
+   ]
+  },
+  {
+   "titulo": "Escritorio Gamer Raptor Glow Station RGB",
+   "url": "https://www.diamondcomputacion.com.ar/escritorio-gamer-raptor-glow-station-rgb/p",
+   "marca": "Raptor",
+   "categorias": [
+    "Sillas y Escritorios",
+    "Escritorios"
+   ],
+   "descripcion": "Escritorio Gamer Raptor Glow Station RGB. La superficie o estructura usa madera mdf. Mide 120 x 60 x 75 cm.\n\nMarca Raptor\n\nMedidas 120 x 60 x 75 cm\n\nMaterial de la tapa Madera MDF\n\nMaterial de la estructura Metal\n\nPasacables Sí\n\nRegulación de altura No\n\nSoporte para monitor No",
+   "caracteristicas": {
+    "Tipo de escritorio": "Gamer",
+    "Material de la tapa": "Madera MDF",
+    "Material de la estructura": "Metal",
+    "Color": "Negro",
+    "Medidas": "120 x 60 x 75 cm",
+    "Peso": "15 kg",
+    "IVA": "21%",
+    "Pasacables": "Sí",
+    "Soporte para monitor": "No",
+    "Soporte para CPU": "No",
+    "Gancho para auriculares": "Sí",
+    "Iluminación RGB": "Sí",
+    "Regulación de altura": "No",
+    "stockensucursal": "0"
+   },
+   "precio_desde": 418600.0,
+   "moneda": "ARS",
+   "disponible": false,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167079/000000000041817753015RAP-ESC-SE-RGB-005---1-.jpg?v=639172309276970000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167080/0000000000418177000253100RAP-ESC-SE-RGB-005---3-.jpg?v=639172309276970000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167081/0000000000418177000353100RAP-ESC-SE-RGB-005---2-.jpg?v=639172309276970000"
+   ],
+   "variantes": [
+    {
+     "sku": "418177",
+     "opciones": {},
+     "precio": 418600.0,
+     "precio_anterior": null,
+     "disponible": false,
+     "preorden": false,
+     "stock": 0,
+     "url": "https://www.diamondcomputacion.com.ar/escritorio-gamer-raptor-glow-station-rgb/p?skuId=2803"
     }
    ]
   },
@@ -36935,7 +37022,7 @@
     "Protecciones": "Sobrecarga, sobrevoltaje, bajo voltaje, cortocircuito",
     "IVA": "21%"
    },
-   "precio_desde": 47700.0,
+   "precio_desde": 48700.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -36947,7 +37034,7 @@
      "opciones": {
       "stockensucursal": "0"
      },
-     "precio": 47700.0,
+     "precio": 48700.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
@@ -38040,7 +38127,7 @@
     "Velocidad del ventilador": "800 - 1800 RPM",
     "Iluminación": "ARGB"
    },
-   "precio_desde": 65700.0,
+   "precio_desde": 66100.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -38054,7 +38141,7 @@
      "opciones": {
       "stockensucursal": "0"
      },
-     "precio": 65700.0,
+     "precio": 66100.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
@@ -38084,7 +38171,7 @@
     "Velocidad del ventilador": "500 - 1800 RPM",
     "Iluminación": "ARGB"
    },
-   "precio_desde": 84800.0,
+   "precio_desde": 84500.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -38099,7 +38186,7 @@
       "Color": "Negro",
       "stockensucursal": "0"
      },
-     "precio": 89700.0,
+     "precio": 84500.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
@@ -39745,7 +39832,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 99999,
      "url": "https://www.diamondcomputacion.com.ar/aire-comprimido-gtc-adg-001/p?skuId=2341"
     }
    ]
@@ -41776,7 +41863,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/pendrive-kingston-exodia-s-dtxs/p?skuId=2246"
     },
     {
@@ -41789,7 +41876,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/pendrive-kingston-exodia-s-dtxs/p?skuId=2244"
     }
    ]
@@ -42020,7 +42107,7 @@
     "Velocidad del ventilador": "800 - 1700 RPM",
     "Iluminación": "ARGB"
    },
-   "precio_desde": 49100.0,
+   "precio_desde": 47400.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -42034,7 +42121,7 @@
      "opciones": {
       "stockensucursal": "0"
      },
-     "precio": 49100.0,
+     "precio": 47400.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
@@ -42154,7 +42241,7 @@
     "Fuente": "No",
     "Puertos I/O": "1× USB 3.0 + 2× USB 2.0 + HD Audio"
    },
-   "precio_desde": 80000.0,
+   "precio_desde": 80900.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -42168,7 +42255,7 @@
      "opciones": {
       "stockensucursal": "0"
      },
-     "precio": 80000.0,
+     "precio": 80900.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
@@ -42222,7 +42309,7 @@
       "Color": "Negro",
       "stockensucursal": "0"
      },
-     "precio": 105500.0,
+     "precio": 107900.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
@@ -42498,7 +42585,7 @@
     "Bahía 2.5\"": "3",
     "Puertos I/O": "1 × USB 3.0 + 2 × USB 2.0 + HD Audio/Mic"
    },
-   "precio_desde": 99300.0,
+   "precio_desde": 100300.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -42513,7 +42600,7 @@
       "Color": "Blanco",
       "stockensucursal": "1"
      },
-     "precio": 99300.0,
+     "precio": 100300.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
@@ -42607,7 +42694,7 @@
     "Bahía 2.5\"": "3",
     "Puertos I/O": "1 × USB 3.0, 2 × USB 2.0, HD Audio/Mic"
    },
-   "precio_desde": 138300.0,
+   "precio_desde": 139600.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -42621,7 +42708,7 @@
      "opciones": {
       "stockensucursal": "0"
      },
-     "precio": 138300.0,
+     "precio": 139600.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
@@ -48218,7 +48305,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/mouse-intco-gamer-rdl-352/p?skuId=1936"
     }
    ]
@@ -51729,7 +51816,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/motherboard-asus-prime-h610m-k-lga1700/p?skuId=1638"
     },
     {
@@ -52436,7 +52523,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/router-tp-link-archer-ax53-ax3000-wir-dualband/p?skuId=1610"
     }
    ]
@@ -53526,7 +53613,7 @@
     "Garantía": "5 años (limitada)",
     "IVA": "21"
    },
-   "precio_desde": 12800.0,
+   "precio_desde": 13900.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -53541,7 +53628,7 @@
       "Capacidad": "32GB",
       "stockensucursal": "0"
      },
-     "precio": 12800.0,
+     "precio": 13900.0,
      "precio_anterior": null,
      "disponible": false,
      "preorden": false,
@@ -55398,7 +55485,7 @@
       "Potencia": "700W",
       "stockensucursal": "0"
      },
-     "precio": 111500.0,
+     "precio": 112800.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
@@ -55635,7 +55722,7 @@
     "Patron Polar": "Estéreo, omnidireccional, cardioide, bidireccional",
     "Tipo de micrófono": "Condensador",
     "Nivel de ruido (RMS)": "≤-77 dBV (ponderación A)",
-    "stockensucursal": "0",
+    "stockensucursal": "1",
     "Peso": "335 g",
     "Largo del cable": "3 metros",
     "Tipo de conexión": "USB-C",
@@ -55658,7 +55745,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/microfono-hyperx-quadcast-2-black/p?skuId=1385"
     }
    ]
@@ -56197,47 +56284,6 @@
    ]
   },
   {
-   "titulo": "Motherboard MSI A520M-A Pro DDR4 AM4",
-   "url": "https://www.diamondcomputacion.com.ar/mother-msi-a520m-a-pro/p",
-   "marca": "MSI",
-   "categorias": [
-    "Componentes de PC",
-    "Motherboards",
-    "AMD"
-   ],
-   "descripcion": "Armá tu PC con la MSI A520 M-A Pro. Admite procesadores para zócalo AM4 y memoria DDR4.\n\nMSI A520M-A Pro combina el zócalo AM4 y el chipset A520 en la placa madre.\n\nTiene 2 ranuras para memorias DDR4.\n\nMarca MSI\n\nModelo A520M-A Pro\n\nZócalo AM4\n\nChipset A520\n\nRAM DDR4\n\nSlots RAM 2",
-   "caracteristicas": {
-    "Procesador": "AMD",
-    "Chipset": "A520",
-    "RAM": "DDR4",
-    "Zocalo": "AM4",
-    "Slots RAM": "2",
-    "IVA": "10.5%"
-   },
-   "precio_desde": 106800.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/161425/4719072749927_1.png?v=638666809431770000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/161426/4719072749927_2.png?v=639167979469200000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/161427/4719072749927_3.png?v=639167979469200000"
-   ],
-   "variantes": [
-    {
-     "sku": "4719072749927",
-     "opciones": {
-      "stockensucursal": "0"
-     },
-     "precio": 106800.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://www.diamondcomputacion.com.ar/mother-msi-a520m-a-pro/p?skuId=1326"
-    }
-   ]
-  },
-  {
    "titulo": "Kit Redragon K552RGB-BA + M607 Teclado y Mouse",
    "url": "https://www.diamondcomputacion.com.ar/kit-teclado-y-mouse-redragon-k552rgb-ba---m607/p",
    "marca": "Redragon",
@@ -56440,55 +56486,6 @@
      "preorden": false,
      "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/mother-gigabyte-a520m-k-v2/p?skuId=1299"
-    }
-   ]
-  },
-  {
-   "titulo": "Motherboard ASUS Prime B650M-A II DDR5 AM5",
-   "url": "https://www.diamondcomputacion.com.ar/mother-asus-prime-b650m-a-ii/p",
-   "marca": "ASUS",
-   "categorias": [
-    "Componentes de PC",
-    "Motherboards",
-    "AMD"
-   ],
-   "descripcion": "Armá tu PC sobre la ASUS Prime B650 M-A II. Usa zócalo AM5 y tiene 4 ranuras DDR5 para distribuir la memoria del equipo.\n\nASUS Prime B650M-A II combina el chipset AMD B650 con zócalo AM5.\n\nPara almacenamiento ofrece 2x M.2, 4x SATA.\n\nMarca ASUS\n\nModelo Prime B650M-A II\n\nZócalo AM5\n\nChipset AMD B650 Chipset\n\nDiseño Micro-ATX\n\nRAM DDR5\n\nSlots RAM 4\n\nInterfaz de almacenamiento 2x M.2, 4x SATA\n\nPuertos de expansión 1x PCIe 4.0 x16, 2x PCIe 4.0 x16\n\nLAN Realtek 2.5 Gb Ethernet",
-   "caracteristicas": {
-    "Detalles de memoria RAM admitida": "192 GB / 7600 MHz",
-    "Procesador": "AMD Ryzen Serie 7000 y 8000",
-    "Chipset": "AMD B650 Chipset",
-    "RAM": "DDR5",
-    "LAN": "Realtek 2.5Gb Ethernet",
-    "Wireless": "N/A",
-    "BIOS": "AMI UEFI",
-    "Diseño": "Micro-ATX",
-    "Zocalo": "AM5",
-    "Slots RAM": "4",
-    "IVA": "10.5%",
-    "Puertos de expansión": "1x PCIe 4.0 x16, 2x PCIe 4.0 x16",
-    "Interfaz de almacenamiento": "2x M.2, 4x SATA",
-    "USB": "2x USB 3.2 Gen2 / 2x USB 3.2 Gen1 / 4x USB 2.0"
-   },
-   "precio_desde": 270024.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/161351/4711387025512_6.jpg?v=638653825285800000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/161352/4711387025512_1.jpg?v=638653825344930000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/161353/4711387025512_2.jpg?v=638653825413400000"
-   ],
-   "variantes": [
-    {
-     "sku": "4711387025512",
-     "opciones": {
-      "stockensucursal": "0"
-     },
-     "precio": 270024.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 10,
-     "url": "https://www.diamondcomputacion.com.ar/mother-asus-prime-b650m-a-ii/p?skuId=1297"
     }
    ]
   },
@@ -57363,6 +57360,47 @@
    ]
   },
   {
+   "titulo": "Motherboard MSI A520M-A Pro DDR4 AM4",
+   "url": "https://www.diamondcomputacion.com.ar/mother-msi-a520m-a-pro/p",
+   "marca": "MSI",
+   "categorias": [
+    "Componentes de PC",
+    "Motherboards",
+    "AMD"
+   ],
+   "descripcion": "Armá tu PC con la MSI A520 M-A Pro. Admite procesadores para zócalo AM4 y memoria DDR4.\n\nMSI A520M-A Pro combina el zócalo AM4 y el chipset A520 en la placa madre.\n\nTiene 2 ranuras para memorias DDR4.\n\nMarca MSI\n\nModelo A520M-A Pro\n\nZócalo AM4\n\nChipset A520\n\nRAM DDR4\n\nSlots RAM 2",
+   "caracteristicas": {
+    "Procesador": "AMD",
+    "Chipset": "A520",
+    "RAM": "DDR4",
+    "Zocalo": "AM4",
+    "Slots RAM": "2",
+    "IVA": "10.5%"
+   },
+   "precio_desde": 106800.0,
+   "moneda": "ARS",
+   "disponible": false,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/161425/4719072749927_1.png?v=638666809431770000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/161426/4719072749927_2.png?v=639167979469200000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/161427/4719072749927_3.png?v=639167979469200000"
+   ],
+   "variantes": [
+    {
+     "sku": "4719072749927",
+     "opciones": {
+      "stockensucursal": "0"
+     },
+     "precio": 106800.0,
+     "precio_anterior": null,
+     "disponible": false,
+     "preorden": false,
+     "stock": 0,
+     "url": "https://www.diamondcomputacion.com.ar/mother-msi-a520m-a-pro/p?skuId=1326"
+    }
+   ]
+  },
+  {
    "titulo": "Memoria RAM SODIMM DDR4 3200MHz Kingston",
    "url": "https://www.diamondcomputacion.com.ar/memoria-ram-sodimm-ddr4-3200mhz-kingston/p",
    "marca": "Kingston",
@@ -58176,7 +58214,7 @@
     "Cantidad de tomas de salida": "6",
     "IVA": "21%"
    },
-   "precio_desde": 73600.0,
+   "precio_desde": 74400.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -58190,11 +58228,11 @@
      "opciones": {
       "stockensucursal": "0"
      },
-     "precio": 73600.0,
+     "precio": 74400.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/estabilizador-lyonn-tca-2000-n-6-tomas/p?skuId=1155"
     }
    ]
@@ -60688,6 +60726,51 @@
    ]
   },
   {
+   "titulo": "SSD 120GB Netac SA500",
+   "url": "https://www.diamondcomputacion.com.ar/disco-solido-ssd-netac-sa500-120gb/p",
+   "marca": "Netac",
+   "categorias": [
+    "Componentes de PC",
+    "Discos Rígidos",
+    "Sólidos"
+   ],
+   "descripcion": "Renová tu PC o notebook con el Netac SA500. Este SSD se instala en una bahía de 2,5 pulgadas y usa una conexión SATA III.\n\nNetac SA500 es un SSD interno en formato 2.5 pulgadas con interfaz SATA III de 120 GB.\n\nAlcanza hasta 500 MB/s en lectura y 400 MB/s en escritura. Puede alojar el sistema, programas o archivos.\n\nMarca Netac\n\nModelo SA500\n\nInterfaz SATA III\n\nFactor de forma 2.5 pulgadas\n\nCapacidad 120 GB\n\nMáxima velocidad de lectura 500 MB/s\n\nMáxima velocidad de escritura 400 MB/s\n\nDimensiones 100 x 69.85 x 7 mm",
+   "caracteristicas": {
+    "Marca": "Netac",
+    "Interfaz": "SATA III",
+    "Garantía": "3 años",
+    "IVA": "10.5",
+    "Dimensiones": "100 x 69.85 x 7 mm",
+    "Factor de forma": "2.5 pulgadas",
+    "Máxima velocidad de lectura": "500MB/s",
+    "Máxima velocidad de escritura": "400MB/s",
+    "MTTF": "1.500.000 horas"
+   },
+   "precio_desde": 56300.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/159587/50025120_1.jpg?v=638300437533130000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/159588/50025120_2.jpg?v=639294073957600000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/159589/50025120_3.jpg?v=639294073957670000"
+   ],
+   "variantes": [
+    {
+     "sku": "81101",
+     "opciones": {
+      "Capacidad": "120GB",
+      "stockensucursal": "0"
+     },
+     "precio": 56300.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 100,
+     "url": "https://www.diamondcomputacion.com.ar/disco-solido-ssd-netac-sa500-120gb/p?skuId=953"
+    }
+   ]
+  },
+  {
    "titulo": "Router TP-Link Archer C80 AC1900",
    "url": "https://www.diamondcomputacion.com.ar/router-wifi-tp-link-archer-c80/p",
    "marca": "TP Link",
@@ -61810,7 +61893,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/cartucho-alternativo-hp-662-xl/p?skuId=822"
     }
    ]
@@ -62204,7 +62287,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/tinta-epson-664/p?skuId=800"
     },
     {
@@ -65483,7 +65566,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/impresora-laser-brother-hl-1200-monocromatica/p?skuId=459"
     }
    ]
@@ -65574,7 +65657,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/mouse-pad-logitech-desk-mat-studio-series-extra-grande-gris/p?skuId=446"
     }
    ]
@@ -66382,7 +66465,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/teclado-redragon-diti-rk585/p?skuId=329"
     }
    ]
@@ -66613,7 +66696,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/teclado-redragon-shiva-k512-rgb/p?skuId=318"
     },
     {
@@ -67146,51 +67229,6 @@
      "preorden": false,
      "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/procesador-amd-ryzen-7-5700g/p?skuId=188"
-    }
-   ]
-  },
-  {
-   "titulo": "Procesador AMD Ryzen 5 4500 4.1 Ghz",
-   "url": "https://www.diamondcomputacion.com.ar/procesador-amd-ryzen-5-4500-41-ghz/p",
-   "marca": "AMD",
-   "categorias": [
-    "Componentes de PC",
-    "Procesadores",
-    "AMD"
-   ],
-   "descripcion": "Armá tu PC con el AMD Ryzen 5 4500 y sus 6 núcleos y 12 hilos. Es una base para navegar, trabajar con documentos y alternar entre aplicaciones.\n\nUsa el zócalo AM4 y alcanza hasta 4.1 GHz.\n\nMarca AMD\n\nModelo Ryzen 5 4500\n\nZócalo AM4\n\nCantidad de núcleos 6\n\nCantidad de subprocesos 12\n\nVelocidad máxima 4.1 GHz\n\nGráficos integrados No\n\nCooler incluido Si\n\nTDP 65 W",
-   "caracteristicas": {
-    "Modelo": "Ryzen 5 4500",
-    "Velocidad mínima": "3.6 GHz",
-    "Velocidad máxima": "4.1 GHz",
-    "Cantidad de núcleos": "6",
-    "Cantidad de subprocesos": "12",
-    "Cooler Stock": "Si",
-    "IVA": "10.5%",
-    "Graficos Integrados": "No",
-    "stockensucursal": "0",
-    "Caché": "8MB",
-    "TDP": "65 W",
-    "Zocalo": "AM4"
-   },
-   "precio_desde": 180400.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/155926/730143314114_1.jpg?v=638013504926370000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/155927/730143314114_2.jpg?v=639159151494970000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/155928/730143314114_3.jpg?v=639159151495130000"
-   ],
-   "variantes": [
-    {
-     "sku": "730143314114",
-     "opciones": {},
-     "precio": 180400.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 10,
-     "url": "https://www.diamondcomputacion.com.ar/procesador-amd-ryzen-5-4500-41-ghz/p?skuId=178"
     }
    ]
   },
@@ -67854,6 +67892,51 @@
      "preorden": false,
      "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/disco-duro-western-digital-purple/p?skuId=1472"
+    }
+   ]
+  },
+  {
+   "titulo": "Procesador AMD Ryzen 5 4500 4.1 Ghz",
+   "url": "https://www.diamondcomputacion.com.ar/procesador-amd-ryzen-5-4500-41-ghz/p",
+   "marca": "AMD",
+   "categorias": [
+    "Componentes de PC",
+    "Procesadores",
+    "AMD"
+   ],
+   "descripcion": "Armá tu PC con el AMD Ryzen 5 4500 y sus 6 núcleos y 12 hilos. Es una base para navegar, trabajar con documentos y alternar entre aplicaciones.\n\nUsa el zócalo AM4 y alcanza hasta 4.1 GHz.\n\nMarca AMD\n\nModelo Ryzen 5 4500\n\nZócalo AM4\n\nCantidad de núcleos 6\n\nCantidad de subprocesos 12\n\nVelocidad máxima 4.1 GHz\n\nGráficos integrados No\n\nCooler incluido Si\n\nTDP 65 W",
+   "caracteristicas": {
+    "Modelo": "Ryzen 5 4500",
+    "Velocidad mínima": "3.6 GHz",
+    "Velocidad máxima": "4.1 GHz",
+    "Cantidad de núcleos": "6",
+    "Cantidad de subprocesos": "12",
+    "Cooler Stock": "Si",
+    "IVA": "10.5%",
+    "Graficos Integrados": "No",
+    "stockensucursal": "0",
+    "Caché": "8MB",
+    "TDP": "65 W",
+    "Zocalo": "AM4"
+   },
+   "precio_desde": 180400.0,
+   "moneda": "ARS",
+   "disponible": false,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/155926/730143314114_1.jpg?v=638013504926370000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/155927/730143314114_2.jpg?v=639159151494970000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/155928/730143314114_3.jpg?v=639159151495130000"
+   ],
+   "variantes": [
+    {
+     "sku": "730143314114",
+     "opciones": {},
+     "precio": 180400.0,
+     "precio_anterior": null,
+     "disponible": false,
+     "preorden": false,
+     "stock": 0,
+     "url": "https://www.diamondcomputacion.com.ar/procesador-amd-ryzen-5-4500-41-ghz/p?skuId=178"
     }
    ]
   },
