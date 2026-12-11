@@ -1,8 +1,8 @@
 {
  "tienda": "Diamond Computacion",
  "url": "https://www.diamondcomputacion.com.ar",
- "generado": "2026-12-11T20:48:06+00:00",
- "total": 1513,
+ "generado": "2026-12-11T22:27:22+00:00",
+ "total": 1512,
  "productos": [
   {
    "titulo": "Carry Disk Netmak NM-CASEAL 2.5\" SATA",
@@ -609,7 +609,7 @@
     "Bahía 2.5\"": "1",
     "Puertos I/O": "USB 3.0 + USB 2.0 + HD AUDIO"
    },
-   "precio_desde": 43400.0,
+   "precio_desde": 43100.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -623,11 +623,11 @@
      "opciones": {
       "stockensucursal": "0"
      },
-     "precio": 43400.0,
+     "precio": 43100.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/gabinete-sentey-coyote-blka-argb-black/p?skuId=3218"
     }
    ]
@@ -5852,7 +5852,7 @@
     "Alimentación": "Fuente externa",
     "Protocolo de comunicación": "Wi-Fi, Bluetooth",
     "Sistema operativo": "Android 14",
-    "stockensucursal": "1",
+    "stockensucursal": "0",
     "IVA": "10.5%"
    },
    "precio_desde": 74200.0,
@@ -5871,7 +5871,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/proyector-smart-netmak-nm-pr300-android-14/p?skuId=3864"
     }
    ]
@@ -5889,7 +5889,7 @@
     "Alimentación": "Fuente externa",
     "Protocolo de comunicación": "Wi-Fi, Bluetooth",
     "Sistema operativo": "Android 14",
-    "stockensucursal": "1",
+    "stockensucursal": "0",
     "IVA": "10.5%"
    },
    "precio_desde": 101700.0,
@@ -5908,7 +5908,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/proyector-super-mini-smart-netmak-nm-pr500/p?skuId=3858"
     }
    ]
@@ -6296,7 +6296,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/teclado-plegable-netmak-nm-kb915-bluetooth-con-touchpad/p?skuId=3843"
     }
    ]
@@ -7572,43 +7572,6 @@
    ]
   },
   {
-   "titulo": "Mouse Inalámbrico GTC MIG-117N",
-   "url": "https://www.diamondcomputacion.com.ar/mouse-inalambrico-gtc-mig-117n/p",
-   "marca": "GTC",
-   "categorias": [
-    "Perifericos",
-    "Mouse"
-   ],
-   "descripcion": "El GTC MIG-117N permite trabajar con documentos y navegar sin un cable entre el mouse y la computadora, tanto en casa como con la notebook.\n\nSu uso inalámbrico deja libre el recorrido del mouse sobre la mesa y facilita guardarlo entre traslados.",
-   "caracteristicas": {
-    "Tipo de mouse": "Oficina",
-    "IVA": "10.5%",
-    "stockensucursal": "0"
-   },
-   "precio_desde": 5400.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/170463/sku3791foto01.png?v=639322494059530000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/170464/sku3791foto02.png?v=639322494062970000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/170465/sku3791foto03.png?v=639322494065930000"
-   ],
-   "variantes": [
-    {
-     "sku": "230141545",
-     "opciones": {
-      "Color": "Negro"
-     },
-     "precio": 5400.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://www.diamondcomputacion.com.ar/mouse-inalambrico-gtc-mig-117n/p?skuId=3791"
-    }
-   ]
-  },
-  {
    "titulo": "Micrófono Corbatero Inalámbrico Netmak NM-MC13",
    "url": "https://www.diamondcomputacion.com.ar/microfono-corbatero-inalambrico-netmak-nm-mc13/p",
    "marca": "Netmak",
@@ -8544,7 +8507,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/soporte-tv-netmak-nm-st34-brazo-articulado-1443/p?skuId=3764"
     }
    ]
@@ -8888,7 +8851,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/soporte-tv-netmak-nm-st36-brazo-articulado-3260/p?skuId=3752"
     }
    ]
@@ -10328,47 +10291,6 @@
    ]
   },
   {
-   "titulo": "Notebook Lenovo V15 Ryzen 5 8GB 512GB 15.6\"",
-   "url": "https://www.diamondcomputacion.com.ar/notebook-lenovo-v15-ryzen-5-8gb-512gb-15-6/p",
-   "marca": "Lenovo",
-   "categorias": [
-    "Notebooks",
-    "AMD"
-   ],
-   "descripcion": "Notebook Lenovo V15 Ryzen 5 8GB 512GB 15.6\" combina 8 GB de RAM y un SSD de 512 GB.\n\nLa configuración incluye una pantalla de 15.6.\n\nMarca Lenovo\n\nMarca del procesador AMD\n\nMemoria RAM 8 GB\n\nAlmacenamiento SSD 512 GB\n\nTamaño 15.6\n\nResolución 1920 × 1080",
-   "caracteristicas": {
-    "Tamaño": "15.6",
-    "Tipo": "TN",
-    "Resolución": "1920 × 1080",
-    "IVA": "10.5%",
-    "Capacidad SSD": "512GB",
-    "Capacidad": "8GB",
-    "Marca Procesador": "AMD",
-    "Modelo": "Ryzen 5 7520U",
-    "Núcleos": "4"
-   },
-   "precio_desde": 1515000.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/170283/197528835623_1.png?v=639312998175130000"
-   ],
-   "variantes": [
-    {
-     "sku": "197528835623",
-     "opciones": {
-      "stockensucursal": "0"
-     },
-     "precio": 1515000.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://www.diamondcomputacion.com.ar/notebook-lenovo-v15-ryzen-5-8gb-512gb-15-6/p?skuId=3694"
-    }
-   ]
-  },
-  {
    "titulo": "Teclado AULA F108 Pro Wireless 100%",
    "url": "https://www.diamondcomputacion.com.ar/teclado-aula-f108-pro-wireless-100/p",
    "marca": "AULA",
@@ -10806,6 +10728,47 @@
      "preorden": false,
      "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/auricular-jbl-t110/p?skuId=3677"
+    }
+   ]
+  },
+  {
+   "titulo": "Notebook Lenovo V15 Ryzen 5 8GB 512GB 15.6\"",
+   "url": "https://www.diamondcomputacion.com.ar/notebook-lenovo-v15-ryzen-5-8gb-512gb-15-6/p",
+   "marca": "Lenovo",
+   "categorias": [
+    "Notebooks",
+    "AMD"
+   ],
+   "descripcion": "Notebook Lenovo V15 Ryzen 5 8GB 512GB 15.6\" combina 8 GB de RAM y un SSD de 512 GB.\n\nLa configuración incluye una pantalla de 15.6.\n\nMarca Lenovo\n\nMarca del procesador AMD\n\nMemoria RAM 8 GB\n\nAlmacenamiento SSD 512 GB\n\nTamaño 15.6\n\nResolución 1920 × 1080",
+   "caracteristicas": {
+    "Tamaño": "15.6",
+    "Tipo": "TN",
+    "Resolución": "1920 × 1080",
+    "IVA": "10.5%",
+    "Capacidad SSD": "512GB",
+    "Capacidad": "8GB",
+    "Marca Procesador": "AMD",
+    "Modelo": "Ryzen 5 7520U",
+    "Núcleos": "4"
+   },
+   "precio_desde": 1515000.0,
+   "moneda": "ARS",
+   "disponible": false,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/170283/197528835623_1.png?v=639312998175130000"
+   ],
+   "variantes": [
+    {
+     "sku": "197528835623",
+     "opciones": {
+      "stockensucursal": "0"
+     },
+     "precio": 1515000.0,
+     "precio_anterior": null,
+     "disponible": false,
+     "preorden": false,
+     "stock": 0,
+     "url": "https://www.diamondcomputacion.com.ar/notebook-lenovo-v15-ryzen-5-8gb-512gb-15-6/p?skuId=3694"
     }
    ]
   },
@@ -13711,7 +13674,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/auricular-t-dagger-sona-t-rgh304w-white/p?skuId=3507"
     }
    ]
@@ -13801,7 +13764,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/impresora-epson-ecotank-l3352-wifi-multifuncion/p?skuId=3504"
     }
    ]
@@ -17275,8 +17238,52 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/gabinete-evolabs-luma-x-evo-320ab-con-fan/p?skuId=3399"
+    }
+   ]
+  },
+  {
+   "titulo": "Gabinete Evolabs Luma X Dark EVO-325AB con Fan",
+   "url": "https://www.diamondcomputacion.com.ar/gabinete-evolabs-luma-x-dark-evo-325ab-con-fan/p",
+   "marca": "Evolabs",
+   "categorias": [
+    "Componentes de PC",
+    "Gabinetes"
+   ],
+   "descripcion": "Armá tu PC en el Evolabs Luma X Dark EVO-325AB con Fan. El gabinete admite placas madre ATX / M-ATX / ITX.\n\nAdmite placas de video de hasta 420 mm y disipadores de hasta 165 mm. El gabinete incluye puertos 1x USB 3.0 + 1x USB 2.0 + Audio HD.\n\nMarca Evolabs\n\nModelo Luma X Dark EVO-325AB con Fan\n\nFormato de placa madre admitido ATX / M-ATX / ITX\n\nLargo máximo de placa de video 420 mm\n\nAltura máxima de disipador 165 mm\n\nPuertos del gabinete 1x USB 3.0 + 1x USB 2.0 + Audio HD\n\nFuente incluida No",
+   "caracteristicas": {
+    "Color": "Negro",
+    "Dimensiones": "445 x 280 x 442 mm",
+    "IVA": "10.5%",
+    "Tamaño de mother": "ATX / M-ATX / ITX",
+    "Espacio de GPU": "420 mm",
+    "Espacio de CPU": "165 mm",
+    "Fuente": "No",
+    "Bahía 3.5\"": "2",
+    "Bahía 2.5\"": "1",
+    "Puertos I/O": "1x USB 3.0 + 1x USB 2.0 + Audio HD"
+   },
+   "precio_desde": 117500.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169293/325415320_1.png?v=639259505281430000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169294/325415320_4.png?v=639259505281600000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169295/325415320_3.png?v=639259505281600000"
+   ],
+   "variantes": [
+    {
+     "sku": "325415320",
+     "opciones": {
+      "stockensucursal": "0"
+     },
+     "precio": 117500.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 10,
+     "url": "https://www.diamondcomputacion.com.ar/gabinete-evolabs-luma-x-dark-evo-325ab-con-fan/p?skuId=3398"
     }
    ]
   },
@@ -17404,7 +17411,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/fuente-msi-a550bn-550w-80-bronze/p?skuId=3395"
     }
    ]
@@ -17789,6 +17796,56 @@
      "preorden": false,
      "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/gabinete-mlogix-view-max-180-mini/p?skuId=3379"
+    }
+   ]
+  },
+  {
+   "titulo": "Gabinete Evolabs Luma Dark EVO-315MB con Fan",
+   "url": "https://www.diamondcomputacion.com.ar/gabinete-evolabs-luma-dark-evo-315mb-con-fan/p",
+   "marca": "Evolabs",
+   "categorias": [
+    "Componentes de PC",
+    "Gabinetes"
+   ],
+   "descripcion": "Armá tu PC en el Evolabs Luma Dark EVO-315MB con Fan. El gabinete admite placas madre Micro ATX / Mini ITX (Back Connect).\n\nAdmite placas de video de hasta 420 mm y disipadores de hasta 165 mm. El gabinete incluye puertos 1 USB 3.0; 1 USB 2.0; HD Audio. Incluye ventiladores 6 x 120 mm PWM (2 inversos / 4 normales).\n\nMarca Evolabs\n\nModelo Luma Dark EVO-315MB con Fan\n\nFormato de placa madre admitido Micro ATX / Mini ITX (Back Connect)\n\nLargo máximo de placa de video 420 mm\n\nAltura máxima de disipador 165 mm\n\nPuertos del gabinete 1 USB 3.0; 1 USB 2.0; HD Audio\n\nVentiladores incluidos 6 x 120 mm PWM (2 inversos / 4 normales)\n\nVentiladores admitidos Superior: 3 x 120 mm o 2 x 140 mm / Lateral: 2 x 120 mm / Trasero: 1 x 120 mm / Inferior: 3 x 120 mm\n\nRadiadores compatibles Superior: 120/240/280/360 mm; lateral: 120/240 mm; trasero: 120 mm\n\nFuente incluida No",
+   "caracteristicas": {
+    "Ventiladores incluidos": "6 x 120 mm PWM (2 inversos / 4 normales)",
+    "Ventiladores admitidos": "Superior: 3 x 120 mm o 2 x 140 mm / Lateral: 2 x 120 mm / Trasero: 1 x 120 mm / Inferior: 3 x 120 mm",
+    "Color": "Negro",
+    "Puertos de expansión": "5",
+    "Material": "Acero SPCC / Vidrio templado",
+    "Dimensiones": "442 x 280 x 369 mm (L x An x Al)",
+    "IVA": "10.5%",
+    "Tamaño de mother": "Micro ATX / Mini ITX (Back Connect)",
+    "Espacio de GPU": "420 mm",
+    "Espacio de CPU": "165 mm",
+    "Cooler de aire": "6 x 120 mm PWM",
+    "Refrigeración Liquida": "Superior: 120/240/280/360 mm; lateral: 120/240 mm; trasero: 120 mm",
+    "Fuente": "No",
+    "Bahía 3.5\"": "2",
+    "Bahía 2.5\"": "1 (compartida con 3.5 pulgadas)",
+    "Puertos I/O": "1 USB 3.0; 1 USB 2.0; HD Audio"
+   },
+   "precio_desde": 107700.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169354/3154849315_1.png?v=639268099137470000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169355/3154849315_2.png?v=639268099137700000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169356/3154849315_3.png?v=639268099137770000"
+   ],
+   "variantes": [
+    {
+     "sku": "3154849315",
+     "opciones": {
+      "stockensucursal": "0"
+     },
+     "precio": 107700.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 10,
+     "url": "https://www.diamondcomputacion.com.ar/gabinete-evolabs-luma-dark-evo-315mb-con-fan/p?skuId=3378"
     }
    ]
   },
@@ -20338,47 +20395,6 @@
    ]
   },
   {
-   "titulo": "Procesador AMD Ryzen 9 9900X AM5",
-   "url": "https://www.diamondcomputacion.com.ar/procesador-amd-ryzen-9-9900x-am5/p",
-   "marca": "AMD",
-   "categorias": [
-    "Componentes de PC",
-    "Procesadores",
-    "AMD"
-   ],
-   "descripcion": "Armá una PC para alternar entre aplicaciones exigentes con el AMD Ryzen 9 9900X. Tiene 12 núcleos para aprovechar el trabajo en paralelo.\n\nUsa el zócalo AM5 y alcanza hasta 5.6 GHz. Integra gráficos en el procesador.\n\nMarca AMD\n\nModelo Ryzen 9 9900X\n\nZócalo AM5\n\nCantidad de núcleos 12\n\nVelocidad máxima Hasta 5.6 GHz\n\nGráficos integrados Si\n\nCooler incluido No\n\nTDP 120 W",
-   "caracteristicas": {
-    "Modelo": "Ryzen 9 9900X",
-    "Velocidad mínima": "4.4 GHz",
-    "Velocidad máxima": "Hasta 5.6 GHz",
-    "Cantidad de núcleos": "12",
-    "Cooler Stock": "No",
-    "IVA": "10.5",
-    "Graficos Integrados": "Si",
-    "stockensucursal": "1",
-    "TDP": "120 W",
-    "Zocalo": "AM5"
-   },
-   "precio_desde": 964800.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169097/micro-amd-ryzen-9-9900x-cvideo-scooler-box-am5-0--1-.jpg?v=639249994903300000"
-   ],
-   "variantes": [
-    {
-     "sku": "99009955",
-     "opciones": {},
-     "precio": 964800.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://www.diamondcomputacion.com.ar/procesador-amd-ryzen-9-9900x-am5/p?skuId=3277"
-    }
-   ]
-  },
-  {
    "titulo": "Adaptador Bluetooth USB Nano TP-Link UB600",
    "url": "https://www.diamondcomputacion.com.ar/adaptador-bluetooth-usb-nano-tp-link-ub600/p",
    "marca": "TP-Link",
@@ -22815,7 +22831,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/micr-fono-inal-mbrico-profesional-netmak-nm-mc16/p?skuId=3168"
     }
    ]
@@ -24285,7 +24301,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/cable-hdmi-2-1-8k-2-metros-certificado/p?skuId=3084"
     }
    ]
@@ -25182,7 +25198,7 @@
     "Regulaciones": "PFC activo, DC-DC, RoHS, EuP, C-Tick, CB, CCC, CUL, FCC, TUV, UL",
     "Conectores": "2 x PCI-E 6+2, cable argentino IRAM incluido, cables planos"
    },
-   "precio_desde": 81500.0,
+   "precio_desde": 81900.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -25196,11 +25212,11 @@
      "opciones": {
       "stockensucursal": "0"
      },
-     "precio": 81500.0,
+     "precio": 81900.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/fuente-sentey-700w-epp700-gt/p?skuId=3053"
     }
    ]
@@ -26386,7 +26402,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/soporte-tv-netmak-nm-st31/p?skuId=3004"
     }
    ]
@@ -26661,7 +26677,7 @@
     "Protecciones": "OCP, OPP, OTP, OVP, SCP, UVP",
     "Conectores": "20+4 pin*1, 4+4 pin*1, SATA*6, Molex*2, PCI-E 6+2 pin*2"
    },
-   "precio_desde": 73700.0,
+   "precio_desde": 74300.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -26675,11 +26691,11 @@
      "opciones": {
       "stockensucursal": "0"
      },
-     "precio": 73700.0,
+     "precio": 74300.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/fuente-sentey-600w-epp600-gt/p?skuId=2992"
     }
    ]
@@ -28576,7 +28592,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/mouse-gamer-netmak-nm-expert/p?skuId=2892"
     }
    ]
@@ -29133,6 +29149,40 @@
      "preorden": false,
      "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/proyector-kelyx-720p-180-lumenes-bluetoothwifi-and/p?skuId=2858"
+    }
+   ]
+  },
+  {
+   "titulo": "Cargador Notebook Netmak Universal 65W",
+   "url": "https://www.diamondcomputacion.com.ar/cargador-notebook-universal-automatico-65w-nm-1284/p",
+   "marca": "Netmak",
+   "categorias": [
+    "Accesorios Notebooks",
+    "Cargadores"
+   ],
+   "descripcion": "Cargador Notebook Netmak Universal 65W. Los datos eléctricos de esta versión son 65W.\n\nMarca Netmak\n\nPotencia 65W",
+   "caracteristicas": {
+    "stockensucursal": "0",
+    "IVA": "21%"
+   },
+   "precio_desde": 30100.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167257/descarga--38-.png?v=639110982404600000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167258/descarga--36-.png?v=639110982405370000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167259/descarga--37-.png?v=639110982405370000"
+   ],
+   "variantes": [
+    {
+     "sku": "84212484",
+     "opciones": {},
+     "precio": 30100.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 100,
+     "url": "https://www.diamondcomputacion.com.ar/cargador-notebook-universal-automatico-65w-nm-1284/p?skuId=2855"
     }
    ]
   },
@@ -29779,52 +29829,6 @@
    ]
   },
   {
-   "titulo": "Escritorio Gamer Raptor Glow Station SE RGB",
-   "url": "https://www.diamondcomputacion.com.ar/escritorio-gamer-raptor-glow-station-se-rgb/p",
-   "marca": "Raptor",
-   "categorias": [
-    "Sillas y Escritorios",
-    "Escritorios"
-   ],
-   "descripcion": "Escritorio Gamer Raptor Glow Station SE RGB. La superficie o estructura usa madera mdf. Mide 120 x 60 x 75 cm.\n\nMarca Raptor\n\nMedidas 120 x 60 x 75 cm\n\nMaterial de la tapa Madera MDF\n\nMaterial de la estructura Metal\n\nPasacables Sí\n\nRegulación de altura No\n\nSoporte para monitor No",
-   "caracteristicas": {
-    "Tipo de escritorio": "Gamer",
-    "Material de la tapa": "Madera MDF",
-    "Material de la estructura": "Metal",
-    "Color": "Negro",
-    "Medidas": "120 x 60 x 75 cm",
-    "Peso": "15 kg",
-    "IVA": "21%",
-    "Pasacables": "Sí",
-    "Soporte para monitor": "No",
-    "Soporte para CPU": "No",
-    "Gancho para auriculares": "Sí",
-    "Iluminación RGB": "Sí",
-    "Regulación de altura": "No",
-    "stockensucursal": "0"
-   },
-   "precio_desde": 158900.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167076/0000000000418176000351252RAP-ESC-SE-RGB-005---1-.jpg?v=639172308177670000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167077/0000000000418176000251252RAP-ESC-SE-RGB-005---2-.jpg?v=639172308178030000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167078/0000000000418176000151251RAP-ESC-SE-RGB-005---3-.jpg?v=639172308178070000"
-   ],
-   "variantes": [
-    {
-     "sku": "418176",
-     "opciones": {},
-     "precio": 158900.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 10,
-     "url": "https://www.diamondcomputacion.com.ar/escritorio-gamer-raptor-glow-station-se-rgb/p?skuId=2812"
-    }
-   ]
-  },
-  {
    "titulo": "Placa de video MSI GeForce RTX 5050 Ventus 2X OC 8GB",
    "url": "https://www.diamondcomputacion.com.ar/placa-de-video-msi-rtx-5050-ventus-2x-oc-8g/p",
    "marca": "MSI",
@@ -30035,52 +30039,6 @@
      "preorden": false,
      "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/placa-de-video-msi-gt1030-4g-lp-ddr4-oc/p?skuId=2804"
-    }
-   ]
-  },
-  {
-   "titulo": "Escritorio Gamer Raptor Glow Station RGB",
-   "url": "https://www.diamondcomputacion.com.ar/escritorio-gamer-raptor-glow-station-rgb/p",
-   "marca": "Raptor",
-   "categorias": [
-    "Sillas y Escritorios",
-    "Escritorios"
-   ],
-   "descripcion": "Escritorio Gamer Raptor Glow Station RGB. La superficie o estructura usa madera mdf. Mide 120 x 60 x 75 cm.\n\nMarca Raptor\n\nMedidas 120 x 60 x 75 cm\n\nMaterial de la tapa Madera MDF\n\nMaterial de la estructura Metal\n\nPasacables Sí\n\nRegulación de altura No\n\nSoporte para monitor No",
-   "caracteristicas": {
-    "Tipo de escritorio": "Gamer",
-    "Material de la tapa": "Madera MDF",
-    "Material de la estructura": "Metal",
-    "Color": "Negro",
-    "Medidas": "120 x 60 x 75 cm",
-    "Peso": "15 kg",
-    "IVA": "21%",
-    "Pasacables": "Sí",
-    "Soporte para monitor": "No",
-    "Soporte para CPU": "No",
-    "Gancho para auriculares": "Sí",
-    "Iluminación RGB": "Sí",
-    "Regulación de altura": "No",
-    "stockensucursal": "0"
-   },
-   "precio_desde": 425500.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167079/000000000041817753015RAP-ESC-SE-RGB-005---1-.jpg?v=639172309276970000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167080/0000000000418177000253100RAP-ESC-SE-RGB-005---3-.jpg?v=639172309276970000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167081/0000000000418177000353100RAP-ESC-SE-RGB-005---2-.jpg?v=639172309276970000"
-   ],
-   "variantes": [
-    {
-     "sku": "418177",
-     "opciones": {},
-     "precio": 425500.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 10,
-     "url": "https://www.diamondcomputacion.com.ar/escritorio-gamer-raptor-glow-station-rgb/p?skuId=2803"
     }
    ]
   },
@@ -31493,7 +31451,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 99999,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/mochila-156-x-tech-xtb-221-gris/p?skuId=2720"
     }
    ]
@@ -33478,7 +33436,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/cargador-pauto-netmak-usbc-48w-nm-ucc14-ccable/p?skuId=2630"
     }
    ]
@@ -33604,7 +33562,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/cargador-celular-netmak-usb-c-con-cable/p?skuId=2625"
     }
    ]
@@ -35383,6 +35341,49 @@
      "preorden": false,
      "stock": 99999,
      "url": "https://www.diamondcomputacion.com.ar/mouse-logitech-m90-usb/p?skuId=2537"
+    }
+   ]
+  },
+  {
+   "titulo": "Mouse Netmak NM-M680 Inalámbrico Negro",
+   "url": "https://www.diamondcomputacion.com.ar/mouse-netmak-inalambrico-nm-m680-negro/p",
+   "marca": "Netmak",
+   "categorias": [
+    "Perifericos",
+    "Mouse"
+   ],
+   "descripcion": "Netmak NM-M680 usa un sensor óptico con resolución de 1200 DPI.\n\nTiene 4 botones y conexión inalámbrica.\n\nMarca Netmak\n\nModelo NM-M680\n\nTipo de mouse Oficina\n\nSensor Óptico\n\nResolución 1200 DPI\n\nInalámbrico Sí\n\nCantidad de botones 4\n\nForma Estándar\n\nColor Negro",
+   "caracteristicas": {
+    "Tipo de mouse": "Oficina",
+    "Inalámbrico": "Sí",
+    "Iluminación": "No",
+    "Sensor": "Óptico",
+    "Resolución": "1200 DPI",
+    "IVA": "10.5",
+    "Tamaño": "102 x 64 x 35 mm",
+    "Forma": "Estándar",
+    "Cantidad de botones": "4"
+   },
+   "precio_desde": 6500.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/166013/6801111_1.png?v=639040166496230000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/166014/6801111_2.png?v=639040166496230000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/166015/6801111_3.png?v=639040166496400000"
+   ],
+   "variantes": [
+    {
+     "sku": "6801111",
+     "opciones": {
+      "stockensucursal": "0"
+     },
+     "precio": 6500.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 100,
+     "url": "https://www.diamondcomputacion.com.ar/mouse-netmak-inalambrico-nm-m680-negro/p?skuId=2534"
     }
    ]
   },
@@ -38172,7 +38173,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/cooler-sentey-f70-gs-1170-pwmargb/p?skuId=2412"
     }
    ]
@@ -39030,7 +39031,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/caddy-para-discos-sata-25-127mm-netmak-nm-cad2/p?skuId=2373"
     }
    ]
@@ -41001,7 +41002,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/cable-hdmi-a-hdmi-varios-largos/p?skuId=2289"
     },
     {
@@ -42098,7 +42099,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/gabinete-evolabs-duality-evo-205a-cfan/p?skuId=2229"
     }
    ]
@@ -42437,13 +42438,13 @@
      "sku": "3354854",
      "opciones": {
       "Color": "Blanco",
-      "stockensucursal": "1"
+      "stockensucursal": "0"
      },
      "precio": 100300.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/gabinete-evolabs-primacy-evo-300/p?skuId=2219"
     },
     {
@@ -42551,7 +42552,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/gabinete-evolabs-synergy-evo-400ab-cfan/p?skuId=2217"
     }
    ]
@@ -43838,7 +43839,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/soporte-netmak-tv-23-a-42-fijo-nm-st03/p?skuId=2163"
     }
    ]
@@ -45454,7 +45455,7 @@
     "Bahía 2.5\"": "2",
     "Puertos I/O": "2× USB 2.0, 1× USB 3.0, HD Audio"
    },
-   "precio_desde": 59500.0,
+   "precio_desde": 54500.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -45468,11 +45469,11 @@
      "opciones": {
       "stockensucursal": "0"
      },
-     "precio": 59500.0,
+     "precio": 54500.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 99999,
      "url": "https://www.diamondcomputacion.com.ar/gabinete-sentey-tm50-kit-cfuente-lnz-fb600-lx/p?skuId=2039"
     }
    ]
@@ -47110,7 +47111,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 99999,
      "url": "https://www.diamondcomputacion.com.ar/pasta-termica-raptor-ice-conductividad-8-3wm-k/p?skuId=1983"
     }
    ]
@@ -64020,7 +64021,7 @@
       "Capacidad": "64GB Verde neón",
       "stockensucursal": "0"
      },
-     "precio": 10400.0,
+     "precio": 11300.0,
      "precio_anterior": null,
      "disponible": false,
      "preorden": false,
@@ -66885,56 +66886,6 @@
      "preorden": false,
      "stock": 99999,
      "url": "https://www.diamondcomputacion.com.ar/teclado-gamer-hyperx-alloy-core/p?skuId=300"
-    }
-   ]
-  },
-  {
-   "titulo": "Teclado Genius KB-118 Negro",
-   "url": "https://www.diamondcomputacion.com.ar/teclado-genius-kb-118-negro/p",
-   "marca": "Genius",
-   "categorias": [
-    "Perifericos",
-    "Teclados"
-   ],
-   "descripcion": "Cargá números y trabajá con planillas con el Genius KB-118. Tiene formato completo y conserva el teclado numérico.\n\nGenius KB-118 ocupa 461.5 x 167.45 x 26 mm sobre el escritorio y se conecta mediante USB.\n\nMarca Genius\n\nModelo KB-118\n\nTipo de teclado Membrana\n\nTamaño 100%\n\nIdioma Español Latinoamérica\n\nTipo de conector USB\n\nInalámbrico No\n\nColor de la retroiluminación No\n\nCompatibilidad Windows® 11, 10, 8.1, 8, 7\n\nColor Negro\n\nDimensiones 461.5 x 167.45 x 26 mm",
-   "caracteristicas": {
-    "Garantía": "1 año",
-    "Compatibilidad": "Windows® 11, 10, 8.1, 8, 7",
-    "IVA": "10.5%",
-    "Inalámbrico": "No",
-    "Color del teclado": "Negro",
-    "Color de la retroiluminación": "No",
-    "Tipo de conector": "USB",
-    "Peso": "467 g",
-    "Dimensiones": "461.5 x 167.45 x 26 mm",
-    "Largo del Cable": "1.4 m",
-    "Tipo de teclado": "Membrana",
-    "Idioma": "Español Latinoamérica",
-    "Tamaño": "100%",
-    "Reposa muñecas": "No",
-    "Resistente a salpicaduras": "No",
-    "Antighosting": "No"
-   },
-   "precio_desde": 13000.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/156564/4710268255659_1.jpg?v=638024360256800000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/156565/4710268255659_2.jpg?v=638024360260070000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/156566/4710268255659_3.jpg?v=638024360264530000"
-   ],
-   "variantes": [
-    {
-     "sku": "4710268255659",
-     "opciones": {
-      "stockensucursal": "0"
-     },
-     "precio": 13000.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://www.diamondcomputacion.com.ar/teclado-genius-kb-118-negro/p?skuId=299"
     }
    ]
   },
