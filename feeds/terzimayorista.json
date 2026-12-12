@@ -1,9 +1,39 @@
 {
  "tienda": "Terzimayorista",
  "url": "https://terzimayorista.com.uy",
- "generado": "2026-12-12T05:55:51+00:00",
+ "generado": "2026-12-12T08:02:33+00:00",
  "total": 314,
  "productos": [
+  {
+   "titulo": "Vestido YM8729",
+   "url": "https://terzimayorista.com.uy/p/vestido-ym8729/537/578",
+   "marca": "Terzimayorista",
+   "categorias": [
+    "Catalogo",
+    "vestidos"
+   ],
+   "descripcion": "Vestido YM8729",
+   "caracteristicas": {},
+   "precio_desde": 790.0,
+   "moneda": "UYU",
+   "disponible": true,
+   "imagenes": [
+    "https://cfluna.com/terzimayorista.com.uy/cdn/files/tmp/compressed/normal/zplsk8z8162ziwb3sbid.png",
+    "https://cfluna.com/terzimayorista.com.uy/cdn/files/tmp/compressed/normal/krhxiahcio6i2fwdhl1m.png"
+   ],
+   "variantes": [
+    {
+     "sku": "WXJU2",
+     "opciones": {},
+     "precio": 790.0,
+     "precio_anterior": 0.0,
+     "disponible": true,
+     "preorden": false,
+     "stock": 60,
+     "url": "https://terzimayorista.com.uy/p/vestido-ym8729/537/578"
+    }
+   ]
+  },
   {
    "titulo": "Conjunto 66545",
    "url": "https://terzimayorista.com.uy/p/conjunto-66545/524/565",
@@ -1517,36 +1547,6 @@
      "preorden": false,
      "stock": 48,
      "url": "https://terzimayorista.com.uy/p/palazzo-k8-381/515/556"
-    }
-   ]
-  },
-  {
-   "titulo": "Vestido YM8729",
-   "url": "https://terzimayorista.com.uy/p/vestido-ym8729/537/578",
-   "marca": "Terzimayorista",
-   "categorias": [
-    "Catalogo",
-    "vestidos"
-   ],
-   "descripcion": "Vestido YM8729",
-   "caracteristicas": {},
-   "precio_desde": 790.0,
-   "moneda": "UYU",
-   "disponible": true,
-   "imagenes": [
-    "https://cfluna.com/terzimayorista.com.uy/cdn/files/tmp/compressed/normal/zplsk8z8162ziwb3sbid.png",
-    "https://cfluna.com/terzimayorista.com.uy/cdn/files/tmp/compressed/normal/krhxiahcio6i2fwdhl1m.png"
-   ],
-   "variantes": [
-    {
-     "sku": "WXJU2",
-     "opciones": {},
-     "precio": 790.0,
-     "precio_anterior": 0.0,
-     "disponible": true,
-     "preorden": false,
-     "stock": 60,
-     "url": "https://terzimayorista.com.uy/p/vestido-ym8729/537/578"
     }
    ]
   },
