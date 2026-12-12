@@ -1,8 +1,8 @@
 {
  "tienda": "Diamond Computacion",
  "url": "https://www.diamondcomputacion.com.ar",
- "generado": "2026-12-12T19:37:11+00:00",
- "total": 1528,
+ "generado": "2026-12-12T21:30:29+00:00",
+ "total": 1519,
  "productos": [
   {
    "titulo": "Carry Disk Netmak NM-CASEAL 2.5\" SATA",
@@ -400,7 +400,7 @@
      "sku": "6948391203218",
      "opciones": {
       "Color": "Negro",
-      "stockensucursal": "0"
+      "stockensucursal": "1"
      },
      "precio": 59900.0,
      "precio_anterior": null,
@@ -1724,7 +1724,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 99999,
      "url": "https://www.diamondcomputacion.com.ar/memoria-ram-ddr4-3200mhz-kingston/p?skuId=560"
     },
     {
@@ -3111,7 +3111,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/cooler-redragon-cc-1013/p?skuId=1801"
     }
    ]
@@ -3352,7 +3352,7 @@
       "Capacidad": "2TB",
       "stockensucursal": "0"
      },
-     "precio": 629900.0,
+     "precio": 670500.0,
      "precio_anterior": null,
      "disponible": false,
      "preorden": false,
@@ -5810,51 +5810,6 @@
      "preorden": false,
      "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/xtech-xth-500/p?skuId=3880"
-    }
-   ]
-  },
-  {
-   "titulo": "Parlante Bluetooth Genius SP-915BT 5 W",
-   "url": "https://www.diamondcomputacion.com.ar/genius-sp-915bt/p",
-   "marca": "Genius",
-   "categorias": [
-    "Accesorios Celulares",
-    "Parlantes"
-   ],
-   "descripcion": "Parlante portátil Genius SP-915BT con conexión Bluetooth, potencia de 5 W, iluminación RGB, micrófono integrado y batería recargable mediante un puerto USB-C.\n\nPotencia de 5 W y hasta 6 horas de reproducción.\n\nBluetooth 5.3, iluminación RGB y micrófono incorporado.\n\nBatería recargable por USB-C. Incluye cable de carga.",
-   "caracteristicas": {
-    "Accesorios incluidos": "Cable de carga USB-C",
-    "Alimentación": "Batería integrada",
-    "Autonomía (h)": "6",
-    "Canales de audio": "1.0",
-    "Forma de conexión inalámbrica": "Bluetooth",
-    "Iluminación LED": "RGB",
-    "Micrófono incluido": "Sí",
-    "Portátil": "Sí",
-    "Potencia RMS (W)": "5",
-    "Puerto de carga": "USB-C",
-    "Versión de Bluetooth": "5.3",
-    "stockensucursal": "1",
-    "IVA": "21%"
-   },
-   "precio_desde": 17300.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/170814/sku3879foto01.png?v=639324213698700000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/170815/sku3879foto02.png?v=639324213734570000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/170816/sku3879foto03.png?v=639324213787700000"
-   ],
-   "variantes": [
-    {
-     "sku": "31730052401",
-     "opciones": {},
-     "precio": 17300.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://www.diamondcomputacion.com.ar/genius-sp-915bt/p?skuId=3879"
     }
    ]
   },
@@ -17996,7 +17951,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/fuente-msi-a550bn-550w-80-bronze/p?skuId=3395"
     }
    ]
@@ -21005,48 +20960,6 @@
    ]
   },
   {
-   "titulo": "Cámara de Seguridad Imou Ranger Dual IPC-S2XP-6M0WED 3+3MP",
-   "url": "https://www.diamondcomputacion.com.ar/camara-de-seguridad-imou-ranger-dual-ipc-s2xp-6m0wed-3-3mp/p",
-   "marca": "Imou",
-   "categorias": [
-    "Conectividad",
-    "Cámaras de seguridad"
-   ],
-   "descripcion": "Imou Ranger Dual IPC-S2XP-6M0WED 3+3MP registra video en resolución 3MP (2304x 1296).\n\nSe conecta mediante Wi-Fi.\n\nMarca Imou\n\nModelo Ranger Dual IPC-S2XP-6M0WED 3+3MP\n\nResolución 3MP (2304x 1296)\n\nConectividad Wi-Fi\n\nAlimentación 5 V DC / 1.5 A\n\nAlmacenamiento microSD hasta 512 GB\n\nVisión nocturna 15 m(49ft)",
-   "caracteristicas": {
-    "Uso": "Interior",
-    "Resolución": "3MP (2304x 1296)",
-    "Lente": "3.6 mm",
-    "Ángulo de visión": "84°(H), 45°(V),101°(D)",
-    "Visión nocturna": "15 m(49ft)",
-    "Audio": "Bidireccional",
-    "Detección de movimiento": "Sí",
-    "Almacenamiento": "microSD hasta 512GB",
-    "Conectividad": "Wi-Fi",
-    "Alimentación": "5 V DC / 1.5 A",
-    "IVA": "21%",
-    "stockensucursal": "0"
-   },
-   "precio_desde": 58000.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169049/6976391037014_1.png?v=639234557481000000"
-   ],
-   "variantes": [
-    {
-     "sku": "6976391037014",
-     "opciones": {},
-     "precio": 58000.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 10,
-     "url": "https://www.diamondcomputacion.com.ar/camara-de-seguridad-imou-ranger-dual-ipc-s2xp-6m0wed-3-3mp/p?skuId=3273"
-    }
-   ]
-  },
-  {
    "titulo": "Fuente MSI MAG 500W A500DN 80+ White",
    "url": "https://www.diamondcomputacion.com.ar/fuente-msi-mag-500w-a500dn-80-white/p",
    "marca": "MSI",
@@ -22483,6 +22396,48 @@
      "preorden": false,
      "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/auricular-x-tech-gamer-xth564-rosa/p?skuId=3212"
+    }
+   ]
+  },
+  {
+   "titulo": "Cámara de Seguridad Imou Ranger Dual IPC-S2XP-6M0WED 3+3MP",
+   "url": "https://www.diamondcomputacion.com.ar/camara-de-seguridad-imou-ranger-dual-ipc-s2xp-6m0wed-3-3mp/p",
+   "marca": "Imou",
+   "categorias": [
+    "Conectividad",
+    "Cámaras de seguridad"
+   ],
+   "descripcion": "Imou Ranger Dual IPC-S2XP-6M0WED 3+3MP registra video en resolución 3MP (2304x 1296).\n\nSe conecta mediante Wi-Fi.\n\nMarca Imou\n\nModelo Ranger Dual IPC-S2XP-6M0WED 3+3MP\n\nResolución 3MP (2304x 1296)\n\nConectividad Wi-Fi\n\nAlimentación 5 V DC / 1.5 A\n\nAlmacenamiento microSD hasta 512 GB\n\nVisión nocturna 15 m(49ft)",
+   "caracteristicas": {
+    "Uso": "Interior",
+    "Resolución": "3MP (2304x 1296)",
+    "Lente": "3.6 mm",
+    "Ángulo de visión": "84°(H), 45°(V),101°(D)",
+    "Visión nocturna": "15 m(49ft)",
+    "Audio": "Bidireccional",
+    "Detección de movimiento": "Sí",
+    "Almacenamiento": "microSD hasta 512GB",
+    "Conectividad": "Wi-Fi",
+    "Alimentación": "5 V DC / 1.5 A",
+    "IVA": "21%",
+    "stockensucursal": "0"
+   },
+   "precio_desde": 58000.0,
+   "moneda": "ARS",
+   "disponible": false,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169049/6976391037014_1.png?v=639234557481000000"
+   ],
+   "variantes": [
+    {
+     "sku": "6976391037014",
+     "opciones": {},
+     "precio": 58000.0,
+     "precio_anterior": null,
+     "disponible": false,
+     "preorden": false,
+     "stock": 0,
+     "url": "https://www.diamondcomputacion.com.ar/camara-de-seguridad-imou-ranger-dual-ipc-s2xp-6m0wed-3-3mp/p?skuId=3273"
     }
    ]
   },
@@ -27273,7 +27228,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/ram-16gb-ddr5-5600mhz-adata-sodimm/p?skuId=2994"
     }
    ]
@@ -30781,98 +30736,6 @@
    ]
   },
   {
-   "titulo": "Escritorio Gamer Raptor Glow Station SE RGB",
-   "url": "https://www.diamondcomputacion.com.ar/escritorio-gamer-raptor-glow-station-se-rgb/p",
-   "marca": "Raptor",
-   "categorias": [
-    "Sillas y Escritorios",
-    "Escritorios"
-   ],
-   "descripcion": "Escritorio Gamer Raptor Glow Station SE RGB. La superficie o estructura usa madera mdf. Mide 120 x 60 x 75 cm.\n\nMarca Raptor\n\nMedidas 120 x 60 x 75 cm\n\nMaterial de la tapa Madera MDF\n\nMaterial de la estructura Metal\n\nPasacables Sí\n\nRegulación de altura No\n\nSoporte para monitor No",
-   "caracteristicas": {
-    "Tipo de escritorio": "Gamer",
-    "Material de la tapa": "Madera MDF",
-    "Material de la estructura": "Metal",
-    "Color": "Negro",
-    "Medidas": "120 x 60 x 75 cm",
-    "Peso": "15 kg",
-    "IVA": "21%",
-    "Pasacables": "Sí",
-    "Soporte para monitor": "No",
-    "Soporte para CPU": "No",
-    "Gancho para auriculares": "Sí",
-    "Iluminación RGB": "Sí",
-    "Regulación de altura": "No",
-    "stockensucursal": "0"
-   },
-   "precio_desde": 149100.0,
-   "moneda": "ARS",
-   "disponible": false,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167076/0000000000418176000351252RAP-ESC-SE-RGB-005---1-.jpg?v=639172308177670000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167077/0000000000418176000251252RAP-ESC-SE-RGB-005---2-.jpg?v=639172308178030000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167078/0000000000418176000151251RAP-ESC-SE-RGB-005---3-.jpg?v=639172308178070000"
-   ],
-   "variantes": [
-    {
-     "sku": "418176",
-     "opciones": {},
-     "precio": 149100.0,
-     "precio_anterior": null,
-     "disponible": false,
-     "preorden": false,
-     "stock": 0,
-     "url": "https://www.diamondcomputacion.com.ar/escritorio-gamer-raptor-glow-station-se-rgb/p?skuId=2812"
-    }
-   ]
-  },
-  {
-   "titulo": "Escritorio Gamer Raptor Glow Station RGB",
-   "url": "https://www.diamondcomputacion.com.ar/escritorio-gamer-raptor-glow-station-rgb/p",
-   "marca": "Raptor",
-   "categorias": [
-    "Sillas y Escritorios",
-    "Escritorios"
-   ],
-   "descripcion": "Escritorio Gamer Raptor Glow Station RGB. La superficie o estructura usa madera mdf. Mide 120 x 60 x 75 cm.\n\nMarca Raptor\n\nMedidas 120 x 60 x 75 cm\n\nMaterial de la tapa Madera MDF\n\nMaterial de la estructura Metal\n\nPasacables Sí\n\nRegulación de altura No\n\nSoporte para monitor No",
-   "caracteristicas": {
-    "Tipo de escritorio": "Gamer",
-    "Material de la tapa": "Madera MDF",
-    "Material de la estructura": "Metal",
-    "Color": "Negro",
-    "Medidas": "120 x 60 x 75 cm",
-    "Peso": "15 kg",
-    "IVA": "21%",
-    "Pasacables": "Sí",
-    "Soporte para monitor": "No",
-    "Soporte para CPU": "No",
-    "Gancho para auriculares": "Sí",
-    "Iluminación RGB": "Sí",
-    "Regulación de altura": "No",
-    "stockensucursal": "0"
-   },
-   "precio_desde": 418600.0,
-   "moneda": "ARS",
-   "disponible": false,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167079/000000000041817753015RAP-ESC-SE-RGB-005---1-.jpg?v=639172309276970000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167080/0000000000418177000253100RAP-ESC-SE-RGB-005---3-.jpg?v=639172309276970000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167081/0000000000418177000353100RAP-ESC-SE-RGB-005---2-.jpg?v=639172309276970000"
-   ],
-   "variantes": [
-    {
-     "sku": "418177",
-     "opciones": {},
-     "precio": 418600.0,
-     "precio_anterior": null,
-     "disponible": false,
-     "preorden": false,
-     "stock": 0,
-     "url": "https://www.diamondcomputacion.com.ar/escritorio-gamer-raptor-glow-station-rgb/p?skuId=2803"
-    }
-   ]
-  },
-  {
    "titulo": "Teclado Redragon Eisa K686WGB Mecánico Wireless RGB Blanco",
    "url": "https://www.diamondcomputacion.com.ar/teclado-redragon-eisa-k686wgb-rgb-max-wireless-ing/p",
    "marca": "Redragon",
@@ -32165,7 +32028,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 99999,
      "url": "https://www.diamondcomputacion.com.ar/mochila-156-x-tech-xtb-221-gris/p?skuId=2720"
     }
    ]
@@ -33723,7 +33586,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/cargador-de-220v-a-usb-2a-noga-nga-520/p?skuId=2647"
     }
    ]
@@ -34276,7 +34139,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/cargador-celular-netmak-usb-c-con-cable/p?skuId=2625"
     }
    ]
@@ -36551,7 +36414,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/mouse-logitech-m280-wireless/p?skuId=2510"
     },
     {
@@ -38661,7 +38524,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/microfono-netmak-dinamico-black-nm-mc7/p?skuId=2418"
     }
    ]
@@ -40386,7 +40249,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 99999,
      "url": "https://www.diamondcomputacion.com.ar/aire-comprimido-gtc-adg-001/p?skuId=2341"
     }
    ]
@@ -49133,7 +48996,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/mouse-genius-nx-7015-inalambrico/p?skuId=1922"
     },
     {
@@ -51396,7 +51259,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/placa-de-video-msi-rtx-3050-ventus-2x-6gb-oc/p?skuId=1725"
     }
    ]
@@ -53368,44 +53231,6 @@
    ]
   },
   {
-   "titulo": "Kit INTCO Inal. RDKM-700 Teclado y Mouse",
-   "url": "https://www.diamondcomputacion.com.ar/teclado-y-mouse-intco-inal-rdkm-700/p",
-   "marca": "Genérico",
-   "categorias": [
-    "Perifericos",
-    "Kits"
-   ],
-   "descripcion": "Dejá el escritorio más despejado con el Kit INTCO Inal. RDKM-700 Teclado y Mouse. El combo trae teclado y mouse con conexión inalámbrica.\n\nKit INTCO Inal. RDKM-700 Teclado y Mouse incluye un teclado de escritorio y un mouse óptico de 1.000 DPI.\n\nEl teclado tiene distribución en español.\n\nComponentes teclado y mouse\n\nResolución del mouse 1000 DPI\n\nConexión Inalámbrica de 2,4 GHz\n\nIdioma del teclado Español",
-   "caracteristicas": {
-    "Componentes incluidos y cantidad": "Teclado: 1\nMouse: 1",
-    "Conexión de cada componente": "Teclado: RF 2,4 GHz\nMouse: RF 2,4 GHz",
-    "Mouse / Resolución (DPI)": "1000",
-    "Teclado / Idioma": "Español",
-    "IVA": "10.5",
-    "stockensucursal": "1"
-   },
-   "precio_desde": 12200.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/168500/IntCo Kit Teclado y Mouse Inalambrico RDKM-700 1 -1-.jpg?v=639180835154870000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/168501/IntCo Kit Teclado y Mouse Inalambrico RDKM-700 2 -1-.jpg?v=639180835155170000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/168502/IntCo Kit Teclado y Mouse Inalambrico RDKM-700 3 -1-.jpg?v=639180835155330000"
-   ],
-   "variantes": [
-    {
-     "sku": "70020240",
-     "opciones": {},
-     "precio": 12200.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://www.diamondcomputacion.com.ar/teclado-y-mouse-intco-inal-rdkm-700/p?skuId=1594"
-    }
-   ]
-  },
-  {
    "titulo": "Kit INTCO RDKM-906 Rosa Teclado y Mouse Bluetooth Rosa",
    "url": "https://www.diamondcomputacion.com.ar/teclado-y-mouse-intco-bluetooth-rdkm-906-pink/p",
    "marca": "Genérico",
@@ -54038,7 +53863,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 99999,
      "url": "https://www.diamondcomputacion.com.ar/pendrive-hiksemi-m200r/p?skuId=3362"
     },
     {
@@ -61989,263 +61814,6 @@
    ]
   },
   {
-   "titulo": "Cartucho Epson T206220 Cyan",
-   "url": "https://www.diamondcomputacion.com.ar/cartucho-epson-t206220-cyan/p",
-   "marca": "Epson",
-   "categorias": [
-    "Insumos Originales",
-    "Cartuchos Originales"
-   ],
-   "descripcion": "Epson T206220 Cyan. Viene en color cian.\n\nMarca Epson\n\nModelo T206220 Cyan\n\nColor Cian",
-   "caracteristicas": {
-    "IVA": "10.5%",
-    "Color": "Cian"
-   },
-   "precio_desde": 28100.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/159098/206220_1.jpg?v=638176995929630000"
-   ],
-   "variantes": [
-    {
-     "sku": "206220",
-     "opciones": {
-      "stockensucursal": "0"
-     },
-     "precio": 28100.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 10,
-     "url": "https://www.diamondcomputacion.com.ar/cartucho-epson-t206220-cyan/p?skuId=846"
-    }
-   ]
-  },
-  {
-   "titulo": "Cartucho Alternativo HP 950 / 951 XL",
-   "url": "https://www.diamondcomputacion.com.ar/cartucho-alternativo-hp-950-951-xl/p",
-   "marca": "Genérico",
-   "categorias": [
-    "Insumos Alternativos",
-    "Cartuchos Alternativos"
-   ],
-   "descripcion": "Cartucho Alternativo HP 950 / 951 XL es un cartucho de tinta alternativo con referencia 950 / 951.\n\nEstá destinado a impresoras HP que utilizan esa referencia.\n\nCompatible con HP\n\nReferencia del consumible 950 / 951\n\nVariantes\n\nColores · Negro, Amarillo, Cian, Magenta",
-   "caracteristicas": {
-    "IVA": "10.5%",
-    "Compatible con": "HP"
-   },
-   "precio_desde": 7200.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/168718/cartucho_negro_transparente.png?v=639203381096300000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/168717/cartucho_amarillo_transparente.png?v=639203380979230000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/168735/cartucho_cian_transparente.png?v=639203385920930000"
-   ],
-   "variantes": [
-    {
-     "sku": "6920620009242",
-     "opciones": {
-      "Color": "Negro",
-      "stockensucursal": "0"
-     },
-     "precio": 8300.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 100,
-     "url": "https://www.diamondcomputacion.com.ar/cartucho-alternativo-hp-950-951-xl/p?skuId=837"
-    },
-    {
-     "sku": "6920620009273",
-     "opciones": {
-      "Color": "Amarillo",
-      "stockensucursal": "0"
-     },
-     "precio": 7900.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 10,
-     "url": "https://www.diamondcomputacion.com.ar/cartucho-alternativo-hp-950-951-xl/p?skuId=838"
-    },
-    {
-     "sku": "6920620009259",
-     "opciones": {
-      "Color": "Cian",
-      "stockensucursal": "0"
-     },
-     "precio": 7900.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 10,
-     "url": "https://www.diamondcomputacion.com.ar/cartucho-alternativo-hp-950-951-xl/p?skuId=839"
-    },
-    {
-     "sku": "6920620009266",
-     "opciones": {
-      "Color": "Magenta",
-      "stockensucursal": "0"
-     },
-     "precio": 7200.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 100,
-     "url": "https://www.diamondcomputacion.com.ar/cartucho-alternativo-hp-950-951-xl/p?skuId=840"
-    }
-   ]
-  },
-  {
-   "titulo": "Cartucho alternativo HP 93 / 95",
-   "url": "https://www.diamondcomputacion.com.ar/cartucho-alternativo-hp-93-95/p",
-   "marca": "Genérico",
-   "categorias": [
-    "Insumos Alternativos",
-    "Cartuchos Alternativos"
-   ],
-   "descripcion": "Cartucho alternativo HP 93 / 95 es un cartucho de tinta alternativo con referencia 93 / 95.\n\nEstá destinado a impresoras HP que utilizan esa referencia.\n\nCompatible con HP\n\nReferencia del consumible 93 / 95\n\nVariantes\n\nColores · Tricolor, Tricolor (XL)",
-   "caracteristicas": {
-    "IVA": "10.5%",
-    "Compatible con": "HP"
-   },
-   "precio_desde": 11200.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/168720/04_cartucho_tricolor_transparente.png?v=639203381332400000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/168719/04_cartucho_tricolor_transparente.png?v=639203381221100000"
-   ],
-   "variantes": [
-    {
-     "sku": "11193",
-     "opciones": {
-      "Color": "Tricolor",
-      "stockensucursal": "0"
-     },
-     "precio": 37800.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 10,
-     "url": "https://www.diamondcomputacion.com.ar/cartucho-alternativo-hp-93-95/p?skuId=835"
-    },
-    {
-     "sku": "11195",
-     "opciones": {
-      "Color": "Tricolor (XL)",
-      "stockensucursal": "0"
-     },
-     "precio": 11200.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 10,
-     "url": "https://www.diamondcomputacion.com.ar/cartucho-alternativo-hp-93-95/p?skuId=836"
-    }
-   ]
-  },
-  {
-   "titulo": "Cartucho Alternativo HP 920 XL",
-   "url": "https://www.diamondcomputacion.com.ar/cartucho-alternativo-hp-920-xl/p",
-   "marca": "Genérico",
-   "categorias": [
-    "Insumos Alternativos",
-    "Cartuchos Alternativos"
-   ],
-   "descripcion": "Cartucho Alternativo HP 920 XL es un cartucho de tinta alternativo con referencia 920 XL.\n\nEstá destinado a impresoras HP que utilizan esa referencia.\n\nCompatible con HP\n\nReferencia del consumible 920 XL\n\nVariantes\n\nColores · Amarillo, Magenta",
-   "caracteristicas": {
-    "IVA": "10.5%",
-    "Compatible con": "HP"
-   },
-   "precio_desde": 4000.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/168722/cartucho_amarillo_transparente.png?v=639203381617500000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/168721/cartucho_magenta_transparente.png?v=639203381477900000"
-   ],
-   "variantes": [
-    {
-     "sku": "898512222",
-     "opciones": {
-      "Color": "Amarillo",
-      "stockensucursal": "0"
-     },
-     "precio": 4100.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://www.diamondcomputacion.com.ar/cartucho-alternativo-hp-920-xl/p?skuId=833"
-    },
-    {
-     "sku": "212321544441",
-     "opciones": {
-      "Color": "Magenta",
-      "stockensucursal": "0"
-     },
-     "precio": 4000.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://www.diamondcomputacion.com.ar/cartucho-alternativo-hp-920-xl/p?skuId=834"
-    }
-   ]
-  },
-  {
-   "titulo": "Cartucho alternativo HP 74 / 75 XL",
-   "url": "https://www.diamondcomputacion.com.ar/cartucho-alternativo-hp-74-75-xl/p",
-   "marca": "Genérico",
-   "categorias": [
-    "Insumos Alternativos",
-    "Cartuchos Alternativos"
-   ],
-   "descripcion": "Cartucho alternativo HP 74 / 75 XL es un cartucho de tinta alternativo con referencia 74 / 75.\n\nEstá destinado a impresoras HP que utilizan esa referencia.\n\nCompatible con HP\n\nReferencia del consumible 74 / 75\n\nVariantes\n\nColores · Negro, Tricolor",
-   "caracteristicas": {
-    "IVA": "10.5%",
-    "Compatible con": "HP"
-   },
-   "precio_desde": 39600.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/168726/cartucho_negro_transparente.png?v=639203383602430000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/168725/cartucho_negro_transparente.png?v=639203383465300000"
-   ],
-   "variantes": [
-    {
-     "sku": "29774",
-     "opciones": {
-      "Color": "Negro",
-      "stockensucursal": "0"
-     },
-     "precio": 39700.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 100,
-     "url": "https://www.diamondcomputacion.com.ar/cartucho-alternativo-hp-74-75-xl/p?skuId=829"
-    },
-    {
-     "sku": "29775",
-     "opciones": {
-      "Color": "Tricolor",
-      "stockensucursal": "0"
-     },
-     "precio": 39600.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://www.diamondcomputacion.com.ar/cartucho-alternativo-hp-74-75-xl/p?skuId=830"
-    }
-   ]
-  },
-  {
    "titulo": "Cartucho Alternativo HP 675C",
    "url": "https://www.diamondcomputacion.com.ar/cartucho-alt-hp-675c/p",
    "marca": "Genérico",
@@ -62528,7 +62096,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/cartucho-alternativo-hp-122-xl/p?skuId=815"
     },
     {
@@ -64526,7 +64094,7 @@
       "Capacidad": "64GB Verde neón",
       "stockensucursal": "0"
      },
-     "precio": 10400.0,
+     "precio": 11300.0,
      "precio_anterior": null,
      "disponible": false,
      "preorden": false,
@@ -64755,7 +64323,7 @@
     "Cantidad de botones": "3",
     "Peso": "85 g"
    },
-   "precio_desde": 5700.0,
+   "precio_desde": 6100.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -64809,7 +64377,7 @@
       "Color": "Negro",
       "stockensucursal": "0"
      },
-     "precio": 5700.0,
+     "precio": 6100.0,
      "precio_anterior": null,
      "disponible": false,
      "preorden": false,
