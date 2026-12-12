@@ -1,7 +1,7 @@
 {
  "tienda": "Diamond Computacion",
  "url": "https://www.diamondcomputacion.com.ar",
- "generado": "2026-12-12T15:27:59+00:00",
+ "generado": "2026-12-12T17:29:53+00:00",
  "total": 1528,
  "productos": [
   {
@@ -173,7 +173,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/tinta-epson-504/p?skuId=791"
     },
     {
@@ -186,7 +186,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/tinta-epson-504/p?skuId=792"
     },
     {
@@ -199,7 +199,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/tinta-epson-504/p?skuId=793"
     }
    ]
@@ -19170,7 +19170,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/impresora-canon-pixma-g3110-multifuncion-sistema-continuo/p?skuId=3351"
     }
    ]
@@ -30836,40 +30836,6 @@
    ]
   },
   {
-   "titulo": "Adaptador HDMI A 3 RCA",
-   "url": "https://www.diamondcomputacion.com.ar/adaptador-hdmi-a-3-rca/p",
-   "marca": "Genérico",
-   "categorias": [
-    "Conectividad",
-    "Adaptadores"
-   ],
-   "descripcion": "Genérico Mini HDMI2AV convierte una señal HDMI a video compuesto con audio estéreo para conectar un equipo actual a una pantalla con entradas RCA analógicas.\n\nEl conector amarillo lleva el video. Los conectores blanco y rojo llevan el audio izquierdo y derecho.\n\nMarca Genérico\n\nModelo Mini HDMI2AV\n\nEntrada HDMI\n\nSalida Video compuesto y audio estéreo por 3 RCA\n\nSentido de conversión HDMI hacia RCA",
-   "caracteristicas": {
-    "IVA": "21%",
-    "stockensucursal": "0"
-   },
-   "precio_desde": 7600.0,
-   "moneda": "ARS",
-   "disponible": false,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167341/conversor-de-video-hdmi-a-rca.jpg?v=639116914095600000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167342/conversor-de-video-hdmi-a-rca--1-.jpg?v=639116914141730000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167343/conversor-de-video-hdmi-a-rca--2-.jpg?v=639116914142370000"
-   ],
-   "variantes": [
-    {
-     "sku": "90315487",
-     "opciones": {},
-     "precio": 7600.0,
-     "precio_anterior": null,
-     "disponible": false,
-     "preorden": false,
-     "stock": 0,
-     "url": "https://www.diamondcomputacion.com.ar/adaptador-hdmi-a-3-rca/p?skuId=2889"
-    }
-   ]
-  },
-  {
    "titulo": "Switch TP-Link TL-SF1024D 24 Puertos Fast Ethernet",
    "url": "https://www.diamondcomputacion.com.ar/switch-tp-link-tl-sf1024d-switch-de-mesa-fast/p",
    "marca": "TP-Link",
@@ -37194,7 +37160,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/placa-de-red-d-link-pci-e-dwa-548-wifi4-n300-2-ant/p?skuId=2489"
     }
    ]
@@ -49164,7 +49130,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/mouse-genius-nx-7015-inalambrico/p?skuId=1922"
     },
     {
@@ -64534,7 +64500,7 @@
       "Capacidad": "32GB Negro",
       "stockensucursal": "0"
      },
-     "precio": 12300.0,
+     "precio": 11300.0,
      "precio_anterior": null,
      "disponible": false,
      "preorden": false,
@@ -64560,7 +64526,7 @@
       "Capacidad": "64GB Verde neón",
       "stockensucursal": "0"
      },
-     "precio": 11300.0,
+     "precio": 10400.0,
      "precio_anterior": null,
      "disponible": false,
      "preorden": false,
@@ -65868,7 +65834,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/impresora-multifuncion-hp-smart-tank-530/p?skuId=474"
     }
    ]
@@ -66602,6 +66568,53 @@
      "preorden": false,
      "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/monitor-hikvision-dsd5022qeb-22-led-full-hd-60hz-5ms/p?skuId=385"
+    }
+   ]
+  },
+  {
+   "titulo": "Monitor Philips 193V5LHSB2/55 19\" HD",
+   "url": "https://www.diamondcomputacion.com.ar/monitor-philips-193v5lhsb255-19-lcd-hd-60hz-5ms/p",
+   "marca": "Philips",
+   "categorias": [
+    "Monitores",
+    "Monitores de Oficina"
+   ],
+   "descripcion": "Trabajá con documentos y mirá videos en el Philips 193V5LHSB2/55. Tiene una pantalla LCD de 19 pulgadas con resolución HD.\n\nPhilips 193V5LHSB2/55 combina una pantalla de 19 pulgadas con resolución HD.\n\nLa frecuencia de actualización es de 60 Hz.\n\nMarca Philips\n\nModelo 193V5LHSB2/55\n\nPulgadas 19 pulgadas\n\nResolución HD\n\nPanel LCD\n\nTasa de refresco 60 Hz\n\nTiempo de respuesta 1 ms\n\nHDMI 1\n\nMontaje VESA 100 x 100 mm (M4 x 10 mm)",
+   "caracteristicas": {
+    "Tipo": "Plano",
+    "Relación de aspecto": "16:9",
+    "Panel": "LCD",
+    "Tiempo de respuesta": "1 ms",
+    "Resolución": "HD",
+    "Tasa de refresco": "60 Hz",
+    "Pulgadas": "19 pulgadas",
+    "IVA": "21%",
+    "HDMI": "1",
+    "VGA": "1",
+    "Jack 3.5mm": "No",
+    "Ethernet": "No",
+    "Montaje VESA": "100 x 100 mm (M4 x 10 mm)"
+   },
+   "precio_desde": 159900.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/156863/27341_2.jpg?v=638069061305000000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/156864/27341_3.jpg?v=639168753878700000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/156865/27341_4.jpg?v=639168753878870000"
+   ],
+   "variantes": [
+    {
+     "sku": "27341",
+     "opciones": {
+      "stockensucursal": "0"
+     },
+     "precio": 159900.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 1,
+     "url": "https://www.diamondcomputacion.com.ar/monitor-philips-193v5lhsb255-19-lcd-hd-60hz-5ms/p?skuId=368"
     }
    ]
   },
