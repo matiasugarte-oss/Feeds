@@ -12414,7 +12414,7 @@ Características:
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/steps.png?v=1792412371</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/info_fa7ef0e8-1386-4123-b910-70d5a644f172.png?v=1792412477</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo4_ac14d621-d601-4728-a73e-e1f4306ae607.png?v=1792412371</g:additional_image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>990.00 UYU</g:price>
       <g:brand>Grato Home Deco (0.0 Unidades - 0,00 $)</g:brand>
       <g:mpn>1591-1</g:mpn>
@@ -105584,7 +105584,7 @@ El maletero desordenado no es mala suerte — es lo que pasa cuando no tenés d�
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/d208a337-4432-40bb-b944-902f2cd77602.png?v=1785255318</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/b57bc148-bceb-4d1b-8622-9b84744a6089.png?v=1785255319</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/3_c2657145-faf9-4b4b-9ddb-9ed6f1b56f59.jpg?v=1784552179</g:additional_image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>790.00 UYU</g:price>
       <g:sale_price>590.00 UYU</g:sale_price>
       <g:brand>MilGenial Uruguay</g:brand>
@@ -121404,38 +121404,80 @@ Características:
     </item>
     <item>
       <g:id>1144-2</g:id>
-      <g:title>Tren Didáctico Domino con Música y Piezas - 200 Piezas</g:title>
-      <g:description>Cautiva toda la atención de los peques 🤩.
+      <g:title>Tren Didáctico Domino con Música y Piezas - 100 Piezas</g:title>
+      <g:description>.mg-tren-domino {
 
-Construye caminos de domino para luego tirarlos y volver a empezar ¡A los niños les encanta!
+--mg-green: #0D8B48;
 
-Especificaciones:.
+--mg-dark: #222222;
 
-✅ Incluye 200 piezas
+--mg-gray: #555555; width: 100%; max-width: 850px; margin: 0 auto; padding: 38px 16px 48px; box-sizing: border-box; font-family: 'Fredoka', sans-serif; text-align: center; color: var(--mg-dark);
 
-✅ Fácil de usar
+}
 
-✅ Requiere 2 pilas AA
+.mg-tren-domino h2,
 
-✅ Incluye sonidos y musica
+.mg-tren-domino h3 { font-family: 'Fredoka', sans-serif; font-weight: 600; letter-spacing: -0.5px; line-height: 1.15; color: var(--mg-dark); margin: 0 0 20px; text-transform: none;
 
-¿Por qué el tren es tan entretenido para los niños?.
+.mg-tren-domino p { max-width: 670px; margin: 0 auto; font-family: 'Fredoka', sans-serif; font-size: 18px; font-weight: 400; line-height: 1.65; color: var(--mg-gray);
 
-Porque les sorprende ver como el tren va dejando atrás el camino de piezas de domino. Para ellos es muy satisfactorio armar y desarmar, por eso cuando se tiran todas las piezas les encanta.
+.mg-tren-domino p + p { margin-top: 16px;
 
-☑️ Ideal para padres-hijos.</g:description>
+.mg-tren-domino.mg-animation { width: 100%; max-width: 600px; margin: 28px auto 0; overflow: hidden; border-radius: 18px;
+
+.mg-tren-domino.mg-animation img { display: block; width: 100%; height: auto; margin: 0; border: 0; border-radius: inherit;
+
+.mg-tren-domino.mg-animation { margin-top: 24px; border-radius: 14px;
+
+Pequeñas fichas.
+
+Grandes aventuras.
+
+Dejá que su imaginación marque el camino.
+
+El Tren Didáctico Dominó coloca automáticamente las fichas mientras avanza, creando recorridos que los pequeños pueden derribar y volver a construir.
+
+El tren hace el trabajo.
+
+Ellos ponen la imaginación.
+
+Cargá las fichas, poné el tren en marcha y mirá cómo construye su propio recorrido.
+
+Empujá la primera ficha y que comience la diversión.
+
+Menos pantallas.
+
+Más creatividad.
+
+Una forma diferente de entretenerse y descubrir cómo una pequeña acción puede desencadenar una gran reacción.
+
+La diversión también se comparte.
+
+Creen recorridos juntos, inventen nuevos desafíos y disfruten de esos pequeños momentos que se convierten en grandes recuerdos.
+
+Características:
+- @import url('https: //fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600&amp;display=swap')
+- .mg-tren-domino * { box-sizing: border-box
+- .mg-tren-domino.mg-section { margin: 0 auto 48px
+- .mg-tren-domino.mg-section: last-child { margin-bottom: 0
+- .mg-tren-domino h2 { font-size: clamp(32px, 5vw, 46px)
+- .mg-tren-domino h3 { font-size: clamp(26px, 4vw, 36px); font-weight: 500
+- .mg-tren-domino.mg-highlight { color: var(--mg-green)
+- .mg-tren-domino strong { font-weight: 500; color: var(--mg-dark)
+- .mg-tren-domino.mg-subtitle { font-size: 21px; font-weight: 500; color: var(--mg-dark); margin-bottom: 16px
+- .mg-tren-domino.mg-final { background: #F5F6F5; border-radius: 20px; padding: 40px 30px
+- @media screen and (max-width: 600px) {
+- .mg-tren-domino { padding: 38px 16px 48px
+- .mg-tren-domino h3 { margin-bottom: 16px
+- .mg-tren-domino p { font-size: 17px; line-height: 1.6
+- .mg-tren-domino.mg-final { padding: 30px 18px; border-radius: 16px</g:description>
       <g:link>https://milgenialuruguay.com/products/tren-didactico-domino-con-musica-y-piezas?variant=50244930011450</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/tren2.webp?v=1731772675</g:image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/tren-bloques-domino-con-accesorios-tren-bloques-domino-con-accesorios_1_644972a9-d911-452c-917f-0f2dc09c150a.webp?v=1752347029</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/photo_2023-10-16_11-19-15_jpg_4ef09b34-7fe2-4e02-9cf8-833034da9e35.webp?v=1752347029</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/tren-bloques-domino-con-accesorios-tren-bloques-domino-con-accesorios_310183cd-e198-462b-9603-6bc1a28f1482.webp?v=1752347029</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/DJ-018B_e41ddafe-58bb-4372-95aa-93c669b3e75f.webp?v=1752347029</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/tren-bloques-domino-con-accesorios-tren-bloques-domino-con-accesorios_1.webp?v=1732303814</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/trendidactico.webp?v=1731772570</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/photo_2023-10-16_11-19-15_jpg.webp?v=1732303814</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/tren-bloques-domino-con-accesorios-tren-bloques-domino-con-accesorios.webp?v=1732303814</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/DJ-018B.webp?v=1732303814</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/DJ-018C_2a9d8259-7ddd-43b3-9ec9-458749e8a486.webp?v=1752347029</g:additional_image_link>
+      <g:image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/portada_f2e1ef92-d95a-4cc6-9667-6b425a4ad9ed.png?v=1797081719</g:image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo5_e2b6d67d-2535-4032-829e-4a4e85475059.png?v=1797081719</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo4_3c902a97-6336-4442-a640-473eaf1986ac.png?v=1797081719</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo2_bfd69344-a74f-4684-bc03-7605aa261870.png?v=1797081719</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo1_ba7058ab-4d78-496c-a736-8d9c4320f740.png?v=1797081719</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo3_5169208d-3ef2-4848-ad09-bb4c730dcea3.png?v=1797081719</g:additional_image_link>
       <g:availability>in_stock</g:availability>
       <g:price>990.00 UYU</g:price>
       <g:sale_price>690.00 UYU</g:sale_price>
@@ -121445,6 +121487,22 @@ Porque les sorprende ver como el tren va dejando atrás el camino de piezas de d
       <g:condition>new</g:condition>
       <g:product_type>Didácticos</g:product_type>
       <g:age_group>kids</g:age_group>
+      <g:color>var(--mg-green)</g:color>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>@import url('https</g:attribute_name><g:attribute_value>//fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600&amp;display=swap')</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-tren-domino * { box-sizing</g:attribute_name><g:attribute_value>border-box</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-tren-domino.mg-section { margin</g:attribute_name><g:attribute_value>0 auto 48px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-tren-domino.mg-section</g:attribute_name><g:attribute_value>last-child { margin-bottom: 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-tren-domino h2 { font-size</g:attribute_name><g:attribute_value>clamp(32px, 5vw, 46px)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-tren-domino h3 { font-size</g:attribute_name><g:attribute_value>clamp(26px, 4vw, 36px); font-weight: 500</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-tren-domino.mg-highlight { color</g:attribute_name><g:attribute_value>var(--mg-green)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-tren-domino strong { font-weight</g:attribute_name><g:attribute_value>500; color: var(--mg-dark)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-tren-domino.mg-subtitle { font-size</g:attribute_name><g:attribute_value>21px; font-weight: 500; color: var(--mg-dark); margin-bottom: 16px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-tren-domino.mg-final { background</g:attribute_name><g:attribute_value>#F5F6F5; border-radius: 20px; padding: 40px 30px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>@media screen and (max-width</g:attribute_name><g:attribute_value>600px) {</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-tren-domino { padding</g:attribute_name><g:attribute_value>38px 16px 48px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-tren-domino h3 { margin-bottom</g:attribute_name><g:attribute_value>16px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-tren-domino p { font-size</g:attribute_name><g:attribute_value>17px; line-height: 1.6</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-tren-domino.mg-final { padding</g:attribute_name><g:attribute_value>30px 18px; border-radius: 16px</g:attribute_value></g:product_detail>
     </item>
     <item>
       <g:id>861-1</g:id>

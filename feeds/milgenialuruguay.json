@@ -1,7 +1,7 @@
 {
  "tienda": "Milgenialuruguay",
  "url": "https://milgenialuruguay.com",
- "generado": "2026-12-12T11:29:02+00:00",
+ "generado": "2026-12-12T13:41:35+00:00",
  "total": 1608,
  "productos": [
   {
@@ -4709,7 +4709,7 @@
      },
      "precio": 990.0,
      "precio_anterior": null,
-     "disponible": true,
+     "disponible": false,
      "preorden": false,
      "stock": null,
      "url": "https://milgenialuruguay.com/products/plantillas-deportivas-de-latex-con-soporte-de-arco?variant=47333873680698"
@@ -44253,7 +44253,7 @@
      },
      "precio": 590.0,
      "precio_anterior": 790.0,
-     "disponible": true,
+     "disponible": false,
      "preorden": false,
      "stock": null,
      "url": "https://milgenialuruguay.com/products/organizador-maletero-para-auto?variant=50365099934010"
@@ -49259,21 +49259,37 @@
    "categorias": [
     "Didácticos"
    ],
-   "descripcion": "Cautiva toda la atención de los peques 🤩.\n\nConstruye caminos de domino para luego tirarlos y volver a empezar ¡A los niños les encanta!\n\nEspecificaciones:.\n\n✅ Incluye 200 piezas\n\n✅ Fácil de usar\n\n✅ Requiere 2 pilas AA\n\n✅ Incluye sonidos y musica\n\n¿Por qué el tren es tan entretenido para los niños?.\n\nPorque les sorprende ver como el tren va dejando atrás el camino de piezas de domino. Para ellos es muy satisfactorio armar y desarmar, por eso cuando se tiran todas las piezas les encanta.\n\n☑️ Ideal para padres-hijos.",
-   "caracteristicas": {},
+   "descripcion": ".mg-tren-domino {\n\n--mg-green: #0D8B48;\n\n--mg-dark: #222222;\n\n--mg-gray: #555555; width: 100%; max-width: 850px; margin: 0 auto; padding: 38px 16px 48px; box-sizing: border-box; font-family: 'Fredoka', sans-serif; text-align: center; color: var(--mg-dark);\n\n}\n\n.mg-tren-domino h2,\n\n.mg-tren-domino h3 { font-family: 'Fredoka', sans-serif; font-weight: 600; letter-spacing: -0.5px; line-height: 1.15; color: var(--mg-dark); margin: 0 0 20px; text-transform: none;\n\n.mg-tren-domino p { max-width: 670px; margin: 0 auto; font-family: 'Fredoka', sans-serif; font-size: 18px; font-weight: 400; line-height: 1.65; color: var(--mg-gray);\n\n.mg-tren-domino p + p { margin-top: 16px;\n\n.mg-tren-domino.mg-animation { width: 100%; max-width: 600px; margin: 28px auto 0; overflow: hidden; border-radius: 18px;\n\n.mg-tren-domino.mg-animation img { display: block; width: 100%; height: auto; margin: 0; border: 0; border-radius: inherit;\n\n.mg-tren-domino.mg-animation { margin-top: 24px; border-radius: 14px;\n\nPequeñas fichas.\n\nGrandes aventuras.\n\nDejá que su imaginación marque el camino.\n\nEl Tren Didáctico Dominó coloca automáticamente las fichas mientras avanza, creando recorridos que los pequeños pueden derribar y volver a construir.\n\nEl tren hace el trabajo.\n\nEllos ponen la imaginación.\n\nCargá las fichas, poné el tren en marcha y mirá cómo construye su propio recorrido.\n\nEmpujá la primera ficha y que comience la diversión.\n\nMenos pantallas.\n\nMás creatividad.\n\nUna forma diferente de entretenerse y descubrir cómo una pequeña acción puede desencadenar una gran reacción.\n\nLa diversión también se comparte.\n\nCreen recorridos juntos, inventen nuevos desafíos y disfruten de esos pequeños momentos que se convierten en grandes recuerdos.",
+   "caracteristicas": {
+    "@import url('https": "//fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600&display=swap');",
+    ".mg-tren-domino * { box-sizing": "border-box;",
+    ".mg-tren-domino.mg-section { margin": "0 auto 48px;",
+    ".mg-tren-domino.mg-section": "last-child { margin-bottom: 0;",
+    ".mg-tren-domino h2 { font-size": "clamp(32px, 5vw, 46px);",
+    ".mg-tren-domino h3 { font-size": "clamp(26px, 4vw, 36px); font-weight: 500;",
+    ".mg-tren-domino.mg-highlight { color": "var(--mg-green);",
+    ".mg-tren-domino strong { font-weight": "500; color: var(--mg-dark);",
+    ".mg-tren-domino.mg-subtitle { font-size": "21px; font-weight: 500; color: var(--mg-dark); margin-bottom: 16px;",
+    ".mg-tren-domino.mg-final { background": "#F5F6F5; border-radius: 20px; padding: 40px 30px;",
+    "@media screen and (max-width": "600px) {",
+    ".mg-tren-domino { padding": "38px 16px 48px;",
+    ".mg-tren-domino h3 { margin-bottom": "16px;",
+    ".mg-tren-domino p { font-size": "17px; line-height: 1.6;",
+    ".mg-tren-domino.mg-final { padding": "30px 18px; border-radius: 16px;"
+   },
    "precio_desde": 690.0,
    "moneda": "UYU",
    "disponible": true,
    "imagenes": [
-    "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/tren-bloques-domino-con-accesorios-tren-bloques-domino-con-accesorios_1_644972a9-d911-452c-917f-0f2dc09c150a.webp?v=1752347029",
-    "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/photo_2023-10-16_11-19-15_jpg_4ef09b34-7fe2-4e02-9cf8-833034da9e35.webp?v=1752347029",
-    "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/tren-bloques-domino-con-accesorios-tren-bloques-domino-con-accesorios_310183cd-e198-462b-9603-6bc1a28f1482.webp?v=1752347029"
+    "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/portada_f2e1ef92-d95a-4cc6-9667-6b425a4ad9ed.png?v=1797081719",
+    "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo5_e2b6d67d-2535-4032-829e-4a4e85475059.png?v=1797081719",
+    "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo4_3c902a97-6336-4442-a640-473eaf1986ac.png?v=1797081719"
    ],
    "variantes": [
     {
      "sku": "1144-2",
      "opciones": {
-      "Modelo": "200 Piezas"
+      "Modelo": "100 Piezas"
      },
      "precio": 690.0,
      "precio_anterior": 990.0,
