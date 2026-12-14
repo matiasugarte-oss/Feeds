@@ -1,7 +1,7 @@
 {
  "tienda": "Diamond Computacion",
  "url": "https://www.diamondcomputacion.com.ar",
- "generado": "2026-12-14T18:45:32+00:00",
+ "generado": "2026-12-14T20:43:51+00:00",
  "total": 1516,
  "productos": [
   {
@@ -1961,7 +1961,7 @@
     "Cooler Stock": "Si",
     "IVA": "10.5%",
     "Graficos Integrados": "No",
-    "stockensucursal": "1",
+    "stockensucursal": "0",
     "Caché": "16MB",
     "TDP": "65 W",
     "Zocalo": "AM4"
@@ -1982,7 +1982,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/procesador-amd-ryzen-5-5500-42-ghz/p?skuId=181"
     }
    ]
@@ -2642,7 +2642,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/filamento-elegoo-pla-1-75mm-1kg/p?skuId=3114"
     },
     {
@@ -3936,6 +3936,99 @@
      "preorden": false,
      "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/memoria-ram-ddr4-3200mhz-kingston-fury-beast/p?skuId=1241"
+    }
+   ]
+  },
+  {
+   "titulo": "Tablet 10\" Coopers CP20 Pro Android 15 18GB 128GB",
+   "url": "https://www.diamondcomputacion.com.ar/tablet-10--coopers-cp20-pro-android-15-18gb-128gb-pink/p",
+   "marca": "Genérico",
+   "categorias": [
+    "Tablets y Digitalizadoras",
+    "Tablets"
+   ],
+   "descripcion": "La Coopers CP20 Pro viene con teclado y mouse para escribir un trabajo práctico o responder correos desde la tablet. También incluye lápiz táctil para tomar apuntes y una funda para llevarla en la mochila.\n\nSu pantalla IPS de 10,1 pulgadas te da espacio para leer un PDF o seguir una clase en video. Con 128 GB de almacenamiento interno, podés guardar tus aplicaciones y descargar archivos para tenerlos a mano.\n\nModelo Coopers CP20 Pro\n\nPantalla IPS táctil de 10,1 pulgadas, resolución 1280 × 800\n\nSistema operativo Android 15\n\nMemoria 4 GB de RAM física y hasta 14 GB de memoria virtual\n\nAlmacenamiento 128 GB, ampliable con microSD\n\nIncluye Teclado, mouse, lápiz táctil, funda y cable USB-C",
+   "caracteristicas": {
+    "Almacenamiento (GB)": "128",
+    "Capacidad nominal de batería (mAh)": "6000",
+    "Conectividad móvil": "Sin conectividad móvil",
+    "Estándar Wi-Fi": "Wi-Fi 5",
+    "Expansión por tarjeta": "Sí",
+    "Lápices compatibles": "Si",
+    "Lápiz incluido": "Sí",
+    "Modelo de procesador": "Quad-core a 2,0 GHz",
+    "RAM (GB)": "4",
+    "Resolución de pantalla": "1280 × 800",
+    "Sistema operativo": "Android",
+    "Tamaño de pantalla (pulgadas)": "10.1",
+    "stockensucursal": "0",
+    "IVA": "10.5%"
+   },
+   "precio_desde": 259200.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/170944/1.png?v=639328695626700000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/170945/2.png?v=639328695626870000"
+   ],
+   "variantes": [
+    {
+     "sku": "80833",
+     "opciones": {},
+     "precio": 259200.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 10,
+     "url": "https://www.diamondcomputacion.com.ar/tablet-10--coopers-cp20-pro-android-15-18gb-128gb-pink/p?skuId=3949"
+    }
+   ]
+  },
+  {
+   "titulo": "PC Armada Intel Pentium Gold G7400 16GB RAM SSD 480GB",
+   "url": "https://www.diamondcomputacion.com.ar/pc-armada-intel-pentium-gold-g7400-16gb-ssd-480gb/p",
+   "marca": "DS",
+   "categorias": [
+    "PCs Armadas",
+    "Intel"
+   ],
+   "descripcion": "Usá la PC Armada Intel Pentium Gold G7400 para trabajar con planillas, estudiar en línea y navegar. Los 16 GB de RAM DDR5 te permiten alternar entre documentos y pestañas del navegador. El SSD de 480 GB agiliza la apertura de programas y archivos.\n\nIncluye teclado, mouse y un adaptador USB Wi-Fi de doble banda. Si ya tenés una pantalla, elegí la versión sin monitor. Para armar el escritorio completo, elegí la versión con monitor Global Office de 19 pulgadas.\n\nProcesador Intel Pentium Gold G7400\n\nGráficos integrados Intel UHD Graphics 710\n\nMotherboard MSI PRO H610M-G DDR5\n\nMemoria RAM 16 GB DDR5 Lexar\n\nAlmacenamiento SSD Raptor Legacy SATA III de 480 GB\n\nGabinete GMX-120 con teclado y mouse\n\nWi-Fi Adaptador USB D-Link DWA-185 AC1200\n\nFuente 500 W\n\nSalidas de video HDMI, DisplayPort y VGA\n\nMonitor opcional Global Office 19IHD de 19 pulgadas, solo en la versión con monitor",
+   "caracteristicas": {
+    "Capacidad SSD": "480 GB",
+    "IVA": "10.5%",
+    "Capacidad": "16 GB",
+    "Tipo": "DDR5",
+    "Marca": "Intel",
+    "Modelo": "Pentium Gold G7400",
+    "Núcleos": "2",
+    "Integrados": "Sí",
+    "HDMI": "1",
+    "Displayport": "1",
+    "Ethernet": "Sí",
+    "Jack 3.5mm": "Sí",
+    "Color": "Negro",
+    "Wifi": "Sí"
+   },
+   "precio_desde": 957000.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/170941/sku3947foto01.png?v=639328670930670000"
+   ],
+   "variantes": [
+    {
+     "sku": "PC-G7400-16GB-480GB",
+     "opciones": {
+      "Procesador": "Pentium Gold G7400",
+      "Memoria RAM": "16GB",
+      "Monitor": "Sin monitor"
+     },
+     "precio": 957000.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 10,
+     "url": "https://www.diamondcomputacion.com.ar/pc-armada-intel-pentium-gold-g7400-16gb-ssd-480gb/p?skuId=3947"
     }
    ]
   },
@@ -7754,7 +7847,7 @@
     "Iluminación RGB": "Sí",
     "stockensucursal": "0"
    },
-   "precio_desde": 256200.0,
+   "precio_desde": 259300.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -7764,7 +7857,7 @@
     {
      "sku": "6939119059804",
      "opciones": {},
-     "precio": 256200.0,
+     "precio": 259300.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
@@ -12974,7 +13067,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/gabinete-lnz-k11-frgb-blk/p?skuId=3627"
     }
    ]
@@ -14585,7 +14678,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/mouse-gamer-redragon-cobra-m711-v1-negro/p?skuId=3496"
     }
    ]
@@ -17960,7 +18053,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/fuente-msi-a550bn-550w-80-bronze/p?skuId=3395"
     }
    ]
@@ -19045,7 +19138,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/impresora-canon-pixma-g3110-multifuncion-sistema-continuo/p?skuId=3351"
     }
    ]
@@ -19695,7 +19788,7 @@
    "caracteristicas": {
     "IVA": "21%"
    },
-   "precio_desde": 26400.0,
+   "precio_desde": 24800.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -19722,7 +19815,7 @@
       "Color": "Oro Rosado",
       "stockensucursal": "0"
      },
-     "precio": 26400.0,
+     "precio": 24800.0,
      "precio_anterior": null,
      "disponible": false,
      "preorden": false,
@@ -19875,7 +19968,7 @@
       "Color": "Amarillo",
       "stockensucursal": "0"
      },
-     "precio": 27600.0,
+     "precio": 25900.0,
      "precio_anterior": null,
      "disponible": false,
      "preorden": false,
@@ -21013,6 +21106,50 @@
    ]
   },
   {
+   "titulo": "Fuente MSI MAG 650W A650GN 80+ Gold",
+   "url": "https://www.diamondcomputacion.com.ar/fuente-msi-mag-650w-a650gn-80-gold/p",
+   "marca": "MSI",
+   "categorias": [
+    "Componentes de PC",
+    "Fuentes"
+   ],
+   "descripcion": "Alimentá tu PC con la MSI MAG A650GN 80+ Gold de 650 W. Cuenta con certificación 80 PLUS Gold.\n\nMSI MAG A650GN 80+ Gold es una fuente de alimentación de 650 W para PC de escritorio.\n\nSus conectores incluyen 1 x ATX 24 pines, 1 x EPS 8 pines, 1 x EPS 4+4 pines, 4 x PCIe 6+2 pines, 4 x SATA, 2 x Molex 4 pines.\n\nMarca MSI\n\nModelo MAG A650GN 80+ Gold\n\nPotencia 650 W\n\nCertificación 80 PLUS Gold\n\nConectores 1 x ATX 24 pines, 1 x EPS 8 pines, 1 x EPS 4+4 pines, 4 x PCIe 6+2 pines, 4 x SATA, 2 x Molex 4 pines\n\nProtecciones OVP, OCP, SCP, OPP, OTP\n\nTamaño del ventilador 120 mm",
+   "caracteristicas": {
+    "Watts": "650 W",
+    "Certificación": "80 PLUS Gold",
+    "Color": "Negro",
+    "Dimensiones": "140 x 150 x 86 mm",
+    "IVA": "21%",
+    "Tamaño del ventilador": "120 mm",
+    "Salida máxima": "650 W",
+    "Protecciones": "OVP, OCP, SCP, OPP, OTP",
+    "Regulaciones": "PFC activo, entrada 100-240 V, frecuencia 47-63 Hz",
+    "Conectores": "1 x ATX 24 pines, 1 x EPS 8 pines, 1 x EPS 4+4 pines, 4 x PCIe 6+2 pines, 4 x SATA, 2 x Molex 4 pines"
+   },
+   "precio_desde": 112600.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/168965/1783514511_fuente_msi_650w_80_plus_gold_no_modular_mag_a650gn_ii_3png.png?v=639232656522300000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/168966/1783514511_fuente_msi_650w_80_plus_gold_no_modular_mag_a650gn_ii_2png.png?v=639232656522470000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/168967/1783514511_fuente_msi_650w_80_plus_gold_no_modular_mag_a650gn_ii_4png.png?v=639232656522630000"
+   ],
+   "variantes": [
+    {
+     "sku": "418508",
+     "opciones": {
+      "stockensucursal": "0"
+     },
+     "precio": 112600.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 100,
+     "url": "https://www.diamondcomputacion.com.ar/fuente-msi-mag-650w-a650gn-80-gold/p?skuId=3271"
+    }
+   ]
+  },
+  {
    "titulo": "Impresora HP Smart Tank 790 Multifunción",
    "url": "https://www.diamondcomputacion.com.ar/impresora-hp-smart-tank-790-multifuncion/p",
    "marca": "HP",
@@ -21734,7 +21871,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/fuente-msi-mag-600w-a600dn-80-white/p?skuId=3246"
     }
    ]
@@ -30599,6 +30736,45 @@
      "preorden": false,
      "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/router-balanceador-gigabit-tl-er605-tp-link-vpn-om/p?skuId=2790"
+    }
+   ]
+  },
+  {
+   "titulo": "Motherboard ASUS Prime B550M ARGB DDR4 AM4",
+   "url": "https://www.diamondcomputacion.com.ar/motherboard-asus-prime-b550m-argb-am4-ddr4-pcie-40/p",
+   "marca": "ASUS",
+   "categorias": [
+    "Componentes de PC",
+    "Motherboards",
+    "AMD"
+   ],
+   "descripcion": "Armá tu PC con la ASUS Prime B550 M ARGB. Admite procesadores para zócalo AM4 y memoria DDR4.\n\nASUS Prime B550M ARGB combina el chipset B550 con zócalo AM4.\n\nTiene 2 ranuras para memoria DDR4.\n\nMarca ASUS\n\nModelo Prime B550M ARGB\n\nZócalo AM4\n\nRAM DDR4\n\nSlots RAM 2",
+   "caracteristicas": {
+    "RAM": "DDR4",
+    "Zocalo": "AM4",
+    "Slots RAM": "2",
+    "IVA": "10.5"
+   },
+   "precio_desde": 172100.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/166966/Image-1.jpg?v=639096074296930000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/166967/Image-2.jpg?v=639096074296930000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/166968/Image-3.jpg?v=639096074297100000"
+   ],
+   "variantes": [
+    {
+     "sku": "4547457844",
+     "opciones": {
+      "stockensucursal": "0"
+     },
+     "precio": 172100.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 10,
+     "url": "https://www.diamondcomputacion.com.ar/motherboard-asus-prime-b550m-argb-am4-ddr4-pcie-40/p?skuId=2789"
     }
    ]
   },
@@ -47240,7 +47416,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 99999,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/pasta-termica-raptor-ice-conductividad-8-3wm-k/p?skuId=1983"
     }
    ]
@@ -51954,7 +52130,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/motherboard-asus-prime-h610m-k-lga1700/p?skuId=1638"
     },
     {
@@ -53811,7 +53987,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/pendrive-hiksemi-m210s-pully/p?skuId=1525"
     }
    ]
@@ -59193,7 +59369,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/toner-alternativo-pantum-pb211/p?skuId=1097"
     }
    ]
@@ -60760,51 +60936,6 @@
      "preorden": false,
      "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/fuente-para-pc-noga-650w/p?skuId=958"
-    }
-   ]
-  },
-  {
-   "titulo": "SSD 120GB Netac SA500",
-   "url": "https://www.diamondcomputacion.com.ar/disco-solido-ssd-netac-sa500-120gb/p",
-   "marca": "Netac",
-   "categorias": [
-    "Componentes de PC",
-    "Discos Rígidos",
-    "Sólidos"
-   ],
-   "descripcion": "Renová tu PC o notebook con el Netac SA500. Este SSD se instala en una bahía de 2,5 pulgadas y usa una conexión SATA III.\n\nNetac SA500 es un SSD interno en formato 2.5 pulgadas con interfaz SATA III de 120 GB.\n\nAlcanza hasta 500 MB/s en lectura y 400 MB/s en escritura. Puede alojar el sistema, programas o archivos.\n\nMarca Netac\n\nModelo SA500\n\nInterfaz SATA III\n\nFactor de forma 2.5 pulgadas\n\nCapacidad 120 GB\n\nMáxima velocidad de lectura 500 MB/s\n\nMáxima velocidad de escritura 400 MB/s\n\nDimensiones 100 x 69.85 x 7 mm",
-   "caracteristicas": {
-    "Marca": "Netac",
-    "Interfaz": "SATA III",
-    "Garantía": "3 años",
-    "IVA": "10.5",
-    "Dimensiones": "100 x 69.85 x 7 mm",
-    "Factor de forma": "2.5 pulgadas",
-    "Máxima velocidad de lectura": "500MB/s",
-    "Máxima velocidad de escritura": "400MB/s",
-    "MTTF": "1.500.000 horas"
-   },
-   "precio_desde": 56300.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/159587/50025120_1.jpg?v=638300437533130000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/159588/50025120_2.jpg?v=639294073957600000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/159589/50025120_3.jpg?v=639294073957670000"
-   ],
-   "variantes": [
-    {
-     "sku": "81101",
-     "opciones": {
-      "Capacidad": "120GB",
-      "stockensucursal": "0"
-     },
-     "precio": 56300.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 100,
-     "url": "https://www.diamondcomputacion.com.ar/disco-solido-ssd-netac-sa500-120gb/p?skuId=953"
     }
    ]
   },
@@ -62660,6 +62791,57 @@
      "preorden": false,
      "stock": 99999,
      "url": "https://www.diamondcomputacion.com.ar/cable-de-alimentacion-220v/p?skuId=762"
+    }
+   ]
+  },
+  {
+   "titulo": "Motherboard ASUS TUF B550M-PLUS WiFi DDR4 AM4",
+   "url": "https://www.diamondcomputacion.com.ar/mother-asus-tuf-b550m-plus/p",
+   "marca": "ASUS",
+   "categorias": [
+    "Componentes de PC",
+    "Motherboards",
+    "AMD"
+   ],
+   "descripcion": "Armá tu PC sobre la ASUS TUF B550 M-PLUS WiFi. Usa zócalo AM4 y tiene 4 ranuras DDR4 para distribuir la memoria del equipo.\n\nASUS TUF B550M-PLUS WiFi combina el chipset AMD B550 con zócalo AM4.\n\nPara almacenamiento ofrece 2x M.2, 4x SATA.\n\nMarca ASUS\n\nModelo TUF B550M-PLUS WiFi\n\nZócalo AM4\n\nChipset AMD B550\n\nDiseño Micro-ATX\n\nRAM DDR4\n\nSlots RAM 4\n\nInterfaz de almacenamiento 2x M.2, 4x SATA\n\nLAN Realtek RTL8125B 2.5 Gb Ethernet TUF LANGuard",
+   "caracteristicas": {
+    "Procesador": "Zócalo AMD AM4 para procesadores de escritorio AMD Ryzen™ 5000 Series/ 5000 G-Series/ 4000 G-Series/ 3000 Series",
+    "Chipset": "AMD B550",
+    "RAM": "DDR4",
+    "Audio": "Realtek ALC S1200A / 7.1 canales / S/PDIF",
+    "LAN": "Realtek RTL8125B 2.5Gb Ethernet TUF LANGuard",
+    "Wireless": "Intel® Wi-Fi 6 AX200 2x2 Wi-Fi 6 (802.11 a/b/g/n/ac/ax) admite 1024QAM/OFDMA/MU-MIMO Admite una velocidad de datos máxima de hasta 2,4 Gbps Admite frecuencia de doble banda 2,4/5 GHz Admite ancho de banda de canal: HT20/HT40/HT80/HT160 Admite interfaz PCIe",
+    "BIOS": "AMI UEFI",
+    "Diseño": "Micro-ATX",
+    "Zocalo": "AM4",
+    "Slots RAM": "4",
+    "IVA": "10.5%",
+    "Puertos de expansión": "Procesadores de escritorio AMD Ryzen™ 5000 Series/ 3000 Series 1 x PCIe 4.0 x16 (modo x16) Procesadores de escritorio AMD Ryzen™ 5000 G-Series/ 4000 G-Series 1 x PCIe 3.0 x16 (modo x16) Chipset AMD B550 1 x PCIe 3.0 x16 (modo x4) * 1 1 x PCIe 3.0 x1 * 1 * Compatibilidad con la bifurcación de PCIe para la función RAID en la CPU.",
+    "Interfaz de almacenamiento": "2x M.2, 4x SATA",
+    "USB": "Puerto USB trasero ( Total 8 ) 2 x puerto(s) USB 3.2 Gen 2(1 x Tipo-A +1 x USB Type-C ® ) 4 x puerto(s) USB 3.2 Gen 1(4 x Tipo-A) 2 x puerto(s) USB 2.0(2 x Tipo-A) Puerto USB frontal (6 en total) 2 x puerto(s) USB 3.2 Gen 1(2 x Tipo-A) 4 x puerto(s) USB 2.0(4 x Tipo -A)",
+    "Conectores internos E/S": "1 x conector(es) de ventilador de CPU 1 x conector(es) de ventilador OPT de CPU 2 x conector(es) de ventilador de chasis 2 x cabezales de tira Aura RGB 1 x cabezal(es) direccionable(s) Gen 2 1 x USB 3.2 Gen 1 (hasta 5 Gbps ) conector(es) compatible(s) adicional(es) 2 USB 3.2 Gen 1 puerto(s) 2 x USB 2.0 conector(es) compatible(s) adicional(es) 4 USB 2.0 puerto(s) 1 x M.2 Socket 3 con tecla M, compatibilidad con dispositivos de almacenamiento tipo 2242/2260/2280 (modo SATA y modo X4 PCIE) 1 x M.2 Socket 3 con tecla M, compatibilidad con dispositivos de almacenamiento tipo 2242/2260/2280/22110 (modo SATA y modo X4 PCIE) 1 x SPI Encabezado TPM 4 x conector(es) SATA 6Gb/s 1 x conector(es) de alimentación EATX de 24 pines 1 x conector(es) de alimentación EATX 12V de 8 pines 1 x conector(es) de audio del panel frontal (AAFP) 1 puente(s) CMOS transparente(s) 1 conector del panel del sistema 1 cabezal de puerto COM 1 conector de altavoz",
+    "Conectores del panel trasero": "1 x puerto(s) combo de teclado/mouse PS/2 1 x DisplayPort 1 x HDMI 1 x puerto(s) LAN (2.5G) 2 x USB 3.2 Gen 2 (azul verdoso) (1 x Type-A+1 x USB Type-C ® ) 2 x USB 2.0 4 x USB 3.2 Gen 1 (azul) (un puerto se puede cambiar a USB BIOS FlashBack ™ ) 1 x salida S/PDIF óptica 5 x conector(es) de audio 1 x botón BIOS FlashBack ™ (s) 1 módulo Wi-Fi de ASUS"
+   },
+   "precio_desde": 339800.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/158857/384441_1.jpg?v=638169092729570000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/158858/384441_2.jpg?v=639155827349000000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/158859/384441_3.jpg?v=639155827349300000"
+   ],
+   "variantes": [
+    {
+     "sku": "384441",
+     "opciones": {
+      "stockensucursal": "0"
+     },
+     "precio": 339800.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 10,
+     "url": "https://www.diamondcomputacion.com.ar/mother-asus-tuf-b550m-plus/p?skuId=751"
     }
    ]
   },
@@ -64817,7 +64999,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/adaptador-displayport-m-hdmi-h/p?skuId=575"
     }
    ]
@@ -66507,213 +66689,6 @@
    ]
   },
   {
-   "titulo": "Teclado Redragon Yama K550-W Mecánico Blanco",
-   "url": "https://www.diamondcomputacion.com.ar/teclado-redragon-yama-k550-blanco/p",
-   "marca": "Redragon",
-   "categorias": [
-    "Perifericos",
-    "Teclados"
-   ],
-   "descripcion": "Cargá números y trabajá con planillas con el Redragon Yama K550-W Mecánico. Tiene formato completo y conserva el teclado numérico. Usa switches Redragon Purple.\n\nTiene formato 100%, distribución en español, conexión USB.\n\nMarca Redragon\n\nModelo Yama K550-W Mecánico\n\nTipo de teclado Mecánico\n\nTamaño 100%\n\nIdioma Español\n\nTipo de switch Redragon Purple\n\nTipo de conector USB\n\nInalámbrico No\n\nColor de la retroiluminación RGB\n\nColor Blanco",
-   "caracteristicas": {
-    "Garantía": "1 año",
-    "Tipo de switch": "Redragon Purple",
-    "Operación": "Táctil",
-    "Fuerza": "62 g",
-    "IVA": "10.5%",
-    "Inalámbrico": "No",
-    "Color del teclado": "Blanco",
-    "Color de la retroiluminación": "RGB",
-    "Tipo de conector": "USB",
-    "Peso": "1500 g",
-    "Dimensiones": "455 x 224 x 26 mm",
-    "Tipo de teclado": "Mecánico",
-    "Idioma": "Español",
-    "Tamaño": "100%",
-    "Reposa muñecas": "Sí",
-    "Resistente a salpicaduras": "Sí",
-    "Antighosting": "Sí",
-    "Rollover": "Full Key"
-   },
-   "precio_desde": 111700.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/164000/36500_2-1-.jpg?v=638911315111400000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/164001/36500_1-1-.jpg?v=638911315111730000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/164002/36500_5-1-.jpg?v=638911315111730000"
-   ],
-   "variantes": [
-    {
-     "sku": "55054578",
-     "opciones": {
-      "stockensucursal": "0"
-     },
-     "precio": 111700.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 100,
-     "url": "https://www.diamondcomputacion.com.ar/teclado-redragon-yama-k550-blanco/p?skuId=319"
-    }
-   ]
-  },
-  {
-   "titulo": "Teclado Redragon Shiva K512 RGB",
-   "url": "https://www.diamondcomputacion.com.ar/teclado-redragon-shiva-k512-rgb/p",
-   "marca": "Redragon",
-   "categorias": [
-    "Perifericos",
-    "Teclados"
-   ],
-   "descripcion": "Cargá números y trabajá con planillas con el Redragon Shiva K512 RGB. Tiene formato completo y conserva el teclado numérico.\n\nRedragon Shiva K512 RGB trae un apoyo para las muñecas que deja las manos más cerca de la altura de las teclas.\n\nEl diseño cuenta con protección frente a salpicaduras accidentales.\n\nMarca Redragon\n\nModelo Shiva K512 RGB\n\nTipo de teclado Membrana\n\nTamaño 100%\n\nIdioma Español\n\nTipo de conector USB\n\nInalámbrico No\n\nReposamuñecas Sí\n\nVariantes\n\nColores · Negro, Blanco",
-   "caracteristicas": {
-    "Garantía": "1 año",
-    "IVA": "10.5%",
-    "Inalámbrico": "No",
-    "Color de la retroiluminación": "RGB",
-    "Tipo de conector": "USB",
-    "Peso": "1090 g",
-    "Dimensiones": "440 x 153 x 32 mm",
-    "Tipo de teclado": "Membrana",
-    "Idioma": "Español",
-    "Tamaño": "100%",
-    "Reposa muñecas": "Sí",
-    "Resistente a salpicaduras": "Sí",
-    "Antighosting": "Sí",
-    "Rollover": "26 key"
-   },
-   "precio_desde": 48800.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/156672/5412520_1.jpg?v=638024360814530000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/156673/5412520_3.jpg?v=639172953979800000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/156674/5412520_4.jpg?v=639172953979970000"
-   ],
-   "variantes": [
-    {
-     "sku": "5412520",
-     "opciones": {
-      "Color": "Negro",
-      "stockensucursal": "0"
-     },
-     "precio": 48800.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://www.diamondcomputacion.com.ar/teclado-redragon-shiva-k512-rgb/p?skuId=318"
-    },
-    {
-     "sku": "5456423322",
-     "opciones": {
-      "Color": "Blanco",
-      "stockensucursal": "0"
-     },
-     "precio": 54500.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 10,
-     "url": "https://www.diamondcomputacion.com.ar/teclado-redragon-shiva-k512-rgb/p?skuId=1293"
-    }
-   ]
-  },
-  {
-   "titulo": "Teclado Redragon Dyaus 2 K509",
-   "url": "https://www.diamondcomputacion.com.ar/teclado-redragon-dyaus-2-k509/p",
-   "marca": "Redragon",
-   "categorias": [
-    "Perifericos",
-    "Teclados"
-   ],
-   "descripcion": "Cargá números y trabajá con planillas con el Redragon Dyaus 2 K509. Tiene formato completo y conserva el teclado numérico.\n\nRedragon Dyaus 2 K509 incorpora retroiluminación RGB en un teclado de membrana de formato 100%.\n\nMarca Redragon\n\nModelo Dyaus 2 K509\n\nTipo de teclado Membrana\n\nTamaño 100%\n\nIdioma Español\n\nTipo de conector USB\n\nInalámbrico No\n\nColor de la retroiluminación RGB",
-   "caracteristicas": {
-    "Garantía": "1 año",
-    "IVA": "10.5%",
-    "Inalámbrico": "No",
-    "Color del teclado": "Negro",
-    "Color de la retroiluminación": "RGB",
-    "Tipo de conector": "USB",
-    "Peso": "950 g",
-    "Dimensiones": "400 x 133 x 30 mm",
-    "Tipo de teclado": "Membrana",
-    "Idioma": "Español",
-    "Tamaño": "100%",
-    "Reposa muñecas": "No",
-    "Resistente a salpicaduras": "No",
-    "Antighosting": "Sí",
-    "Rollover": "25 key"
-   },
-   "precio_desde": 36500.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/163847/compragamer_Imganen_general_33398_Teclado_Redragon_K509_Dyaus_Espa__ol_Retroiluminado_7_Colores_8b303511-grn.jpg?v=638881966290000000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/163848/compragamer_Imganen_general_13622_Teclado_Redragon_K509_Dyaus_Espa__ol_Retroiluminado_7_Colores_de8bfbb0-grn.jpg?v=638881966290130000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/163849/compragamer_Imganen_general_13625_Teclado_Redragon_K509_Dyaus_Espa__ol_Retroiluminado_7_Colores_1d64c45b-grn.jpg?v=638881966290130000"
-   ],
-   "variantes": [
-    {
-     "sku": "21449",
-     "opciones": {
-      "stockensucursal": "0"
-     },
-     "precio": 36500.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 10,
-     "url": "https://www.diamondcomputacion.com.ar/teclado-redragon-dyaus-2-k509/p?skuId=317"
-    }
-   ]
-  },
-  {
-   "titulo": "Teclado Logitech K400 Plus Inalámbrico Negro",
-   "url": "https://www.diamondcomputacion.com.ar/teclado-inalambrico-logitech-k400-plus-espanol-2-4-ghz-negro-con-touchpad/p",
-   "marca": "Logitech",
-   "categorias": [
-    "Perifericos",
-    "Teclados"
-   ],
-   "descripcion": "Ganale lugar al mouse con un teclado compacto de formato 60%. Escribí y trabajá con el teclado de membrana Logitech K400 Plus.\n\nTiene formato 60%, distribución en español, conexión USB (receptor Unifying).\n\nMarca Logitech\n\nModelo K400 Plus\n\nTipo de teclado Membrana\n\nTamaño 60%\n\nIdioma Español\n\nTipo de conector USB (receptor Unifying)\n\nInalámbrico Sí\n\nColor de la retroiluminación No\n\nColor Negro",
-   "caracteristicas": {
-    "IVA": "10.5%",
-    "Inalámbrico": "Sí",
-    "Color del teclado": "Negro",
-    "Color de la retroiluminación": "No",
-    "Tipo de conector": "USB (receptor Unifying)",
-    "Tipo de teclado": "Membrana",
-    "Idioma": "Español",
-    "Tamaño": "60%",
-    "Reposa muñecas": "No",
-    "Resistente a salpicaduras": "No"
-   },
-   "precio_desde": 47900.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/156630/97855115324_1.jpg?v=638024360589630000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/156631/97855115324_2.jpg?v=639172954145100000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/156632/97855115324_3.jpg?v=639172954145570000"
-   ],
-   "variantes": [
-    {
-     "sku": "97855115324",
-     "opciones": {
-      "stockensucursal": "0"
-     },
-     "precio": 47900.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 10,
-     "url": "https://www.diamondcomputacion.com.ar/teclado-inalambrico-logitech-k400-plus-espanol-2-4-ghz-negro-con-touchpad/p?skuId=310"
-    }
-   ]
-  },
-  {
    "titulo": "Teclado HyperX Alloy Origins 60 Mecánico",
    "url": "https://www.diamondcomputacion.com.ar/teclado-gamer-hyperx-alloy-origins-60-red/p",
    "marca": "HyperX",
@@ -67068,7 +67043,7 @@
     "Cooler Stock": "No",
     "IVA": "10.5%",
     "Graficos Integrados": "No",
-    "stockensucursal": "1",
+    "stockensucursal": "0",
     "Caché": "32MB",
     "TDP": "65 W",
     "Zocalo": "AM4"
@@ -67089,7 +67064,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/procesador-amd-ryzen-7-5700x-46-ghz/p?skuId=189"
     }
    ]

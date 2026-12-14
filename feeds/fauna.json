@@ -1,7 +1,7 @@
 {
  "tienda": "Fauna Deco",
  "url": "https://fauna.com.uy",
- "generado": "2026-12-14T18:40:59+00:00",
+ "generado": "2026-12-14T20:39:22+00:00",
  "total": 91,
  "productos": [
   {
@@ -16,7 +16,7 @@
    "caracteristicas": {},
    "precio_desde": 180.0,
    "moneda": "USD",
-   "disponible": true,
+   "disponible": false,
    "imagenes": [
     "https://cfluna.com/fauna.com.uy/cdn/files/tmp/compressed/normal/84zcbt6vtw16ifn3ir3q.jpg",
     "https://cfluna.com/fauna.com.uy/cdn/files/tmp/compressed/normal/4okgufwiyxj0uh026o21.jpg"
@@ -27,9 +27,9 @@
      "opciones": {},
      "precio": 180.0,
      "precio_anterior": 0.0,
-     "disponible": true,
+     "disponible": false,
      "preorden": false,
-     "stock": 1,
+     "stock": 0,
      "url": "https://fauna.com.uy/p/tero-chico-turquesa/316/403"
     }
    ]
@@ -1690,11 +1690,11 @@
    "caracteristicas": {},
    "precio_desde": 230.0,
    "moneda": "USD",
-   "disponible": false,
+   "disponible": true,
    "imagenes": [
-    "https://cfluna.com/fauna.com.uy/cdn/files/tmp/compressed/normal/vuzasz2debv1239zri7u.jpg",
-    "https://cfluna.com/fauna.com.uy/cdn/files/tmp/compressed/normal/77ezena3yi9jnm3dnajw.jpg",
-    "https://cfluna.com/fauna.com.uy/cdn/files/tmp/compressed/normal/ahann9d0ebz39z0e93gf.jpg"
+    "https://cfluna.com/fauna.com.uy/cdn/files/tmp/compressed/normal/45256b4hafdp10gbss6d.jpg",
+    "https://cfluna.com/fauna.com.uy/cdn/files/tmp/compressed/normal/9c6h9jj3kwbtpyokh462.jpg",
+    "https://cfluna.com/fauna.com.uy/cdn/files/tmp/compressed/normal/w88ch98na21arht6l7sy.jpg"
    ],
    "variantes": [
     {
@@ -1702,9 +1702,9 @@
      "opciones": {},
      "precio": 230.0,
      "precio_anterior": 0.0,
-     "disponible": false,
+     "disponible": true,
      "preorden": false,
-     "stock": 0,
+     "stock": 1,
      "url": "https://fauna.com.uy/p/colibri-mediano-anaranjado/332/423"
     }
    ]
@@ -1720,7 +1720,7 @@
    "caracteristicas": {},
    "precio_desde": 245.0,
    "moneda": "USD",
-   "disponible": true,
+   "disponible": false,
    "imagenes": [
     "https://cfluna.com/fauna.com.uy/cdn/files/tmp/compressed/normal/mpvgpcv76i6dcpsq9nnf.jpg",
     "https://cfluna.com/fauna.com.uy/cdn/files/tmp/compressed/normal/kp3pjstzjzudpuqriacj.jpg",
@@ -1734,9 +1734,9 @@
      },
      "precio": 245.0,
      "precio_anterior": 0.0,
-     "disponible": true,
+     "disponible": false,
      "preorden": false,
-     "stock": 1,
+     "stock": 0,
      "url": "https://fauna.com.uy/p/colibri-grande-alas-rosado-/369/460"
     }
    ]
