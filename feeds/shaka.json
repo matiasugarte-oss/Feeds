@@ -1,7 +1,7 @@
 {
  "tienda": "Shaka Cmmnty",
  "url": "https://sh-aka.com.ar",
- "generado": "2026-12-13T22:28:22+00:00",
+ "generado": "2026-12-14T00:15:33+00:00",
  "total": 549,
  "productos": [
   {
@@ -5157,7 +5157,9 @@
    "variantes": [
     {
      "sku": "654",
-     "opciones": {},
+     "opciones": {
+      "Talle": "TALLE UNICO"
+     },
      "precio": 10000.0,
      "precio_anterior": null,
      "disponible": false,
@@ -6993,7 +6995,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 19,
+     "stock": 18,
      "url": "https://sh-aka.com.ar/productos/retro-tee-azul-1rjlp/?variant=1645757430"
     }
    ]
@@ -8009,9 +8011,7 @@
    "variantes": [
     {
      "sku": "",
-     "opciones": {
-      "Talle": "S"
-     },
+     "opciones": {},
      "precio": 36000.0,
      "precio_anterior": 45000.0,
      "disponible": false,
@@ -8021,9 +8021,7 @@
     },
     {
      "sku": "368",
-     "opciones": {
-      "Talle": "M"
-     },
+     "opciones": {},
      "precio": 36000.0,
      "precio_anterior": 45000.0,
      "disponible": false,
@@ -8033,9 +8031,7 @@
     },
     {
      "sku": "369",
-     "opciones": {
-      "Talle": "L"
-     },
+     "opciones": {},
      "precio": 36000.0,
      "precio_anterior": 45000.0,
      "disponible": false,
@@ -13237,7 +13233,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 3,
+     "stock": 2,
      "url": "https://sh-aka.com.ar/productos/big-camo-jort-1wgym/?variant=1631289587"
     },
     {
@@ -13942,7 +13938,9 @@
    "variantes": [
     {
      "sku": "",
-     "opciones": {},
+     "opciones": {
+      "Talle": "S"
+     },
      "precio": 15000.0,
      "precio_anterior": 30000.0,
      "disponible": false,
@@ -13952,7 +13950,9 @@
     },
     {
      "sku": "368",
-     "opciones": {},
+     "opciones": {
+      "Talle": "M"
+     },
      "precio": 15000.0,
      "precio_anterior": 30000.0,
      "disponible": false,
@@ -13962,7 +13962,9 @@
     },
     {
      "sku": "369",
-     "opciones": {},
+     "opciones": {
+      "Talle": "L"
+     },
      "precio": 15000.0,
      "precio_anterior": 30000.0,
      "disponible": false,
@@ -16757,7 +16759,7 @@
      "precio_anterior": 95000.0,
      "disponible": true,
      "preorden": false,
-     "stock": 9,
+     "stock": 8,
      "url": "https://sh-aka.com.ar/productos/vntg-polo-negro-fycqu/?variant=1631288733"
     }
    ]
@@ -22312,7 +22314,7 @@
      "precio_anterior": 135000.0,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 9,
      "url": "https://sh-aka.com.ar/productos/the-stripes-knit-marron-2nhuk/?variant=1628919317"
     }
    ]
@@ -24891,7 +24893,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 13,
+     "stock": 12,
      "url": "https://sh-aka.com.ar/productos/el-rancho-denim-1u5la/?variant=1602852019"
     }
    ]
@@ -27937,7 +27939,9 @@
    "variantes": [
     {
      "sku": "",
-     "opciones": {},
+     "opciones": {
+      "Talle": "1"
+     },
      "precio": 90000.0,
      "precio_anterior": null,
      "disponible": true,
@@ -27947,7 +27951,9 @@
     },
     {
      "sku": "",
-     "opciones": {},
+     "opciones": {
+      "Talle": "2"
+     },
      "precio": 90000.0,
      "precio_anterior": null,
      "disponible": false,
