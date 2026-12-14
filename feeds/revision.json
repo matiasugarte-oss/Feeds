@@ -4,7 +4,23 @@
     "avisos": {}
   },
   "kronotime": {
-    "graves": {},
+    "graves": {
+      "Cambio brusco de precio respecto de la corrida anterior": {
+        "cantidad": 35,
+        "ejemplos": [
+          "886678691128 · Reloj Deportivo para Hombre Invicta Pro Diver INV69844 - Bla: 1.7999e+06 -> 599900 (se acepta si se mantiene 3 corridas)",
+          "886678680030 · Reloj para Hombre Invicta Pro Diver 50112 - Plateado: 1.1199e+06 -> 299900 (se acepta si se mantiene 3 corridas)",
+          "886678680016 · Reloj para Mujer Invicta Angel 50110 - Gold, Steel: 1.1199e+06 -> 299900 (se acepta si se mantiene 3 corridas)",
+          "886678464975 · Lentes de Sol Technomarine TMEW008-01 Blanco: 499900 -> 149900 (se acepta si se mantiene 3 corridas)",
+          "886678464982 · Lentes de Sol Technomarine TMEW008-02 Negro: 499900 -> 149900 (se acepta si se mantiene 3 corridas)",
+          "886678464999 · Lentes de Sol Technomarine TMEW008-03 Azul: 499900 -> 149900 (se acepta si se mantiene 3 corridas)",
+          "886678465002 · Lentes de Sol Technomarine TMEW008-04 Negro: 499900 -> 149900 (se acepta si se mantiene 3 corridas)",
+          "886678465019 · Lentes de Sol Technomarine TMEW008-05 Negro: 499900 -> 149900 (se acepta si se mantiene 3 corridas)",
+          "886678465026 · Lentes de Sol Technomarine TMEW008-06 Negro: 499900 -> 149900 (se acepta si se mantiene 3 corridas)",
+          "886678465040 · Lentes de Sol Technomarine TMEW009-01 Transparente: 499900 -> 149900 (se acepta si se mantiene 3 corridas)"
+        ]
+      }
+    },
     "avisos": {}
   },
   "giani": {
@@ -35,21 +51,28 @@
     }
   },
   "vlackhockey-2": {
-    "graves": {},
+    "graves": {
+      "Cambio brusco de precio respecto de la corrida anterior": {
+        "cantidad": 1,
+        "ejemplos": [
+          "53C0200   LA8 · Buzo Micropolar Unisex Lichana Niños - Ninas3 - 8 / Lima: 22000 -> 3.31e+09 (se acepta si se mantiene 3 corridas)"
+        ]
+      }
+    },
     "avisos": {
       "Sin descripción": {
         "cantidad": 16,
         "ejemplos": [
-          "64D0101   01S · Remera Amguel Unisex - S / Blanco",
-          "64D0101   01M · Remera Amguel Unisex - M / Blanco",
-          "64D0101   01L · Remera Amguel Unisex - L / Blanco",
-          "64D0101   01XL · Remera Amguel Unisex - XL / Blanco",
+          "64D0101   01S · Remera Amguel Unisex - Unisex1 - S / Blanco",
+          "64D0101   01M · Remera Amguel Unisex - Unisex1 - M / Blanco",
+          "64D0101   01L · Remera Amguel Unisex - Unisex1 - L / Blanco",
+          "64D0101   01XL · Remera Amguel Unisex - Unisex1 - XL / Blanco",
           "64D0101   10S · Remera Amguel Unisex - S / Negro",
           "64D0101   10M · Remera Amguel Unisex - M / Negro",
           "64D0101   10L · Remera Amguel Unisex - L / Negro",
           "64D0101   10XL · Remera Amguel Unisex - XL / Negro",
-          "64D0101   LVS · Remera Amguel Unisex - S / Lavanda",
-          "64D0101   LVM · Remera Amguel Unisex - M / Lavanda"
+          "64D0101   LVS · Remera Amguel Unisex - Unisex2 - S / Lavanda",
+          "64D0101   LVM · Remera Amguel Unisex - Unisex2 - M / Lavanda"
         ]
       }
     }
@@ -82,7 +105,7 @@
     "graves": {},
     "avisos": {
       "Sin descripción": {
-        "cantidad": 146,
+        "cantidad": 150,
         "ejemplos": [
           "WXJU2 · Vestido YM8729",
           "6DAVW · Conjunto 66545",

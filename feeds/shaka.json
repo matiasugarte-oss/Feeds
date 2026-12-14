@@ -1,7 +1,7 @@
 {
  "tienda": "Shaka Cmmnty",
  "url": "https://sh-aka.com.ar",
- "generado": "2026-12-14T13:00:05+00:00",
+ "generado": "2026-12-14T15:11:44+00:00",
  "total": 549,
  "productos": [
   {
@@ -284,9 +284,7 @@
    "variantes": [
     {
      "sku": "",
-     "opciones": {
-      "Talle": "1"
-     },
+     "opciones": {},
      "precio": 90000.0,
      "precio_anterior": null,
      "disponible": true,
@@ -296,9 +294,7 @@
     },
     {
      "sku": "",
-     "opciones": {
-      "Talle": "2"
-     },
+     "opciones": {},
      "precio": 90000.0,
      "precio_anterior": null,
      "disponible": false,
@@ -1062,7 +1058,9 @@
    "variantes": [
     {
      "sku": "",
-     "opciones": {},
+     "opciones": {
+      "Talle": "1"
+     },
      "precio": 54000.0,
      "precio_anterior": 60000.0,
      "disponible": true,
@@ -6547,7 +6545,7 @@
      "precio_anterior": 70000.0,
      "disponible": true,
      "preorden": false,
-     "stock": 22,
+     "stock": 20,
      "url": "https://sh-aka.com.ar/productos/smmr-tee-gris-topo-pxndm/?variant=1615052907"
     }
    ]
@@ -7304,7 +7302,9 @@
    "variantes": [
     {
      "sku": "",
-     "opciones": {},
+     "opciones": {
+      "Talle": "35-36"
+     },
      "precio": 45000.0,
      "precio_anterior": null,
      "disponible": false,
@@ -7314,7 +7314,9 @@
     },
     {
      "sku": "",
-     "opciones": {},
+     "opciones": {
+      "Talle": "37-38"
+     },
      "precio": 45000.0,
      "precio_anterior": null,
      "disponible": false,
@@ -7324,7 +7326,9 @@
     },
     {
      "sku": "",
-     "opciones": {},
+     "opciones": {
+      "Talle": "39-40"
+     },
      "precio": 45000.0,
      "precio_anterior": null,
      "disponible": false,
@@ -7334,7 +7338,9 @@
     },
     {
      "sku": "",
-     "opciones": {},
+     "opciones": {
+      "Talle": "41-42"
+     },
      "precio": 45000.0,
      "precio_anterior": null,
      "disponible": false,
@@ -7344,7 +7350,9 @@
     },
     {
      "sku": "",
-     "opciones": {},
+     "opciones": {
+      "Talle": "43-44"
+     },
      "precio": 45000.0,
      "precio_anterior": null,
      "disponible": false,
@@ -7354,7 +7362,9 @@
     },
     {
      "sku": "",
-     "opciones": {},
+     "opciones": {
+      "Talle": "45-46"
+     },
      "precio": 45000.0,
      "precio_anterior": null,
      "disponible": false,
@@ -7991,9 +8001,7 @@
    "variantes": [
     {
      "sku": "",
-     "opciones": {
-      "Talle": "S"
-     },
+     "opciones": {},
      "precio": 36000.0,
      "precio_anterior": 45000.0,
      "disponible": false,
@@ -8003,9 +8011,7 @@
     },
     {
      "sku": "368",
-     "opciones": {
-      "Talle": "M"
-     },
+     "opciones": {},
      "precio": 36000.0,
      "precio_anterior": 45000.0,
      "disponible": false,
@@ -8015,9 +8021,7 @@
     },
     {
      "sku": "369",
-     "opciones": {
-      "Talle": "L"
-     },
+     "opciones": {},
      "precio": 36000.0,
      "precio_anterior": 45000.0,
      "disponible": false,
@@ -9062,7 +9066,7 @@
      "precio_anterior": 70000.0,
      "disponible": true,
      "preorden": false,
-     "stock": 15,
+     "stock": 14,
      "url": "https://sh-aka.com.ar/productos/smmr-tee-vison-e27ff/?variant=1615038586"
     }
    ]
@@ -25010,9 +25014,7 @@
    "variantes": [
     {
      "sku": "654",
-     "opciones": {
-      "Talle": "TALLE UNICO"
-     },
+     "opciones": {},
      "precio": 12000.0,
      "precio_anterior": null,
      "disponible": false,
@@ -25085,7 +25087,7 @@
      "precio_anterior": 70000.0,
      "disponible": true,
      "preorden": false,
-     "stock": 14,
+     "stock": 13,
      "url": "https://sh-aka.com.ar/productos/smmr-tee-crudo-14jyv/?variant=1615055445"
     }
    ]
@@ -29189,9 +29191,7 @@
    "variantes": [
     {
      "sku": "",
-     "opciones": {
-      "Talle": "1"
-     },
+     "opciones": {},
      "precio": 90000.0,
      "precio_anterior": null,
      "disponible": true,
@@ -29201,9 +29201,7 @@
     },
     {
      "sku": "",
-     "opciones": {
-      "Talle": "2"
-     },
+     "opciones": {},
      "precio": 90000.0,
      "precio_anterior": null,
      "disponible": false,
@@ -29233,7 +29231,9 @@
    "variantes": [
     {
      "sku": "747",
-     "opciones": {},
+     "opciones": {
+      "Talle": "S"
+     },
      "precio": 15000.0,
      "precio_anterior": 30000.0,
      "disponible": false,
@@ -29243,7 +29243,9 @@
     },
     {
      "sku": "748",
-     "opciones": {},
+     "opciones": {
+      "Talle": "M"
+     },
      "precio": 15000.0,
      "precio_anterior": 30000.0,
      "disponible": false,
@@ -29253,7 +29255,9 @@
     },
     {
      "sku": "749",
-     "opciones": {},
+     "opciones": {
+      "Talle": "L"
+     },
      "precio": 15000.0,
      "precio_anterior": 30000.0,
      "disponible": false,
@@ -33559,9 +33563,7 @@
    "variantes": [
     {
      "sku": "",
-     "opciones": {
-      "Talle": "35-36"
-     },
+     "opciones": {},
      "precio": 45000.0,
      "precio_anterior": null,
      "disponible": false,
@@ -33571,9 +33573,7 @@
     },
     {
      "sku": "",
-     "opciones": {
-      "Talle": "37-38"
-     },
+     "opciones": {},
      "precio": 45000.0,
      "precio_anterior": null,
      "disponible": false,
@@ -33583,9 +33583,7 @@
     },
     {
      "sku": "",
-     "opciones": {
-      "Talle": "39-40"
-     },
+     "opciones": {},
      "precio": 45000.0,
      "precio_anterior": null,
      "disponible": false,
@@ -33595,9 +33593,7 @@
     },
     {
      "sku": "",
-     "opciones": {
-      "Talle": "41-42"
-     },
+     "opciones": {},
      "precio": 45000.0,
      "precio_anterior": null,
      "disponible": false,
@@ -33607,9 +33603,7 @@
     },
     {
      "sku": "",
-     "opciones": {
-      "Talle": "43-44"
-     },
+     "opciones": {},
      "precio": 45000.0,
      "precio_anterior": null,
      "disponible": false,
@@ -33619,9 +33613,7 @@
     },
     {
      "sku": "",
-     "opciones": {
-      "Talle": "45-46"
-     },
+     "opciones": {},
      "precio": 45000.0,
      "precio_anterior": null,
      "disponible": false,
