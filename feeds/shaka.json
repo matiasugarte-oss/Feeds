@@ -1,7 +1,7 @@
 {
  "tienda": "Shaka Cmmnty",
  "url": "https://sh-aka.com.ar",
- "generado": "2026-12-14T16:55:39+00:00",
+ "generado": "2026-12-14T18:38:59+00:00",
  "total": 549,
  "productos": [
   {
@@ -284,7 +284,9 @@
    "variantes": [
     {
      "sku": "",
-     "opciones": {},
+     "opciones": {
+      "Talle": "1"
+     },
      "precio": 90000.0,
      "precio_anterior": null,
      "disponible": true,
@@ -294,7 +296,9 @@
     },
     {
      "sku": "",
-     "opciones": {},
+     "opciones": {
+      "Talle": "2"
+     },
      "precio": 90000.0,
      "precio_anterior": null,
      "disponible": false,
@@ -2749,7 +2753,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 17,
+     "stock": 16,
      "url": "https://sh-aka.com.ar/productos/squared-boardshort-1q5h0/?variant=1645758140"
     },
     {
@@ -2761,7 +2765,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 43,
+     "stock": 42,
      "url": "https://sh-aka.com.ar/productos/squared-boardshort-1q5h0/?variant=1645758143"
     },
     {
@@ -3075,9 +3079,9 @@
      },
      "precio": 85000.0,
      "precio_anterior": null,
-     "disponible": true,
+     "disponible": false,
      "preorden": false,
-     "stock": 1,
+     "stock": 0,
      "url": "https://sh-aka.com.ar/productos/flower-shirt-marino-ob9ql/?variant=1496186356"
     },
     {
@@ -3089,7 +3093,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 5,
+     "stock": 4,
      "url": "https://sh-aka.com.ar/productos/flower-shirt-marino-ob9ql/?variant=1496186370"
     },
     {
@@ -3101,7 +3105,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 11,
+     "stock": 10,
      "url": "https://sh-aka.com.ar/productos/flower-shirt-marino-ob9ql/?variant=1496186383"
     },
     {
@@ -3881,7 +3885,7 @@
      "precio_anterior": 130000.0,
      "disponible": true,
      "preorden": false,
-     "stock": 9,
+     "stock": 8,
      "url": "https://sh-aka.com.ar/productos/tailored-smmr-pant-sastrero-16am7/?variant=1615134291"
     },
     {
@@ -5153,9 +5157,7 @@
    "variantes": [
     {
      "sku": "654",
-     "opciones": {
-      "Talle": "TALLE UNICO"
-     },
+     "opciones": {},
      "precio": 10000.0,
      "precio_anterior": null,
      "disponible": false,
@@ -5185,7 +5187,9 @@
    "variantes": [
     {
      "sku": "",
-     "opciones": {},
+     "opciones": {
+      "Talle": "S"
+     },
      "precio": 17500.0,
      "precio_anterior": 35000.0,
      "disponible": false,
@@ -5195,7 +5199,9 @@
     },
     {
      "sku": "371",
-     "opciones": {},
+     "opciones": {
+      "Talle": "M"
+     },
      "precio": 17500.0,
      "precio_anterior": 35000.0,
      "disponible": false,
@@ -5205,7 +5211,9 @@
     },
     {
      "sku": "372",
-     "opciones": {},
+     "opciones": {
+      "Talle": "L"
+     },
      "precio": 17500.0,
      "precio_anterior": 35000.0,
      "disponible": false,
@@ -8001,7 +8009,9 @@
    "variantes": [
     {
      "sku": "",
-     "opciones": {},
+     "opciones": {
+      "Talle": "S"
+     },
      "precio": 36000.0,
      "precio_anterior": 45000.0,
      "disponible": false,
@@ -8011,7 +8021,9 @@
     },
     {
      "sku": "368",
-     "opciones": {},
+     "opciones": {
+      "Talle": "M"
+     },
      "precio": 36000.0,
      "precio_anterior": 45000.0,
      "disponible": false,
@@ -8021,7 +8033,9 @@
     },
     {
      "sku": "369",
-     "opciones": {},
+     "opciones": {
+      "Talle": "L"
+     },
      "precio": 36000.0,
      "precio_anterior": 45000.0,
      "disponible": false,
@@ -10714,7 +10728,7 @@
      "precio_anterior": 95000.0,
      "disponible": true,
      "preorden": false,
-     "stock": 2,
+     "stock": 1,
      "url": "https://sh-aka.com.ar/productos/3-longsleeve-shirt-crudo-156s2/?variant=1615144648"
     },
     {
@@ -11606,7 +11620,7 @@
      "precio_anterior": 90000.0,
      "disponible": true,
      "preorden": false,
-     "stock": 24,
+     "stock": 23,
      "url": "https://sh-aka.com.ar/productos/big-dreamz-polo-negro-7xoy0/?variant=1631288679"
     },
     {
@@ -11618,7 +11632,7 @@
      "precio_anterior": 90000.0,
      "disponible": true,
      "preorden": false,
-     "stock": 25,
+     "stock": 23,
      "url": "https://sh-aka.com.ar/productos/big-dreamz-polo-negro-7xoy0/?variant=1631288680"
     },
     {
@@ -11630,7 +11644,7 @@
      "precio_anterior": 90000.0,
      "disponible": true,
      "preorden": false,
-     "stock": 12,
+     "stock": 11,
      "url": "https://sh-aka.com.ar/productos/big-dreamz-polo-negro-7xoy0/?variant=1631288681"
     }
    ]
@@ -11798,7 +11812,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 4,
+     "stock": 2,
      "url": "https://sh-aka.com.ar/productos/3-longsleeve-shirt-1igpy/?variant=1645756459"
     },
     {
@@ -11810,7 +11824,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 7,
+     "stock": 6,
      "url": "https://sh-aka.com.ar/productos/3-longsleeve-shirt-1igpy/?variant=1645756465"
     },
     {
@@ -11822,7 +11836,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 7,
+     "stock": 5,
      "url": "https://sh-aka.com.ar/productos/3-longsleeve-shirt-1igpy/?variant=1645756472"
     },
     {
@@ -11834,7 +11848,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 5,
+     "stock": 3,
      "url": "https://sh-aka.com.ar/productos/3-longsleeve-shirt-1igpy/?variant=1645756487"
     }
    ]
@@ -13928,9 +13942,7 @@
    "variantes": [
     {
      "sku": "",
-     "opciones": {
-      "Talle": "S"
-     },
+     "opciones": {},
      "precio": 15000.0,
      "precio_anterior": 30000.0,
      "disponible": false,
@@ -13940,9 +13952,7 @@
     },
     {
      "sku": "368",
-     "opciones": {
-      "Talle": "M"
-     },
+     "opciones": {},
      "precio": 15000.0,
      "precio_anterior": 30000.0,
      "disponible": false,
@@ -13952,9 +13962,7 @@
     },
     {
      "sku": "369",
-     "opciones": {
-      "Talle": "L"
-     },
+     "opciones": {},
      "precio": 15000.0,
      "precio_anterior": 30000.0,
      "disponible": false,
@@ -14443,7 +14451,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 4,
+     "stock": 3,
      "url": "https://sh-aka.com.ar/productos/3-squared-longsleeve-shirt-1vxry/?variant=1645756386"
     },
     {
@@ -14467,7 +14475,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 8,
+     "stock": 6,
      "url": "https://sh-aka.com.ar/productos/3-squared-longsleeve-shirt-1vxry/?variant=1645756399"
     },
     {
@@ -14479,7 +14487,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 4,
+     "stock": 2,
      "url": "https://sh-aka.com.ar/productos/3-squared-longsleeve-shirt-1vxry/?variant=1645756407"
     }
    ]
@@ -16725,7 +16733,7 @@
      "precio_anterior": 95000.0,
      "disponible": true,
      "preorden": false,
-     "stock": 25,
+     "stock": 24,
      "url": "https://sh-aka.com.ar/productos/vntg-polo-negro-fycqu/?variant=1631288731"
     },
     {
@@ -16737,7 +16745,7 @@
      "precio_anterior": 95000.0,
      "disponible": true,
      "preorden": false,
-     "stock": 19,
+     "stock": 18,
      "url": "https://sh-aka.com.ar/productos/vntg-polo-negro-fycqu/?variant=1631288732"
     },
     {
@@ -16749,7 +16757,7 @@
      "precio_anterior": 95000.0,
      "disponible": true,
      "preorden": false,
-     "stock": 8,
+     "stock": 7,
      "url": "https://sh-aka.com.ar/productos/vntg-polo-negro-fycqu/?variant=1631288733"
     }
    ]
@@ -16973,7 +16981,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 13,
+     "stock": 11,
      "url": "https://sh-aka.com.ar/productos/the-shk-denim/?variant=980322173"
     },
     {
@@ -16985,7 +16993,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 33,
+     "stock": 31,
      "url": "https://sh-aka.com.ar/productos/the-shk-denim/?variant=980322175"
     },
     {
@@ -16997,7 +17005,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 21,
+     "stock": 19,
      "url": "https://sh-aka.com.ar/productos/the-shk-denim/?variant=980322176"
     },
     {
@@ -18260,7 +18268,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 7,
+     "stock": 5,
      "url": "https://sh-aka.com.ar/productos/the-vntg-boardshort-azul/?variant=1367950155"
     }
    ]
@@ -19691,7 +19699,9 @@
    "variantes": [
     {
      "sku": "299",
-     "opciones": {},
+     "opciones": {
+      "Talle": "S"
+     },
      "precio": 15000.0,
      "precio_anterior": 30000.0,
      "disponible": false,
@@ -19701,7 +19711,9 @@
     },
     {
      "sku": "300",
-     "opciones": {},
+     "opciones": {
+      "Talle": "M"
+     },
      "precio": 15000.0,
      "precio_anterior": 30000.0,
      "disponible": false,
@@ -19711,7 +19723,9 @@
     },
     {
      "sku": "301",
-     "opciones": {},
+     "opciones": {
+      "Talle": "L"
+     },
      "precio": 15000.0,
      "precio_anterior": 30000.0,
      "disponible": false,
@@ -22614,7 +22628,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 85,
+     "stock": 84,
      "url": "https://sh-aka.com.ar/productos/surfer-boardshort-1sacb/?variant=1645758175"
     },
     {
@@ -22626,7 +22640,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 86,
+     "stock": 85,
      "url": "https://sh-aka.com.ar/productos/surfer-boardshort-1sacb/?variant=1645758179"
     },
     {
@@ -23967,9 +23981,9 @@
      },
      "precio": 85000.0,
      "precio_anterior": null,
-     "disponible": true,
+     "disponible": false,
      "preorden": false,
-     "stock": 1,
+     "stock": 0,
      "url": "https://sh-aka.com.ar/productos/fire-3-shirt-marron-1962n/?variant=1645756622"
     },
     {
@@ -23981,7 +23995,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 7,
+     "stock": 5,
      "url": "https://sh-aka.com.ar/productos/fire-3-shirt-marron-1962n/?variant=1645756640"
     },
     {
@@ -25014,7 +25028,9 @@
    "variantes": [
     {
      "sku": "654",
-     "opciones": {},
+     "opciones": {
+      "Talle": "TALLE UNICO"
+     },
      "precio": 12000.0,
      "precio_anterior": null,
      "disponible": false,
@@ -25051,7 +25067,7 @@
      "precio_anterior": 70000.0,
      "disponible": true,
      "preorden": false,
-     "stock": 17,
+     "stock": 16,
      "url": "https://sh-aka.com.ar/productos/smmr-tee-crudo-14jyv/?variant=1615055440"
     },
     {
@@ -25063,7 +25079,7 @@
      "precio_anterior": 70000.0,
      "disponible": true,
      "preorden": false,
-     "stock": 38,
+     "stock": 37,
      "url": "https://sh-aka.com.ar/productos/smmr-tee-crudo-14jyv/?variant=1615055442"
     },
     {
@@ -25075,7 +25091,7 @@
      "precio_anterior": 70000.0,
      "disponible": true,
      "preorden": false,
-     "stock": 34,
+     "stock": 33,
      "url": "https://sh-aka.com.ar/productos/smmr-tee-crudo-14jyv/?variant=1615055443"
     },
     {
@@ -25087,7 +25103,7 @@
      "precio_anterior": 70000.0,
      "disponible": true,
      "preorden": false,
-     "stock": 13,
+     "stock": 12,
      "url": "https://sh-aka.com.ar/productos/smmr-tee-crudo-14jyv/?variant=1615055445"
     }
    ]
@@ -25822,7 +25838,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 4,
+     "stock": 2,
      "url": "https://sh-aka.com.ar/productos/sk8-waffle-tee-1p6am/?variant=1645757581"
     },
     {
@@ -26680,7 +26696,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 18,
+     "stock": 16,
      "url": "https://sh-aka.com.ar/productos/90s-boardshort-blanco-1yclz/?variant=1645758043"
     }
    ]
@@ -27921,9 +27937,7 @@
    "variantes": [
     {
      "sku": "",
-     "opciones": {
-      "Talle": "1"
-     },
+     "opciones": {},
      "precio": 90000.0,
      "precio_anterior": null,
      "disponible": true,
@@ -27933,9 +27947,7 @@
     },
     {
      "sku": "",
-     "opciones": {
-      "Talle": "2"
-     },
+     "opciones": {},
      "precio": 90000.0,
      "precio_anterior": null,
      "disponible": false,
@@ -28758,7 +28770,7 @@
      "precio_anterior": 30000.0,
      "disponible": true,
      "preorden": false,
-     "stock": 30,
+     "stock": 29,
      "url": "https://sh-aka.com.ar/productos/shk-morley-top/?variant=1073285384"
     }
    ]
@@ -29142,7 +29154,7 @@
      "precio_anterior": 90000.0,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 9,
      "url": "https://sh-aka.com.ar/productos/big-dreamz-polo-azul-1e7l7/?variant=1631288609"
     },
     {
@@ -29191,7 +29203,9 @@
    "variantes": [
     {
      "sku": "",
-     "opciones": {},
+     "opciones": {
+      "Talle": "1"
+     },
      "precio": 90000.0,
      "precio_anterior": null,
      "disponible": true,
@@ -29201,7 +29215,9 @@
     },
     {
      "sku": "",
-     "opciones": {},
+     "opciones": {
+      "Talle": "2"
+     },
      "precio": 90000.0,
      "precio_anterior": null,
      "disponible": false,
@@ -29231,9 +29247,7 @@
    "variantes": [
     {
      "sku": "747",
-     "opciones": {
-      "Talle": "S"
-     },
+     "opciones": {},
      "precio": 15000.0,
      "precio_anterior": 30000.0,
      "disponible": false,
@@ -29243,9 +29257,7 @@
     },
     {
      "sku": "748",
-     "opciones": {
-      "Talle": "M"
-     },
+     "opciones": {},
      "precio": 15000.0,
      "precio_anterior": 30000.0,
      "disponible": false,
@@ -29255,9 +29267,7 @@
     },
     {
      "sku": "749",
-     "opciones": {
-      "Talle": "L"
-     },
+     "opciones": {},
      "precio": 15000.0,
      "precio_anterior": 30000.0,
      "disponible": false,
@@ -32035,7 +32045,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 4,
+     "stock": 2,
      "url": "https://sh-aka.com.ar/productos/90s-boardshort-azul-2jqmw/?variant=1645758096"
     }
    ]
@@ -32470,7 +32480,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 4,
+     "stock": 3,
      "url": "https://sh-aka.com.ar/productos/squared-smmr-shirt-verde-ipkt1/?variant=1615148521"
     },
     {
@@ -32762,7 +32772,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 6,
+     "stock": 5,
      "url": "https://sh-aka.com.ar/productos/the-shk-denim-azul/?variant=980322497"
     },
     {
@@ -32774,7 +32784,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 11,
+     "stock": 10,
      "url": "https://sh-aka.com.ar/productos/the-shk-denim-azul/?variant=980322499"
     },
     {
@@ -32786,7 +32796,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 9,
      "url": "https://sh-aka.com.ar/productos/the-shk-denim-azul/?variant=980322502"
     },
     {
@@ -33050,7 +33060,7 @@
    "caracteristicas": {},
    "precio_desde": 63000.0,
    "moneda": "ARS",
-   "disponible": true,
+   "disponible": false,
    "imagenes": [
     "https://acdn-us.mitiendanube.com/stores/001/708/518/products/polo-big-dreamz-cruda-hombre-1-358c3a19bea2c8cbb517935737138038-1024-1024.webp",
     "https://acdn-us.mitiendanube.com/stores/001/708/518/products/polo-big-dreamz-cruda-hombre-2-9e80051d398c0c703e17935737168351-1024-1024.webp",
@@ -33064,9 +33074,9 @@
      },
      "precio": 63000.0,
      "precio_anterior": 90000.0,
-     "disponible": true,
+     "disponible": false,
      "preorden": false,
-     "stock": 1,
+     "stock": 0,
      "url": "https://sh-aka.com.ar/productos/big-dreamz-polo-manteca-fmaiw/?variant=1631288268"
     },
     {
@@ -33202,7 +33212,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 4,
+     "stock": 3,
      "url": "https://sh-aka.com.ar/productos/fire-3-shirt-celeste-13mzr/?variant=1645756526"
     },
     {
@@ -33214,7 +33224,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 8,
+     "stock": 7,
      "url": "https://sh-aka.com.ar/productos/fire-3-shirt-celeste-13mzr/?variant=1645756536"
     },
     {
@@ -33226,7 +33236,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 11,
+     "stock": 9,
      "url": "https://sh-aka.com.ar/productos/fire-3-shirt-celeste-13mzr/?variant=1645756544"
     },
     {
@@ -33238,7 +33248,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 6,
+     "stock": 3,
      "url": "https://sh-aka.com.ar/productos/fire-3-shirt-celeste-13mzr/?variant=1645756549"
     }
    ]
@@ -33563,7 +33573,9 @@
    "variantes": [
     {
      "sku": "",
-     "opciones": {},
+     "opciones": {
+      "Talle": "35-36"
+     },
      "precio": 45000.0,
      "precio_anterior": null,
      "disponible": false,
@@ -33573,7 +33585,9 @@
     },
     {
      "sku": "",
-     "opciones": {},
+     "opciones": {
+      "Talle": "37-38"
+     },
      "precio": 45000.0,
      "precio_anterior": null,
      "disponible": false,
@@ -33583,7 +33597,9 @@
     },
     {
      "sku": "",
-     "opciones": {},
+     "opciones": {
+      "Talle": "39-40"
+     },
      "precio": 45000.0,
      "precio_anterior": null,
      "disponible": false,
@@ -33593,7 +33609,9 @@
     },
     {
      "sku": "",
-     "opciones": {},
+     "opciones": {
+      "Talle": "41-42"
+     },
      "precio": 45000.0,
      "precio_anterior": null,
      "disponible": false,
@@ -33603,7 +33621,9 @@
     },
     {
      "sku": "",
-     "opciones": {},
+     "opciones": {
+      "Talle": "43-44"
+     },
      "precio": 45000.0,
      "precio_anterior": null,
      "disponible": false,
@@ -33613,7 +33633,9 @@
     },
     {
      "sku": "",
-     "opciones": {},
+     "opciones": {
+      "Talle": "45-46"
+     },
      "precio": 45000.0,
      "precio_anterior": null,
      "disponible": false,

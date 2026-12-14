@@ -4,24 +4,24 @@
     "avisos": {}
   },
   "kronotime": {
-    "graves": {
-      "Cambio brusco de precio respecto de la corrida anterior": {
+    "graves": {},
+    "avisos": {
+      "Precio cambiado y confirmado (se mantuvo 3 corridas)": {
         "cantidad": 35,
         "ejemplos": [
-          "886678691128 · Reloj Deportivo para Hombre Invicta Pro Diver INV69844 - Bla: 1.7999e+06 -> 599900 (se acepta si se mantiene 3 corridas)",
-          "886678680030 · Reloj para Hombre Invicta Pro Diver 50112 - Plateado: 1.1199e+06 -> 299900 (se acepta si se mantiene 3 corridas)",
-          "886678680016 · Reloj para Mujer Invicta Angel 50110 - Gold, Steel: 1.1199e+06 -> 299900 (se acepta si se mantiene 3 corridas)",
-          "886678464975 · Lentes de Sol Technomarine TMEW008-01 Blanco: 499900 -> 149900 (se acepta si se mantiene 3 corridas)",
-          "886678464982 · Lentes de Sol Technomarine TMEW008-02 Negro: 499900 -> 149900 (se acepta si se mantiene 3 corridas)",
-          "886678464999 · Lentes de Sol Technomarine TMEW008-03 Azul: 499900 -> 149900 (se acepta si se mantiene 3 corridas)",
-          "886678465002 · Lentes de Sol Technomarine TMEW008-04 Negro: 499900 -> 149900 (se acepta si se mantiene 3 corridas)",
-          "886678465019 · Lentes de Sol Technomarine TMEW008-05 Negro: 499900 -> 149900 (se acepta si se mantiene 3 corridas)",
-          "886678465026 · Lentes de Sol Technomarine TMEW008-06 Negro: 499900 -> 149900 (se acepta si se mantiene 3 corridas)",
-          "886678465040 · Lentes de Sol Technomarine TMEW009-01 Transparente: 499900 -> 149900 (se acepta si se mantiene 3 corridas)"
+          "886678691128 · Reloj Deportivo para Hombre Invicta Pro Diver INV69844 - Bla: 1.7999e+06 -> 599900",
+          "886678680030 · Reloj para Hombre Invicta Pro Diver 50112 - Plateado: 1.1199e+06 -> 299900",
+          "886678680016 · Reloj para Mujer Invicta Angel 50110 - Gold, Steel: 1.1199e+06 -> 299900",
+          "886678464975 · Lentes de Sol Technomarine TMEW008-01 Blanco: 499900 -> 149900",
+          "886678464982 · Lentes de Sol Technomarine TMEW008-02 Negro: 499900 -> 149900",
+          "886678464999 · Lentes de Sol Technomarine TMEW008-03 Azul: 499900 -> 149900",
+          "886678465002 · Lentes de Sol Technomarine TMEW008-04 Negro: 499900 -> 149900",
+          "886678465019 · Lentes de Sol Technomarine TMEW008-05 Negro: 499900 -> 149900",
+          "886678465026 · Lentes de Sol Technomarine TMEW008-06 Negro: 499900 -> 149900",
+          "886678465040 · Lentes de Sol Technomarine TMEW009-01 Transparente: 499900 -> 149900"
         ]
       }
-    },
-    "avisos": {}
+    }
   },
   "giani": {
     "graves": {},
@@ -51,14 +51,7 @@
     }
   },
   "vlackhockey-2": {
-    "graves": {
-      "Cambio brusco de precio respecto de la corrida anterior": {
-        "cantidad": 1,
-        "ejemplos": [
-          "53C0200   LA8 · Buzo Micropolar Unisex Lichana Niños - Ninas3 - 8 / Lima: 22000 -> 3.31e+09 (se acepta si se mantiene 3 corridas)"
-        ]
-      }
-    },
+    "graves": {},
     "avisos": {
       "Sin descripción": {
         "cantidad": 16,
@@ -73,6 +66,12 @@
           "64D0101   10XL · Remera Amguel Unisex - XL / Negro",
           "64D0101   LVS · Remera Amguel Unisex - Unisex2 - S / Lavanda",
           "64D0101   LVM · Remera Amguel Unisex - Unisex2 - M / Lavanda"
+        ]
+      },
+      "Precio cambiado y confirmado (se mantuvo 3 corridas)": {
+        "cantidad": 1,
+        "ejemplos": [
+          "53C0200   LA8 · Buzo Micropolar Unisex Lichana Niños - Ninas3 - 8 / Lima: 22000 -> 3.31e+09"
         ]
       }
     }
@@ -105,7 +104,7 @@
     "graves": {},
     "avisos": {
       "Sin descripción": {
-        "cantidad": 150,
+        "cantidad": 148,
         "ejemplos": [
           "WXJU2 · Vestido YM8729",
           "6DAVW · Conjunto 66545",
