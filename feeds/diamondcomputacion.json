@@ -1,8 +1,8 @@
 {
  "tienda": "Diamond Computacion",
  "url": "https://www.diamondcomputacion.com.ar",
- "generado": "2026-12-14T15:19:14+00:00",
- "total": 1515,
+ "generado": "2026-12-14T17:02:49+00:00",
+ "total": 1517,
  "productos": [
   {
    "titulo": "Carry Disk Netmak NM-CASEAL 2.5\" SATA",
@@ -98,7 +98,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/memoria-microsd-hiksemi-neo/p?skuId=1554"
     },
     {
@@ -186,7 +186,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/tinta-epson-504/p?skuId=792"
     },
     {
@@ -199,7 +199,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/tinta-epson-504/p?skuId=793"
     }
    ]
@@ -242,13 +242,13 @@
      "sku": "544220",
      "opciones": {
       "Color": "Cian",
-      "stockensucursal": "1"
+      "stockensucursal": "0"
      },
      "precio": 25100.0,
      "precio_anterior": null,
-     "disponible": true,
+     "disponible": false,
      "preorden": false,
-     "stock": 1,
+     "stock": 0,
      "url": "https://www.diamondcomputacion.com.ar/tinta-epson-544/p?skuId=795"
     },
     {
@@ -1414,7 +1414,7 @@
       "Capacidad": "16GB",
       "stockensucursal": "0"
      },
-     "precio": 281500.0,
+     "precio": 278800.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
@@ -2004,7 +2004,7 @@
     "Factor de forma": "2.5 pulgadas",
     "Máxima velocidad de lectura": "500 MB/s"
    },
-   "precio_desde": 125100.0,
+   "precio_desde": 126000.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -2019,7 +2019,7 @@
       "Capacidad": "240GB",
       "stockensucursal": "0"
      },
-     "precio": 125100.0,
+     "precio": 126000.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
@@ -3543,7 +3543,7 @@
     "Velocidad": "3200MHZ",
     "RGB": "No"
    },
-   "precio_desde": 155200.0,
+   "precio_desde": 152000.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -3558,7 +3558,7 @@
       "Capacidad": "8GB",
       "stockensucursal": "0"
      },
-     "precio": 155200.0,
+     "precio": 152000.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
@@ -3878,7 +3878,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/memoria-ram-ddr4-3200mhz-kingston-fury-beast/p?skuId=562"
     },
     {
@@ -4311,7 +4311,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/procesador-intel-core-ultra-9-285/p?skuId=3935"
     }
    ]
@@ -5068,43 +5068,6 @@
    ]
   },
   {
-   "titulo": "Placa de video ASUS Prime RTX 5060 Ti OC 16 GB",
-   "url": "https://www.diamondcomputacion.com.ar/placa-de-video-asus-prime-rtx-5060-ti-oc-16-gb/p",
-   "marca": "ASUS",
-   "categorias": [
-    "Componentes de PC",
-    "Placas de Video",
-    "Nvidia"
-   ],
-   "descripcion": "Placa de video ASUS Prime RTX 5060 Ti OC 16 GB con 16 GB GDDR7 y bus de memoria de 128 bits. Este modelo cuenta con refrigeración de tres ventiladores Axial-tech.",
-   "caracteristicas": {
-    "Modelo": "Prime RTX 5060 Ti OC 16 GB",
-    "Memoria de video": "16 GB",
-    "Tipo de memoria": "GDDR7",
-    "Interfaz de memoria": "128 bits",
-    "stockensucursal": "0",
-    "IVA": "10.5%"
-   },
-   "precio_desde": 2135052.0,
-   "moneda": "ARS",
-   "disponible": false,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/170904/sku3923foto01.png?v=639326161972970000"
-   ],
-   "variantes": [
-    {
-     "sku": "4711636014755",
-     "opciones": {},
-     "precio": 2135052.0,
-     "precio_anterior": null,
-     "disponible": false,
-     "preorden": false,
-     "stock": 0,
-     "url": "https://www.diamondcomputacion.com.ar/placa-de-video-asus-prime-rtx-5060-ti-oc-16-gb/p?skuId=3923"
-    }
-   ]
-  },
-  {
    "titulo": "Auricular Bluetooth Skullcandy Crusher ANC 2 Over Ear",
    "url": "https://www.diamondcomputacion.com.ar/skullcandy-crusher-anc-2/p",
    "marca": "Genérico",
@@ -5273,7 +5236,7 @@
     "IVA": "21%",
     "stockensucursal": "0"
    },
-   "precio_desde": 13400.0,
+   "precio_desde": 13100.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -5285,7 +5248,7 @@
     {
      "sku": "8309811",
      "opciones": {},
-     "precio": 13400.0,
+     "precio": 13100.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
@@ -7325,7 +7288,7 @@
      "opciones": {
       "Color": "Negro"
      },
-     "precio": 27600.0,
+     "precio": 27700.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
@@ -8069,7 +8032,7 @@
      "opciones": {
       "Color": "Beige"
      },
-     "precio": 35400.0,
+     "precio": 35500.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
@@ -8162,7 +8125,7 @@
     "IVA": "21%",
     "Inalámbrico": "Si"
    },
-   "precio_desde": 28200.0,
+   "precio_desde": 28100.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -8176,7 +8139,7 @@
      "opciones": {
       "Color": "Beige"
      },
-     "precio": 28200.0,
+     "precio": 28100.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
@@ -8286,7 +8249,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/auriculares-bluetooth-intco-ultrapods-rdh-204/p?skuId=3789"
     }
    ]
@@ -8500,7 +8463,7 @@
     "IVA": "21%",
     "stockensucursal": "0"
    },
-   "precio_desde": 12600.0,
+   "precio_desde": 12800.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -8512,7 +8475,7 @@
     {
      "sku": "521524748",
      "opciones": {},
-     "precio": 12600.0,
+     "precio": 12800.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
@@ -8814,7 +8777,7 @@
      "opciones": {
       "Color": "Negro"
      },
-     "precio": 28100.0,
+     "precio": 27900.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
@@ -9441,7 +9404,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/cooler-gabinete-arctic-p12-pro-reverse/p?skuId=3754"
     }
    ]
@@ -14248,7 +14211,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/auricular-t-dagger-sona-t-rgh304w-white/p?skuId=3507"
     }
    ]
@@ -14338,7 +14301,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/impresora-epson-ecotank-l3352-wifi-multifuncion/p?skuId=3504"
     }
    ]
@@ -16675,9 +16638,9 @@
      },
      "precio": 41400.0,
      "precio_anterior": null,
-     "disponible": false,
+     "disponible": true,
      "preorden": false,
-     "stock": 0,
+     "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/teclado-t-dagger-bora-lite-t-tgk313-lit/p?skuId=3482"
     },
     {
@@ -17985,7 +17948,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/fuente-msi-a550bn-550w-80-bronze/p?skuId=3395"
     }
    ]
@@ -19015,7 +18978,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/pendrive-kingston-exodia-g2-dtx-g2/p?skuId=3439"
     },
     {
@@ -21096,35 +21059,22 @@
     "stockensucursal": "0",
     "IVA": "10.5%"
    },
-   "precio_desde": 859000.0,
+   "precio_desde": 1163000.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/168984/8-8178051276ed972f2817531474155000-1024-1024.png?v=639232734409830000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/168985/6-3263c3aa025df00ce317531474123852-1024-1024.png?v=639232734410170000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/168878/BAMBULAB-A1COMBO.jpg?v=639208464378330000"
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/168878/BAMBULAB-A1COMBO.jpg?v=639208464378330000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/168879/impresora-3d-bambu-lab-a1-combo-multicolor-con-ams-4-colores-fdm-1-12c4bd0e91c2f9f9e617564982908892-640-0.jpg?v=639208464378500000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/168880/41IDUTWnnqL.jpg?v=639208464378670000"
    ],
    "variantes": [
-    {
-     "sku": "3900591904718",
-     "opciones": {
-      "Versión": "Estándar",
-      "Stockensucursal": "0"
-     },
-     "precio": 859000.0,
-     "precio_anterior": null,
-     "disponible": false,
-     "preorden": false,
-     "stock": 0,
-     "url": "https://www.diamondcomputacion.com.ar/impresora-3d-bambu-lab-a1/p?skuId=3266"
-    },
     {
      "sku": "6977252425476",
      "opciones": {
       "Versión": "Combo (AMS Lite)",
       "Stockensucursal": "1"
      },
-     "precio": 1287900.0,
+     "precio": 1163000.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
@@ -22634,7 +22584,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/impresora-multifunci-n-epson-ecotank-l3310/p?skuId=3203"
     }
    ]
@@ -24706,7 +24656,7 @@
     "stockensucursal": "0",
     "IVA": "21%"
    },
-   "precio_desde": 12600.0,
+   "precio_desde": 12500.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -24718,7 +24668,7 @@
     {
      "sku": "21302012",
      "opciones": {},
-     "precio": 12600.0,
+     "precio": 12500.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
@@ -27612,6 +27562,45 @@
    ]
   },
   {
+   "titulo": "Tira LED TP-Link Tapo L930-5 RGB WiFi",
+   "url": "https://www.diamondcomputacion.com.ar/tira-led-tp-link-tapo-l930-5-multicolor-wifi/p",
+   "marca": "TP-Link",
+   "categorias": [
+    "Conectividad",
+    "Dispositivos Smart"
+   ],
+   "descripcion": "TP-Link Tapo L930-5 RGB WiFi permite cambiar el color de la iluminación desde la red Wi-Fi con una tira LED RGB para ambientar el escritorio.\n\nMarca TP-Link\n\nModelo Tapo L930-5 RGB WiFi\n\nAlimentación Fuente externa\n\nConectividad Wi-Fi\n\nIluminación RGB",
+   "caracteristicas": {
+    "Alimentación": "Fuente externa",
+    "Ecosistemas compatibles": "Google Home, Amazon Alexa, Apple Home",
+    "Hub requerido": "No",
+    "Protocolo de comunicación": "Wi-Fi",
+    "Tipo de dispositivo": "Tira LED",
+    "stockensucursal": "0",
+    "IVA": "21%"
+   },
+   "precio_desde": 59800.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167519/4897098681367_1.jpg?v=639155983549570000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167520/4897098681367_2.jpg?v=639155983549970000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167521/4897098681367_3.jpg?v=639155983549970000"
+   ],
+   "variantes": [
+    {
+     "sku": "4897098681367",
+     "opciones": {},
+     "precio": 59800.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 1,
+     "url": "https://www.diamondcomputacion.com.ar/tira-led-tp-link-tapo-l930-5-multicolor-wifi/p?skuId=2954"
+    }
+   ]
+  },
+  {
    "titulo": "Pasta térmica Arctic MX-4 4g",
    "url": "https://www.diamondcomputacion.com.ar/pasta-termica-arctic-mx-4-4g-c-espatula/p",
    "marca": "Arctic",
@@ -30125,6 +30114,52 @@
    ]
   },
   {
+   "titulo": "Escritorio Gamer Raptor Glow Station SE RGB",
+   "url": "https://www.diamondcomputacion.com.ar/escritorio-gamer-raptor-glow-station-se-rgb/p",
+   "marca": "Raptor",
+   "categorias": [
+    "Sillas y Escritorios",
+    "Escritorios"
+   ],
+   "descripcion": "Escritorio Gamer Raptor Glow Station SE RGB. La superficie o estructura usa madera mdf. Mide 120 x 60 x 75 cm.\n\nMarca Raptor\n\nMedidas 120 x 60 x 75 cm\n\nMaterial de la tapa Madera MDF\n\nMaterial de la estructura Metal\n\nPasacables Sí\n\nRegulación de altura No\n\nSoporte para monitor No",
+   "caracteristicas": {
+    "Tipo de escritorio": "Gamer",
+    "Material de la tapa": "Madera MDF",
+    "Material de la estructura": "Metal",
+    "Color": "Negro",
+    "Medidas": "120 x 60 x 75 cm",
+    "Peso": "15 kg",
+    "IVA": "21%",
+    "Pasacables": "Sí",
+    "Soporte para monitor": "No",
+    "Soporte para CPU": "No",
+    "Gancho para auriculares": "Sí",
+    "Iluminación RGB": "Sí",
+    "Regulación de altura": "No",
+    "stockensucursal": "0"
+   },
+   "precio_desde": 158900.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167076/0000000000418176000351252RAP-ESC-SE-RGB-005---1-.jpg?v=639172308177670000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167077/0000000000418176000251252RAP-ESC-SE-RGB-005---2-.jpg?v=639172308178030000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167078/0000000000418176000151251RAP-ESC-SE-RGB-005---3-.jpg?v=639172308178070000"
+   ],
+   "variantes": [
+    {
+     "sku": "418176",
+     "opciones": {},
+     "precio": 158900.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 10,
+     "url": "https://www.diamondcomputacion.com.ar/escritorio-gamer-raptor-glow-station-se-rgb/p?skuId=2812"
+    }
+   ]
+  },
+  {
    "titulo": "Placa de video MSI GeForce RTX 5050 Ventus 2X OC 8GB",
    "url": "https://www.diamondcomputacion.com.ar/placa-de-video-msi-rtx-5050-ventus-2x-oc-8g/p",
    "marca": "MSI",
@@ -30335,6 +30370,52 @@
      "preorden": false,
      "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/placa-de-video-msi-gt1030-4g-lp-ddr4-oc/p?skuId=2804"
+    }
+   ]
+  },
+  {
+   "titulo": "Escritorio Gamer Raptor Glow Station RGB",
+   "url": "https://www.diamondcomputacion.com.ar/escritorio-gamer-raptor-glow-station-rgb/p",
+   "marca": "Raptor",
+   "categorias": [
+    "Sillas y Escritorios",
+    "Escritorios"
+   ],
+   "descripcion": "Escritorio Gamer Raptor Glow Station RGB. La superficie o estructura usa madera mdf. Mide 120 x 60 x 75 cm.\n\nMarca Raptor\n\nMedidas 120 x 60 x 75 cm\n\nMaterial de la tapa Madera MDF\n\nMaterial de la estructura Metal\n\nPasacables Sí\n\nRegulación de altura No\n\nSoporte para monitor No",
+   "caracteristicas": {
+    "Tipo de escritorio": "Gamer",
+    "Material de la tapa": "Madera MDF",
+    "Material de la estructura": "Metal",
+    "Color": "Negro",
+    "Medidas": "120 x 60 x 75 cm",
+    "Peso": "15 kg",
+    "IVA": "21%",
+    "Pasacables": "Sí",
+    "Soporte para monitor": "No",
+    "Soporte para CPU": "No",
+    "Gancho para auriculares": "Sí",
+    "Iluminación RGB": "Sí",
+    "Regulación de altura": "No",
+    "stockensucursal": "0"
+   },
+   "precio_desde": 425500.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167079/000000000041817753015RAP-ESC-SE-RGB-005---1-.jpg?v=639172309276970000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167080/0000000000418177000253100RAP-ESC-SE-RGB-005---3-.jpg?v=639172309276970000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167081/0000000000418177000353100RAP-ESC-SE-RGB-005---2-.jpg?v=639172309276970000"
+   ],
+   "variantes": [
+    {
+     "sku": "418177",
+     "opciones": {},
+     "precio": 425500.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 10,
+     "url": "https://www.diamondcomputacion.com.ar/escritorio-gamer-raptor-glow-station-rgb/p?skuId=2803"
     }
    ]
   },
@@ -32124,43 +32205,6 @@
    ]
   },
   {
-   "titulo": "Monitor Gigabyte GS32QC 32\" QHD 165Hz Curvo",
-   "url": "https://www.diamondcomputacion.com.ar/monitor-32-gigabyte-gs32qc-qhd-165hz-curvo/p",
-   "marca": "Gigabyte",
-   "categorias": [
-    "Monitores",
-    "Monitores Gamer"
-   ],
-   "descripcion": "Seguí movimientos rápidos durante una partida con el Gigabyte GS32QC. Su pantalla llega a 165 Hz en resolución QHD.\n\nGigabyte GS32QC combina una pantalla de 32 pulgadas con resolución QHD.\n\nLa frecuencia de actualización es de 165 Hz.\n\nMarca Gigabyte\n\nModelo GS32QC\n\nPulgadas 32 pulgadas\n\nTasa de refresco 165 Hz\n\nResolución QHD",
-   "caracteristicas": {
-    "Tasa de refresco": "165 Hz",
-    "IVA": "21%",
-    "Pulgadas": "32 pulgadas"
-   },
-   "precio_desde": 601500.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/166628/monitor-gamer-curvo-32-gigabyte-gs32qc-qhd-165hz-1ms-1.jpg?v=639063384333970000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/166629/monitor-gamer-curvo-32-gigabyte-gs32qc-qhd-165hz-1ms-0.jpg?v=639063384334270000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/166630/monitor-gamer-curvo-32-gigabyte-gs32qc-qhd-165hz-1ms-2.jpg?v=639063384334430000"
-   ],
-   "variantes": [
-    {
-     "sku": "4719331854188",
-     "opciones": {
-      "stockensucursal": "0"
-     },
-     "precio": 601500.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://www.diamondcomputacion.com.ar/monitor-32-gigabyte-gs32qc-qhd-165hz-curvo/p?skuId=2695"
-    }
-   ]
-  },
-  {
    "titulo": "Stick Onn Google TV Watch HD con remoto",
    "url": "https://www.diamondcomputacion.com.ar/google-tv-watch-onn-stick-hd/p",
    "marca": "Google",
@@ -32614,6 +32658,44 @@
    ]
   },
   {
+   "titulo": "Repetidor WiFi Mercusys MW300RE 300Mbps Blanco",
+   "url": "https://www.diamondcomputacion.com.ar/extensor-de-seal-mercusys-mw300re-wifi-300mbps-col/p",
+   "marca": "Mercusys",
+   "categorias": [
+    "Conectividad",
+    "Repetidores"
+   ],
+   "descripcion": "Mercusys MW300RE extiende una red Wi-Fi de 2,4 GHz. Las versiones con tres antenas usan antenas externas.\n\nEl indicador de señal ayuda a ubicarlo donde todavía recibe señal del router.\n\nMarca Mercusys\n\nModelo MW300RE\n\nVelocidad Wi-Fi Hasta 300 Mbps\n\nWi-Fi N300 en 2,4 GHz\n\nAntenas 3 externas\n\nIndicador Nivel de señal",
+   "caracteristicas": {
+    "Marca": "Mercusys",
+    "Modelo": "MW300RE",
+    "Color": "Blanco",
+    "Velocidad Wi-Fi": "Hasta 300 Mbps",
+    "IVA": "21%",
+    "stockensucursal": "0"
+   },
+   "precio_desde": 22200.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/166411/Image-1.jpg?v=639047891870000000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/166412/Image-2.jpg?v=639047891876230000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/166413/Image-3.jpg?v=639047891884000000"
+   ],
+   "variantes": [
+    {
+     "sku": "3004512",
+     "opciones": {},
+     "precio": 22200.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 1,
+     "url": "https://www.diamondcomputacion.com.ar/extensor-de-seal-mercusys-mw300re-wifi-300mbps-col/p?skuId=2676"
+    }
+   ]
+  },
+  {
    "titulo": "Repetidor WiFi TP-Link TL-WA850RE 300Mbps",
    "url": "https://www.diamondcomputacion.com.ar/extensor-de-rango-tp-link-para-pared-tl-wa850re-v7/p",
    "marca": "TP-Link",
@@ -32769,7 +32851,7 @@
     "IVA": "21%",
     "stockensucursal": "0"
    },
-   "precio_desde": 4900.0,
+   "precio_desde": 3900.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -32780,7 +32862,7 @@
     {
      "sku": "49194919",
      "opciones": {},
-     "precio": 4900.0,
+     "precio": 3900.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
@@ -33687,7 +33769,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/conversor-hdmi-a-vga-audio-35-con-cable/p?skuId=2628"
     }
    ]
@@ -33949,7 +34031,7 @@
    "caracteristicas": {
     "IVA": "21%"
    },
-   "precio_desde": 1500.0,
+   "precio_desde": 1000.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -33961,7 +34043,7 @@
      "opciones": {
       "stockensucursal": "0"
      },
-     "precio": 1500.0,
+     "precio": 1000.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
@@ -36037,13 +36119,13 @@
      "sku": "97855109187",
      "opciones": {
       "Color": "Azul",
-      "stockensucursal": "1"
+      "stockensucursal": "0"
      },
-     "precio": 21300.0,
+     "precio": 22919.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 99999,
      "url": "https://www.diamondcomputacion.com.ar/mouse-logitech-m280-wireless/p?skuId=2509"
     },
     {
@@ -36204,7 +36286,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/mouse-logitech-m317-inal-negro/p?skuId=2504"
     }
    ]
@@ -36595,7 +36677,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/placa-de-red-usb-d-link-n150-micro-dwa-121/p?skuId=2491"
     }
    ]
@@ -36668,7 +36750,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/placa-de-red-d-link-pci-e-dwa-548-wifi4-n300-2-ant/p?skuId=2489"
     }
    ]
@@ -40903,7 +40985,7 @@
    "caracteristicas": {
     "IVA": "21%"
    },
-   "precio_desde": 1900.0,
+   "precio_desde": 1000.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -40915,7 +40997,7 @@
      "opciones": {
       "stockensucursal": "0"
      },
-     "precio": 1900.0,
+     "precio": 1000.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
@@ -40969,7 +41051,7 @@
    "caracteristicas": {
     "IVA": "21%"
    },
-   "precio_desde": 1600.0,
+   "precio_desde": 1200.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -40982,7 +41064,7 @@
      "opciones": {
       "stockensucursal": "0"
      },
-     "precio": 1600.0,
+     "precio": 1200.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
@@ -41342,7 +41424,7 @@
       "Largo": "5 Metros",
       "stockensucursal": "0"
      },
-     "precio": 6000.0,
+     "precio": 5200.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
@@ -41355,7 +41437,7 @@
       "Largo": "10 Metros",
       "stockensucursal": "0"
      },
-     "precio": 9700.0,
+     "precio": 6800.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
@@ -41381,7 +41463,7 @@
       "Largo": "20 Metros",
       "stockensucursal": "0"
      },
-     "precio": 21000.0,
+     "precio": 11300.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
@@ -42880,40 +42962,6 @@
    ]
   },
   {
-   "titulo": "Switch D-Link DGS-1005A 10/100/1000 5 Puertos Gigabit",
-   "url": "https://www.diamondcomputacion.com.ar/switch-5-puertos-d-link-101001000-dgs-1005a/p",
-   "marca": "D-Link",
-   "categorias": [
-    "Conectividad",
-    "Switch"
-   ],
-   "descripcion": "D-Link DGS-1005A ofrece 5 puertos Gigabit de 10/100/1000 Mb/s para conectar equipos por cable.\n\nSirve para conectar varios dispositivos cerca del router, como la PC, una consola o un NAS.\n\nMarca D-Link\n\nModelo DGS-1005A\n\nCantidad de puertos 5\n\nVelocidad de los puertos 10/100/1000 Mb/s",
-   "caracteristicas": {
-    "IVA": "10.5%",
-    "stockensucursal": "0"
-   },
-   "precio_desde": 17439.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/164841/3110-producto-1.png?v=638961433707030000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/164842/602-producto-2.png?v=638961433707370000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/164843/8094-producto-3.png?v=638961433707370000"
-   ],
-   "variantes": [
-    {
-     "sku": "790069363961",
-     "opciones": {},
-     "precio": 17439.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://www.diamondcomputacion.com.ar/switch-5-puertos-d-link-101001000-dgs-1005a/p?skuId=2207"
-    }
-   ]
-  },
-  {
    "titulo": "Cámara de seguridad D-Link DCS-6501LH",
    "url": "https://www.diamondcomputacion.com.ar/camara-de-seguridad-d-link-dcs-6501lh-2k/p",
    "marca": "D-Link",
@@ -43146,6 +43194,40 @@
      "preorden": false,
      "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/placa-de-sonido-usb-71/p?skuId=2196"
+    }
+   ]
+  },
+  {
+   "titulo": "Switch D-Link DGS-1005A 10/100/1000 5 Puertos Gigabit",
+   "url": "https://www.diamondcomputacion.com.ar/switch-5-puertos-d-link-101001000-dgs-1005a/p",
+   "marca": "D-Link",
+   "categorias": [
+    "Conectividad",
+    "Switch"
+   ],
+   "descripcion": "D-Link DGS-1005A ofrece 5 puertos Gigabit de 10/100/1000 Mb/s para conectar equipos por cable.\n\nSirve para conectar varios dispositivos cerca del router, como la PC, una consola o un NAS.\n\nMarca D-Link\n\nModelo DGS-1005A\n\nCantidad de puertos 5\n\nVelocidad de los puertos 10/100/1000 Mb/s",
+   "caracteristicas": {
+    "IVA": "10.5%",
+    "stockensucursal": "0"
+   },
+   "precio_desde": 24600.0,
+   "moneda": "ARS",
+   "disponible": false,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/164841/3110-producto-1.png?v=638961433707030000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/164842/602-producto-2.png?v=638961433707370000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/164843/8094-producto-3.png?v=638961433707370000"
+   ],
+   "variantes": [
+    {
+     "sku": "790069363961",
+     "opciones": {},
+     "precio": 24600.0,
+     "precio_anterior": null,
+     "disponible": false,
+     "preorden": false,
+     "stock": 0,
+     "url": "https://www.diamondcomputacion.com.ar/switch-5-puertos-d-link-101001000-dgs-1005a/p?skuId=2207"
     }
    ]
   },
@@ -48306,7 +48388,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/mouse-intco-gamer-rdl-352/p?skuId=1936"
     }
    ]
@@ -48789,7 +48871,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/mouse-genius-nx-7000-inalambrico/p?skuId=1914"
     },
     {
@@ -49058,7 +49140,7 @@
     "IVA": "10.5",
     "Tipo": "DDR3"
    },
-   "precio_desde": 26900.0,
+   "precio_desde": 26500.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -49073,7 +49155,7 @@
       "Capacidad": "4GB",
       "stockensucursal": "0"
      },
-     "precio": 26900.0,
+     "precio": 26500.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
@@ -49670,6 +49752,50 @@
      "preorden": false,
      "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/cooler-cooler-master-sickleflow-edge-120-argb-3in1/p?skuId=1788"
+    }
+   ]
+  },
+  {
+   "titulo": "Cooler Gabinete Arctic P12 SLIM PST Black",
+   "url": "https://www.diamondcomputacion.com.ar/cooler-arctic-p12-slim-pwm-pst-black/p",
+   "marca": "Arctic",
+   "categorias": [
+    "Componentes de PC",
+    "Coolers",
+    "Gabinete"
+   ],
+   "descripcion": "Arctic P12 SLIM PST. La medida del ventilador es 120 x 120 x 15. El ventilador gira a 300 – 2100 RPM. El ventilador se conecta por 4 pines PWM + conector LED 3 pines.\n\nMarca Arctic\n\nModelo P12 SLIM PST\n\nDimensión del ventilador 120 x 120 x 15\n\nConexión 4 pines PWM + conector LED 3 pines\n\nVelocidad del ventilador 300 – 2100 RPM\n\nFlujo de aire máximo 42.1 CFM\n\nNivel de ruido 0.3 - 22 dBA\n\nIluminación No",
+   "caracteristicas": {
+    "Flujo de aire máximo": "42.1 CFM",
+    "Voltaje de funcionamiento del ventilador": "12V DC",
+    "Dimensión del ventilador": "120 x 120 x 15",
+    "Nivel de ruido": "0.3 - 22 dBA",
+    "IVA": "21%",
+    "Conexión": "4 pines PWM + conector LED 3 pines",
+    "Disipación de potencia": "No especificado",
+    "Velocidad del ventilador": "300 – 2100 RPM",
+    "Iluminación": "No"
+   },
+   "precio_desde": 15300.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/163239/p12-slim-pwm-pst-g01.jpg?v=638846398711930000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/163240/p12-slim-pwm-pst-black-pst-icon.png?v=638846398712100000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/163241/P12_Slim_PWM_PST_dimensions.jpg?v=638846398712230000"
+   ],
+   "variantes": [
+    {
+     "sku": "4895213703130",
+     "opciones": {
+      "stockensucursal": "0"
+     },
+     "precio": 15300.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 1,
+     "url": "https://www.diamondcomputacion.com.ar/cooler-arctic-p12-slim-pwm-pst-black/p?skuId=1787"
     }
    ]
   },
@@ -51469,7 +51595,7 @@
     "IVA": "10.5",
     "stockensucursal": "0"
    },
-   "precio_desde": 14200.0,
+   "precio_desde": 14300.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -51481,7 +51607,7 @@
     {
      "sku": "2501542205",
      "opciones": {},
-     "precio": 14200.0,
+     "precio": 14300.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
@@ -51503,7 +51629,7 @@
     "IVA": "10.5",
     "stockensucursal": "0"
    },
-   "precio_desde": 14200.0,
+   "precio_desde": 14300.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -51515,7 +51641,7 @@
     {
      "sku": "2052520545",
      "opciones": {},
-     "precio": 14200.0,
+     "precio": 14300.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
@@ -51537,7 +51663,7 @@
     "IVA": "10.5",
     "stockensucursal": "0"
    },
-   "precio_desde": 17600.0,
+   "precio_desde": 17800.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -51549,7 +51675,7 @@
     {
      "sku": "275469827",
      "opciones": {},
-     "precio": 17600.0,
+     "precio": 17800.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
@@ -51753,7 +51879,7 @@
     "Factor de forma": "M.2 2280",
     "MTTF": "1.500.000 horas"
    },
-   "precio_desde": 59200.0,
+   "precio_desde": 58700.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -51768,7 +51894,7 @@
       "Capacidad": "128GB",
       "stockensucursal": "0"
      },
-     "precio": 59200.0,
+     "precio": 58700.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
@@ -51781,7 +51907,7 @@
       "Capacidad": "256GB",
       "stockensucursal": "0"
      },
-     "precio": 110200.0,
+     "precio": 102600.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
@@ -52172,7 +52298,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/auricular-redragon-zeus-pro-h510-wireless/p?skuId=2568"
     }
    ]
@@ -52569,6 +52695,47 @@
      "preorden": false,
      "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/router-tp-link-rl-r480t-multi-wan/p?skuId=1613"
+    }
+   ]
+  },
+  {
+   "titulo": "Router TP-Link Archer AX23 AX1800 Dual Band",
+   "url": "https://www.diamondcomputacion.com.ar/router-tp-link-ax23-ax1800-archer-4-ant-dual-band/p",
+   "marca": "TP Link",
+   "categorias": [
+    "Conectividad",
+    "Routers"
+   ],
+   "descripcion": "TP Link Archer AX23. Es compatible con el estándar de red IEEE 802.11a/b/g/n/ac/ax.\n\nMarca TP Link\n\nModelo Archer AX23\n\nEstándares IEEE IEEE 802.11a/b/g/n/ac/ax\n\nFrecuencias 5 GHz\n\nTipo de frecuencia Doble banda\n\nCantidad de puertos LAN 4\n\nCantidad total de puertos 5\n\nAncho de banda 1775 Mbps\n\nFunciones Router Wi-Fi 6",
+   "caracteristicas": {
+    "Frecuencias": "5 GHz",
+    "Ancho de banda": "1775 Mbps",
+    "Estándares IEEE": "IEEE 802.11a/b/g/n/ac/ax",
+    "Cantidad de antenas externas": "4",
+    "Cantidad total de puertos": "5",
+    "Cantidad de puertos LAN": "4",
+    "Tipo de frecuencia": "Doble banda",
+    "IVA": "10.5%",
+    "stockensucursal": "0"
+   },
+   "precio_desde": 123500.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/162549/1normal_16272730162846.jpg.jpg?v=638811837114970000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/162550/2normal_1627273016492G.jpg.jpg?v=638811837115300000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/162551/Overview_AX23_02_normal_1627273064914m.jpg.jpg?v=638811837115430000"
+   ],
+   "variantes": [
+    {
+     "sku": "414396",
+     "opciones": {},
+     "precio": 123500.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 100,
+     "url": "https://www.diamondcomputacion.com.ar/router-tp-link-ax23-ax1800-archer-4-ant-dual-band/p?skuId=1612"
     }
    ]
   },
@@ -53484,7 +53651,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/kit-teclado-y-mouse-redragon-m617rgb-spm724-s143/p?skuId=1566"
     }
    ]
@@ -53612,7 +53779,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 99999,
      "url": "https://www.diamondcomputacion.com.ar/pendrive-hiksemi-m200r/p?skuId=3362"
     },
     {
@@ -54477,7 +54644,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/gabinete-raptor-sentinel-tg-mt-rgb/p?skuId=1456"
     }
    ]
@@ -55638,7 +55805,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/fuente-thermaltake-smart-80-plus-white/p?skuId=1402"
     },
     {
@@ -57221,7 +57388,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/combo-mouse-wireless-centrophorus-mousepad-pisces-redragon-m601wl-ba/p?skuId=1255"
     }
    ]
@@ -57316,7 +57483,7 @@
       "Iluminación": "Con RGB",
       "stockensucursal": "0"
      },
-     "precio": 291400.0,
+     "precio": 287500.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
@@ -57717,7 +57884,7 @@
     "Velocidad": "3200MHZ",
     "RGB": "No"
    },
-   "precio_desde": 168200.0,
+   "precio_desde": 156600.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -57732,7 +57899,7 @@
       "Capacidad": "8GB",
       "stockensucursal": "0"
      },
-     "precio": 168200.0,
+     "precio": 156600.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
@@ -58261,7 +58428,7 @@
       "Largo": "20 Metros",
       "stockensucursal": "1"
      },
-     "precio": 7100.0,
+     "precio": 6100.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
@@ -58400,7 +58567,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/auricular-redragon-ire-pro-inalambrico/p?skuId=1181"
     }
    ]
@@ -59947,50 +60114,6 @@
    ]
   },
   {
-   "titulo": "Procesador AMD Ryzen 5 8600G 5 Ghz",
-   "url": "https://www.diamondcomputacion.com.ar/procesador-amd-ryzen-5-8600g/p",
-   "marca": "AMD",
-   "categorias": [
-    "Componentes de PC",
-    "Procesadores",
-    "AMD"
-   ],
-   "descripcion": "Armá tu PC con el AMD Ryzen 5 8600G y sus 6 núcleos y 12 hilos. Es una base para navegar, trabajar con documentos y alternar entre aplicaciones.\n\nUsa el zócalo AM5. Integra gráficos en el procesador.\n\nMarca AMD\n\nModelo Ryzen 5 8600G\n\nZócalo AM5\n\nCantidad de núcleos 6\n\nCantidad de subprocesos 12\n\nFrecuencia Base 2800 MHz\n\nGráficos integrados Si\n\nCooler incluido Si\n\nTDP 65 W",
-   "caracteristicas": {
-    "Cantidad de núcleos": "6",
-    "Cantidad de subprocesos": "12",
-    "Cooler Stock": "Si",
-    "IVA": "10.5%",
-    "Graficos Integrados": "Si",
-    "Interfaz": "PCIe 5.0",
-    "Frecuencia Base": "2800 MHz",
-    "stockensucursal": "1",
-    "Caché": "16MB",
-    "TDP": "65 W",
-    "Zocalo": "AM5"
-   },
-   "precio_desde": 393700.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/160210/860055_1.jpg?v=638536251858630000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/160211/860055_2.jpg?v=639155889335330000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/160212/860055_3.jpg?v=639155889335400000"
-   ],
-   "variantes": [
-    {
-     "sku": "860055",
-     "opciones": {},
-     "precio": 393700.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://www.diamondcomputacion.com.ar/procesador-amd-ryzen-5-8600g/p?skuId=1058"
-    }
-   ]
-  },
-  {
    "titulo": "Procesador AMD Ryzen 5 5600GT 4.6 Ghz",
    "url": "https://www.diamondcomputacion.com.ar/procesador-amd-ryzen-5-5600gt/p",
    "marca": "AMD",
@@ -60751,6 +60874,51 @@
      "preorden": false,
      "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/fuente-para-pc-noga-650w/p?skuId=958"
+    }
+   ]
+  },
+  {
+   "titulo": "SSD 120GB Netac SA500",
+   "url": "https://www.diamondcomputacion.com.ar/disco-solido-ssd-netac-sa500-120gb/p",
+   "marca": "Netac",
+   "categorias": [
+    "Componentes de PC",
+    "Discos Rígidos",
+    "Sólidos"
+   ],
+   "descripcion": "Renová tu PC o notebook con el Netac SA500. Este SSD se instala en una bahía de 2,5 pulgadas y usa una conexión SATA III.\n\nNetac SA500 es un SSD interno en formato 2.5 pulgadas con interfaz SATA III de 120 GB.\n\nAlcanza hasta 500 MB/s en lectura y 400 MB/s en escritura. Puede alojar el sistema, programas o archivos.\n\nMarca Netac\n\nModelo SA500\n\nInterfaz SATA III\n\nFactor de forma 2.5 pulgadas\n\nCapacidad 120 GB\n\nMáxima velocidad de lectura 500 MB/s\n\nMáxima velocidad de escritura 400 MB/s\n\nDimensiones 100 x 69.85 x 7 mm",
+   "caracteristicas": {
+    "Marca": "Netac",
+    "Interfaz": "SATA III",
+    "Garantía": "3 años",
+    "IVA": "10.5",
+    "Dimensiones": "100 x 69.85 x 7 mm",
+    "Factor de forma": "2.5 pulgadas",
+    "Máxima velocidad de lectura": "500MB/s",
+    "Máxima velocidad de escritura": "400MB/s",
+    "MTTF": "1.500.000 horas"
+   },
+   "precio_desde": 56300.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/159587/50025120_1.jpg?v=638300437533130000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/159588/50025120_2.jpg?v=639294073957600000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/159589/50025120_3.jpg?v=639294073957670000"
+   ],
+   "variantes": [
+    {
+     "sku": "81101",
+     "opciones": {
+      "Capacidad": "120GB",
+      "stockensucursal": "0"
+     },
+     "precio": 56300.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 100,
+     "url": "https://www.diamondcomputacion.com.ar/disco-solido-ssd-netac-sa500-120gb/p?skuId=953"
     }
    ]
   },
@@ -61834,51 +62002,46 @@
    ]
   },
   {
-   "titulo": "Cartucho alternativo HP 662 XL",
-   "url": "https://www.diamondcomputacion.com.ar/cartucho-alternativo-hp-662-xl/p",
-   "marca": "Genérico",
+   "titulo": "Procesador AMD Ryzen 5 8600G 5 Ghz",
+   "url": "https://www.diamondcomputacion.com.ar/procesador-amd-ryzen-5-8600g/p",
+   "marca": "AMD",
    "categorias": [
-    "Insumos Alternativos",
-    "Cartuchos Alternativos"
+    "Componentes de PC",
+    "Procesadores",
+    "AMD"
    ],
-   "descripcion": "Cartucho alternativo HP 662 XL es un cartucho de tinta alternativo con referencia 662 XL.\n\nEstá destinado a impresoras HP que utilizan esa referencia.\n\nCompatible con HP\n\nReferencia del consumible 662 XL\n\nVariantes\n\nColores · Tricolor, Negro",
+   "descripcion": "Armá tu PC con el AMD Ryzen 5 8600G y sus 6 núcleos y 12 hilos. Es una base para navegar, trabajar con documentos y alternar entre aplicaciones.\n\nUsa el zócalo AM5. Integra gráficos en el procesador.\n\nMarca AMD\n\nModelo Ryzen 5 8600G\n\nZócalo AM5\n\nCantidad de núcleos 6\n\nCantidad de subprocesos 12\n\nFrecuencia Base 2800 MHz\n\nGráficos integrados Si\n\nCooler incluido Si\n\nTDP 65 W",
    "caracteristicas": {
+    "Cantidad de núcleos": "6",
+    "Cantidad de subprocesos": "12",
+    "Cooler Stock": "Si",
     "IVA": "10.5%",
-    "Compatible con": "HP"
+    "Graficos Integrados": "Si",
+    "Interfaz": "PCIe 5.0",
+    "Frecuencia Base": "2800 MHz",
+    "stockensucursal": "0",
+    "Caché": "16MB",
+    "TDP": "65 W",
+    "Zocalo": "AM5"
    },
-   "precio_desde": 32300.0,
+   "precio_desde": 393700.0,
    "moneda": "ARS",
-   "disponible": true,
+   "disponible": false,
    "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/168714/04_cartucho_tricolor_transparente.png?v=639203380494300000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/168713/cartucho_negro_transparente.png?v=639203380401030000"
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/160210/860055_1.jpg?v=638536251858630000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/160211/860055_2.jpg?v=639155889335330000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/160212/860055_3.jpg?v=639155889335400000"
    ],
    "variantes": [
     {
-     "sku": "662662656464",
-     "opciones": {
-      "Color": "Tricolor",
-      "stockensucursal": "0"
-     },
-     "precio": 33300.0,
+     "sku": "860055",
+     "opciones": {},
+     "precio": 393700.0,
      "precio_anterior": null,
-     "disponible": true,
+     "disponible": false,
      "preorden": false,
-     "stock": 100,
-     "url": "https://www.diamondcomputacion.com.ar/cartucho-alternativo-hp-662-xl/p?skuId=821"
-    },
-    {
-     "sku": "662662654",
-     "opciones": {
-      "Color": "Negro",
-      "stockensucursal": "0"
-     },
-     "precio": 32300.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 10,
-     "url": "https://www.diamondcomputacion.com.ar/cartucho-alternativo-hp-662-xl/p?skuId=822"
+     "stock": 0,
+     "url": "https://www.diamondcomputacion.com.ar/procesador-amd-ryzen-5-8600g/p?skuId=1058"
     }
    ]
   },
@@ -61928,6 +62091,41 @@
      "preorden": false,
      "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/cartucho-alternativo-hp-60-xl/p?skuId=820"
+    }
+   ]
+  },
+  {
+   "titulo": "Cartucho Alternativo HP 22 XL Color",
+   "url": "https://www.diamondcomputacion.com.ar/cartucho-alt-hp-22-xl-color/p",
+   "marca": "Genérico",
+   "categorias": [
+    "Insumos Alternativos",
+    "Cartuchos Alternativos"
+   ],
+   "descripcion": "Retomá tus impresiones con el cartucho Alternativo HP 22 XL Color. La referencia 22 XL es compatible con HP.\n\nCartucho Alternativo HP 22 XL Color es un cartucho de tinta alternativo de color color con referencia 22 XL.\n\nEstá destinado a impresoras HP que utilizan esa referencia.\n\nCompatible con HP\n\nColor Color\n\nReferencia del consumible 22 XL",
+   "caracteristicas": {
+    "IVA": "10.5%",
+    "Compatible con": "HP",
+    "Color": "Color"
+   },
+   "precio_desde": 35600.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/168704/04_cartucho_tricolor_transparente.png?v=639203379288730000"
+   ],
+   "variantes": [
+    {
+     "sku": "221654653",
+     "opciones": {
+      "stockensucursal": "0"
+     },
+     "precio": 35600.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 100,
+     "url": "https://www.diamondcomputacion.com.ar/cartucho-alt-hp-22-xl-color/p?skuId=818"
     }
    ]
   },
@@ -61997,7 +62195,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/cartucho-alternativo-hp-122-xl/p?skuId=815"
     },
     {
@@ -63482,7 +63680,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/placa-de-red-wifi-usb-tplink-ac1300-plus/p?skuId=693"
     }
    ]
@@ -63934,138 +64132,6 @@
      "preorden": false,
      "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/mouse-gamer-gtc-m01/p?skuId=671"
-    }
-   ]
-  },
-  {
-   "titulo": "Pendrive Kingston Exodia DTXM",
-   "url": "https://www.diamondcomputacion.com.ar/pendrive-kingston-exodia-dtxm/p",
-   "marca": "Kingston",
-   "categorias": [
-    "Almacenamiento",
-    "Pendrives"
-   ],
-   "descripcion": "Kingston DataTraveler Exodia M (DTXM) tiene una tapa deslizante que cubre el conector al guardarlo.\n\nUsa un conector USB-A con interfaz USB 3.2 Gen 1 para transferir archivos.\n\nMarca Kingston\n\nModelo DataTraveler Exodia M (DTXM)\n\nCompatibilidad Windows, Linux, ChromeOS\n\nDimensiones 67,4 mm x 21,8 mm x 11,6 mm\n\nInterfaz USB 3.2 Gen 1\n\nConector USB-A\n\nVariantes\n\n128 GB Negro/Rojo\n\n32 GB Negro\n\n64 GB Negro/Azul\n\n64 GB Verde neón\n\n128 GB Azul aqua\n\n64 GB Azul aqua\n\n128 GB Verde\n\n256 GB Negro/Cian",
-   "caracteristicas": {
-    "Velocidad": "USB 3.2 Gen 1",
-    "Compatibilidad": "Windows, Linux, ChromeOS",
-    "Dimensiones": "67,4 mm x 21,8 mm x 11,6 mm",
-    "Peso": "10 g",
-    "Garantía": "5 años",
-    "IVA": "21"
-   },
-   "precio_desde": 10300.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/158450/740617326185_1.jpg?v=638162289682530000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/158447/740617326185_2.jpg?v=638986461201870000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/158448/740617326185_3.jpg?v=638986461201900000"
-   ],
-   "variantes": [
-    {
-     "sku": "740617326185",
-     "opciones": {
-      "Capacidad": "32GB Negro",
-      "stockensucursal": "0"
-     },
-     "precio": 11300.0,
-     "precio_anterior": null,
-     "disponible": false,
-     "preorden": false,
-     "stock": 0,
-     "url": "https://www.diamondcomputacion.com.ar/pendrive-kingston-exodia-dtxm/p?skuId=667"
-    },
-    {
-     "sku": "740617326260",
-     "opciones": {
-      "Capacidad": "64GB Negro/Azul",
-      "stockensucursal": "0"
-     },
-     "precio": 23979.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 99999,
-     "url": "https://www.diamondcomputacion.com.ar/pendrive-kingston-exodia-dtxm/p?skuId=672"
-    },
-    {
-     "sku": "6426477",
-     "opciones": {
-      "Capacidad": "64GB Verde neón",
-      "stockensucursal": "0"
-     },
-     "precio": 10400.0,
-     "precio_anterior": null,
-     "disponible": false,
-     "preorden": false,
-     "stock": 0,
-     "url": "https://www.diamondcomputacion.com.ar/pendrive-kingston-exodia-dtxm/p?skuId=1663"
-    },
-    {
-     "sku": "740617336306",
-     "opciones": {
-      "Capacidad": "64GB Azul aqua",
-      "stockensucursal": "0"
-     },
-     "precio": 10300.0,
-     "precio_anterior": null,
-     "disponible": false,
-     "preorden": false,
-     "stock": 0,
-     "url": "https://www.diamondcomputacion.com.ar/pendrive-kingston-exodia-dtxm/p?skuId=2249"
-    },
-    {
-     "sku": "740617326376",
-     "opciones": {
-      "Capacidad": "128GB Negro/Rojo",
-      "stockensucursal": "0"
-     },
-     "precio": 27400.0,
-     "precio_anterior": null,
-     "disponible": false,
-     "preorden": false,
-     "stock": 0,
-     "url": "https://www.diamondcomputacion.com.ar/pendrive-kingston-exodia-dtxm/p?skuId=659"
-    },
-    {
-     "sku": "416216616",
-     "opciones": {
-      "Capacidad": "128GB Azul aqua",
-      "stockensucursal": "0"
-     },
-     "precio": 32800.0,
-     "precio_anterior": null,
-     "disponible": false,
-     "preorden": false,
-     "stock": 0,
-     "url": "https://www.diamondcomputacion.com.ar/pendrive-kingston-exodia-dtxm/p?skuId=2247"
-    },
-    {
-     "sku": "416217",
-     "opciones": {
-      "Capacidad": "128GB Verde",
-      "stockensucursal": "0"
-     },
-     "precio": 18200.0,
-     "precio_anterior": null,
-     "disponible": false,
-     "preorden": false,
-     "stock": 0,
-     "url": "https://www.diamondcomputacion.com.ar/pendrive-kingston-exodia-dtxm/p?skuId=2423"
-    },
-    {
-     "sku": "256103448",
-     "opciones": {
-      "Capacidad": "256GB Negro/Cian",
-      "stockensucursal": "0"
-     },
-     "precio": 75400.0,
-     "precio_anterior": null,
-     "disponible": false,
-     "preorden": false,
-     "stock": 0,
-     "url": "https://www.diamondcomputacion.com.ar/pendrive-kingston-exodia-dtxm/p?skuId=2775"
     }
    ]
   },
@@ -66546,120 +66612,6 @@
      "preorden": false,
      "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/teclado-redragon-kumara-rainbow-k552/p?skuId=322"
-    }
-   ]
-  },
-  {
-   "titulo": "Teclado Redragon Yama K550-W Mecánico Blanco",
-   "url": "https://www.diamondcomputacion.com.ar/teclado-redragon-yama-k550-blanco/p",
-   "marca": "Redragon",
-   "categorias": [
-    "Perifericos",
-    "Teclados"
-   ],
-   "descripcion": "Cargá números y trabajá con planillas con el Redragon Yama K550-W Mecánico. Tiene formato completo y conserva el teclado numérico. Usa switches Redragon Purple.\n\nTiene formato 100%, distribución en español, conexión USB.\n\nMarca Redragon\n\nModelo Yama K550-W Mecánico\n\nTipo de teclado Mecánico\n\nTamaño 100%\n\nIdioma Español\n\nTipo de switch Redragon Purple\n\nTipo de conector USB\n\nInalámbrico No\n\nColor de la retroiluminación RGB\n\nColor Blanco",
-   "caracteristicas": {
-    "Garantía": "1 año",
-    "Tipo de switch": "Redragon Purple",
-    "Operación": "Táctil",
-    "Fuerza": "62 g",
-    "IVA": "10.5%",
-    "Inalámbrico": "No",
-    "Color del teclado": "Blanco",
-    "Color de la retroiluminación": "RGB",
-    "Tipo de conector": "USB",
-    "Peso": "1500 g",
-    "Dimensiones": "455 x 224 x 26 mm",
-    "Tipo de teclado": "Mecánico",
-    "Idioma": "Español",
-    "Tamaño": "100%",
-    "Reposa muñecas": "Sí",
-    "Resistente a salpicaduras": "Sí",
-    "Antighosting": "Sí",
-    "Rollover": "Full Key"
-   },
-   "precio_desde": 111700.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/164000/36500_2-1-.jpg?v=638911315111400000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/164001/36500_1-1-.jpg?v=638911315111730000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/164002/36500_5-1-.jpg?v=638911315111730000"
-   ],
-   "variantes": [
-    {
-     "sku": "55054578",
-     "opciones": {
-      "stockensucursal": "0"
-     },
-     "precio": 111700.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 100,
-     "url": "https://www.diamondcomputacion.com.ar/teclado-redragon-yama-k550-blanco/p?skuId=319"
-    }
-   ]
-  },
-  {
-   "titulo": "Teclado Redragon Shiva K512 RGB",
-   "url": "https://www.diamondcomputacion.com.ar/teclado-redragon-shiva-k512-rgb/p",
-   "marca": "Redragon",
-   "categorias": [
-    "Perifericos",
-    "Teclados"
-   ],
-   "descripcion": "Cargá números y trabajá con planillas con el Redragon Shiva K512 RGB. Tiene formato completo y conserva el teclado numérico.\n\nRedragon Shiva K512 RGB trae un apoyo para las muñecas que deja las manos más cerca de la altura de las teclas.\n\nEl diseño cuenta con protección frente a salpicaduras accidentales.\n\nMarca Redragon\n\nModelo Shiva K512 RGB\n\nTipo de teclado Membrana\n\nTamaño 100%\n\nIdioma Español\n\nTipo de conector USB\n\nInalámbrico No\n\nReposamuñecas Sí\n\nVariantes\n\nColores · Negro, Blanco",
-   "caracteristicas": {
-    "Garantía": "1 año",
-    "IVA": "10.5%",
-    "Inalámbrico": "No",
-    "Color de la retroiluminación": "RGB",
-    "Tipo de conector": "USB",
-    "Peso": "1090 g",
-    "Dimensiones": "440 x 153 x 32 mm",
-    "Tipo de teclado": "Membrana",
-    "Idioma": "Español",
-    "Tamaño": "100%",
-    "Reposa muñecas": "Sí",
-    "Resistente a salpicaduras": "Sí",
-    "Antighosting": "Sí",
-    "Rollover": "26 key"
-   },
-   "precio_desde": 48800.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/156672/5412520_1.jpg?v=638024360814530000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/156673/5412520_3.jpg?v=639172953979800000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/156674/5412520_4.jpg?v=639172953979970000"
-   ],
-   "variantes": [
-    {
-     "sku": "5412520",
-     "opciones": {
-      "Color": "Negro",
-      "stockensucursal": "0"
-     },
-     "precio": 48800.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://www.diamondcomputacion.com.ar/teclado-redragon-shiva-k512-rgb/p?skuId=318"
-    },
-    {
-     "sku": "5456423322",
-     "opciones": {
-      "Color": "Blanco",
-      "stockensucursal": "0"
-     },
-     "precio": 54500.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 10,
-     "url": "https://www.diamondcomputacion.com.ar/teclado-redragon-shiva-k512-rgb/p?skuId=1293"
     }
    ]
   },
