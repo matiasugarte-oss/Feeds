@@ -1,8 +1,8 @@
 {
  "tienda": "Diamond Computacion",
  "url": "https://www.diamondcomputacion.com.ar",
- "generado": "2026-12-14T20:43:51+00:00",
- "total": 1516,
+ "generado": "2026-12-14T22:33:12+00:00",
+ "total": 1519,
  "productos": [
   {
    "titulo": "Carry Disk Netmak NM-CASEAL 2.5\" SATA",
@@ -2023,7 +2023,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/ssd-kingston-a400-sata/p?skuId=22"
     },
     {
@@ -5345,7 +5345,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/havit-hv-mp830/p?skuId=3898"
     }
    ]
@@ -8236,7 +8236,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/auriculares-havit-tw905be-in-ear/p?skuId=3793"
     }
    ]
@@ -14678,7 +14678,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/mouse-gamer-redragon-cobra-m711-v1-negro/p?skuId=3496"
     }
    ]
@@ -21871,7 +21871,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/fuente-msi-mag-600w-a600dn-80-white/p?skuId=3246"
     }
    ]
@@ -25231,7 +25231,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/router-tp-link-archer-c24-ac750/p?skuId=3072"
     }
    ]
@@ -36919,7 +36919,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/placa-de-red-usb-d-link-dwa-185-ac1200-db-cant/p?skuId=2487"
     }
    ]
@@ -40017,7 +40017,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/grasa-disipadora-metalizada-silver-d-5cc/p?skuId=2347"
     }
    ]
@@ -49221,7 +49221,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/memoria-ram-sodimm-ddr3-1600mhz-hiksemi-hiker/p?skuId=1067"
     },
     {
@@ -52130,7 +52130,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/motherboard-asus-prime-h610m-k-lga1700/p?skuId=1638"
     },
     {
@@ -53987,7 +53987,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/pendrive-hiksemi-m210s-pully/p?skuId=1525"
     }
    ]
@@ -54265,7 +54265,7 @@
       "Capacidad": "2TB",
       "stockensucursal": "0"
      },
-     "precio": 629900.0,
+     "precio": 670500.0,
      "precio_anterior": null,
      "disponible": false,
      "preorden": false,
@@ -60940,6 +60940,51 @@
    ]
   },
   {
+   "titulo": "SSD 120GB Netac SA500",
+   "url": "https://www.diamondcomputacion.com.ar/disco-solido-ssd-netac-sa500-120gb/p",
+   "marca": "Netac",
+   "categorias": [
+    "Componentes de PC",
+    "Discos Rígidos",
+    "Sólidos"
+   ],
+   "descripcion": "Renová tu PC o notebook con el Netac SA500. Este SSD se instala en una bahía de 2,5 pulgadas y usa una conexión SATA III.\n\nNetac SA500 es un SSD interno en formato 2.5 pulgadas con interfaz SATA III de 120 GB.\n\nAlcanza hasta 500 MB/s en lectura y 400 MB/s en escritura. Puede alojar el sistema, programas o archivos.\n\nMarca Netac\n\nModelo SA500\n\nInterfaz SATA III\n\nFactor de forma 2.5 pulgadas\n\nCapacidad 120 GB\n\nMáxima velocidad de lectura 500 MB/s\n\nMáxima velocidad de escritura 400 MB/s\n\nDimensiones 100 x 69.85 x 7 mm",
+   "caracteristicas": {
+    "Marca": "Netac",
+    "Interfaz": "SATA III",
+    "Garantía": "3 años",
+    "IVA": "10.5",
+    "Dimensiones": "100 x 69.85 x 7 mm",
+    "Factor de forma": "2.5 pulgadas",
+    "Máxima velocidad de lectura": "500MB/s",
+    "Máxima velocidad de escritura": "400MB/s",
+    "MTTF": "1.500.000 horas"
+   },
+   "precio_desde": 56300.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/159587/50025120_1.jpg?v=638300437533130000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/159588/50025120_2.jpg?v=639294073957600000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/159589/50025120_3.jpg?v=639294073957670000"
+   ],
+   "variantes": [
+    {
+     "sku": "81101",
+     "opciones": {
+      "Capacidad": "120GB",
+      "stockensucursal": "0"
+     },
+     "precio": 56300.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 100,
+     "url": "https://www.diamondcomputacion.com.ar/disco-solido-ssd-netac-sa500-120gb/p?skuId=953"
+    }
+   ]
+  },
+  {
    "titulo": "Router TP-Link Archer C80 AC1900",
    "url": "https://www.diamondcomputacion.com.ar/router-wifi-tp-link-archer-c80/p",
    "marca": "TP Link",
@@ -62015,55 +62060,6 @@
      "preorden": false,
      "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/cartucho-alternativo-hp-56-57/p?skuId=826"
-    }
-   ]
-  },
-  {
-   "titulo": "Cartucho alternativo HP 662 XL",
-   "url": "https://www.diamondcomputacion.com.ar/cartucho-alternativo-hp-662-xl/p",
-   "marca": "Genérico",
-   "categorias": [
-    "Insumos Alternativos",
-    "Cartuchos Alternativos"
-   ],
-   "descripcion": "Cartucho alternativo HP 662 XL es un cartucho de tinta alternativo con referencia 662 XL.\n\nEstá destinado a impresoras HP que utilizan esa referencia.\n\nCompatible con HP\n\nReferencia del consumible 662 XL\n\nVariantes\n\nColores · Tricolor, Negro",
-   "caracteristicas": {
-    "IVA": "10.5%",
-    "Compatible con": "HP"
-   },
-   "precio_desde": 32300.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/168714/04_cartucho_tricolor_transparente.png?v=639203380494300000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/168713/cartucho_negro_transparente.png?v=639203380401030000"
-   ],
-   "variantes": [
-    {
-     "sku": "662662656464",
-     "opciones": {
-      "Color": "Tricolor",
-      "stockensucursal": "0"
-     },
-     "precio": 33300.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 100,
-     "url": "https://www.diamondcomputacion.com.ar/cartucho-alternativo-hp-662-xl/p?skuId=821"
-    },
-    {
-     "sku": "662662654",
-     "opciones": {
-      "Color": "Negro",
-      "stockensucursal": "0"
-     },
-     "precio": 32300.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 10,
-     "url": "https://www.diamondcomputacion.com.ar/cartucho-alternativo-hp-662-xl/p?skuId=822"
     }
    ]
   },
@@ -66094,45 +66090,6 @@
    ]
   },
   {
-   "titulo": "Fuente DS 550W ATX 24 Pines",
-   "url": "https://www.diamondcomputacion.com.ar/fuente-ds-atx-550w-24-pines/p",
-   "marca": "DS",
-   "categorias": [
-    "Componentes de PC",
-    "Fuentes"
-   ],
-   "descripcion": "Fuente DS ATX se conecta a la placa madre por un conector principal de 24 pines.\n\nLa etiqueta del equipo identifica el modelo ATX 550 X 24P 1S.\n\nMarca DS\n\nModelo ATX 550 X 24P 1S\n\nFormato ATX\n\nConector principal 24 pines",
-   "caracteristicas": {
-    "Watts": "500 W",
-    "Color": "Gris",
-    "IVA": "21",
-    "Tamaño del ventilador": "120 mm",
-    "Conectores": "24 pines"
-   },
-   "precio_desde": 31200.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/159508/2129_3.jpg?v=638285767350300000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/157003/2129_2.jpg?v=638069062058170000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/157004/2129_3.jpg?v=638069062061370000"
-   ],
-   "variantes": [
-    {
-     "sku": "2129",
-     "opciones": {
-      "stockensucursal": "0"
-     },
-     "precio": 31200.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://www.diamondcomputacion.com.ar/fuente-ds-atx-550w-24-pines/p?skuId=394"
-    }
-   ]
-  },
-  {
    "titulo": "Monitor Hikvision DS-D5022QE-B 22\" FHD",
    "url": "https://www.diamondcomputacion.com.ar/monitor-hikvision-dsd5022qeb-22-led-full-hd-60hz-5ms/p",
    "marca": "Hikvision",
@@ -66685,6 +66642,213 @@
      "preorden": false,
      "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/teclado-redragon-kumara-rainbow-k552/p?skuId=322"
+    }
+   ]
+  },
+  {
+   "titulo": "Teclado Redragon Yama K550-W Mecánico Blanco",
+   "url": "https://www.diamondcomputacion.com.ar/teclado-redragon-yama-k550-blanco/p",
+   "marca": "Redragon",
+   "categorias": [
+    "Perifericos",
+    "Teclados"
+   ],
+   "descripcion": "Cargá números y trabajá con planillas con el Redragon Yama K550-W Mecánico. Tiene formato completo y conserva el teclado numérico. Usa switches Redragon Purple.\n\nTiene formato 100%, distribución en español, conexión USB.\n\nMarca Redragon\n\nModelo Yama K550-W Mecánico\n\nTipo de teclado Mecánico\n\nTamaño 100%\n\nIdioma Español\n\nTipo de switch Redragon Purple\n\nTipo de conector USB\n\nInalámbrico No\n\nColor de la retroiluminación RGB\n\nColor Blanco",
+   "caracteristicas": {
+    "Garantía": "1 año",
+    "Tipo de switch": "Redragon Purple",
+    "Operación": "Táctil",
+    "Fuerza": "62 g",
+    "IVA": "10.5%",
+    "Inalámbrico": "No",
+    "Color del teclado": "Blanco",
+    "Color de la retroiluminación": "RGB",
+    "Tipo de conector": "USB",
+    "Peso": "1500 g",
+    "Dimensiones": "455 x 224 x 26 mm",
+    "Tipo de teclado": "Mecánico",
+    "Idioma": "Español",
+    "Tamaño": "100%",
+    "Reposa muñecas": "Sí",
+    "Resistente a salpicaduras": "Sí",
+    "Antighosting": "Sí",
+    "Rollover": "Full Key"
+   },
+   "precio_desde": 111700.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/164000/36500_2-1-.jpg?v=638911315111400000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/164001/36500_1-1-.jpg?v=638911315111730000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/164002/36500_5-1-.jpg?v=638911315111730000"
+   ],
+   "variantes": [
+    {
+     "sku": "55054578",
+     "opciones": {
+      "stockensucursal": "0"
+     },
+     "precio": 111700.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 100,
+     "url": "https://www.diamondcomputacion.com.ar/teclado-redragon-yama-k550-blanco/p?skuId=319"
+    }
+   ]
+  },
+  {
+   "titulo": "Teclado Redragon Shiva K512 RGB",
+   "url": "https://www.diamondcomputacion.com.ar/teclado-redragon-shiva-k512-rgb/p",
+   "marca": "Redragon",
+   "categorias": [
+    "Perifericos",
+    "Teclados"
+   ],
+   "descripcion": "Cargá números y trabajá con planillas con el Redragon Shiva K512 RGB. Tiene formato completo y conserva el teclado numérico.\n\nRedragon Shiva K512 RGB trae un apoyo para las muñecas que deja las manos más cerca de la altura de las teclas.\n\nEl diseño cuenta con protección frente a salpicaduras accidentales.\n\nMarca Redragon\n\nModelo Shiva K512 RGB\n\nTipo de teclado Membrana\n\nTamaño 100%\n\nIdioma Español\n\nTipo de conector USB\n\nInalámbrico No\n\nReposamuñecas Sí\n\nVariantes\n\nColores · Negro, Blanco",
+   "caracteristicas": {
+    "Garantía": "1 año",
+    "IVA": "10.5%",
+    "Inalámbrico": "No",
+    "Color de la retroiluminación": "RGB",
+    "Tipo de conector": "USB",
+    "Peso": "1090 g",
+    "Dimensiones": "440 x 153 x 32 mm",
+    "Tipo de teclado": "Membrana",
+    "Idioma": "Español",
+    "Tamaño": "100%",
+    "Reposa muñecas": "Sí",
+    "Resistente a salpicaduras": "Sí",
+    "Antighosting": "Sí",
+    "Rollover": "26 key"
+   },
+   "precio_desde": 48800.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/156672/5412520_1.jpg?v=638024360814530000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/156673/5412520_3.jpg?v=639172953979800000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/156674/5412520_4.jpg?v=639172953979970000"
+   ],
+   "variantes": [
+    {
+     "sku": "5412520",
+     "opciones": {
+      "Color": "Negro",
+      "stockensucursal": "0"
+     },
+     "precio": 48800.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 1,
+     "url": "https://www.diamondcomputacion.com.ar/teclado-redragon-shiva-k512-rgb/p?skuId=318"
+    },
+    {
+     "sku": "5456423322",
+     "opciones": {
+      "Color": "Blanco",
+      "stockensucursal": "0"
+     },
+     "precio": 54500.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 10,
+     "url": "https://www.diamondcomputacion.com.ar/teclado-redragon-shiva-k512-rgb/p?skuId=1293"
+    }
+   ]
+  },
+  {
+   "titulo": "Teclado Redragon Dyaus 2 K509",
+   "url": "https://www.diamondcomputacion.com.ar/teclado-redragon-dyaus-2-k509/p",
+   "marca": "Redragon",
+   "categorias": [
+    "Perifericos",
+    "Teclados"
+   ],
+   "descripcion": "Cargá números y trabajá con planillas con el Redragon Dyaus 2 K509. Tiene formato completo y conserva el teclado numérico.\n\nRedragon Dyaus 2 K509 incorpora retroiluminación RGB en un teclado de membrana de formato 100%.\n\nMarca Redragon\n\nModelo Dyaus 2 K509\n\nTipo de teclado Membrana\n\nTamaño 100%\n\nIdioma Español\n\nTipo de conector USB\n\nInalámbrico No\n\nColor de la retroiluminación RGB",
+   "caracteristicas": {
+    "Garantía": "1 año",
+    "IVA": "10.5%",
+    "Inalámbrico": "No",
+    "Color del teclado": "Negro",
+    "Color de la retroiluminación": "RGB",
+    "Tipo de conector": "USB",
+    "Peso": "950 g",
+    "Dimensiones": "400 x 133 x 30 mm",
+    "Tipo de teclado": "Membrana",
+    "Idioma": "Español",
+    "Tamaño": "100%",
+    "Reposa muñecas": "No",
+    "Resistente a salpicaduras": "No",
+    "Antighosting": "Sí",
+    "Rollover": "25 key"
+   },
+   "precio_desde": 36500.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/163847/compragamer_Imganen_general_33398_Teclado_Redragon_K509_Dyaus_Espa__ol_Retroiluminado_7_Colores_8b303511-grn.jpg?v=638881966290000000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/163848/compragamer_Imganen_general_13622_Teclado_Redragon_K509_Dyaus_Espa__ol_Retroiluminado_7_Colores_de8bfbb0-grn.jpg?v=638881966290130000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/163849/compragamer_Imganen_general_13625_Teclado_Redragon_K509_Dyaus_Espa__ol_Retroiluminado_7_Colores_1d64c45b-grn.jpg?v=638881966290130000"
+   ],
+   "variantes": [
+    {
+     "sku": "21449",
+     "opciones": {
+      "stockensucursal": "0"
+     },
+     "precio": 36500.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 10,
+     "url": "https://www.diamondcomputacion.com.ar/teclado-redragon-dyaus-2-k509/p?skuId=317"
+    }
+   ]
+  },
+  {
+   "titulo": "Teclado Logitech K400 Plus Inalámbrico Negro",
+   "url": "https://www.diamondcomputacion.com.ar/teclado-inalambrico-logitech-k400-plus-espanol-2-4-ghz-negro-con-touchpad/p",
+   "marca": "Logitech",
+   "categorias": [
+    "Perifericos",
+    "Teclados"
+   ],
+   "descripcion": "Ganale lugar al mouse con un teclado compacto de formato 60%. Escribí y trabajá con el teclado de membrana Logitech K400 Plus.\n\nTiene formato 60%, distribución en español, conexión USB (receptor Unifying).\n\nMarca Logitech\n\nModelo K400 Plus\n\nTipo de teclado Membrana\n\nTamaño 60%\n\nIdioma Español\n\nTipo de conector USB (receptor Unifying)\n\nInalámbrico Sí\n\nColor de la retroiluminación No\n\nColor Negro",
+   "caracteristicas": {
+    "IVA": "10.5%",
+    "Inalámbrico": "Sí",
+    "Color del teclado": "Negro",
+    "Color de la retroiluminación": "No",
+    "Tipo de conector": "USB (receptor Unifying)",
+    "Tipo de teclado": "Membrana",
+    "Idioma": "Español",
+    "Tamaño": "60%",
+    "Reposa muñecas": "No",
+    "Resistente a salpicaduras": "No"
+   },
+   "precio_desde": 47900.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/156630/97855115324_1.jpg?v=638024360589630000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/156631/97855115324_2.jpg?v=639172954145100000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/156632/97855115324_3.jpg?v=639172954145570000"
+   ],
+   "variantes": [
+    {
+     "sku": "97855115324",
+     "opciones": {
+      "stockensucursal": "0"
+     },
+     "precio": 47900.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 10,
+     "url": "https://www.diamondcomputacion.com.ar/teclado-inalambrico-logitech-k400-plus-espanol-2-4-ghz-negro-con-touchpad/p?skuId=310"
     }
    ]
   },
