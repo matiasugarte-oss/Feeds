@@ -1209,14 +1209,14 @@ def diferenciar_titulos(productos):
                 raices = set(p.get("categorias_raiz") or [])
                 extra[id(p)] = max(propias, key=lambda n: (n in raices, uso[n], -len(n)))
                 continue
-            slugs = [[x for x in urlparse(q["url"]).path.split("/") if x][-1:] for q in grupo]
-            mio = (slugs[grupo.index(p)] or [""])[0].split("-")
-            otros = [(s or [""])[0].split("-") for s in slugs]
-            prefijo = 0
-            while all(len(o) > prefijo and o[prefijo] == mio[prefijo] for o in otros if o) and prefijo < len(mio):
-                prefijo += 1
-            resto = " ".join(mio[prefijo:])
-            if resto:
+            # Parte distinta de la URL: se descarta el prefijo común a todo el grupo
+            tokens = [(([x for x in urlparse(q.get("url") or "").path.split("/") if x] or [""])[-1]).split("-")
+                      for q in grupo]
+            comun = 0
+            while all(len(tk) > comun for tk in tokens) and len({tk[comun] for tk in tokens}) == 1:
+                comun += 1
+            resto = " ".join(tokens[grupo.index(p)][comun:]).strip()
+            if resto and not resto.isdigit():          # "-2", "-3" no dicen nada útil
                 extra[id(p)] = resto.title()
     return extra
 
@@ -1224,90 +1224,101 @@ def diferenciar_titulos(productos):
 def armar_items(t, productos):
     """Convierte los productos al formato de Google: un ítem por variante, con todos los campos posibles."""
     marca_tienda = t.get("marca") or t.get("nombre") or ""
-    diferencias = diferenciar_titulos(productos)
+    try:
+        diferencias = diferenciar_titulos(productos)
+    except Exception as ex:
+        log(t["slug"], f"  no se pudieron diferenciar títulos repetidos: {type(ex).__name__}: {ex}")
+        diferencias = {}
     conteo_sku = Counter(v["sku"] for p in productos for v in p["variantes"] if v.get("sku"))
-    items, ids = [], set()
+    items, ids, salteados = [], set(), []
     for p in productos:
-        variantes = [v for v in p["variantes"] if v.get("precio") and v["precio"] > 0]
-        if not variantes or not p.get("titulo"):
-            continue
-        titulo_base = titulo_lindo(p["titulo"])
-        if titulo_base.lower().startswith(("tarjeta de regalo", "gift card", "giftcard")):
-            continue
-        if id(p) in diferencias and diferencias[id(p)].lower() not in titulo_base.lower():
-            titulo_base = f"{titulo_base} - {diferencias[id(p)]}"
-        cats = [titulo_lindo(c) for c in p.get("categorias") or [] if c]
-        contexto = " ".join([p["titulo"]] + cats + list(p.get("tags") or []))
-        gcat = t.get("categoria_google") or categoria_google(p["titulo"], " ".join(cats)) or t.get("categoria_google_defecto")
-        ropa = bool(gcat) and (gcat.startswith("Apparel & Accessories > Clothing") or gcat.endswith("Shoes"))
-        genero = detectar_genero(contexto) or t.get("genero")
-        edad = "kids" if es_infantil(contexto) else ("adult" if genero or ropa else None)
-        specs = {k: re.sub(r"[.;,]+$", "", str(v).strip()) for k, v in (p.get("specs") or {}).items()
-                 if v and not re.match(r"^https?://\S+$", str(v).strip())}
-        material = next((v for k, v in specs.items() if re.search(r"material|capellada", k, re.I)), None)
-        color_spec = next((v for k, v in specs.items() if RE_COLOR.search(k)), None)
-        marca = titulo_lindo(p.get("marca") or marca_tienda)
-        desc = p.get("descripcion") or ""
-        if specs and not all(str(v) in desc for v in list(specs.values())[:3]):
-            desc = (desc + "\n\n" if desc else "") + "Características:\n" + "\n".join(f"- {k}: {v}" for k, v in specs.items())
-        grupo = p["id"] if len(variantes) > 1 else None
-        for v in variantes:
-            imagen = v.get("imagen") or (p.get("imagenes") or [None])[0]
-            if not imagen:
+        antes = len(items)
+        try:
+            variantes = [v for v in p["variantes"] if v.get("precio") and v["precio"] > 0]
+            if not variantes or not p.get("titulo"):
                 continue
-            sku = v.get("sku")
-            ident = sku if sku and conteo_sku[sku] == 1 else (v.get("id") or sku)
-            if not ident or ident in ids:
-                ident = f"{ident}-{v.get('id')}"
-            ids.add(ident)
-            opciones = {k: titulo_lindo(str(x)) for k, x in (v.get("opciones") or {}).items() if x}
-            talle, color = talle_y_color(opciones)
-            color = color or color_spec
-            extra = [x for x in opciones.values() if sin_acentos(x.lower()) not in TRIVIALES
-                     and not re.search(r"(?<!\w)" + re.escape(x.lower()) + r"(?!\w)", titulo_base.lower())]
-            titulo = titulo_base + (" - " + " / ".join(extra) if extra else "")
-            moneda = v.get("moneda") or t.get("moneda")
-            if not moneda:
+            titulo_base = titulo_lindo(p["titulo"])
+            if titulo_base.lower().startswith(("tarjeta de regalo", "gift card", "giftcard")):
                 continue
-            if v.get("disponible"):
-                disp = "in_stock"
-            elif v.get("preorden"):
-                disp = t.get("preorden_como", "preorder")
-            else:
-                disp = "out_of_stock"
-            precios = [("g:price", precio_fmt(v["precio_anterior"], moneda)), ("g:sale_price", precio_fmt(v["precio"], moneda))] \
-                if v.get("precio_anterior") else [("g:price", precio_fmt(v["precio"], moneda))]
-            gtin = gtin_valido(v.get("gtin"))
-            mpn = sku if sku and conteo_sku[sku] == 1 else None
-            if gtin:
-                identificadores = [("g:gtin", gtin), ("g:mpn", mpn)]
-            elif mpn and marca:
-                identificadores = [("g:mpn", mpn)]
-            else:
-                identificadores = [("g:identifier_exists", "no")]
-            campos = [
-                ("g:id", ident),
-                ("g:item_group_id", grupo),
-                ("g:title", titulo[:150]),
-                ("g:description", (desc or titulo)[:5000]),
-                ("g:link", v.get("url") or p["url"]),
-                ("g:image_link", imagen),
-                *[("g:additional_image_link", i) for i in (p.get("imagenes") or []) if i != imagen][:10],
-                ("g:availability", disp),
-                *precios,
-                ("g:brand", marca),
-                *identificadores,
-                ("g:condition", "new"),
-                ("g:google_product_category", gcat),
-                ("g:product_type", " > ".join(cats)),
-                ("g:gender", genero),
-                ("g:age_group", edad),
-                ("g:color", (color or "")[:100] or None),
-                ("g:size", (talle or "")[:100] or None),
-                ("g:material", (material or "")[:200] or None),
-                *[("g:product_detail", ("Características", k[:140], str(val)[:1000])) for k, val in list(specs.items())[:30]],
-            ]
-            items.append(campos)
+            if id(p) in diferencias and diferencias[id(p)].lower() not in titulo_base.lower():
+                titulo_base = f"{titulo_base} - {diferencias[id(p)]}"
+            cats = [titulo_lindo(c) for c in p.get("categorias") or [] if c]
+            contexto = " ".join([p["titulo"]] + cats + list(p.get("tags") or []))
+            gcat = t.get("categoria_google") or categoria_google(p["titulo"], " ".join(cats)) or t.get("categoria_google_defecto")
+            ropa = bool(gcat) and (gcat.startswith("Apparel & Accessories > Clothing") or gcat.endswith("Shoes"))
+            genero = detectar_genero(contexto) or t.get("genero")
+            edad = "kids" if es_infantil(contexto) else ("adult" if genero or ropa else None)
+            specs = {k: re.sub(r"[.;,]+$", "", str(v).strip()) for k, v in (p.get("specs") or {}).items()
+                     if v and not re.match(r"^https?://\S+$", str(v).strip())}
+            material = next((v for k, v in specs.items() if re.search(r"material|capellada", k, re.I)), None)
+            color_spec = next((v for k, v in specs.items() if RE_COLOR.search(k)), None)
+            marca = titulo_lindo(p.get("marca") or marca_tienda)
+            desc = p.get("descripcion") or ""
+            if specs and not all(str(v) in desc for v in list(specs.values())[:3]):
+                desc = (desc + "\n\n" if desc else "") + "Características:\n" + "\n".join(f"- {k}: {v}" for k, v in specs.items())
+            grupo = p["id"] if len(variantes) > 1 else None
+            for v in variantes:
+                imagen = v.get("imagen") or (p.get("imagenes") or [None])[0]
+                if not imagen:
+                    continue
+                sku = v.get("sku")
+                ident = sku if sku and conteo_sku[sku] == 1 else (v.get("id") or sku)
+                if not ident or ident in ids:
+                    ident = f"{ident}-{v.get('id')}"
+                ids.add(ident)
+                opciones = {k: titulo_lindo(str(x)) for k, x in (v.get("opciones") or {}).items() if x}
+                talle, color = talle_y_color(opciones)
+                color = color or color_spec
+                extra = [x for x in opciones.values() if sin_acentos(x.lower()) not in TRIVIALES
+                         and not re.search(r"(?<!\w)" + re.escape(x.lower()) + r"(?!\w)", titulo_base.lower())]
+                titulo = titulo_base + (" - " + " / ".join(extra) if extra else "")
+                moneda = v.get("moneda") or t.get("moneda")
+                if not moneda:
+                    continue
+                if v.get("disponible"):
+                    disp = "in_stock"
+                elif v.get("preorden"):
+                    disp = t.get("preorden_como", "preorder")
+                else:
+                    disp = "out_of_stock"
+                precios = [("g:price", precio_fmt(v["precio_anterior"], moneda)), ("g:sale_price", precio_fmt(v["precio"], moneda))] \
+                    if v.get("precio_anterior") else [("g:price", precio_fmt(v["precio"], moneda))]
+                gtin = gtin_valido(v.get("gtin"))
+                mpn = sku if sku and conteo_sku[sku] == 1 else None
+                if gtin:
+                    identificadores = [("g:gtin", gtin), ("g:mpn", mpn)]
+                elif mpn and marca:
+                    identificadores = [("g:mpn", mpn)]
+                else:
+                    identificadores = [("g:identifier_exists", "no")]
+                campos = [
+                    ("g:id", ident),
+                    ("g:item_group_id", grupo),
+                    ("g:title", titulo[:150]),
+                    ("g:description", (desc or titulo)[:5000]),
+                    ("g:link", v.get("url") or p["url"]),
+                    ("g:image_link", imagen),
+                    *[("g:additional_image_link", i) for i in (p.get("imagenes") or []) if i != imagen][:10],
+                    ("g:availability", disp),
+                    *precios,
+                    ("g:brand", marca),
+                    *identificadores,
+                    ("g:condition", "new"),
+                    ("g:google_product_category", gcat),
+                    ("g:product_type", " > ".join(cats)),
+                    ("g:gender", genero),
+                    ("g:age_group", edad),
+                    ("g:color", (color or "")[:100] or None),
+                    ("g:size", (talle or "")[:100] or None),
+                    ("g:material", (material or "")[:200] or None),
+                    *[("g:product_detail", ("Características", k[:140], str(val)[:1000])) for k, val in list(specs.items())[:30]],
+                ]
+                items.append(campos)
+        except Exception as ex:   # un producto con datos raros no tira abajo el feed completo
+            del items[antes:]
+            salteados.append(f"{p.get('titulo', '?')}: {type(ex).__name__}: {ex}")
+    if salteados:
+        log(t["slug"], f"  {len(salteados)} productos salteados por datos inesperados, ej.: {salteados[0]}")
     return items
 
 
