@@ -82,7 +82,7 @@
     "graves": {},
     "avisos": {
       "Sin descripción": {
-        "cantidad": 146,
+        "cantidad": 144,
         "ejemplos": [
           "CAJKU · Palazzo Recto 32638",
           "42RFF · Short Pollera JYMO069",
@@ -99,7 +99,14 @@
     }
   },
   "bernahome": {
-    "graves": {},
+    "graves": {
+      "Producto duplicado (mismo título y link)": {
+        "cantidad": 1,
+        "ejemplos": [
+          "Colchón Roger Resorte + Box Baúl Leggo Gris Desarmado – 2 Plazas (2 veces)"
+        ]
+      }
+    },
     "avisos": {}
   },
   "rdargentina": {

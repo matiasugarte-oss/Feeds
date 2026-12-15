@@ -1,8 +1,8 @@
 {
  "tienda": "Terzimayorista",
  "url": "https://terzimayorista.com.uy",
- "generado": "2026-12-15T12:55:42+00:00",
- "total": 309,
+ "generado": "2026-12-15T15:11:44+00:00",
+ "total": 307,
  "productos": [
   {
    "titulo": "Palazzo Recto 32638",
@@ -706,35 +706,6 @@
    ]
   },
   {
-   "titulo": "Vestido 4003",
-   "url": "https://terzimayorista.com.uy/p/vestido-4003/589/630",
-   "marca": "Terzimayorista",
-   "categorias": [
-    "Catalogo",
-    "vestidos"
-   ],
-   "descripcion": "Vestido 4003",
-   "caracteristicas": {},
-   "precio_desde": 990.0,
-   "moneda": "UYU",
-   "disponible": true,
-   "imagenes": [
-    "https://cfluna.com/terzimayorista.com.uy/cdn/files/tmp/compressed/normal/qw5bpbovrwjrsee452j2.jpg"
-   ],
-   "variantes": [
-    {
-     "sku": "EPZ7V",
-     "opciones": {},
-     "precio": 990.0,
-     "precio_anterior": 0.0,
-     "disponible": true,
-     "preorden": false,
-     "stock": 60,
-     "url": "https://terzimayorista.com.uy/p/vestido-4003/589/630"
-    }
-   ]
-  },
-  {
    "titulo": "Short WRH-7918",
    "url": "https://terzimayorista.com.uy/p/short-wrh-7918/558/599",
    "marca": "Terzimayorista",
@@ -821,37 +792,6 @@
      "preorden": false,
      "stock": 54,
      "url": "https://terzimayorista.com.uy/p/short-pollera-jean-trz-001/583/624"
-    }
-   ]
-  },
-  {
-   "titulo": "Short 1027-3",
-   "url": "https://terzimayorista.com.uy/p/short-1027-3/552/593",
-   "marca": "Terzimayorista",
-   "categorias": [
-    "Catalogo",
-    "Short"
-   ],
-   "descripcion": "Short 1027-3",
-   "caracteristicas": {},
-   "precio_desde": 250.0,
-   "moneda": "UYU",
-   "disponible": true,
-   "imagenes": [
-    "https://cfluna.com/terzimayorista.com.uy/cdn/files/tmp/compressed/normal/6pjrfu98t9w75uy1h86s.jpg",
-    "https://cfluna.com/terzimayorista.com.uy/cdn/files/tmp/compressed/normal/fzyy9v4jbc35het3gric.jpg",
-    "https://cfluna.com/terzimayorista.com.uy/cdn/files/tmp/compressed/normal/3w1jde3mwhldm6j4l0vx.jpg"
-   ],
-   "variantes": [
-    {
-     "sku": "PKKAR",
-     "opciones": {},
-     "precio": 250.0,
-     "precio_anterior": 0.0,
-     "disponible": true,
-     "preorden": false,
-     "stock": 54,
-     "url": "https://terzimayorista.com.uy/p/short-1027-3/552/593"
     }
    ]
   },
@@ -2059,37 +1999,6 @@
      "preorden": false,
      "stock": 60,
      "url": "https://terzimayorista.com.uy/p/palazzo-ym5/548/589"
-    }
-   ]
-  },
-  {
-   "titulo": "Palazzo YM11",
-   "url": "https://terzimayorista.com.uy/p/palazzo-ym11/512/553",
-   "marca": "Terzimayorista",
-   "categorias": [
-    "Catalogo",
-    "Palazzos"
-   ],
-   "descripcion": "Palazzo YM11",
-   "caracteristicas": {},
-   "precio_desde": 350.0,
-   "moneda": "UYU",
-   "disponible": true,
-   "imagenes": [
-    "https://cfluna.com/terzimayorista.com.uy/cdn/files/tmp/compressed/normal/tn3c767eqq9a036epeec.jpg",
-    "https://cfluna.com/terzimayorista.com.uy/cdn/files/tmp/compressed/normal/lracv78054ni3zcznw19.jpg",
-    "https://cfluna.com/terzimayorista.com.uy/cdn/files/tmp/compressed/normal/mqxskl01z6mq1v3kf090.jpg"
-   ],
-   "variantes": [
-    {
-     "sku": "KXPHH",
-     "opciones": {},
-     "precio": 350.0,
-     "precio_anterior": 0.0,
-     "disponible": true,
-     "preorden": false,
-     "stock": 48,
-     "url": "https://terzimayorista.com.uy/p/palazzo-ym11/512/553"
     }
    ]
   },
@@ -9460,6 +9369,35 @@
      "preorden": false,
      "stock": 24,
      "url": "https://terzimayorista.com.uy/p/bota-con-brillos-861f/29/61"
+    }
+   ]
+  },
+  {
+   "titulo": "Vestido 4003",
+   "url": "https://terzimayorista.com.uy/p/vestido-4003/589/630",
+   "marca": "Terzimayorista",
+   "categorias": [
+    "Catalogo",
+    "vestidos"
+   ],
+   "descripcion": "Vestido 4003",
+   "caracteristicas": {},
+   "precio_desde": 990.0,
+   "moneda": "UYU",
+   "disponible": true,
+   "imagenes": [
+    "https://cfluna.com/terzimayorista.com.uy/cdn/files/tmp/compressed/normal/qw5bpbovrwjrsee452j2.jpg"
+   ],
+   "variantes": [
+    {
+     "sku": "EPZ7V",
+     "opciones": {},
+     "precio": 990.0,
+     "precio_anterior": 0.0,
+     "disponible": true,
+     "preorden": false,
+     "stock": 60,
+     "url": "https://terzimayorista.com.uy/p/vestido-4003/589/630"
     }
    ]
   }
