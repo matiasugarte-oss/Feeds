@@ -1,8 +1,8 @@
 {
  "tienda": "Diamond Computacion",
  "url": "https://www.diamondcomputacion.com.ar",
- "generado": "2026-12-15T05:01:37+00:00",
- "total": 1506,
+ "generado": "2026-12-15T07:01:34+00:00",
+ "total": 1510,
  "productos": [
   {
    "titulo": "Carry Disk Netmak NM-CASEAL 2.5\" SATA",
@@ -4543,8 +4543,45 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/procesador-intel-core-ultra-9-285/p?skuId=3935"
+    }
+   ]
+  },
+  {
+   "titulo": "Procesador Intel Core Ultra 5 250KF Plus",
+   "url": "https://www.diamondcomputacion.com.ar/procesador-intel-core-ultra-5-250kf-plus/p",
+   "marca": "Intel",
+   "categorias": [
+    "Componentes de PC",
+    "Procesadores",
+    "Intel"
+   ],
+   "descripcion": "Procesador Intel Core Ultra 5 250KF Plus para socket LGA 1851, con 18 núcleos y 18 hilos. Sus características incluyen turbo de hasta 5,3 GHz y necesidad de una placa de video dedicada.",
+   "caracteristicas": {
+    "Modelo": "Core Ultra 5 250KF Plus",
+    "Cantidad de núcleos": "18",
+    "Cantidad de subprocesos": "18",
+    "stockensucursal": "0",
+    "IVA": "10.5%",
+    "Zocalo": "LGA 1851"
+   },
+   "precio_desde": 566828.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/170914/sku3934foto01.png?v=639326163482670000"
+   ],
+   "variantes": [
+    {
+     "sku": "5032037284745",
+     "opciones": {},
+     "precio": 566828.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 10,
+     "url": "https://www.diamondcomputacion.com.ar/procesador-intel-core-ultra-5-250kf-plus/p?skuId=3934"
     }
    ]
   },
@@ -4767,6 +4804,43 @@
      "preorden": false,
      "stock": 99999,
      "url": "https://www.diamondcomputacion.com.ar/procesador-amd-ryzen-5-pro-8500g-multipack/p?skuId=3928"
+    }
+   ]
+  },
+  {
+   "titulo": "Placa de video ASUS Prime RTX 5060 Ti OC 16 GB",
+   "url": "https://www.diamondcomputacion.com.ar/placa-de-video-asus-prime-rtx-5060-ti-oc-16-gb/p",
+   "marca": "ASUS",
+   "categorias": [
+    "Componentes de PC",
+    "Placas de Video",
+    "Nvidia"
+   ],
+   "descripcion": "Placa de video ASUS Prime RTX 5060 Ti OC 16 GB con 16 GB GDDR7 y bus de memoria de 128 bits. Este modelo cuenta con refrigeración de tres ventiladores Axial-tech.",
+   "caracteristicas": {
+    "Modelo": "Prime RTX 5060 Ti OC 16 GB",
+    "Memoria de video": "16 GB",
+    "Tipo de memoria": "GDDR7",
+    "Interfaz de memoria": "128 bits",
+    "stockensucursal": "0",
+    "IVA": "10.5%"
+   },
+   "precio_desde": 2135052.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/170904/sku3923foto01.png?v=639326161972970000"
+   ],
+   "variantes": [
+    {
+     "sku": "4711636014755",
+     "opciones": {},
+     "precio": 2135052.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 1,
+     "url": "https://www.diamondcomputacion.com.ar/placa-de-video-asus-prime-rtx-5060-ti-oc-16-gb/p?skuId=3923"
     }
    ]
   },
@@ -7111,43 +7185,6 @@
      "preorden": false,
      "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/auricular-gamer-aula-a700-inalambrico/p?skuId=3840"
-    }
-   ]
-  },
-  {
-   "titulo": "Switch KVM Netmak NM-KVM4 4 Puertos USB y VGA",
-   "url": "https://www.diamondcomputacion.com.ar/switch-kvm-netmak-nm-kvm4-4-puertos-usb-y-vga/p",
-   "marca": "Netmak",
-   "categorias": [
-    "Conectividad",
-    "Adaptadores"
-   ],
-   "descripcion": "Switch KVM Netmak de cuatro puertos para alternar entre computadoras y compartir un monitor VGA, un teclado y un mouse USB.\n\nConmutación entre hasta cuatro computadoras.\n\nComparte un monitor VGA y un teclado y un mouse USB.\n\nCuenta con conexiones dedicadas para cada equipo y la consola compartida.",
-   "caracteristicas": {
-    "Conector de entrada": "USB-B, VGA",
-    "Conector de salida": "USB-A, VGA",
-    "Dirección de conversión": "4 computadoras a 1 conjunto de monitor, teclado y mouse",
-    "IVA": "10.5%",
-    "stockensucursal": "1"
-   },
-   "precio_desde": 30900.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/170707/sku3839foto01.png?v=639324195498700000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/170714/sku3839foto02.png?v=639324195581430000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/170717/sku3839foto03.png?v=639324195629030000"
-   ],
-   "variantes": [
-    {
-     "sku": "24004102456",
-     "opciones": {},
-     "precio": 30900.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://www.diamondcomputacion.com.ar/switch-kvm-netmak-nm-kvm4-4-puertos-usb-y-vga/p?skuId=3839"
     }
    ]
   },
@@ -10774,7 +10811,7 @@
     "IVA": "10.5%",
     "stockensucursal": "0"
    },
-   "precio_desde": 126600.0,
+   "precio_desde": 123400.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -10784,11 +10821,11 @@
     {
      "sku": "4897088773553",
      "opciones": {},
-     "precio": 126600.0,
+     "precio": 123400.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/placa-de-video-arktek-radeon-r7-350-4gb-ddr3-low-profile/p?skuId=3704"
     }
    ]
@@ -17319,38 +17356,6 @@
    ]
   },
   {
-   "titulo": "Cinta GTC Epson MX-80",
-   "url": "https://www.diamondcomputacion.com.ar/cinta-gtc-epson-mx-80/p",
-   "marca": "GTC",
-   "categorias": [
-    "Insumos Alternativos",
-    "Cintas Alternativas"
-   ],
-   "descripcion": "GTC Epson MX-80 es una cinta con referencia MX-80.\n\nMarca GTC\n\nModelo Epson MX-80\n\nReferencia del consumible MX-80",
-   "caracteristicas": {
-    "stockensucursal": "0",
-    "IVA": "21%"
-   },
-   "precio_desde": 7900.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169427/7796728000011_1.png?v=639269047149230000"
-   ],
-   "variantes": [
-    {
-     "sku": "7796728000011",
-     "opciones": {},
-     "precio": 7900.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://www.diamondcomputacion.com.ar/cinta-gtc-epson-mx-80/p?skuId=3415"
-    }
-   ]
-  },
-  {
    "titulo": "Cinta GTC FX 2190",
    "url": "https://www.diamondcomputacion.com.ar/cinta-gtc-fx-2190/p",
    "marca": "GTC",
@@ -22669,7 +22674,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/teclado-redragon-kumara-k552rgb-m-magnetic-sp/p?skuId=3210"
     }
    ]
@@ -22986,7 +22991,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/impresora-multifunci-n-hp-deskjet-2975-ia/p?skuId=3197"
     }
    ]
@@ -26611,55 +26616,6 @@
      "preorden": false,
      "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/camara-ip-cloud-tp-link-tapo-c510w-2k-mov-remoto/p?skuId=3017"
-    }
-   ]
-  },
-  {
-   "titulo": "Monitor Teros TE-2475G 25\" FHD VA",
-   "url": "https://www.diamondcomputacion.com.ar/monitor-25-teros-te-2475g-va-fhd/p",
-   "marca": "Teros",
-   "categorias": [
-    "Monitores",
-    "Monitores de Oficina"
-   ],
-   "descripcion": "Seguí movimientos rápidos durante una partida con el Teros TE-2475G. Su pantalla llega a 180 Hz en resolución 1920 x 1080.\n\nTeros TE-2475G combina una pantalla VA de 25 pulgadas con resolución 1920 x 1080.\n\nLa frecuencia de actualización es de 180 Hz.\n\nMarca Teros\n\nModelo TE-2475G\n\nPulgadas 25 pulgadas\n\nResolución 1920 x 1080\n\nPanel VA\n\nTasa de refresco 180 Hz\n\nTiempo de respuesta 1 ms\n\nHDMI 1\n\nDisplayPort 1\n\nMontaje VESA 75 x 75 mm",
-   "caracteristicas": {
-    "Tipo": "Plano",
-    "Relación de aspecto": "16:9",
-    "Panel": "VA",
-    "Tiempo de respuesta": "1 ms",
-    "Resolución": "1920 x 1080",
-    "Tasa de refresco": "180 Hz",
-    "Tecnologías": "FreeSync Premium / G-SYNC",
-    "Parlantes": "No",
-    "Pulgadas": "25 pulgadas",
-    "IVA": "21%",
-    "HDMI": "1",
-    "Displayport": "1",
-    "Jack 3.5mm": "1",
-    "USB Tipo A": "1",
-    "Montaje VESA": "75 x 75 mm"
-   },
-   "precio_desde": 271400.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167745/1.jpg?v=639167995359800000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167746/2.jpg?v=639167995360100000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167747/3.jpg?v=639167995360100000"
-   ],
-   "variantes": [
-    {
-     "sku": "782752508293",
-     "opciones": {
-      "stockensucursal": "0"
-     },
-     "precio": 271400.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 10,
-     "url": "https://www.diamondcomputacion.com.ar/monitor-25-teros-te-2475g-va-fhd/p?skuId=3016"
     }
    ]
   },
@@ -32698,6 +32654,80 @@
      "preorden": false,
      "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/cartucho-alternativo-epson-206/p?skuId=2684"
+    }
+   ]
+  },
+  {
+   "titulo": "Webcam Logitech C270 HD",
+   "url": "https://www.diamondcomputacion.com.ar/webcam-c270-logitech-color-negro-hd/p",
+   "marca": "Logitech",
+   "categorias": [
+    "Perifericos",
+    "Webcam"
+   ],
+   "descripcion": "Sumá imagen y voz a tus reuniones desde la computadora con la Logitech C270. La cámara transmite en HD 720p a 30 fps y tiene micrófono integrado para que te escuchen sin conectar otro accesorio.\n\nMarca Logitech\n\nResolución máxima de video HD\n\nCon micrófono Sí\n\nModelo Logitech C270\n\nVideo 720p a 30 fps\n\nConexión USB\n\nMicrófono Integrado con reducción de ruido",
+   "caracteristicas": {
+    "Marca": "Logitech",
+    "Modelo": "C270",
+    "Resolución máxima de video": "HD",
+    "IVA": "21%",
+    "stockensucursal": "0",
+    "Con micrófono": "Sí"
+   },
+   "precio_desde": 43900.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/166438/Image-1.jpg?v=639047907679370000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/166431/Image-1.jpg?v=639047907679830000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/166432/Image-2.jpg?v=639047907679830000"
+   ],
+   "variantes": [
+    {
+     "sku": "97855070739",
+     "opciones": {},
+     "precio": 43900.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 100,
+     "url": "https://www.diamondcomputacion.com.ar/webcam-c270-logitech-color-negro-hd/p?skuId=2680"
+    }
+   ]
+  },
+  {
+   "titulo": "UPS Forza SL-2002UL-A 2000VA 1200W Negro",
+   "url": "https://www.diamondcomputacion.com.ar/ups-forza-sl-2002ul-a-smart-2000va1200w-lcd-acuari/p",
+   "marca": "Forza",
+   "categorias": [
+    "Conectividad",
+    "UPS y Estabilizadores",
+    "UPS"
+   ],
+   "descripcion": "Forza SL-2002UL-A 2000VA 1200W entrega respaldo de batería con capacidad de 2000VA y carga nominal de 1200W para equipos conectados.\n\nLa pantalla LCD permite leer el estado del UPS.\n\nMarca Forza\n\nModelo SL-2002UL-A 2000VA 1200W\n\nCapacidad 2000VA\n\nPotencia nominal 1200W",
+   "caracteristicas": {
+    "IVA": "10.5%"
+   },
+   "precio_desde": 337900.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/166428/Image-1.jpg?v=639047901002800000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/166429/Image-2.jpg?v=639047901009800000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/166430/Image-3.jpg?v=639047901013900000"
+   ],
+   "variantes": [
+    {
+     "sku": "798302109261",
+     "opciones": {
+      "stockensucursal": "0"
+     },
+     "precio": 337900.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 1,
+     "url": "https://www.diamondcomputacion.com.ar/ups-forza-sl-2002ul-a-smart-2000va1200w-lcd-acuari/p?skuId=2679"
     }
    ]
   },
@@ -39133,6 +39163,38 @@
    ]
   },
   {
+   "titulo": "Cargador Notebook Dell 19.5V 3.34A 4.5x3.0mm",
+   "url": "https://www.diamondcomputacion.com.ar/cargador-dell-19-5v-3-34a-original-4-5x3mm/p",
+   "marca": "Dell",
+   "categorias": [
+    "Accesorios Notebooks",
+    "Cargadores"
+   ],
+   "descripcion": "Cargador Notebook Dell 19.5V 3.34A 4.5x3.0mm. Los datos eléctricos de esta versión son 19.5V, 3.34A. Conector de salida: 4.5x3.0mm.\n\nMarca Dell\n\nTensión 19.5V\n\nCorriente 3.34A\n\nMedida 4.5x3.0mm",
+   "caracteristicas": {
+    "stockensucursal": "0",
+    "IVA": "21%"
+   },
+   "precio_desde": 25300.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/165386/117590_1.png?v=639029666957900000"
+   ],
+   "variantes": [
+    {
+     "sku": "117590",
+     "opciones": {},
+     "precio": 25300.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 100,
+     "url": "https://www.diamondcomputacion.com.ar/cargador-dell-19-5v-3-34a-original-4-5x3mm/p?skuId=2391"
+    }
+   ]
+  },
+  {
    "titulo": "Cargador Notebook ASUS 19V 2.37A 4.0x1.35mm",
    "url": "https://www.diamondcomputacion.com.ar/cargador-asus-19v-2-37a-4-0x1-35mm/p",
    "marca": "ASUS",
@@ -43144,6 +43206,39 @@
      "preorden": false,
      "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/router-mesh-d-link-r18/p?skuId=2202"
+    }
+   ]
+  },
+  {
+   "titulo": "Adaptador Placa de sonido USB 7.1",
+   "url": "https://www.diamondcomputacion.com.ar/placa-de-sonido-usb-71/p",
+   "marca": "Genérico",
+   "categorias": [
+    "Conectividad",
+    "Adaptadores"
+   ],
+   "descripcion": "Placa de sonido usb 7.1 agrega una salida de audio al equipo mediante USB, útil en computadoras con el puerto de audio ocupado.\n\nModelo Placa de sonido usb 7.1\n\nConexión USB\n\nInterfaz USB",
+   "caracteristicas": {
+    "IVA": "21%",
+    "stockensucursal": "0"
+   },
+   "precio_desde": 3100.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/164905/31-1ebd4feb2bbf894ecd16935901603046-640-0.jpg?v=638967554434870000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/164906/51-0996c93cee5791b30816935901607450-640-0.jpg?v=638967554435170000"
+   ],
+   "variantes": [
+    {
+     "sku": "8715",
+     "opciones": {},
+     "precio": 3100.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 1,
+     "url": "https://www.diamondcomputacion.com.ar/placa-de-sonido-usb-71/p?skuId=2196"
     }
    ]
   },
@@ -47531,65 +47626,6 @@
    ]
   },
   {
-   "titulo": "Micrófono Raptor Vox USB RGB",
-   "url": "https://www.diamondcomputacion.com.ar/microfono-raptor-vox-rgb-usb-streaming/p",
-   "marca": "Raptor",
-   "categorias": [
-    "Perifericos",
-    "Micrófono"
-   ],
-   "descripcion": "Raptor Vox USB RGB capta la voz mediante un micrófono condensador.\n\nSu patrón de captación es cardioide. Se conecta mediante USB plug&play.\n\nMarca Raptor\n\nModelo Vox USB RGB\n\nTipo de micrófono Condensador\n\nTipo de conexión USB plug&play\n\nPatrón polar Cardioide\n\nLargo del cable 1.8 m USB-C trenzado\n\nConexión USB",
-   "caracteristicas": {
-    "Marca": "Raptor",
-    "Modelo": "Vox RGB USB",
-    "Garantía": "12 meses con Raptor",
-    "IVA": "21%",
-    "Frecuencia": "30 Hz - 18 kHz",
-    "Impedancia": "2.2 kΩ",
-    "Sensibilidad": "-38 dB ± 3 dB",
-    "RMS": "100 mW",
-    "Patron Polar": "Cardioide",
-    "Tipo de micrófono": "Condensador",
-    "Relación señal/ruido": "80 dB",
-    "stockensucursal": "0",
-    "Peso": "480 g",
-    "Largo del cable": "1.8 m USB-C trenzado",
-    "Tipo de conexión": "USB plug&play",
-    "Bluetooth": "No",
-    "RGB": "Sí"
-   },
-   "precio_desde": 57500.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/164084/00000000004173010001383352.-RENDE-PRODUCTO-1.png?v=638926855181730000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/164085/0000000000417301383092.-RENDE-PRODUCTO-2.png?v=638926855182370000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/164086/00000000004173010002385363.-RENDE-CAJA-1---2-.jpg?v=639172975038470000"
-   ],
-   "variantes": [
-    {
-     "sku": "417301",
-     "opciones": {},
-     "precio": 57500.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 10,
-     "url": "https://www.diamondcomputacion.com.ar/microfono-raptor-vox-rgb-usb-streaming/p?skuId=1975"
-    },
-    {
-     "sku": "418501",
-     "opciones": {},
-     "precio": 60900.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://www.diamondcomputacion.com.ar/microfono-raptor-vox-rgb-usb-streaming/p?skuId=3739"
-    }
-   ]
-  },
-  {
    "titulo": "Gabinete Raptor Nova Prime TG X2 MT RGB Black",
    "url": "https://www.diamondcomputacion.com.ar/gabinete-raptor-nova-prime-tg-x2-mt-rgb-black/p",
    "marca": "Raptor",
@@ -49233,7 +49269,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/joystick-redragon-g808-pro-harrow-inal-pc-ps3/p?skuId=1848"
     }
    ]
@@ -51474,7 +51510,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/teclado-y-mouse-gtc-gamer-cbg-025n-negro-rgb/p?skuId=1682"
     }
    ]
@@ -51965,7 +52001,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/motherboard-asus-prime-h610m-k-lga1700/p?skuId=1638"
     },
     {
@@ -52453,6 +52489,41 @@
      "preorden": false,
      "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/teclado-hyperx-alloy-origins-core-red-us/p?skuId=1616"
+    }
+   ]
+  },
+  {
+   "titulo": "Router TP-Link RL-R480T Multi WAN",
+   "url": "https://www.diamondcomputacion.com.ar/router-tp-link-rl-r480t-multi-wan/p",
+   "marca": "TP Link",
+   "categorias": [
+    "Conectividad",
+    "Routers"
+   ],
+   "descripcion": "TP Link RL-R480T Multi WAN. Es compatible con el estándar de red IEEE 802.3, IEEE 802.3u, IEEE 802.3x, IEEE 802.1q, IEEE 802.1p.\n\nMarca TP Link\n\nModelo RL-R480T Multi WAN\n\nEstándares IEEE IEEE 802.3, IEEE 802.3u, IEEE 802.3x, IEEE 802.1q, IEEE 802.1p\n\nFrecuencias 10/100\n\nTipo de frecuencia Doble banda",
+   "caracteristicas": {
+    "Frecuencias": "10/100",
+    "Estándares IEEE": "IEEE 802.3, IEEE 802.3u, IEEE 802.3x, IEEE 802.1q, IEEE 802.1p",
+    "Tipo de frecuencia": "Doble banda",
+    "IVA": "10.5%",
+    "stockensucursal": "1"
+   },
+   "precio_desde": 88900.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/162554/TL-R480T-.jpg.jpg?v=639148953161970000"
+   ],
+   "variantes": [
+    {
+     "sku": "408934",
+     "opciones": {},
+     "precio": 88900.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 1,
+     "url": "https://www.diamondcomputacion.com.ar/router-tp-link-rl-r480t-multi-wan/p?skuId=1613"
     }
    ]
   },
@@ -53537,7 +53608,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 99999,
      "url": "https://www.diamondcomputacion.com.ar/pendrive-hiksemi-m200r/p?skuId=3362"
     },
     {
@@ -53683,7 +53754,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/pendrive-hiksemi-m210s-pully/p?skuId=1525"
     }
    ]
@@ -55496,7 +55567,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/fuente-thermaltake-smart-80-plus-white/p?skuId=1402"
     },
     {
@@ -59995,7 +60066,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/sistema-wifi-mesh-tp-link-deco-e4-ac1200/p?skuId=1017"
     }
    ]
@@ -61678,6 +61749,55 @@
      "preorden": false,
      "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/cartucho-alt-hp-22-xl-color/p?skuId=818"
+    }
+   ]
+  },
+  {
+   "titulo": "Cartucho alternativo HP 122 XL",
+   "url": "https://www.diamondcomputacion.com.ar/cartucho-alternativo-hp-122-xl/p",
+   "marca": "Genérico",
+   "categorias": [
+    "Insumos Alternativos",
+    "Cartuchos Alternativos"
+   ],
+   "descripcion": "Cartucho alternativo HP 122 XL es un cartucho de tinta alternativo con referencia 122 XL.\n\nEstá destinado a impresoras HP que utilizan esa referencia.\n\nCompatible con HP\n\nReferencia del consumible 122 XL\n\nVariantes\n\nColores · Tricolor, Negro",
+   "caracteristicas": {
+    "IVA": "10.5%",
+    "Compatible con": "HP"
+   },
+   "precio_desde": 31300.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/168707/04_cartucho_tricolor_transparente.png?v=639203379696530000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/168706/cartucho_negro_transparente.png?v=639203379571270000"
+   ],
+   "variantes": [
+    {
+     "sku": "251225452122",
+     "opciones": {
+      "Color": "Tricolor",
+      "stockensucursal": "0"
+     },
+     "precio": 31700.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 10,
+     "url": "https://www.diamondcomputacion.com.ar/cartucho-alternativo-hp-122-xl/p?skuId=815"
+    },
+    {
+     "sku": "25122212122",
+     "opciones": {
+      "Color": "Negro",
+      "stockensucursal": "0"
+     },
+     "precio": 31300.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 100,
+     "url": "https://www.diamondcomputacion.com.ar/cartucho-alternativo-hp-122-xl/p?skuId=816"
     }
    ]
   },
@@ -63478,7 +63598,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/router-wifi-tp-link-tl-wr841hp/p?skuId=684"
     }
    ]
@@ -64956,7 +65076,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/impresora-multifuncion-hp-smart-tank-530/p?skuId=474"
     }
    ]
