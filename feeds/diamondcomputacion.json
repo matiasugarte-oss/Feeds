@@ -1,8 +1,8 @@
 {
  "tienda": "Diamond Computacion",
  "url": "https://www.diamondcomputacion.com.ar",
- "generado": "2026-12-15T03:04:37+00:00",
- "total": 1516,
+ "generado": "2026-12-15T05:01:37+00:00",
+ "total": 1506,
  "productos": [
   {
    "titulo": "Carry Disk Netmak NM-CASEAL 2.5\" SATA",
@@ -274,7 +274,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/tinta-epson-544/p?skuId=797"
     }
    ]
@@ -1636,7 +1636,7 @@
     "Velocidad": "3200MHZ",
     "RGB": "No"
    },
-   "precio_desde": 154300.0,
+   "precio_desde": 148800.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -1651,11 +1651,11 @@
       "Capacidad": "8GB",
       "stockensucursal": "0"
      },
-     "precio": 154300.0,
+     "precio": 148800.0,
      "precio_anterior": null,
-     "disponible": false,
+     "disponible": true,
      "preorden": false,
-     "stock": 0,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/memoria-ram-ddr4-3200mhz-hiksemi-hiker/p?skuId=1377"
     },
     {
@@ -7881,7 +7881,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/escritorio-gamer-havit-gd911-rgb/p?skuId=3810"
     }
    ]
@@ -19151,7 +19151,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/impresora-canon-pixma-g3110-multifuncion-sistema-continuo/p?skuId=3351"
     }
    ]
@@ -19981,7 +19981,7 @@
       "Color": "Amarillo",
       "stockensucursal": "0"
      },
-     "precio": 25900.0,
+     "precio": 27600.0,
      "precio_anterior": null,
      "disponible": false,
      "preorden": false,
@@ -23139,7 +23139,7 @@
     "Con micrófono": "No",
     "Es a prueba de agua": "No",
     "IVA": "21%",
-    "stockensucursal": "0"
+    "stockensucursal": "1"
    },
    "precio_desde": 61500.0,
    "moneda": "ARS",
@@ -24385,7 +24385,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/motherboard-asus-prime-b840m-a-am5-ddr5/p?skuId=3124"
     }
    ]
@@ -32702,80 +32702,6 @@
    ]
   },
   {
-   "titulo": "Webcam Logitech C270 HD",
-   "url": "https://www.diamondcomputacion.com.ar/webcam-c270-logitech-color-negro-hd/p",
-   "marca": "Logitech",
-   "categorias": [
-    "Perifericos",
-    "Webcam"
-   ],
-   "descripcion": "Sumá imagen y voz a tus reuniones desde la computadora con la Logitech C270. La cámara transmite en HD 720p a 30 fps y tiene micrófono integrado para que te escuchen sin conectar otro accesorio.\n\nMarca Logitech\n\nResolución máxima de video HD\n\nCon micrófono Sí\n\nModelo Logitech C270\n\nVideo 720p a 30 fps\n\nConexión USB\n\nMicrófono Integrado con reducción de ruido",
-   "caracteristicas": {
-    "Marca": "Logitech",
-    "Modelo": "C270",
-    "Resolución máxima de video": "HD",
-    "IVA": "21%",
-    "stockensucursal": "0",
-    "Con micrófono": "Sí"
-   },
-   "precio_desde": 43900.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/166438/Image-1.jpg?v=639047907679370000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/166431/Image-1.jpg?v=639047907679830000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/166432/Image-2.jpg?v=639047907679830000"
-   ],
-   "variantes": [
-    {
-     "sku": "97855070739",
-     "opciones": {},
-     "precio": 43900.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 100,
-     "url": "https://www.diamondcomputacion.com.ar/webcam-c270-logitech-color-negro-hd/p?skuId=2680"
-    }
-   ]
-  },
-  {
-   "titulo": "UPS Forza SL-2002UL-A 2000VA 1200W Negro",
-   "url": "https://www.diamondcomputacion.com.ar/ups-forza-sl-2002ul-a-smart-2000va1200w-lcd-acuari/p",
-   "marca": "Forza",
-   "categorias": [
-    "Conectividad",
-    "UPS y Estabilizadores",
-    "UPS"
-   ],
-   "descripcion": "Forza SL-2002UL-A 2000VA 1200W entrega respaldo de batería con capacidad de 2000VA y carga nominal de 1200W para equipos conectados.\n\nLa pantalla LCD permite leer el estado del UPS.\n\nMarca Forza\n\nModelo SL-2002UL-A 2000VA 1200W\n\nCapacidad 2000VA\n\nPotencia nominal 1200W",
-   "caracteristicas": {
-    "IVA": "10.5%"
-   },
-   "precio_desde": 337900.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/166428/Image-1.jpg?v=639047901002800000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/166429/Image-2.jpg?v=639047901009800000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/166430/Image-3.jpg?v=639047901013900000"
-   ],
-   "variantes": [
-    {
-     "sku": "798302109261",
-     "opciones": {
-      "stockensucursal": "0"
-     },
-     "precio": 337900.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://www.diamondcomputacion.com.ar/ups-forza-sl-2002ul-a-smart-2000va1200w-lcd-acuari/p?skuId=2679"
-    }
-   ]
-  },
-  {
    "titulo": "SSD 2TB SanDisk Plus SDSSDA-2T00-G26",
    "url": "https://www.diamondcomputacion.com.ar/disco-ssd-interno-sata-sandisk-plus-sdssda-2t00-g2/p",
    "marca": "Sandisk",
@@ -39207,70 +39133,6 @@
    ]
   },
   {
-   "titulo": "Cargador Notebook Dell 19.5V 4.62A 7.4x5.0mm",
-   "url": "https://www.diamondcomputacion.com.ar/cargador-dell-19-5v-4-62a-7-4x5mm/p",
-   "marca": "Dell",
-   "categorias": [
-    "Accesorios Notebooks",
-    "Cargadores"
-   ],
-   "descripcion": "Cargador Notebook Dell 19.5V 4.62A 7.4x5.0mm. Los datos eléctricos de esta versión son 19.5V, 4.62A. Conector de salida: 7.4x5.0mm.\n\nMarca Dell\n\nTensión 19.5V\n\nCorriente 4.62A\n\nMedida 7.4x5.0mm",
-   "caracteristicas": {
-    "stockensucursal": "0",
-    "IVA": "21%"
-   },
-   "precio_desde": 27900.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/165387/11839_1.jpg?v=639029675407600000"
-   ],
-   "variantes": [
-    {
-     "sku": "11839",
-     "opciones": {},
-     "precio": 27900.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://www.diamondcomputacion.com.ar/cargador-dell-19-5v-4-62a-7-4x5mm/p?skuId=2392"
-    }
-   ]
-  },
-  {
-   "titulo": "Cargador Notebook Dell 19.5V 3.34A 4.5x3.0mm",
-   "url": "https://www.diamondcomputacion.com.ar/cargador-dell-19-5v-3-34a-original-4-5x3mm/p",
-   "marca": "Dell",
-   "categorias": [
-    "Accesorios Notebooks",
-    "Cargadores"
-   ],
-   "descripcion": "Cargador Notebook Dell 19.5V 3.34A 4.5x3.0mm. Los datos eléctricos de esta versión son 19.5V, 3.34A. Conector de salida: 4.5x3.0mm.\n\nMarca Dell\n\nTensión 19.5V\n\nCorriente 3.34A\n\nMedida 4.5x3.0mm",
-   "caracteristicas": {
-    "stockensucursal": "0",
-    "IVA": "21%"
-   },
-   "precio_desde": 25300.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/165386/117590_1.png?v=639029666957900000"
-   ],
-   "variantes": [
-    {
-     "sku": "117590",
-     "opciones": {},
-     "precio": 25300.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 100,
-     "url": "https://www.diamondcomputacion.com.ar/cargador-dell-19-5v-3-34a-original-4-5x3mm/p?skuId=2391"
-    }
-   ]
-  },
-  {
    "titulo": "Cargador Notebook ASUS 19V 2.37A 4.0x1.35mm",
    "url": "https://www.diamondcomputacion.com.ar/cargador-asus-19v-2-37a-4-0x1-35mm/p",
    "marca": "ASUS",
@@ -43282,75 +43144,6 @@
      "preorden": false,
      "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/router-mesh-d-link-r18/p?skuId=2202"
-    }
-   ]
-  },
-  {
-   "titulo": "Placa de red TP-Link TG-3468 PCI-E PCI 10/100/1000",
-   "url": "https://www.diamondcomputacion.com.ar/placa-pci-e-101001000-tp-link-tg-3468/p",
-   "marca": "TP Link",
-   "categorias": [
-    "Conectividad",
-    "Placas de red"
-   ],
-   "descripcion": "Sumá una conexión de red ethernet a tu computadora con el TP Link tg-3468.\n\nSe conecta por PCI Express y ofrece una tasa de transferencia de 10/100/1000 Mbps Auto-Negociación.\n\nMarca TP Link\n\nModelo tg-3468\n\nTecnología de conectividad Ethernet\n\nInterfaz PCI Express\n\nTasa de transferencia de datos 10/100/1000 Mbps Auto-Negociación",
-   "caracteristicas": {
-    "Tecnología de conectividad": "Ethernet",
-    "Tasa de transferencia de datos": "10/100/1000 Mbps Auto-Negociación",
-    "Interfaz": "PCI Express",
-    "stockensucursal": "0",
-    "IVA": "21%"
-   },
-   "precio_desde": 19600.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/164903/placa-de-red-pcie-tplink-tg3468-ethernet-gigabit-1.jpg?v=638967552892870000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/164904/placa-de-red-pcie-tplink-tg3468-ethernet-gigabit-0.jpg?v=638967552893170000"
-   ],
-   "variantes": [
-    {
-     "sku": "3468",
-     "opciones": {},
-     "precio": 19600.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 100,
-     "url": "https://www.diamondcomputacion.com.ar/placa-pci-e-101001000-tp-link-tg-3468/p?skuId=2197"
-    }
-   ]
-  },
-  {
-   "titulo": "Adaptador Placa de sonido USB 7.1",
-   "url": "https://www.diamondcomputacion.com.ar/placa-de-sonido-usb-71/p",
-   "marca": "Genérico",
-   "categorias": [
-    "Conectividad",
-    "Adaptadores"
-   ],
-   "descripcion": "Placa de sonido usb 7.1 agrega una salida de audio al equipo mediante USB, útil en computadoras con el puerto de audio ocupado.\n\nModelo Placa de sonido usb 7.1\n\nConexión USB\n\nInterfaz USB",
-   "caracteristicas": {
-    "IVA": "21%",
-    "stockensucursal": "0"
-   },
-   "precio_desde": 3100.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/164905/31-1ebd4feb2bbf894ecd16935901603046-640-0.jpg?v=638967554434870000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/164906/51-0996c93cee5791b30816935901607450-640-0.jpg?v=638967554435170000"
-   ],
-   "variantes": [
-    {
-     "sku": "8715",
-     "opciones": {},
-     "precio": 3100.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://www.diamondcomputacion.com.ar/placa-de-sonido-usb-71/p?skuId=2196"
     }
    ]
   },
@@ -52002,7 +51795,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/ssd-hiksemi-wave-m-2-nvme/p?skuId=1476"
     },
     {
@@ -52015,7 +51808,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/ssd-hiksemi-wave-m-2-nvme/p?skuId=1647"
     },
     {
@@ -52172,7 +51965,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/motherboard-asus-prime-h610m-k-lga1700/p?skuId=1638"
     },
     {
@@ -52664,95 +52457,6 @@
    ]
   },
   {
-   "titulo": "Auricular HyperX Cloud Stinger 2 PS5 Blanco",
-   "url": "https://www.diamondcomputacion.com.ar/auricular-hyperx-cloud-stinger-2-ps5-white-75x29aa/p",
-   "marca": "HyperX",
-   "categorias": [
-    "Perifericos",
-    "Auriculares"
-   ],
-   "descripcion": "HyperX Cloud Stinger 2 tiene un diseño over-ear de color blanco.\n\nMarca HyperX\n\nModelo Cloud Stinger 2\n\nInalámbrico No\n\nBluetooth No\n\nDriver 50 mm\n\nForma Over-ear\n\nAlmohadillas Espuma viscoelástica / cuero sintético\n\nLargo del Cable 2 m\n\nCompatibilidad PS5, PS4, PC, Xbox, Nintendo Switch, dispositivos con conector 3.5 mm\n\nColor Blanco",
-   "caracteristicas": {
-    "Marca": "HyperX",
-    "Modelo": "Cloud Stinger 2",
-    "Color": "Blanco",
-    "Garantía": "2 Años",
-    "Driver": "50 mm",
-    "Forma": "Over-ear",
-    "Frecuencia": "10 Hz - 28000 Hz",
-    "Sensibilidad": "95.5 dB SPL/mW a 1 kHz",
-    "T.H.D": "< 2%",
-    "Marco": "Plástico con refuerzo interno",
-    "Almohadillas": "Espuma viscoelástica / cuero sintético",
-    "Impedancia": "32 Ω",
-    "IVA": "21",
-    "Inalámbrico": "No",
-    "Bluetooth": "No",
-    "Peso": "275 g",
-    "Largo del Cable": "2 m",
-    "Compatibilidad": "PS5, PS4, PC, Xbox, Nintendo Switch, dispositivos con conector 3.5 mm",
-    "Elemento": "Condensador electret",
-    "Patron Polar": "Unidireccional"
-   },
-   "precio_desde": 112400.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/162555/hyperx_stinger_2_white_ps_75x29aa_main_1_900x.webp.webp?v=638811848855930000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/162556/hyperx_stinger_2_white_ps_75x29aa_angle_3_900x.webp.webp?v=638811848856230000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/162557/hyperx_stinger_2_white_ps_75x29aa_angle_2_900x.webp.webp?v=638811848856400000"
-   ],
-   "variantes": [
-    {
-     "sku": "197029365989",
-     "opciones": {
-      "stockensucursal": "0"
-     },
-     "precio": 112400.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://www.diamondcomputacion.com.ar/auricular-hyperx-cloud-stinger-2-ps5-white-75x29aa/p?skuId=1614"
-    }
-   ]
-  },
-  {
-   "titulo": "Router TP-Link RL-R480T Multi WAN",
-   "url": "https://www.diamondcomputacion.com.ar/router-tp-link-rl-r480t-multi-wan/p",
-   "marca": "TP Link",
-   "categorias": [
-    "Conectividad",
-    "Routers"
-   ],
-   "descripcion": "TP Link RL-R480T Multi WAN. Es compatible con el estándar de red IEEE 802.3, IEEE 802.3u, IEEE 802.3x, IEEE 802.1q, IEEE 802.1p.\n\nMarca TP Link\n\nModelo RL-R480T Multi WAN\n\nEstándares IEEE IEEE 802.3, IEEE 802.3u, IEEE 802.3x, IEEE 802.1q, IEEE 802.1p\n\nFrecuencias 10/100\n\nTipo de frecuencia Doble banda",
-   "caracteristicas": {
-    "Frecuencias": "10/100",
-    "Estándares IEEE": "IEEE 802.3, IEEE 802.3u, IEEE 802.3x, IEEE 802.1q, IEEE 802.1p",
-    "Tipo de frecuencia": "Doble banda",
-    "IVA": "10.5%",
-    "stockensucursal": "1"
-   },
-   "precio_desde": 88900.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/162554/TL-R480T-.jpg.jpg?v=639148953161970000"
-   ],
-   "variantes": [
-    {
-     "sku": "408934",
-     "opciones": {},
-     "precio": 88900.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://www.diamondcomputacion.com.ar/router-tp-link-rl-r480t-multi-wan/p?skuId=1613"
-    }
-   ]
-  },
-  {
    "titulo": "Router TP-Link Archer AX23 AX1800 Dual Band",
    "url": "https://www.diamondcomputacion.com.ar/router-tp-link-ax23-ax1800-archer-4-ant-dual-band/p",
    "marca": "TP Link",
@@ -52829,7 +52533,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/router-tp-link-archer-ax53-ax3000-wir-dualband/p?skuId=1610"
     }
    ]
@@ -53833,7 +53537,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 99999,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/pendrive-hiksemi-m200r/p?skuId=3362"
     },
     {
@@ -53881,7 +53585,7 @@
     "Garantía": "5 años (limitada)",
     "IVA": "21"
    },
-   "precio_desde": 13900.0,
+   "precio_desde": 12800.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -53896,7 +53600,7 @@
       "Capacidad": "32GB",
       "stockensucursal": "0"
      },
-     "precio": 13900.0,
+     "precio": 12800.0,
      "precio_anterior": null,
      "disponible": false,
      "preorden": false,
@@ -58382,7 +58086,7 @@
    "caracteristicas": {
     "IVA": "21%"
    },
-   "precio_desde": 1700.0,
+   "precio_desde": 1200.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -58397,7 +58101,7 @@
       "Largo": "2 Metros",
       "stockensucursal": "0"
      },
-     "precio": 1700.0,
+     "precio": 1200.0,
      "precio_anterior": null,
      "disponible": false,
      "preorden": false,
@@ -60291,7 +59995,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/sistema-wifi-mesh-tp-link-deco-e4-ac1200/p?skuId=1017"
     }
    ]
@@ -61974,90 +61678,6 @@
      "preorden": false,
      "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/cartucho-alt-hp-22-xl-color/p?skuId=818"
-    }
-   ]
-  },
-  {
-   "titulo": "Cartucho Alternativo HP 21 XL",
-   "url": "https://www.diamondcomputacion.com.ar/cartucho-alt-hp-21-xl/p",
-   "marca": "Genérico",
-   "categorias": [
-    "Insumos Alternativos",
-    "Cartuchos Alternativos"
-   ],
-   "descripcion": "Retomá tus impresiones con el cartucho Alternativo HP 21 XL. La referencia 21 XL es compatible con HP.\n\nCartucho Alternativo HP 21 XL es un cartucho de tinta alternativo con referencia 21 XL.\n\nEstá destinado a impresoras HP que utilizan esa referencia.\n\nCompatible con HP\n\nColor Negro\n\nReferencia del consumible 21 XL",
-   "caracteristicas": {
-    "IVA": "10.5%",
-    "Compatible con": "HP",
-    "Color": "Negro"
-   },
-   "precio_desde": 21300.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/168705/cartucho_negro_transparente.png?v=639203379438600000"
-   ],
-   "variantes": [
-    {
-     "sku": "212154513",
-     "opciones": {
-      "stockensucursal": "0"
-     },
-     "precio": 21300.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 10,
-     "url": "https://www.diamondcomputacion.com.ar/cartucho-alt-hp-21-xl/p?skuId=817"
-    }
-   ]
-  },
-  {
-   "titulo": "Cartucho alternativo HP 122 XL",
-   "url": "https://www.diamondcomputacion.com.ar/cartucho-alternativo-hp-122-xl/p",
-   "marca": "Genérico",
-   "categorias": [
-    "Insumos Alternativos",
-    "Cartuchos Alternativos"
-   ],
-   "descripcion": "Cartucho alternativo HP 122 XL es un cartucho de tinta alternativo con referencia 122 XL.\n\nEstá destinado a impresoras HP que utilizan esa referencia.\n\nCompatible con HP\n\nReferencia del consumible 122 XL\n\nVariantes\n\nColores · Tricolor, Negro",
-   "caracteristicas": {
-    "IVA": "10.5%",
-    "Compatible con": "HP"
-   },
-   "precio_desde": 31300.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/168707/04_cartucho_tricolor_transparente.png?v=639203379696530000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/168706/cartucho_negro_transparente.png?v=639203379571270000"
-   ],
-   "variantes": [
-    {
-     "sku": "251225452122",
-     "opciones": {
-      "Color": "Tricolor",
-      "stockensucursal": "0"
-     },
-     "precio": 31700.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 10,
-     "url": "https://www.diamondcomputacion.com.ar/cartucho-alternativo-hp-122-xl/p?skuId=815"
-    },
-    {
-     "sku": "25122212122",
-     "opciones": {
-      "Color": "Negro",
-      "stockensucursal": "0"
-     },
-     "precio": 31300.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 100,
-     "url": "https://www.diamondcomputacion.com.ar/cartucho-alternativo-hp-122-xl/p?skuId=816"
     }
    ]
   },
@@ -63858,7 +63478,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/router-wifi-tp-link-tl-wr841hp/p?skuId=684"
     }
    ]
@@ -65336,7 +64956,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/impresora-multifuncion-hp-smart-tank-530/p?skuId=474"
     }
    ]
