@@ -1,7 +1,7 @@
 {
  "tienda": "Diamond Computacion",
  "url": "https://www.diamondcomputacion.com.ar",
- "generado": "2026-12-15T17:02:52+00:00",
+ "generado": "2026-12-15T18:42:44+00:00",
  "total": 1524,
  "productos": [
   {
@@ -72,7 +72,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/memoria-microsd-hiksemi-neo/p?skuId=1550"
     },
     {
@@ -274,7 +274,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/tinta-epson-544/p?skuId=797"
     }
    ]
@@ -567,7 +567,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/filamento-elegoo-pla-1-75mm-1kg/p?skuId=3114"
     },
     {
@@ -2662,6 +2662,47 @@
    ]
   },
   {
+   "titulo": "Impresora 3D Bambu Lab A1 Mini Combo",
+   "url": "https://www.diamondcomputacion.com.ar/impresora-3d-bambu-lab-a1-mini-combo/p",
+   "marca": "Bambu Lab",
+   "categorias": [
+    "Impresoras 3D"
+   ],
+   "descripcion": "Bambu Lab A1 mini Combo incluye el AMS lite para alternar hasta cuatro colores automáticamente en una misma pieza, dentro de un volumen de 180 × 180 × 180 mm.\n\nEs una opción compacta para figuras con detalles de color, etiquetas y piezas pequeñas. La calibración automática prepara la impresora y la cámara integrada permite seguir el trabajo.\n\nMarca Bambu Lab\n\nModelo A1 mini Combo\n\nTecnología de impresión 3D FDM/FFF\n\nMateriales compatibles PLA, PETG, TPU, PVA\n\nDiámetro de boquilla 0,4 mm\n\nTemperatura máxima de boquilla 300 °C\n\nTemperatura máxima de cama 80 °C\n\nSistema multicolor AMS lite incluido, hasta cuatro colores\n\nVolumen de impresión 180 × 180 × 180 mm",
+   "caracteristicas": {
+    "Diámetro de boquilla": "0.4",
+    "Materiales compatibles": "PLA, PETG, TPU, PVA",
+    "Tecnología de impresión 3D": "FDM/FFF",
+    "Temperatura máxima de boquilla": "300",
+    "Temperatura máxima de cama": "80",
+    "Volumen de impresión (ancho x profundidad x alto, mm)": "180 x 180 x 180",
+    "stockensucursal": "0",
+    "IVA": "10.5%"
+   },
+   "precio_desde": 876400.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/168472/impresora-bambulab-a1-mini-combo -2-.png?v=639180743276800000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/168473/impresora-bambulab-a1-mini-combo.png?v=639180743277100000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/168474/impresora-bambulab-a1-mini-combo -1-.png?v=639180743277270000"
+   ],
+   "variantes": [
+    {
+     "sku": "31447411",
+     "opciones": {
+      "Stockensucursal": "0"
+     },
+     "precio": 876400.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 1,
+     "url": "https://www.diamondcomputacion.com.ar/impresora-3d-bambu-lab-a1-mini-combo/p?skuId=2916"
+    }
+   ]
+  },
+  {
    "titulo": "Resma A4",
    "url": "https://www.diamondcomputacion.com.ar/resma-a4/p",
    "marca": "Genérico",
@@ -3292,7 +3333,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/ssd-kingston-nv3-m-2-nvme/p?skuId=1649"
     },
     {
@@ -4699,7 +4740,8 @@
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/170941/sku3947foto01wifi.png?v=639329469941670000"
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/170941/sku3947foto01wifi.png?v=639329469941670000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/170942/sku3948foto01.png?v=639329465081730000"
    ],
    "variantes": [
     {
@@ -4715,6 +4757,20 @@
      "preorden": false,
      "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/pc-armada-intel-pentium-gold-g7400-16gb-ssd-480gb/p?skuId=3947"
+    },
+    {
+     "sku": "PC-G7400-16GB-480GB-M19",
+     "opciones": {
+      "Procesador": "Pentium Gold G7400",
+      "Memoria RAM": "16GB",
+      "Monitor": "Global 19″"
+     },
+     "precio": 1165300.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 10,
+     "url": "https://www.diamondcomputacion.com.ar/pc-armada-intel-pentium-gold-g7400-16gb-ssd-480gb/p?skuId=3948"
     }
    ]
   },
@@ -20557,7 +20613,7 @@
       "Color": "Amarillo",
       "stockensucursal": "0"
      },
-     "precio": 25900.0,
+     "precio": 27600.0,
      "precio_anterior": null,
      "disponible": false,
      "preorden": false,
@@ -20937,7 +20993,7 @@
      "sku": "502030313",
      "opciones": {
       "Color": "Marrón",
-      "stockensucursal": "0"
+      "stockensucursal": "1"
      },
      "precio": 25900.0,
      "precio_anterior": null,
@@ -22759,51 +22815,6 @@
    ]
   },
   {
-   "titulo": "SSD Kingston DC600M SATA",
-   "url": "https://www.diamondcomputacion.com.ar/ssd-kingston-dc600m-sata/p",
-   "marca": "Kingston",
-   "categorias": [
-    "Componentes de PC",
-    "Discos Rígidos",
-    "Sólidos"
-   ],
-   "descripcion": "Renová tu PC o notebook con el Kingston DC600 M. Este SSD se instala en una bahía de 2,5 pulgadas y usa una conexión SATA Rev. 3.0, 6 Gb/s.\n\nKingston DC600M es un SSD interno en formato 2.5 pulgadas con interfaz SATA Rev. 3.0, 6 Gb/s.\n\nPuede usarse como unidad principal para el sistema y los programas o como almacenamiento adicional.\n\nMarca Kingston\n\nModelo DC600M\n\nInterfaz SATA Rev. 3.0, 6 Gb/s\n\nFactor de forma 2.5 pulgadas\n\nDimensiones 69,9 x 100 x 7 mm\n\nVariantes\n\n3840 GB · Hasta 560 MB/s de lectura y 530 MB/s de escritura\n\n7680 GB · Hasta 560 MB/s de lectura y 530 MB/s de escritura\n\nLas velocidades máximas pueden variar según el equipo.",
-   "caracteristicas": {
-    "Marca": "Kingston",
-    "Interfaz": "SATA Rev. 3.0, 6 Gb/s",
-    "Garantía": "5 años (limitada)",
-    "IVA": "10.5%",
-    "Dimensiones": "69,9 x 100 x 7 mm",
-    "Factor de forma": "2.5 pulgadas",
-    "Máxima velocidad de lectura": "Hasta 560 MB/s",
-    "Máxima velocidad de escritura": "Hasta 530 MB/s",
-    "MTTF": "2.000.000 horas"
-   },
-   "precio_desde": 6196916.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/168917/SEDC600M_3840G_1-zm-lg.jpg?v=639226636545900000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/168918/SEDC600M_3840G_1_angle-zm-lg.jpg?v=639226636546200000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/168919/SEDC600M_3840G_1_pkg-zm-lg.jpg?v=639226636546200000"
-   ],
-   "variantes": [
-    {
-     "sku": "55566",
-     "opciones": {
-      "Capacidad": "3840GB",
-      "stockensucursal": "0"
-     },
-     "precio": 6196916.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://www.diamondcomputacion.com.ar/ssd-kingston-dc600m-sata/p?skuId=3226"
-    }
-   ]
-  },
-  {
    "titulo": "Cámara de seguridad Imou Cue 2 C32EP 3MP",
    "url": "https://www.diamondcomputacion.com.ar/camara-de-seguridad-imou-cue-2-c32ep-3mp/p",
    "marca": "Imou",
@@ -23562,7 +23573,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/impresora-multifunci-n-hp-deskjet-2975-ia/p?skuId=3197"
     }
    ]
@@ -23810,7 +23821,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/tp-link-deco-x10-mesh-ax1500-gigabit-pack-1/p?skuId=3187"
     }
    ]
@@ -29649,9 +29660,9 @@
      },
      "precio": 24900.0,
      "precio_anterior": null,
-     "disponible": true,
+     "disponible": false,
      "preorden": false,
-     "stock": 1,
+     "stock": 0,
      "url": "https://www.diamondcomputacion.com.ar/mouse-gamer-redragon-m607-griffin/p?skuId=2894"
     }
    ]
@@ -39831,7 +39842,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/cargador-acer-19v-3-42a-3-1-mm-r3-chromebook/p?skuId=2389"
     }
    ]
@@ -45967,7 +45978,7 @@
     "Elemento": "Condensador electret",
     "Patron Polar": "Unidireccional"
    },
-   "precio_desde": 67700.0,
+   "precio_desde": 64900.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -45988,6 +45999,19 @@
      "preorden": false,
      "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/auricular-hyperx-cloud-mini-blanco-wir-7g8f2aa/p?skuId=2051"
+    },
+    {
+     "sku": "197192347997",
+     "opciones": {
+      "Color": "Negro",
+      "stockensucursal": "0"
+     },
+     "precio": 64900.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 10,
+     "url": "https://www.diamondcomputacion.com.ar/auricular-hyperx-cloud-mini-blanco-wir-7g8f2aa/p?skuId=3978"
     }
    ]
   },
@@ -46183,7 +46207,7 @@
     "Bluetooth": "No",
     "RGB": "Sí"
    },
-   "precio_desde": 280215.0,
+   "precio_desde": 202800.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -46195,8 +46219,8 @@
     {
      "sku": "197961186741",
      "opciones": {},
-     "precio": 280215.0,
-     "precio_anterior": 309999.0,
+     "precio": 202800.0,
+     "precio_anterior": null,
      "disponible": true,
      "preorden": false,
      "stock": 99999,
@@ -53186,7 +53210,7 @@
     "Antighosting": "Sí",
     "Rollover": "N-key rollover"
    },
-   "precio_desde": 140400.0,
+   "precio_desde": 141700.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -53200,8 +53224,8 @@
      "opciones": {
       "stockensucursal": "0"
      },
-     "precio": 140400.0,
-     "precio_anterior": 154999.0,
+     "precio": 141700.0,
+     "precio_anterior": null,
      "disponible": true,
      "preorden": false,
      "stock": 100,
@@ -53375,7 +53399,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/router-tp-link-archer-ax53-ax3000-wir-dualband/p?skuId=1610"
     }
    ]
@@ -53491,7 +53515,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/switch-5-bocas-tp-link-tl-sf1005d/p?skuId=1605"
     }
    ]
@@ -54525,7 +54549,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/pendrive-hiksemi-m210s-pully/p?skuId=1525"
     }
    ]
@@ -56626,14 +56650,14 @@
     "Patron Polar": "Estéreo, omnidireccional, cardioide, bidireccional",
     "Tipo de micrófono": "Condensador",
     "Nivel de ruido (RMS)": "≤-77 dBV (ponderación A)",
-    "stockensucursal": "1",
+    "stockensucursal": "0",
     "Peso": "335 g",
     "Largo del cable": "3 metros",
     "Tipo de conexión": "USB-C",
     "Bluetooth": "No",
     "RGB": "Rojo"
    },
-   "precio_desde": 218300.0,
+   "precio_desde": 189300.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -56645,11 +56669,11 @@
     {
      "sku": "197497651058",
      "opciones": {},
-     "precio": 218300.0,
-     "precio_anterior": 240999.0,
+     "precio": 189300.0,
+     "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 99999,
      "url": "https://www.diamondcomputacion.com.ar/microfono-hyperx-quadcast-2-black/p?skuId=1385"
     }
    ]
