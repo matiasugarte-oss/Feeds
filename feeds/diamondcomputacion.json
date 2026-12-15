@@ -1,8 +1,8 @@
 {
  "tienda": "Diamond Computacion",
  "url": "https://www.diamondcomputacion.com.ar",
- "generado": "2026-12-15T07:01:34+00:00",
- "total": 1510,
+ "generado": "2026-12-15T09:24:39+00:00",
+ "total": 1520,
  "productos": [
   {
    "titulo": "Carry Disk Netmak NM-CASEAL 2.5\" SATA",
@@ -7189,6 +7189,43 @@
    ]
   },
   {
+   "titulo": "Switch KVM Netmak NM-KVM4 4 Puertos USB y VGA",
+   "url": "https://www.diamondcomputacion.com.ar/switch-kvm-netmak-nm-kvm4-4-puertos-usb-y-vga/p",
+   "marca": "Netmak",
+   "categorias": [
+    "Conectividad",
+    "Adaptadores"
+   ],
+   "descripcion": "Switch KVM Netmak de cuatro puertos para alternar entre computadoras y compartir un monitor VGA, un teclado y un mouse USB.\n\nConmutación entre hasta cuatro computadoras.\n\nComparte un monitor VGA y un teclado y un mouse USB.\n\nCuenta con conexiones dedicadas para cada equipo y la consola compartida.",
+   "caracteristicas": {
+    "Conector de entrada": "USB-B, VGA",
+    "Conector de salida": "USB-A, VGA",
+    "Dirección de conversión": "4 computadoras a 1 conjunto de monitor, teclado y mouse",
+    "IVA": "10.5%",
+    "stockensucursal": "1"
+   },
+   "precio_desde": 30900.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/170707/sku3839foto01.png?v=639324195498700000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/170714/sku3839foto02.png?v=639324195581430000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/170717/sku3839foto03.png?v=639324195629030000"
+   ],
+   "variantes": [
+    {
+     "sku": "24004102456",
+     "opciones": {},
+     "precio": 30900.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 1,
+     "url": "https://www.diamondcomputacion.com.ar/switch-kvm-netmak-nm-kvm4-4-puertos-usb-y-vga/p?skuId=3839"
+    }
+   ]
+  },
+  {
    "titulo": "Receptor de Audio Bluetooth Netmak NM-BT22",
    "url": "https://www.diamondcomputacion.com.ar/receptor-de-audio-bluetooth-netmak-nm-bt22/p",
    "marca": "Netmak",
@@ -7442,7 +7479,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/auriculares-havit-tw931-bluetooth-tws/p?skuId=3829"
     },
     {
@@ -8968,7 +9005,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/auriculares-bluetooth-havit-tw888-tws/p?skuId=3774"
     },
     {
@@ -11788,7 +11825,7 @@
     "Velocidad de memoria": "6000 MHz",
     "Interfaz de memoria": "256-bit"
    },
-   "precio_desde": 384400.0,
+   "precio_desde": 388900.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -11800,11 +11837,11 @@
     {
      "sku": "4897088771528",
      "opciones": {},
-     "precio": 384400.0,
+     "precio": 388900.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/placa-de-video-arktek-radeon-rx-580-cyclops-8gb-gddr5/p?skuId=3669"
     }
    ]
@@ -17356,6 +17393,38 @@
    ]
   },
   {
+   "titulo": "Cinta GTC Epson MX-80",
+   "url": "https://www.diamondcomputacion.com.ar/cinta-gtc-epson-mx-80/p",
+   "marca": "GTC",
+   "categorias": [
+    "Insumos Alternativos",
+    "Cintas Alternativas"
+   ],
+   "descripcion": "GTC Epson MX-80 es una cinta con referencia MX-80.\n\nMarca GTC\n\nModelo Epson MX-80\n\nReferencia del consumible MX-80",
+   "caracteristicas": {
+    "stockensucursal": "0",
+    "IVA": "21%"
+   },
+   "precio_desde": 7900.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169427/7796728000011_1.png?v=639269047149230000"
+   ],
+   "variantes": [
+    {
+     "sku": "7796728000011",
+     "opciones": {},
+     "precio": 7900.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 1,
+     "url": "https://www.diamondcomputacion.com.ar/cinta-gtc-epson-mx-80/p?skuId=3415"
+    }
+   ]
+  },
+  {
    "titulo": "Cinta GTC FX 2190",
    "url": "https://www.diamondcomputacion.com.ar/cinta-gtc-fx-2190/p",
    "marca": "GTC",
@@ -19986,7 +20055,7 @@
       "Color": "Amarillo",
       "stockensucursal": "0"
      },
-     "precio": 27600.0,
+     "precio": 25900.0,
      "precio_anterior": null,
      "disponible": false,
      "preorden": false,
@@ -22674,7 +22743,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/teclado-redragon-kumara-k552rgb-m-magnetic-sp/p?skuId=3210"
     }
    ]
@@ -23239,7 +23308,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/tp-link-deco-x10-mesh-ax1500-gigabit-pack-1/p?skuId=3187"
     }
    ]
@@ -26620,6 +26689,55 @@
    ]
   },
   {
+   "titulo": "Monitor Teros TE-2475G 25\" FHD VA",
+   "url": "https://www.diamondcomputacion.com.ar/monitor-25-teros-te-2475g-va-fhd/p",
+   "marca": "Teros",
+   "categorias": [
+    "Monitores",
+    "Monitores de Oficina"
+   ],
+   "descripcion": "Seguí movimientos rápidos durante una partida con el Teros TE-2475G. Su pantalla llega a 180 Hz en resolución 1920 x 1080.\n\nTeros TE-2475G combina una pantalla VA de 25 pulgadas con resolución 1920 x 1080.\n\nLa frecuencia de actualización es de 180 Hz.\n\nMarca Teros\n\nModelo TE-2475G\n\nPulgadas 25 pulgadas\n\nResolución 1920 x 1080\n\nPanel VA\n\nTasa de refresco 180 Hz\n\nTiempo de respuesta 1 ms\n\nHDMI 1\n\nDisplayPort 1\n\nMontaje VESA 75 x 75 mm",
+   "caracteristicas": {
+    "Tipo": "Plano",
+    "Relación de aspecto": "16:9",
+    "Panel": "VA",
+    "Tiempo de respuesta": "1 ms",
+    "Resolución": "1920 x 1080",
+    "Tasa de refresco": "180 Hz",
+    "Tecnologías": "FreeSync Premium / G-SYNC",
+    "Parlantes": "No",
+    "Pulgadas": "25 pulgadas",
+    "IVA": "21%",
+    "HDMI": "1",
+    "Displayport": "1",
+    "Jack 3.5mm": "1",
+    "USB Tipo A": "1",
+    "Montaje VESA": "75 x 75 mm"
+   },
+   "precio_desde": 271400.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167745/1.jpg?v=639167995359800000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167746/2.jpg?v=639167995360100000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167747/3.jpg?v=639167995360100000"
+   ],
+   "variantes": [
+    {
+     "sku": "782752508293",
+     "opciones": {
+      "stockensucursal": "0"
+     },
+     "precio": 271400.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 10,
+     "url": "https://www.diamondcomputacion.com.ar/monitor-25-teros-te-2475g-va-fhd/p?skuId=3016"
+    }
+   ]
+  },
+  {
    "titulo": "Motherboard Gigabyte B760I Aorus Pro DDR5 LGA1700",
    "url": "https://www.diamondcomputacion.com.ar/mother-gigabyte-b760i-aorus-pro-ddr5/p",
    "marca": "Gigabyte",
@@ -27560,47 +27678,6 @@
      "preorden": false,
      "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/monitor-27-raptor-hawk-eye-frameless-fhd-200hz-1m/p?skuId=2969"
-    }
-   ]
-  },
-  {
-   "titulo": "Placa de video Asrock Radeon RX 7600 Challenger Dark OC 8GB",
-   "url": "https://www.diamondcomputacion.com.ar/placa-de-video-asrock-rx7600-challenger-dark-8g-oc/p",
-   "marca": "Asrock",
-   "categorias": [
-    "Componentes de PC",
-    "Placas de Video",
-    "AMD"
-   ],
-   "descripcion": "Sumá gráficos dedicados a tu PC con la Asrock Radeon RX 7600 Challenger Dark OC. Tiene 8 GB de memoria de video para juegos y aplicaciones compatibles.\n\nAsrock Radeon RX 7600 Challenger Dark OC es la versión Challenger Dark de la RX 7600 con 8 GB de memoria de video.\n\nLa tarjeta requiere un conector de alimentación de 1 x 8 pines.\n\nMarca Asrock\n\nModelo Radeon RX 7600 Challenger Dark OC\n\nConectores de alimentación 1 x 8 pines\n\nFuente recomendada 550 W\n\nDimensiones 269.2 x 131.8 x 40.3 mm\n\nMemoria de video 8 GB",
-   "caracteristicas": {
-    "Modelo": "RX7600 Challenger Dark 8G OC",
-    "Resolución máxima": "7680 x 4320",
-    "Fuente recomendada": "550 W",
-    "Conectores de alimentación": "1 x 8 pines",
-    "OpenGL": "4.6",
-    "Dimensiones": "269.2 x 131.8 x 40.3 mm",
-    "IVA": "10.5%",
-    "stockensucursal": "1"
-   },
-   "precio_desde": 757400.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167593/4710483942037_1.png?v=639156825135000000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167594/4710483942037_2.png?v=639156825135300000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167595/4710483942037_3.png?v=639156825135300000"
-   ],
-   "variantes": [
-    {
-     "sku": "4710483942037",
-     "opciones": {},
-     "precio": 757400.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://www.diamondcomputacion.com.ar/placa-de-video-asrock-rx7600-challenger-dark-8g-oc/p?skuId=2968"
     }
    ]
   },
@@ -39163,6 +39240,38 @@
    ]
   },
   {
+   "titulo": "Cargador Notebook Dell 19.5V 4.62A 7.4x5.0mm",
+   "url": "https://www.diamondcomputacion.com.ar/cargador-dell-19-5v-4-62a-7-4x5mm/p",
+   "marca": "Dell",
+   "categorias": [
+    "Accesorios Notebooks",
+    "Cargadores"
+   ],
+   "descripcion": "Cargador Notebook Dell 19.5V 4.62A 7.4x5.0mm. Los datos eléctricos de esta versión son 19.5V, 4.62A. Conector de salida: 7.4x5.0mm.\n\nMarca Dell\n\nTensión 19.5V\n\nCorriente 4.62A\n\nMedida 7.4x5.0mm",
+   "caracteristicas": {
+    "stockensucursal": "0",
+    "IVA": "21%"
+   },
+   "precio_desde": 27900.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/165387/11839_1.jpg?v=639029675407600000"
+   ],
+   "variantes": [
+    {
+     "sku": "11839",
+     "opciones": {},
+     "precio": 27900.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 1,
+     "url": "https://www.diamondcomputacion.com.ar/cargador-dell-19-5v-4-62a-7-4x5mm/p?skuId=2392"
+    }
+   ]
+  },
+  {
    "titulo": "Cargador Notebook Dell 19.5V 3.34A 4.5x3.0mm",
    "url": "https://www.diamondcomputacion.com.ar/cargador-dell-19-5v-3-34a-original-4-5x3mm/p",
    "marca": "Dell",
@@ -43210,6 +43319,42 @@
    ]
   },
   {
+   "titulo": "Placa de red TP-Link TG-3468 PCI-E PCI 10/100/1000",
+   "url": "https://www.diamondcomputacion.com.ar/placa-pci-e-101001000-tp-link-tg-3468/p",
+   "marca": "TP Link",
+   "categorias": [
+    "Conectividad",
+    "Placas de red"
+   ],
+   "descripcion": "Sumá una conexión de red ethernet a tu computadora con el TP Link tg-3468.\n\nSe conecta por PCI Express y ofrece una tasa de transferencia de 10/100/1000 Mbps Auto-Negociación.\n\nMarca TP Link\n\nModelo tg-3468\n\nTecnología de conectividad Ethernet\n\nInterfaz PCI Express\n\nTasa de transferencia de datos 10/100/1000 Mbps Auto-Negociación",
+   "caracteristicas": {
+    "Tecnología de conectividad": "Ethernet",
+    "Tasa de transferencia de datos": "10/100/1000 Mbps Auto-Negociación",
+    "Interfaz": "PCI Express",
+    "stockensucursal": "0",
+    "IVA": "21%"
+   },
+   "precio_desde": 19600.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/164903/placa-de-red-pcie-tplink-tg3468-ethernet-gigabit-1.jpg?v=638967552892870000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/164904/placa-de-red-pcie-tplink-tg3468-ethernet-gigabit-0.jpg?v=638967552893170000"
+   ],
+   "variantes": [
+    {
+     "sku": "3468",
+     "opciones": {},
+     "precio": 19600.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 100,
+     "url": "https://www.diamondcomputacion.com.ar/placa-pci-e-101001000-tp-link-tg-3468/p?skuId=2197"
+    }
+   ]
+  },
+  {
    "titulo": "Adaptador Placa de sonido USB 7.1",
    "url": "https://www.diamondcomputacion.com.ar/placa-de-sonido-usb-71/p",
    "marca": "Genérico",
@@ -45569,7 +45714,7 @@
     "Bluetooth": "No",
     "RGB": "Sí"
    },
-   "precio_desde": 296691.0,
+   "precio_desde": 280215.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -45581,7 +45726,7 @@
     {
      "sku": "197961186741",
      "opciones": {},
-     "precio": 296691.0,
+     "precio": 280215.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
@@ -47622,6 +47767,65 @@
      "preorden": false,
      "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/teclado-raptor-fireclaw-m68-wireless-mecanico-red/p?skuId=1976"
+    }
+   ]
+  },
+  {
+   "titulo": "Micrófono Raptor Vox USB RGB",
+   "url": "https://www.diamondcomputacion.com.ar/microfono-raptor-vox-rgb-usb-streaming/p",
+   "marca": "Raptor",
+   "categorias": [
+    "Perifericos",
+    "Micrófono"
+   ],
+   "descripcion": "Raptor Vox USB RGB capta la voz mediante un micrófono condensador.\n\nSu patrón de captación es cardioide. Se conecta mediante USB plug&play.\n\nMarca Raptor\n\nModelo Vox USB RGB\n\nTipo de micrófono Condensador\n\nTipo de conexión USB plug&play\n\nPatrón polar Cardioide\n\nLargo del cable 1.8 m USB-C trenzado\n\nConexión USB",
+   "caracteristicas": {
+    "Marca": "Raptor",
+    "Modelo": "Vox RGB USB",
+    "Garantía": "12 meses con Raptor",
+    "IVA": "21%",
+    "Frecuencia": "30 Hz - 18 kHz",
+    "Impedancia": "2.2 kΩ",
+    "Sensibilidad": "-38 dB ± 3 dB",
+    "RMS": "100 mW",
+    "Patron Polar": "Cardioide",
+    "Tipo de micrófono": "Condensador",
+    "Relación señal/ruido": "80 dB",
+    "stockensucursal": "0",
+    "Peso": "480 g",
+    "Largo del cable": "1.8 m USB-C trenzado",
+    "Tipo de conexión": "USB plug&play",
+    "Bluetooth": "No",
+    "RGB": "Sí"
+   },
+   "precio_desde": 57500.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/164084/00000000004173010001383352.-RENDE-PRODUCTO-1.png?v=638926855181730000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/164085/0000000000417301383092.-RENDE-PRODUCTO-2.png?v=638926855182370000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/164086/00000000004173010002385363.-RENDE-CAJA-1---2-.jpg?v=639172975038470000"
+   ],
+   "variantes": [
+    {
+     "sku": "417301",
+     "opciones": {},
+     "precio": 57500.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 10,
+     "url": "https://www.diamondcomputacion.com.ar/microfono-raptor-vox-rgb-usb-streaming/p?skuId=1975"
+    },
+    {
+     "sku": "418501",
+     "opciones": {},
+     "precio": 60900.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 1,
+     "url": "https://www.diamondcomputacion.com.ar/microfono-raptor-vox-rgb-usb-streaming/p?skuId=3739"
     }
    ]
   },
@@ -52493,6 +52697,60 @@
    ]
   },
   {
+   "titulo": "Auricular HyperX Cloud Stinger 2 PS5 Blanco",
+   "url": "https://www.diamondcomputacion.com.ar/auricular-hyperx-cloud-stinger-2-ps5-white-75x29aa/p",
+   "marca": "HyperX",
+   "categorias": [
+    "Perifericos",
+    "Auriculares"
+   ],
+   "descripcion": "HyperX Cloud Stinger 2 tiene un diseño over-ear de color blanco.\n\nMarca HyperX\n\nModelo Cloud Stinger 2\n\nInalámbrico No\n\nBluetooth No\n\nDriver 50 mm\n\nForma Over-ear\n\nAlmohadillas Espuma viscoelástica / cuero sintético\n\nLargo del Cable 2 m\n\nCompatibilidad PS5, PS4, PC, Xbox, Nintendo Switch, dispositivos con conector 3.5 mm\n\nColor Blanco",
+   "caracteristicas": {
+    "Marca": "HyperX",
+    "Modelo": "Cloud Stinger 2",
+    "Color": "Blanco",
+    "Garantía": "2 Años",
+    "Driver": "50 mm",
+    "Forma": "Over-ear",
+    "Frecuencia": "10 Hz - 28000 Hz",
+    "Sensibilidad": "95.5 dB SPL/mW a 1 kHz",
+    "T.H.D": "< 2%",
+    "Marco": "Plástico con refuerzo interno",
+    "Almohadillas": "Espuma viscoelástica / cuero sintético",
+    "Impedancia": "32 Ω",
+    "IVA": "21",
+    "Inalámbrico": "No",
+    "Bluetooth": "No",
+    "Peso": "275 g",
+    "Largo del Cable": "2 m",
+    "Compatibilidad": "PS5, PS4, PC, Xbox, Nintendo Switch, dispositivos con conector 3.5 mm",
+    "Elemento": "Condensador electret",
+    "Patron Polar": "Unidireccional"
+   },
+   "precio_desde": 112400.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/162555/hyperx_stinger_2_white_ps_75x29aa_main_1_900x.webp.webp?v=638811848855930000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/162556/hyperx_stinger_2_white_ps_75x29aa_angle_3_900x.webp.webp?v=638811848856230000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/162557/hyperx_stinger_2_white_ps_75x29aa_angle_2_900x.webp.webp?v=638811848856400000"
+   ],
+   "variantes": [
+    {
+     "sku": "197029365989",
+     "opciones": {
+      "stockensucursal": "0"
+     },
+     "precio": 112400.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 1,
+     "url": "https://www.diamondcomputacion.com.ar/auricular-hyperx-cloud-stinger-2-ps5-white-75x29aa/p?skuId=1614"
+    }
+   ]
+  },
+  {
    "titulo": "Router TP-Link RL-R480T Multi WAN",
    "url": "https://www.diamondcomputacion.com.ar/router-tp-link-rl-r480t-multi-wan/p",
    "marca": "TP Link",
@@ -53877,6 +54135,48 @@
      "preorden": false,
      "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/pendrive-adata-ue800/p?skuId=1531"
+    }
+   ]
+  },
+  {
+   "titulo": "Motherboard ASUS Prime B550M-K DDR4 AM4",
+   "url": "https://www.diamondcomputacion.com.ar/mother-asus-prime-b550m-k/p",
+   "marca": "ASUS",
+   "categorias": [
+    "Componentes de PC",
+    "Motherboards",
+    "AMD"
+   ],
+   "descripcion": "Armá tu PC sobre la ASUS Prime B550 M-K. Usa zócalo AM4 y tiene 4 ranuras DDR4 para distribuir la memoria del equipo.\n\nASUS Prime B550M-K combina el zócalo AM4 y el chipset B550 en la placa madre.\n\nTiene 4 ranuras para memorias DDR4.\n\nMarca ASUS\n\nModelo Prime B550M-K\n\nZócalo AM4\n\nChipset B550\n\nRAM DDR4\n\nSlots RAM 4\n\nInterfaz de almacenamiento 2x M.2, 4x SATA\n\nPuertos de expansión 1x PCIe x16, 1 x PCIe x16, 2x PCIe x1",
+   "caracteristicas": {
+    "Chipset": "B550",
+    "RAM": "DDR4",
+    "Zocalo": "AM4",
+    "Slots RAM": "4",
+    "IVA": "10.5%",
+    "Puertos de expansión": "1x PCIe x16, 1 x PCIe x16, 2x PCIe x1",
+    "Interfaz de almacenamiento": "2x M.2, 4x SATA"
+   },
+   "precio_desde": 183900.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/166303/4718017758284_2.png.png?v=639046147586700000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/166304/4718017758284_1.jpg.jpg?v=639046147587170000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/166305/4718017758284_3.jpg.jpg?v=639046147587170000"
+   ],
+   "variantes": [
+    {
+     "sku": "4718017758284",
+     "opciones": {
+      "stockensucursal": "0"
+     },
+     "precio": 183900.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 10,
+     "url": "https://www.diamondcomputacion.com.ar/mother-asus-prime-b550m-k/p?skuId=1506"
     }
    ]
   },
@@ -55567,7 +55867,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/fuente-thermaltake-smart-80-plus-white/p?skuId=1402"
     },
     {
@@ -60066,7 +60366,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/sistema-wifi-mesh-tp-link-deco-e4-ac1200/p?skuId=1017"
     }
    ]
@@ -60537,6 +60837,51 @@
      "preorden": false,
      "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/fuente-para-pc-noga-650w/p?skuId=958"
+    }
+   ]
+  },
+  {
+   "titulo": "SSD 120GB Netac SA500",
+   "url": "https://www.diamondcomputacion.com.ar/disco-solido-ssd-netac-sa500-120gb/p",
+   "marca": "Netac",
+   "categorias": [
+    "Componentes de PC",
+    "Discos Rígidos",
+    "Sólidos"
+   ],
+   "descripcion": "Renová tu PC o notebook con el Netac SA500. Este SSD se instala en una bahía de 2,5 pulgadas y usa una conexión SATA III.\n\nNetac SA500 es un SSD interno en formato 2.5 pulgadas con interfaz SATA III de 120 GB.\n\nAlcanza hasta 500 MB/s en lectura y 400 MB/s en escritura. Puede alojar el sistema, programas o archivos.\n\nMarca Netac\n\nModelo SA500\n\nInterfaz SATA III\n\nFactor de forma 2.5 pulgadas\n\nCapacidad 120 GB\n\nMáxima velocidad de lectura 500 MB/s\n\nMáxima velocidad de escritura 400 MB/s\n\nDimensiones 100 x 69.85 x 7 mm",
+   "caracteristicas": {
+    "Marca": "Netac",
+    "Interfaz": "SATA III",
+    "Garantía": "3 años",
+    "IVA": "10.5",
+    "Dimensiones": "100 x 69.85 x 7 mm",
+    "Factor de forma": "2.5 pulgadas",
+    "Máxima velocidad de lectura": "500MB/s",
+    "Máxima velocidad de escritura": "400MB/s",
+    "MTTF": "1.500.000 horas"
+   },
+   "precio_desde": 56300.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/159587/50025120_1.jpg?v=638300437533130000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/159588/50025120_2.jpg?v=639294073957600000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/159589/50025120_3.jpg?v=639294073957670000"
+   ],
+   "variantes": [
+    {
+     "sku": "81101",
+     "opciones": {
+      "Capacidad": "120GB",
+      "stockensucursal": "0"
+     },
+     "precio": 56300.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 100,
+     "url": "https://www.diamondcomputacion.com.ar/disco-solido-ssd-netac-sa500-120gb/p?skuId=953"
     }
    ]
   },
@@ -61749,6 +62094,41 @@
      "preorden": false,
      "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/cartucho-alt-hp-22-xl-color/p?skuId=818"
+    }
+   ]
+  },
+  {
+   "titulo": "Cartucho Alternativo HP 21 XL",
+   "url": "https://www.diamondcomputacion.com.ar/cartucho-alt-hp-21-xl/p",
+   "marca": "Genérico",
+   "categorias": [
+    "Insumos Alternativos",
+    "Cartuchos Alternativos"
+   ],
+   "descripcion": "Retomá tus impresiones con el cartucho Alternativo HP 21 XL. La referencia 21 XL es compatible con HP.\n\nCartucho Alternativo HP 21 XL es un cartucho de tinta alternativo con referencia 21 XL.\n\nEstá destinado a impresoras HP que utilizan esa referencia.\n\nCompatible con HP\n\nColor Negro\n\nReferencia del consumible 21 XL",
+   "caracteristicas": {
+    "IVA": "10.5%",
+    "Compatible con": "HP",
+    "Color": "Negro"
+   },
+   "precio_desde": 21300.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/168705/cartucho_negro_transparente.png?v=639203379438600000"
+   ],
+   "variantes": [
+    {
+     "sku": "212154513",
+     "opciones": {
+      "stockensucursal": "0"
+     },
+     "precio": 21300.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 10,
+     "url": "https://www.diamondcomputacion.com.ar/cartucho-alt-hp-21-xl/p?skuId=817"
     }
    ]
   },
@@ -63282,7 +63662,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/placa-de-red-wifi-usb-tplink-ac600/p?skuId=694"
     }
    ]
@@ -63771,6 +64151,138 @@
      "preorden": false,
      "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/mouse-gamer-gtc-m01/p?skuId=671"
+    }
+   ]
+  },
+  {
+   "titulo": "Pendrive Kingston Exodia DTXM",
+   "url": "https://www.diamondcomputacion.com.ar/pendrive-kingston-exodia-dtxm/p",
+   "marca": "Kingston",
+   "categorias": [
+    "Almacenamiento",
+    "Pendrives"
+   ],
+   "descripcion": "Kingston DataTraveler Exodia M (DTXM) tiene una tapa deslizante que cubre el conector al guardarlo.\n\nUsa un conector USB-A con interfaz USB 3.2 Gen 1 para transferir archivos.\n\nMarca Kingston\n\nModelo DataTraveler Exodia M (DTXM)\n\nCompatibilidad Windows, Linux, ChromeOS\n\nDimensiones 67,4 mm x 21,8 mm x 11,6 mm\n\nInterfaz USB 3.2 Gen 1\n\nConector USB-A\n\nVariantes\n\n128 GB Negro/Rojo\n\n32 GB Negro\n\n64 GB Negro/Azul\n\n64 GB Verde neón\n\n128 GB Azul aqua\n\n64 GB Azul aqua\n\n128 GB Verde\n\n256 GB Negro/Cian",
+   "caracteristicas": {
+    "Velocidad": "USB 3.2 Gen 1",
+    "Compatibilidad": "Windows, Linux, ChromeOS",
+    "Dimensiones": "67,4 mm x 21,8 mm x 11,6 mm",
+    "Peso": "10 g",
+    "Garantía": "5 años",
+    "IVA": "21"
+   },
+   "precio_desde": 10300.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/158450/740617326185_1.jpg?v=638162289682530000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/158447/740617326185_2.jpg?v=638986461201870000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/158448/740617326185_3.jpg?v=638986461201900000"
+   ],
+   "variantes": [
+    {
+     "sku": "740617326185",
+     "opciones": {
+      "Capacidad": "32GB Negro",
+      "stockensucursal": "0"
+     },
+     "precio": 11300.0,
+     "precio_anterior": null,
+     "disponible": false,
+     "preorden": false,
+     "stock": 0,
+     "url": "https://www.diamondcomputacion.com.ar/pendrive-kingston-exodia-dtxm/p?skuId=667"
+    },
+    {
+     "sku": "740617326260",
+     "opciones": {
+      "Capacidad": "64GB Negro/Azul",
+      "stockensucursal": "0"
+     },
+     "precio": 23979.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 100,
+     "url": "https://www.diamondcomputacion.com.ar/pendrive-kingston-exodia-dtxm/p?skuId=672"
+    },
+    {
+     "sku": "6426477",
+     "opciones": {
+      "Capacidad": "64GB Verde neón",
+      "stockensucursal": "0"
+     },
+     "precio": 10400.0,
+     "precio_anterior": null,
+     "disponible": false,
+     "preorden": false,
+     "stock": 0,
+     "url": "https://www.diamondcomputacion.com.ar/pendrive-kingston-exodia-dtxm/p?skuId=1663"
+    },
+    {
+     "sku": "740617336306",
+     "opciones": {
+      "Capacidad": "64GB Azul aqua",
+      "stockensucursal": "0"
+     },
+     "precio": 10300.0,
+     "precio_anterior": null,
+     "disponible": false,
+     "preorden": false,
+     "stock": 0,
+     "url": "https://www.diamondcomputacion.com.ar/pendrive-kingston-exodia-dtxm/p?skuId=2249"
+    },
+    {
+     "sku": "740617326376",
+     "opciones": {
+      "Capacidad": "128GB Negro/Rojo",
+      "stockensucursal": "0"
+     },
+     "precio": 27400.0,
+     "precio_anterior": null,
+     "disponible": false,
+     "preorden": false,
+     "stock": 0,
+     "url": "https://www.diamondcomputacion.com.ar/pendrive-kingston-exodia-dtxm/p?skuId=659"
+    },
+    {
+     "sku": "416216616",
+     "opciones": {
+      "Capacidad": "128GB Azul aqua",
+      "stockensucursal": "0"
+     },
+     "precio": 32800.0,
+     "precio_anterior": null,
+     "disponible": false,
+     "preorden": false,
+     "stock": 0,
+     "url": "https://www.diamondcomputacion.com.ar/pendrive-kingston-exodia-dtxm/p?skuId=2247"
+    },
+    {
+     "sku": "416217",
+     "opciones": {
+      "Capacidad": "128GB Verde",
+      "stockensucursal": "0"
+     },
+     "precio": 18200.0,
+     "precio_anterior": null,
+     "disponible": false,
+     "preorden": false,
+     "stock": 0,
+     "url": "https://www.diamondcomputacion.com.ar/pendrive-kingston-exodia-dtxm/p?skuId=2423"
+    },
+    {
+     "sku": "256103448",
+     "opciones": {
+      "Capacidad": "256GB Negro/Cian",
+      "stockensucursal": "0"
+     },
+     "precio": 75400.0,
+     "precio_anterior": null,
+     "disponible": false,
+     "preorden": false,
+     "stock": 0,
+     "url": "https://www.diamondcomputacion.com.ar/pendrive-kingston-exodia-dtxm/p?skuId=2775"
     }
    ]
   },
@@ -67231,7 +67743,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/disco-externo-adata-hv320/p?skuId=115"
     },
     {
