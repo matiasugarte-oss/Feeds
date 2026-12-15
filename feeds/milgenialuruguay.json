@@ -1,7 +1,7 @@
 {
  "tienda": "Milgenialuruguay",
  "url": "https://milgenialuruguay.com",
- "generado": "2026-12-15T18:42:11+00:00",
+ "generado": "2026-12-15T20:42:32+00:00",
  "total": 1656,
  "productos": [
   {
@@ -73034,24 +73034,50 @@
    "categorias": [
     "Higiene"
    ],
-   "descripcion": "Tu boca limpia de verdad, no solo por fuera\n\nTe cepillás dos veces por día, usás buen dentífrico, y aun así algo falla: la sensación de limpieza no dura, el aliento no es el que debería ser. El Irrigador Dental proyecta un chorro de agua pulsante a presión regulable que penetra en los espacios interdentales y el surco gingival, eliminando restos de comida y bacterias donde ningún cepillo llega.\n\nPor qué este Irrigador\n\nTerminá tu rutina con la boca realmente limpia: sin restos escondidos, sin esa sensación de trabajo a medias.\n\nSi tenés brackets, implantes o coronas, limpiá alrededor sin dolor ni el proceso lento del hilo dental.\n\nCuatro boquillas intercambiables para distintas necesidades: limpieza general, zona subgingival, lengua y mayor caudal para encías sensibles.\n\n¿Cómo funciona?\n\nLlenás el depósito extraíble con agua (o con enjuague bucal), seleccionás el nivel de presión con el indicador LED, apuntás la boquilla entre dientes y encías y lo activás. El chorro pulsante desaloja bacterias y restos en segundos. Un minuto alcanza para toda la boca.\n\nBatería: Litio recargable — carga completa en aprox. 4 horas\n\nDiseño antideslizante, resistente a salpicaduras\n\nCompás con la tranquilidad de que el envío y la posventa están cubiertos. Cualquier duda antes o después de tu compra, estamos.",
+   "descripcion": ".mg-h2ofloss {\n\n--green: #0D8B48;\n\n--dark: #222222;\n\n--gray: #626262;\n\n--border: #E5E5E5; width: 100%; max-width: 760px; margin: 0 auto; padding: 0; background: #fff; color: var(--dark); font-family: 'Nunito', sans-serif!important; font-size: 16px; font-weight: 400; line-height: 1.6;\n\n}\n\n.mg-h2ofloss *,\n\n.mg-h2ofloss h2 { font-size: clamp(25px, 4vw, 32px)!important; font-weight: 600!important; line-height: 1.25!important; letter-spacing: -0.5px!important; color: var(--dark)!important; text-align: center; margin: 0 0 16px!important; padding: 0!important; text-transform: none!important;\n\n.mg-h2ofloss h3 { font-size: 18px!important; font-weight: 600!important; line-height: 1.35; color: var(--dark); margin: 0 0 6px; letter-spacing: 0;\n\n.mg-h2ofloss p { font-size: 16px!important; font-weight: 400!important; line-height: 1.65!important; color: var(--gray); margin: 0;\n\n/* PROTECCIÓN CONTRA ESTILOS DEL TEMA */\n\n.mg-h2ofloss ul,\n\n.mg-h2ofloss ol,\n\n/* BENEFICIOS */\n\n.mg-h2ofloss.mg-benefits { display: flex; flex-direction: column; gap: 22px; max-width: 580px; margin: 28px auto 0; padding: 0;\n\n.mg-h2ofloss.mg-icon { display: flex; justify-content: center; align-items: center; flex: 0 0 40px; width: 40px; height: 40px; color: var(--green);\n\n.mg-h2ofloss.mg-icon svg { display: block; width: 30px; height: 30px; fill: none; stroke: currentColor; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round;\n\n/* CONTENIDO DEL PRODUCTO */\n\n.mg-h2ofloss.mg-included-item { display: flex; align-items: center; gap: 12px; font-size: 15px; padding: 14px 0; margin: 0; border-bottom: 1px solid var(--border);\n\n.mg-h2ofloss.mg-check svg { display: block; width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round;\n\n/* INTENSIDADES */\n\n.mg-h2ofloss.mg-modes { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); align-items: center; gap: 12px; max-width: 500px; margin: 28px auto 0;\n\n.mg-h2ofloss.mg-mode +.mg-mode { border-left: 1px solid var(--border);\n\n.mg-h2ofloss.mg-bars { display: flex; align-items: flex-end; justify-content: center; gap: 6px; height: 38px; margin-bottom: 12px;\n\n.mg-h2ofloss.mg-bars.mg-active { background: var(--green);\n\n/* ESPECIFICACIONES */\n\n.mg-h2ofloss.mg-spec-row { display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: 16px; padding: 14px 4px; border-bottom: 1px solid var(--border); font-size: 15px;\n\n.mg-h2ofloss.mg-spec-row dt { font-weight: 500; margin: 0;\n\n.mg-h2ofloss.mg-spec-row dd { font-weight: 400; color: var(--gray); margin: 0; text-align: right;\n\n/* PREGUNTAS FRECUENTES */\n\n.mg-h2ofloss.mg-faq details { margin: 0; padding: 0; border: 0; border-bottom: 1px solid var(--border); background: transparent;\n\n.mg-h2ofloss.mg-faq summary { position: relative; display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 18px 0; font-size: 15px!important; font-weight: 600!important; color: var(--dark); cursor: pointer; list-style: none!important;\n\n.mg-h2ofloss.mg-faq summary::after { content: '+'; flex: 0 0 20px; font-size: 23px; font-weight: 400; color: var(--green); text-align: center; line-height: 1;\n\n.mg-h2ofloss.mg-faq details[open] summary::after { content: '−';\n\n.mg-h2ofloss.mg-faq details[open] summary { color: var(--green);\n\n/* RESPONSIVE */\n\nLlegá donde tu cepillo no llega\n\nAyuda a eliminar restos de comida en espacios difíciles de alcanzar y complementá tu higiene bucal diaria con un chorro de agua pulsante.\n\nUna limpieza más completa\n\nEntre los dientes\n\nAyuda a retirar restos de difícil acceso.\n\nPráctico para quienes usan brackets\n\nFacilita la limpieza alrededor de los aparatos.\n\nRecargable y portátil\n\nUsalo en casa o llevalo de viaje.\n\n13 cabezales.\n\nUn solo dispositivo.\n\nDiferentes accesorios para complementar tu rutina de higiene bucal.\n\n-->\n\n1 irrigador dental H2O Floss.\n\n13 cabezales intercambiables.\n\n1 cable de carga USB.\n\nLa presión que vos elijas\n\nAdaptá la intensidad del agua a tu comodidad.\n\nSuave\n\nMedio\n\nAlto\n\nModelo\n\nH2O Floss\n\nCapacidad\n\n240 ml\n\nPresión de agua\n\n70–110 PSI\n\nNiveles de presión\n\n3\n\nBatería\n\nLitio recargable\n\nTiempo de carga\n\nAprox. 4 horas\n\nDepósito\n\nExtraíble\n\nCabezales\n\n13 unidades\n\nCarga\n\nUSB\n\nPreguntas frecuentes\n\n¿Cómo se utiliza?\n\nLlená el depósito, colocá el cabezal adecuado y comenzá con la presión más baja. Dirigí el agua entre los dientes y a lo largo de las encías.\n\n¿Puedo utilizarlo si tengo brackets?\n\nSí, puede complementar la limpieza alrededor de los brackets. Consultá con tu odontólogo sobre el uso adecuado.\n\n¿Funciona sin estar enchufado?\n\nSí. Cuenta con batería recargable y cable de carga USB incluido.\n\n¿Reemplaza el cepillado?\n\nNo. Complementa tu rutina de higiene bucal.",
    "caracteristicas": {
-    "Tres niveles de presión": "empezás suave hasta que tus encías se adaptan, sin incomodidad.",
-    "Batería recargable y diseño portátil": "lo llevás al trabajo, de viaje o a cualquier lado sin enchufes.",
-    "Presión de agua": "70–110 PSI",
-    "Modos": "3 niveles de presión (bajo, medio, alto)",
-    "Capacidad del depósito": "240 ml (extraíble)",
-    "Voltaje de entrada": "100–240 V (compatible con cualquier enchufe)",
-    "Boquillas incluidas": "4 (2 de limpieza general, 1 subgingival, 1 de caudal amplio)",
-    "Color": "blanco y azul"
+    "@import url('https": "//fonts.googleapis.com/css2?family=Nunito:wght@400;500;600&display=swap');",
+    ".mg-h2ofloss *": ":before,",
+    ".mg-h2ofloss strong { font-weight": "600!important;",
+    ".mg-h2ofloss.mg-highlight { color": "var(--green);",
+    ".mg-h2ofloss.mg-section { margin": "48px 0;",
+    ".mg-h2ofloss.mg-intro { padding-top": "12px; text-align: center;",
+    ".mg-h2ofloss.mg-description { max-width": "560px; margin: 0 auto; text-align: center;",
+    ".mg-h2ofloss.mg-image { width": "100%; padding: 0; margin: 24px 0 0; overflow: hidden; border-radius: 10px;",
+    ".mg-h2ofloss.mg-image img { display": "block; width: 100%; max-width: 100%; height: auto; margin: 0; padding: 0;",
+    ".mg-h2ofloss li { list-style": "none!important;",
+    ".mg-h2ofloss li": ":before,",
+    ".mg-h2ofloss.mg-benefit { display": "flex; align-items: center; gap: 16px; padding: 0; margin: 0;",
+    ".mg-h2ofloss.mg-benefit": ":before,",
+    ".mg-h2ofloss.mg-benefit p { font-size": "15px!important;",
+    ".mg-h2ofloss.mg-included { max-width": "580px; margin: 24px auto 0; padding: 0;",
+    ".mg-h2ofloss.mg-included-item": ":before,",
+    ".mg-h2ofloss.mg-check { display": "flex; flex: 0 0 20px; color: var(--green);",
+    ".mg-h2ofloss.mg-mode { min-width": "0; text-align: center;",
+    ".mg-h2ofloss.mg-bars span { width": "7px; border-radius: 2px; background: #E2E2E2;",
+    ".mg-h2ofloss.mg-bars span": "nth-child(1) { height: 13px;",
+    ".mg-h2ofloss.mg-mode h3 { font-size": "16px!important; margin: 0; text-align: center;",
+    ".mg-h2ofloss.mg-specs { max-width": "580px; margin: 24px auto 0; padding: 0;",
+    ".mg-h2ofloss.mg-faq { max-width": "580px; margin: 24px auto 0; border-top: 1px solid var(--border);",
+    ".mg-h2ofloss.mg-faq summary": ":-webkit-details-marker { display: none!important;",
+    ".mg-h2ofloss.mg-faq p { padding": "0 24px 18px 0; font-size: 15px!important;",
+    "@media (max-width": "600px) {",
+    ".mg-h2ofloss h2 { font-size": "25px!important; margin-bottom: 14px!important;",
+    ".mg-h2ofloss h3 { font-size": "17px!important;",
+    ".mg-h2ofloss p { font-size": "15px!important;",
+    ".mg-h2ofloss.mg-benefits { gap": "20px;",
+    ".mg-h2ofloss.mg-benefit { gap": "12px;",
+    ".mg-h2ofloss.mg-icon { flex-basis": "34px; width: 34px; height: 34px;",
+    ".mg-h2ofloss.mg-icon svg { width": "27px; height: 27px;",
+    ".mg-h2ofloss.mg-spec-row { font-size": "14px; padding: 13px 0;"
    },
-   "precio_desde": 2490.0,
+   "precio_desde": 2990.0,
    "moneda": "UYU",
    "disponible": true,
    "imagenes": [
-    "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/0_562b362a-b63a-45d3-b6cd-eee3474b06e7.jpg?v=1787233257",
-    "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/4_996a6303-b235-4987-8a86-3f503719a6ad.jpg?v=1787233257",
-    "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/1_b05aa212-1e8d-473e-9f6b-f2a6db7fac77.jpg?v=1787233257"
+    "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/portada_4115815d-2f80-4769-98d9-d05cc87da914.png?v=1797364456",
+    "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo1_1f305345-ba57-4520-a6ff-28dee64e4b6a.png?v=1797364456",
+    "https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo3_7c0d18d1-074e-4bf4-98d1-c158c7b71792.png?v=1797364456"
    ],
    "variantes": [
     {
@@ -73059,8 +73085,8 @@
      "opciones": {
       "Modelo": "Irrigador H20 FLOSS"
      },
-     "precio": 2490.0,
-     "precio_anterior": 2590.0,
+     "precio": 2990.0,
+     "precio_anterior": null,
      "disponible": true,
      "preorden": false,
      "stock": null,

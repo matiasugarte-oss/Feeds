@@ -175085,61 +175085,226 @@ Como funciona?</g:description>
     <item>
       <g:id>496-1</g:id>
       <g:title>Irrigador Dental Premium Portable - Irrigador H20 FLOSS</g:title>
-      <g:description>Tu boca limpia de verdad, no solo por fuera
+      <g:description>.mg-h2ofloss {
 
-Te cepillás dos veces por día, usás buen dentífrico, y aun así algo falla: la sensación de limpieza no dura, el aliento no es el que debería ser. El Irrigador Dental proyecta un chorro de agua pulsante a presión regulable que penetra en los espacios interdentales y el surco gingival, eliminando restos de comida y bacterias donde ningún cepillo llega.
+--green: #0D8B48;
 
-Por qué este Irrigador
+--dark: #222222;
 
-Terminá tu rutina con la boca realmente limpia: sin restos escondidos, sin esa sensación de trabajo a medias.
+--gray: #626262;
 
-Si tenés brackets, implantes o coronas, limpiá alrededor sin dolor ni el proceso lento del hilo dental.
+--border: #E5E5E5; width: 100%; max-width: 760px; margin: 0 auto; padding: 0; background: #fff; color: var(--dark); font-family: 'Nunito', sans-serif!important; font-size: 16px; font-weight: 400; line-height: 1.6;
 
-Cuatro boquillas intercambiables para distintas necesidades: limpieza general, zona subgingival, lengua y mayor caudal para encías sensibles.
+}
 
-¿Cómo funciona?
+.mg-h2ofloss *,
 
-Llenás el depósito extraíble con agua (o con enjuague bucal), seleccionás el nivel de presión con el indicador LED, apuntás la boquilla entre dientes y encías y lo activás. El chorro pulsante desaloja bacterias y restos en segundos. Un minuto alcanza para toda la boca.
+.mg-h2ofloss h2 { font-size: clamp(25px, 4vw, 32px)!important; font-weight: 600!important; line-height: 1.25!important; letter-spacing: -0.5px!important; color: var(--dark)!important; text-align: center; margin: 0 0 16px!important; padding: 0!important; text-transform: none!important;
 
-Batería: Litio recargable — carga completa en aprox. 4 horas
+.mg-h2ofloss h3 { font-size: 18px!important; font-weight: 600!important; line-height: 1.35; color: var(--dark); margin: 0 0 6px; letter-spacing: 0;
 
-Diseño antideslizante, resistente a salpicaduras
+.mg-h2ofloss p { font-size: 16px!important; font-weight: 400!important; line-height: 1.65!important; color: var(--gray); margin: 0;
 
-Compás con la tranquilidad de que el envío y la posventa están cubiertos. Cualquier duda antes o después de tu compra, estamos.
+/* PROTECCIÓN CONTRA ESTILOS DEL TEMA */
+
+.mg-h2ofloss ul,
+
+.mg-h2ofloss ol,
+
+/* BENEFICIOS */
+
+.mg-h2ofloss.mg-benefits { display: flex; flex-direction: column; gap: 22px; max-width: 580px; margin: 28px auto 0; padding: 0;
+
+.mg-h2ofloss.mg-icon { display: flex; justify-content: center; align-items: center; flex: 0 0 40px; width: 40px; height: 40px; color: var(--green);
+
+.mg-h2ofloss.mg-icon svg { display: block; width: 30px; height: 30px; fill: none; stroke: currentColor; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round;
+
+/* CONTENIDO DEL PRODUCTO */
+
+.mg-h2ofloss.mg-included-item { display: flex; align-items: center; gap: 12px; font-size: 15px; padding: 14px 0; margin: 0; border-bottom: 1px solid var(--border);
+
+.mg-h2ofloss.mg-check svg { display: block; width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round;
+
+/* INTENSIDADES */
+
+.mg-h2ofloss.mg-modes { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); align-items: center; gap: 12px; max-width: 500px; margin: 28px auto 0;
+
+.mg-h2ofloss.mg-mode +.mg-mode { border-left: 1px solid var(--border);
+
+.mg-h2ofloss.mg-bars { display: flex; align-items: flex-end; justify-content: center; gap: 6px; height: 38px; margin-bottom: 12px;
+
+.mg-h2ofloss.mg-bars.mg-active { background: var(--green);
+
+/* ESPECIFICACIONES */
+
+.mg-h2ofloss.mg-spec-row { display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: 16px; padding: 14px 4px; border-bottom: 1px solid var(--border); font-size: 15px;
+
+.mg-h2ofloss.mg-spec-row dt { font-weight: 500; margin: 0;
+
+.mg-h2ofloss.mg-spec-row dd { font-weight: 400; color: var(--gray); margin: 0; text-align: right;
+
+/* PREGUNTAS FRECUENTES */
+
+.mg-h2ofloss.mg-faq details { margin: 0; padding: 0; border: 0; border-bottom: 1px solid var(--border); background: transparent;
+
+.mg-h2ofloss.mg-faq summary { position: relative; display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 18px 0; font-size: 15px!important; font-weight: 600!important; color: var(--dark); cursor: pointer; list-style: none!important;
+
+.mg-h2ofloss.mg-faq summary::after { content: '+'; flex: 0 0 20px; font-size: 23px; font-weight: 400; color: var(--green); text-align: center; line-height: 1;
+
+.mg-h2ofloss.mg-faq details[open] summary::after { content: '−';
+
+.mg-h2ofloss.mg-faq details[open] summary { color: var(--green);
+
+/* RESPONSIVE */
+
+Llegá donde tu cepillo no llega
+
+Ayuda a eliminar restos de comida en espacios difíciles de alcanzar y complementá tu higiene bucal diaria con un chorro de agua pulsante.
+
+Una limpieza más completa
+
+Entre los dientes
+
+Ayuda a retirar restos de difícil acceso.
+
+Práctico para quienes usan brackets
+
+Facilita la limpieza alrededor de los aparatos.
+
+Recargable y portátil
+
+Usalo en casa o llevalo de viaje.
+
+13 cabezales.
+
+Un solo dispositivo.
+
+Diferentes accesorios para complementar tu rutina de higiene bucal.
+
+--&gt;
+
+1 irrigador dental H2O Floss.
+
+13 cabezales intercambiables.
+
+1 cable de carga USB.
+
+La presión que vos elijas
+
+Adaptá la intensidad del agua a tu comodidad.
+
+Suave
+
+Medio
+
+Alto
+
+Modelo
+
+H2O Floss
+
+Capacidad
+
+240 ml
+
+Presión de agua
+
+70–110 PSI
+
+Niveles de presión
+
+3
+
+Batería
+
+Litio recargable
+
+Tiempo de carga
+
+Aprox. 4 horas
+
+Depósito
+
+Extraíble
+
+Cabezales
+
+13 unidades
+
+Carga
+
+USB
+
+Preguntas frecuentes
+
+¿Cómo se utiliza?
+
+Llená el depósito, colocá el cabezal adecuado y comenzá con la presión más baja. Dirigí el agua entre los dientes y a lo largo de las encías.
+
+¿Puedo utilizarlo si tengo brackets?
+
+Sí, puede complementar la limpieza alrededor de los brackets. Consultá con tu odontólogo sobre el uso adecuado.
+
+¿Funciona sin estar enchufado?
+
+Sí. Cuenta con batería recargable y cable de carga USB incluido.
+
+¿Reemplaza el cepillado?
+
+No. Complementa tu rutina de higiene bucal.
 
 Características:
-- Tres niveles de presión: empezás suave hasta que tus encías se adaptan, sin incomodidad
-- Batería recargable y diseño portátil: lo llevás al trabajo, de viaje o a cualquier lado sin enchufes
-- Presión de agua: 70–110 PSI
-- Modos: 3 niveles de presión (bajo, medio, alto)
-- Capacidad del depósito: 240 ml (extraíble)
-- Voltaje de entrada: 100–240 V (compatible con cualquier enchufe)
-- Boquillas incluidas: 4 (2 de limpieza general, 1 subgingival, 1 de caudal amplio)
-- Color: blanco y azul</g:description>
+- @import url('https: //fonts.googleapis.com/css2?family=Nunito:wght@400;500;600&amp;display=swap')
+- .mg-h2ofloss *: :before
+- .mg-h2ofloss strong { font-weight: 600!important
+- .mg-h2ofloss.mg-highlight { color: var(--green)
+- .mg-h2ofloss.mg-sec</g:description>
       <g:link>https://milgenialuruguay.com/products/limpiador-ultrasonico?variant=50232307286330</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/0_562b362a-b63a-45d3-b6cd-eee3474b06e7.jpg?v=1787233257</g:image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/4_996a6303-b235-4987-8a86-3f503719a6ad.jpg?v=1787233257</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/1_b05aa212-1e8d-473e-9f6b-f2a6db7fac77.jpg?v=1787233257</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/2_b4b3ff40-a6ef-40b8-b5cf-a816a3fa1fbc.jpg?v=1787233257</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/6_0bd6c083-bdcf-4234-956c-361c3dfc9dbe.jpg?v=1787233257</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/5_a9c9156f-817f-44a3-a8ce-dcc38f1de01a.jpg?v=1787233257</g:additional_image_link>
+      <g:image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/portada_4115815d-2f80-4769-98d9-d05cc87da914.png?v=1797364456</g:image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo1_1f305345-ba57-4520-a6ff-28dee64e4b6a.png?v=1797364456</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo3_7c0d18d1-074e-4bf4-98d1-c158c7b71792.png?v=1797364456</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo5_c43d1154-3cfe-4e13-b7eb-2a6d71d740f0.png?v=1797364456</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo4_34212a70-33b4-416f-8afe-919b7e67de89.png?v=1797364456</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo6_e9140181-09d5-4379-b03f-d2ae33284969.png?v=1797364456</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo2_c01320e2-fdb9-4446-9b90-ac0b2e9f986b.png?v=1797364456</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>2590.00 UYU</g:price>
-      <g:sale_price>2490.00 UYU</g:sale_price>
+      <g:price>2990.00 UYU</g:price>
       <g:brand>Mil Genial Uruguay</g:brand>
       <g:gtin>6924392700598</g:gtin>
       <g:mpn>496-1</g:mpn>
       <g:condition>new</g:condition>
       <g:product_type>Higiene</g:product_type>
-      <g:color>blanco y azul</g:color>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>Tres niveles de presión</g:attribute_name><g:attribute_value>empezás suave hasta que tus encías se adaptan, sin incomodidad</g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>Batería recargable y diseño portátil</g:attribute_name><g:attribute_value>lo llevás al trabajo, de viaje o a cualquier lado sin enchufes</g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>Presión de agua</g:attribute_name><g:attribute_value>70–110 PSI</g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>Modos</g:attribute_name><g:attribute_value>3 niveles de presión (bajo, medio, alto)</g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>Capacidad del depósito</g:attribute_name><g:attribute_value>240 ml (extraíble)</g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>Voltaje de entrada</g:attribute_name><g:attribute_value>100–240 V (compatible con cualquier enchufe)</g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>Boquillas incluidas</g:attribute_name><g:attribute_value>4 (2 de limpieza general, 1 subgingival, 1 de caudal amplio)</g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>Color</g:attribute_name><g:attribute_value>blanco y azul</g:attribute_value></g:product_detail>
+      <g:color>var(--green)</g:color>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>@import url('https</g:attribute_name><g:attribute_value>//fonts.googleapis.com/css2?family=Nunito:wght@400;500;600&amp;display=swap')</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-h2ofloss *</g:attribute_name><g:attribute_value>:before</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-h2ofloss strong { font-weight</g:attribute_name><g:attribute_value>600!important</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-h2ofloss.mg-highlight { color</g:attribute_name><g:attribute_value>var(--green)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-h2ofloss.mg-section { margin</g:attribute_name><g:attribute_value>48px 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-h2ofloss.mg-intro { padding-top</g:attribute_name><g:attribute_value>12px; text-align: center</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-h2ofloss.mg-description { max-width</g:attribute_name><g:attribute_value>560px; margin: 0 auto; text-align: center</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-h2ofloss.mg-image { width</g:attribute_name><g:attribute_value>100%; padding: 0; margin: 24px 0 0; overflow: hidden; border-radius: 10px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-h2ofloss.mg-image img { display</g:attribute_name><g:attribute_value>block; width: 100%; max-width: 100%; height: auto; margin: 0; padding: 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-h2ofloss li { list-style</g:attribute_name><g:attribute_value>none!important</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-h2ofloss li</g:attribute_name><g:attribute_value>:before</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-h2ofloss.mg-benefit { display</g:attribute_name><g:attribute_value>flex; align-items: center; gap: 16px; padding: 0; margin: 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-h2ofloss.mg-benefit</g:attribute_name><g:attribute_value>:before</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-h2ofloss.mg-benefit p { font-size</g:attribute_name><g:attribute_value>15px!important</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-h2ofloss.mg-included { max-width</g:attribute_name><g:attribute_value>580px; margin: 24px auto 0; padding: 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-h2ofloss.mg-included-item</g:attribute_name><g:attribute_value>:before</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-h2ofloss.mg-check { display</g:attribute_name><g:attribute_value>flex; flex: 0 0 20px; color: var(--green)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-h2ofloss.mg-mode { min-width</g:attribute_name><g:attribute_value>0; text-align: center</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-h2ofloss.mg-bars span { width</g:attribute_name><g:attribute_value>7px; border-radius: 2px; background: #E2E2E2</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-h2ofloss.mg-bars span</g:attribute_name><g:attribute_value>nth-child(1) { height: 13px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-h2ofloss.mg-mode h3 { font-size</g:attribute_name><g:attribute_value>16px!important; margin: 0; text-align: center</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-h2ofloss.mg-specs { max-width</g:attribute_name><g:attribute_value>580px; margin: 24px auto 0; padding: 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-h2ofloss.mg-faq { max-width</g:attribute_name><g:attribute_value>580px; margin: 24px auto 0; border-top: 1px solid var(--border)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-h2ofloss.mg-faq summary</g:attribute_name><g:attribute_value>:-webkit-details-marker { display: none!important</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-h2ofloss.mg-faq p { padding</g:attribute_name><g:attribute_value>0 24px 18px 0; font-size: 15px!important</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>@media (max-width</g:attribute_name><g:attribute_value>600px) {</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-h2ofloss h2 { font-size</g:attribute_name><g:attribute_value>25px!important; margin-bottom: 14px!important</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-h2ofloss h3 { font-size</g:attribute_name><g:attribute_value>17px!important</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-h2ofloss p { font-size</g:attribute_name><g:attribute_value>15px!important</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-h2ofloss.mg-benefits { gap</g:attribute_name><g:attribute_value>20px</g:attribute_value></g:product_detail>
     </item>
     <item>
       <g:id>497-0</g:id>
