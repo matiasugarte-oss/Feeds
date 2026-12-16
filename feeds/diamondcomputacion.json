@@ -1,8 +1,8 @@
 {
  "tienda": "Diamond Computacion",
  "url": "https://www.diamondcomputacion.com.ar",
- "generado": "2026-12-16T19:06:35+00:00",
- "total": 1522,
+ "generado": "2026-12-16T20:01:43+00:00",
+ "total": 1524,
  "productos": [
   {
    "titulo": "Carry Disk Netmak NM-CASEAL 2.5\" SATA",
@@ -229,7 +229,7 @@
      "sku": "544120",
      "opciones": {
       "Color": "Negro",
-      "stockensucursal": "0"
+      "stockensucursal": "1"
      },
      "precio": 23500.0,
      "precio_anterior": null,
@@ -255,13 +255,13 @@
      "sku": "544320",
      "opciones": {
       "Color": "Magenta",
-      "stockensucursal": "0"
+      "stockensucursal": "1"
      },
      "precio": 23500.0,
      "precio_anterior": null,
-     "disponible": false,
+     "disponible": true,
      "preorden": false,
-     "stock": 0,
+     "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/tinta-epson-544/p?skuId=796"
     },
     {
@@ -274,7 +274,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/tinta-epson-544/p?skuId=797"
     }
    ]
@@ -3548,7 +3548,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/placa-de-video-msi-gt710-2g-lp-ddr3/p?skuId=1723"
     }
    ]
@@ -3733,9 +3733,9 @@
      },
      "precio": 32999.0,
      "precio_anterior": 36200.0,
-     "disponible": true,
+     "disponible": false,
      "preorden": false,
-     "stock": 1,
+     "stock": 0,
      "url": "https://www.diamondcomputacion.com.ar/auricular-redragon-cronus-h211-rgb/p?skuId=1349"
     },
     {
@@ -8501,7 +8501,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/auricular-noga-aris-ng-a208bt-bluetooth/p?skuId=3824"
     },
     {
@@ -8906,7 +8906,7 @@
     "stockensucursal": "0",
     "IVA": "10.5%"
    },
-   "precio_desde": 40300.0,
+   "precio_desde": 42000.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -8918,7 +8918,7 @@
     {
      "sku": "998885",
      "opciones": {},
-     "precio": 40300.0,
+     "precio": 42000.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
@@ -11875,7 +11875,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/camara-ip-tp-link-tapo-c520ws-2k/p?skuId=3698"
     }
    ]
@@ -14010,7 +14010,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/gabinete-lnz-k11-frgb-blk/p?skuId=3627"
     }
    ]
@@ -17395,7 +17395,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/cable-usb-para-perifericos/p?skuId=3440"
     }
    ]
@@ -20675,7 +20675,7 @@
    "caracteristicas": {
     "IVA": "21%"
    },
-   "precio_desde": 26400.0,
+   "precio_desde": 24800.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -20702,7 +20702,7 @@
       "Color": "Oro Rosado",
       "stockensucursal": "0"
      },
-     "precio": 26400.0,
+     "precio": 24800.0,
      "precio_anterior": null,
      "disponible": false,
      "preorden": false,
@@ -22971,6 +22971,51 @@
    ]
   },
   {
+   "titulo": "SSD Kingston DC600M SATA",
+   "url": "https://www.diamondcomputacion.com.ar/ssd-kingston-dc600m-sata/p",
+   "marca": "Kingston",
+   "categorias": [
+    "Componentes de PC",
+    "Discos Rígidos",
+    "Sólidos"
+   ],
+   "descripcion": "Renová tu PC o notebook con el Kingston DC600 M. Este SSD se instala en una bahía de 2,5 pulgadas y usa una conexión SATA Rev. 3.0, 6 Gb/s.\n\nKingston DC600M es un SSD interno en formato 2.5 pulgadas con interfaz SATA Rev. 3.0, 6 Gb/s.\n\nPuede usarse como unidad principal para el sistema y los programas o como almacenamiento adicional.\n\nMarca Kingston\n\nModelo DC600M\n\nInterfaz SATA Rev. 3.0, 6 Gb/s\n\nFactor de forma 2.5 pulgadas\n\nDimensiones 69,9 x 100 x 7 mm\n\nVariantes\n\n3840 GB · Hasta 560 MB/s de lectura y 530 MB/s de escritura\n\n7680 GB · Hasta 560 MB/s de lectura y 530 MB/s de escritura\n\nLas velocidades máximas pueden variar según el equipo.",
+   "caracteristicas": {
+    "Marca": "Kingston",
+    "Interfaz": "SATA Rev. 3.0, 6 Gb/s",
+    "Garantía": "5 años (limitada)",
+    "IVA": "10.5%",
+    "Dimensiones": "69,9 x 100 x 7 mm",
+    "Factor de forma": "2.5 pulgadas",
+    "Máxima velocidad de lectura": "Hasta 560 MB/s",
+    "Máxima velocidad de escritura": "Hasta 530 MB/s",
+    "MTTF": "2.000.000 horas"
+   },
+   "precio_desde": 6196916.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/168917/SEDC600M_3840G_1-zm-lg.jpg?v=639226636545900000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/168918/SEDC600M_3840G_1_angle-zm-lg.jpg?v=639226636546200000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/168919/SEDC600M_3840G_1_pkg-zm-lg.jpg?v=639226636546200000"
+   ],
+   "variantes": [
+    {
+     "sku": "55566",
+     "opciones": {
+      "Capacidad": "3840GB",
+      "stockensucursal": "0"
+     },
+     "precio": 6196916.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 1,
+     "url": "https://www.diamondcomputacion.com.ar/ssd-kingston-dc600m-sata/p?skuId=3226"
+    }
+   ]
+  },
+  {
    "titulo": "Cámara de seguridad Imou Cue 2 C32EP 3MP",
    "url": "https://www.diamondcomputacion.com.ar/camara-de-seguridad-imou-cue-2-c32ep-3mp/p",
    "marca": "Imou",
@@ -23468,7 +23513,7 @@
     "IVA": "21%",
     "stockensucursal": "0"
    },
-   "precio_desde": 6300.0,
+   "precio_desde": 6900.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -23478,7 +23523,7 @@
     {
      "sku": "2929000",
      "opciones": {},
-     "precio": 6300.0,
+     "precio": 6900.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
@@ -25539,7 +25584,7 @@
      "sku": "418257",
      "opciones": {
       "Potencia": "500W",
-      "stockensucursal": "0"
+      "stockensucursal": "1"
      },
      "precio": 62200.0,
      "precio_anterior": null,
@@ -26908,7 +26953,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/placa-de-red-mercusys-mw300uh-mini-usb-n300/p?skuId=3035"
     }
    ]
@@ -32676,7 +32721,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 99999,
      "url": "https://www.diamondcomputacion.com.ar/mochila-156-x-tech-xtb-221-gris/p?skuId=2720"
     }
    ]
@@ -42267,7 +42312,7 @@
       "Largo": "15 Metros",
       "stockensucursal": "0"
      },
-     "precio": 13300.0,
+     "precio": 14000.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
@@ -42857,7 +42902,7 @@
     "Garantía": "5 años (limitada)",
     "IVA": "21"
    },
-   "precio_desde": 20600.0,
+   "precio_desde": 21900.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -42872,7 +42917,7 @@
       "Capacidad": "64GB",
       "stockensucursal": "0"
      },
-     "precio": 20600.0,
+     "precio": 21900.0,
      "precio_anterior": null,
      "disponible": false,
      "preorden": false,
@@ -49157,7 +49202,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/mouse-gtc-mig-123-inalambrico/p?skuId=1931"
     },
     {
@@ -57352,7 +57397,7 @@
     "Interfaz de almacenamiento": "1x M.2, 4x SATA",
     "USB": "4x USB 3.2 Gen1 / 2x USB 2.0"
    },
-   "precio_desde": 103500.0,
+   "precio_desde": 109600.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -57366,7 +57411,7 @@
      "opciones": {
       "stockensucursal": "0"
      },
-     "precio": 103500.0,
+     "precio": 109600.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
@@ -57988,7 +58033,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/combo-mouse-wireless-centrophorus-mousepad-pisces-redragon-m601wl-ba/p?skuId=1255"
     }
    ]
@@ -61301,6 +61346,51 @@
    ]
   },
   {
+   "titulo": "SSD 120GB Netac SA500",
+   "url": "https://www.diamondcomputacion.com.ar/disco-solido-ssd-netac-sa500-120gb/p",
+   "marca": "Netac",
+   "categorias": [
+    "Componentes de PC",
+    "Discos Rígidos",
+    "Sólidos"
+   ],
+   "descripcion": "Renová tu PC o notebook con el Netac SA500. Este SSD se instala en una bahía de 2,5 pulgadas y usa una conexión SATA III.\n\nNetac SA500 es un SSD interno en formato 2.5 pulgadas con interfaz SATA III de 120 GB.\n\nAlcanza hasta 500 MB/s en lectura y 400 MB/s en escritura. Puede alojar el sistema, programas o archivos.\n\nMarca Netac\n\nModelo SA500\n\nInterfaz SATA III\n\nFactor de forma 2.5 pulgadas\n\nCapacidad 120 GB\n\nMáxima velocidad de lectura 500 MB/s\n\nMáxima velocidad de escritura 400 MB/s\n\nDimensiones 100 x 69.85 x 7 mm",
+   "caracteristicas": {
+    "Marca": "Netac",
+    "Interfaz": "SATA III",
+    "Garantía": "3 años",
+    "IVA": "10.5",
+    "Dimensiones": "100 x 69.85 x 7 mm",
+    "Factor de forma": "2.5 pulgadas",
+    "Máxima velocidad de lectura": "500MB/s",
+    "Máxima velocidad de escritura": "400MB/s",
+    "MTTF": "1.500.000 horas"
+   },
+   "precio_desde": 56300.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/159587/50025120_1.jpg?v=638300437533130000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/159588/50025120_2.jpg?v=639294073957600000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/159589/50025120_3.jpg?v=639294073957670000"
+   ],
+   "variantes": [
+    {
+     "sku": "81101",
+     "opciones": {
+      "Capacidad": "120GB",
+      "stockensucursal": "0"
+     },
+     "precio": 56300.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 100,
+     "url": "https://www.diamondcomputacion.com.ar/disco-solido-ssd-netac-sa500-120gb/p?skuId=953"
+    }
+   ]
+  },
+  {
    "titulo": "Router TP-Link Archer C80 AC1900",
    "url": "https://www.diamondcomputacion.com.ar/router-wifi-tp-link-archer-c80/p",
    "marca": "TP Link",
@@ -63201,7 +63291,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/mother-asus-tuf-b550m-plus/p?skuId=751"
     }
    ]
