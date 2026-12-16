@@ -1,7 +1,7 @@
 {
  "tienda": "Diamond Computacion",
  "url": "https://www.diamondcomputacion.com.ar",
- "generado": "2026-12-16T13:17:35+00:00",
+ "generado": "2026-12-16T14:15:38+00:00",
  "total": 1524,
  "productos": [
   {
@@ -274,7 +274,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/tinta-epson-544/p?skuId=797"
     }
    ]
@@ -11510,7 +11510,7 @@
     "stockensucursal": "0",
     "IVA": "21%"
    },
-   "precio_desde": 58500.0,
+   "precio_desde": 47600.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -11522,11 +11522,11 @@
     {
      "sku": "6936358012744",
      "opciones": {},
-     "precio": 58500.0,
+     "precio": 47600.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/toner-pantum-pd-219-negro/p?skuId=3719"
     }
    ]
@@ -14010,7 +14010,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/gabinete-lnz-k11-frgb-blk/p?skuId=3627"
     }
    ]
@@ -14159,7 +14159,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/hub-usb-genius-uh-500-5-en-1-usb-c-hdmi/p?skuId=3623"
     }
    ]
@@ -15908,7 +15908,7 @@
     "Antighosting": "Sí, completo",
     "Rollover": "N-key rollover"
    },
-   "precio_desde": 74811.0,
+   "precio_desde": 74200.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -15920,11 +15920,11 @@
      "opciones": {
       "stockensucursal": "0"
      },
-     "precio": 74811.0,
+     "precio": 74200.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/teclado-redragon-fizz-k617-mp-magnetico-rgb-black/p?skuId=3487"
     }
    ]
@@ -18450,7 +18450,7 @@
      "sku": "1200130037214",
      "opciones": {
       "Color": "Negro",
-      "stockensucursal": "0"
+      "stockensucursal": "1"
      },
      "precio": 226000.0,
      "precio_anterior": null,
@@ -18942,49 +18942,6 @@
      "preorden": false,
      "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/gabinete-evolabs-luma-evo-310mb-con-fan/p?skuId=3396"
-    }
-   ]
-  },
-  {
-   "titulo": "Fuente MSI A550BN 550W 80+ Bronze",
-   "url": "https://www.diamondcomputacion.com.ar/fuente-msi-a550bn-550w-80-bronze/p",
-   "marca": "MSI",
-   "categorias": [
-    "Componentes de PC",
-    "Fuentes"
-   ],
-   "descripcion": "Alimentá tu PC con la MSI A550BN 80+ Bronze de 550 W. Cuenta con certificación 80 PLUS Bronze.\n\nMSI A550BN 80+ Bronze es una fuente de alimentación de 550 W para PC de escritorio.\n\nSus conectores incluyen 1 ATX 24 pines; 1 EPS 4+4 pines; 2 PCIe 6+2 pines; 5 SATA; 2 periféricos 4 pines; 1 FDD 4 pines.\n\nMarca MSI\n\nModelo A550BN 80+ Bronze\n\nPotencia 550 W\n\nCertificación 80 PLUS Bronze\n\nConectores 1 ATX 24 pines; 1 EPS 4+4 pines; 2 PCIe 6+2 pines; 5 SATA; 2 periféricos 4 pines; 1 FDD 4 pines\n\nProtecciones OCP / OVP / OPP / OTP / SCP\n\nTamaño del ventilador 120 mm",
-   "caracteristicas": {
-    "Watts": "550 W",
-    "Certificación": "80 PLUS Bronze",
-    "Color": "Negro",
-    "Dimensiones": "140 × 150 × 86 mm (profundidad × ancho × alto)",
-    "IVA": "21%",
-    "Tamaño del ventilador": "120 mm",
-    "Salida máxima": "550 W",
-    "Protecciones": "OCP / OVP / OPP / OTP / SCP",
-    "Conectores": "1 ATX 24 pines; 1 EPS 4+4 pines; 2 PCIe 6+2 pines; 5 SATA; 2 periféricos 4 pines; 1 FDD 4 pines"
-   },
-   "precio_desde": 87100.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169349/4719072849603_1.png?v=639268090488900000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169350/4719072849603_2.png?v=639268090489200000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169351/4719072849603_3.png?v=639268090489370000"
-   ],
-   "variantes": [
-    {
-     "sku": "4719072849603",
-     "opciones": {
-      "stockensucursal": "0"
-     },
-     "precio": 87100.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 10,
-     "url": "https://www.diamondcomputacion.com.ar/fuente-msi-a550bn-550w-80-bronze/p?skuId=3395"
     }
    ]
   },
@@ -19974,6 +19931,49 @@
      "preorden": false,
      "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/mother-msi-b650m-gaming-wifi-am5/p?skuId=3357"
+    }
+   ]
+  },
+  {
+   "titulo": "Fuente MSI A550BN 550W 80+ Bronze",
+   "url": "https://www.diamondcomputacion.com.ar/fuente-msi-a550bn-550w-80-bronze/p",
+   "marca": "MSI",
+   "categorias": [
+    "Componentes de PC",
+    "Fuentes"
+   ],
+   "descripcion": "Alimentá tu PC con la MSI A550BN 80+ Bronze de 550 W. Cuenta con certificación 80 PLUS Bronze.\n\nMSI A550BN 80+ Bronze es una fuente de alimentación de 550 W para PC de escritorio.\n\nSus conectores incluyen 1 ATX 24 pines; 1 EPS 4+4 pines; 2 PCIe 6+2 pines; 5 SATA; 2 periféricos 4 pines; 1 FDD 4 pines.\n\nMarca MSI\n\nModelo A550BN 80+ Bronze\n\nPotencia 550 W\n\nCertificación 80 PLUS Bronze\n\nConectores 1 ATX 24 pines; 1 EPS 4+4 pines; 2 PCIe 6+2 pines; 5 SATA; 2 periféricos 4 pines; 1 FDD 4 pines\n\nProtecciones OCP / OVP / OPP / OTP / SCP\n\nTamaño del ventilador 120 mm",
+   "caracteristicas": {
+    "Watts": "550 W",
+    "Certificación": "80 PLUS Bronze",
+    "Color": "Negro",
+    "Dimensiones": "140 × 150 × 86 mm (profundidad × ancho × alto)",
+    "IVA": "21%",
+    "Tamaño del ventilador": "120 mm",
+    "Salida máxima": "550 W",
+    "Protecciones": "OCP / OVP / OPP / OTP / SCP",
+    "Conectores": "1 ATX 24 pines; 1 EPS 4+4 pines; 2 PCIe 6+2 pines; 5 SATA; 2 periféricos 4 pines; 1 FDD 4 pines"
+   },
+   "precio_desde": 87100.0,
+   "moneda": "ARS",
+   "disponible": false,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169349/4719072849603_1.png?v=639268090488900000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169350/4719072849603_2.png?v=639268090489200000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169351/4719072849603_3.png?v=639268090489370000"
+   ],
+   "variantes": [
+    {
+     "sku": "4719072849603",
+     "opciones": {
+      "stockensucursal": "0"
+     },
+     "precio": 87100.0,
+     "precio_anterior": null,
+     "disponible": false,
+     "preorden": false,
+     "stock": 0,
+     "url": "https://www.diamondcomputacion.com.ar/fuente-msi-a550bn-550w-80-bronze/p?skuId=3395"
     }
    ]
   },
@@ -24383,7 +24383,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/mouse-inal-mbrico-genius-nx-7000xe-negro/p?skuId=3172"
     }
    ]
@@ -28186,7 +28186,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/fuente-sentey-600w-epp600-gt/p?skuId=2992"
     }
    ]
@@ -33895,7 +33895,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/resma-oficio/p?skuId=2661"
     }
    ]
@@ -37652,7 +37652,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/placa-de-red-d-link-pci-e-dwa-548-wifi4-n300-2-ant/p?skuId=2489"
     }
    ]
@@ -49242,7 +49242,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/mouse-gtc-mig-123-inalambrico/p?skuId=1931"
     },
     {
@@ -49489,7 +49489,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/mouse-genius-nx-7015-inalambrico/p?skuId=1922"
     },
     {
@@ -52757,7 +52757,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/motherboard-asus-prime-h610m-k-lga1700/p?skuId=1638"
     },
     {
@@ -53934,7 +53934,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/teclado-y-mouse-genius-km-170-usb/p?skuId=1591"
     }
    ]
@@ -61978,7 +61978,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/cartucho-alternativo-epson-t062-t063/p?skuId=862"
     }
    ]
