@@ -1,9 +1,39 @@
 {
  "tienda": "Terzimayorista",
  "url": "https://terzimayorista.com.uy",
- "generado": "2026-12-16T08:20:19+00:00",
+ "generado": "2026-12-16T09:20:01+00:00",
  "total": 298,
  "productos": [
+  {
+   "titulo": "Palazzo 67292",
+   "url": "https://terzimayorista.com.uy/p/palazzo-67292/406/447",
+   "marca": "Terzimayorista",
+   "categorias": [
+    "Catalogo",
+    "Palazzos"
+   ],
+   "descripcion": "Palazzo 67292",
+   "caracteristicas": {},
+   "precio_desde": 490.0,
+   "moneda": "UYU",
+   "disponible": true,
+   "imagenes": [
+    "https://cfluna.com/terzimayorista.com.uy/cdn/files/tmp/compressed/normal/yfrfgc9xruax96wy38eb.jpg",
+    "https://cfluna.com/terzimayorista.com.uy/cdn/files/tmp/compressed/normal/721dx0lmonim1yoqkft3.jpg"
+   ],
+   "variantes": [
+    {
+     "sku": "DDMUC",
+     "opciones": {},
+     "precio": 490.0,
+     "precio_anterior": 0.0,
+     "disponible": true,
+     "preorden": false,
+     "stock": 60,
+     "url": "https://terzimayorista.com.uy/p/palazzo-67292/406/447"
+    }
+   ]
+  },
   {
    "titulo": "Palazzo TYH-2402",
    "url": "https://terzimayorista.com.uy/p/palazzo-tyh-2402/361/402",
@@ -4442,36 +4472,6 @@
      "preorden": false,
      "stock": 43,
      "url": "https://terzimayorista.com.uy/p/remera-69002/398/439"
-    }
-   ]
-  },
-  {
-   "titulo": "Palazzo 67292",
-   "url": "https://terzimayorista.com.uy/p/palazzo-67292/406/447",
-   "marca": "Terzimayorista",
-   "categorias": [
-    "Catalogo",
-    "Palazzos"
-   ],
-   "descripcion": "Palazzo 67292",
-   "caracteristicas": {},
-   "precio_desde": 490.0,
-   "moneda": "UYU",
-   "disponible": true,
-   "imagenes": [
-    "https://cfluna.com/terzimayorista.com.uy/cdn/files/tmp/compressed/normal/yfrfgc9xruax96wy38eb.jpg",
-    "https://cfluna.com/terzimayorista.com.uy/cdn/files/tmp/compressed/normal/721dx0lmonim1yoqkft3.jpg"
-   ],
-   "variantes": [
-    {
-     "sku": "DDMUC",
-     "opciones": {},
-     "precio": 490.0,
-     "precio_anterior": 0.0,
-     "disponible": true,
-     "preorden": false,
-     "stock": 60,
-     "url": "https://terzimayorista.com.uy/p/palazzo-67292/406/447"
     }
    ]
   },
