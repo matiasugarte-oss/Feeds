@@ -1,7 +1,7 @@
 {
  "tienda": "Diamond Computacion",
  "url": "https://www.diamondcomputacion.com.ar",
- "generado": "2026-12-16T02:16:54+00:00",
+ "generado": "2026-12-16T03:02:02+00:00",
  "total": 1528,
  "productos": [
   {
@@ -1228,6 +1228,43 @@
      "preorden": false,
      "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/monitor-hp-series-3-pro-322pe-22/p?skuId=3147"
+    }
+   ]
+  },
+  {
+   "titulo": "Pasta térmica Arctic MX-4 8g con espátula",
+   "url": "https://www.diamondcomputacion.com.ar/pasta-t-rmica-arctic-mx-4-8g-con-esp-tula/p",
+   "marca": "Arctic",
+   "categorias": [
+    "Mantenimiento",
+    "Pastas Termicas"
+   ],
+   "descripcion": "Arctic MX-4 8g con espátula. Incluye 8 de compuesto térmico.\n\nMarca Arctic\n\nModelo MX-4 8g con espátula\n\nTipo de compuesto Pasta térmica\n\nContenido neto (g) 8\n\nConductividad eléctrica No conductora\n\nContenido neto 8g",
+   "caracteristicas": {
+    "Conductividad eléctrica": "No conductora",
+    "Contenido neto (g)": "8",
+    "Tipo de compuesto": "Pasta térmica",
+    "stockensucursal": "0",
+    "IVA": "21%"
+   },
+   "precio_desde": 14900.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/168581/Arctic Pasta Termica 8g Metalica MX-4 Espatula 3.jpg?v=639195583376730000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/168582/Arctic Pasta Termica 8g Metalica MX-4 Espatula 2.jpg?v=639195583376900000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/168583/Arctic Pasta Termica 8g Metalica MX-4 Espatula.jpg?v=639195583377070000"
+   ],
+   "variantes": [
+    {
+     "sku": "4895213701662",
+     "opciones": {},
+     "precio": 14900.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 1,
+     "url": "https://www.diamondcomputacion.com.ar/pasta-t-rmica-arctic-mx-4-8g-con-esp-tula/p?skuId=3132"
     }
    ]
   },
@@ -20944,7 +20981,7 @@
       "Color": "Amarillo",
       "stockensucursal": "0"
      },
-     "precio": 27600.0,
+     "precio": 25900.0,
      "precio_anterior": null,
      "disponible": false,
      "preorden": false,
@@ -23543,7 +23580,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/teclado-redragon-kumara-k552rgb-m-magnetic-sp/p?skuId=3210"
     }
    ]
@@ -33977,7 +34014,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/resma-oficio/p?skuId=2661"
     }
    ]
@@ -34111,7 +34148,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/hub-usb-genius-uh-545-usb-c-a-rj45/p?skuId=2654"
     }
    ]
@@ -37807,7 +37844,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/placa-de-red-usb-d-link-dwa-185-ac1200-db-cant/p?skuId=2487"
     }
    ]
@@ -49324,7 +49361,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/mouse-gtc-mig-123-inalambrico/p?skuId=1931"
     },
     {
@@ -53546,7 +53583,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/router-tp-link-archer-ax53-ax3000-wir-dualband/p?skuId=1610"
     }
    ]
@@ -57456,7 +57493,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/kit-teclado-y-mouse-intco-bluetooth-rdkm-908-blanco/p?skuId=1322"
     }
    ]
@@ -61522,51 +61559,6 @@
    ]
   },
   {
-   "titulo": "SSD 120GB Netac SA500",
-   "url": "https://www.diamondcomputacion.com.ar/disco-solido-ssd-netac-sa500-120gb/p",
-   "marca": "Netac",
-   "categorias": [
-    "Componentes de PC",
-    "Discos Rígidos",
-    "Sólidos"
-   ],
-   "descripcion": "Renová tu PC o notebook con el Netac SA500. Este SSD se instala en una bahía de 2,5 pulgadas y usa una conexión SATA III.\n\nNetac SA500 es un SSD interno en formato 2.5 pulgadas con interfaz SATA III de 120 GB.\n\nAlcanza hasta 500 MB/s en lectura y 400 MB/s en escritura. Puede alojar el sistema, programas o archivos.\n\nMarca Netac\n\nModelo SA500\n\nInterfaz SATA III\n\nFactor de forma 2.5 pulgadas\n\nCapacidad 120 GB\n\nMáxima velocidad de lectura 500 MB/s\n\nMáxima velocidad de escritura 400 MB/s\n\nDimensiones 100 x 69.85 x 7 mm",
-   "caracteristicas": {
-    "Marca": "Netac",
-    "Interfaz": "SATA III",
-    "Garantía": "3 años",
-    "IVA": "10.5",
-    "Dimensiones": "100 x 69.85 x 7 mm",
-    "Factor de forma": "2.5 pulgadas",
-    "Máxima velocidad de lectura": "500MB/s",
-    "Máxima velocidad de escritura": "400MB/s",
-    "MTTF": "1.500.000 horas"
-   },
-   "precio_desde": 56300.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/159587/50025120_1.jpg?v=638300437533130000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/159588/50025120_2.jpg?v=639294073957600000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/159589/50025120_3.jpg?v=639294073957670000"
-   ],
-   "variantes": [
-    {
-     "sku": "81101",
-     "opciones": {
-      "Capacidad": "120GB",
-      "stockensucursal": "0"
-     },
-     "precio": 56300.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 100,
-     "url": "https://www.diamondcomputacion.com.ar/disco-solido-ssd-netac-sa500-120gb/p?skuId=953"
-    }
-   ]
-  },
-  {
    "titulo": "Router TP-Link Archer C80 AC1900",
    "url": "https://www.diamondcomputacion.com.ar/router-wifi-tp-link-archer-c80/p",
    "marca": "TP Link",
@@ -61796,7 +61788,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/cartucho-alternativo-epson-t133-t135/p?skuId=870"
     },
     {
