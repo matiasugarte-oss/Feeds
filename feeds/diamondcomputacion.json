@@ -1,8 +1,8 @@
 {
  "tienda": "Diamond Computacion",
  "url": "https://www.diamondcomputacion.com.ar",
- "generado": "2026-12-16T20:01:43+00:00",
- "total": 1524,
+ "generado": "2026-12-16T21:04:19+00:00",
+ "total": 1522,
  "productos": [
   {
    "titulo": "Carry Disk Netmak NM-CASEAL 2.5\" SATA",
@@ -588,13 +588,13 @@
      "sku": "502030105",
      "opciones": {
       "Color": "Púrpura",
-      "stockensucursal": "1"
+      "stockensucursal": "0"
      },
      "precio": 24200.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/filamento-elegoo-pla-1-75mm-1kg/p?skuId=3110"
     },
     {
@@ -607,7 +607,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/filamento-elegoo-pla-1-75mm-1kg/p?skuId=3114"
     },
     {
@@ -727,7 +727,7 @@
      "opciones": {
       "Procesador": "Ryzen 7 5700G",
       "Memoria RAM": "16GB",
-      "stockensucursal": "0",
+      "stockensucursal": "1",
       "SSD": "480GB"
      },
      "precio": 957900.0,
@@ -3254,7 +3254,7 @@
     "Bahía 2.5\"": "2",
     "Puertos I/O": "2 × USB 2.0, 1 × USB 3.0, HD Audio"
    },
-   "precio_desde": 57700.0,
+   "precio_desde": 55700.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -3269,7 +3269,7 @@
       "Color": "Negro",
       "stockensucursal": "0"
      },
-     "precio": 57700.0,
+     "precio": 55700.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
@@ -7158,10 +7158,10 @@
    "descripcion": "Consola portátil Netmak de 8 bits con pantalla de 3 pulgadas, batería recargable, 500 juegos integrados y un control adicional para jugar de a dos.\n\nConsola portátil de 8 bits con 500 juegos integrados.\n\nPermite conectarla al televisor y trae un control adicional.\n\nIncluye cable de carga.",
    "caracteristicas": {
     "Alimentación": "Batería integrada",
-    "stockensucursal": "1",
+    "stockensucursal": "0",
     "IVA": "21%"
    },
-   "precio_desde": 17500.0,
+   "precio_desde": 18400.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -7171,11 +7171,11 @@
     {
      "sku": "8894646",
      "opciones": {},
-     "precio": 17500.0,
+     "precio": 18400.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/netmak-nm-class/p?skuId=3873"
     }
    ]
@@ -8511,9 +8511,9 @@
      },
      "precio": 11200.0,
      "precio_anterior": null,
-     "disponible": true,
+     "disponible": false,
      "preorden": false,
-     "stock": 1,
+     "stock": 0,
      "url": "https://www.diamondcomputacion.com.ar/auricular-noga-aris-ng-a208bt-bluetooth/p?skuId=3825"
     },
     {
@@ -8922,7 +8922,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/perro-robot-acrobatico-netmak-nm-robot-a-control-remoto/p?skuId=3808"
     }
    ]
@@ -10135,7 +10135,7 @@
     "IVA": "21%",
     "stockensucursal": "0"
    },
-   "precio_desde": 23600.0,
+   "precio_desde": 23700.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -10145,11 +10145,11 @@
     {
      "sku": "91945874",
      "opciones": {},
-     "precio": 23600.0,
+     "precio": 23700.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/parlante-netmak-nm-bora-usb-2-0-madera-19cm/p?skuId=3767"
     }
    ]
@@ -12784,7 +12784,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/ssd-256gb-aimerican-agility-3d-nand-m-2-nvme/p?skuId=3667"
     }
    ]
@@ -14010,7 +14010,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/gabinete-lnz-k11-frgb-blk/p?skuId=3627"
     }
    ]
@@ -18631,7 +18631,7 @@
     "Zocalo": "LGA1200 / AM4",
     "IVA": "21%"
    },
-   "precio_desde": 16200.0,
+   "precio_desde": 16000.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -18645,7 +18645,7 @@
      "opciones": {
       "stockensucursal": "0"
      },
-     "precio": 16200.0,
+     "precio": 16000.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
@@ -19271,7 +19271,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/gabinete-mlogix-view-max-180-mini/p?skuId=3379"
     }
    ]
@@ -20855,7 +20855,7 @@
       "Color": "Amarillo",
       "stockensucursal": "0"
      },
-     "precio": 25900.0,
+     "precio": 27600.0,
      "precio_anterior": null,
      "disponible": false,
      "preorden": false,
@@ -20975,9 +20975,9 @@
      },
      "precio": 39500.0,
      "precio_anterior": null,
-     "disponible": false,
+     "disponible": true,
      "preorden": false,
-     "stock": 0,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/filamento-elegoo-silk-pla-1-75mm-1kg/p?skuId=3318"
     },
     {
@@ -21448,7 +21448,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 99999,
      "url": "https://www.diamondcomputacion.com.ar/gabinete-kit-gmx-115-con-teclado-mouse-y-fuente-500w/p?skuId=3298"
     }
    ]
@@ -22701,7 +22701,7 @@
    "caracteristicas": {
     "IVA": "21%"
    },
-   "precio_desde": 3500.0,
+   "precio_desde": 3800.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -22713,11 +22713,11 @@
      "opciones": {
       "stockensucursal": "0"
      },
-     "precio": 3500.0,
+     "precio": 3800.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/cable-usb-c-a-usb-c-3-metros/p?skuId=3247"
     }
    ]
@@ -23119,7 +23119,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/cable-usb-a-a-usb-c-noga-sb-c-4-1-8-metros/p?skuId=3222"
     }
    ]
@@ -23527,7 +23527,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/pila-recargable-aa-2900mah-noga-x2/p?skuId=3204"
     }
    ]
@@ -23854,7 +23854,7 @@
     "IVA": "21%",
     "stockensucursal": "0"
    },
-   "precio_desde": 3600.0,
+   "precio_desde": 4000.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -23864,11 +23864,11 @@
     {
      "sku": "310131100",
      "opciones": {},
-     "precio": 3600.0,
+     "precio": 4000.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/pila-recargable-aaa-1100mah-noga-x2/p?skuId=3194"
     }
    ]
@@ -24962,7 +24962,7 @@
     "Medidas": "25x20cm (largo xAncho)",
     "IVA": "21%"
    },
-   "precio_desde": 5700.0,
+   "precio_desde": 6000.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -24974,11 +24974,11 @@
      "opciones": {
       "stockensucursal": "0"
      },
-     "precio": 5700.0,
+     "precio": 6000.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/mouse-pad-netmak-nm-foam-con-apoya-mu-eca/p?skuId=3128"
     }
    ]
@@ -28021,13 +28021,13 @@
      "sku": "61020005",
      "opciones": {
       "Largo": "20 Metros",
-      "stockensucursal": "1"
+      "stockensucursal": "0"
      },
-     "precio": 10100.0,
+     "precio": 9900.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/cable-patchcord-cat6/p?skuId=2996"
     }
    ]
@@ -28104,50 +28104,6 @@
      "preorden": false,
      "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/pad-liso/p?skuId=2993"
-    }
-   ]
-  },
-  {
-   "titulo": "Fuente Sentey 600W EPP600-GT",
-   "url": "https://www.diamondcomputacion.com.ar/fuente-sentey-600w-epp600-gt/p",
-   "marca": "Sentey",
-   "categorias": [
-    "Componentes de PC",
-    "Fuentes"
-   ],
-   "descripcion": "Alimentá tu PC con la Sentey EPP600-GT de 600 W. Cuenta con certificación 80 PLUS Bronze.\n\nSentey EPP600-GT es una fuente de alimentación de 600 W para PC de escritorio.\n\nSus conectores incluyen 20+4 pin*1, 4+4 pin*1, SATA*6, Molex*2, PCI-E 6+2 pin*2.\n\nMarca Sentey\n\nModelo EPP600-GT\n\nPotencia 600 W\n\nCertificación 80 PLUS Bronze\n\nVersión ATX 2.31V\n\nConectores 20+4 pin*1, 4+4 pin*1, SATA*6, Molex*2, PCI-E 6+2 pin*2\n\nProtecciones OCP, OPP, OTP, OVP, SCP, UVP\n\nTamaño del ventilador 120 mm",
-   "caracteristicas": {
-    "Watts": "600W",
-    "Certificación": "80 PLUS Bronze",
-    "Color": "Negro",
-    "Atx Versión": "2.31V",
-    "Dimensiones": "140mm (L) x 150mm (Anc.) x 86mm (Alt.)",
-    "IVA": "21%",
-    "Tamaño del ventilador": "120 mm",
-    "Salida máxima": "600 W",
-    "Protecciones": "OCP, OPP, OTP, OVP, SCP, UVP",
-    "Conectores": "20+4 pin*1, 4+4 pin*1, SATA*6, Molex*2, PCI-E 6+2 pin*2"
-   },
-   "precio_desde": 74300.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167676/6000548_2.jpg?v=639162843932630000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167677/6000548_3.jpg?v=639162843933100000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167678/6000548_6.jpg?v=639162843933100000"
-   ],
-   "variantes": [
-    {
-     "sku": "6000548",
-     "opciones": {
-      "stockensucursal": "0"
-     },
-     "precio": 74300.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 10,
-     "url": "https://www.diamondcomputacion.com.ar/fuente-sentey-600w-epp600-gt/p?skuId=2992"
     }
    ]
   },
@@ -34235,7 +34191,7 @@
     "stockensucursal": "0",
     "IVA": "21%"
    },
-   "precio_desde": 5500.0,
+   "precio_desde": 5600.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -34246,11 +34202,11 @@
     {
      "sku": "64441578",
      "opciones": {},
-     "precio": 5500.0,
+     "precio": 5600.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/cargador-pauto-netmak-usbc-48w-nm-ucc12/p?skuId=2645"
     }
    ]
@@ -34268,7 +34224,7 @@
    "caracteristicas": {
     "IVA": "21%"
    },
-   "precio_desde": 7100.0,
+   "precio_desde": 6300.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -34281,11 +34237,11 @@
      "opciones": {
       "stockensucursal": "0"
      },
-     "precio": 7100.0,
+     "precio": 6300.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/cargador-de-220v-a-usb-3a-noga-nga-358/p?skuId=2644"
     }
    ]
@@ -34468,7 +34424,7 @@
    "caracteristicas": {
     "IVA": "21%"
    },
-   "precio_desde": 3800.0,
+   "precio_desde": 3400.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -34480,11 +34436,11 @@
      "opciones": {
       "stockensucursal": "0"
      },
-     "precio": 3800.0,
+     "precio": 3400.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/cable-tipo-c-a-iphone/p?skuId=2634"
     }
    ]
@@ -34721,11 +34677,11 @@
       "Potencia": "30W",
       "stockensucursal": "0"
      },
-     "precio": 9300.0,
+     "precio": 9400.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/cargador-celular-netmak-usb-c-con-cable/p?skuId=2625"
     }
    ]
@@ -37612,7 +37568,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/placa-de-red-d-link-pci-e-dwa-548-wifi4-n300-2-ant/p?skuId=2489"
     }
    ]
@@ -42316,7 +42272,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/cable-hdmi-a-hdmi-varios-largos/p?skuId=2956"
     },
     {
@@ -42902,7 +42858,7 @@
     "Garantía": "5 años (limitada)",
     "IVA": "21"
    },
-   "precio_desde": 21900.0,
+   "precio_desde": 20600.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -42917,7 +42873,7 @@
       "Capacidad": "64GB",
       "stockensucursal": "0"
      },
-     "precio": 21900.0,
+     "precio": 20600.0,
      "precio_anterior": null,
      "disponible": false,
      "preorden": false,
@@ -44978,7 +44934,7 @@
     "stockensucursal": "0",
     "IVA": "21%"
    },
-   "precio_desde": 10800.0,
+   "precio_desde": 11600.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -44988,11 +44944,11 @@
     {
      "sku": "94874840",
      "opciones": {},
-     "precio": 10800.0,
+     "precio": 11600.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/soporte-netmak-tv-32-a-55-inclinacion-nm-st09/p?skuId=2159"
     }
    ]
@@ -48085,7 +48041,7 @@
     "Velocidad del ventilador": "1800 RPM ± 10%",
     "Iluminación": "RGB"
    },
-   "precio_desde": 18800.0,
+   "precio_desde": 19000.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -48098,7 +48054,7 @@
      "opciones": {
       "stockensucursal": "0"
      },
-     "precio": 18800.0,
+     "precio": 19000.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
@@ -48526,7 +48482,7 @@
     "Regulaciones": "Estándar de voltaje ATX",
     "Conectores": "1× 24-pin ATX, 1× 8-pin CPU, 2× 6+2 PCI-E, 6× SATA, 3× Molex"
    },
-   "precio_desde": 70800.0,
+   "precio_desde": 71600.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -48540,7 +48496,7 @@
      "opciones": {
       "stockensucursal": "0"
      },
-     "precio": 70800.0,
+     "precio": 71600.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
@@ -52294,7 +52250,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/teclado-y-mouse-gtc-cbg-027v-verde-soft-duo/p?skuId=1680"
     }
    ]
@@ -53424,7 +53380,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/router-tp-link-archer-ax53-ax3000-wir-dualband/p?skuId=1610"
     }
    ]
@@ -55196,7 +55152,7 @@
     "Bahía 2.5\"": "1",
     "Puertos I/O": "1 x USB 3.0,  2 x USB 2.0,  1 x conector de audio,  1 x conector de micrófono."
    },
-   "precio_desde": 63800.0,
+   "precio_desde": 64400.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -55210,7 +55166,7 @@
      "opciones": {
       "stockensucursal": "0"
      },
-     "precio": 63800.0,
+     "precio": 64400.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
@@ -57130,7 +57086,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/adaptador-de-dvid-m-a-vga-h/p?skuId=1331"
     }
    ]
@@ -58098,7 +58054,7 @@
     "Velocidad": "3200MHZ",
     "RGB": "Sí"
    },
-   "precio_desde": 156900.0,
+   "precio_desde": 156000.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -58114,7 +58070,7 @@
       "Iluminación": "Con RGB",
       "stockensucursal": "0"
      },
-     "precio": 162800.0,
+     "precio": 156000.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
@@ -58557,7 +58513,7 @@
       "Capacidad": "16GB",
       "stockensucursal": "0"
      },
-     "precio": 265900.0,
+     "precio": 273300.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
@@ -59016,11 +58972,11 @@
       "Largo": "10 Metros",
       "stockensucursal": "0"
      },
-     "precio": 4000.0,
+     "precio": 4100.0,
      "precio_anterior": null,
-     "disponible": false,
+     "disponible": true,
      "preorden": false,
-     "stock": 0,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/cable-patchcord-rj45/p?skuId=1281"
     },
     {
@@ -60522,7 +60478,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/soporte-notebook-base-plegable/p?skuId=1072"
     }
    ]
@@ -60578,52 +60534,6 @@
      "preorden": false,
      "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/fuente-thermaltake-smart-bx1-rgb-80-plus-bronze/p?skuId=1328"
-    }
-   ]
-  },
-  {
-   "titulo": "Procesador AMD Ryzen 5 5600GT 4.6 Ghz",
-   "url": "https://www.diamondcomputacion.com.ar/procesador-amd-ryzen-5-5600gt/p",
-   "marca": "AMD",
-   "categorias": [
-    "Componentes de PC",
-    "Procesadores",
-    "AMD"
-   ],
-   "descripcion": "Armá tu PC con el AMD Ryzen 5 5600GT y sus 6 núcleos y 12 hilos. Es una base para navegar, trabajar con documentos y alternar entre aplicaciones.\n\nUsa el zócalo AM4 y alcanza hasta 4.6 GHz. Integra gráficos en el procesador.\n\nMarca AMD\n\nModelo Ryzen 5 5600GT\n\nZócalo AM4\n\nCantidad de núcleos 6\n\nCantidad de subprocesos 12\n\nFrecuencia Base 1900 MHz\n\nVelocidad máxima 4.6 GHz\n\nGráficos integrados Si\n\nCooler incluido Si\n\nTDP 65 W",
-   "caracteristicas": {
-    "Velocidad mínima": "3.6 GHz",
-    "Velocidad máxima": "4.6 GHz",
-    "Cantidad de núcleos": "6",
-    "Cantidad de subprocesos": "12",
-    "Cooler Stock": "Si",
-    "IVA": "10.5%",
-    "Graficos Integrados": "Si",
-    "Interfaz": "PCIe 3.0",
-    "Frecuencia Base": "1900 MHz",
-    "stockensucursal": "1",
-    "Caché": "16MB",
-    "TDP": "65 W",
-    "Zocalo": "AM4"
-   },
-   "precio_desde": 401000.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/160204/560125600_2.jpg?v=638536246880330000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/160205/560125600_1.jpg?v=639155886879700000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/160206/560125600_3.jpg?v=639155886880200000"
-   ],
-   "variantes": [
-    {
-     "sku": "560125600",
-     "opciones": {},
-     "precio": 401000.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://www.diamondcomputacion.com.ar/procesador-amd-ryzen-5-5600gt/p?skuId=1057"
     }
    ]
   },
@@ -61346,51 +61256,6 @@
    ]
   },
   {
-   "titulo": "SSD 120GB Netac SA500",
-   "url": "https://www.diamondcomputacion.com.ar/disco-solido-ssd-netac-sa500-120gb/p",
-   "marca": "Netac",
-   "categorias": [
-    "Componentes de PC",
-    "Discos Rígidos",
-    "Sólidos"
-   ],
-   "descripcion": "Renová tu PC o notebook con el Netac SA500. Este SSD se instala en una bahía de 2,5 pulgadas y usa una conexión SATA III.\n\nNetac SA500 es un SSD interno en formato 2.5 pulgadas con interfaz SATA III de 120 GB.\n\nAlcanza hasta 500 MB/s en lectura y 400 MB/s en escritura. Puede alojar el sistema, programas o archivos.\n\nMarca Netac\n\nModelo SA500\n\nInterfaz SATA III\n\nFactor de forma 2.5 pulgadas\n\nCapacidad 120 GB\n\nMáxima velocidad de lectura 500 MB/s\n\nMáxima velocidad de escritura 400 MB/s\n\nDimensiones 100 x 69.85 x 7 mm",
-   "caracteristicas": {
-    "Marca": "Netac",
-    "Interfaz": "SATA III",
-    "Garantía": "3 años",
-    "IVA": "10.5",
-    "Dimensiones": "100 x 69.85 x 7 mm",
-    "Factor de forma": "2.5 pulgadas",
-    "Máxima velocidad de lectura": "500MB/s",
-    "Máxima velocidad de escritura": "400MB/s",
-    "MTTF": "1.500.000 horas"
-   },
-   "precio_desde": 56300.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/159587/50025120_1.jpg?v=638300437533130000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/159588/50025120_2.jpg?v=639294073957600000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/159589/50025120_3.jpg?v=639294073957670000"
-   ],
-   "variantes": [
-    {
-     "sku": "81101",
-     "opciones": {
-      "Capacidad": "120GB",
-      "stockensucursal": "0"
-     },
-     "precio": 56300.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 100,
-     "url": "https://www.diamondcomputacion.com.ar/disco-solido-ssd-netac-sa500-120gb/p?skuId=953"
-    }
-   ]
-  },
-  {
    "titulo": "Router TP-Link Archer C80 AC1900",
    "url": "https://www.diamondcomputacion.com.ar/router-wifi-tp-link-archer-c80/p",
    "marca": "TP Link",
@@ -61853,7 +61718,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/cartucho-alternativo-epson-t073/p?skuId=866"
     }
    ]
@@ -62466,6 +62331,52 @@
      "preorden": false,
      "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/cartucho-alternativo-hp-56-57/p?skuId=826"
+    }
+   ]
+  },
+  {
+   "titulo": "Procesador AMD Ryzen 5 5600GT 4.6 Ghz",
+   "url": "https://www.diamondcomputacion.com.ar/procesador-amd-ryzen-5-5600gt/p",
+   "marca": "AMD",
+   "categorias": [
+    "Componentes de PC",
+    "Procesadores",
+    "AMD"
+   ],
+   "descripcion": "Armá tu PC con el AMD Ryzen 5 5600GT y sus 6 núcleos y 12 hilos. Es una base para navegar, trabajar con documentos y alternar entre aplicaciones.\n\nUsa el zócalo AM4 y alcanza hasta 4.6 GHz. Integra gráficos en el procesador.\n\nMarca AMD\n\nModelo Ryzen 5 5600GT\n\nZócalo AM4\n\nCantidad de núcleos 6\n\nCantidad de subprocesos 12\n\nFrecuencia Base 1900 MHz\n\nVelocidad máxima 4.6 GHz\n\nGráficos integrados Si\n\nCooler incluido Si\n\nTDP 65 W",
+   "caracteristicas": {
+    "Velocidad mínima": "3.6 GHz",
+    "Velocidad máxima": "4.6 GHz",
+    "Cantidad de núcleos": "6",
+    "Cantidad de subprocesos": "12",
+    "Cooler Stock": "Si",
+    "IVA": "10.5%",
+    "Graficos Integrados": "Si",
+    "Interfaz": "PCIe 3.0",
+    "Frecuencia Base": "1900 MHz",
+    "stockensucursal": "0",
+    "Caché": "16MB",
+    "TDP": "65 W",
+    "Zocalo": "AM4"
+   },
+   "precio_desde": 401000.0,
+   "moneda": "ARS",
+   "disponible": false,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/160204/560125600_2.jpg?v=638536246880330000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/160205/560125600_1.jpg?v=639155886879700000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/160206/560125600_3.jpg?v=639155886880200000"
+   ],
+   "variantes": [
+    {
+     "sku": "560125600",
+     "opciones": {},
+     "precio": 401000.0,
+     "precio_anterior": null,
+     "disponible": false,
+     "preorden": false,
+     "stock": 0,
+     "url": "https://www.diamondcomputacion.com.ar/procesador-amd-ryzen-5-5600gt/p?skuId=1057"
     }
    ]
   },
@@ -64848,7 +64759,7 @@
     "Cantidad de botones": "3",
     "Peso": "85 g"
    },
-   "precio_desde": 5700.0,
+   "precio_desde": 6100.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -64902,7 +64813,7 @@
       "Color": "Negro",
       "stockensucursal": "0"
      },
-     "precio": 5700.0,
+     "precio": 6100.0,
      "precio_anterior": null,
      "disponible": false,
      "preorden": false,
