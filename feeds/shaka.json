@@ -1,7 +1,7 @@
 {
  "tienda": "Shaka Cmmnty",
  "url": "https://sh-aka.com.ar",
- "generado": "2026-12-16T00:27:28+00:00",
+ "generado": "2026-12-16T02:10:33+00:00",
  "total": 549,
  "productos": [
   {
@@ -284,7 +284,9 @@
    "variantes": [
     {
      "sku": "",
-     "opciones": {},
+     "opciones": {
+      "Talle": "1"
+     },
      "precio": 90000.0,
      "precio_anterior": null,
      "disponible": true,
@@ -294,7 +296,9 @@
     },
     {
      "sku": "",
-     "opciones": {},
+     "opciones": {
+      "Talle": "2"
+     },
      "precio": 90000.0,
      "precio_anterior": null,
      "disponible": false,
@@ -822,9 +826,7 @@
    "variantes": [
     {
      "sku": "654",
-     "opciones": {
-      "Talle": "TALLE UNICO"
-     },
+     "opciones": {},
      "precio": 12000.0,
      "precio_anterior": null,
      "disponible": false,
@@ -5185,9 +5187,7 @@
    "variantes": [
     {
      "sku": "",
-     "opciones": {
-      "Talle": "S"
-     },
+     "opciones": {},
      "precio": 17500.0,
      "precio_anterior": 35000.0,
      "disponible": false,
@@ -5197,9 +5197,7 @@
     },
     {
      "sku": "371",
-     "opciones": {
-      "Talle": "M"
-     },
+     "opciones": {},
      "precio": 17500.0,
      "precio_anterior": 35000.0,
      "disponible": false,
@@ -5209,9 +5207,7 @@
     },
     {
      "sku": "372",
-     "opciones": {
-      "Talle": "L"
-     },
+     "opciones": {},
      "precio": 17500.0,
      "precio_anterior": 35000.0,
      "disponible": false,
@@ -13054,7 +13050,9 @@
    "variantes": [
     {
      "sku": "470",
-     "opciones": {},
+     "opciones": {
+      "Talle": "TALLE UNICO"
+     },
      "precio": 20000.0,
      "precio_anterior": null,
      "disponible": false,
@@ -15796,7 +15794,9 @@
    "variantes": [
     {
      "sku": "",
-     "opciones": {},
+     "opciones": {
+      "Talle": "S"
+     },
      "precio": 17500.0,
      "precio_anterior": 35000.0,
      "disponible": false,
@@ -15806,7 +15806,9 @@
     },
     {
      "sku": "371",
-     "opciones": {},
+     "opciones": {
+      "Talle": "M"
+     },
      "precio": 17500.0,
      "precio_anterior": 35000.0,
      "disponible": false,
@@ -15816,7 +15818,9 @@
     },
     {
      "sku": "372",
-     "opciones": {},
+     "opciones": {
+      "Talle": "L"
+     },
      "precio": 17500.0,
      "precio_anterior": 35000.0,
      "disponible": false,
@@ -17476,7 +17480,9 @@
    "variantes": [
     {
      "sku": "654",
-     "opciones": {},
+     "opciones": {
+      "Talle": "TALLE UNICO"
+     },
      "precio": 10000.0,
      "precio_anterior": null,
      "disponible": false,
@@ -23695,7 +23701,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 6,
+     "stock": 5,
      "url": "https://sh-aka.com.ar/productos/3-cap/"
     }
    ]
@@ -29241,9 +29247,7 @@
    "variantes": [
     {
      "sku": "747",
-     "opciones": {
-      "Talle": "S"
-     },
+     "opciones": {},
      "precio": 15000.0,
      "precio_anterior": 30000.0,
      "disponible": false,
@@ -29253,9 +29257,7 @@
     },
     {
      "sku": "748",
-     "opciones": {
-      "Talle": "M"
-     },
+     "opciones": {},
      "precio": 15000.0,
      "precio_anterior": 30000.0,
      "disponible": false,
@@ -29265,9 +29267,7 @@
     },
     {
      "sku": "749",
-     "opciones": {
-      "Talle": "L"
-     },
+     "opciones": {},
      "precio": 15000.0,
      "precio_anterior": 30000.0,
      "disponible": false,

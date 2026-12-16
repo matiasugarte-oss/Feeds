@@ -1,7 +1,7 @@
 {
  "tienda": "Diamond Computacion",
  "url": "https://www.diamondcomputacion.com.ar",
- "generado": "2026-12-16T00:34:06+00:00",
+ "generado": "2026-12-16T02:16:54+00:00",
  "total": 1528,
  "productos": [
   {
@@ -259,9 +259,9 @@
      },
      "precio": 23500.0,
      "precio_anterior": null,
-     "disponible": true,
+     "disponible": false,
      "preorden": false,
-     "stock": 1,
+     "stock": 0,
      "url": "https://www.diamondcomputacion.com.ar/tinta-epson-544/p?skuId=796"
     },
     {
@@ -962,6 +962,61 @@
      "preorden": false,
      "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/mouse-gamer-logitech-g305-lightspeed/p?skuId=1373"
+    }
+   ]
+  },
+  {
+   "titulo": "Teclado Redragon Olaf K648GG Mecánico RGB",
+   "url": "https://www.diamondcomputacion.com.ar/teclado-redragon-olaf-k648gg-rgb/p",
+   "marca": "Redragon",
+   "categorias": [
+    "Perifericos",
+    "Teclados"
+   ],
+   "descripcion": "Cargá números y trabajá con planillas con el Redragon Olaf K648GG Mecánico RGB. Tiene formato completo y conserva el teclado numérico. Usa switches Red.\n\nRedragon Olaf K648GG Mecánico RGB usa switches Red en un teclado de formato 100%.\n\nTiene distribución en español.\n\nMarca Redragon\n\nModelo Olaf K648GG Mecánico RGB\n\nTipo de teclado Mecánico\n\nTamaño 100%\n\nIdioma Español\n\nTipo de switch Red\n\nTipo de conector USB\n\nInalámbrico No\n\nColor de la retroiluminación RGB\n\nCompatibilidad Pc",
+   "caracteristicas": {
+    "Garantía": "6 meses",
+    "Compatibilidad": "Pc",
+    "Tipo de switch": "Red",
+    "Operación": "Lineal",
+    "Fuerza": "45 g",
+    "Punto de acción": "2 mm",
+    "Distancia total": "4 mm",
+    "IVA": "10.5%",
+    "Inalámbrico": "No",
+    "Color del teclado": "Negro",
+    "Color de la retroiluminación": "RGB",
+    "Tipo de conector": "USB",
+    "Dimensiones": "356 x 198 x 39 mm",
+    "Largo del Cable": "2",
+    "Tipo de teclado": "Mecánico",
+    "Idioma": "Español",
+    "Tamaño": "100%",
+    "Reposa muñecas": "Sí",
+    "Resistente a salpicaduras": "No",
+    "Antighosting": "Sí",
+    "Rollover": "si"
+   },
+   "precio_desde": 69999.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/161524/16603-producto-1.jpg.jpg?v=638754826703830000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/161525/91521-producto-5.jpg.jpg?v=638754826704130000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/161526/77566-producto-2.jpg.jpg?v=638754826704130000"
+   ],
+   "variantes": [
+    {
+     "sku": "6950376717337",
+     "opciones": {
+      "stockensucursal": "0"
+     },
+     "precio": 69999.0,
+     "precio_anterior": 103500.0,
+     "disponible": true,
+     "preorden": false,
+     "stock": 100,
+     "url": "https://www.diamondcomputacion.com.ar/teclado-redragon-olaf-k648gg-rgb/p?skuId=1363"
     }
    ]
   },
@@ -1810,61 +1865,6 @@
    ]
   },
   {
-   "titulo": "Teclado Redragon Olaf K648GG Mecánico RGB",
-   "url": "https://www.diamondcomputacion.com.ar/teclado-redragon-olaf-k648gg-rgb/p",
-   "marca": "Redragon",
-   "categorias": [
-    "Perifericos",
-    "Teclados"
-   ],
-   "descripcion": "Cargá números y trabajá con planillas con el Redragon Olaf K648GG Mecánico RGB. Tiene formato completo y conserva el teclado numérico. Usa switches Red.\n\nRedragon Olaf K648GG Mecánico RGB usa switches Red en un teclado de formato 100%.\n\nTiene distribución en español.\n\nMarca Redragon\n\nModelo Olaf K648GG Mecánico RGB\n\nTipo de teclado Mecánico\n\nTamaño 100%\n\nIdioma Español\n\nTipo de switch Red\n\nTipo de conector USB\n\nInalámbrico No\n\nColor de la retroiluminación RGB\n\nCompatibilidad Pc",
-   "caracteristicas": {
-    "Garantía": "6 meses",
-    "Compatibilidad": "Pc",
-    "Tipo de switch": "Red",
-    "Operación": "Lineal",
-    "Fuerza": "45 g",
-    "Punto de acción": "2 mm",
-    "Distancia total": "4 mm",
-    "IVA": "10.5%",
-    "Inalámbrico": "No",
-    "Color del teclado": "Negro",
-    "Color de la retroiluminación": "RGB",
-    "Tipo de conector": "USB",
-    "Dimensiones": "356 x 198 x 39 mm",
-    "Largo del Cable": "2",
-    "Tipo de teclado": "Mecánico",
-    "Idioma": "Español",
-    "Tamaño": "100%",
-    "Reposa muñecas": "Sí",
-    "Resistente a salpicaduras": "No",
-    "Antighosting": "Sí",
-    "Rollover": "si"
-   },
-   "precio_desde": 69999.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/161524/16603-producto-1.jpg.jpg?v=638754826703830000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/161525/91521-producto-5.jpg.jpg?v=638754826704130000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/161526/77566-producto-2.jpg.jpg?v=638754826704130000"
-   ],
-   "variantes": [
-    {
-     "sku": "6950376717337",
-     "opciones": {
-      "stockensucursal": "0"
-     },
-     "precio": 69999.0,
-     "precio_anterior": 103500.0,
-     "disponible": true,
-     "preorden": false,
-     "stock": 100,
-     "url": "https://www.diamondcomputacion.com.ar/teclado-redragon-olaf-k648gg-rgb/p?skuId=1363"
-    }
-   ]
-  },
-  {
    "titulo": "Monitor LG 24MS500 24\" FHD 100Hz",
    "url": "https://www.diamondcomputacion.com.ar/monitor-24-lg-led-24ms500-borderless-100hz/p",
    "marca": "LG",
@@ -2288,6 +2288,50 @@
      "preorden": false,
      "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/ssd-kingston-a400-sata/p?skuId=34"
+    }
+   ]
+  },
+  {
+   "titulo": "Tablet 10\" Coopers CP20 Pro Android 15 18GB 128GB",
+   "url": "https://www.diamondcomputacion.com.ar/tablet-10-pulgadas-coopers-cp20-pro-android-15-18gb-128gb/p",
+   "marca": "Coopers",
+   "categorias": [
+    "Tablets y Digitalizadoras",
+    "Tablets"
+   ],
+   "descripcion": "La Coopers CP20 Pro viene con teclado y mouse para escribir un trabajo práctico o responder correos desde la tablet. También incluye lápiz táctil para tomar apuntes y una funda para llevarla en la mochila.\n\nSu pantalla IPS de 10,1 pulgadas te da espacio para leer un PDF o seguir una clase en video. Con 128 GB de almacenamiento interno, podés guardar tus aplicaciones y descargar archivos para tenerlos a mano.\n\nModelo Coopers CP20 Pro\n\nPantalla IPS táctil de 10,1 pulgadas, resolución 1280 × 800\n\nSistema operativo Android 15\n\nMemoria 4 GB de RAM física y hasta 14 GB de memoria virtual\n\nAlmacenamiento 128 GB, ampliable con microSD\n\nIncluye Teclado, mouse, lápiz táctil, funda y cable USB-C",
+   "caracteristicas": {
+    "Almacenamiento (GB)": "128",
+    "Capacidad nominal de batería (mAh)": "6000",
+    "Conectividad móvil": "Sin conectividad móvil",
+    "Estándar Wi-Fi": "Wi-Fi 5",
+    "Expansión por tarjeta": "Sí",
+    "Lápices compatibles": "Si",
+    "Lápiz incluido": "Sí",
+    "Modelo de procesador": "Quad-core a 2,0 GHz",
+    "RAM (GB)": "4",
+    "Resolución de pantalla": "1280 × 800",
+    "Sistema operativo": "Android",
+    "Tamaño de pantalla (pulgadas)": "10.1",
+    "stockensucursal": "0",
+    "IVA": "10.5%"
+   },
+   "precio_desde": 267200.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/170312/79657_1.png?v=639313192216530000"
+   ],
+   "variantes": [
+    {
+     "sku": "79657",
+     "opciones": {},
+     "precio": 267200.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 100,
+     "url": "https://www.diamondcomputacion.com.ar/tablet-10-pulgadas-coopers-cp20-pro-android-15-18gb-128gb/p?skuId=3716"
     }
    ]
   },
@@ -2794,6 +2838,99 @@
      "preorden": false,
      "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/impresora-3d-bambu-lab-a1-mini-combo/p?skuId=2916"
+    }
+   ]
+  },
+  {
+   "titulo": "Mouse Gamer Redragon M607 Griffin",
+   "url": "https://www.diamondcomputacion.com.ar/mouse-gamer-redragon-m607-griffin/p",
+   "marca": "Redragon",
+   "categorias": [
+    "Perifericos",
+    "Mouse"
+   ],
+   "descripcion": "Redragon M607 Griffin usa un sensor pixart p3212 óptico.\n\nMarca Redragon\n\nModelo M607 Griffin\n\nTipo de mouse Gamer\n\nSensor Pixart P3212 óptico\n\nInalámbrico No\n\nLongitud del cable 1.8 m\n\nVariantes\n\nColores · Blanco, Negro",
+   "caracteristicas": {
+    "Tipo de mouse": "Gamer",
+    "Inalámbrico": "No",
+    "Sensor": "Pixart P3212 óptico",
+    "Tasa de sondeo": "125 Hz / 1000 Hz",
+    "Longitud del cable": "1.8 m",
+    "IVA": "10.5",
+    "Tamaño": "12.7 x 8.1 x 4.1 cm",
+    "Peso": "107 g"
+   },
+   "precio_desde": 24900.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/165909/1698937906_m607w1-3a55007692708cd04716323284312107-640-0.jpg?v=639039230516700000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/165910/1002_1988409546.jpg?v=639039230517170000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/165911/24066.jpg?v=639039230517330000"
+   ],
+   "variantes": [
+    {
+     "sku": "48775996",
+     "opciones": {
+      "Color": "Blanco",
+      "stockensucursal": "0"
+     },
+     "precio": 27700.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 1,
+     "url": "https://www.diamondcomputacion.com.ar/mouse-gamer-redragon-m607-griffin/p?skuId=2507"
+    },
+    {
+     "sku": "21312",
+     "opciones": {
+      "Color": "Negro",
+      "stockensucursal": "0"
+     },
+     "precio": 24900.0,
+     "precio_anterior": null,
+     "disponible": false,
+     "preorden": false,
+     "stock": 0,
+     "url": "https://www.diamondcomputacion.com.ar/mouse-gamer-redragon-m607-griffin/p?skuId=2894"
+    }
+   ]
+  },
+  {
+   "titulo": "Monitor MSI MAG 244F 24\" 200Hz",
+   "url": "https://www.diamondcomputacion.com.ar/monitor-24-msi-mag-244f-200hz/p",
+   "marca": "MSI",
+   "categorias": [
+    "Monitores",
+    "Monitores Gamer"
+   ],
+   "descripcion": "Seguí movimientos rápidos durante una partida con el MSI MAG 244F. Su pantalla llega a 200 Hz.\n\nMSI MAG 244F ofrece una pantalla de 24\".\n\nLa frecuencia de actualización es 200 Hz.\n\nMarca MSI\n\nModelo MAG 244F\n\nPulgadas 24 pulgadas\n\nTasa de refresco 200 Hz",
+   "caracteristicas": {
+    "Tasa de refresco": "200 Hz",
+    "IVA": "21%",
+    "Pulgadas": "24 pulgadas"
+   },
+   "precio_desde": 248800.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/166658/product_1739252456712e8f76abc1a0fc261745dbe13dac2b.jpg?v=639063402387170000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/166659/product_1739252459a231494cda732eb9257164b9ab7f80c2.jpg?v=639063402387630000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/166660/product_17392524560ca639b9c6df4984cdd8e5f75f2e81db.jpg?v=639063402387630000"
+   ],
+   "variantes": [
+    {
+     "sku": "824142389119",
+     "opciones": {
+      "stockensucursal": "0"
+     },
+     "precio": 248800.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 10,
+     "url": "https://www.diamondcomputacion.com.ar/monitor-24-msi-mag-244f-200hz/p?skuId=2701"
     }
    ]
   },
@@ -11473,50 +11610,6 @@
    ]
   },
   {
-   "titulo": "Tablet 10\" Coopers CP20 Pro Android 15 18GB 128GB",
-   "url": "https://www.diamondcomputacion.com.ar/tablet-10-pulgadas-coopers-cp20-pro-android-15-18gb-128gb/p",
-   "marca": "Coopers",
-   "categorias": [
-    "Tablets y Digitalizadoras",
-    "Tablets"
-   ],
-   "descripcion": "La Coopers CP20 Pro viene con teclado y mouse para escribir un trabajo práctico o responder correos desde la tablet. También incluye lápiz táctil para tomar apuntes y una funda para llevarla en la mochila.\n\nSu pantalla IPS de 10,1 pulgadas te da espacio para leer un PDF o seguir una clase en video. Con 128 GB de almacenamiento interno, podés guardar tus aplicaciones y descargar archivos para tenerlos a mano.\n\nModelo Coopers CP20 Pro\n\nPantalla IPS táctil de 10,1 pulgadas, resolución 1280 × 800\n\nSistema operativo Android 15\n\nMemoria 4 GB de RAM física y hasta 14 GB de memoria virtual\n\nAlmacenamiento 128 GB, ampliable con microSD\n\nIncluye Teclado, mouse, lápiz táctil, funda y cable USB-C",
-   "caracteristicas": {
-    "Almacenamiento (GB)": "128",
-    "Capacidad nominal de batería (mAh)": "6000",
-    "Conectividad móvil": "Sin conectividad móvil",
-    "Estándar Wi-Fi": "Wi-Fi 5",
-    "Expansión por tarjeta": "Sí",
-    "Lápices compatibles": "Si",
-    "Lápiz incluido": "Sí",
-    "Modelo de procesador": "Quad-core a 2,0 GHz",
-    "RAM (GB)": "4",
-    "Resolución de pantalla": "1280 × 800",
-    "Sistema operativo": "Android",
-    "Tamaño de pantalla (pulgadas)": "10.1",
-    "stockensucursal": "0",
-    "IVA": "10.5%"
-   },
-   "precio_desde": 267200.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/170312/79657_1.png?v=639313192216530000"
-   ],
-   "variantes": [
-    {
-     "sku": "79657",
-     "opciones": {},
-     "precio": 267200.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 100,
-     "url": "https://www.diamondcomputacion.com.ar/tablet-10-pulgadas-coopers-cp20-pro-android-15-18gb-128gb/p?skuId=3716"
-    }
-   ]
-  },
-  {
    "titulo": "Ram 16GB DDR5 5600MHZ Wicgtyp CL46 Silver C/disip",
    "url": "https://www.diamondcomputacion.com.ar/ram-16gb-ddr5-5600mhz-wicgtyp-cl46-silver-c-disip/p",
    "marca": "Genérico",
@@ -13963,7 +14056,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/gabinete-lnz-k11-frgb-blk/p?skuId=3627"
     }
    ]
@@ -18936,7 +19029,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/fuente-msi-a550bn-550w-80-bronze/p?skuId=3395"
     }
    ]
@@ -20851,7 +20944,7 @@
       "Color": "Amarillo",
       "stockensucursal": "0"
      },
-     "precio": 25900.0,
+     "precio": 27600.0,
      "precio_anterior": null,
      "disponible": false,
      "preorden": false,
@@ -24015,7 +24108,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/tp-link-deco-x10-mesh-ax1500-gigabit-pack-1/p?skuId=3187"
     }
    ]
@@ -29890,62 +29983,6 @@
    ]
   },
   {
-   "titulo": "Mouse Gamer Redragon M607 Griffin",
-   "url": "https://www.diamondcomputacion.com.ar/mouse-gamer-redragon-m607-griffin/p",
-   "marca": "Redragon",
-   "categorias": [
-    "Perifericos",
-    "Mouse"
-   ],
-   "descripcion": "Redragon M607 Griffin usa un sensor pixart p3212 óptico.\n\nMarca Redragon\n\nModelo M607 Griffin\n\nTipo de mouse Gamer\n\nSensor Pixart P3212 óptico\n\nInalámbrico No\n\nLongitud del cable 1.8 m\n\nVariantes\n\nColores · Blanco, Negro",
-   "caracteristicas": {
-    "Tipo de mouse": "Gamer",
-    "Inalámbrico": "No",
-    "Sensor": "Pixart P3212 óptico",
-    "Tasa de sondeo": "125 Hz / 1000 Hz",
-    "Longitud del cable": "1.8 m",
-    "IVA": "10.5",
-    "Tamaño": "12.7 x 8.1 x 4.1 cm",
-    "Peso": "107 g"
-   },
-   "precio_desde": 24900.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/165909/1698937906_m607w1-3a55007692708cd04716323284312107-640-0.jpg?v=639039230516700000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/165910/1002_1988409546.jpg?v=639039230517170000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/165911/24066.jpg?v=639039230517330000"
-   ],
-   "variantes": [
-    {
-     "sku": "48775996",
-     "opciones": {
-      "Color": "Blanco",
-      "stockensucursal": "0"
-     },
-     "precio": 27700.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://www.diamondcomputacion.com.ar/mouse-gamer-redragon-m607-griffin/p?skuId=2507"
-    },
-    {
-     "sku": "21312",
-     "opciones": {
-      "Color": "Negro",
-      "stockensucursal": "0"
-     },
-     "precio": 24900.0,
-     "precio_anterior": null,
-     "disponible": false,
-     "preorden": false,
-     "stock": 0,
-     "url": "https://www.diamondcomputacion.com.ar/mouse-gamer-redragon-m607-griffin/p?skuId=2894"
-    }
-   ]
-  },
-  {
    "titulo": "Mouse Gamer Netmak NM-Expert",
    "url": "https://www.diamondcomputacion.com.ar/mouse-gamer-netmak-nm-expert/p",
    "marca": "Netmak",
@@ -32806,7 +32843,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 99999,
      "url": "https://www.diamondcomputacion.com.ar/mochila-156-x-tech-xtb-221-gris/p?skuId=2720"
     }
    ]
@@ -33093,43 +33130,6 @@
      "preorden": false,
      "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/monitor-24-teros-te-2402s-curvo-va-fhd/p?skuId=2703"
-    }
-   ]
-  },
-  {
-   "titulo": "Monitor MSI MAG 244F 24\" 200Hz",
-   "url": "https://www.diamondcomputacion.com.ar/monitor-24-msi-mag-244f-200hz/p",
-   "marca": "MSI",
-   "categorias": [
-    "Monitores",
-    "Monitores Gamer"
-   ],
-   "descripcion": "Seguí movimientos rápidos durante una partida con el MSI MAG 244F. Su pantalla llega a 200 Hz.\n\nMSI MAG 244F ofrece una pantalla de 24\".\n\nLa frecuencia de actualización es 200 Hz.\n\nMarca MSI\n\nModelo MAG 244F\n\nPulgadas 24 pulgadas\n\nTasa de refresco 200 Hz",
-   "caracteristicas": {
-    "Tasa de refresco": "200 Hz",
-    "IVA": "21%",
-    "Pulgadas": "24 pulgadas"
-   },
-   "precio_desde": 248800.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/166658/product_1739252456712e8f76abc1a0fc261745dbe13dac2b.jpg?v=639063402387170000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/166659/product_1739252459a231494cda732eb9257164b9ab7f80c2.jpg?v=639063402387630000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/166660/product_17392524560ca639b9c6df4984cdd8e5f75f2e81db.jpg?v=639063402387630000"
-   ],
-   "variantes": [
-    {
-     "sku": "824142389119",
-     "opciones": {
-      "stockensucursal": "0"
-     },
-     "precio": 248800.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 10,
-     "url": "https://www.diamondcomputacion.com.ar/monitor-24-msi-mag-244f-200hz/p?skuId=2701"
     }
    ]
   },
@@ -37734,7 +37734,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/placa-de-red-d-link-pci-e-dwa-548-wifi4-n300-2-ant/p?skuId=2489"
     }
    ]
@@ -53227,7 +53227,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/impresora-hp-mf-580-smart-tank/p?skuId=1624"
     }
    ]
@@ -53546,7 +53546,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/router-tp-link-archer-ax53-ax3000-wir-dualband/p?skuId=1610"
     }
    ]
@@ -57456,7 +57456,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/kit-teclado-y-mouse-intco-bluetooth-rdkm-908-blanco/p?skuId=1322"
     }
    ]
@@ -58011,7 +58011,7 @@
     "Tipo de alimentación": "Cableada, USB",
     "Compatible con Windows": "Sí",
     "IVA": "21%",
-    "stockensucursal": "0",
+    "stockensucursal": "1",
     "Con sensor de movimiento": "No",
     "Con vibración": "Sí"
    },
@@ -62105,7 +62105,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/cartucho-alternativo-epson-t062-t063/p?skuId=862"
     }
    ]
@@ -64624,6 +64624,47 @@
    ]
   },
   {
+   "titulo": "Router TP-Link TL-WR841HP WiFi",
+   "url": "https://www.diamondcomputacion.com.ar/router-wifi-tp-link-tl-wr841hp/p",
+   "marca": "TP Link",
+   "categorias": [
+    "Conectividad",
+    "Routers"
+   ],
+   "descripcion": "TP Link TL-WR841HP. Es compatible con el estándar de red IEEE 802.11n, IEEE 802.11g, IEEE 802.11b.\n\nMarca TP Link\n\nModelo TL-WR841HP\n\nEstándares IEEE IEEE 802.11n, IEEE 802.11g, IEEE 802.11b\n\nFrecuencias 5 GHz\n\nTipo de frecuencia Banda simple\n\nCantidad de puertos LAN 4\n\nCantidad total de puertos 5\n\nAncho de banda 300 Mbps\n\nFunciones Router Wi-Fi",
+   "caracteristicas": {
+    "Frecuencias": "5 GHz",
+    "Ancho de banda": "300 Mbps",
+    "Estándares IEEE": "IEEE 802.11n, IEEE 802.11g, IEEE 802.11b",
+    "Cantidad de antenas externas": "2",
+    "Cantidad total de puertos": "5",
+    "Cantidad de puertos LAN": "4",
+    "Tipo de frecuencia": "Banda simple",
+    "IVA": "10.5%",
+    "stockensucursal": "0"
+   },
+   "precio_desde": 83700.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/158541/6935364070625_1.jpg?v=638162354273770000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/158542/6935364070625_2.jpg?v=638162354386130000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/158543/6935364070625_3.jpg?v=638162354500830000"
+   ],
+   "variantes": [
+    {
+     "sku": "6935364070625",
+     "opciones": {},
+     "precio": 83700.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 10,
+     "url": "https://www.diamondcomputacion.com.ar/router-wifi-tp-link-tl-wr841hp/p?skuId=684"
+    }
+   ]
+  },
+  {
    "titulo": "Mouse Gamer Logitech G203 Lightsync",
    "url": "https://www.diamondcomputacion.com.ar/mouse-gamer-logitech-g203-lightsync/p",
    "marca": "Logitech",
@@ -65694,7 +65735,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 99999,
      "url": "https://www.diamondcomputacion.com.ar/memoria-ram-ddr4-3200mhz-kingston/p?skuId=560"
     },
     {
@@ -66064,40 +66105,6 @@
      "preorden": false,
      "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/impresora-multifuncion-hp-smart-tank-750/p?skuId=493"
-    }
-   ]
-  },
-  {
-   "titulo": "Impresora HP Smart Tank 720 WiFi Multifunción",
-   "url": "https://www.diamondcomputacion.com.ar/impresora-multifuncion-hp-smart-tank-720/p",
-   "marca": "HP",
-   "categorias": [
-    "Impresoras",
-    "Sistema continuo"
-   ],
-   "descripcion": "Imprimí apuntes e informes de ambos lados sin dar vuelta las hojas a mano. La HP Smart Tank 720 ofrece impresión a doble faz automática.\n\nHP Smart Tank 720 imprime automáticamente a doble faz con un sistema de tanques recargables.\n\nReúne impresión, copia y escaneo en el mismo equipo. El Wi-Fi permite usarla desde una red local.\n\nMarca HP\n\nModelo Smart Tank 720\n\nTipo de conexión WiFi\n\nTecnología Tanque de tinta\n\nFunciones Impresión, copia y escaneo\n\nDúplex de impresión Automático\n\nConexión Wi-Fi",
-   "caracteristicas": {
-    "stockensucursal": "0",
-    "IVA": "21"
-   },
-   "precio_desde": 659972.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/157466/72064646_1.jpg?v=638069064384770000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/157467/72064646_2.jpg?v=639168718655630000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/157468/72064646_3.jpg?v=639168718655930000"
-   ],
-   "variantes": [
-    {
-     "sku": "72064646",
-     "opciones": {},
-     "precio": 659972.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 100,
-     "url": "https://www.diamondcomputacion.com.ar/impresora-multifuncion-hp-smart-tank-720/p?skuId=488"
     }
    ]
   },
