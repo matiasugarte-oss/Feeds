@@ -1,7 +1,7 @@
 {
  "tienda": "Rdargentina",
  "url": "https://www.rdargentina.com.ar",
- "generado": "2026-12-16T18:00:47+00:00",
+ "generado": "2026-12-16T19:10:43+00:00",
  "total": 369,
  "productos": [
   {
@@ -64,7 +64,7 @@
      "precio_anterior": 16900.0,
      "disponible": true,
      "preorden": false,
-     "stock": 608,
+     "stock": 607,
      "url": "https://www.rdargentina.com.ar/productos/bolsas-e-commerce-30x40-x100u-rd/?variant=1251719799"
     },
     {
@@ -179,7 +179,7 @@
      "precio_anterior": 32900.0,
      "disponible": true,
      "preorden": false,
-     "stock": 809,
+     "stock": 808,
      "url": "https://www.rdargentina.com.ar/productos/tijera-sastre-modista-elegante-gold-rose-26cm-fsqks/"
     }
    ]
@@ -893,7 +893,7 @@
      "precio_anterior": 9900.0,
      "disponible": true,
      "preorden": false,
-     "stock": 2343,
+     "stock": 2342,
      "url": "https://www.rdargentina.com.ar/productos/racionador-dispensador-de-cinta-mesa-pesado-chico-rd-z799g/?variant=1598417771"
     }
    ]
@@ -1215,7 +1215,7 @@
      "precio_anterior": 44000.0,
      "disponible": true,
      "preorden": false,
-     "stock": 29,
+     "stock": 28,
      "url": "https://www.rdargentina.com.ar/productos/bobina-rollo-p-laminadora-32-mic-330-mm-x-150-mts-brillante/"
     }
    ]
@@ -1346,7 +1346,7 @@
      "precio_anterior": 9500.0,
      "disponible": true,
      "preorden": false,
-     "stock": 3791,
+     "stock": 3788,
      "url": "https://www.rdargentina.com.ar/productos/tijera-profesional-multiuso-rd-21cm-acero-inoxidable-y-mango-ergonomico-buz47/?variant=1582523515"
     }
    ]
@@ -1391,7 +1391,7 @@
      "precio_anterior": 9900.0,
      "disponible": true,
      "preorden": false,
-     "stock": 1683,
+     "stock": 1682,
      "url": "https://www.rdargentina.com.ar/productos/tijera-multiuso-escolar-comercio-profesional-rd-19-5cm-1bfp6/?variant=1598174737"
     },
     {
@@ -2304,49 +2304,76 @@
    ]
   },
   {
-   "titulo": "Sillón de Oficina Charles Bajo RD",
+   "titulo": "Error - 404",
    "url": "https://www.rdargentina.com.ar/productos/sillon-de-oficina-charles-bajo-rd/",
    "marca": "Rdargentina",
-   "categorias": [
-    "RD Chairs",
-    "Sillas de Oficina"
-   ],
-   "descripcion": "Somos RD Latam Producto: Sillón Ejecutivo Gerencial Silla Charles Oficina Escritorio Este sillón ejecutivo destaca por su diseño elegante y funcionalidades q...",
+   "categorias": [],
+   "descripcion": "",
    "caracteristicas": {},
-   "precio_desde": 244000.0,
+   "precio_desde": 15900.0,
    "moneda": "ARS",
    "disponible": true,
-   "imagenes": [
-    "https://acdn-us.mitiendanube.com/stores/006/387/875/products/00-charles_bajo_negro__bg_neutro-babf327855e831f82f17641824504922-1024-1024.webp",
-    "https://acdn-us.mitiendanube.com/stores/006/387/875/products/00-charles_bajo_blanco__bg_neutro-a70a988ddc4305dd5a17641824735238-1024-1024.webp",
-    "https://acdn-us.mitiendanube.com/stores/006/387/875/products/01-charles_bajo_negro__caracteristicas-d2d908ff6980c5808917641824502907-1024-1024.webp"
-   ],
+   "imagenes": [],
    "variantes": [
     {
-     "sku": "RDAR-SILL-CHBA",
+     "sku": "NM-E30404N",
      "opciones": {
-      "Color": "Negro",
-      "Material del tapizado": "Cuero sintético"
+      "Color": "NEGRA"
      },
-     "precio": 244000.0,
-     "precio_anterior": 284000.0,
-     "disponible": false,
-     "preorden": false,
-     "stock": 0,
-     "url": "https://www.rdargentina.com.ar/productos/sillon-de-oficina-charles-bajo-rd/?variant=1246051603"
-    },
-    {
-     "sku": "RDAR-SILL-CHBA",
-     "opciones": {
-      "Color": "Blanco",
-      "Material del tapizado": "Cuero sintético"
-     },
-     "precio": 244000.0,
-     "precio_anterior": 284000.0,
+     "precio": 15900.0,
+     "precio_anterior": 16900.0,
      "disponible": true,
      "preorden": false,
-     "stock": 3,
-     "url": "https://www.rdargentina.com.ar/productos/sillon-de-oficina-charles-bajo-rd/?variant=1247881297"
+     "stock": 607,
+     "url": "https://www.rdargentina.com.ar/productos/sillon-de-oficina-charles-bajo-rd/?variant=1251719799"
+    },
+    {
+     "sku": "NM-E30404R",
+     "opciones": {
+      "Color": "Rosa"
+     },
+     "precio": 19900.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 194,
+     "url": "https://www.rdargentina.com.ar/productos/sillon-de-oficina-charles-bajo-rd/?variant=1251719808"
+    },
+    {
+     "sku": "NM-E30404V",
+     "opciones": {
+      "Color": "Violeta"
+     },
+     "precio": 19900.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 386,
+     "url": "https://www.rdargentina.com.ar/productos/sillon-de-oficina-charles-bajo-rd/?variant=1251719812"
+    },
+    {
+     "sku": "NM-E30404B",
+     "opciones": {
+      "Color": "BLANCA"
+     },
+     "precio": 19900.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 641,
+     "url": "https://www.rdargentina.com.ar/productos/sillon-de-oficina-charles-bajo-rd/?variant=1251719795"
+    },
+    {
+     "sku": "NM-E30404C",
+     "opciones": {
+      "Color": "Celeste"
+     },
+     "precio": 19900.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 390,
+     "url": "https://www.rdargentina.com.ar/productos/sillon-de-oficina-charles-bajo-rd/?variant=1251719803"
     }
    ]
   },
@@ -2552,7 +2579,7 @@
      "precio_anterior": 35900.0,
      "disponible": true,
      "preorden": false,
-     "stock": 851,
+     "stock": 850,
      "url": "https://www.rdargentina.com.ar/productos/tabla-a2-45x60cm-regla-60cm-cutter-alma-metal/?variant=1270834773"
     },
     {
@@ -2564,7 +2591,7 @@
      "precio_anterior": 35900.0,
      "disponible": true,
      "preorden": false,
-     "stock": 851,
+     "stock": 850,
      "url": "https://www.rdargentina.com.ar/productos/tabla-a2-45x60cm-regla-60cm-cutter-alma-metal/?variant=1270834779"
     },
     {
@@ -2576,7 +2603,7 @@
      "precio_anterior": 35900.0,
      "disponible": true,
      "preorden": false,
-     "stock": 851,
+     "stock": 850,
      "url": "https://www.rdargentina.com.ar/productos/tabla-a2-45x60cm-regla-60cm-cutter-alma-metal/?variant=1270834783"
     },
     {
@@ -2900,7 +2927,7 @@
      "precio_anterior": 79000.0,
      "disponible": true,
      "preorden": false,
-     "stock": 526,
+     "stock": 525,
      "url": "https://www.rdargentina.com.ar/productos/tabla-a1-60x90cm-regla-bisturi-10-navajas-su80l/?variant=1296377954"
     },
     {
@@ -3648,7 +3675,7 @@
      "precio_anterior": 53000.0,
      "disponible": true,
      "preorden": false,
-     "stock": 609,
+     "stock": 607,
      "url": "https://www.rdargentina.com.ar/productos/tabla-corte-a2-45x60cm-regla-metalica-cutter-rotativo-cutter-bisturi-rd/?variant=1265746536"
     },
     {
@@ -3672,7 +3699,7 @@
      "precio_anterior": 53000.0,
      "disponible": true,
      "preorden": false,
-     "stock": 609,
+     "stock": 607,
      "url": "https://www.rdargentina.com.ar/productos/tabla-corte-a2-45x60cm-regla-metalica-cutter-rotativo-cutter-bisturi-rd/?variant=1265746541"
     },
     {
@@ -4261,7 +4288,7 @@
      "precio_anterior": 77000.0,
      "disponible": true,
      "preorden": false,
-     "stock": 526,
+     "stock": 525,
      "url": "https://www.rdargentina.com.ar/productos/tabla-corte-a1-60x90cm-cutter-alma-metal-regla-metalica/?variant=1270856252"
     },
     {
@@ -4329,7 +4356,7 @@
      "precio_anterior": 58900.0,
      "disponible": true,
      "preorden": false,
-     "stock": 808,
+     "stock": 806,
      "url": "https://www.rdargentina.com.ar/productos/tabla-base-corte-a3-30x45cm-rotativo-c-rep-bisturi-c-rep-regla-acrilica-15x30cm-clips-u6tj1/?variant=1504554241"
     },
     {
@@ -4353,7 +4380,7 @@
      "precio_anterior": 58900.0,
      "disponible": true,
      "preorden": false,
-     "stock": 1603,
+     "stock": 1602,
      "url": "https://www.rdargentina.com.ar/productos/tabla-base-corte-a3-30x45cm-rotativo-c-rep-bisturi-c-rep-regla-acrilica-15x30cm-clips-u6tj1/?variant=1507435771"
     },
     {
@@ -4599,7 +4626,7 @@
      "precio_anterior": 67900.0,
      "disponible": true,
      "preorden": false,
-     "stock": 808,
+     "stock": 806,
      "url": "https://www.rdargentina.com.ar/productos/tabla-a4-22x30cm-bisturi-rotativo-regla-clips-tijera-modista-ce8yx/?variant=1600125984"
     }
    ]
@@ -4632,7 +4659,7 @@
      "precio_anterior": 3500.0,
      "disponible": true,
      "preorden": false,
-     "stock": 2974,
+     "stock": 2973,
      "url": "https://www.rdargentina.com.ar/productos/cortante-cutter-grande-rd-cks-con-alma-de-metal/?variant=1582205949"
     },
     {
@@ -5235,7 +5262,7 @@
      "precio_anterior": 8950.0,
      "disponible": true,
      "preorden": false,
-     "stock": 1302,
+     "stock": 1301,
      "url": "https://www.rdargentina.com.ar/productos/cortante-cutter-bisturi-10-navajas-de-repuesto-rd-diseno-aluminio/?variant=1432410687"
     },
     {
@@ -5247,7 +5274,7 @@
      "precio_anterior": 8950.0,
      "disponible": true,
      "preorden": false,
-     "stock": 3274,
+     "stock": 3273,
      "url": "https://www.rdargentina.com.ar/productos/cortante-cutter-bisturi-10-navajas-de-repuesto-rd-diseno-aluminio/?variant=1432410695"
     },
     {
@@ -5466,7 +5493,7 @@
      "precio_anterior": 8000.0,
      "disponible": true,
      "preorden": false,
-     "stock": 317,
+     "stock": 315,
      "url": "https://www.rdargentina.com.ar/productos/centimetro-plastico-flexible-costura-modista-x-1-unid-1mcis/"
     }
    ]
@@ -6414,7 +6441,7 @@
      "precio_anterior": 32000.0,
      "disponible": true,
      "preorden": false,
-     "stock": 1806,
+     "stock": 1805,
      "url": "https://www.rdargentina.com.ar/productos/base-tabla-tablero-de-corte-a2-medidas-60x45-cm/?variant=1246335844"
     },
     {
@@ -6564,7 +6591,7 @@
      "precio_anterior": 38000.0,
      "disponible": true,
      "preorden": false,
-     "stock": 808,
+     "stock": 806,
      "url": "https://www.rdargentina.com.ar/productos/tabla-corte-a2-45x60cm-cutter-rotativo-con-repuestos/?variant=1269687024"
     },
     {
@@ -6681,7 +6708,7 @@
      "precio_anterior": 235000.0,
      "disponible": true,
      "preorden": false,
-     "stock": 27,
+     "stock": 26,
      "url": "https://www.rdargentina.com.ar/productos/combo-plastificadora-dasa-lm-330-100-pouch-a3-1dqze/"
     }
    ]
@@ -6713,7 +6740,7 @@
      "precio_anterior": 93500.0,
      "disponible": true,
      "preorden": false,
-     "stock": 809,
+     "stock": 808,
      "url": "https://www.rdargentina.com.ar/productos/kit-sastrero-base-de-corte-a3-30x45cm-rd-rotativo-bisturi-regla-clips-tijera-20cm-tijera-26cm-8fmdu/?variant=1599996024"
     },
     {
@@ -6737,7 +6764,7 @@
      "precio_anterior": 93500.0,
      "disponible": true,
      "preorden": false,
-     "stock": 808,
+     "stock": 806,
      "url": "https://www.rdargentina.com.ar/productos/kit-sastrero-base-de-corte-a3-30x45cm-rd-rotativo-bisturi-regla-clips-tijera-20cm-tijera-26cm-8fmdu/?variant=1599996026"
     },
     {
@@ -6842,7 +6869,7 @@
      "precio_anterior": 6990.0,
      "disponible": true,
      "preorden": false,
-     "stock": 609,
+     "stock": 607,
      "url": "https://www.rdargentina.com.ar/productos/regla-metalica-40-cm-rd-medidas-de-presicion/"
     }
    ]
@@ -7202,7 +7229,7 @@
      "precio_anterior": 189900.0,
      "disponible": true,
      "preorden": false,
-     "stock": 452,
+     "stock": 451,
      "url": "https://www.rdargentina.com.ar/productos/envasadora-al-vacio-new-meals-3000-hogarena-bolsas-gofradas-28x40cm-x-50-unidades-1ktwi/"
     }
    ]
@@ -7264,7 +7291,7 @@
      "precio_anterior": 46900.0,
      "disponible": true,
      "preorden": false,
-     "stock": 851,
+     "stock": 850,
      "url": "https://www.rdargentina.com.ar/productos/tabla-corte-a3-30x45cm-tijera-regla-cutter-rotativo-con-repuestos/?variant=1271775921"
     },
     {
@@ -7276,7 +7303,7 @@
      "precio_anterior": 46900.0,
      "disponible": true,
      "preorden": false,
-     "stock": 851,
+     "stock": 850,
      "url": "https://www.rdargentina.com.ar/productos/tabla-corte-a3-30x45cm-tijera-regla-cutter-rotativo-con-repuestos/?variant=1271775926"
     },
     {
@@ -7288,7 +7315,7 @@
      "precio_anterior": 46900.0,
      "disponible": true,
      "preorden": false,
-     "stock": 808,
+     "stock": 806,
      "url": "https://www.rdargentina.com.ar/productos/tabla-corte-a3-30x45cm-tijera-regla-cutter-rotativo-con-repuestos/?variant=1271775930"
     },
     {
@@ -7572,7 +7599,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 452,
+     "stock": 451,
      "url": "https://www.rdargentina.com.ar/productos/bolsas-gofradas-envasadoras-al-vacio-28cmx40cm-new-meals-x50/"
     }
    ]
@@ -7818,7 +7845,7 @@
      "precio_anterior": 38000.0,
      "disponible": true,
      "preorden": false,
-     "stock": 609,
+     "stock": 607,
      "url": "https://www.rdargentina.com.ar/productos/combo-tabla-corte-a2-45x60cm-regla-metalica-cutter-bisturi-con-repuestos/?variant=1269008534"
     },
     {
@@ -7830,7 +7857,7 @@
      "precio_anterior": 38000.0,
      "disponible": true,
      "preorden": false,
-     "stock": 609,
+     "stock": 607,
      "url": "https://www.rdargentina.com.ar/productos/combo-tabla-corte-a2-45x60cm-regla-metalica-cutter-bisturi-con-repuestos/?variant=1269008537"
     },
     {
@@ -7842,7 +7869,7 @@
      "precio_anterior": 38000.0,
      "disponible": true,
      "preorden": false,
-     "stock": 609,
+     "stock": 607,
      "url": "https://www.rdargentina.com.ar/productos/combo-tabla-corte-a2-45x60cm-regla-metalica-cutter-bisturi-con-repuestos/?variant=1269008541"
     },
     {
@@ -8194,7 +8221,7 @@
      "precio_anterior": 23000.0,
      "disponible": true,
      "preorden": false,
-     "stock": 104,
+     "stock": 103,
      "url": "https://www.rdargentina.com.ar/productos/abrochadora-brazo-largo-para-revistas-1000-broches-24-6/"
     }
    ]
@@ -9216,7 +9243,7 @@
      "precio_anterior": 27900.0,
      "disponible": true,
      "preorden": false,
-     "stock": 3274,
+     "stock": 3272,
      "url": "https://www.rdargentina.com.ar/productos/tabla-de-corte-a3-30x45cm-rd-bisturi-con-10-navajas-repuesto/?variant=1295412829"
     },
     {
@@ -9228,7 +9255,7 @@
      "precio_anterior": 27900.0,
      "disponible": true,
      "preorden": false,
-     "stock": 1302,
+     "stock": 1301,
      "url": "https://www.rdargentina.com.ar/productos/tabla-de-corte-a3-30x45cm-rd-bisturi-con-10-navajas-repuesto/?variant=1295412833"
     },
     {
@@ -9240,7 +9267,7 @@
      "precio_anterior": 27900.0,
      "disponible": true,
      "preorden": false,
-     "stock": 1603,
+     "stock": 1602,
      "url": "https://www.rdargentina.com.ar/productos/tabla-de-corte-a3-30x45cm-rd-bisturi-con-10-navajas-repuesto/?variant=1295412836"
     },
     {
@@ -9252,7 +9279,7 @@
      "precio_anterior": 27900.0,
      "disponible": true,
      "preorden": false,
-     "stock": 1947,
+     "stock": 1946,
      "url": "https://www.rdargentina.com.ar/productos/tabla-de-corte-a3-30x45cm-rd-bisturi-con-10-navajas-repuesto/?variant=1382643145"
     }
    ]
@@ -9391,7 +9418,7 @@
      "precio_anterior": 49900.0,
      "disponible": true,
      "preorden": false,
-     "stock": 851,
+     "stock": 850,
      "url": "https://www.rdargentina.com.ar/productos/tabla-corte-a3-30x45cm-regla-tijera-abrochadora/?variant=1271802380"
     },
     {
@@ -9403,7 +9430,7 @@
      "precio_anterior": 49900.0,
      "disponible": true,
      "preorden": false,
-     "stock": 851,
+     "stock": 850,
      "url": "https://www.rdargentina.com.ar/productos/tabla-corte-a3-30x45cm-regla-tijera-abrochadora/?variant=1271802384"
     },
     {
@@ -9415,7 +9442,7 @@
      "precio_anterior": 49900.0,
      "disponible": true,
      "preorden": false,
-     "stock": 851,
+     "stock": 850,
      "url": "https://www.rdargentina.com.ar/productos/tabla-corte-a3-30x45cm-regla-tijera-abrochadora/?variant=1271802386"
     },
     {
@@ -9427,7 +9454,7 @@
      "precio_anterior": 49900.0,
      "disponible": true,
      "preorden": false,
-     "stock": 851,
+     "stock": 850,
      "url": "https://www.rdargentina.com.ar/productos/tabla-corte-a3-30x45cm-regla-tijera-abrochadora/?variant=1384691091"
     }
    ]
@@ -9780,7 +9807,7 @@
      "precio_anterior": 221000.0,
      "disponible": true,
      "preorden": false,
-     "stock": 21,
+     "stock": 20,
      "url": "https://www.rdargentina.com.ar/productos/silla-de-oficina-epic-rd/?variant=1247869570"
     },
     {
@@ -9965,7 +9992,7 @@
      "precio_anterior": 46000.0,
      "disponible": true,
      "preorden": false,
-     "stock": 1806,
+     "stock": 1805,
      "url": "https://www.rdargentina.com.ar/productos/tabla-corte-a2-45x60cm-rd-bisturi-con-3-navajas-repuesto/?variant=1295678360"
     },
     {
@@ -11825,7 +11852,7 @@
      "precio_anterior": 216000.0,
      "disponible": true,
      "preorden": false,
-     "stock": 27,
+     "stock": 26,
      "url": "https://www.rdargentina.com.ar/productos/plastificadora-laminadora-lm330-a3oficioa4-rollo-laminado/"
     }
    ]
@@ -12153,7 +12180,7 @@
      "precio_anterior": 18900.0,
      "disponible": true,
      "preorden": false,
-     "stock": 4602,
+     "stock": 4600,
      "url": "https://www.rdargentina.com.ar/productos/regla-acrilica-transparente-centimetros-angulos-15x30cm-rd-1dkm0/?variant=1511561713"
     },
     {
@@ -12346,7 +12373,7 @@
      "precio_anterior": 18900.0,
      "disponible": true,
      "preorden": false,
-     "stock": 561,
+     "stock": 560,
      "url": "https://www.rdargentina.com.ar/productos/set-tijeras-multiuso-profesional-19-5cm-x-3-unidades-1a4a1/?variant=1598240431"
     },
     {
@@ -12382,7 +12409,7 @@
      "precio_anterior": 18900.0,
      "disponible": true,
      "preorden": false,
-     "stock": 1683,
+     "stock": 1682,
      "url": "https://www.rdargentina.com.ar/productos/set-tijeras-multiuso-profesional-19-5cm-x-3-unidades-1a4a1/?variant=1598240437"
     }
    ]
@@ -12489,7 +12516,7 @@
      "precio_anterior": 42000.0,
      "disponible": true,
      "preorden": false,
-     "stock": 609,
+     "stock": 607,
      "url": "https://www.rdargentina.com.ar/productos/tabla-corte-a3-30x45cm-cutter-rotativo-cutter-bisturi-regla-metalica/?variant=1265835265"
     },
     {
@@ -12501,7 +12528,7 @@
      "precio_anterior": 42000.0,
      "disponible": true,
      "preorden": false,
-     "stock": 609,
+     "stock": 607,
      "url": "https://www.rdargentina.com.ar/productos/tabla-corte-a3-30x45cm-cutter-rotativo-cutter-bisturi-regla-metalica/?variant=1265835269"
     },
     {
@@ -12513,7 +12540,7 @@
      "precio_anterior": 42000.0,
      "disponible": true,
      "preorden": false,
-     "stock": 609,
+     "stock": 607,
      "url": "https://www.rdargentina.com.ar/productos/tabla-corte-a3-30x45cm-cutter-rotativo-cutter-bisturi-regla-metalica/?variant=1382643798"
     }
    ]
@@ -12682,7 +12709,7 @@
      "precio_anterior": 75900.0,
      "disponible": true,
      "preorden": false,
-     "stock": 608,
+     "stock": 607,
      "url": "https://www.rdargentina.com.ar/productos/kit-bolsas-e-commerce-paqueteria-medidas-variadas-x-500-unidades/?variant=1343060683"
     },
     {
@@ -12694,7 +12721,7 @@
      "precio_anterior": 75900.0,
      "disponible": true,
      "preorden": false,
-     "stock": 608,
+     "stock": 607,
      "url": "https://www.rdargentina.com.ar/productos/kit-bolsas-e-commerce-paqueteria-medidas-variadas-x-500-unidades/?variant=1343060685"
     },
     {
@@ -12706,7 +12733,7 @@
      "precio_anterior": 75900.0,
      "disponible": true,
      "preorden": false,
-     "stock": 304,
+     "stock": 303,
      "url": "https://www.rdargentina.com.ar/productos/kit-bolsas-e-commerce-paqueteria-medidas-variadas-x-500-unidades/?variant=1343060687"
     },
     {
@@ -12718,7 +12745,7 @@
      "precio_anterior": 75900.0,
      "disponible": true,
      "preorden": false,
-     "stock": 304,
+     "stock": 303,
      "url": "https://www.rdargentina.com.ar/productos/kit-bolsas-e-commerce-paqueteria-medidas-variadas-x-500-unidades/?variant=1343060690"
     },
     {
@@ -12730,7 +12757,7 @@
      "precio_anterior": 75900.0,
      "disponible": true,
      "preorden": false,
-     "stock": 304,
+     "stock": 303,
      "url": "https://www.rdargentina.com.ar/productos/kit-bolsas-e-commerce-paqueteria-medidas-variadas-x-500-unidades/?variant=1343060691"
     },
     {
@@ -12742,7 +12769,7 @@
      "precio_anterior": 75900.0,
      "disponible": true,
      "preorden": false,
-     "stock": 304,
+     "stock": 303,
      "url": "https://www.rdargentina.com.ar/productos/kit-bolsas-e-commerce-paqueteria-medidas-variadas-x-500-unidades/?variant=1343060692"
     },
     {
@@ -13051,7 +13078,7 @@
      "precio_anterior": 17900.0,
      "disponible": true,
      "preorden": false,
-     "stock": 1603,
+     "stock": 1602,
      "url": "https://www.rdargentina.com.ar/productos/tabla-base-de-corte-a3-30x45-cm-rd-reversible/?variant=1246310602"
     },
     {
@@ -13063,7 +13090,7 @@
      "precio_anterior": 17900.0,
      "disponible": true,
      "preorden": false,
-     "stock": 4381,
+     "stock": 4379,
      "url": "https://www.rdargentina.com.ar/productos/tabla-base-de-corte-a3-30x45-cm-rd-reversible/?variant=1246310605"
     },
     {
@@ -13075,7 +13102,7 @@
      "precio_anterior": 17900.0,
      "disponible": true,
      "preorden": false,
-     "stock": 1947,
+     "stock": 1946,
      "url": "https://www.rdargentina.com.ar/productos/tabla-base-de-corte-a3-30x45-cm-rd-reversible/?variant=1381594474"
     }
    ]
@@ -13120,7 +13147,7 @@
      "precio_anterior": 32000.0,
      "disponible": true,
      "preorden": false,
-     "stock": 102,
+     "stock": 101,
      "url": "https://www.rdargentina.com.ar/productos/cofre-simulado-libro-rd-27x20x68-cm-n3/?variant=1249792399"
     },
     {
@@ -13437,7 +13464,7 @@
      "precio_anterior": 72000.0,
      "disponible": true,
      "preorden": false,
-     "stock": 526,
+     "stock": 525,
      "url": "https://www.rdargentina.com.ar/productos/tabla-corte-a1-60x90cm-bisturi-con-10-navajas-de-repuesto-bio0j/?variant=1295690735"
     },
     {
@@ -13568,7 +13595,7 @@
      "precio_anterior": 29900.0,
      "disponible": true,
      "preorden": false,
-     "stock": 808,
+     "stock": 806,
      "url": "https://www.rdargentina.com.ar/productos/cutter-rotativo-rd-3-repuestos-cutter-bisturi-rd-10-repuestos-m7eln/?variant=1568225848"
     },
     {
@@ -14407,7 +14434,7 @@
      "precio_anterior": 67000.0,
      "disponible": true,
      "preorden": false,
-     "stock": 526,
+     "stock": 525,
      "url": "https://www.rdargentina.com.ar/productos/base-tabla-tablero-para-corte-a1-medidas-90x60-cm/?variant=1243216688"
     },
     {
@@ -14464,7 +14491,7 @@
      "precio_anterior": 18900.0,
      "disponible": true,
      "preorden": false,
-     "stock": 808,
+     "stock": 806,
      "url": "https://www.rdargentina.com.ar/productos/cutter-rotativo-rd-45mm-3-cuchillas-de-repuesto-19ols/?variant=1431124756"
     },
     {
@@ -15040,7 +15067,7 @@
      "precio_anterior": 185000.0,
      "disponible": true,
      "preorden": false,
-     "stock": 27,
+     "stock": 26,
      "url": "https://www.rdargentina.com.ar/productos/plastificadora-lm-330-das-a3-oficio/"
     }
    ]
@@ -15203,7 +15230,7 @@
      "precio_anterior": 31900.0,
      "disponible": true,
      "preorden": false,
-     "stock": 808,
+     "stock": 806,
      "url": "https://www.rdargentina.com.ar/productos/tabla-corte-a4-22x30cm-cutter-rotativo-rd-repuestos/?variant=1269773648"
     },
     {
@@ -16188,7 +16215,7 @@
      "precio_anterior": 52000.0,
      "disponible": true,
      "preorden": false,
-     "stock": 808,
+     "stock": 806,
      "url": "https://www.rdargentina.com.ar/productos/tabla-base-corte-a4-22x30cm-rotativo-c-rep-bisturi-c-rep-regla-15x30cm-clips-x-20-unid-ixr7f/?variant=1517997434"
     }
    ]
@@ -17532,7 +17559,7 @@
      "precio_anterior": 6900.0,
      "disponible": true,
      "preorden": false,
-     "stock": 851,
+     "stock": 850,
      "url": "https://www.rdargentina.com.ar/productos/regla-metalica-30-cm-rd-medidas-de-presicion/"
     }
    ]
@@ -18180,7 +18207,7 @@
      "precio_anterior": 49900.0,
      "disponible": true,
      "preorden": false,
-     "stock": 851,
+     "stock": 850,
      "url": "https://www.rdargentina.com.ar/productos/tabla-a4-22x30cm-regla-metalica-cutter-bisturi-c-repuestos-cutter-rotativo-c-repuestos/?variant=1265874125"
     },
     {
@@ -18204,7 +18231,7 @@
      "precio_anterior": 49900.0,
      "disponible": true,
      "preorden": false,
-     "stock": 808,
+     "stock": 806,
      "url": "https://www.rdargentina.com.ar/productos/tabla-a4-22x30cm-regla-metalica-cutter-bisturi-c-repuestos-cutter-rotativo-c-repuestos/?variant=1265874139"
     },
     {
@@ -18222,76 +18249,33 @@
    ]
   },
   {
-   "titulo": "Error - 404",
+   "titulo": "Selladora de Bolsas Friselina Metalica Dasa 20cm con Repuestos",
    "url": "https://www.rdargentina.com.ar/productos/selladora-de-bolsas-friselina-metalica-dasa-20cm-1e4gb/",
    "marca": "Rdargentina",
-   "categorias": [],
-   "descripcion": "",
+   "categorias": [
+    "RD Commerce",
+    "Selladoras de Bolsas"
+   ],
+   "descripcion": "Sellá Más, Más Rápido y con Calidad Profesional La Selladora de Bolsas DASA PRO Metálica de 20 cm es la herramienta ideal para emprendedores, comercios, ind...",
    "caracteristicas": {},
-   "precio_desde": 6900.0,
+   "precio_desde": 56900.0,
    "moneda": "ARS",
    "disponible": true,
-   "imagenes": [],
+   "imagenes": [
+    "https://acdn-us.mitiendanube.com/stores/006/387/875/products/d_nq_np_2x_889992-mla104692532306_012026-f-53df19c303fee9ada717812076324757-1024-1024.webp",
+    "https://acdn-us.mitiendanube.com/stores/006/387/875/products/selladora-dasa-metalica-e6fedf3920c8945def17812076324055-1024-1024.webp",
+    "https://acdn-us.mitiendanube.com/stores/006/387/875/products/selladora-metalica-20cm-591eec50465a4f798517812076324139-1024-1024.webp"
+   ],
    "variantes": [
     {
-     "sku": "NM-E20324B",
-     "opciones": {
-      "Color": "BLANCAS"
-     },
-     "precio": 8900.0,
-     "precio_anterior": 12000.0,
+     "sku": "DAAR-SELLMETAL-20",
+     "opciones": {},
+     "precio": 56900.0,
+     "precio_anterior": 69900.0,
      "disponible": true,
      "preorden": false,
-     "stock": 747,
-     "url": "https://www.rdargentina.com.ar/productos/selladora-de-bolsas-friselina-metalica-dasa-20cm-1e4gb/?variant=1251719645"
-    },
-    {
-     "sku": "NM-E20324N",
-     "opciones": {
-      "Color": "NEGRAS"
-     },
-     "precio": 6900.0,
-     "precio_anterior": 12000.0,
-     "disponible": true,
-     "preorden": false,
-     "stock": 634,
-     "url": "https://www.rdargentina.com.ar/productos/selladora-de-bolsas-friselina-metalica-dasa-20cm-1e4gb/?variant=1251719651"
-    },
-    {
-     "sku": "NM-E20324R",
-     "opciones": {
-      "Color": "ROSAS"
-     },
-     "precio": 8900.0,
-     "precio_anterior": 12000.0,
-     "disponible": true,
-     "preorden": false,
-     "stock": 735,
-     "url": "https://www.rdargentina.com.ar/productos/selladora-de-bolsas-friselina-metalica-dasa-20cm-1e4gb/?variant=1251719655"
-    },
-    {
-     "sku": "NM-E20324C",
-     "opciones": {
-      "Color": "CELESTES"
-     },
-     "precio": 8900.0,
-     "precio_anterior": 12000.0,
-     "disponible": true,
-     "preorden": false,
-     "stock": 743,
-     "url": "https://www.rdargentina.com.ar/productos/selladora-de-bolsas-friselina-metalica-dasa-20cm-1e4gb/?variant=1251719658"
-    },
-    {
-     "sku": "NM-E20324V",
-     "opciones": {
-      "Color": "VIOLETAS"
-     },
-     "precio": 8900.0,
-     "precio_anterior": 12000.0,
-     "disponible": true,
-     "preorden": false,
-     "stock": 527,
-     "url": "https://www.rdargentina.com.ar/productos/selladora-de-bolsas-friselina-metalica-dasa-20cm-1e4gb/?variant=1251719662"
+     "stock": 1,
+     "url": "https://www.rdargentina.com.ar/productos/selladora-de-bolsas-friselina-metalica-dasa-20cm-1e4gb/"
     }
    ]
   },
@@ -18322,7 +18306,7 @@
      "precio_anterior": 99500.0,
      "disponible": true,
      "preorden": false,
-     "stock": 609,
+     "stock": 607,
      "url": "https://www.rdargentina.com.ar/productos/tabla-de-corte-a2-45x60cm-rd-regla-40cm-bisturi-rotativo-clips-cuchillas-surtidas-6uqgv/?variant=1599917659"
     },
     {
@@ -18346,7 +18330,7 @@
      "precio_anterior": 99500.0,
      "disponible": true,
      "preorden": false,
-     "stock": 609,
+     "stock": 607,
      "url": "https://www.rdargentina.com.ar/productos/tabla-de-corte-a2-45x60cm-rd-regla-40cm-bisturi-rotativo-clips-cuchillas-surtidas-6uqgv/?variant=1599917662"
     },
     {
@@ -18780,7 +18764,7 @@
      "precio_anterior": 299000.0,
      "disponible": true,
      "preorden": false,
-     "stock": 21,
+     "stock": 20,
      "url": "https://www.rdargentina.com.ar/productos/kit-especial-silla-oficina-epic-organizador-de-escritorio-completo-o3io8/?variant=1623361045"
     },
     {
@@ -18973,7 +18957,7 @@
      "precio_anterior": 27900.0,
      "disponible": true,
      "preorden": false,
-     "stock": 851,
+     "stock": 850,
      "url": "https://www.rdargentina.com.ar/productos/tabla-corte-a3-30x45cm-cutter-alma-metal-regla-metalica-rd/?variant=1270741189"
     },
     {
@@ -18985,7 +18969,7 @@
      "precio_anterior": 27900.0,
      "disponible": true,
      "preorden": false,
-     "stock": 851,
+     "stock": 850,
      "url": "https://www.rdargentina.com.ar/productos/tabla-corte-a3-30x45cm-cutter-alma-metal-regla-metalica-rd/?variant=1270741197"
     },
     {
@@ -18997,7 +18981,7 @@
      "precio_anterior": 27900.0,
      "disponible": true,
      "preorden": false,
-     "stock": 851,
+     "stock": 850,
      "url": "https://www.rdargentina.com.ar/productos/tabla-corte-a3-30x45cm-cutter-alma-metal-regla-metalica-rd/?variant=1270741202"
     },
     {
@@ -19009,7 +18993,7 @@
      "precio_anterior": 27900.0,
      "disponible": true,
      "preorden": false,
-     "stock": 851,
+     "stock": 850,
      "url": "https://www.rdargentina.com.ar/productos/tabla-corte-a3-30x45cm-cutter-alma-metal-regla-metalica-rd/?variant=1384238296"
     }
    ]
@@ -19377,7 +19361,7 @@
      "precio_anterior": 65000.0,
      "disponible": true,
      "preorden": false,
-     "stock": 808,
+     "stock": 806,
      "url": "https://www.rdargentina.com.ar/productos/tabla-base-corte-a2-45x60cm-rotativo-c-3rep-bisturi-c-10rep-regla-acrilica-15x30cm-clips-x-20unid-17k66/?variant=1507856951"
     },
     {
@@ -20102,7 +20086,7 @@
      "precio_anterior": 0.0,
      "disponible": true,
      "preorden": false,
-     "stock": 608,
+     "stock": 607,
      "url": "https://www.rdargentina.com.ar/productos/kit-de-embalaje-rd-de-racionador-embalar-con-6-cintas-transparentes-100-bolsas-e-commerce-mjsr8/?variant=1470046327"
     },
     {
@@ -20590,7 +20574,7 @@
      "precio_anterior": 31900.0,
      "disponible": true,
      "preorden": false,
-     "stock": 609,
+     "stock": 607,
      "url": "https://www.rdargentina.com.ar/productos/combo-tabla-corte-a3-30x45cm-regla-metalica-cutter-bisturi-con-repuestos/?variant=1269039449"
     },
     {
@@ -20602,7 +20586,7 @@
      "precio_anterior": 31900.0,
      "disponible": true,
      "preorden": false,
-     "stock": 609,
+     "stock": 607,
      "url": "https://www.rdargentina.com.ar/productos/combo-tabla-corte-a3-30x45cm-regla-metalica-cutter-bisturi-con-repuestos/?variant=1269039458"
     },
     {
@@ -20614,7 +20598,7 @@
      "precio_anterior": 31900.0,
      "disponible": true,
      "preorden": false,
-     "stock": 609,
+     "stock": 607,
      "url": "https://www.rdargentina.com.ar/productos/combo-tabla-corte-a3-30x45cm-regla-metalica-cutter-bisturi-con-repuestos/?variant=1269039467"
     },
     {
@@ -20626,7 +20610,7 @@
      "precio_anterior": 31900.0,
      "disponible": true,
      "preorden": false,
-     "stock": 609,
+     "stock": 607,
      "url": "https://www.rdargentina.com.ar/productos/combo-tabla-corte-a3-30x45cm-regla-metalica-cutter-bisturi-con-repuestos/?variant=1382643545"
     }
    ]
@@ -20801,7 +20785,7 @@
      "precio_anterior": 390000.0,
      "disponible": true,
      "preorden": false,
-     "stock": 302,
+     "stock": 300,
      "url": "https://www.rdargentina.com.ar/productos/caja-fuerte-rd-50x34x31cm/?variant=1249865933"
     },
     {
@@ -21340,7 +21324,7 @@
      "precio_anterior": 28500.0,
      "disponible": true,
      "preorden": false,
-     "stock": 1558,
+     "stock": 1557,
      "url": "https://www.rdargentina.com.ar/productos/racionador-cinta-embalar-reforzado-rd-6-cintas-transparentes-xug0h/?variant=1456414619"
     }
    ]
@@ -21478,7 +21462,7 @@
      "precio_anterior": 590000.0,
      "disponible": true,
      "preorden": false,
-     "stock": 93,
+     "stock": 92,
      "url": "https://www.rdargentina.com.ar/productos/silla-oficina-diseno-elegante-gerencial-madera-ecocuero-rd-x39p8/"
     }
    ]
@@ -21523,7 +21507,7 @@
      "precio_anterior": 31900.0,
      "disponible": true,
      "preorden": false,
-     "stock": 1603,
+     "stock": 1602,
      "url": "https://www.rdargentina.com.ar/productos/tabla-corte-a3-30x45cm-cutter-rotativo-rd-con-repuestos/?variant=1269727356"
     },
     {
@@ -21535,7 +21519,7 @@
      "precio_anterior": 31900.0,
      "disponible": true,
      "preorden": false,
-     "stock": 808,
+     "stock": 806,
      "url": "https://www.rdargentina.com.ar/productos/tabla-corte-a3-30x45cm-cutter-rotativo-rd-con-repuestos/?variant=1269727362"
     },
     {
@@ -22010,7 +21994,7 @@
      "precio_anterior": 23000.0,
      "disponible": true,
      "preorden": false,
-     "stock": 1558,
+     "stock": 1557,
      "url": "https://www.rdargentina.com.ar/productos/racionador-porta-cinta-maquina-embalar-reforzado/?variant=1248967043"
     },
     {
@@ -22662,7 +22646,7 @@
      "precio_anterior": 25000.0,
      "disponible": true,
      "preorden": false,
-     "stock": 851,
+     "stock": 850,
      "url": "https://www.rdargentina.com.ar/productos/combo-tabla-corte-a4-22x30cm-regla-metalica-cutter-bisturi-con-repuesto/?variant=1269112906"
     },
     {
@@ -22674,7 +22658,7 @@
      "precio_anterior": 25000.0,
      "disponible": true,
      "preorden": false,
-     "stock": 851,
+     "stock": 850,
      "url": "https://www.rdargentina.com.ar/productos/combo-tabla-corte-a4-22x30cm-regla-metalica-cutter-bisturi-con-repuesto/?variant=1269112912"
     },
     {
@@ -22686,7 +22670,7 @@
      "precio_anterior": 25000.0,
      "disponible": true,
      "preorden": false,
-     "stock": 851,
+     "stock": 850,
      "url": "https://www.rdargentina.com.ar/productos/combo-tabla-corte-a4-22x30cm-regla-metalica-cutter-bisturi-con-repuesto/?variant=1269112916"
     },
     {
@@ -23084,7 +23068,7 @@
      "precio_anterior": 280000.0,
      "disponible": true,
      "preorden": false,
-     "stock": 21,
+     "stock": 20,
      "url": "https://www.rdargentina.com.ar/productos/combo-setup-ergonomico-silla-de-oficina-mesh-basculante-elevador-organizador-monitor-dual-6v00b/?variant=1579803286"
     },
     {
