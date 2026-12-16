@@ -1,8 +1,8 @@
 {
  "tienda": "Diamond Computacion",
  "url": "https://www.diamondcomputacion.com.ar",
- "generado": "2026-12-16T05:03:40+00:00",
- "total": 1518,
+ "generado": "2026-12-16T06:03:10+00:00",
+ "total": 1529,
  "productos": [
   {
    "titulo": "Carry Disk Netmak NM-CASEAL 2.5\" SATA",
@@ -7550,52 +7550,39 @@
    ]
   },
   {
-   "titulo": "Auricular Gamer VSG Singularity Z",
-   "url": "https://www.diamondcomputacion.com.ar/auricular-gamer-vsg-singularity-z/p",
-   "marca": "VSG",
+   "titulo": "Gabinete Performance KITX3 Mate 500W con Teclado y Mouse",
+   "url": "https://www.diamondcomputacion.com.ar/gabinete-performance-kitx3-mate-500w-teclado-mouse/p",
+   "marca": "Genérico",
    "categorias": [
-    "Perifericos",
-    "Auriculares"
+    "Componentes de PC",
+    "Gabinetes"
    ],
-   "descripcion": "Auricular gamer VSG Singularity Z con sonido estéreo, micrófono desmontable y conexión analógica de 3,5 mm para jugar y comunicarte con dispositivos compatibles.\n\nSistema estéreo de 53 mm con diseño circumaural cerrado.\n\nMicrófono omnidireccional desmontable y control de volumen y silencio en el cable.\n\nConexión de 3,5 mm para computadoras, consolas y móviles compatibles.",
+   "descripcion": "Kit de gabinete Performance para una PC Micro-ATX, con fuente de 500 W, teclado y mouse incluidos para armar un equipo de escritorio.\n\nGabinete de escritorio compatible con placas Micro-ATX.\n\nFuente ATX PS3 de 500 W, teclado y mouse incluidos.\n\nDos puertos USB 2.0 y conexión de audio en el frente.",
    "caracteristicas": {
-    "Marca": "VSG",
-    "Modelo": "Singularity Z",
-    "Driver": "53 mm",
-    "Forma": "Circumaural",
-    "Frecuencia": "20 Hz – 20 kHz",
-    "Sensibilidad": "116 dB SPL",
-    "T.H.D": "4 %",
-    "Marco": "ABS y metal",
-    "Almohadillas": "Cuero de proteína y espuma",
-    "Impedancia": "64 Ω",
-    "IVA": "21%",
-    "stockensucursal": "0",
-    "Inalámbrico": "No",
-    "Bluetooth": "No",
-    "Peso": "318 g",
-    "Compatibilidad": "PC, PS4, Xbox One, Switch y móviles",
-    "Elemento": "Condensador desmontable",
-    "Patron Polar": "Omnidireccional"
+    "IVA": "10.5%",
+    "stockensucursal": "1",
+    "Tamaño de mother": "Micro-ATX",
+    "Fuente": "ATX PS3 de 500 W incluida",
+    "Puertos I/O": "2 USB 2.0 y audio frontal"
    },
-   "precio_desde": 33500.0,
+   "precio_desde": 42100.0,
    "moneda": "ARS",
-   "disponible": false,
+   "disponible": true,
    "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/170864/sku3912foto01.png?v=639324225865830000"
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/170769/sku3860foto01.png?v=639324202524030000"
    ],
    "variantes": [
     {
-     "sku": "7453048706954",
+     "sku": "215458",
      "opciones": {
       "Color": "Negro"
      },
-     "precio": 33500.0,
+     "precio": 42100.0,
      "precio_anterior": null,
-     "disponible": false,
+     "disponible": true,
      "preorden": false,
-     "stock": 0,
-     "url": "https://www.diamondcomputacion.com.ar/auricular-gamer-vsg-singularity-z/p?skuId=3912"
+     "stock": 1,
+     "url": "https://www.diamondcomputacion.com.ar/gabinete-performance-kitx3-mate-500w-teclado-mouse/p?skuId=3860"
     }
    ]
   },
@@ -11283,6 +11270,39 @@
    ]
   },
   {
+   "titulo": "Toner Alternativo HP CF381A Cian",
+   "url": "https://www.diamondcomputacion.com.ar/toner-alternativo-hp-cf381a-cian/p",
+   "marca": "Genérico",
+   "categorias": [
+    "Insumos Alternativos",
+    "Toners Alternativos"
+   ],
+   "descripcion": "Reponé el cian de tu impresora HP con este tóner alternativo CF381A. Verificá esa referencia en el consumible anterior o en el manual de la impresora.\n\nTipo Tóner alternativo\n\nReferencia compatible HP 312A CF381A\n\nColor Cian",
+   "caracteristicas": {
+    "stockensucursal": "1",
+    "IVA": "21%",
+    "Compatible con": "HP"
+   },
+   "precio_desde": 71300.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/170416/351130_1.png?v=639319977867600000"
+   ],
+   "variantes": [
+    {
+     "sku": "351130",
+     "opciones": {},
+     "precio": 71300.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 1,
+     "url": "https://www.diamondcomputacion.com.ar/toner-alternativo-hp-cf381a-cian/p?skuId=3727"
+    }
+   ]
+  },
+  {
    "titulo": "Toner Alternativo HP 125 Amarillo CB542A",
    "url": "https://www.diamondcomputacion.com.ar/toner-alternativo-hp-125-amarillo-cb542a/p",
    "marca": "Genérico",
@@ -14023,7 +14043,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/gabinete-lnz-k11-frgb-blk/p?skuId=3627"
     }
    ]
@@ -15438,6 +15458,44 @@
      "preorden": false,
      "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/webcam-redragon-gw911-4k/p?skuId=3500"
+    }
+   ]
+  },
+  {
+   "titulo": "Webcam Netmak NM-WEB05 1080p",
+   "url": "https://www.diamondcomputacion.com.ar/webcam-netmak-nm-web05-1080p/p",
+   "marca": "Netmak",
+   "categorias": [
+    "Perifericos",
+    "Webcam"
+   ],
+   "descripcion": "Netmak NM-WEB05. Se conecta mediante USB.\n\nMarca Netmak\n\nModelo NM-WEB05\n\nTipo de conexión USB\n\nCon micrófono Sí",
+   "caracteristicas": {
+    "Marca": "Netmak",
+    "Modelo": "NM-WEB05",
+    "IVA": "21%",
+    "stockensucursal": "1",
+    "Con micrófono": "Sí",
+    "Tipo de conexión": "USB"
+   },
+   "precio_desde": 19700.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169691/55108045foto01.png?v=639281811447670000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169692/55108045foto02.png?v=639281811450300000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169693/55108045foto03.png?v=639281811453300000"
+   ],
+   "variantes": [
+    {
+     "sku": "55108045",
+     "opciones": {},
+     "precio": 19700.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 1,
+     "url": "https://www.diamondcomputacion.com.ar/webcam-netmak-nm-web05-1080p/p?skuId=3499"
     }
    ]
   },
@@ -24854,6 +24912,42 @@
    ]
   },
   {
+   "titulo": "Auricular Genius HS-M905BT BT Black",
+   "url": "https://www.diamondcomputacion.com.ar/auricular-genius-hs-m905bt-bt-black/p",
+   "marca": "Genius",
+   "categorias": [
+    "Accesorios Celulares",
+    "Auriculares"
+   ],
+   "descripcion": "Genius HS-M905BT es un par de auriculares Bluetooth true wireless que ofrece hasta cuatro horas de música continua.\n\nPermite atender llamadas desde los auriculares y guardarlos en su estuche entre usos.\n\nMarca Genius\n\nModelo HS-M905BT\n\nInalámbrico Sí\n\nFormato True wireless\n\nConexión Bluetooth\n\nAutonomía Hasta 4 h de música continua",
+   "caracteristicas": {
+    "IVA": "10.5",
+    "Inalámbrico": "Sí"
+   },
+   "precio_desde": 17000.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/168584/PIC_2025010359_ee6517551.png?v=639195586778000000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/168585/PIC_2025010359_ff9df2681.png?v=639195586778330000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/168586/PIC_2025010359_3bb9d6560.png?v=639195586778330000"
+   ],
+   "variantes": [
+    {
+     "sku": "4710268260752",
+     "opciones": {
+      "stockensucursal": "0"
+     },
+     "precio": 17000.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 1,
+     "url": "https://www.diamondcomputacion.com.ar/auricular-genius-hs-m905bt-bt-black/p?skuId=3134"
+    }
+   ]
+  },
+  {
    "titulo": "Pila recargable AA 2700mAh Noga x2",
    "url": "https://www.diamondcomputacion.com.ar/pila-recargable-aa-2700mah-noga-x2/p",
    "marca": "Noga",
@@ -31078,52 +31172,6 @@
    ]
   },
   {
-   "titulo": "Escritorio Gamer Raptor Glow Station SE RGB",
-   "url": "https://www.diamondcomputacion.com.ar/escritorio-gamer-raptor-glow-station-se-rgb/p",
-   "marca": "Raptor",
-   "categorias": [
-    "Sillas y Escritorios",
-    "Escritorios"
-   ],
-   "descripcion": "Escritorio Gamer Raptor Glow Station SE RGB. La superficie o estructura usa madera mdf. Mide 120 x 60 x 75 cm.\n\nMarca Raptor\n\nMedidas 120 x 60 x 75 cm\n\nMaterial de la tapa Madera MDF\n\nMaterial de la estructura Metal\n\nPasacables Sí\n\nRegulación de altura No\n\nSoporte para monitor No",
-   "caracteristicas": {
-    "Tipo de escritorio": "Gamer",
-    "Material de la tapa": "Madera MDF",
-    "Material de la estructura": "Metal",
-    "Color": "Negro",
-    "Medidas": "120 x 60 x 75 cm",
-    "Peso": "15 kg",
-    "IVA": "21%",
-    "Pasacables": "Sí",
-    "Soporte para monitor": "No",
-    "Soporte para CPU": "No",
-    "Gancho para auriculares": "Sí",
-    "Iluminación RGB": "Sí",
-    "Regulación de altura": "No",
-    "stockensucursal": "0"
-   },
-   "precio_desde": 158900.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167076/0000000000418176000351252RAP-ESC-SE-RGB-005---1-.jpg?v=639172308177670000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167077/0000000000418176000251252RAP-ESC-SE-RGB-005---2-.jpg?v=639172308178030000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167078/0000000000418176000151251RAP-ESC-SE-RGB-005---3-.jpg?v=639172308178070000"
-   ],
-   "variantes": [
-    {
-     "sku": "418176",
-     "opciones": {},
-     "precio": 158900.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 10,
-     "url": "https://www.diamondcomputacion.com.ar/escritorio-gamer-raptor-glow-station-se-rgb/p?skuId=2812"
-    }
-   ]
-  },
-  {
    "titulo": "Placa de video MSI GeForce RTX 5050 Ventus 2X OC 8GB",
    "url": "https://www.diamondcomputacion.com.ar/placa-de-video-msi-rtx-5050-ventus-2x-oc-8g/p",
    "marca": "MSI",
@@ -31164,6 +31212,52 @@
      "preorden": false,
      "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/placa-de-video-msi-rtx-5050-ventus-2x-oc-8g/p?skuId=2810"
+    }
+   ]
+  },
+  {
+   "titulo": "Escritorio Gamer Raptor Glow Station SE RGB",
+   "url": "https://www.diamondcomputacion.com.ar/escritorio-gamer-raptor-glow-station-se-rgb/p",
+   "marca": "Raptor",
+   "categorias": [
+    "Sillas y Escritorios",
+    "Escritorios"
+   ],
+   "descripcion": "Escritorio Gamer Raptor Glow Station SE RGB. La superficie o estructura usa madera mdf. Mide 120 x 60 x 75 cm.\n\nMarca Raptor\n\nMedidas 120 x 60 x 75 cm\n\nMaterial de la tapa Madera MDF\n\nMaterial de la estructura Metal\n\nPasacables Sí\n\nRegulación de altura No\n\nSoporte para monitor No",
+   "caracteristicas": {
+    "Tipo de escritorio": "Gamer",
+    "Material de la tapa": "Madera MDF",
+    "Material de la estructura": "Metal",
+    "Color": "Negro",
+    "Medidas": "120 x 60 x 75 cm",
+    "Peso": "15 kg",
+    "IVA": "21%",
+    "Pasacables": "Sí",
+    "Soporte para monitor": "No",
+    "Soporte para CPU": "No",
+    "Gancho para auriculares": "Sí",
+    "Iluminación RGB": "Sí",
+    "Regulación de altura": "No",
+    "stockensucursal": "0"
+   },
+   "precio_desde": 149100.0,
+   "moneda": "ARS",
+   "disponible": false,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167076/0000000000418176000351252RAP-ESC-SE-RGB-005---1-.jpg?v=639172308177670000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167077/0000000000418176000251252RAP-ESC-SE-RGB-005---2-.jpg?v=639172308178030000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167078/0000000000418176000151251RAP-ESC-SE-RGB-005---3-.jpg?v=639172308178070000"
+   ],
+   "variantes": [
+    {
+     "sku": "418176",
+     "opciones": {},
+     "precio": 149100.0,
+     "precio_anterior": null,
+     "disponible": false,
+     "preorden": false,
+     "stock": 0,
+     "url": "https://www.diamondcomputacion.com.ar/escritorio-gamer-raptor-glow-station-se-rgb/p?skuId=2812"
     }
    ]
   },
@@ -31334,52 +31428,6 @@
      "preorden": false,
      "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/placa-de-video-msi-gt1030-4g-lp-ddr4-oc/p?skuId=2804"
-    }
-   ]
-  },
-  {
-   "titulo": "Escritorio Gamer Raptor Glow Station RGB",
-   "url": "https://www.diamondcomputacion.com.ar/escritorio-gamer-raptor-glow-station-rgb/p",
-   "marca": "Raptor",
-   "categorias": [
-    "Sillas y Escritorios",
-    "Escritorios"
-   ],
-   "descripcion": "Escritorio Gamer Raptor Glow Station RGB. La superficie o estructura usa madera mdf. Mide 120 x 60 x 75 cm.\n\nMarca Raptor\n\nMedidas 120 x 60 x 75 cm\n\nMaterial de la tapa Madera MDF\n\nMaterial de la estructura Metal\n\nPasacables Sí\n\nRegulación de altura No\n\nSoporte para monitor No",
-   "caracteristicas": {
-    "Tipo de escritorio": "Gamer",
-    "Material de la tapa": "Madera MDF",
-    "Material de la estructura": "Metal",
-    "Color": "Negro",
-    "Medidas": "120 x 60 x 75 cm",
-    "Peso": "15 kg",
-    "IVA": "21%",
-    "Pasacables": "Sí",
-    "Soporte para monitor": "No",
-    "Soporte para CPU": "No",
-    "Gancho para auriculares": "Sí",
-    "Iluminación RGB": "Sí",
-    "Regulación de altura": "No",
-    "stockensucursal": "0"
-   },
-   "precio_desde": 425500.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167079/000000000041817753015RAP-ESC-SE-RGB-005---1-.jpg?v=639172309276970000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167080/0000000000418177000253100RAP-ESC-SE-RGB-005---3-.jpg?v=639172309276970000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167081/0000000000418177000353100RAP-ESC-SE-RGB-005---2-.jpg?v=639172309276970000"
-   ],
-   "variantes": [
-    {
-     "sku": "418177",
-     "opciones": {},
-     "precio": 425500.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 10,
-     "url": "https://www.diamondcomputacion.com.ar/escritorio-gamer-raptor-glow-station-rgb/p?skuId=2803"
     }
    ]
   },
@@ -33004,6 +33052,52 @@
      "preorden": false,
      "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/gabinete-sentey-k20-6250-sf-max-3fan-rgb/p?skuId=2710"
+    }
+   ]
+  },
+  {
+   "titulo": "Escritorio Gamer Raptor Glow Station RGB",
+   "url": "https://www.diamondcomputacion.com.ar/escritorio-gamer-raptor-glow-station-rgb/p",
+   "marca": "Raptor",
+   "categorias": [
+    "Sillas y Escritorios",
+    "Escritorios"
+   ],
+   "descripcion": "Escritorio Gamer Raptor Glow Station RGB. La superficie o estructura usa madera mdf. Mide 120 x 60 x 75 cm.\n\nMarca Raptor\n\nMedidas 120 x 60 x 75 cm\n\nMaterial de la tapa Madera MDF\n\nMaterial de la estructura Metal\n\nPasacables Sí\n\nRegulación de altura No\n\nSoporte para monitor No",
+   "caracteristicas": {
+    "Tipo de escritorio": "Gamer",
+    "Material de la tapa": "Madera MDF",
+    "Material de la estructura": "Metal",
+    "Color": "Negro",
+    "Medidas": "120 x 60 x 75 cm",
+    "Peso": "15 kg",
+    "IVA": "21%",
+    "Pasacables": "Sí",
+    "Soporte para monitor": "No",
+    "Soporte para CPU": "No",
+    "Gancho para auriculares": "Sí",
+    "Iluminación RGB": "Sí",
+    "Regulación de altura": "No",
+    "stockensucursal": "0"
+   },
+   "precio_desde": 418600.0,
+   "moneda": "ARS",
+   "disponible": false,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167079/000000000041817753015RAP-ESC-SE-RGB-005---1-.jpg?v=639172309276970000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167080/0000000000418177000253100RAP-ESC-SE-RGB-005---3-.jpg?v=639172309276970000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167081/0000000000418177000353100RAP-ESC-SE-RGB-005---2-.jpg?v=639172309276970000"
+   ],
+   "variantes": [
+    {
+     "sku": "418177",
+     "opciones": {},
+     "precio": 418600.0,
+     "precio_anterior": null,
+     "disponible": false,
+     "preorden": false,
+     "stock": 0,
+     "url": "https://www.diamondcomputacion.com.ar/escritorio-gamer-raptor-glow-station-rgb/p?skuId=2803"
     }
    ]
   },
@@ -34874,6 +34968,48 @@
      "preorden": false,
      "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/cable-usb-tipo-c-a-hdmi-18m-netmak-nm-tch2/p?skuId=2624"
+    }
+   ]
+  },
+  {
+   "titulo": "Cargador Celular Netmak 65W con Cable",
+   "url": "https://www.diamondcomputacion.com.ar/cargador-celular-netmak-nm-cp42-triple-65w-ccable/p",
+   "marca": "Netmak",
+   "categorias": [
+    "Accesorios Celulares",
+    "Cargadores",
+    "Cargadores"
+   ],
+   "descripcion": "Cargador Celular Netmak 65W con Cable. Los datos eléctricos de esta versión son 65.\n\nMarca Netmak\n\nPotencia total (W) 65\n\nPotencia por puerto (W) USB-C 1: 65 USB-C 2: 20 USB (QC 3.0): 30\n\nProtocolos de carga USB Power Delivery, Qualcomm Quick Charge\n\nTensión de entrada (V) 100 - 240 V AC\n\nCable incluido Sí\n\nPotencia 65 W\n\nPotencia 65W",
+   "caracteristicas": {
+    "Cable incluido": "Sí",
+    "Cantidad por tipo de salida": "USB-C: 2\nUSB: 1",
+    "Conectores del cable incluido": "USB-C",
+    "Potencia por puerto (W)": "USB-C 1: 65\nUSB-C 2: 20\nUSB (QC 3.0): 30",
+    "Potencia total (W)": "65",
+    "Protocolos de carga": "USB Power Delivery, Qualcomm Quick Charge",
+    "Tensión de entrada (V)": "100 - 240 V AC",
+    "IVA": "21%"
+   },
+   "precio_desde": 22000.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/166318/4242548_2.png?v=639046975296000000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/166319/4242548_1.png?v=639046975296300000"
+   ],
+   "variantes": [
+    {
+     "sku": "4242548",
+     "opciones": {
+      "stockensucursal": "0"
+     },
+     "precio": 22000.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 100,
+     "url": "https://www.diamondcomputacion.com.ar/cargador-celular-netmak-nm-cp42-triple-65w-ccable/p?skuId=2623"
     }
    ]
   },
@@ -47957,6 +48093,136 @@
    ]
   },
   {
+   "titulo": "Fuente Gigabyte 850W GP-UD850GM PG5 80+ Gold",
+   "url": "https://www.diamondcomputacion.com.ar/fuente-gigabyte-850w-80-plus-gold-gp-ud850gm-pg5/p",
+   "marca": "Gigabyte",
+   "categorias": [
+    "Componentes de PC",
+    "Fuentes"
+   ],
+   "descripcion": "Gigabyte GP-UD850GM PG5 80+ Gold es una fuente de alimentación de 850 W para PC de escritorio.\n\nCuenta con certificación 80 PLUS Gold. Sus conectores incluyen 1× 24-pin ATX, 2× 8-pin CPU, 4× 6+2-pin PCI-E, 1× 16-pin PCIe 5.0, 8× SATA, 3× Molex.\n\nMarca Gigabyte\n\nModelo GP-UD850GM PG5 80+ Gold\n\nPotencia 850 W\n\nCertificación 80 PLUS Gold\n\nVersión ATX ATX v2.31\n\nConectores 1× 24-pin ATX, 2× 8-pin CPU, 4× 6+2-pin PCI-E, 1× 16-pin PCIe 5.0, 8× SATA, 3× Molex\n\nProtecciones OVP, OPP, SCP, OCP, UVP, OTP\n\nTamaño del ventilador 120 mm\n\nVariantes\n\nColores · Blanco, Negro",
+   "caracteristicas": {
+    "Watts": "850 W",
+    "Certificación": "80 PLUS Gold",
+    "Atx Versión": "ATX v2.31",
+    "Dimensiones": "150 x 140 x 86 mm",
+    "IVA": "21",
+    "Tamaño del ventilador": "120 mm",
+    "Salida máxima": "850W",
+    "Protecciones": "OVP, OPP, SCP, OCP, UVP, OTP",
+    "Regulaciones": "Cumple con estándares Intel ATX",
+    "Conectores": "1× 24-pin ATX, 2× 8-pin CPU, 4× 6+2-pin PCI-E, 1× 16-pin PCIe 5.0, 8× SATA, 3× Molex"
+   },
+   "precio_desde": 209300.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/161665/UD850GM-PG5W-07.png.png?v=639168697339000000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/161666/UD850GM-PG5W-04.png.png?v=639168697339000000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/161667/UD850GM-PG5W-05.png.png?v=639168697339170000"
+   ],
+   "variantes": [
+    {
+     "sku": "4719331553494",
+     "opciones": {
+      "Color": "Blanco",
+      "stockensucursal": "0"
+     },
+     "precio": 222800.0,
+     "precio_anterior": null,
+     "disponible": false,
+     "preorden": false,
+     "stock": 0,
+     "url": "https://www.diamondcomputacion.com.ar/fuente-gigabyte-850w-80-plus-gold-gp-ud850gm-pg5/p?skuId=1390"
+    },
+    {
+     "sku": "4719331553197",
+     "opciones": {
+      "Color": "Negro",
+      "stockensucursal": "0"
+     },
+     "precio": 209300.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 100,
+     "url": "https://www.diamondcomputacion.com.ar/fuente-gigabyte-850w-80-plus-gold-gp-ud850gm-pg5/p?skuId=1986"
+    }
+   ]
+  },
+  {
+   "titulo": "Mouse Pad Raptor Ultra Glide L 450x400x3mm",
+   "url": "https://www.diamondcomputacion.com.ar/pad-mouse-raptor-ultra-glide-l/p",
+   "marca": "Raptor",
+   "categorias": [
+    "Perifericos",
+    "Mouse pad"
+   ],
+   "descripcion": "Dale al mouse una superficie propia con el Raptor Ultra Glide L 450x400x3 mm. Mide 45 x 40 x 0,3 cm y está hecho de Tela / Goma.\n\nLa superficie o estructura usa tela / goma.\n\nMarca Raptor\n\nModelo Ultra Glide L 450x400x3mm\n\nTamaño L\n\nMedidas 45 x 40 x 0,3 cm\n\nMaterial Tela / Goma",
+   "caracteristicas": {
+    "Categoría de tamaño": "L",
+    "Marca": "Raptor",
+    "Material": "Tela / Goma",
+    "Tamaño": "L",
+    "Medidas": "45 x 40 x 0,3 cm",
+    "IVA": "21%"
+   },
+   "precio_desde": 8100.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/164112/0000000000417331405980417329-1--1-.jpg?v=639045963469930000"
+   ],
+   "variantes": [
+    {
+     "sku": "417331",
+     "opciones": {
+      "stockensucursal": "0"
+     },
+     "precio": 8100.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 100,
+     "url": "https://www.diamondcomputacion.com.ar/pad-mouse-raptor-ultra-glide-l/p?skuId=1985"
+    }
+   ]
+  },
+  {
+   "titulo": "Pasta térmica Raptor Ice",
+   "url": "https://www.diamondcomputacion.com.ar/pasta-termica-raptor-ice-conductividad-8-3wm-k/p",
+   "marca": "Raptor",
+   "categorias": [
+    "Mantenimiento",
+    "Pastas Termicas"
+   ],
+   "descripcion": "Raptor Ice es un compuesto térmico para reducir la resistencia térmica entre el chip y la base del disipador.\n\nEl fabricante especifica para esta pasta una impedancia térmica inferior a 0,0014 °C·in²/W.\n\nMarca Raptor\n\nModelo Ice\n\nTipo Pasta térmica\n\nImpedancia térmica Menor a 0,0014 °C·in²/W",
+   "caracteristicas": {
+    "stockensucursal": "0",
+    "IVA": "21%"
+   },
+   "precio_desde": 10400.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/164105/0000000000417305000322689417305---3-.png?v=639148862062830000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/164106/0000000000417305000222689417305---4-.png?v=639148862062830000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/164107/000000000041730558298417305---1-.png?v=639148862063130000"
+   ],
+   "variantes": [
+    {
+     "sku": "417305",
+     "opciones": {},
+     "precio": 10400.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 100,
+     "url": "https://www.diamondcomputacion.com.ar/pasta-termica-raptor-ice-conductividad-8-3wm-k/p?skuId=1983"
+    }
+   ]
+  },
+  {
    "titulo": "Cooler Gabinete Raptor Frost Slim Ring - 120mm ARGB Black",
    "url": "https://www.diamondcomputacion.com.ar/cooler-raptor-frost-slim-ring-120mm-pwm-argb-black/p",
    "marca": "Raptor",
@@ -49384,7 +49650,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/mouse-genius-nx-7015-inalambrico/p?skuId=1922"
     },
     {
@@ -54363,7 +54629,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 99999,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/pendrive-hiksemi-m200r/p?skuId=3362"
     },
     {
@@ -55048,6 +55314,115 @@
      "preorden": false,
      "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/gabinete-aureox-skoll-arx200g/p?skuId=1459"
+    }
+   ]
+  },
+  {
+   "titulo": "Gabinete Sentey 6110-SF H11 5F FRGB",
+   "url": "https://www.diamondcomputacion.com.ar/gabinete-sentey-6110-sf-h11-5f-frgb/p",
+   "marca": "Sentey",
+   "categorias": [
+    "Componentes de PC",
+    "Gabinetes"
+   ],
+   "descripcion": "Armá tu PC en el Sentey 6110-SF H11 5F FRGB. El gabinete admite placas madre Mini-ITX y Micro-ATX.\n\nAdmite placas de video de hasta 280 mm y disipadores de hasta 165 mm. El gabinete incluye puertos 1 x USB 3.0, 2 x USB 2.0, 1 x conector de audio.\n\nMarca Sentey\n\nModelo 6110-SF H11 5F FRGB\n\nFormato de placa madre admitido Mini-ITX y Micro-ATX\n\nLargo máximo de placa de video 280 mm\n\nAltura máxima de disipador 165 mm\n\nPuertos del gabinete 1 x USB 3.0, 2 x USB 2.0, 1 x conector de audio\n\nRadiadores compatibles Superior: hasta 240 mm\n\nFuente incluida No\n\nVariantes\n\nColores · Negro, Blanco",
+   "caracteristicas": {
+    "Puertos de expansión": "4",
+    "Material": "Acero / Vidrio templado",
+    "Dimensiones": "380 mm x 195 mm x 285 mm",
+    "IVA": "10.5",
+    "Tamaño de mother": "Mini-ITX y Micro-ATX",
+    "Espacio de GPU": "280 mm",
+    "Espacio de CPU": "165 mm",
+    "Cooler de aire": "165 mm",
+    "Refrigeración Liquida": "Superior: hasta 240 mm",
+    "Fuente": "No",
+    "Bahía 3.5\"": "1",
+    "Bahía 2.5\"": "1",
+    "Puertos I/O": "1 x USB 3.0,  2 x USB 2.0,  1 x conector de audio"
+   },
+   "precio_desde": 67800.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/162000/IMG_1_H11B_2550x1620.jpg.jpg?v=638803353492130000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/162001/IMG_2_H11B_2550x1620.jpg.jpg?v=638803353492270000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/162002/IMG_4_H11B_2550x1620.jpg.jpg?v=638803353492430000"
+   ],
+   "variantes": [
+    {
+     "sku": "812366022202",
+     "opciones": {
+      "Color": "Negro",
+      "stockensucursal": "1"
+     },
+     "precio": 67800.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 1,
+     "url": "https://www.diamondcomputacion.com.ar/gabinete-sentey-6110-sf-h11-5f-frgb/p?skuId=1458"
+    },
+    {
+     "sku": "812366021878",
+     "opciones": {
+      "Color": "Blanco",
+      "stockensucursal": "1"
+     },
+     "precio": 83700.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 1,
+     "url": "https://www.diamondcomputacion.com.ar/gabinete-sentey-6110-sf-h11-5f-frgb/p?skuId=1776"
+    }
+   ]
+  },
+  {
+   "titulo": "Gabinete Raptor Blaze Force TG Mid Tower RGB FANX1",
+   "url": "https://www.diamondcomputacion.com.ar/gabinete-raptor-blaze-force-tg-mid-tower-rgb/p",
+   "marca": "Hiksemi",
+   "categorias": [
+    "Componentes de PC",
+    "Gabinetes"
+   ],
+   "descripcion": "Armá tu PC en el Gabinete Raptor Blaze Force TG Mid Tower RGB FANX1. El gabinete admite placas madre ATX; Mini-ITX y Micro-ATX.\n\nAdmite placas de video de hasta 300 mm y disipadores de hasta 155 mm. El gabinete incluye puertos 1 x USB 3.0, 2 x USB 2.0, 1 x conector de audio.\n\nMarca Hiksemi\n\nFormato de placa madre admitido ATX; Mini-ITX y Micro-ATX\n\nLargo máximo de placa de video 300 mm\n\nAltura máxima de disipador 155 mm\n\nPuertos del gabinete 1 x USB 3.0, 2 x USB 2.0, 1 x conector de audio\n\nRadiadores compatibles Frontal: hasta 240 mm; Trasero: radiador de 120 mm\n\nFuente incluida No",
+   "caracteristicas": {
+    "Color": "Negro",
+    "Puertos de expansión": "7",
+    "Material": "Acero / Vidrio templado / Plástico",
+    "Dimensiones": "370 mm x 185 mm x 413 mm",
+    "IVA": "10.5",
+    "Tamaño de mother": "ATX; Mini-ITX y Micro-ATX",
+    "Espacio de GPU": "300 mm",
+    "Espacio de CPU": "155 mm",
+    "Cooler de aire": "155 mm",
+    "Refrigeración Liquida": "Frontal: hasta 240 mm; Trasero: radiador de 120 mm",
+    "Fuente": "No",
+    "Bahía 3.5\"": "2",
+    "Bahía 2.5\"": "2",
+    "Puertos I/O": "1 x USB 3.0,  2 x USB 2.0,  1 x conector de audio"
+   },
+   "precio_desde": 75800.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/161997/D_NQ_NP_2X_931865-MLA79165886751_092024-F.webp.webp?v=638803351909300000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/161998/D_NQ_NP_2X_620548-MLA78926961300_092024-F.webp.webp?v=638803351909870000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/161999/D_NQ_NP_2X_613128-MLA79479960955_092024-F.webp.webp?v=638803351910030000"
+   ],
+   "variantes": [
+    {
+     "sku": "416524",
+     "opciones": {
+      "stockensucursal": "0"
+     },
+     "precio": 75800.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 100,
+     "url": "https://www.diamondcomputacion.com.ar/gabinete-raptor-blaze-force-tg-mid-tower-rgb/p?skuId=1457"
     }
    ]
   },
@@ -59725,6 +60100,74 @@
      "preorden": false,
      "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/toner-alternativo-hp-230a-cf230a-con-chip/p?skuId=1095"
+    }
+   ]
+  },
+  {
+   "titulo": "Toner Alternativo HP CE505X/CF280X",
+   "url": "https://www.diamondcomputacion.com.ar/toner-alternativo-hp-ce505x-cf280x/p",
+   "marca": "Genérico",
+   "categorias": [
+    "Insumos Alternativos",
+    "Toners Alternativos"
+   ],
+   "descripcion": "Retomá tus impresiones con el tóner CE505X para impresoras compatibles de HP.\n\nEs un repuesto alternativo.\n\nCompatible con HP\n\nReferencia CE505X\n\nModelo CE505X",
+   "caracteristicas": {
+    "IVA": "21%",
+    "Compatible con": "HP"
+   },
+   "precio_desde": 17600.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/168820/toner_alternativo_fondo_transparente.png?v=639204130822100000"
+   ],
+   "variantes": [
+    {
+     "sku": "112556623",
+     "opciones": {
+      "stockensucursal": "0"
+     },
+     "precio": 17600.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 10,
+     "url": "https://www.diamondcomputacion.com.ar/toner-alternativo-hp-ce505x-cf280x/p?skuId=1094"
+    }
+   ]
+  },
+  {
+   "titulo": "Toner Alternativo HP CE410A",
+   "url": "https://www.diamondcomputacion.com.ar/toner-alternativo-hp-ce410a/p",
+   "marca": "Genérico",
+   "categorias": [
+    "Insumos Alternativos",
+    "Toners Alternativos"
+   ],
+   "descripcion": "Retomá tus impresiones con el tóner CE410A para impresoras compatibles de HP.\n\nEs un repuesto alternativo.\n\nCompatible con HP\n\nReferencia CE410A\n\nModelo CE410A",
+   "caracteristicas": {
+    "IVA": "21%",
+    "Compatible con": "HP"
+   },
+   "precio_desde": 36100.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/168801/toner_alternativo_fondo_transparente.png?v=639204129109930000"
+   ],
+   "variantes": [
+    {
+     "sku": "410452477",
+     "opciones": {
+      "stockensucursal": "0"
+     },
+     "precio": 36100.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 1,
+     "url": "https://www.diamondcomputacion.com.ar/toner-alternativo-hp-ce410a/p?skuId=1093"
     }
    ]
   },
