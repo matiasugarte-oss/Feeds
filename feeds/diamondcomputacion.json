@@ -1,8 +1,8 @@
 {
  "tienda": "Diamond Computacion",
  "url": "https://www.diamondcomputacion.com.ar",
- "generado": "2026-12-15T22:39:19+00:00",
- "total": 1526,
+ "generado": "2026-12-16T00:34:06+00:00",
+ "total": 1528,
  "productos": [
   {
    "titulo": "Carry Disk Netmak NM-CASEAL 2.5\" SATA",
@@ -274,7 +274,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/tinta-epson-544/p?skuId=797"
     }
    ]
@@ -3701,7 +3701,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/memoria-ram-ddr4-3200mhz-hiksemi-armor/p?skuId=1066"
     },
     {
@@ -11828,7 +11828,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/camara-ip-tp-link-tapo-c520ws-2k/p?skuId=3698"
     }
    ]
@@ -13803,7 +13803,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/camara-ip-tp-link-tapo-c400-bat-panel-solar/p?skuId=3631"
     }
    ]
@@ -13963,7 +13963,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/gabinete-lnz-k11-frgb-blk/p?skuId=3627"
     }
    ]
@@ -18936,7 +18936,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/fuente-msi-a550bn-550w-80-bronze/p?skuId=3395"
     }
    ]
@@ -22072,7 +22072,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/fuente-msi-mag-650w-a650gn-80-gold/p?skuId=3271"
     }
    ]
@@ -24015,7 +24015,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/tp-link-deco-x10-mesh-ax1500-gigabit-pack-1/p?skuId=3187"
     }
    ]
@@ -26912,6 +26912,42 @@
      "preorden": false,
      "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/cooler-formula-v-floe-12cm-argb-reverse-black/p?skuId=3037"
+    }
+   ]
+  },
+  {
+   "titulo": "Placa de red Mercusys MW300UH USB N300 Mini",
+   "url": "https://www.diamondcomputacion.com.ar/placa-de-red-mercusys-mw300uh-mini-usb-n300/p",
+   "marca": "Mercusys",
+   "categorias": [
+    "Conectividad",
+    "Placas de red"
+   ],
+   "descripcion": "Sumá Wi-Fi 4 a tu computadora con el Mercusys MW300UH USB N300 Mini.\n\nSe conecta por USB y alcanza hasta 300 Mbps.\n\nMarca Mercusys\n\nModelo MW300UH USB N300 Mini\n\nTecnología de conectividad Wi-Fi 4 / Wireless N 2.4 GHz\n\nInterfaz USB\n\nTasa de transferencia de datos Hasta 300 Mbps",
+   "caracteristicas": {
+    "Tecnología de conectividad": "Wi-Fi 4 / Wireless N 2.4 GHz",
+    "Tasa de transferencia de datos": "Hasta 300 Mbps",
+    "Interfaz": "USB",
+    "stockensucursal": "0",
+    "IVA": "10.5"
+   },
+   "precio_desde": 13600.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167997/00000000004142760001678700414276-2.jpg?v=639174018354700000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167998/0000000000414276678740414276-1.jpg?v=639174018355400000"
+   ],
+   "variantes": [
+    {
+     "sku": "414276",
+     "opciones": {},
+     "precio": 13600.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 100,
+     "url": "https://www.diamondcomputacion.com.ar/placa-de-red-mercusys-mw300uh-mini-usb-n300/p?skuId=3035"
     }
    ]
   },
@@ -31112,52 +31148,6 @@
    ]
   },
   {
-   "titulo": "Escritorio Gamer Raptor Glow Station SE RGB",
-   "url": "https://www.diamondcomputacion.com.ar/escritorio-gamer-raptor-glow-station-se-rgb/p",
-   "marca": "Raptor",
-   "categorias": [
-    "Sillas y Escritorios",
-    "Escritorios"
-   ],
-   "descripcion": "Escritorio Gamer Raptor Glow Station SE RGB. La superficie o estructura usa madera mdf. Mide 120 x 60 x 75 cm.\n\nMarca Raptor\n\nMedidas 120 x 60 x 75 cm\n\nMaterial de la tapa Madera MDF\n\nMaterial de la estructura Metal\n\nPasacables Sí\n\nRegulación de altura No\n\nSoporte para monitor No",
-   "caracteristicas": {
-    "Tipo de escritorio": "Gamer",
-    "Material de la tapa": "Madera MDF",
-    "Material de la estructura": "Metal",
-    "Color": "Negro",
-    "Medidas": "120 x 60 x 75 cm",
-    "Peso": "15 kg",
-    "IVA": "21%",
-    "Pasacables": "Sí",
-    "Soporte para monitor": "No",
-    "Soporte para CPU": "No",
-    "Gancho para auriculares": "Sí",
-    "Iluminación RGB": "Sí",
-    "Regulación de altura": "No",
-    "stockensucursal": "0"
-   },
-   "precio_desde": 158900.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167076/0000000000418176000351252RAP-ESC-SE-RGB-005---1-.jpg?v=639172308177670000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167077/0000000000418176000251252RAP-ESC-SE-RGB-005---2-.jpg?v=639172308178030000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167078/0000000000418176000151251RAP-ESC-SE-RGB-005---3-.jpg?v=639172308178070000"
-   ],
-   "variantes": [
-    {
-     "sku": "418176",
-     "opciones": {},
-     "precio": 158900.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 10,
-     "url": "https://www.diamondcomputacion.com.ar/escritorio-gamer-raptor-glow-station-se-rgb/p?skuId=2812"
-    }
-   ]
-  },
-  {
    "titulo": "Placa de video MSI GeForce RTX 5050 Ventus 2X OC 8GB",
    "url": "https://www.diamondcomputacion.com.ar/placa-de-video-msi-rtx-5050-ventus-2x-oc-8g/p",
    "marca": "MSI",
@@ -32816,7 +32806,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 99999,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/mochila-156-x-tech-xtb-221-gris/p?skuId=2720"
     }
    ]
@@ -33066,52 +33056,6 @@
      "preorden": false,
      "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/monitor-16-redragon-portable-sapphire-rd-mp1566/p?skuId=2704"
-    }
-   ]
-  },
-  {
-   "titulo": "Escritorio Gamer Raptor Glow Station RGB",
-   "url": "https://www.diamondcomputacion.com.ar/escritorio-gamer-raptor-glow-station-rgb/p",
-   "marca": "Raptor",
-   "categorias": [
-    "Sillas y Escritorios",
-    "Escritorios"
-   ],
-   "descripcion": "Escritorio Gamer Raptor Glow Station RGB. La superficie o estructura usa madera mdf. Mide 120 x 60 x 75 cm.\n\nMarca Raptor\n\nMedidas 120 x 60 x 75 cm\n\nMaterial de la tapa Madera MDF\n\nMaterial de la estructura Metal\n\nPasacables Sí\n\nRegulación de altura No\n\nSoporte para monitor No",
-   "caracteristicas": {
-    "Tipo de escritorio": "Gamer",
-    "Material de la tapa": "Madera MDF",
-    "Material de la estructura": "Metal",
-    "Color": "Negro",
-    "Medidas": "120 x 60 x 75 cm",
-    "Peso": "15 kg",
-    "IVA": "21%",
-    "Pasacables": "Sí",
-    "Soporte para monitor": "No",
-    "Soporte para CPU": "No",
-    "Gancho para auriculares": "Sí",
-    "Iluminación RGB": "Sí",
-    "Regulación de altura": "No",
-    "stockensucursal": "0"
-   },
-   "precio_desde": 418600.0,
-   "moneda": "ARS",
-   "disponible": false,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167079/000000000041817753015RAP-ESC-SE-RGB-005---1-.jpg?v=639172309276970000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167080/0000000000418177000253100RAP-ESC-SE-RGB-005---3-.jpg?v=639172309276970000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167081/0000000000418177000353100RAP-ESC-SE-RGB-005---2-.jpg?v=639172309276970000"
-   ],
-   "variantes": [
-    {
-     "sku": "418177",
-     "opciones": {},
-     "precio": 418600.0,
-     "precio_anterior": null,
-     "disponible": false,
-     "preorden": false,
-     "stock": 0,
-     "url": "https://www.diamondcomputacion.com.ar/escritorio-gamer-raptor-glow-station-rgb/p?skuId=2803"
     }
    ]
   },
@@ -33763,7 +33707,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/extensor-de-seal-mercusys-mw300re-wifi-300mbps-col/p?skuId=2676"
     }
    ]
@@ -34033,7 +33977,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/resma-oficio/p?skuId=2661"
     }
    ]
@@ -37790,7 +37734,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/placa-de-red-d-link-pci-e-dwa-548-wifi4-n300-2-ant/p?skuId=2489"
     }
    ]
@@ -41089,7 +41033,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 99999,
      "url": "https://www.diamondcomputacion.com.ar/aire-comprimido-gtc-adg-001/p?skuId=2341"
     }
    ]
@@ -48194,7 +48138,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 99999,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/pasta-termica-raptor-ice-conductividad-8-3wm-k/p?skuId=1983"
     }
    ]
@@ -49627,7 +49571,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/mouse-genius-nx-7015-inalambrico/p?skuId=1922"
     },
     {
@@ -51737,56 +51681,6 @@
    ]
   },
   {
-   "titulo": "Motherboard MSI B550M-A Pro DDR4 AM4",
-   "url": "https://www.diamondcomputacion.com.ar/mother-msi-b550m-a-pro-ddr4/p",
-   "marca": "MSI",
-   "categorias": [
-    "Componentes de PC",
-    "Motherboards",
-    "AMD"
-   ],
-   "descripcion": "Armá tu PC con la MSI B550 M-A Pro. Admite procesadores para zócalo AM4 y memoria DDR4.\n\nMSI B550M-A Pro combina el zócalo AM4 y el chipset AMD B550 en la placa madre.\n\nTiene 2 ranuras para memorias DDR4.\n\nMarca MSI\n\nModelo B550M-A Pro\n\nZócalo AM4\n\nChipset AMD B550\n\nDiseño Micro-ATX\n\nRAM DDR4\n\nSlots RAM 2\n\nInterfaz de almacenamiento 2x M.2, 4x SATA\n\nPuertos de expansión 1 x PCIe 4.0/3.0 x16, 2 x PCIe 3.0 x1\n\nLAN Realtek Gigabit LAN (10/100/1000 Mbps)",
-   "caracteristicas": {
-    "Procesador": "AMD Ryzen 3000 / 4000 G / 5000 Series",
-    "Chipset": "AMD B550",
-    "RAM": "DDR4",
-    "Audio": "Realtek ALC892 / 7.1 canales",
-    "LAN": "Realtek Gigabit LAN (10/100/1000 Mbps)",
-    "Wireless": "No",
-    "BIOS": "AMI UEFI",
-    "Diseño": "Micro-ATX",
-    "Zocalo": "AM4",
-    "Slots RAM": "2",
-    "IVA": "10.5%",
-    "Puertos de expansión": "1 x PCIe 4.0/3.0 x16, 2 x PCIe 3.0 x1",
-    "Interfaz de almacenamiento": "2x M.2, 4x SATA",
-    "Conectores internos E/S": "USB 3.2 Gen1, USB 2.0",
-    "Conectores del panel trasero": "1 x HDMI 2.1, 1 x DVI-D, 2 x USB 3.2 Gen1, 2 x USB 2.0, 1 x RJ-45, 3 x audio Diseño\tMicro-ATX"
-   },
-   "precio_desde": 148200.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/163119/1024--33-.png?v=638842165637970000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/163120/1024--32-.png?v=638842165638600000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/163121/1024--34-.png?v=638842165638830000"
-   ],
-   "variantes": [
-    {
-     "sku": "413327",
-     "opciones": {
-      "stockensucursal": "0"
-     },
-     "precio": 148200.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://www.diamondcomputacion.com.ar/mother-msi-b550m-a-pro-ddr4/p?skuId=1743"
-    }
-   ]
-  },
-  {
    "titulo": "Motherboard BIOSTAR A520MHP DDR4 AM4",
    "url": "https://www.diamondcomputacion.com.ar/mother-biostar-a520mhp/p",
    "marca": "Biostar",
@@ -52556,7 +52450,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/teclado-y-mouse-gtc-cbg-026n-negro-office-duo/p?skuId=1678"
     }
    ]
@@ -53333,7 +53227,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/impresora-hp-mf-580-smart-tank/p?skuId=1624"
     }
    ]
@@ -57256,6 +57150,40 @@
      "preorden": false,
      "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/adaptador-de-serie-a-usb/p?skuId=1341"
+    }
+   ]
+  },
+  {
+   "titulo": "Switch TP-Link TL-SG105 5 Puertos",
+   "url": "https://www.diamondcomputacion.com.ar/switch-5-bocas-tp-link-tl-sg105/p",
+   "marca": "TP Link",
+   "categorias": [
+    "Conectividad",
+    "Switch"
+   ],
+   "descripcion": "TP-Link TL-SG105 ofrece 5 puertos Gigabit de 10/100/1000 Mb/s para conectar equipos por cable.\n\nSirve para conectar varios dispositivos cerca del router, como la PC, una consola o un NAS.\n\nMarca TP-Link\n\nModelo TL-SG105\n\nCantidad de puertos 5\n\nVelocidad de los puertos 10/100/1000 Mb/s",
+   "caracteristicas": {
+    "IVA": "10.5%",
+    "stockensucursal": "0"
+   },
+   "precio_desde": 34100.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/161480/51050105_1.jpg?v=638687591588400000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/161481/51050105_2.jpg?v=638687591721470000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/161482/51050105_3.jpg?v=638687591928670000"
+   ],
+   "variantes": [
+    {
+     "sku": "51050105",
+     "opciones": {},
+     "precio": 34100.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 100,
+     "url": "https://www.diamondcomputacion.com.ar/switch-5-bocas-tp-link-tl-sg105/p?skuId=1340"
     }
    ]
   },
@@ -62177,7 +62105,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/cartucho-alternativo-epson-t062-t063/p?skuId=862"
     }
    ]
@@ -64696,47 +64624,6 @@
    ]
   },
   {
-   "titulo": "Router TP-Link TL-WR841HP WiFi",
-   "url": "https://www.diamondcomputacion.com.ar/router-wifi-tp-link-tl-wr841hp/p",
-   "marca": "TP Link",
-   "categorias": [
-    "Conectividad",
-    "Routers"
-   ],
-   "descripcion": "TP Link TL-WR841HP. Es compatible con el estándar de red IEEE 802.11n, IEEE 802.11g, IEEE 802.11b.\n\nMarca TP Link\n\nModelo TL-WR841HP\n\nEstándares IEEE IEEE 802.11n, IEEE 802.11g, IEEE 802.11b\n\nFrecuencias 5 GHz\n\nTipo de frecuencia Banda simple\n\nCantidad de puertos LAN 4\n\nCantidad total de puertos 5\n\nAncho de banda 300 Mbps\n\nFunciones Router Wi-Fi",
-   "caracteristicas": {
-    "Frecuencias": "5 GHz",
-    "Ancho de banda": "300 Mbps",
-    "Estándares IEEE": "IEEE 802.11n, IEEE 802.11g, IEEE 802.11b",
-    "Cantidad de antenas externas": "2",
-    "Cantidad total de puertos": "5",
-    "Cantidad de puertos LAN": "4",
-    "Tipo de frecuencia": "Banda simple",
-    "IVA": "10.5%",
-    "stockensucursal": "0"
-   },
-   "precio_desde": 83700.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/158541/6935364070625_1.jpg?v=638162354273770000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/158542/6935364070625_2.jpg?v=638162354386130000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/158543/6935364070625_3.jpg?v=638162354500830000"
-   ],
-   "variantes": [
-    {
-     "sku": "6935364070625",
-     "opciones": {},
-     "precio": 83700.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 10,
-     "url": "https://www.diamondcomputacion.com.ar/router-wifi-tp-link-tl-wr841hp/p?skuId=684"
-    }
-   ]
-  },
-  {
    "titulo": "Mouse Gamer Logitech G203 Lightsync",
    "url": "https://www.diamondcomputacion.com.ar/mouse-gamer-logitech-g203-lightsync/p",
    "marca": "Logitech",
@@ -65807,7 +65694,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 99999,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/memoria-ram-ddr4-3200mhz-kingston/p?skuId=560"
     },
     {
@@ -66181,6 +66068,40 @@
    ]
   },
   {
+   "titulo": "Impresora HP Smart Tank 720 WiFi Multifunción",
+   "url": "https://www.diamondcomputacion.com.ar/impresora-multifuncion-hp-smart-tank-720/p",
+   "marca": "HP",
+   "categorias": [
+    "Impresoras",
+    "Sistema continuo"
+   ],
+   "descripcion": "Imprimí apuntes e informes de ambos lados sin dar vuelta las hojas a mano. La HP Smart Tank 720 ofrece impresión a doble faz automática.\n\nHP Smart Tank 720 imprime automáticamente a doble faz con un sistema de tanques recargables.\n\nReúne impresión, copia y escaneo en el mismo equipo. El Wi-Fi permite usarla desde una red local.\n\nMarca HP\n\nModelo Smart Tank 720\n\nTipo de conexión WiFi\n\nTecnología Tanque de tinta\n\nFunciones Impresión, copia y escaneo\n\nDúplex de impresión Automático\n\nConexión Wi-Fi",
+   "caracteristicas": {
+    "stockensucursal": "0",
+    "IVA": "21"
+   },
+   "precio_desde": 659972.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/157466/72064646_1.jpg?v=638069064384770000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/157467/72064646_2.jpg?v=639168718655630000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/157468/72064646_3.jpg?v=639168718655930000"
+   ],
+   "variantes": [
+    {
+     "sku": "72064646",
+     "opciones": {},
+     "precio": 659972.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 100,
+     "url": "https://www.diamondcomputacion.com.ar/impresora-multifuncion-hp-smart-tank-720/p?skuId=488"
+    }
+   ]
+  },
+  {
    "titulo": "Impresora HP Smart Tank 530 WiFi Multifunción",
    "url": "https://www.diamondcomputacion.com.ar/impresora-multifuncion-hp-smart-tank-530/p",
    "marca": "HP",
@@ -66209,7 +66130,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/impresora-multifuncion-hp-smart-tank-530/p?skuId=474"
     }
    ]
@@ -66951,6 +66872,92 @@
      "preorden": false,
      "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/monitor-philips-193v5lhsb255-19-lcd-hd-60hz-5ms/p?skuId=368"
+    }
+   ]
+  },
+  {
+   "titulo": "Monitor Philips 221V8 22\" FHD 75Hz VA",
+   "url": "https://www.diamondcomputacion.com.ar/monitor-philips-221v8-22-va-full-hd-75hz-4ms/p",
+   "marca": "Philips",
+   "categorias": [
+    "Monitores",
+    "Monitores de Oficina"
+   ],
+   "descripcion": "Trabajá con documentos y mirá videos en el Philips 221V8. Tiene una pantalla VA de 22 pulgadas con resolución 1920 x 1080.\n\nPhilips 221V8 combina una pantalla VA de 22 pulgadas con resolución 1920 x 1080.\n\nLa frecuencia de actualización es de 75 Hz.\n\nMarca Philips\n\nModelo 221V8\n\nPulgadas 22 pulgadas\n\nResolución 1920 x 1080\n\nPanel VA\n\nTasa de refresco 75 Hz\n\nTiempo de respuesta 4 ms",
+   "caracteristicas": {
+    "Tipo": "Plano",
+    "Relación de aspecto": "16:9",
+    "Panel": "VA",
+    "Tiempo de respuesta": "4 ms",
+    "Resolución": "1920 x 1080",
+    "Tasa de refresco": "75 Hz",
+    "Pulgadas": "22 pulgadas",
+    "IVA": "21%"
+   },
+   "precio_desde": 176600.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/156851/2222_1.jpg?v=638069061229870000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/156852/2222_2.jpg?v=638852441288100000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/156853/2222_3.jpg?v=638852441288570000"
+   ],
+   "variantes": [
+    {
+     "sku": "2222",
+     "opciones": {
+      "stockensucursal": "0"
+     },
+     "precio": 176600.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 1,
+     "url": "https://www.diamondcomputacion.com.ar/monitor-philips-221v8-22-va-full-hd-75hz-4ms/p?skuId=365"
+    }
+   ]
+  },
+  {
+   "titulo": "Cooler Gabinete Corsair ICUE QL120 120mm RGB",
+   "url": "https://www.diamondcomputacion.com.ar/cooler-corsair-icue-ql120-rgb-120mm-pwm/p",
+   "marca": "Corsair",
+   "categorias": [
+    "Componentes de PC",
+    "Coolers",
+    "Gabinete"
+   ],
+   "descripcion": "Sumá ventilación e iluminación RGB al gabinete con el Corsair ICUE QL120 120 mm RGB. El ventilador mide 120 x 120 x 25 mm.\n\nLa medida del ventilador es 120 x 120 x 25 mm. El ventilador gira a 525 - 1500 ±10% RPM.\n\nMarca Corsair\n\nModelo ICUE QL120 120mm RGB\n\nDimensión del ventilador 120 x 120 x 25 mm\n\nConexión 4 pines PWM + conector LED 3 pines\n\nVelocidad del ventilador 525 - 1500 ±10% RPM\n\nFlujo de aire máximo 41.8 CFM\n\nNivel de ruido 26 dBA\n\nIluminación RGB\n\nMedida 120mm",
+   "caracteristicas": {
+    "Flujo de aire máximo": "41.8 CFM",
+    "Voltaje de funcionamiento del ventilador": "12V DC",
+    "Dimensión del ventilador": "120 x 120 x 25mm",
+    "Nivel de ruido": "26 dBA",
+    "IVA": "21%",
+    "Conexión": "4 pines PWM + conector LED 3 pines",
+    "Disipación de potencia": "No especificado",
+    "Velocidad del ventilador": "525 - 1500 ±10% RPM",
+    "Iluminación": "RGB"
+   },
+   "precio_desde": 44600.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/156782/413589_1.jpg?v=638024400192630000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/156783/413589_2.jpg?v=639168621454200000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/156784/413589_3.jpg?v=639168621454530000"
+   ],
+   "variantes": [
+    {
+     "sku": "413589",
+     "opciones": {
+      "stockensucursal": "0"
+     },
+     "precio": 44600.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 1,
+     "url": "https://www.diamondcomputacion.com.ar/cooler-corsair-icue-ql120-rgb-120mm-pwm/p?skuId=349"
     }
    ]
   },
@@ -67959,6 +67966,51 @@
      "preorden": false,
      "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/procesador-amd-ryzen-7-5700g/p?skuId=188"
+    }
+   ]
+  },
+  {
+   "titulo": "Procesador AMD Ryzen 5 4500 4.1 Ghz",
+   "url": "https://www.diamondcomputacion.com.ar/procesador-amd-ryzen-5-4500-41-ghz/p",
+   "marca": "AMD",
+   "categorias": [
+    "Componentes de PC",
+    "Procesadores",
+    "AMD"
+   ],
+   "descripcion": "Armá tu PC con el AMD Ryzen 5 4500 y sus 6 núcleos y 12 hilos. Es una base para navegar, trabajar con documentos y alternar entre aplicaciones.\n\nUsa el zócalo AM4 y alcanza hasta 4.1 GHz.\n\nMarca AMD\n\nModelo Ryzen 5 4500\n\nZócalo AM4\n\nCantidad de núcleos 6\n\nCantidad de subprocesos 12\n\nVelocidad máxima 4.1 GHz\n\nGráficos integrados No\n\nCooler incluido Si\n\nTDP 65 W",
+   "caracteristicas": {
+    "Modelo": "Ryzen 5 4500",
+    "Velocidad mínima": "3.6 GHz",
+    "Velocidad máxima": "4.1 GHz",
+    "Cantidad de núcleos": "6",
+    "Cantidad de subprocesos": "12",
+    "Cooler Stock": "Si",
+    "IVA": "10.5%",
+    "Graficos Integrados": "No",
+    "stockensucursal": "0",
+    "Caché": "8MB",
+    "TDP": "65 W",
+    "Zocalo": "AM4"
+   },
+   "precio_desde": 180400.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/155926/730143314114_1.jpg?v=638013504926370000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/155927/730143314114_2.jpg?v=639159151494970000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/155928/730143314114_3.jpg?v=639159151495130000"
+   ],
+   "variantes": [
+    {
+     "sku": "730143314114",
+     "opciones": {},
+     "precio": 180400.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 1,
+     "url": "https://www.diamondcomputacion.com.ar/procesador-amd-ryzen-5-4500-41-ghz/p?skuId=178"
     }
    ]
   },
