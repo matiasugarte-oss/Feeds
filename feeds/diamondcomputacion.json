@@ -1,7 +1,7 @@
 {
  "tienda": "Diamond Computacion",
  "url": "https://www.diamondcomputacion.com.ar",
- "generado": "2026-12-16T17:05:01+00:00",
+ "generado": "2026-12-16T17:56:22+00:00",
  "total": 1522,
  "productos": [
   {
@@ -2927,9 +2927,9 @@
      },
      "precio": 24900.0,
      "precio_anterior": null,
-     "disponible": false,
+     "disponible": true,
      "preorden": false,
-     "stock": 0,
+     "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/mouse-gamer-redragon-m607-griffin/p?skuId=2894"
     }
    ]
@@ -3611,7 +3611,7 @@
       "Capacidad": "2TB",
       "stockensucursal": "0"
      },
-     "precio": 670500.0,
+     "precio": 629900.0,
      "precio_anterior": null,
      "disponible": false,
      "preorden": false,
@@ -3689,7 +3689,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/auricular-redragon-h260-hylas-rgb/p?skuId=1175"
     }
    ]
@@ -4382,59 +4382,6 @@
      "preorden": false,
      "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/memoria-ram-ddr4-3200mhz-kingston-fury-beast/p?skuId=1241"
-    }
-   ]
-  },
-  {
-   "titulo": "Gift Card Diamond System",
-   "url": "https://www.diamondcomputacion.com.ar/gift-card-diamond-system/p",
-   "marca": "DS",
-   "categorias": [
-    "Mantenimiento"
-   ],
-   "descripcion": "Regalá crédito para comprar productos de tecnología, informática, gaming y accesorios en Diamond System.\n\nLas Gift Cards pueden utilizarse para realizar compras en nuestra tienda online o en cualquiera de nuestras 7 sucursales.\n\nElegí el importe que querés regalar y sorprendé con la posibilidad de elegir entre una amplia variedad de productos.\n\nDisponible en los siguientes valores\n\n$100.000\n\n$250.000\n\n$500.000\n\nCanales de compra: Tienda online y nuestras 7 sucursales.",
-   "caracteristicas": {
-    "stockensucursal": "0",
-    "IVA": "0%"
-   },
-   "precio_desde": 100000.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/171012/Diamond-plata-100000.png?v=639330345591230000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/171014/Diamond-oro-250000.png?v=639330346034100000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/171015/Diamond-negra-500000.png?v=639330347038300000"
-   ],
-   "variantes": [
-    {
-     "sku": "gift-card-diamond-system-silver",
-     "opciones": {},
-     "precio": 100000.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 99999,
-     "url": "https://www.diamondcomputacion.com.ar/gift-card-diamond-system/p?skuId=3981"
-    },
-    {
-     "sku": "gift-card-diamond-system-gold",
-     "opciones": {},
-     "precio": 250000.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 99999,
-     "url": "https://www.diamondcomputacion.com.ar/gift-card-diamond-system/p?skuId=3982"
-    },
-    {
-     "sku": "gift-card-diamond-system-black",
-     "opciones": {},
-     "precio": 500000.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 99999,
-     "url": "https://www.diamondcomputacion.com.ar/gift-card-diamond-system/p?skuId=3983"
     }
    ]
   },
@@ -54484,7 +54431,7 @@
     "Garantía": "5 años (limitada)",
     "IVA": "21"
    },
-   "precio_desde": 12800.0,
+   "precio_desde": 13900.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -54499,7 +54446,7 @@
       "Capacidad": "32GB",
       "stockensucursal": "0"
      },
-     "precio": 12800.0,
+     "precio": 13900.0,
      "precio_anterior": null,
      "disponible": false,
      "preorden": false,
@@ -61583,7 +61530,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/cartucho-alternativo-epson-t133-t135/p?skuId=870"
     },
     {
@@ -61816,7 +61763,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/cartucho-alternativo-epson-t073/p?skuId=866"
     }
    ]
@@ -65556,7 +65503,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 99999,
      "url": "https://www.diamondcomputacion.com.ar/memoria-ram-ddr4-3200mhz-kingston/p?skuId=560"
     },
     {
@@ -65958,7 +65905,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/impresora-multifuncion-hp-smart-tank-530/p?skuId=474"
     }
    ]
@@ -66992,6 +66939,71 @@
      "preorden": false,
      "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/teclado-redragon-diti-rk585/p?skuId=329"
+    }
+   ]
+  },
+  {
+   "titulo": "Teclado Redragon Kumara K552 Mecánico RGB Switch Red",
+   "url": "https://www.diamondcomputacion.com.ar/teclado-redragon-kumara-rgb-k552/p",
+   "marca": "Redragon",
+   "categorias": [
+    "Perifericos",
+    "Teclados"
+   ],
+   "descripcion": "Dejá más espacio para mover el mouse con el Redragon Kumara K552 Mecánico RGB Switch. Su formato TKL ocupa menos que un teclado completo y usa switches Redragon Red.\n\nTiene formato TKL, distribución en español, conexión USB.\n\nMarca Redragon\n\nModelo Kumara K552 Mecánico RGB Switch\n\nTipo de teclado Mecánico\n\nTamaño TKL\n\nIdioma Español\n\nTipo de switch Redragon Red\n\nTipo de conector USB\n\nInalámbrico No\n\nVariantes\n\nColores · Blanco, Negro",
+   "caracteristicas": {
+    "Garantía": "1 año",
+    "Tipo de switch": "Redragon Red",
+    "Operación": "Lineal",
+    "IVA": "10.5%",
+    "Inalámbrico": "No",
+    "Color del teclado": "Blanco",
+    "Color de la retroiluminación": "RGB",
+    "Tipo de conector": "USB",
+    "Peso": "1060 g",
+    "Dimensiones": "375 x 155 x 43 mm",
+    "Tipo de teclado": "Mecánico",
+    "Idioma": "Español",
+    "Tamaño": "TKL",
+    "Reposa muñecas": "No",
+    "Resistente a salpicaduras": "Sí",
+    "Antighosting": "Sí",
+    "Rollover": "Full Key"
+   },
+   "precio_desde": 62000.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/156713/5524449454_1.jpg?v=638024361029070000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/156714/5524449454_2.jpg?v=639172953630600000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/156715/5524449454_3.jpg?v=639172953630600000"
+   ],
+   "variantes": [
+    {
+     "sku": "5524449454",
+     "opciones": {
+      "Color": "Blanco",
+      "stockensucursal": "0"
+     },
+     "precio": 74100.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 100,
+     "url": "https://www.diamondcomputacion.com.ar/teclado-redragon-kumara-rgb-k552/p?skuId=325"
+    },
+    {
+     "sku": "2566332",
+     "opciones": {
+      "Color": "Negro",
+      "stockensucursal": "0"
+     },
+     "precio": 62000.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 99999,
+     "url": "https://www.diamondcomputacion.com.ar/teclado-redragon-kumara-rgb-k552/p?skuId=327"
     }
    ]
   },
