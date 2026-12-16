@@ -1,8 +1,8 @@
 {
  "tienda": "Diamond Computacion",
  "url": "https://www.diamondcomputacion.com.ar",
- "generado": "2026-12-16T22:01:00+00:00",
- "total": 1520,
+ "generado": "2026-12-16T22:55:45+00:00",
+ "total": 1519,
  "productos": [
   {
    "titulo": "Carry Disk Netmak NM-CASEAL 2.5\" SATA",
@@ -742,7 +742,7 @@
      "opciones": {
       "Procesador": "Ryzen 7 5700G",
       "Memoria RAM": "16GB",
-      "stockensucursal": "1",
+      "stockensucursal": "0",
       "SSD": "960GB"
      },
      "precio": 1024700.0,
@@ -2910,7 +2910,7 @@
      "sku": "48775996",
      "opciones": {
       "Color": "Blanco",
-      "stockensucursal": "0"
+      "stockensucursal": "1"
      },
      "precio": 27700.0,
      "precio_anterior": null,
@@ -3273,7 +3273,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/gabinete-raptor-thunder-strike-tg-x2-mt-rgb/p?skuId=1972"
     },
     {
@@ -7291,42 +7291,6 @@
    ]
   },
   {
-   "titulo": "Consola Portátil Netmak NM-R37 Wi-Fi y Bluetooth",
-   "url": "https://www.diamondcomputacion.com.ar/netmak-nm-r37/p",
-   "marca": "Netmak",
-   "categorias": [
-    "Conectividad",
-    "Dispositivos Smart"
-   ],
-   "descripcion": "Consola portátil Netmak NM-R37 con pantalla y controles integrados, conectividad Wi-Fi y Bluetooth, y formato compacto para jugar en casa o llevar de viaje.\n\nConsola portátil con pantalla y controles integrados.\n\nWi-Fi, Bluetooth y expansión mediante tarjeta microSD.\n\nBatería recargable de 3000 mAh y conexión USB-C.",
-   "caracteristicas": {
-    "Alimentación": "Batería integrada",
-    "Protocolo de comunicación": "Wi-Fi, Bluetooth",
-    "Sistema operativo": "Android 5.1",
-    "stockensucursal": "1",
-    "IVA": "21%"
-   },
-   "precio_desde": 96700.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/170810/sku3878foto01.png?v=639324213489600000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/170811/sku3878foto02.png?v=639324213531970000"
-   ],
-   "variantes": [
-    {
-     "sku": "375484656",
-     "opciones": {},
-     "precio": 96700.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://www.diamondcomputacion.com.ar/netmak-nm-r37/p?skuId=3878"
-    }
-   ]
-  },
-  {
    "titulo": "Guirnalda Solar Netmak NM-GS01 10 m Luz Cálida",
    "url": "https://www.diamondcomputacion.com.ar/netmak-nm-gs01/p",
    "marca": "Netmak",
@@ -7375,10 +7339,10 @@
     "Protocolo de comunicación": "Wi-Fi",
     "Tipo de dispositivo": "Cámara",
     "Resolución máxima de video": "Full HD",
-    "stockensucursal": "1",
+    "stockensucursal": "0",
     "IVA": "10.5%"
    },
-   "precio_desde": 30700.0,
+   "precio_desde": 32200.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -7390,11 +7354,11 @@
     {
      "sku": "300101502",
      "opciones": {},
-     "precio": 30700.0,
+     "precio": 32200.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/camara-vehicular-netmak-nm-ca300-dashcam/p?skuId=3867"
     }
    ]
@@ -8937,7 +8901,7 @@
    ],
    "descripcion": "La guirnalda solar Netmak NM-GS02 tiene cinco metros de luces multicolor para delinear una baranda o decorar un espacio que reciba luz solar.\n\nIncluye un panel solar con soporte. Sus diez luces LED pueden encenderse automáticamente al anochecer.",
    "caracteristicas": {
-    "stockensucursal": "0",
+    "stockensucursal": "1",
     "IVA": "21%"
    },
    "precio_desde": 22900.0,
@@ -15214,7 +15178,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/auricular-t-dagger-sona-t-rgh304w-white/p?skuId=3507"
     }
    ]
@@ -23457,7 +23421,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/teclado-redragon-kumara-k552rgb-m-magnetic-sp/p?skuId=3210"
     }
    ]
@@ -23473,7 +23437,7 @@
    "descripcion": "Netmak NM-LC308 lee códigos de barras y códigos QR por USB, para registrar productos o datos codificados desde el mismo lector.\n\nMarca Netmak\n\nModelo NM-LC308\n\nCódigos Códigos de barras y QR",
    "caracteristicas": {
     "IVA": "10.5%",
-    "stockensucursal": "0"
+    "stockensucursal": "1"
    },
    "precio_desde": 46600.0,
    "moneda": "ARS",
@@ -23668,7 +23632,7 @@
    "descripcion": "Netmak NM-LC502 lee códigos de barras con láser y permite moverse entre productos sin tener el lector conectado por cable a la computadora.\n\nMarca Netmak\n\nModelo NM-LC502\n\nConexión Inalámbrica\n\nTecnología de lectura Láser",
    "caracteristicas": {
     "IVA": "10.5%",
-    "stockensucursal": "0"
+    "stockensucursal": "1"
    },
    "precio_desde": 33500.0,
    "moneda": "ARS",
@@ -26462,7 +26426,7 @@
     "stockensucursal": "0",
     "IVA": "21"
    },
-   "precio_desde": 28800.0,
+   "precio_desde": 27800.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -26472,11 +26436,11 @@
     {
      "sku": "645487441",
      "opciones": {},
-     "precio": 28800.0,
+     "precio": 27800.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/micr-fono-netmak-nm-mc18-inal-mbrico-profesional-x2/p?skuId=3060"
     }
    ]
@@ -32712,7 +32676,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 99999,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/mochila-156-x-tech-xtb-221-gris/p?skuId=2720"
     }
    ]
@@ -34685,7 +34649,7 @@
     "Tipos de salida": "USB-C",
     "IVA": "21%"
    },
-   "precio_desde": 6900.0,
+   "precio_desde": 7200.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -34699,11 +34663,11 @@
       "Potencia": "20W",
       "stockensucursal": "0"
      },
-     "precio": 6900.0,
+     "precio": 7200.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/cargador-celular-netmak-usb-c-con-cable/p?skuId=2629"
     },
     {
@@ -35637,7 +35601,7 @@
      "sku": "30545486546",
      "opciones": {
       "Color": "Blanco",
-      "stockensucursal": "0"
+      "stockensucursal": "1"
      },
      "precio": 15600.0,
      "precio_anterior": null,
@@ -37621,7 +37585,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/placa-de-red-usb-d-link-dwa-185-ac1200-db-cant/p?skuId=2487"
     }
    ]
@@ -47974,7 +47938,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/cooler-raptor-cryo-rgb-95w-amd-intel/p?skuId=1981"
     }
    ]
@@ -48416,7 +48380,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/fuente-raptor-volt-650w-80-plus-bronze/p?skuId=1970"
     }
    ]
@@ -53296,7 +53260,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/router-tp-link-archer-ax53-ax3000-wir-dualband/p?skuId=1610"
     }
    ]
@@ -54300,7 +54264,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 99999,
      "url": "https://www.diamondcomputacion.com.ar/pendrive-hiksemi-m200r/p?skuId=3362"
     },
     {
@@ -61634,7 +61598,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/cartucho-alternativo-epson-t073/p?skuId=866"
     }
    ]
@@ -61710,7 +61674,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/cartucho-alternativo-epson-t062-t063/p?skuId=862"
     }
    ]
@@ -63095,7 +63059,7 @@
     "IVA": "21%",
     "stockensucursal": "0"
    },
-   "precio_desde": 11600.0,
+   "precio_desde": 12000.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -63107,7 +63071,7 @@
     {
      "sku": "90259025",
      "opciones": {},
-     "precio": 11600.0,
+     "precio": 12000.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
