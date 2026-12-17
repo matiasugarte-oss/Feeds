@@ -1,8 +1,8 @@
 {
  "tienda": "Diamond Computacion",
  "url": "https://www.diamondcomputacion.com.ar",
- "generado": "2026-12-17T17:03:11+00:00",
- "total": 1519,
+ "generado": "2026-12-17T17:55:51+00:00",
+ "total": 1528,
  "productos": [
   {
    "titulo": "Carry Disk Netmak NM-CASEAL 2.5\" SATA",
@@ -255,7 +255,7 @@
      "sku": "544320",
      "opciones": {
       "Color": "Magenta",
-      "stockensucursal": "1"
+      "stockensucursal": "0"
      },
      "precio": 23500.0,
      "precio_anterior": null,
@@ -7621,51 +7621,40 @@
    ]
   },
   {
-   "titulo": "Auricular Gamer VSG Shake USB con Micrófono y RGB",
-   "url": "https://www.diamondcomputacion.com.ar/vsg-shake/p",
+   "titulo": "Micrófono VSG Omkara USB",
+   "url": "https://www.diamondcomputacion.com.ar/microfono-vsg-omkara-usb/p",
    "marca": "VSG",
    "categorias": [
     "Perifericos",
-    "Auriculares"
+    "Micrófono"
    ],
-   "descripcion": "Auricular gamer VSG Shake con micrófono, conexión USB e iluminación RGB. Incluye un control en el cable para ajustar el audio y el modo vibración.\n\nParlantes de 50 mm y sonido estéreo con modo 7.1 virtual.\n\nVibración regulable e iluminación multicolor.\n\nUSB-A, cable trenzado de 2 m, micrófono omnidireccional y controles de audio en línea.",
+   "descripcion": "Micrófono USB VSG Omkara de condensador con patrón cardioide, soporte de escritorio y conexión USB para grabar voz, usar videollamadas o transmitir.\n\nCápsula de condensador con patrón cardioide.\n\nConexión USB para grabación de voz y transmisiones.\n\nIncluye un soporte para colocarlo sobre el escritorio.",
    "caracteristicas": {
     "Marca": "VSG",
-    "Modelo": "Shake",
-    "Driver": "50 mm",
-    "Forma": "Circumaural",
-    "Frecuencia": "20 Hz – 20 kHz",
-    "Sensibilidad": "115 dB SPL",
-    "T.H.D": "3 %",
-    "Marco": "ABS y metal",
-    "Almohadillas": "Cuero de proteína y espuma",
-    "Impedancia": "32 Ω",
+    "Modelo": "Omkara",
     "IVA": "21%",
-    "stockensucursal": "0",
-    "Inalámbrico": "No",
-    "Bluetooth": "No",
-    "Largo del Cable": "2 m",
-    "Compatibilidad": "PC con Windows",
-    "Patron Polar": "Omnidireccional"
+    "Patron Polar": "Cardioide",
+    "Tipo de micrófono": "Condensador",
+    "stockensucursal": "1",
+    "Tipo de conexión": "USB"
    },
-   "precio_desde": 22300.0,
+   "precio_desde": 78000.0,
    "moneda": "ARS",
-   "disponible": false,
+   "disponible": true,
    "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/170827/sku3888foto01.png?v=639324216897500000"
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/170768/sku3859foto01.png?v=639324202502370000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/170770/sku3859foto02.png?v=639324202547930000"
    ],
    "variantes": [
     {
-     "sku": "7453048706176",
-     "opciones": {
-      "Color": "Negro"
-     },
-     "precio": 22300.0,
+     "sku": "7453048707548",
+     "opciones": {},
+     "precio": 78000.0,
      "precio_anterior": null,
-     "disponible": false,
+     "disponible": true,
      "preorden": false,
-     "stock": 0,
-     "url": "https://www.diamondcomputacion.com.ar/vsg-shake/p?skuId=3888"
+     "stock": 1,
+     "url": "https://www.diamondcomputacion.com.ar/microfono-vsg-omkara-usb/p?skuId=3859"
     }
    ]
   },
@@ -15546,6 +15535,47 @@
    ]
   },
   {
+   "titulo": "Mouse Gamer T-Dagger Imperial T-TGM310-LIT Black",
+   "url": "https://www.diamondcomputacion.com.ar/mouse-gamer-t-dagger-imperial-t-tgm310-lit-black/p",
+   "marca": "T-Dagger",
+   "categorias": [
+    "Perifericos",
+    "Mouse"
+   ],
+   "descripcion": "Tené más controles al alcance de la mano con el T-Dagger Imperial T-TGM310-LIT. Tiene 8 botones. El sensor ofrece una resolución de Hasta 10000 DPI.\n\nMarca T-Dagger\n\nModelo Imperial T-TGM310-LIT\n\nTipo de mouse Gamer\n\nResolución Hasta 10000 DPI\n\nInalámbrico No\n\nCantidad de botones 8",
+   "caracteristicas": {
+    "Tipo de mouse": "Gamer",
+    "Inalámbrico": "No",
+    "Iluminación": "RGB",
+    "Resolución": "Hasta 10000 DPI",
+    "IVA": "10.5%",
+    "Construcción": "Carcasa tipo panal",
+    "Cantidad de botones": "8"
+   },
+   "precio_desde": 17600.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169663/6950376732132foto01.png?v=639281811365230000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169664/6950376732132foto02.png?v=639281811369300000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169665/6950376732132foto03.png?v=639281811372130000"
+   ],
+   "variantes": [
+    {
+     "sku": "6950376732132",
+     "opciones": {
+      "stockensucursal": "0"
+     },
+     "precio": 17600.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 10,
+     "url": "https://www.diamondcomputacion.com.ar/mouse-gamer-t-dagger-imperial-t-tgm310-lit-black/p?skuId=3497"
+    }
+   ]
+  },
+  {
    "titulo": "Mouse Gamer Redragon Cobra M711 V1 Negro",
    "url": "https://www.diamondcomputacion.com.ar/mouse-gamer-redragon-cobra-m711-v1-negro/p",
    "marca": "Redragon",
@@ -22915,6 +22945,51 @@
      "preorden": false,
      "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/monitor-msi-mag-272f-x24-27-240hz/p?skuId=3235"
+    }
+   ]
+  },
+  {
+   "titulo": "SSD Kingston DC600M SATA",
+   "url": "https://www.diamondcomputacion.com.ar/ssd-kingston-dc600m-sata/p",
+   "marca": "Kingston",
+   "categorias": [
+    "Componentes de PC",
+    "Discos Rígidos",
+    "Sólidos"
+   ],
+   "descripcion": "Renová tu PC o notebook con el Kingston DC600 M. Este SSD se instala en una bahía de 2,5 pulgadas y usa una conexión SATA Rev. 3.0, 6 Gb/s.\n\nKingston DC600M es un SSD interno en formato 2.5 pulgadas con interfaz SATA Rev. 3.0, 6 Gb/s.\n\nPuede usarse como unidad principal para el sistema y los programas o como almacenamiento adicional.\n\nMarca Kingston\n\nModelo DC600M\n\nInterfaz SATA Rev. 3.0, 6 Gb/s\n\nFactor de forma 2.5 pulgadas\n\nDimensiones 69,9 x 100 x 7 mm\n\nVariantes\n\n3840 GB · Hasta 560 MB/s de lectura y 530 MB/s de escritura\n\n7680 GB · Hasta 560 MB/s de lectura y 530 MB/s de escritura\n\nLas velocidades máximas pueden variar según el equipo.",
+   "caracteristicas": {
+    "Marca": "Kingston",
+    "Interfaz": "SATA Rev. 3.0, 6 Gb/s",
+    "Garantía": "5 años (limitada)",
+    "IVA": "10.5%",
+    "Dimensiones": "69,9 x 100 x 7 mm",
+    "Factor de forma": "2.5 pulgadas",
+    "Máxima velocidad de lectura": "Hasta 560 MB/s",
+    "Máxima velocidad de escritura": "Hasta 530 MB/s",
+    "MTTF": "2.000.000 horas"
+   },
+   "precio_desde": 6196916.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/168917/SEDC600M_3840G_1-zm-lg.jpg?v=639226636545900000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/168918/SEDC600M_3840G_1_angle-zm-lg.jpg?v=639226636546200000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/168919/SEDC600M_3840G_1_pkg-zm-lg.jpg?v=639226636546200000"
+   ],
+   "variantes": [
+    {
+     "sku": "55566",
+     "opciones": {
+      "Capacidad": "3840GB",
+      "stockensucursal": "0"
+     },
+     "precio": 6196916.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 10,
+     "url": "https://www.diamondcomputacion.com.ar/ssd-kingston-dc600m-sata/p?skuId=3226"
     }
    ]
   },
@@ -31162,6 +31237,49 @@
    ]
   },
   {
+   "titulo": "Placa de video MSI GeForce RTX 5050 Shadow 2X OC 8GB",
+   "url": "https://www.diamondcomputacion.com.ar/placa-de-video-msi-rtx-5050-shadow-2x-oc-8g/p",
+   "marca": "MSI",
+   "categorias": [
+    "Componentes de PC",
+    "Placas de Video",
+    "Nvidia"
+   ],
+   "descripcion": "Sumá gráficos dedicados a tu PC con la MSI GeForce RTX 5050 Shadow 2X OC. Tiene 8 GB de memoria de video para juegos y aplicaciones compatibles.\n\nMSI GeForce RTX 5050 Shadow 2X OC integra el chip gráfico RTX 5050 y 8 GB de memoria GDDR6.\n\nMarca MSI\n\nModelo GeForce RTX 5050 Shadow 2X OC\n\nMemoria de video 8 GB\n\nTipo de memoria GDDR6\n\nConectores de alimentación 1 x 8 pines\n\nFuente recomendada 550 W\n\nHDMI 1\n\nDisplayPort 3",
+   "caracteristicas": {
+    "Modelo": "RTX 5050 SHADOW 2X OC 8G",
+    "Memoria de video": "8GB",
+    "Tipo de memoria": "GDDR6",
+    "Velocidad de memoria": "20 Gbps",
+    "IVA": "10.5%",
+    "Resolución máxima": "7680 x 4320",
+    "Fuente recomendada": "550 W",
+    "Conectores de alimentación": "1 x 8 pines",
+    "HDMI": "1",
+    "Displayport": "3"
+   },
+   "precio_desde": 1210700.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167084/4711377379960_1.png?v=639098812267600000"
+   ],
+   "variantes": [
+    {
+     "sku": "4711377379960",
+     "opciones": {
+      "stockensucursal": "0"
+     },
+     "precio": 1210700.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 10,
+     "url": "https://www.diamondcomputacion.com.ar/placa-de-video-msi-rtx-5050-shadow-2x-oc-8g/p?skuId=2815"
+    }
+   ]
+  },
+  {
    "titulo": "Placa de video MSI GeForce RTX 5060 Ti Shadow 2X OC Plus 8GB",
    "url": "https://www.diamondcomputacion.com.ar/placa-de-video-msi-rtx-5060ti-shadow-2x-oc-plus-8g/p",
    "marca": "MSI",
@@ -31202,52 +31320,6 @@
      "preorden": false,
      "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/placa-de-video-msi-rtx-5060ti-shadow-2x-oc-plus-8g/p?skuId=2814"
-    }
-   ]
-  },
-  {
-   "titulo": "Escritorio Gamer Raptor Glow Station SE RGB",
-   "url": "https://www.diamondcomputacion.com.ar/escritorio-gamer-raptor-glow-station-se-rgb/p",
-   "marca": "Raptor",
-   "categorias": [
-    "Sillas y Escritorios",
-    "Escritorios"
-   ],
-   "descripcion": "Escritorio Gamer Raptor Glow Station SE RGB. La superficie o estructura usa madera mdf. Mide 120 x 60 x 75 cm.\n\nMarca Raptor\n\nMedidas 120 x 60 x 75 cm\n\nMaterial de la tapa Madera MDF\n\nMaterial de la estructura Metal\n\nPasacables Sí\n\nRegulación de altura No\n\nSoporte para monitor No",
-   "caracteristicas": {
-    "Tipo de escritorio": "Gamer",
-    "Material de la tapa": "Madera MDF",
-    "Material de la estructura": "Metal",
-    "Color": "Negro",
-    "Medidas": "120 x 60 x 75 cm",
-    "Peso": "15 kg",
-    "IVA": "21%",
-    "Pasacables": "Sí",
-    "Soporte para monitor": "No",
-    "Soporte para CPU": "No",
-    "Gancho para auriculares": "Sí",
-    "Iluminación RGB": "Sí",
-    "Regulación de altura": "No",
-    "stockensucursal": "0"
-   },
-   "precio_desde": 158900.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167076/0000000000418176000351252RAP-ESC-SE-RGB-005---1-.jpg?v=639172308177670000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167077/0000000000418176000251252RAP-ESC-SE-RGB-005---2-.jpg?v=639172308178030000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167078/0000000000418176000151251RAP-ESC-SE-RGB-005---3-.jpg?v=639172308178070000"
-   ],
-   "variantes": [
-    {
-     "sku": "418176",
-     "opciones": {},
-     "precio": 158900.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 10,
-     "url": "https://www.diamondcomputacion.com.ar/escritorio-gamer-raptor-glow-station-se-rgb/p?skuId=2812"
     }
    ]
   },
@@ -31462,52 +31534,6 @@
      "preorden": false,
      "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/placa-de-video-msi-gt1030-4g-lp-ddr4-oc/p?skuId=2804"
-    }
-   ]
-  },
-  {
-   "titulo": "Escritorio Gamer Raptor Glow Station RGB",
-   "url": "https://www.diamondcomputacion.com.ar/escritorio-gamer-raptor-glow-station-rgb/p",
-   "marca": "Raptor",
-   "categorias": [
-    "Sillas y Escritorios",
-    "Escritorios"
-   ],
-   "descripcion": "Escritorio Gamer Raptor Glow Station RGB. La superficie o estructura usa madera mdf. Mide 120 x 60 x 75 cm.\n\nMarca Raptor\n\nMedidas 120 x 60 x 75 cm\n\nMaterial de la tapa Madera MDF\n\nMaterial de la estructura Metal\n\nPasacables Sí\n\nRegulación de altura No\n\nSoporte para monitor No",
-   "caracteristicas": {
-    "Tipo de escritorio": "Gamer",
-    "Material de la tapa": "Madera MDF",
-    "Material de la estructura": "Metal",
-    "Color": "Negro",
-    "Medidas": "120 x 60 x 75 cm",
-    "Peso": "15 kg",
-    "IVA": "21%",
-    "Pasacables": "Sí",
-    "Soporte para monitor": "No",
-    "Soporte para CPU": "No",
-    "Gancho para auriculares": "Sí",
-    "Iluminación RGB": "Sí",
-    "Regulación de altura": "No",
-    "stockensucursal": "0"
-   },
-   "precio_desde": 425500.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167079/000000000041817753015RAP-ESC-SE-RGB-005---1-.jpg?v=639172309276970000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167080/0000000000418177000253100RAP-ESC-SE-RGB-005---3-.jpg?v=639172309276970000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167081/0000000000418177000353100RAP-ESC-SE-RGB-005---2-.jpg?v=639172309276970000"
-   ],
-   "variantes": [
-    {
-     "sku": "418177",
-     "opciones": {},
-     "precio": 425500.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 10,
-     "url": "https://www.diamondcomputacion.com.ar/escritorio-gamer-raptor-glow-station-rgb/p?skuId=2803"
     }
    ]
   },
@@ -34169,7 +34195,7 @@
    ],
    "descripcion": "Power Bank Kelyx Slim 20000mAh. Guardá una reserva de energía para el celular lejos de un enchufe.\n\nMarca Kelyx\n\nCapacidad 20000mAh",
    "caracteristicas": {
-    "stockensucursal": "1",
+    "stockensucursal": "0",
     "IVA": "21%"
    },
    "precio_desde": 43200.0,
@@ -34932,6 +34958,48 @@
      "preorden": false,
      "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/cable-usb-tipo-c-a-hdmi-18m-netmak-nm-tch2/p?skuId=2624"
+    }
+   ]
+  },
+  {
+   "titulo": "Cargador Celular Netmak 65W con Cable",
+   "url": "https://www.diamondcomputacion.com.ar/cargador-celular-netmak-nm-cp42-triple-65w-ccable/p",
+   "marca": "Netmak",
+   "categorias": [
+    "Accesorios Celulares",
+    "Cargadores",
+    "Cargadores"
+   ],
+   "descripcion": "Cargador Celular Netmak 65W con Cable. Los datos eléctricos de esta versión son 65.\n\nMarca Netmak\n\nPotencia total (W) 65\n\nPotencia por puerto (W) USB-C 1: 65 USB-C 2: 20 USB (QC 3.0): 30\n\nProtocolos de carga USB Power Delivery, Qualcomm Quick Charge\n\nTensión de entrada (V) 100 - 240 V AC\n\nCable incluido Sí\n\nPotencia 65 W\n\nPotencia 65W",
+   "caracteristicas": {
+    "Cable incluido": "Sí",
+    "Cantidad por tipo de salida": "USB-C: 2\nUSB: 1",
+    "Conectores del cable incluido": "USB-C",
+    "Potencia por puerto (W)": "USB-C 1: 65\nUSB-C 2: 20\nUSB (QC 3.0): 30",
+    "Potencia total (W)": "65",
+    "Protocolos de carga": "USB Power Delivery, Qualcomm Quick Charge",
+    "Tensión de entrada (V)": "100 - 240 V AC",
+    "IVA": "21%"
+   },
+   "precio_desde": 22000.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/166318/4242548_2.png?v=639046975296000000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/166319/4242548_1.png?v=639046975296300000"
+   ],
+   "variantes": [
+    {
+     "sku": "4242548",
+     "opciones": {
+      "stockensucursal": "0"
+     },
+     "precio": 22000.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 100,
+     "url": "https://www.diamondcomputacion.com.ar/cargador-celular-netmak-nm-cp42-triple-65w-ccable/p?skuId=2623"
     }
    ]
   },
@@ -39526,140 +39594,6 @@
    ]
   },
   {
-   "titulo": "Memoria RAM SODIMM 16GB DDR4 3200MHz Corsair Vengeance",
-   "url": "https://www.diamondcomputacion.com.ar/ram-16gb-ddr4-3200mhz-sodimm-vengeance-corsair/p",
-   "marca": "Corsair",
-   "categorias": [
-    "Componentes de PC",
-    "Memorias Ram",
-    "Notebook"
-   ],
-   "descripcion": "Dale más espacio a tus aplicaciones con la Corsair Vengeance. Suma 16 GB DDR4 a tu notebook compatible y trabaja a 3200 MT/s.\n\nCorsair Vengeance es una memoria DDR4 SO-DIMM de 16 GB para ampliar la RAM de una notebook con ranura de ese formato.\n\nLa velocidad nominal es de 3200 MT/s.\n\nMarca Corsair\n\nModelo Vengeance\n\nTipo de memoria DDR4\n\nCapacidad 16 GB\n\nVelocidad 3200 MT/s\n\nFormato SO-DIMM",
-   "caracteristicas": {
-    "Marca": "Corsair",
-    "Modelo": "Vengeance",
-    "Capacidad": "16GB",
-    "IVA": "10.5",
-    "Tipo": "DDR4",
-    "Velocidad": "3200MHZ",
-    "RGB": "No"
-   },
-   "precio_desde": 329700.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/165639/0000000000417894305841--1-.jpg?v=639035710215730000"
-   ],
-   "variantes": [
-    {
-     "sku": "613200222",
-     "opciones": {
-      "stockensucursal": "0"
-     },
-     "precio": 329700.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://www.diamondcomputacion.com.ar/ram-16gb-ddr4-3200mhz-sodimm-vengeance-corsair/p?skuId=2408"
-    }
-   ]
-  },
-  {
-   "titulo": "SSD Adata SU650 Sata",
-   "url": "https://www.diamondcomputacion.com.ar/ssd-adata-su650-sata/p",
-   "marca": "Adata",
-   "categorias": [
-    "Componentes de PC",
-    "Discos Rígidos",
-    "Sólidos"
-   ],
-   "descripcion": "Renová tu PC o notebook con el Adata SU650. Este SSD se instala en una bahía de 2,5 pulgadas y usa una conexión SATA III 6 Gb/s.\n\nAdata SU650 es un SSD interno en formato 2.5 pulgadas con interfaz SATA III 6 Gb/s.\n\nPuede usarse como unidad principal para el sistema y los programas o como almacenamiento adicional.\n\nMarca Adata\n\nModelo SU650\n\nInterfaz SATA III 6 Gb/s\n\nFactor de forma 2.5 pulgadas\n\nVariantes\n\n240 GB · Hasta 520 MB/s de lectura y 450 MB/s de escritura. Resistencia de 140 TBW\n\n256 GB · Hasta 520 MB/s de lectura y 450 MB/s de escritura. Resistencia de 140 TBW\n\n480 GB · Hasta 520 MB/s de lectura y 450 MB/s de escritura. Resistencia de 280 TBW\n\n512 GB · Hasta 520 MB/s de lectura y 450 MB/s de escritura. Resistencia de 280 TBW\n\nLas velocidades máximas pueden variar según el equipo.",
-   "caracteristicas": {
-    "Marca": "ADATA",
-    "Interfaz": "SATA III 6 Gb/s",
-    "Certificaciones": "CE, FCC, RoHS",
-    "IVA": "10.5",
-    "Factor de forma": "2.5 pulgadas",
-    "Máxima velocidad de lectura": "Hasta 520 MB/s",
-    "Máxima velocidad de escritura": "Hasta 450 MB/s"
-   },
-   "precio_desde": 99800.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/163419/p_su650_240gb.png?v=638847307880970000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/163420/23_p_su650_01_0628.jpg?v=638847307881130000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/163421/23_p_su650_04_0628.jpg?v=638847307881130000"
-   ],
-   "variantes": [
-    {
-     "sku": "66647",
-     "opciones": {
-      "Capacidad": "240GB",
-      "stockensucursal": "1"
-     },
-     "precio": 100300.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://www.diamondcomputacion.com.ar/ssd-adata-su650-sata/p?skuId=1823"
-    },
-    {
-     "sku": "256650256",
-     "opciones": {
-      "Capacidad": "256GB",
-      "stockensucursal": "0"
-     },
-     "precio": 99800.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 100,
-     "url": "https://www.diamondcomputacion.com.ar/ssd-adata-su650-sata/p?skuId=2677"
-    },
-    {
-     "sku": "66648",
-     "opciones": {
-      "Capacidad": "480GB",
-      "stockensucursal": "0"
-     },
-     "precio": 189800.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 100,
-     "url": "https://www.diamondcomputacion.com.ar/ssd-adata-su650-sata/p?skuId=2405"
-    },
-    {
-     "sku": "4711085931528",
-     "opciones": {
-      "Capacidad": "512GB",
-      "stockensucursal": "0"
-     },
-     "precio": 171500.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 10,
-     "url": "https://www.diamondcomputacion.com.ar/ssd-adata-su650-sata/p?skuId=2985"
-    },
-    {
-     "sku": "4711085945884",
-     "opciones": {
-      "Capacidad": "2TB"
-     },
-     "precio": 462000.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 100,
-     "url": "https://www.diamondcomputacion.com.ar/ssd-adata-su650-sata/p?skuId=3818"
-    }
-   ]
-  },
-  {
    "titulo": "SSD 250GB Western Digital Green",
    "url": "https://www.diamondcomputacion.com.ar/ssd-250gb-wd-green/p",
    "marca": "Western Digital",
@@ -40602,7 +40536,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/cargador-notebook-toshiba-19v-342a-5525mm/p?skuId=2358"
     }
    ]
@@ -50418,6 +50352,118 @@
    ]
   },
   {
+   "titulo": "Impresora Epson EcoTank M3170 Multifunción Monocromática",
+   "url": "https://www.diamondcomputacion.com.ar/impresora-epson-mf-m3170-ecotank-monocromatica/p",
+   "marca": "Epson",
+   "categorias": [
+    "Impresoras",
+    "Sistema continuo"
+   ],
+   "descripcion": "Epson EcoTank M3170 Multifunción Monocromática imprime mediante tecnología inyección de tinta monocromática.\n\nMarca Epson\n\nModelo EcoTank M3170 Multifunción Monocromática\n\nTecnología Inyección de tinta monocromática\n\nVelocidad ISO 20 ppm",
+   "caracteristicas": {
+    "Tecnología": "Inyección de tinta monocromática",
+    "Resolución": "Hasta 1200 x 2400 dpi",
+    "Velocidad": "Hasta 39 ppm (borrador), 20 ppm (normal ISO)",
+    "Velocidad ISO": "20 ppm",
+    "stockensucursal": "0",
+    "IVA": "21",
+    "Sistemas": "Windows, macOS",
+    "Dimensiones": "375 x 347 x 302 mm",
+    "Peso": "6.7 kg",
+    "País": "Indonesia",
+    "garantía": "1 año (o hasta 30.000 páginas, lo que ocurra primero) con el fabricante",
+    "Tamaño maximo": "Hasta tamaño A4",
+    "Tipo": "Cama plana / ADF",
+    "Resolución Óptica": "Hasta 1200 x 2400 dpi",
+    "Profundidad bit de color": "24 bits",
+    "Profundidad del  bit monocromatico": "1 bit",
+    "Profundidad Escala de Grises del Bit": "8 bits",
+    "Tamaños": "A4, A5, A6, B5, Oficio, Sobres",
+    "Capacidad": "Entrada: 250 hojas / Salida: 100 hojas",
+    "Voltaje Nominal": "100 – 240 V",
+    "Frecuencia Nominal": "50 / 60 Hz",
+    "Consumo de Energía": "Impresión: 12 W / Espera: 5 W / Apagado: 0.7 W"
+   },
+   "precio_desde": 971421.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/163180/M3170_690x460_1-botellas.jpg?v=638845583811670000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/163181/M3170_690x460_2.jpg?v=638845583812130000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/163182/M3170_690x460_5.jpg?v=638845583812130000"
+   ],
+   "variantes": [
+    {
+     "sku": "10343945869",
+     "opciones": {},
+     "precio": 971421.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 10,
+     "url": "https://www.diamondcomputacion.com.ar/impresora-epson-mf-m3170-ecotank-monocromatica/p?skuId=1804"
+    }
+   ]
+  },
+  {
+   "titulo": "Cooler Gabinete Formula V Floe ARPW 120mm",
+   "url": "https://www.diamondcomputacion.com.ar/cooler-gabinete-formula-v-floe-arpw-120mm/p",
+   "marca": "Formula  V",
+   "categorias": [
+    "Componentes de PC",
+    "Coolers",
+    "Gabinete"
+   ],
+   "descripcion": "Sumá ventilación e iluminación ARGB al gabinete con el Formula V Floe ARPW 120 mm. El ventilador mide 120 x 120 x 25 mm.\n\nLa medida del ventilador es 120 x 120 x 25 mm. El ventilador gira a 800 – 1800 RPM.\n\nMarca Formula V\n\nModelo Floe ARPW 120mm\n\nDimensión del ventilador 120 x 120 x 25 mm\n\nConexión 4 pines PWM + conector LED 3 pines\n\nVelocidad del ventilador 800 – 1800 RPM\n\nFlujo de aire máximo 65 CFM\n\nNivel de ruido 17 – 27 dBA\n\nIluminación ARGB\n\nVariantes\n\nColores · Negro, Blanco",
+   "caracteristicas": {
+    "Flujo de aire máximo": "65 CFM",
+    "Voltaje de funcionamiento del ventilador": "12V DC",
+    "Dimensión del ventilador": "120 x 120 x 25mm",
+    "Nivel de ruido": "17 – 27 dBA",
+    "IVA": "21%",
+    "Conexión": "4 pines PWM + conector LED 3 pines",
+    "Disipación de potencia": "No especificado",
+    "Velocidad del ventilador": "800 – 1800 RPM",
+    "Iluminación": "ARGB"
+   },
+   "precio_desde": 9900.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/163210/fan-cooler-120mm-formula-v-floe-black-argb-0.jpg?v=638846385155270000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/163211/fan-cooler-120mm-formula-v-floe-black-argb-2.jpg?v=638846385155430000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/163212/fan-cooler-120mm-formula-v-floe-black-argb-1.jpg?v=638846385155430000"
+   ],
+   "variantes": [
+    {
+     "sku": "4711401661023",
+     "opciones": {
+      "Color": "Negro",
+      "stockensucursal": "1"
+     },
+     "precio": 9900.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 1,
+     "url": "https://www.diamondcomputacion.com.ar/cooler-gabinete-formula-v-floe-arpw-120mm/p?skuId=1796"
+    },
+    {
+     "sku": "4711401661030",
+     "opciones": {
+      "Color": "Blanco",
+      "stockensucursal": "1"
+     },
+     "precio": 11900.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 1,
+     "url": "https://www.diamondcomputacion.com.ar/cooler-gabinete-formula-v-floe-arpw-120mm/p?skuId=1797"
+    }
+   ]
+  },
+  {
    "titulo": "Cooler Gabinete Corsair iCUE AF120 RGB x2 120mm",
    "url": "https://www.diamondcomputacion.com.ar/cooler-gabinete-corsair-icue-af120-rgb-x2-120mm/p",
    "marca": "Corsair",
@@ -54711,6 +54757,60 @@
    ]
   },
   {
+   "titulo": "Pendrive ADATA UE800",
+   "url": "https://www.diamondcomputacion.com.ar/pendrive-adata-ue800/p",
+   "marca": "Adata",
+   "categorias": [
+    "Almacenamiento",
+    "Pendrives"
+   ],
+   "descripcion": "Adata UE800 se conecta mediante USB 3.2 Gen 1.\n\nLa capacidad depende de la variante seleccionada.\n\nMarca Adata\n\nModelo UE800\n\nCompatibilidad Computadoras (Windows, macOS, Linux), Tabletas y smartphones con USB-C\n\nDimensiones 73 mm x 21,3 mm x 8,9 mm\n\nInterfaz USB 3.2 Gen 1\n\nVariantes\n\n128 GB\n\n256 GB",
+   "caracteristicas": {
+    "Velocidad": "USB 3.2 Gen 1",
+    "Compatibilidad": "Computadoras (Windows, macOS, Linux), Tabletas y smartphones con USB-C",
+    "Dimensiones": "73 mm x 21,3 mm x 8,9 mm",
+    "Peso": "13g",
+    "Garantía": "5 años",
+    "IVA": "21"
+   },
+   "precio_desde": 53900.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/162186/p_ue800_128gb_1000x1000.png.png?v=638804955509530000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/162187/u800_p_01_1tb_1000x1000.png.png?v=638804955509830000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/162188/u800_p_03_1tb_1000x1000.png.png?v=638804955509830000"
+   ],
+   "variantes": [
+    {
+     "sku": "64945",
+     "opciones": {
+      "Capacidad": "128GB",
+      "stockensucursal": "0"
+     },
+     "precio": 53900.0,
+     "precio_anterior": null,
+     "disponible": false,
+     "preorden": false,
+     "stock": 0,
+     "url": "https://www.diamondcomputacion.com.ar/pendrive-adata-ue800/p?skuId=1514"
+    },
+    {
+     "sku": "64947",
+     "opciones": {
+      "Capacidad": "256GB",
+      "stockensucursal": "1"
+     },
+     "precio": 55700.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 1,
+     "url": "https://www.diamondcomputacion.com.ar/pendrive-adata-ue800/p?skuId=1531"
+    }
+   ]
+  },
+  {
    "titulo": "Motherboard ASUS Prime B550M-K DDR4 AM4",
    "url": "https://www.diamondcomputacion.com.ar/mother-asus-prime-b550m-k/p",
    "marca": "ASUS",
@@ -55028,6 +55128,54 @@
      "preorden": false,
      "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/gabinete-lnz-y10/p?skuId=1461"
+    }
+   ]
+  },
+  {
+   "titulo": "Gabinete LNZ Y11",
+   "url": "https://www.diamondcomputacion.com.ar/gabinete-lnz-y11/p",
+   "marca": "LNZ",
+   "categorias": [
+    "Componentes de PC",
+    "Gabinetes"
+   ],
+   "descripcion": "Armá tu PC en el LNZ Y11. El gabinete admite placas madre ATX, Mini-ITX y Micro-ATX.\n\nAdmite placas de video de hasta 310 mm y disipadores de hasta 150 mm. El gabinete incluye puertos 1 x USB 3.0, 1 x USB 2.0, 1 x conector de audio.\n\nMarca LNZ\n\nModelo Y11\n\nFormato de placa madre admitido ATX, Mini-ITX y Micro-ATX\n\nLargo máximo de placa de video 310 mm\n\nAltura máxima de disipador 150 mm\n\nPuertos del gabinete 1 x USB 3.0, 1 x USB 2.0, 1 x conector de audio\n\nRadiadores compatibles Superior: hasta 360 mm\n\nFuente incluida No",
+   "caracteristicas": {
+    "Color": "Negro",
+    "Puertos de expansión": "7",
+    "Material": "Acero / Vidrio templado",
+    "Dimensiones": "320 mm x 183 mm x 430 mm",
+    "IVA": "10.5",
+    "Tamaño de mother": "ATX, Mini-ITX y Micro-ATX",
+    "Espacio de GPU": "310 mm",
+    "Espacio de CPU": "150 mm",
+    "Cooler de aire": "158 mm",
+    "Refrigeración Liquida": "Superior: hasta 360 mm",
+    "Fuente": "No",
+    "Bahía 3.5\"": "1",
+    "Bahía 2.5\"": "2",
+    "Puertos I/O": "1 x USB 3.0, 1 x USB 2.0,  1 x conector de audio"
+   },
+   "precio_desde": 58700.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/162007/gabinete-gamer-lnz-y11-vidrio-templado-4fan-argb-1.jpg.jpg?v=638803357137470000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/162008/gabinete-gamer-lnz-y11-vidrio-templado-4fan-argb-0.jpg.jpg?v=638803357138100000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/162009/gabinete-gamer-lnz-y11-vidrio-templado-4fan-argb-2.jpg.jpg?v=638803357138230000"
+   ],
+   "variantes": [
+    {
+     "sku": "325435226626",
+     "opciones": {
+      "stockensucursal": "0"
+     },
+     "precio": 58700.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 1,
+     "url": "https://www.diamondcomputacion.com.ar/gabinete-lnz-y11/p?skuId=1460"
     }
    ]
   },
@@ -57361,6 +57509,103 @@
      "preorden": false,
      "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/kit-teclado-y-mouse-genius-km-8101-black-sp/p?skuId=1319"
+    }
+   ]
+  },
+  {
+   "titulo": "Motherboard MSI H610M-S Pro DDR4 LGA1700",
+   "url": "https://www.diamondcomputacion.com.ar/mother-msi-h610m-s-pro/p",
+   "marca": "MSI",
+   "categorias": [
+    "Componentes de PC",
+    "Motherboards",
+    "Intel"
+   ],
+   "descripcion": "Armá tu PC con la MSI H610 M-S Pro. Admite procesadores para zócalo LGA1700 y memoria DDR4.\n\nArmá tu PC con la MSI H610M-S Pro, una placa madre con zócalo LGA1700 y chipset Intel® H610 Express Chipset.\n\nTiene 2 ranuras para memorias DDR4.\n\nMarca MSI\n\nModelo H610M-S Pro\n\nZócalo LGA1700\n\nChipset Intel® H610 Express Chipset\n\nDiseño Micro-ATX\n\nRAM DDR4\n\nSlots RAM 2\n\nInterfaz de almacenamiento 1x M.2, 2x SATA\n\nPuertos de expansión 1x PCIe 4.0/3.0 x16, 1x PCIe 3.0 x1\n\nLAN Realtek® RTL8111H Gigabit LAN",
+   "caracteristicas": {
+    "Procesador": "Intel 14va, 13va y 12va Gen (Intel Core, Pentium Gold y Celeron)",
+    "Chipset": "Intel® H610 Express Chipset",
+    "RAM": "DDR4",
+    "Audio": "Realtek ALC897",
+    "LAN": "Realtek® RTL8111H Gigabit LAN",
+    "Wireless": "N/A",
+    "Diseño": "Micro-ATX",
+    "Zocalo": "LGA1700",
+    "Slots RAM": "2",
+    "IVA": "10.5%",
+    "Puertos de expansión": "1x PCIe 4.0/3.0 x16, 1x PCIe 3.0 x1",
+    "Interfaz de almacenamiento": "1x M.2, 2x SATA",
+    "USB": "2x USB 3.2 Gen1 / 4x USB 2.0"
+   },
+   "precio_desde": 135200.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/161382/610170044_5.jpg?v=638654591925770000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/161383/610170044_1.jpg?v=639167803932730000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/161384/610170044_2.jpg?v=639167803932730000"
+   ],
+   "variantes": [
+    {
+     "sku": "610170044",
+     "opciones": {
+      "stockensucursal": "0"
+     },
+     "precio": 135200.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 1,
+     "url": "https://www.diamondcomputacion.com.ar/mother-msi-h610m-s-pro/p?skuId=1312"
+    }
+   ]
+  },
+  {
+   "titulo": "Motherboard Gigabyte A520M-K V2 DDR4 AM4",
+   "url": "https://www.diamondcomputacion.com.ar/mother-gigabyte-a520m-k-v2/p",
+   "marca": "Gigabyte",
+   "categorias": [
+    "Componentes de PC",
+    "Motherboards",
+    "AMD"
+   ],
+   "descripcion": "Armá tu PC con la Gigabyte A520 M-K V2. Admite procesadores para zócalo AM4 y memoria DDR4.\n\nGigabyte A520M-K V2 combina el chipset AMD A520 con zócalo AM4.\n\nTiene 2 ranuras para memoria DDR4. Para almacenamiento ofrece 1x M.2, 4x SATA.\n\nMarca Gigabyte\n\nModelo A520M-K V2\n\nZócalo AM4\n\nChipset AMD A520\n\nDiseño Micro-ATX\n\nRAM DDR4\n\nSlots RAM 2\n\nInterfaz de almacenamiento 1x M.2, 4x SATA\n\nPuertos de expansión 1x PCIe 3.0 x16, 1x PCIe 3.0 x1\n\nLAN Realtek® GbE LAN chip",
+   "caracteristicas": {
+    "Procesador": "AMD Ryzen 3, 5, 7 y 9 Serie 3xxx, 4xxx y 5xxx",
+    "Chipset": "AMD A520",
+    "RAM": "DDR4",
+    "Audio": "Realtek Audio CODEC",
+    "LAN": "Realtek® GbE LAN chip",
+    "Wireless": "N/A",
+    "BIOS": "1 x 128 Mbit flash",
+    "Diseño": "Micro-ATX",
+    "Zocalo": "AM4",
+    "Slots RAM": "2",
+    "IVA": "10.5%",
+    "Puertos de expansión": "1x PCIe 3.0 x16, 1x PCIe 3.0 x1",
+    "Interfaz de almacenamiento": "1x M.2, 4x SATA",
+    "USB": "4x USB 3.2 Gen1 / 2x USB 2.0"
+   },
+   "precio_desde": 109600.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/161362/63061_1.jpg?v=638653896619400000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/161363/63061_2.jpg?v=639167979749330000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/161364/63061_3.jpg?v=639167979749500000"
+   ],
+   "variantes": [
+    {
+     "sku": "63061",
+     "opciones": {
+      "stockensucursal": "0"
+     },
+     "precio": 109600.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 1,
+     "url": "https://www.diamondcomputacion.com.ar/mother-gigabyte-a520m-k-v2/p?skuId=1299"
     }
    ]
   },
@@ -61154,6 +61399,51 @@
    ]
   },
   {
+   "titulo": "SSD 120GB Netac SA500",
+   "url": "https://www.diamondcomputacion.com.ar/disco-solido-ssd-netac-sa500-120gb/p",
+   "marca": "Netac",
+   "categorias": [
+    "Componentes de PC",
+    "Discos Rígidos",
+    "Sólidos"
+   ],
+   "descripcion": "Renová tu PC o notebook con el Netac SA500. Este SSD se instala en una bahía de 2,5 pulgadas y usa una conexión SATA III.\n\nNetac SA500 es un SSD interno en formato 2.5 pulgadas con interfaz SATA III de 120 GB.\n\nAlcanza hasta 500 MB/s en lectura y 400 MB/s en escritura. Puede alojar el sistema, programas o archivos.\n\nMarca Netac\n\nModelo SA500\n\nInterfaz SATA III\n\nFactor de forma 2.5 pulgadas\n\nCapacidad 120 GB\n\nMáxima velocidad de lectura 500 MB/s\n\nMáxima velocidad de escritura 400 MB/s\n\nDimensiones 100 x 69.85 x 7 mm",
+   "caracteristicas": {
+    "Marca": "Netac",
+    "Interfaz": "SATA III",
+    "Garantía": "3 años",
+    "IVA": "10.5",
+    "Dimensiones": "100 x 69.85 x 7 mm",
+    "Factor de forma": "2.5 pulgadas",
+    "Máxima velocidad de lectura": "500MB/s",
+    "Máxima velocidad de escritura": "400MB/s",
+    "MTTF": "1.500.000 horas"
+   },
+   "precio_desde": 56300.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/159587/50025120_1.jpg?v=638300437533130000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/159588/50025120_2.jpg?v=639294073957600000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/159589/50025120_3.jpg?v=639294073957670000"
+   ],
+   "variantes": [
+    {
+     "sku": "81101",
+     "opciones": {
+      "Capacidad": "120GB",
+      "stockensucursal": "0"
+     },
+     "precio": 56300.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 100,
+     "url": "https://www.diamondcomputacion.com.ar/disco-solido-ssd-netac-sa500-120gb/p?skuId=953"
+    }
+   ]
+  },
+  {
    "titulo": "Router TP-Link Archer C80 AC1900",
    "url": "https://www.diamondcomputacion.com.ar/router-wifi-tp-link-archer-c80/p",
    "marca": "TP Link",
@@ -64196,6 +64486,55 @@
    ]
   },
   {
+   "titulo": "Mouse Gamer Redragon M808W-KS Storm Pro",
+   "url": "https://www.diamondcomputacion.com.ar/mouse-gamer-redragon-m808w-ks/p",
+   "marca": "Redragon",
+   "categorias": [
+    "Perifericos",
+    "Mouse"
+   ],
+   "descripcion": "Tené más controles al alcance de la mano con el Redragon M808 W-KS Storm Pro. Tiene 8 botones. El sensor ofrece una resolución de 100 - 16000 DPI.\n\nRedragon M808W-KS Storm Pro usa un sensor óptico con resolución de 100 - 16000 DPI.\n\nSe conecta por inalámbrica.\n\nMarca Redragon\n\nModelo M808W-KS Storm Pro\n\nTipo de mouse Gamer\n\nSensor Óptico\n\nResolución 100 - 16000 DPI\n\nInalámbrico Sí\n\nBluetooth No\n\nCantidad de botones 8\n\nForma Diestro\n\nLongitud del cable 1.8 m",
+   "caracteristicas": {
+    "Tipo de mouse": "Gamer",
+    "Inalámbrico": "Sí",
+    "Bluetooth": "No",
+    "Iluminación": "RGB",
+    "Garantía": "6 meses",
+    "Sensor": "Óptico",
+    "Resolución": "100 - 16000 DPI",
+    "Velocidad": "125 Hz / 1.000 Hz",
+    "Longitud del cable": "1.8 m",
+    "IVA": "10.5",
+    "Tamaño": "12.7 x 6.6 x 4 cm",
+    "Construcción": "Plástico",
+    "Forma": "Diestro",
+    "Cantidad de botones": "8",
+    "Peso": "96.5 g"
+   },
+   "precio_desde": 56700.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/158545/6950376709936_1.jpg?v=638162358718070000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/158546/6950376709936_2.jpg?v=638162358834800000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/158547/6950376709936_3.jpg?v=638162358945670000"
+   ],
+   "variantes": [
+    {
+     "sku": "6950376709936",
+     "opciones": {
+      "stockensucursal": "0"
+     },
+     "precio": 56700.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 1,
+     "url": "https://www.diamondcomputacion.com.ar/mouse-gamer-redragon-m808w-ks/p?skuId=685"
+    }
+   ]
+  },
+  {
    "titulo": "Router TP-Link TL-WR841HP WiFi",
    "url": "https://www.diamondcomputacion.com.ar/router-wifi-tp-link-tl-wr841hp/p",
    "marca": "TP Link",
@@ -66535,6 +66874,53 @@
      "preorden": false,
      "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/monitor-hikvision-dsd5022qeb-22-led-full-hd-60hz-5ms/p?skuId=385"
+    }
+   ]
+  },
+  {
+   "titulo": "Monitor Philips 193V5LHSB2/55 19\" HD",
+   "url": "https://www.diamondcomputacion.com.ar/monitor-philips-193v5lhsb255-19-lcd-hd-60hz-5ms/p",
+   "marca": "Philips",
+   "categorias": [
+    "Monitores",
+    "Monitores de Oficina"
+   ],
+   "descripcion": "Trabajá con documentos y mirá videos en el Philips 193V5LHSB2/55. Tiene una pantalla LCD de 19 pulgadas con resolución HD.\n\nPhilips 193V5LHSB2/55 combina una pantalla de 19 pulgadas con resolución HD.\n\nLa frecuencia de actualización es de 60 Hz.\n\nMarca Philips\n\nModelo 193V5LHSB2/55\n\nPulgadas 19 pulgadas\n\nResolución HD\n\nPanel LCD\n\nTasa de refresco 60 Hz\n\nTiempo de respuesta 1 ms\n\nHDMI 1\n\nMontaje VESA 100 x 100 mm (M4 x 10 mm)",
+   "caracteristicas": {
+    "Tipo": "Plano",
+    "Relación de aspecto": "16:9",
+    "Panel": "LCD",
+    "Tiempo de respuesta": "1 ms",
+    "Resolución": "HD",
+    "Tasa de refresco": "60 Hz",
+    "Pulgadas": "19 pulgadas",
+    "IVA": "21%",
+    "HDMI": "1",
+    "VGA": "1",
+    "Jack 3.5mm": "No",
+    "Ethernet": "No",
+    "Montaje VESA": "100 x 100 mm (M4 x 10 mm)"
+   },
+   "precio_desde": 159900.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/156863/27341_2.jpg?v=638069061305000000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/156864/27341_3.jpg?v=639168753878700000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/156865/27341_4.jpg?v=639168753878870000"
+   ],
+   "variantes": [
+    {
+     "sku": "27341",
+     "opciones": {
+      "stockensucursal": "0"
+     },
+     "precio": 159900.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 1,
+     "url": "https://www.diamondcomputacion.com.ar/monitor-philips-193v5lhsb255-19-lcd-hd-60hz-5ms/p?skuId=368"
     }
    ]
   },
