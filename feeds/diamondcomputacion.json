@@ -1,8 +1,8 @@
 {
  "tienda": "Diamond Computacion",
  "url": "https://www.diamondcomputacion.com.ar",
- "generado": "2026-12-17T15:07:20+00:00",
- "total": 1530,
+ "generado": "2026-12-17T16:00:27+00:00",
+ "total": 1528,
  "productos": [
   {
    "titulo": "Carry Disk Netmak NM-CASEAL 2.5\" SATA",
@@ -1157,9 +1157,9 @@
      },
      "precio": 27200.0,
      "precio_anterior": null,
-     "disponible": false,
+     "disponible": true,
      "preorden": false,
-     "stock": 0,
+     "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/tinta-epson-t574/p?skuId=3092"
     },
     {
@@ -1172,7 +1172,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/tinta-epson-t574/p?skuId=3093"
     },
     {
@@ -1183,9 +1183,9 @@
      },
      "precio": 27200.0,
      "precio_anterior": null,
-     "disponible": false,
+     "disponible": true,
      "preorden": false,
-     "stock": 0,
+     "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/tinta-epson-t574/p?skuId=3543"
     },
     {
@@ -1209,9 +1209,9 @@
      },
      "precio": 27200.0,
      "precio_anterior": null,
-     "disponible": false,
+     "disponible": true,
      "preorden": false,
-     "stock": 0,
+     "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/tinta-epson-t574/p?skuId=3545"
     },
     {
@@ -1222,9 +1222,9 @@
      },
      "precio": 26800.0,
      "precio_anterior": null,
-     "disponible": false,
+     "disponible": true,
      "preorden": false,
-     "stock": 0,
+     "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/tinta-epson-t574/p?skuId=3546"
     }
    ]
@@ -3660,7 +3660,7 @@
       "Capacidad": "2TB",
       "stockensucursal": "0"
      },
-     "precio": 629900.0,
+     "precio": 670500.0,
      "precio_anterior": null,
      "disponible": false,
      "preorden": false,
@@ -3791,7 +3791,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/auricular-redragon-h260-hylas-rgb/p?skuId=1175"
     }
    ]
@@ -5654,7 +5654,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/placa-de-video-asus-dual-rtx-5060-ti-oc-evo-16-gb/p?skuId=3937"
     }
    ]
@@ -6657,7 +6657,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/havit-hv-mp830/p?skuId=3898"
     }
    ]
@@ -9760,7 +9760,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/barra-de-sonido-gtc-spg-152-usb/p?skuId=3783"
     }
    ]
@@ -13774,7 +13774,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/disco-externo-1tb-adata-ahv300-usb/p?skuId=3633"
     },
     {
@@ -14053,7 +14053,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/gabinete-lnz-k11-frgb-blk/p?skuId=3627"
     }
    ]
@@ -14733,7 +14733,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/camara-de-seguridad-mercusys-mc510-2k-qhd-exterior/p?skuId=3528"
     }
    ]
@@ -15257,7 +15257,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/auricular-t-dagger-sona-t-rgh304w-white/p?skuId=3507"
     }
    ]
@@ -15619,7 +15619,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/mouse-gamer-redragon-cobra-m711-v1-negro/p?skuId=3496"
     }
    ]
@@ -19356,56 +19356,6 @@
    ]
   },
   {
-   "titulo": "Gabinete Evolabs Luma Dark EVO-315MB con Fan",
-   "url": "https://www.diamondcomputacion.com.ar/gabinete-evolabs-luma-dark-evo-315mb-con-fan/p",
-   "marca": "Evolabs",
-   "categorias": [
-    "Componentes de PC",
-    "Gabinetes"
-   ],
-   "descripcion": "Armá tu PC en el Evolabs Luma Dark EVO-315MB con Fan. El gabinete admite placas madre Micro ATX / Mini ITX (Back Connect).\n\nAdmite placas de video de hasta 420 mm y disipadores de hasta 165 mm. El gabinete incluye puertos 1 USB 3.0; 1 USB 2.0; HD Audio. Incluye ventiladores 6 x 120 mm PWM (2 inversos / 4 normales).\n\nMarca Evolabs\n\nModelo Luma Dark EVO-315MB con Fan\n\nFormato de placa madre admitido Micro ATX / Mini ITX (Back Connect)\n\nLargo máximo de placa de video 420 mm\n\nAltura máxima de disipador 165 mm\n\nPuertos del gabinete 1 USB 3.0; 1 USB 2.0; HD Audio\n\nVentiladores incluidos 6 x 120 mm PWM (2 inversos / 4 normales)\n\nVentiladores admitidos Superior: 3 x 120 mm o 2 x 140 mm / Lateral: 2 x 120 mm / Trasero: 1 x 120 mm / Inferior: 3 x 120 mm\n\nRadiadores compatibles Superior: 120/240/280/360 mm; lateral: 120/240 mm; trasero: 120 mm\n\nFuente incluida No",
-   "caracteristicas": {
-    "Ventiladores incluidos": "6 x 120 mm PWM (2 inversos / 4 normales)",
-    "Ventiladores admitidos": "Superior: 3 x 120 mm o 2 x 140 mm / Lateral: 2 x 120 mm / Trasero: 1 x 120 mm / Inferior: 3 x 120 mm",
-    "Color": "Negro",
-    "Puertos de expansión": "5",
-    "Material": "Acero SPCC / Vidrio templado",
-    "Dimensiones": "442 x 280 x 369 mm (L x An x Al)",
-    "IVA": "10.5%",
-    "Tamaño de mother": "Micro ATX / Mini ITX (Back Connect)",
-    "Espacio de GPU": "420 mm",
-    "Espacio de CPU": "165 mm",
-    "Cooler de aire": "6 x 120 mm PWM",
-    "Refrigeración Liquida": "Superior: 120/240/280/360 mm; lateral: 120/240 mm; trasero: 120 mm",
-    "Fuente": "No",
-    "Bahía 3.5\"": "2",
-    "Bahía 2.5\"": "1 (compartida con 3.5 pulgadas)",
-    "Puertos I/O": "1 USB 3.0; 1 USB 2.0; HD Audio"
-   },
-   "precio_desde": 107700.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169354/3154849315_1.png?v=639268099137470000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169355/3154849315_2.png?v=639268099137700000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169356/3154849315_3.png?v=639268099137770000"
-   ],
-   "variantes": [
-    {
-     "sku": "3154849315",
-     "opciones": {
-      "stockensucursal": "0"
-     },
-     "precio": 107700.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://www.diamondcomputacion.com.ar/gabinete-evolabs-luma-dark-evo-315mb-con-fan/p?skuId=3378"
-    }
-   ]
-  },
-  {
    "titulo": "Fuente Sentey MBP850-VM 850W 80+ Bronze",
    "url": "https://www.diamondcomputacion.com.ar/fuente-sentey-mbp850-vm-850w-80-bronze/p",
    "marca": "Sentey",
@@ -20720,7 +20670,7 @@
    "caracteristicas": {
     "IVA": "21%"
    },
-   "precio_desde": 24800.0,
+   "precio_desde": 26400.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -20747,7 +20697,7 @@
       "Color": "Oro Rosado",
       "stockensucursal": "0"
      },
-     "precio": 24800.0,
+     "precio": 26400.0,
      "precio_anterior": null,
      "disponible": false,
      "preorden": false,
@@ -20900,7 +20850,7 @@
       "Color": "Amarillo",
       "stockensucursal": "0"
      },
-     "precio": 25900.0,
+     "precio": 27600.0,
      "precio_anterior": null,
      "disponible": false,
      "preorden": false,
@@ -21493,7 +21443,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 99999,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/gabinete-kit-gmx-115-con-teclado-mouse-y-fuente-500w/p?skuId=3298"
     }
    ]
@@ -32449,40 +32399,6 @@
    ]
   },
   {
-   "titulo": "Toner Alternativo Ricoh SP 310",
-   "url": "https://www.diamondcomputacion.com.ar/toner-alt-ricoh-sp-310/p",
-   "marca": "Genérico",
-   "categorias": [
-    "Insumos Alternativos",
-    "Toners Alternativos"
-   ],
-   "descripcion": "Toner Alternativo Ricoh SP 310. Es compatible con la línea de impresoras Ricoh que usa esta referencia.\n\nCompatible con Ricoh",
-   "caracteristicas": {
-    "IVA": "21%",
-    "Compatible con": "Ricoh"
-   },
-   "precio_desde": 37900.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/168822/toner_alternativo_fondo_transparente.png?v=639204131237670000"
-   ],
-   "variantes": [
-    {
-     "sku": "310310310",
-     "opciones": {
-      "stockensucursal": "0"
-     },
-     "precio": 37900.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://www.diamondcomputacion.com.ar/toner-alt-ricoh-sp-310/p?skuId=2742"
-    }
-   ]
-  },
-  {
    "titulo": "Toner Alternativo Pantum TL5120X",
    "url": "https://www.diamondcomputacion.com.ar/toner-alt-pantum-tl5120x/p",
    "marca": "Genérico",
@@ -33018,7 +32934,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 99999,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/mochila-156-x-tech-xtb-221-gris/p?skuId=2720"
     }
    ]
@@ -34152,7 +34068,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/resma-oficio/p?skuId=2661"
     }
    ]
@@ -34286,7 +34202,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/hub-usb-genius-uh-545-usb-c-a-rj45/p?skuId=2654"
     }
    ]
@@ -37854,7 +37770,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/placa-de-red-d-link-pci-e-dwa-548-wifi4-n300-2-ant/p?skuId=2489"
     }
    ]
@@ -37927,7 +37843,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/placa-de-red-usb-d-link-dwa-185-ac1200-db-cant/p?skuId=2487"
     }
    ]
@@ -41193,7 +41109,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 99999,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/aire-comprimido-gtc-adg-001/p?skuId=2341"
     }
    ]
@@ -41654,7 +41570,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/adaptador-bluetooth-usb-transmisorreceptor-nm-bt8/p?skuId=2311"
     }
    ]
@@ -44110,7 +44026,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/ssd-1tb-nvme-kingston-fury-renegade-m-2-g5/p?skuId=2212"
     }
    ]
@@ -53064,7 +52980,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/motherboard-asus-prime-h610m-k-lga1700/p?skuId=1638"
     },
     {
@@ -53771,7 +53687,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/router-tp-link-archer-ax53-ax3000-wir-dualband/p?skuId=1610"
     }
    ]
@@ -54778,7 +54694,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 99999,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/pendrive-hiksemi-m200r/p?skuId=3362"
     },
     {
@@ -56124,7 +56040,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/gabinete-msi-mag-forge-m100a-fan-rgb/p?skuId=1440"
     }
    ]
@@ -56993,7 +56909,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/disco-externo-kingston-xs1000/p?skuId=1380"
     },
     {
@@ -57655,7 +57571,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/kit-teclado-y-mouse-intco-bluetooth-rdkm-908-blanco/p?skuId=1322"
     }
    ]
@@ -58408,7 +58324,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/combo-mouse-wireless-centrophorus-mousepad-pisces-redragon-m601wl-ba/p?skuId=1255"
     }
    ]
@@ -61110,7 +61026,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/sistema-wifi-mesh-tp-link-deco-e4-ac1200/p?skuId=1017"
     }
    ]
@@ -62271,51 +62187,6 @@
      "preorden": false,
      "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/cartucho-hp-667/p?skuId=2611"
-    }
-   ]
-  },
-  {
-   "titulo": "SSD 120GB Netac SA500",
-   "url": "https://www.diamondcomputacion.com.ar/disco-solido-ssd-netac-sa500-120gb/p",
-   "marca": "Netac",
-   "categorias": [
-    "Componentes de PC",
-    "Discos Rígidos",
-    "Sólidos"
-   ],
-   "descripcion": "Renová tu PC o notebook con el Netac SA500. Este SSD se instala en una bahía de 2,5 pulgadas y usa una conexión SATA III.\n\nNetac SA500 es un SSD interno en formato 2.5 pulgadas con interfaz SATA III de 120 GB.\n\nAlcanza hasta 500 MB/s en lectura y 400 MB/s en escritura. Puede alojar el sistema, programas o archivos.\n\nMarca Netac\n\nModelo SA500\n\nInterfaz SATA III\n\nFactor de forma 2.5 pulgadas\n\nCapacidad 120 GB\n\nMáxima velocidad de lectura 500 MB/s\n\nMáxima velocidad de escritura 400 MB/s\n\nDimensiones 100 x 69.85 x 7 mm",
-   "caracteristicas": {
-    "Marca": "Netac",
-    "Interfaz": "SATA III",
-    "Garantía": "3 años",
-    "IVA": "10.5",
-    "Dimensiones": "100 x 69.85 x 7 mm",
-    "Factor de forma": "2.5 pulgadas",
-    "Máxima velocidad de lectura": "500MB/s",
-    "Máxima velocidad de escritura": "400MB/s",
-    "MTTF": "1.500.000 horas"
-   },
-   "precio_desde": 42000.0,
-   "moneda": "ARS",
-   "disponible": false,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/159587/50025120_1.jpg?v=638300437533130000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/159588/50025120_2.jpg?v=639294073957600000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/159589/50025120_3.jpg?v=639294073957670000"
-   ],
-   "variantes": [
-    {
-     "sku": "81101",
-     "opciones": {
-      "Capacidad": "120GB",
-      "stockensucursal": "0"
-     },
-     "precio": 42000.0,
-     "precio_anterior": null,
-     "disponible": false,
-     "preorden": false,
-     "stock": 0,
-     "url": "https://www.diamondcomputacion.com.ar/disco-solido-ssd-netac-sa500-120gb/p?skuId=953"
     }
    ]
   },
@@ -64964,7 +64835,7 @@
       "Capacidad": "32GB Negro",
       "stockensucursal": "0"
      },
-     "precio": 11300.0,
+     "precio": 12300.0,
      "precio_anterior": null,
      "disponible": false,
      "preorden": false,
@@ -64990,7 +64861,7 @@
       "Capacidad": "64GB Verde neón",
       "stockensucursal": "0"
      },
-     "precio": 10400.0,
+     "precio": 11300.0,
      "precio_anterior": null,
      "disponible": false,
      "preorden": false,
@@ -65219,7 +65090,7 @@
     "Cantidad de botones": "3",
     "Peso": "85 g"
    },
-   "precio_desde": 5700.0,
+   "precio_desde": 6100.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -65273,7 +65144,7 @@
       "Color": "Negro",
       "stockensucursal": "0"
      },
-     "precio": 5700.0,
+     "precio": 6100.0,
      "precio_anterior": null,
      "disponible": false,
      "preorden": false,
@@ -65964,7 +65835,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 99999,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/memoria-ram-ddr4-3200mhz-kingston/p?skuId=560"
     },
     {
@@ -66366,7 +66237,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/impresora-multifuncion-hp-smart-tank-530/p?skuId=474"
     }
    ]
@@ -66974,6 +66845,45 @@
      "preorden": false,
      "stock": 99999,
      "url": "https://www.diamondcomputacion.com.ar/fuente-noga-atx-550-p4-550w-24-pines/p?skuId=395"
+    }
+   ]
+  },
+  {
+   "titulo": "Fuente DS 550W ATX 24 Pines",
+   "url": "https://www.diamondcomputacion.com.ar/fuente-ds-atx-550w-24-pines/p",
+   "marca": "DS",
+   "categorias": [
+    "Componentes de PC",
+    "Fuentes"
+   ],
+   "descripcion": "Fuente DS ATX se conecta a la placa madre por un conector principal de 24 pines.\n\nLa etiqueta del equipo identifica el modelo ATX 550 X 24P 1S.\n\nMarca DS\n\nModelo ATX 550 X 24P 1S\n\nFormato ATX\n\nConector principal 24 pines",
+   "caracteristicas": {
+    "Watts": "500 W",
+    "Color": "Gris",
+    "IVA": "21",
+    "Tamaño del ventilador": "120 mm",
+    "Conectores": "24 pines"
+   },
+   "precio_desde": 31200.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/159508/2129_3.jpg?v=638285767350300000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/157003/2129_2.jpg?v=638069062058170000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/157004/2129_3.jpg?v=638069062061370000"
+   ],
+   "variantes": [
+    {
+     "sku": "2129",
+     "opciones": {
+      "stockensucursal": "0"
+     },
+     "precio": 31200.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 1,
+     "url": "https://www.diamondcomputacion.com.ar/fuente-ds-atx-550w-24-pines/p?skuId=394"
     }
    ]
   },
