@@ -1,7 +1,7 @@
 {
  "tienda": "Diamond Computacion",
  "url": "https://www.diamondcomputacion.com.ar",
- "generado": "2026-12-17T13:14:38+00:00",
+ "generado": "2026-12-17T14:18:06+00:00",
  "total": 1527,
  "productos": [
   {
@@ -10871,7 +10871,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/toner-pantum-nt-pb211/p?skuId=3746"
     }
    ]
@@ -15619,7 +15619,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/mouse-gamer-redragon-cobra-m711-v1-negro/p?skuId=3496"
     }
    ]
@@ -28200,6 +28200,50 @@
    ]
   },
   {
+   "titulo": "Fuente Sentey 600W EPP600-GT",
+   "url": "https://www.diamondcomputacion.com.ar/fuente-sentey-600w-epp600-gt/p",
+   "marca": "Sentey",
+   "categorias": [
+    "Componentes de PC",
+    "Fuentes"
+   ],
+   "descripcion": "Alimentá tu PC con la Sentey EPP600-GT de 600 W. Cuenta con certificación 80 PLUS Bronze.\n\nSentey EPP600-GT es una fuente de alimentación de 600 W para PC de escritorio.\n\nSus conectores incluyen 20+4 pin*1, 4+4 pin*1, SATA*6, Molex*2, PCI-E 6+2 pin*2.\n\nMarca Sentey\n\nModelo EPP600-GT\n\nPotencia 600 W\n\nCertificación 80 PLUS Bronze\n\nVersión ATX 2.31V\n\nConectores 20+4 pin*1, 4+4 pin*1, SATA*6, Molex*2, PCI-E 6+2 pin*2\n\nProtecciones OCP, OPP, OTP, OVP, SCP, UVP\n\nTamaño del ventilador 120 mm",
+   "caracteristicas": {
+    "Watts": "600W",
+    "Certificación": "80 PLUS Bronze",
+    "Color": "Negro",
+    "Atx Versión": "2.31V",
+    "Dimensiones": "140mm (L) x 150mm (Anc.) x 86mm (Alt.)",
+    "IVA": "21%",
+    "Tamaño del ventilador": "120 mm",
+    "Salida máxima": "600 W",
+    "Protecciones": "OCP, OPP, OTP, OVP, SCP, UVP",
+    "Conectores": "20+4 pin*1, 4+4 pin*1, SATA*6, Molex*2, PCI-E 6+2 pin*2"
+   },
+   "precio_desde": 74300.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167676/6000548_2.jpg?v=639162843932630000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167677/6000548_3.jpg?v=639162843933100000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167678/6000548_6.jpg?v=639162843933100000"
+   ],
+   "variantes": [
+    {
+     "sku": "6000548",
+     "opciones": {
+      "stockensucursal": "0"
+     },
+     "precio": 74300.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 1,
+     "url": "https://www.diamondcomputacion.com.ar/fuente-sentey-600w-epp600-gt/p?skuId=2992"
+    }
+   ]
+  },
+  {
    "titulo": "Memoria Ram Sodimm DDR4 3200MHZ Adata",
    "url": "https://www.diamondcomputacion.com.ar/memoria-ram-sodimm-ddr4-3200mhz-adata/p",
    "marca": "Adata",
@@ -30176,6 +30220,40 @@
    ]
   },
   {
+   "titulo": "Adaptador HDMI A 3 RCA",
+   "url": "https://www.diamondcomputacion.com.ar/adaptador-hdmi-a-3-rca/p",
+   "marca": "Genérico",
+   "categorias": [
+    "Conectividad",
+    "Adaptadores"
+   ],
+   "descripcion": "Genérico Mini HDMI2AV convierte una señal HDMI a video compuesto con audio estéreo para conectar un equipo actual a una pantalla con entradas RCA analógicas.\n\nEl conector amarillo lleva el video. Los conectores blanco y rojo llevan el audio izquierdo y derecho.\n\nMarca Genérico\n\nModelo Mini HDMI2AV\n\nEntrada HDMI\n\nSalida Video compuesto y audio estéreo por 3 RCA\n\nSentido de conversión HDMI hacia RCA",
+   "caracteristicas": {
+    "IVA": "21%",
+    "stockensucursal": "0"
+   },
+   "precio_desde": 7600.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167341/conversor-de-video-hdmi-a-rca.jpg?v=639116914095600000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167342/conversor-de-video-hdmi-a-rca--1-.jpg?v=639116914141730000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167343/conversor-de-video-hdmi-a-rca--2-.jpg?v=639116914142370000"
+   ],
+   "variantes": [
+    {
+     "sku": "90315487",
+     "opciones": {},
+     "precio": 7600.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 1,
+     "url": "https://www.diamondcomputacion.com.ar/adaptador-hdmi-a-3-rca/p?skuId=2889"
+    }
+   ]
+  },
+  {
    "titulo": "Kit INTCO RDKM-906 Teclado y Mouse Bluetooth Negro",
    "url": "https://www.diamondcomputacion.com.ar/teclado-y-mouse-intco-bluetooth-rdkm-906-negro/p",
    "marca": "Genérico",
@@ -30720,7 +30798,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/cargador-notebook-universal-automatico-65w-nm-1284/p?skuId=2855"
     }
    ]
@@ -34208,7 +34286,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/hub-usb-genius-uh-545-usb-c-a-rj45/p?skuId=2654"
     }
    ]
@@ -48851,7 +48929,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/silla-gamer-raptor-throne-r20/p?skuId=1965"
     },
     {
@@ -54700,7 +54778,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 99999,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/pendrive-hiksemi-m200r/p?skuId=3362"
     },
     {
@@ -60152,7 +60230,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/toner-alternativo-hp-87a-cf287a/p?skuId=1092"
     }
    ]
@@ -66855,138 +66933,41 @@
    ]
   },
   {
-   "titulo": "Monitor Hikvision DS-D5022QE-B 22\" FHD",
-   "url": "https://www.diamondcomputacion.com.ar/monitor-hikvision-dsd5022qeb-22-led-full-hd-60hz-5ms/p",
-   "marca": "Hikvision",
+   "titulo": "Fuente DS 550W ATX 24 Pines",
+   "url": "https://www.diamondcomputacion.com.ar/fuente-ds-atx-550w-24-pines/p",
+   "marca": "DS",
    "categorias": [
-    "Monitores",
-    "Monitores de Oficina"
+    "Componentes de PC",
+    "Fuentes"
    ],
-   "descripcion": "Trabajá con documentos y mirá videos en el Hikvision DS-D5022QE-B. Tiene una pantalla LED de 22 pulgadas con resolución Full HD.\n\nHikvision DS-D5022QE-B combina una pantalla de 22 pulgadas con resolución Full HD.\n\nLa frecuencia de actualización es de 60 Hz.\n\nMarca Hikvision\n\nModelo DS-D5022QE-B\n\nPulgadas 22 pulgadas\n\nResolución Full HD\n\nPanel LED\n\nTasa de refresco 60 Hz\n\nTiempo de respuesta 5 ms\n\nHDMI 1\n\nMontaje VESA 100 x 100 mm (M4 x 10 mm)",
+   "descripcion": "Fuente DS ATX se conecta a la placa madre por un conector principal de 24 pines.\n\nLa etiqueta del equipo identifica el modelo ATX 550 X 24P 1S.\n\nMarca DS\n\nModelo ATX 550 X 24P 1S\n\nFormato ATX\n\nConector principal 24 pines",
    "caracteristicas": {
-    "Tipo": "Plano",
-    "Relación de aspecto": "16:9",
-    "Panel": "LED",
-    "Tiempo de respuesta": "5 ms",
-    "Resolución": "Full HD",
-    "Tasa de refresco": "60 Hz",
-    "Parlantes": "No",
-    "Pulgadas": "22 pulgadas",
-    "IVA": "21%",
-    "HDMI": "1",
-    "VGA": "1",
-    "Jack 3.5mm": "No",
-    "Ethernet": "No",
-    "Montaje VESA": "100 x 100 mm (M4 x 10 mm)"
+    "Watts": "500 W",
+    "Color": "Gris",
+    "IVA": "21",
+    "Tamaño del ventilador": "120 mm",
+    "Conectores": "24 pines"
    },
-   "precio_desde": 177100.0,
+   "precio_desde": 31200.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/156953/502222520_1.jpg?v=638069061773230000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/156954/502222520_4.jpg?v=639168753724600000"
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/159508/2129_3.jpg?v=638285767350300000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/157003/2129_2.jpg?v=638069062058170000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/157004/2129_3.jpg?v=638069062061370000"
    ],
    "variantes": [
     {
-     "sku": "502222520",
+     "sku": "2129",
      "opciones": {
       "stockensucursal": "0"
      },
-     "precio": 177100.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 10,
-     "url": "https://www.diamondcomputacion.com.ar/monitor-hikvision-dsd5022qeb-22-led-full-hd-60hz-5ms/p?skuId=385"
-    }
-   ]
-  },
-  {
-   "titulo": "Monitor Philips 193V5LHSB2/55 19\" HD",
-   "url": "https://www.diamondcomputacion.com.ar/monitor-philips-193v5lhsb255-19-lcd-hd-60hz-5ms/p",
-   "marca": "Philips",
-   "categorias": [
-    "Monitores",
-    "Monitores de Oficina"
-   ],
-   "descripcion": "Trabajá con documentos y mirá videos en el Philips 193V5LHSB2/55. Tiene una pantalla LCD de 19 pulgadas con resolución HD.\n\nPhilips 193V5LHSB2/55 combina una pantalla de 19 pulgadas con resolución HD.\n\nLa frecuencia de actualización es de 60 Hz.\n\nMarca Philips\n\nModelo 193V5LHSB2/55\n\nPulgadas 19 pulgadas\n\nResolución HD\n\nPanel LCD\n\nTasa de refresco 60 Hz\n\nTiempo de respuesta 1 ms\n\nHDMI 1\n\nMontaje VESA 100 x 100 mm (M4 x 10 mm)",
-   "caracteristicas": {
-    "Tipo": "Plano",
-    "Relación de aspecto": "16:9",
-    "Panel": "LCD",
-    "Tiempo de respuesta": "1 ms",
-    "Resolución": "HD",
-    "Tasa de refresco": "60 Hz",
-    "Pulgadas": "19 pulgadas",
-    "IVA": "21%",
-    "HDMI": "1",
-    "VGA": "1",
-    "Jack 3.5mm": "No",
-    "Ethernet": "No",
-    "Montaje VESA": "100 x 100 mm (M4 x 10 mm)"
-   },
-   "precio_desde": 159900.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/156863/27341_2.jpg?v=638069061305000000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/156864/27341_3.jpg?v=639168753878700000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/156865/27341_4.jpg?v=639168753878870000"
-   ],
-   "variantes": [
-    {
-     "sku": "27341",
-     "opciones": {
-      "stockensucursal": "0"
-     },
-     "precio": 159900.0,
+     "precio": 31200.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
      "stock": 1,
-     "url": "https://www.diamondcomputacion.com.ar/monitor-philips-193v5lhsb255-19-lcd-hd-60hz-5ms/p?skuId=368"
-    }
-   ]
-  },
-  {
-   "titulo": "Monitor Philips 221V8 22\" FHD 75Hz VA",
-   "url": "https://www.diamondcomputacion.com.ar/monitor-philips-221v8-22-va-full-hd-75hz-4ms/p",
-   "marca": "Philips",
-   "categorias": [
-    "Monitores",
-    "Monitores de Oficina"
-   ],
-   "descripcion": "Trabajá con documentos y mirá videos en el Philips 221V8. Tiene una pantalla VA de 22 pulgadas con resolución 1920 x 1080.\n\nPhilips 221V8 combina una pantalla VA de 22 pulgadas con resolución 1920 x 1080.\n\nLa frecuencia de actualización es de 75 Hz.\n\nMarca Philips\n\nModelo 221V8\n\nPulgadas 22 pulgadas\n\nResolución 1920 x 1080\n\nPanel VA\n\nTasa de refresco 75 Hz\n\nTiempo de respuesta 4 ms",
-   "caracteristicas": {
-    "Tipo": "Plano",
-    "Relación de aspecto": "16:9",
-    "Panel": "VA",
-    "Tiempo de respuesta": "4 ms",
-    "Resolución": "1920 x 1080",
-    "Tasa de refresco": "75 Hz",
-    "Pulgadas": "22 pulgadas",
-    "IVA": "21%"
-   },
-   "precio_desde": 176600.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/156851/2222_1.jpg?v=638069061229870000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/156852/2222_2.jpg?v=638852441288100000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/156853/2222_3.jpg?v=638852441288570000"
-   ],
-   "variantes": [
-    {
-     "sku": "2222",
-     "opciones": {
-      "stockensucursal": "0"
-     },
-     "precio": 176600.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://www.diamondcomputacion.com.ar/monitor-philips-221v8-22-va-full-hd-75hz-4ms/p?skuId=365"
+     "url": "https://www.diamondcomputacion.com.ar/fuente-ds-atx-550w-24-pines/p?skuId=394"
     }
    ]
   },
