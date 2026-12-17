@@ -1,7 +1,7 @@
 {
  "tienda": "Terzimayorista",
  "url": "https://terzimayorista.com.uy",
- "generado": "2026-12-17T06:04:20+00:00",
+ "generado": "2026-12-17T07:25:09+00:00",
  "total": 290,
  "productos": [
   {
@@ -593,7 +593,7 @@
    "caracteristicas": {},
    "precio_desde": 340.0,
    "moneda": "UYU",
-   "disponible": true,
+   "disponible": false,
    "imagenes": [
     "https://cfluna.com/terzimayorista.com.uy/cdn/files/tmp/compressed/normal/bdtdv9j9xmnh8vohf98b.jpg",
     "https://cfluna.com/terzimayorista.com.uy/cdn/files/tmp/compressed/normal/4x9knixjf5m86yu2pdvl.jpg",
@@ -605,9 +605,9 @@
      "opciones": {},
      "precio": 340.0,
      "precio_anterior": 0.0,
-     "disponible": true,
+     "disponible": false,
      "preorden": false,
-     "stock": 60,
+     "stock": 0,
      "url": "https://terzimayorista.com.uy/p/short-deportivo-3418/597/638"
     }
    ]
@@ -8623,7 +8623,7 @@
      "precio_anterior": 420.0,
      "disponible": true,
      "preorden": false,
-     "stock": 120,
+     "stock": 139,
      "url": "https://terzimayorista.com.uy/p/pantalon-gabardina-negro-5437/44/84"
     }
    ]
