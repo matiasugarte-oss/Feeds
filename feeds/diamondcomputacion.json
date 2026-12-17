@@ -1,8 +1,8 @@
 {
  "tienda": "Diamond Computacion",
  "url": "https://www.diamondcomputacion.com.ar",
- "generado": "2026-12-17T17:55:51+00:00",
- "total": 1528,
+ "generado": "2026-12-17T19:05:54+00:00",
+ "total": 1529,
  "productos": [
   {
    "titulo": "Carry Disk Netmak NM-CASEAL 2.5\" SATA",
@@ -85,7 +85,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 99999,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/memoria-microsd-hiksemi-neo/p?skuId=1552"
     },
     {
@@ -9046,7 +9046,7 @@
    ],
    "descripcion": "La guirnalda solar Netmak NM-GS02 tiene cinco metros de luces multicolor para delinear una baranda o decorar un espacio que reciba luz solar.\n\nIncluye un panel solar con soporte. Sus diez luces LED pueden encenderse automáticamente al anochecer.",
    "caracteristicas": {
-    "stockensucursal": "1",
+    "stockensucursal": "0",
     "IVA": "21%"
    },
    "precio_desde": 22900.0,
@@ -35100,7 +35100,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 99999,
      "url": "https://www.diamondcomputacion.com.ar/cable-usb-a-micro-usb/p?skuId=2618"
     }
    ]
@@ -39594,6 +39594,140 @@
    ]
   },
   {
+   "titulo": "Memoria RAM SODIMM 16GB DDR4 3200MHz Corsair Vengeance",
+   "url": "https://www.diamondcomputacion.com.ar/ram-16gb-ddr4-3200mhz-sodimm-vengeance-corsair/p",
+   "marca": "Corsair",
+   "categorias": [
+    "Componentes de PC",
+    "Memorias Ram",
+    "Notebook"
+   ],
+   "descripcion": "Dale más espacio a tus aplicaciones con la Corsair Vengeance. Suma 16 GB DDR4 a tu notebook compatible y trabaja a 3200 MT/s.\n\nCorsair Vengeance es una memoria DDR4 SO-DIMM de 16 GB para ampliar la RAM de una notebook con ranura de ese formato.\n\nLa velocidad nominal es de 3200 MT/s.\n\nMarca Corsair\n\nModelo Vengeance\n\nTipo de memoria DDR4\n\nCapacidad 16 GB\n\nVelocidad 3200 MT/s\n\nFormato SO-DIMM",
+   "caracteristicas": {
+    "Marca": "Corsair",
+    "Modelo": "Vengeance",
+    "Capacidad": "16GB",
+    "IVA": "10.5",
+    "Tipo": "DDR4",
+    "Velocidad": "3200MHZ",
+    "RGB": "No"
+   },
+   "precio_desde": 329700.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/165639/0000000000417894305841--1-.jpg?v=639035710215730000"
+   ],
+   "variantes": [
+    {
+     "sku": "613200222",
+     "opciones": {
+      "stockensucursal": "0"
+     },
+     "precio": 329700.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 1,
+     "url": "https://www.diamondcomputacion.com.ar/ram-16gb-ddr4-3200mhz-sodimm-vengeance-corsair/p?skuId=2408"
+    }
+   ]
+  },
+  {
+   "titulo": "SSD Adata SU650 Sata",
+   "url": "https://www.diamondcomputacion.com.ar/ssd-adata-su650-sata/p",
+   "marca": "Adata",
+   "categorias": [
+    "Componentes de PC",
+    "Discos Rígidos",
+    "Sólidos"
+   ],
+   "descripcion": "Renová tu PC o notebook con el Adata SU650. Este SSD se instala en una bahía de 2,5 pulgadas y usa una conexión SATA III 6 Gb/s.\n\nAdata SU650 es un SSD interno en formato 2.5 pulgadas con interfaz SATA III 6 Gb/s.\n\nPuede usarse como unidad principal para el sistema y los programas o como almacenamiento adicional.\n\nMarca Adata\n\nModelo SU650\n\nInterfaz SATA III 6 Gb/s\n\nFactor de forma 2.5 pulgadas\n\nVariantes\n\n240 GB · Hasta 520 MB/s de lectura y 450 MB/s de escritura. Resistencia de 140 TBW\n\n256 GB · Hasta 520 MB/s de lectura y 450 MB/s de escritura. Resistencia de 140 TBW\n\n480 GB · Hasta 520 MB/s de lectura y 450 MB/s de escritura. Resistencia de 280 TBW\n\n512 GB · Hasta 520 MB/s de lectura y 450 MB/s de escritura. Resistencia de 280 TBW\n\nLas velocidades máximas pueden variar según el equipo.",
+   "caracteristicas": {
+    "Marca": "ADATA",
+    "Interfaz": "SATA III 6 Gb/s",
+    "Certificaciones": "CE, FCC, RoHS",
+    "IVA": "10.5",
+    "Factor de forma": "2.5 pulgadas",
+    "Máxima velocidad de lectura": "Hasta 520 MB/s",
+    "Máxima velocidad de escritura": "Hasta 450 MB/s"
+   },
+   "precio_desde": 99800.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/163419/p_su650_240gb.png?v=638847307880970000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/163420/23_p_su650_01_0628.jpg?v=638847307881130000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/163421/23_p_su650_04_0628.jpg?v=638847307881130000"
+   ],
+   "variantes": [
+    {
+     "sku": "66647",
+     "opciones": {
+      "Capacidad": "240GB",
+      "stockensucursal": "1"
+     },
+     "precio": 100300.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 1,
+     "url": "https://www.diamondcomputacion.com.ar/ssd-adata-su650-sata/p?skuId=1823"
+    },
+    {
+     "sku": "256650256",
+     "opciones": {
+      "Capacidad": "256GB",
+      "stockensucursal": "0"
+     },
+     "precio": 99800.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 100,
+     "url": "https://www.diamondcomputacion.com.ar/ssd-adata-su650-sata/p?skuId=2677"
+    },
+    {
+     "sku": "66648",
+     "opciones": {
+      "Capacidad": "480GB",
+      "stockensucursal": "0"
+     },
+     "precio": 189800.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 100,
+     "url": "https://www.diamondcomputacion.com.ar/ssd-adata-su650-sata/p?skuId=2405"
+    },
+    {
+     "sku": "4711085931528",
+     "opciones": {
+      "Capacidad": "512GB",
+      "stockensucursal": "0"
+     },
+     "precio": 171500.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 10,
+     "url": "https://www.diamondcomputacion.com.ar/ssd-adata-su650-sata/p?skuId=2985"
+    },
+    {
+     "sku": "4711085945884",
+     "opciones": {
+      "Capacidad": "2TB"
+     },
+     "precio": 462000.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 100,
+     "url": "https://www.diamondcomputacion.com.ar/ssd-adata-su650-sata/p?skuId=3818"
+    }
+   ]
+  },
+  {
    "titulo": "SSD 250GB Western Digital Green",
    "url": "https://www.diamondcomputacion.com.ar/ssd-250gb-wd-green/p",
    "marca": "Western Digital",
@@ -40012,7 +40146,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/cargador-dell-19-5v-3-34a-original-4-5x3mm/p?skuId=2391"
     }
    ]
@@ -41872,7 +42006,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 99999,
      "url": "https://www.diamondcomputacion.com.ar/cable-usb-para-iphone/p?skuId=2294"
     }
    ]
@@ -41905,7 +42039,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 99999,
      "url": "https://www.diamondcomputacion.com.ar/cable-usb-a-mini-usb-5-contactos/p?skuId=2293"
     }
    ]
@@ -49734,7 +49868,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/memoria-ram-16gb-ddr5-5600mhz-kingston-fury-beast/p?skuId=1900"
     },
     {
@@ -59976,7 +60110,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/toner-alternativo-hp-ce505x-cf280x/p?skuId=1094"
     }
    ]
@@ -61395,51 +61529,6 @@
      "preorden": false,
      "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/fuente-para-pc-noga-650w/p?skuId=958"
-    }
-   ]
-  },
-  {
-   "titulo": "SSD 120GB Netac SA500",
-   "url": "https://www.diamondcomputacion.com.ar/disco-solido-ssd-netac-sa500-120gb/p",
-   "marca": "Netac",
-   "categorias": [
-    "Componentes de PC",
-    "Discos Rígidos",
-    "Sólidos"
-   ],
-   "descripcion": "Renová tu PC o notebook con el Netac SA500. Este SSD se instala en una bahía de 2,5 pulgadas y usa una conexión SATA III.\n\nNetac SA500 es un SSD interno en formato 2.5 pulgadas con interfaz SATA III de 120 GB.\n\nAlcanza hasta 500 MB/s en lectura y 400 MB/s en escritura. Puede alojar el sistema, programas o archivos.\n\nMarca Netac\n\nModelo SA500\n\nInterfaz SATA III\n\nFactor de forma 2.5 pulgadas\n\nCapacidad 120 GB\n\nMáxima velocidad de lectura 500 MB/s\n\nMáxima velocidad de escritura 400 MB/s\n\nDimensiones 100 x 69.85 x 7 mm",
-   "caracteristicas": {
-    "Marca": "Netac",
-    "Interfaz": "SATA III",
-    "Garantía": "3 años",
-    "IVA": "10.5",
-    "Dimensiones": "100 x 69.85 x 7 mm",
-    "Factor de forma": "2.5 pulgadas",
-    "Máxima velocidad de lectura": "500MB/s",
-    "Máxima velocidad de escritura": "400MB/s",
-    "MTTF": "1.500.000 horas"
-   },
-   "precio_desde": 56300.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/159587/50025120_1.jpg?v=638300437533130000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/159588/50025120_2.jpg?v=639294073957600000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/159589/50025120_3.jpg?v=639294073957670000"
-   ],
-   "variantes": [
-    {
-     "sku": "81101",
-     "opciones": {
-      "Capacidad": "120GB",
-      "stockensucursal": "0"
-     },
-     "precio": 56300.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 100,
-     "url": "https://www.diamondcomputacion.com.ar/disco-solido-ssd-netac-sa500-120gb/p?skuId=953"
     }
    ]
   },
@@ -63603,7 +63692,7 @@
     "IVA": "10.5%",
     "Interfaz de almacenamiento": "1x M.2, 4x SATA"
    },
-   "precio_desde": 105800.0,
+   "precio_desde": 109100.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -63617,7 +63706,7 @@
      "opciones": {
       "stockensucursal": "0"
      },
-     "precio": 105800.0,
+     "precio": 109100.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
@@ -67999,7 +68088,7 @@
     "TDP": "45 - 65 W",
     "Zocalo": "AM4"
    },
-   "precio_desde": 477100.0,
+   "precio_desde": 466400.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -68009,7 +68098,7 @@
     {
      "sku": "57007",
      "opciones": {},
-     "precio": 477100.0,
+     "precio": 466400.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
