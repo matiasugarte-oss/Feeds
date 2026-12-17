@@ -1,8 +1,8 @@
 {
  "tienda": "Diamond Computacion",
  "url": "https://www.diamondcomputacion.com.ar",
- "generado": "2026-12-17T02:08:20+00:00",
- "total": 1518,
+ "generado": "2026-12-17T03:05:49+00:00",
+ "total": 1519,
  "productos": [
   {
    "titulo": "Carry Disk Netmak NM-CASEAL 2.5\" SATA",
@@ -20857,7 +20857,7 @@
       "Color": "Amarillo",
       "stockensucursal": "0"
      },
-     "precio": 25900.0,
+     "precio": 27600.0,
      "precio_anterior": null,
      "disponible": false,
      "preorden": false,
@@ -23501,7 +23501,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/teclado-redragon-kumara-k552rgb-m-magnetic-sp/p?skuId=3210"
     }
    ]
@@ -28927,11 +28927,11 @@
       "Color": "Negro",
       "stockensucursal": "0"
      },
-     "precio": 15900.0,
+     "precio": 16600.0,
      "precio_anterior": null,
-     "disponible": false,
+     "disponible": true,
      "preorden": false,
-     "stock": 0,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/funda-notebook-netmak-nm-fn16-15-6/p?skuId=2943"
     }
    ]
@@ -34021,7 +34021,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/hub-usb-genius-uh-545-usb-c-a-rj45/p?skuId=2654"
     }
    ]
@@ -37662,7 +37662,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/placa-de-red-usb-d-link-dwa-185-ac1200-db-cant/p?skuId=2487"
     }
    ]
@@ -39847,7 +39847,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/cargador-celular-netmak-nm-cp7-qc-usbpc-c-20w/p?skuId=2395"
     }
    ]
@@ -51999,53 +51999,6 @@
    ]
   },
   {
-   "titulo": "Monitor Gigabyte GS32QCA 32\" QHD 180Hz IPS",
-   "url": "https://www.diamondcomputacion.com.ar/monitor-32-gigabyte-gs32qca-qhd-ips-180hz-1ms/p",
-   "marca": "Gigabyte",
-   "categorias": [
-    "Monitores",
-    "Monitores Gamer"
-   ],
-   "descripcion": "Seguí movimientos rápidos durante una partida con el Gigabyte GS32QCA. Su pantalla llega a 180 Hz en resolución QHD.\n\nGigabyte GS32QCA combina una pantalla VA de 32 pulgadas con resolución QHD.\n\nLa frecuencia de actualización es de 180 Hz.\n\nMarca Gigabyte\n\nModelo GS32QCA\n\nPulgadas 32 pulgadas\n\nResolución QHD\n\nPanel VA\n\nTasa de refresco 180 Hz\n\nTiempo de respuesta 1 ms\n\nHDMI 2\n\nDisplayPort 1\n\nMontaje VESA 100 x 100 mm (M4 x 10 mm)",
-   "caracteristicas": {
-    "Tipo": "Curvo",
-    "Relación de aspecto": "16:9",
-    "Panel": "VA",
-    "Tiempo de respuesta": "1 ms",
-    "Resolución": "QHD",
-    "Tasa de refresco": "180 Hz",
-    "Tecnologías": "AMD FreeSync Premium",
-    "Parlantes": "No",
-    "IVA": "21%",
-    "Pulgadas": "32 pulgadas",
-    "HDMI": "2",
-    "Displayport": "1",
-    "Montaje VESA": "100 x 100 mm (M4 x 10 mm)"
-   },
-   "precio_desde": 623700.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/162894/GS32QCA-Gaming-Monitor-01.png?v=638852584207570000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/162895/GS32QCA-Gaming-Monitor-02.png?v=638852584208500000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/162896/GS32QCA-Gaming-Monitor-06.png?v=638852584208500000"
-   ],
-   "variantes": [
-    {
-     "sku": "325654513",
-     "opciones": {
-      "stockensucursal": "0"
-     },
-     "precio": 623700.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://www.diamondcomputacion.com.ar/monitor-32-gigabyte-gs32qca-qhd-ips-180hz-1ms/p?skuId=1702"
-    }
-   ]
-  },
-  {
    "titulo": "Monitor LG 27GS85Q-B Nano 27\" QHD 180Hz IPS",
    "url": "https://www.diamondcomputacion.com.ar/monitor-27-lg-27gs85q-b-nano-ips-qhd-180hz/p",
    "marca": "LG",
@@ -52751,7 +52704,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/motherboard-asus-prime-h610m-k-lga1700/p?skuId=1638"
     },
     {
@@ -53145,6 +53098,53 @@
    ]
   },
   {
+   "titulo": "Monitor Gigabyte GS32QCA 32\" QHD 180Hz IPS",
+   "url": "https://www.diamondcomputacion.com.ar/monitor-32-gigabyte-gs32qca-qhd-ips-180hz-1ms/p",
+   "marca": "Gigabyte",
+   "categorias": [
+    "Monitores",
+    "Monitores Gamer"
+   ],
+   "descripcion": "Seguí movimientos rápidos durante una partida con el Gigabyte GS32QCA. Su pantalla llega a 180 Hz en resolución QHD.\n\nGigabyte GS32QCA combina una pantalla VA de 32 pulgadas con resolución QHD.\n\nLa frecuencia de actualización es de 180 Hz.\n\nMarca Gigabyte\n\nModelo GS32QCA\n\nPulgadas 32 pulgadas\n\nResolución QHD\n\nPanel VA\n\nTasa de refresco 180 Hz\n\nTiempo de respuesta 1 ms\n\nHDMI 2\n\nDisplayPort 1\n\nMontaje VESA 100 x 100 mm (M4 x 10 mm)",
+   "caracteristicas": {
+    "Tipo": "Curvo",
+    "Relación de aspecto": "16:9",
+    "Panel": "VA",
+    "Tiempo de respuesta": "1 ms",
+    "Resolución": "QHD",
+    "Tasa de refresco": "180 Hz",
+    "Tecnologías": "AMD FreeSync Premium",
+    "Parlantes": "No",
+    "IVA": "21%",
+    "Pulgadas": "32 pulgadas",
+    "HDMI": "2",
+    "Displayport": "1",
+    "Montaje VESA": "100 x 100 mm (M4 x 10 mm)"
+   },
+   "precio_desde": 623700.0,
+   "moneda": "ARS",
+   "disponible": false,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/162894/GS32QCA-Gaming-Monitor-01.png?v=638852584207570000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/162895/GS32QCA-Gaming-Monitor-02.png?v=638852584208500000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/162896/GS32QCA-Gaming-Monitor-06.png?v=638852584208500000"
+   ],
+   "variantes": [
+    {
+     "sku": "325654513",
+     "opciones": {
+      "stockensucursal": "0"
+     },
+     "precio": 623700.0,
+     "precio_anterior": null,
+     "disponible": false,
+     "preorden": false,
+     "stock": 0,
+     "url": "https://www.diamondcomputacion.com.ar/monitor-32-gigabyte-gs32qca-qhd-ips-180hz-1ms/p?skuId=1702"
+    }
+   ]
+  },
+  {
    "titulo": "Impresora HP LaserJet M111w WiFi Láser",
    "url": "https://www.diamondcomputacion.com.ar/impresora-hp-m111w-laser/p",
    "marca": "HP",
@@ -53458,7 +53458,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/router-tp-link-archer-ax53-ax3000-wir-dualband/p?skuId=1610"
     }
    ]
@@ -54473,7 +54473,7 @@
     "Garantía": "5 años (limitada)",
     "IVA": "21"
    },
-   "precio_desde": 12800.0,
+   "precio_desde": 13900.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -54488,7 +54488,7 @@
       "Capacidad": "32GB",
       "stockensucursal": "0"
      },
-     "precio": 12800.0,
+     "precio": 13900.0,
      "precio_anterior": null,
      "disponible": false,
      "preorden": false,
@@ -58062,7 +58062,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/memoria-ram-ddr4-3200mhz-hiksemi-future-rgb/p?skuId=1239"
     },
     {
@@ -58505,7 +58505,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/memoria-ram-sodimm-ddr4-3200mhz-hiksemi-hiker/p?skuId=1210"
     }
    ]
@@ -62327,6 +62327,51 @@
      "preorden": false,
      "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/cartucho-alternativo-hp-60-xl/p?skuId=820"
+    }
+   ]
+  },
+  {
+   "titulo": "SSD 120GB Netac SA500",
+   "url": "https://www.diamondcomputacion.com.ar/disco-solido-ssd-netac-sa500-120gb/p",
+   "marca": "Netac",
+   "categorias": [
+    "Componentes de PC",
+    "Discos Rígidos",
+    "Sólidos"
+   ],
+   "descripcion": "Renová tu PC o notebook con el Netac SA500. Este SSD se instala en una bahía de 2,5 pulgadas y usa una conexión SATA III.\n\nNetac SA500 es un SSD interno en formato 2.5 pulgadas con interfaz SATA III de 120 GB.\n\nAlcanza hasta 500 MB/s en lectura y 400 MB/s en escritura. Puede alojar el sistema, programas o archivos.\n\nMarca Netac\n\nModelo SA500\n\nInterfaz SATA III\n\nFactor de forma 2.5 pulgadas\n\nCapacidad 120 GB\n\nMáxima velocidad de lectura 500 MB/s\n\nMáxima velocidad de escritura 400 MB/s\n\nDimensiones 100 x 69.85 x 7 mm",
+   "caracteristicas": {
+    "Marca": "Netac",
+    "Interfaz": "SATA III",
+    "Garantía": "3 años",
+    "IVA": "10.5",
+    "Dimensiones": "100 x 69.85 x 7 mm",
+    "Factor de forma": "2.5 pulgadas",
+    "Máxima velocidad de lectura": "500MB/s",
+    "Máxima velocidad de escritura": "400MB/s",
+    "MTTF": "1.500.000 horas"
+   },
+   "precio_desde": 42000.0,
+   "moneda": "ARS",
+   "disponible": false,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/159587/50025120_1.jpg?v=638300437533130000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/159588/50025120_2.jpg?v=639294073957600000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/159589/50025120_3.jpg?v=639294073957670000"
+   ],
+   "variantes": [
+    {
+     "sku": "81101",
+     "opciones": {
+      "Capacidad": "120GB",
+      "stockensucursal": "0"
+     },
+     "precio": 42000.0,
+     "precio_anterior": null,
+     "disponible": false,
+     "preorden": false,
+     "stock": 0,
+     "url": "https://www.diamondcomputacion.com.ar/disco-solido-ssd-netac-sa500-120gb/p?skuId=953"
     }
    ]
   },
@@ -66185,7 +66230,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/mouse-pad-redragon-kunlun-p006-880-grande/p?skuId=432"
     }
    ]
