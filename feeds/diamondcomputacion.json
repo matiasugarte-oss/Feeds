@@ -1,7 +1,7 @@
 {
  "tienda": "Diamond Computacion",
  "url": "https://www.diamondcomputacion.com.ar",
- "generado": "2026-12-17T22:55:50+00:00",
+ "generado": "2026-12-17T23:50:57+00:00",
  "total": 1526,
  "productos": [
   {
@@ -3060,7 +3060,7 @@
     "Temperatura máxima de boquilla": "300",
     "Temperatura máxima de cama": "80",
     "Volumen de impresión (ancho x profundidad x alto, mm)": "180 x 180 x 180",
-    "stockensucursal": "0",
+    "stockensucursal": "1",
     "IVA": "10.5%"
    },
    "precio_desde": 876400.0,
@@ -28011,7 +28011,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/cable-patchcord-cat6/p?skuId=2996"
     }
    ]
@@ -28766,7 +28766,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/maletin-porta-notebook-15-6-pulgadas-netmak-nm-ml1s-gris/p?skuId=2947"
     }
    ]
@@ -54634,7 +54634,7 @@
     "Garantía": "5 años (limitada)",
     "IVA": "21"
    },
-   "precio_desde": 12800.0,
+   "precio_desde": 13900.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -54649,7 +54649,7 @@
       "Capacidad": "32GB",
       "stockensucursal": "0"
      },
-     "precio": 12800.0,
+     "precio": 13900.0,
      "precio_anterior": null,
      "disponible": false,
      "preorden": false,
@@ -61321,51 +61321,6 @@
    ]
   },
   {
-   "titulo": "SSD 120GB Netac SA500",
-   "url": "https://www.diamondcomputacion.com.ar/disco-solido-ssd-netac-sa500-120gb/p",
-   "marca": "Netac",
-   "categorias": [
-    "Componentes de PC",
-    "Discos Rígidos",
-    "Sólidos"
-   ],
-   "descripcion": "Renová tu PC o notebook con el Netac SA500. Este SSD se instala en una bahía de 2,5 pulgadas y usa una conexión SATA III.\n\nNetac SA500 es un SSD interno en formato 2.5 pulgadas con interfaz SATA III de 120 GB.\n\nAlcanza hasta 500 MB/s en lectura y 400 MB/s en escritura. Puede alojar el sistema, programas o archivos.\n\nMarca Netac\n\nModelo SA500\n\nInterfaz SATA III\n\nFactor de forma 2.5 pulgadas\n\nCapacidad 120 GB\n\nMáxima velocidad de lectura 500 MB/s\n\nMáxima velocidad de escritura 400 MB/s\n\nDimensiones 100 x 69.85 x 7 mm",
-   "caracteristicas": {
-    "Marca": "Netac",
-    "Interfaz": "SATA III",
-    "Garantía": "3 años",
-    "IVA": "10.5",
-    "Dimensiones": "100 x 69.85 x 7 mm",
-    "Factor de forma": "2.5 pulgadas",
-    "Máxima velocidad de lectura": "500MB/s",
-    "Máxima velocidad de escritura": "400MB/s",
-    "MTTF": "1.500.000 horas"
-   },
-   "precio_desde": 56300.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/159587/50025120_1.jpg?v=638300437533130000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/159588/50025120_2.jpg?v=639294073957600000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/159589/50025120_3.jpg?v=639294073957670000"
-   ],
-   "variantes": [
-    {
-     "sku": "81101",
-     "opciones": {
-      "Capacidad": "120GB",
-      "stockensucursal": "0"
-     },
-     "precio": 56300.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 100,
-     "url": "https://www.diamondcomputacion.com.ar/disco-solido-ssd-netac-sa500-120gb/p?skuId=953"
-    }
-   ]
-  },
-  {
    "titulo": "Router TP-Link Archer C80 AC1900",
    "url": "https://www.diamondcomputacion.com.ar/router-wifi-tp-link-archer-c80/p",
    "marca": "TP Link",
@@ -66215,7 +66170,7 @@
     "stockensucursal": "0",
     "IVA": "10.5"
    },
-   "precio_desde": 290100.0,
+   "precio_desde": 287400.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -66227,7 +66182,7 @@
     {
      "sku": "21212512",
      "opciones": {},
-     "precio": 290100.0,
+     "precio": 287400.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
@@ -66925,6 +66880,50 @@
      "preorden": false,
      "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/monitor-philips-221v8-22-va-full-hd-75hz-4ms/p?skuId=365"
+    }
+   ]
+  },
+  {
+   "titulo": "Cooler Gabinete Corsair ICUE QL120 120mm RGB",
+   "url": "https://www.diamondcomputacion.com.ar/cooler-corsair-icue-ql120-rgb-120mm-pwm/p",
+   "marca": "Corsair",
+   "categorias": [
+    "Componentes de PC",
+    "Coolers",
+    "Gabinete"
+   ],
+   "descripcion": "Sumá ventilación e iluminación RGB al gabinete con el Corsair ICUE QL120 120 mm RGB. El ventilador mide 120 x 120 x 25 mm.\n\nLa medida del ventilador es 120 x 120 x 25 mm. El ventilador gira a 525 - 1500 ±10% RPM.\n\nMarca Corsair\n\nModelo ICUE QL120 120mm RGB\n\nDimensión del ventilador 120 x 120 x 25 mm\n\nConexión 4 pines PWM + conector LED 3 pines\n\nVelocidad del ventilador 525 - 1500 ±10% RPM\n\nFlujo de aire máximo 41.8 CFM\n\nNivel de ruido 26 dBA\n\nIluminación RGB\n\nMedida 120mm",
+   "caracteristicas": {
+    "Flujo de aire máximo": "41.8 CFM",
+    "Voltaje de funcionamiento del ventilador": "12V DC",
+    "Dimensión del ventilador": "120 x 120 x 25mm",
+    "Nivel de ruido": "26 dBA",
+    "IVA": "21%",
+    "Conexión": "4 pines PWM + conector LED 3 pines",
+    "Disipación de potencia": "No especificado",
+    "Velocidad del ventilador": "525 - 1500 ±10% RPM",
+    "Iluminación": "RGB"
+   },
+   "precio_desde": 44600.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/156782/413589_1.jpg?v=638024400192630000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/156783/413589_2.jpg?v=639168621454200000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/156784/413589_3.jpg?v=639168621454530000"
+   ],
+   "variantes": [
+    {
+     "sku": "413589",
+     "opciones": {
+      "stockensucursal": "0"
+     },
+     "precio": 44600.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 1,
+     "url": "https://www.diamondcomputacion.com.ar/cooler-corsair-icue-ql120-rgb-120mm-pwm/p?skuId=349"
     }
    ]
   },
@@ -67871,7 +67870,7 @@
     "TDP": "65 W",
     "Zocalo": "AM4"
    },
-   "precio_desde": 469400.0,
+   "precio_desde": 461700.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -67883,7 +67882,7 @@
     {
      "sku": "57005770",
      "opciones": {},
-     "precio": 469400.0,
+     "precio": 461700.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
