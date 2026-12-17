@@ -1,8 +1,8 @@
 {
  "tienda": "Diamond Computacion",
  "url": "https://www.diamondcomputacion.com.ar",
- "generado": "2026-12-17T10:08:08+00:00",
- "total": 1525,
+ "generado": "2026-12-17T11:02:43+00:00",
+ "total": 1526,
  "productos": [
   {
    "titulo": "Carry Disk Netmak NM-CASEAL 2.5\" SATA",
@@ -2293,7 +2293,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/procesador-amd-ryzen-5-5500-42-ghz/p?skuId=181"
     }
    ]
@@ -3835,9 +3835,9 @@
      },
      "precio": 32999.0,
      "precio_anterior": 36200.0,
-     "disponible": false,
+     "disponible": true,
      "preorden": false,
-     "stock": 0,
+     "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/auricular-redragon-cronus-h211-rgb/p?skuId=1349"
     },
     {
@@ -5162,7 +5162,7 @@
     "Wifi": "Sí",
     "Capacidad": "500 W"
    },
-   "precio_desde": 1501200.0,
+   "precio_desde": 1501500.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -5179,7 +5179,7 @@
       "Monitor": "Sin monitor",
       "SSD": "480GB"
      },
-     "precio": 1501200.0,
+     "precio": 1501500.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
@@ -5194,7 +5194,7 @@
       "Monitor": "Raptor 24″",
       "SSD": "480GB"
      },
-     "precio": 1646300.0,
+     "precio": 1646600.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
@@ -5209,7 +5209,7 @@
       "Monitor": "Sin monitor",
       "SSD": "960GB"
      },
-     "precio": 1884600.0,
+     "precio": 1884900.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
@@ -5224,7 +5224,7 @@
       "Monitor": "Raptor 24″",
       "SSD": "960GB"
      },
-     "precio": 2029700.0,
+     "precio": 2030000.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
@@ -5259,13 +5259,13 @@
     "Wifi": "Sí",
     "Capacidad": "600 W"
    },
-   "precio_desde": 1867100.0,
+   "precio_desde": 1867400.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/170950/sku3950foto01.png?v=639329420493170000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/170952/sku3952foto01.png?v=639329420493800000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/170951/sku3954foto01.png?v=639329420494170000"
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/170950/sku3950foto01.png?v=639329465934630000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/170952/sku3952foto01.png?v=639329465937170000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/170951/sku3954foto01.png?v=639329465930500000"
    ],
    "variantes": [
     {
@@ -5276,7 +5276,7 @@
       "Monitor": "Sin monitor",
       "SSD": "480GB"
      },
-     "precio": 1867100.0,
+     "precio": 1867400.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
@@ -5291,7 +5291,7 @@
       "Monitor": "Raptor 24″",
       "SSD": "480GB"
      },
-     "precio": 2012200.0,
+     "precio": 2012500.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
@@ -5306,7 +5306,7 @@
       "Monitor": "Sin monitor",
       "SSD": "960GB"
      },
-     "precio": 2250500.0,
+     "precio": 2250800.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
@@ -5321,7 +5321,7 @@
       "Monitor": "Raptor 24″",
       "SSD": "960GB"
      },
-     "precio": 2395600.0,
+     "precio": 2395900.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
@@ -5654,7 +5654,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/placa-de-video-asus-dual-rtx-5060-ti-oc-evo-16-gb/p?skuId=3937"
     }
    ]
@@ -5693,6 +5693,43 @@
      "preorden": false,
      "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/placa-de-video-asus-proart-rtx-5080-oc-16-gb/p?skuId=3936"
+    }
+   ]
+  },
+  {
+   "titulo": "Procesador Intel Core Ultra 9 285",
+   "url": "https://www.diamondcomputacion.com.ar/procesador-intel-core-ultra-9-285/p",
+   "marca": "Intel",
+   "categorias": [
+    "Componentes de PC",
+    "Procesadores",
+    "Intel"
+   ],
+   "descripcion": "Procesador Intel Core Ultra 9 285 para socket LGA 1851, con 24 núcleos y 24 hilos. Sus características incluyen frecuencia máxima de 5,6 GHz y 36 MB de caché.",
+   "caracteristicas": {
+    "Modelo": "Core Ultra 9 285",
+    "Cantidad de núcleos": "24",
+    "Cantidad de subprocesos": "24",
+    "stockensucursal": "0",
+    "IVA": "10.5%",
+    "Zocalo": "LGA 1851"
+   },
+   "precio_desde": 1653649.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/170930/sku3935foto01.png?v=639326166846030000"
+   ],
+   "variantes": [
+    {
+     "sku": "5032037282390",
+     "opciones": {},
+     "precio": 1653649.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 1,
+     "url": "https://www.diamondcomputacion.com.ar/procesador-intel-core-ultra-9-285/p?skuId=3935"
     }
    ]
   },
@@ -5751,7 +5788,7 @@
     "IVA": "10.5%",
     "Zocalo": "LGA 1700"
    },
-   "precio_desde": 388631.0,
+   "precio_desde": 388606.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -5761,7 +5798,7 @@
     {
      "sku": "5032037279147",
      "opciones": {},
-     "precio": 388631.0,
+     "precio": 388606.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
@@ -5788,7 +5825,7 @@
     "IVA": "10.5%",
     "Zocalo": "LGA 1700"
    },
-   "precio_desde": 252784.0,
+   "precio_desde": 252759.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -5798,7 +5835,7 @@
     {
      "sku": "5032037279093",
      "opciones": {},
-     "precio": 252784.0,
+     "precio": 252759.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
@@ -5862,7 +5899,7 @@
     "IVA": "10.5%",
     "Zocalo": "LGA 1700"
    },
-   "precio_desde": 1087792.0,
+   "precio_desde": 1087742.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -5872,7 +5909,7 @@
     {
      "sku": "5032037237901",
      "opciones": {},
-     "precio": 1087792.0,
+     "precio": 1087742.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
@@ -13084,7 +13121,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/motherboard-msi-pro-b840m-p-wifi-6e-ddr5/p?skuId=3660"
     }
    ]
@@ -13737,7 +13774,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/disco-externo-1tb-adata-ahv300-usb/p?skuId=3633"
     },
     {
@@ -15914,7 +15951,7 @@
     "Antighosting": "Sí, completo",
     "Rollover": "N-key rollover"
    },
-   "precio_desde": 74200.0,
+   "precio_desde": 74811.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -15926,11 +15963,11 @@
      "opciones": {
       "stockensucursal": "0"
      },
-     "precio": 74200.0,
+     "precio": 74811.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/teclado-redragon-fizz-k617-mp-magnetico-rgb-black/p?skuId=3487"
     }
    ]
@@ -16094,7 +16131,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/placa-de-video-asus-radeon-rx-9060-xt-prime-oc-8gb/p?skuId=3484"
     }
    ]
@@ -21706,7 +21743,7 @@
     "TDP": "120 W",
     "Zocalo": "AM5"
    },
-   "precio_desde": 758777.0,
+   "precio_desde": 758752.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -21716,7 +21753,7 @@
     {
      "sku": "730143318488",
      "opciones": {},
-     "precio": 758777.0,
+     "precio": 758752.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
@@ -23507,7 +23544,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/teclado-redragon-kumara-k552rgb-m-magnetic-sp/p?skuId=3210"
     }
    ]
@@ -25496,7 +25533,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/tinta-epson-t555/p?skuId=3099"
     },
     {
@@ -28758,7 +28795,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/adaptador-tp-link-uc400-usb-c-a-usb-a/p?skuId=2949"
     }
    ]
@@ -31281,6 +31318,52 @@
    ]
   },
   {
+   "titulo": "Escritorio Gamer Raptor Glow Station SE RGB",
+   "url": "https://www.diamondcomputacion.com.ar/escritorio-gamer-raptor-glow-station-se-rgb/p",
+   "marca": "Raptor",
+   "categorias": [
+    "Sillas y Escritorios",
+    "Escritorios"
+   ],
+   "descripcion": "Escritorio Gamer Raptor Glow Station SE RGB. La superficie o estructura usa madera mdf. Mide 120 x 60 x 75 cm.\n\nMarca Raptor\n\nMedidas 120 x 60 x 75 cm\n\nMaterial de la tapa Madera MDF\n\nMaterial de la estructura Metal\n\nPasacables Sí\n\nRegulación de altura No\n\nSoporte para monitor No",
+   "caracteristicas": {
+    "Tipo de escritorio": "Gamer",
+    "Material de la tapa": "Madera MDF",
+    "Material de la estructura": "Metal",
+    "Color": "Negro",
+    "Medidas": "120 x 60 x 75 cm",
+    "Peso": "15 kg",
+    "IVA": "21%",
+    "Pasacables": "Sí",
+    "Soporte para monitor": "No",
+    "Soporte para CPU": "No",
+    "Gancho para auriculares": "Sí",
+    "Iluminación RGB": "Sí",
+    "Regulación de altura": "No",
+    "stockensucursal": "0"
+   },
+   "precio_desde": 158900.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167076/0000000000418176000351252RAP-ESC-SE-RGB-005---1-.jpg?v=639172308177670000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167077/0000000000418176000251252RAP-ESC-SE-RGB-005---2-.jpg?v=639172308178030000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167078/0000000000418176000151251RAP-ESC-SE-RGB-005---3-.jpg?v=639172308178070000"
+   ],
+   "variantes": [
+    {
+     "sku": "418176",
+     "opciones": {},
+     "precio": 158900.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 10,
+     "url": "https://www.diamondcomputacion.com.ar/escritorio-gamer-raptor-glow-station-se-rgb/p?skuId=2812"
+    }
+   ]
+  },
+  {
    "titulo": "Placa de video MSI GeForce RTX 5050 Ventus 2X OC 8GB",
    "url": "https://www.diamondcomputacion.com.ar/placa-de-video-msi-rtx-5050-ventus-2x-oc-8g/p",
    "marca": "MSI",
@@ -31491,6 +31574,52 @@
      "preorden": false,
      "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/placa-de-video-msi-gt1030-4g-lp-ddr4-oc/p?skuId=2804"
+    }
+   ]
+  },
+  {
+   "titulo": "Escritorio Gamer Raptor Glow Station RGB",
+   "url": "https://www.diamondcomputacion.com.ar/escritorio-gamer-raptor-glow-station-rgb/p",
+   "marca": "Raptor",
+   "categorias": [
+    "Sillas y Escritorios",
+    "Escritorios"
+   ],
+   "descripcion": "Escritorio Gamer Raptor Glow Station RGB. La superficie o estructura usa madera mdf. Mide 120 x 60 x 75 cm.\n\nMarca Raptor\n\nMedidas 120 x 60 x 75 cm\n\nMaterial de la tapa Madera MDF\n\nMaterial de la estructura Metal\n\nPasacables Sí\n\nRegulación de altura No\n\nSoporte para monitor No",
+   "caracteristicas": {
+    "Tipo de escritorio": "Gamer",
+    "Material de la tapa": "Madera MDF",
+    "Material de la estructura": "Metal",
+    "Color": "Negro",
+    "Medidas": "120 x 60 x 75 cm",
+    "Peso": "15 kg",
+    "IVA": "21%",
+    "Pasacables": "Sí",
+    "Soporte para monitor": "No",
+    "Soporte para CPU": "No",
+    "Gancho para auriculares": "Sí",
+    "Iluminación RGB": "Sí",
+    "Regulación de altura": "No",
+    "stockensucursal": "0"
+   },
+   "precio_desde": 425500.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167079/000000000041817753015RAP-ESC-SE-RGB-005---1-.jpg?v=639172309276970000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167080/0000000000418177000253100RAP-ESC-SE-RGB-005---3-.jpg?v=639172309276970000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167081/0000000000418177000353100RAP-ESC-SE-RGB-005---2-.jpg?v=639172309276970000"
+   ],
+   "variantes": [
+    {
+     "sku": "418177",
+     "opciones": {},
+     "precio": 425500.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 10,
+     "url": "https://www.diamondcomputacion.com.ar/escritorio-gamer-raptor-glow-station-rgb/p?skuId=2803"
     }
    ]
   },
@@ -34171,7 +34300,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/hub-usb-genius-uh-545-usb-c-a-rj45/p?skuId=2654"
     }
    ]
@@ -37739,7 +37868,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/placa-de-red-d-link-pci-e-dwa-548-wifi4-n300-2-ant/p?skuId=2489"
     }
    ]
@@ -57451,7 +57580,7 @@
     "Slots RAM": "2",
     "IVA": "10.5%"
    },
-   "precio_desde": 106800.0,
+   "precio_desde": 107100.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -57465,11 +57594,11 @@
      "opciones": {
       "stockensucursal": "0"
      },
-     "precio": 106800.0,
+     "precio": 107100.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/mother-msi-a520m-a-pro/p?skuId=1326"
     }
    ]
@@ -60995,7 +61124,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/sistema-wifi-mesh-tp-link-deco-e4-ac1200/p?skuId=1017"
     }
    ]
@@ -61906,7 +62035,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/cartucho-alternativo-epson-t073/p?skuId=864"
     },
     {
@@ -61932,7 +62061,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/cartucho-alternativo-epson-t073/p?skuId=866"
     }
    ]
@@ -63227,7 +63356,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/tinta-alternativa-epson-t664-t673/p?skuId=780"
     },
     {
@@ -64804,7 +64933,7 @@
       "Capacidad": "32GB Negro",
       "stockensucursal": "0"
      },
-     "precio": 11300.0,
+     "precio": 12300.0,
      "precio_anterior": null,
      "disponible": false,
      "preorden": false,
@@ -64817,11 +64946,11 @@
       "Capacidad": "64GB Negro/Azul",
       "stockensucursal": "0"
      },
-     "precio": 20000.0,
+     "precio": 24770.0,
      "precio_anterior": null,
-     "disponible": false,
+     "disponible": true,
      "preorden": false,
-     "stock": 0,
+     "stock": 99999,
      "url": "https://www.diamondcomputacion.com.ar/pendrive-kingston-exodia-dtxm/p?skuId=672"
     },
     {
@@ -66865,135 +66994,50 @@
    ]
   },
   {
-   "titulo": "Monitor Philips 193V5LHSB2/55 19\" HD",
-   "url": "https://www.diamondcomputacion.com.ar/monitor-philips-193v5lhsb255-19-lcd-hd-60hz-5ms/p",
-   "marca": "Philips",
+   "titulo": "Teclado Redragon Draconic K530W Mecánico Inalámbrico Negro",
+   "url": "https://www.diamondcomputacion.com.ar/teclado-redragon-draconic-negro/p",
+   "marca": "Redragon",
    "categorias": [
-    "Monitores",
-    "Monitores de Oficina"
+    "Perifericos",
+    "Teclados"
    ],
-   "descripcion": "Trabajá con documentos y mirá videos en el Philips 193V5LHSB2/55. Tiene una pantalla LCD de 19 pulgadas con resolución HD.\n\nPhilips 193V5LHSB2/55 combina una pantalla de 19 pulgadas con resolución HD.\n\nLa frecuencia de actualización es de 60 Hz.\n\nMarca Philips\n\nModelo 193V5LHSB2/55\n\nPulgadas 19 pulgadas\n\nResolución HD\n\nPanel LCD\n\nTasa de refresco 60 Hz\n\nTiempo de respuesta 1 ms\n\nHDMI 1\n\nMontaje VESA 100 x 100 mm (M4 x 10 mm)",
+   "descripcion": "Dejá más espacio para mover el mouse con el Redragon Draconic K530 W Mecánico. Su formato 60% ocupa menos que un teclado completo y usa switches Redragon Brown.\n\nTiene formato 60%, distribución en inglés, conexión USB-C.\n\nMarca Redragon\n\nModelo Draconic K530W Mecánico\n\nTipo de teclado Mecánico\n\nTamaño 60%\n\nIdioma Inglés\n\nTipo de switch Redragon Brown\n\nTipo de conector USB-C\n\nInalámbrico Sí\n\nColor de la retroiluminación RGB\n\nColor Negro",
    "caracteristicas": {
-    "Tipo": "Plano",
-    "Relación de aspecto": "16:9",
-    "Panel": "LCD",
-    "Tiempo de respuesta": "1 ms",
-    "Resolución": "HD",
-    "Tasa de refresco": "60 Hz",
-    "Pulgadas": "19 pulgadas",
-    "IVA": "21%",
-    "HDMI": "1",
-    "VGA": "1",
-    "Jack 3.5mm": "No",
-    "Ethernet": "No",
-    "Montaje VESA": "100 x 100 mm (M4 x 10 mm)"
+    "Garantía": "1 año",
+    "Tipo de switch": "Redragon Brown",
+    "IVA": "10.5%",
+    "Inalámbrico": "Sí",
+    "Color del teclado": "Negro",
+    "Color de la retroiluminación": "RGB",
+    "Tipo de conector": "USB-C",
+    "Peso": "800 g",
+    "Dimensiones": "291.7 x 101.7 x 36 mm",
+    "Tipo de teclado": "Mecánico",
+    "Idioma": "Inglés",
+    "Tamaño": "60%",
+    "Reposa muñecas": "No",
+    "Resistente a salpicaduras": "Sí",
+    "Antighosting": "Sí",
+    "Rollover": "61 key"
    },
-   "precio_desde": 159900.0,
+   "precio_desde": 121500.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/156863/27341_2.jpg?v=638069061305000000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/156864/27341_3.jpg?v=639168753878700000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/156865/27341_4.jpg?v=639168753878870000"
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/156749/530204399_1.jpg?v=638024361223700000"
    ],
    "variantes": [
     {
-     "sku": "27341",
+     "sku": "530204399",
      "opciones": {
       "stockensucursal": "0"
      },
-     "precio": 159900.0,
+     "precio": 121500.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
      "stock": 1,
-     "url": "https://www.diamondcomputacion.com.ar/monitor-philips-193v5lhsb255-19-lcd-hd-60hz-5ms/p?skuId=368"
-    }
-   ]
-  },
-  {
-   "titulo": "Monitor Philips 221V8 22\" FHD 75Hz VA",
-   "url": "https://www.diamondcomputacion.com.ar/monitor-philips-221v8-22-va-full-hd-75hz-4ms/p",
-   "marca": "Philips",
-   "categorias": [
-    "Monitores",
-    "Monitores de Oficina"
-   ],
-   "descripcion": "Trabajá con documentos y mirá videos en el Philips 221V8. Tiene una pantalla VA de 22 pulgadas con resolución 1920 x 1080.\n\nPhilips 221V8 combina una pantalla VA de 22 pulgadas con resolución 1920 x 1080.\n\nLa frecuencia de actualización es de 75 Hz.\n\nMarca Philips\n\nModelo 221V8\n\nPulgadas 22 pulgadas\n\nResolución 1920 x 1080\n\nPanel VA\n\nTasa de refresco 75 Hz\n\nTiempo de respuesta 4 ms",
-   "caracteristicas": {
-    "Tipo": "Plano",
-    "Relación de aspecto": "16:9",
-    "Panel": "VA",
-    "Tiempo de respuesta": "4 ms",
-    "Resolución": "1920 x 1080",
-    "Tasa de refresco": "75 Hz",
-    "Pulgadas": "22 pulgadas",
-    "IVA": "21%"
-   },
-   "precio_desde": 176600.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/156851/2222_1.jpg?v=638069061229870000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/156852/2222_2.jpg?v=638852441288100000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/156853/2222_3.jpg?v=638852441288570000"
-   ],
-   "variantes": [
-    {
-     "sku": "2222",
-     "opciones": {
-      "stockensucursal": "0"
-     },
-     "precio": 176600.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://www.diamondcomputacion.com.ar/monitor-philips-221v8-22-va-full-hd-75hz-4ms/p?skuId=365"
-    }
-   ]
-  },
-  {
-   "titulo": "Cooler Gabinete Corsair ICUE QL120 120mm RGB",
-   "url": "https://www.diamondcomputacion.com.ar/cooler-corsair-icue-ql120-rgb-120mm-pwm/p",
-   "marca": "Corsair",
-   "categorias": [
-    "Componentes de PC",
-    "Coolers",
-    "Gabinete"
-   ],
-   "descripcion": "Sumá ventilación e iluminación RGB al gabinete con el Corsair ICUE QL120 120 mm RGB. El ventilador mide 120 x 120 x 25 mm.\n\nLa medida del ventilador es 120 x 120 x 25 mm. El ventilador gira a 525 - 1500 ±10% RPM.\n\nMarca Corsair\n\nModelo ICUE QL120 120mm RGB\n\nDimensión del ventilador 120 x 120 x 25 mm\n\nConexión 4 pines PWM + conector LED 3 pines\n\nVelocidad del ventilador 525 - 1500 ±10% RPM\n\nFlujo de aire máximo 41.8 CFM\n\nNivel de ruido 26 dBA\n\nIluminación RGB\n\nMedida 120mm",
-   "caracteristicas": {
-    "Flujo de aire máximo": "41.8 CFM",
-    "Voltaje de funcionamiento del ventilador": "12V DC",
-    "Dimensión del ventilador": "120 x 120 x 25mm",
-    "Nivel de ruido": "26 dBA",
-    "IVA": "21%",
-    "Conexión": "4 pines PWM + conector LED 3 pines",
-    "Disipación de potencia": "No especificado",
-    "Velocidad del ventilador": "525 - 1500 ±10% RPM",
-    "Iluminación": "RGB"
-   },
-   "precio_desde": 44600.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/156782/413589_1.jpg?v=638024400192630000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/156783/413589_2.jpg?v=639168621454200000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/156784/413589_3.jpg?v=639168621454530000"
-   ],
-   "variantes": [
-    {
-     "sku": "413589",
-     "opciones": {
-      "stockensucursal": "0"
-     },
-     "precio": 44600.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://www.diamondcomputacion.com.ar/cooler-corsair-icue-ql120-rgb-120mm-pwm/p?skuId=349"
+     "url": "https://www.diamondcomputacion.com.ar/teclado-redragon-draconic-negro/p?skuId=337"
     }
    ]
   },
