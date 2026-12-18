@@ -600,6 +600,34 @@ def woocommerce(c, t, prev):
 
 # ========================================================= TIENDANUBE ===
 
+RE_NO_ENCONTRADA = re.compile(r"\berror\s*[-–:]?\s*404\b|^\s*404\b|p[aá]gina no encontrada|"
+                              r"producto no encontrado|page not found|no existe", re.I)
+
+
+def es_pagina_no_encontrada(sopa):
+    """Páginas de error servidas con estado 200 ("Error - 404 - Nombre del producto")."""
+    textos = [sopa.title.get_text(" ", strip=True) if sopa.title else ""]
+    for prop in ("og:title", "twitter:title"):
+        m = sopa.find("meta", attrs={"property": prop}) or sopa.find("meta", attrs={"name": prop})
+        textos.append((m or {}).get("content", ""))
+    h1 = sopa.find("h1")
+    textos.append(h1.get_text(" ", strip=True) if h1 else "")
+    return any(RE_NO_ENCONTRADA.search(x or "") for x in textos)
+
+
+def es_de_carrusel(nodo):
+    """True si el elemento es una tarjeta de producto de un listado o carrusel (recomendados, relacionados)."""
+    for n in [nodo] + list(nodo.parents):
+        if not getattr(n, "attrs", None):
+            continue
+        clases = " ".join(n.get("class") or []).lower()
+        tienda = (n.get("data-store") or "").lower()
+        if re.search(r"js-item-product|item-product|swiper|carousel|slider|related|recomend|relacionad", clases) or \
+                tienda.startswith("product-item") or "related" in tienda:
+            return True
+    return False
+
+
 def tiendanube(c, t, prev):
     host = urlparse(c.base).netloc.replace("www.", "")
 
@@ -627,9 +655,12 @@ def tiendanube(c, t, prev):
         if not r:
             return None
         sopa = BeautifulSoup(r.text, "html.parser")
-        # Ojo: el JSON-LD y el primer data-variants pueden ser de productos relacionados (carrusel)
+        if es_pagina_no_encontrada(sopa):
+            return None   # el producto ya no existe: el sitio muestra su página de error (aunque responda 200)
+        # Ojo: el JSON-LD y los data-variants del carrusel de recomendados son de OTROS productos
         cont = sopa.select_one('[data-store="product-detail"][data-variants]') or \
-            sopa.select_one("#single-product[data-variants]") or sopa.find(attrs={"data-variants": True})
+            sopa.select_one("#single-product[data-variants]") or \
+            next((x for x in sopa.find_all(attrs={"data-variants": True}) if not es_de_carrusel(x)), None)
         try:
             crudas = json.loads(html.unescape(cont["data-variants"])) if cont else []
         except (ValueError, KeyError):
@@ -1532,6 +1563,17 @@ def procesar(t):
     if plataforma != "generico" and not productos and not t.get("plataforma"):
         log(slug, "sin productos con el método nativo: pruebo con datos estructurados (JSON-LD)")
         plataforma, (productos, cache) = "generico", generico(c, t, prev)
+    vistos_var, unicos, repetidos = set(), [], 0
+    for p in productos:
+        firma = tuple(sorted(str(v.get("id")) for v in p.get("variantes") or []))
+        if firma and firma in vistos_var:
+            repetidos += 1
+            continue
+        vistos_var.add(firma)
+        unicos.append(p)
+    if repetidos:
+        log(slug, f"  {repetidos} páginas descartadas porque repetían las variantes de otro producto")
+    productos = unicos
     antes = len(prev.get("productos", []))
     if not productos or (antes and len(productos) < MIN_RATIO * antes):
         raise RuntimeError(f"solo {len(productos)} productos (antes {antes}); se mantiene el feed anterior")
