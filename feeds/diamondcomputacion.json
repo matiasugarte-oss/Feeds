@@ -1,7 +1,7 @@
 {
  "tienda": "Diamond Computacion",
  "url": "https://www.diamondcomputacion.com.ar",
- "generado": "2026-12-18T13:15:54+00:00",
+ "generado": "2026-12-18T14:10:57+00:00",
  "total": 1524,
  "productos": [
   {
@@ -1083,6 +1083,51 @@
      "preorden": false,
      "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/filamento-flashforge-pla-lw-1-75mm/p?skuId=3613"
+    }
+   ]
+  },
+  {
+   "titulo": "Teclado Redragon Ucal LCD Pro K724RGB",
+   "url": "https://www.diamondcomputacion.com.ar/teclado-redragon-ucal-lcd-pro-k724rgb/p",
+   "marca": "Redragon",
+   "categorias": [
+    "Perifericos",
+    "Teclados"
+   ],
+   "descripcion": "Redragon Ucal LCD Pro K724RGB es un teclado mecánico con switches Yolk lineal.\n\nTiene formato 75%, 81 teclas, distribución en español, conexión USB-C.\n\nMarca Redragon\n\nModelo Ucal LCD Pro K724RGB\n\nTipo de teclado Mecánico\n\nTamaño 75%, 81 teclas\n\nIdioma Español\n\nTipo de switch Yolk lineal\n\nTipo de conector USB-C\n\nInalámbrico Sí\n\nColor de la retroiluminación RGB",
+   "caracteristicas": {
+    "Tipo de switch": "Yolk lineal",
+    "Operación": "Lineal",
+    "IVA": "10.5%",
+    "Inalámbrico": "Sí",
+    "Color de la retroiluminación": "RGB",
+    "Tipo de conector": "USB-C",
+    "Peso": "1200 g",
+    "Tipo de teclado": "Mecánico",
+    "Idioma": "Español",
+    "Tamaño": "75%, 81 teclas",
+    "Resistente a salpicaduras": "Sí",
+    "Antighosting": "Sí, completo",
+    "Rollover": "N-key rollover"
+   },
+   "precio_desde": 109500.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169734/sku3524foto01.png?v=639281929581830000"
+   ],
+   "variantes": [
+    {
+     "sku": "6950376737731",
+     "opciones": {
+      "stockensucursal": "0"
+     },
+     "precio": 109500.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 1,
+     "url": "https://www.diamondcomputacion.com.ar/teclado-redragon-ucal-lcd-pro-k724rgb/p?skuId=3524"
     }
    ]
   },
@@ -5812,43 +5857,6 @@
      "preorden": false,
      "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/placa-de-video-asus-proart-rtx-5080-oc-16-gb/p?skuId=3936"
-    }
-   ]
-  },
-  {
-   "titulo": "Procesador Intel Core Ultra 9 285",
-   "url": "https://www.diamondcomputacion.com.ar/procesador-intel-core-ultra-9-285/p",
-   "marca": "Intel",
-   "categorias": [
-    "Componentes de PC",
-    "Procesadores",
-    "Intel"
-   ],
-   "descripcion": "Procesador Intel Core Ultra 9 285 para socket LGA 1851, con 24 núcleos y 24 hilos. Sus características incluyen frecuencia máxima de 5,6 GHz y 36 MB de caché.",
-   "caracteristicas": {
-    "Modelo": "Core Ultra 9 285",
-    "Cantidad de núcleos": "24",
-    "Cantidad de subprocesos": "24",
-    "stockensucursal": "0",
-    "IVA": "10.5%",
-    "Zocalo": "LGA 1851"
-   },
-   "precio_desde": 1653649.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/170930/sku3935foto01.png?v=639326166846030000"
-   ],
-   "variantes": [
-    {
-     "sku": "5032037282390",
-     "opciones": {},
-     "precio": 1653649.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://www.diamondcomputacion.com.ar/procesador-intel-core-ultra-9-285/p?skuId=3935"
     }
    ]
   },
@@ -20648,7 +20656,7 @@
    "caracteristicas": {
     "IVA": "21%"
    },
-   "precio_desde": 26400.0,
+   "precio_desde": 24800.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -20675,7 +20683,7 @@
       "Color": "Oro Rosado",
       "stockensucursal": "0"
      },
-     "precio": 26400.0,
+     "precio": 24800.0,
      "precio_anterior": null,
      "disponible": false,
      "preorden": false,
@@ -36687,7 +36695,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/memoria-ram-ddr4-3200mhz-hiksemi-sword-rgb/p?skuId=2542"
     }
    ]
@@ -38296,7 +38304,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/estabilizador-lyonn-tca-1200-n/p?skuId=2472"
     }
    ]
@@ -41196,6 +41204,40 @@
      "preorden": false,
      "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/tableta-digitalizadora-xp-pen-star-g430s/p?skuId=2339"
+    }
+   ]
+  },
+  {
+   "titulo": "Tableta Digitalizadora XP-Pen Deco Pro 2ª Gen ACK05",
+   "url": "https://www.diamondcomputacion.com.ar/tableta-digitalizadora-xp-pen-deco-pro-2gen-ack05/p",
+   "marca": "XP-Pen",
+   "categorias": [
+    "Tablets y Digitalizadoras",
+    "Tabletas Digitalizadoras"
+   ],
+   "descripcion": "XP-Pen Deco Pro 2ª Gen ACK05. Llevá el trazo del lápiz a tus ilustraciones, apuntes o proyectos digitales.\n\nMarca XP-Pen\n\nModelo Deco Pro 2ª Gen ACK05",
+   "caracteristicas": {
+    "stockensucursal": "0",
+    "IVA": "10.5%"
+   },
+   "precio_desde": 307700.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/165341/Tableta-Grafica-Xp-Pen-Deco-Pro-2da-Gen-Control-Inalambrico-Ack05_46999_1.jpg?v=639015754973400000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/165342/2498939-1600-auto.jpg?v=639015754973870000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/165343/2839373-800-auto.jpg?v=639015754974170000"
+   ],
+   "variantes": [
+    {
+     "sku": "850032692946",
+     "opciones": {},
+     "precio": 307700.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 1,
+     "url": "https://www.diamondcomputacion.com.ar/tableta-digitalizadora-xp-pen-deco-pro-2gen-ack05/p?skuId=2334"
     }
    ]
   },
@@ -66893,39 +66935,6 @@
      "preorden": false,
      "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/teclado-generico-usb-negro-membrana-espanol/p?skuId=335"
-    }
-   ]
-  },
-  {
-   "titulo": "Adaptador DisplayPort (M) a HDMI (H)",
-   "url": "https://www.diamondcomputacion.com.ar/adaptador-displayport-m-hdmi-h/p",
-   "marca": "Genérico",
-   "categorias": [
-    "Conectividad",
-    "Adaptadores"
-   ],
-   "descripcion": "Conectá equipos con puertos compatibles usando el Displayport (M) a HDMI (H).\n\nModelo Displayport (M) a HDMI (H)\n\nConexión DisplayPort / HDMI",
-   "caracteristicas": {
-    "IVA": "21%",
-    "stockensucursal": "0"
-   },
-   "precio_desde": 2500.0,
-   "moneda": "ARS",
-   "disponible": false,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/157856/60096009_1.jpg?v=638151146294500000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/157857/60096009_2.jpg?v=638151146363900000"
-   ],
-   "variantes": [
-    {
-     "sku": "60096009",
-     "opciones": {},
-     "precio": 2500.0,
-     "precio_anterior": null,
-     "disponible": false,
-     "preorden": false,
-     "stock": 0,
-     "url": "https://www.diamondcomputacion.com.ar/adaptador-displayport-m-hdmi-h/p?skuId=575"
     }
    ]
   },
