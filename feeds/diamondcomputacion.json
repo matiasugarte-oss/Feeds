@@ -1,7 +1,7 @@
 {
  "tienda": "Diamond Computacion",
  "url": "https://www.diamondcomputacion.com.ar",
- "generado": "2026-12-18T19:09:40+00:00",
+ "generado": "2026-12-18T20:04:23+00:00",
  "total": 1524,
  "productos": [
   {
@@ -2315,7 +2315,7 @@
      "precio_anterior": 66200.0,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/auricular-redragon-lamia-2-h320-rgb/p?skuId=504"
     },
     {
@@ -6276,7 +6276,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/auricular-jbl-tune-310c-usb-c/p?skuId=3918"
     },
     {
@@ -9066,7 +9066,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/escritorio-gamer-havit-gd911-rgb/p?skuId=3810"
     }
    ]
@@ -14438,13 +14438,13 @@
      "sku": "6937120324782",
      "opciones": {
       "Color": "Azul Luminoso",
-      "stockensucursal": "1"
+      "stockensucursal": "0"
      },
      "precio": 37300.0,
      "precio_anterior": null,
-     "disponible": true,
+     "disponible": false,
      "preorden": false,
-     "stock": 1,
+     "stock": 0,
      "url": "https://www.diamondcomputacion.com.ar/filamento-flashforge-hs-pla-1-75mm/p?skuId=3611"
     },
     {
@@ -15487,7 +15487,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/joystick-redragon-kaiser-g832-ps5-wireless/p?skuId=3501"
     }
    ]
@@ -22737,7 +22737,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/fuente-gigabyte-650w-pg5-80-gold/p?skuId=3248"
     }
    ]
@@ -22902,6 +22902,39 @@
      "preorden": false,
      "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/impresora-hp-laserjet-m236sdw-multifuncion/p?skuId=3241"
+    }
+   ]
+  },
+  {
+   "titulo": "Impresora 3D Flashforge Adventurer 5M Pro",
+   "url": "https://www.diamondcomputacion.com.ar/impresora-3d-flashforge-adventurer-5m-pro/p",
+   "marca": "Flashforge",
+   "categorias": [
+    "Impresoras 3D"
+   ],
+   "descripcion": "Flashforge Adventurer 5M Pro incorpora cámara cerrada y filtración con HEPA y carbón activado, un conjunto pensado para trabajar con materiales como ABS y ASA.\n\nEl área de trabajo es de 220 × 220 × 220 mm y la boquilla alcanza hasta 280 °C. El sistema de circulación tiene modos interno y externo para adaptar la ventilación al material.\n\nMarca Flashforge\n\nModelo Adventurer 5M Pro\n\nVolumen de impresión 220 × 220 × 220 mm\n\nTemperatura máxima de boquilla 280 °C\n\nCámara de impresión Cerrada\n\nFiltración HEPA y carbón activado",
+   "caracteristicas": {
+    "stockensucursal": "0",
+    "IVA": "10.5%"
+   },
+   "precio_desde": 813900.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169072/6937120305606_1.png?v=639234589441870000"
+   ],
+   "variantes": [
+    {
+     "sku": "6937120305606",
+     "opciones": {
+      "Stockensucursal": "0"
+     },
+     "precio": 813900.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 10,
+     "url": "https://www.diamondcomputacion.com.ar/impresora-3d-flashforge-adventurer-5m-pro/p?skuId=3240"
     }
    ]
   },
@@ -27580,7 +27613,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/camara-ip-cloud-tp-link-tapo-c510w-2k-mov-remoto/p?skuId=3017"
     }
    ]
@@ -36735,7 +36768,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/memoria-ram-ddr4-3200mhz-hiksemi-sword-rgb/p?skuId=2542"
     }
    ]
@@ -44369,42 +44402,6 @@
      "preorden": false,
      "stock": 99999,
      "url": "https://www.diamondcomputacion.com.ar/placa-de-red-tplink-t2e-archer-pcix-ac600/p?skuId=2193"
-    }
-   ]
-  },
-  {
-   "titulo": "Placa de red TP-Link TX20E PCI-E PCI WiFi BT",
-   "url": "https://www.diamondcomputacion.com.ar/placa-de-red-tp-link-pci-e-tx20e-wifibt/p",
-   "marca": "TP Link",
-   "categorias": [
-    "Conectividad",
-    "Placas de red"
-   ],
-   "descripcion": "Sumá conectividad a tu computadora con el TP Link TX20E.\n\nSe conecta por PCI Express y ofrece una tasa de transferencia de 5 GHz: hasta ~ 1201 Mbps / 2,4 GHz: hasta ~ 574 Mbps / Bluetooth 5.2.\n\nMarca TP Link\n\nModelo TX20E\n\nTecnología de conectividad Ethernet\n\nInterfaz PCI Express\n\nTasa de transferencia de datos 5 GHz: hasta ~ 1201 Mbps / 2,4 GHz: hasta ~ 574 Mbps / Bluetooth 5.2",
-   "caracteristicas": {
-    "Tecnología de conectividad": "Ethernet",
-    "Tasa de transferencia de datos": "5 GHz: hasta ~ 1201 Mbps / 2,4 GHz: hasta ~ 574 Mbps / Bluetooth 5.2",
-    "Interfaz": "PCI Express",
-    "stockensucursal": "1",
-    "IVA": "21%"
-   },
-   "precio_desde": 48900.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/164911/000000000041558688561415586--1-.jpg?v=638968357576300000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/164912/0000000000415586000288552415586--3-.jpg?v=638968357576730000"
-   ],
-   "variantes": [
-    {
-     "sku": "4897098688809",
-     "opciones": {},
-     "precio": 48900.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://www.diamondcomputacion.com.ar/placa-de-red-tp-link-pci-e-tx20e-wifibt/p?skuId=2192"
     }
    ]
   },
@@ -60516,7 +60513,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/toner-alternativo-brother-tn1060-1070-1030-175/p?skuId=1073"
     }
    ]
@@ -63504,7 +63501,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/motherboard-asus-prime-a520/p?skuId=722"
     }
    ]
@@ -65756,7 +65753,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/auricular-gamer-redragon-ares-h120-conector-de-35-mm-con-microfono-rebatible-pc-ps4-xbox/p?skuId=502"
     }
    ]
@@ -66245,7 +66242,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/impresora-laser-brother-hl-1200-monocromatica/p?skuId=459"
     }
    ]
