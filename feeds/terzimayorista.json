@@ -1,9 +1,39 @@
 {
  "tienda": "Terzimayorista",
  "url": "https://terzimayorista.com.uy",
- "generado": "2026-12-18T22:55:17+00:00",
+ "generado": "2026-12-18T23:55:32+00:00",
  "total": 288,
  "productos": [
+  {
+   "titulo": "Short N475",
+   "url": "https://terzimayorista.com.uy/p/short-n475/530/571",
+   "marca": "Terzimayorista",
+   "categorias": [
+    "Catalogo",
+    "Short"
+   ],
+   "descripcion": "Short N475",
+   "caracteristicas": {},
+   "precio_desde": 270.0,
+   "moneda": "UYU",
+   "disponible": true,
+   "imagenes": [
+    "https://cfluna.com/terzimayorista.com.uy/cdn/files/tmp/compressed/normal/c20jl1tp5wmchf0srahf.jpg",
+    "https://cfluna.com/terzimayorista.com.uy/cdn/files/tmp/compressed/normal/xf2rrovttivqlg39jrai.jpg"
+   ],
+   "variantes": [
+    {
+     "sku": "M6HKF",
+     "opciones": {},
+     "precio": 270.0,
+     "precio_anterior": 0.0,
+     "disponible": true,
+     "preorden": false,
+     "stock": 60,
+     "url": "https://terzimayorista.com.uy/p/short-n475/530/571"
+    }
+   ]
+  },
   {
    "titulo": "Enterito Sastrero KB3947",
    "url": "https://terzimayorista.com.uy/p/enterito-sastrero-kb3947/553/594",
@@ -1882,36 +1912,6 @@
      "preorden": false,
      "stock": 60,
      "url": "https://terzimayorista.com.uy/p/vestido-61095/516/557"
-    }
-   ]
-  },
-  {
-   "titulo": "Short N475",
-   "url": "https://terzimayorista.com.uy/p/short-n475/530/571",
-   "marca": "Terzimayorista",
-   "categorias": [
-    "Catalogo",
-    "Short"
-   ],
-   "descripcion": "Short N475",
-   "caracteristicas": {},
-   "precio_desde": 270.0,
-   "moneda": "UYU",
-   "disponible": true,
-   "imagenes": [
-    "https://cfluna.com/terzimayorista.com.uy/cdn/files/tmp/compressed/normal/c20jl1tp5wmchf0srahf.jpg",
-    "https://cfluna.com/terzimayorista.com.uy/cdn/files/tmp/compressed/normal/xf2rrovttivqlg39jrai.jpg"
-   ],
-   "variantes": [
-    {
-     "sku": "M6HKF",
-     "opciones": {},
-     "precio": 270.0,
-     "precio_anterior": 0.0,
-     "disponible": true,
-     "preorden": false,
-     "stock": 60,
-     "url": "https://terzimayorista.com.uy/p/short-n475/530/571"
     }
    ]
   },
