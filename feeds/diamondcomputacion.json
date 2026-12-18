@@ -1,8 +1,8 @@
 {
  "tienda": "Diamond Computacion",
  "url": "https://www.diamondcomputacion.com.ar",
- "generado": "2026-12-18T21:56:27+00:00",
- "total": 1527,
+ "generado": "2026-12-18T22:53:17+00:00",
+ "total": 1528,
  "productos": [
   {
    "titulo": "Carry Disk Netmak NM-CASEAL 2.5\" SATA",
@@ -2351,7 +2351,7 @@
     "Cantidad de subprocesos": "12",
     "Graficos Integrados": "Si",
     "Cooler Stock": "Si",
-    "stockensucursal": "1",
+    "stockensucursal": "0",
     "IVA": "10.5%",
     "Caché": "18MB",
     "TDP": "65 W",
@@ -2373,7 +2373,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/procesador-intel-core-i5-12400-44-ghz-12va-generacion/p?skuId=213"
     }
    ]
@@ -8929,7 +8929,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/camara-de-accion-netmak-nm-ca214-full-hd/p?skuId=3815"
     }
    ]
@@ -10638,7 +10638,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/prolongador-kelyx-sl9104-4-tomas-220v-con-proteccion-1-5m/p?skuId=3757"
     }
    ]
@@ -20685,7 +20685,7 @@
    "caracteristicas": {
     "IVA": "21%"
    },
-   "precio_desde": 26400.0,
+   "precio_desde": 24800.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -20712,7 +20712,7 @@
       "Color": "Oro Rosado",
       "stockensucursal": "0"
      },
-     "precio": 26400.0,
+     "precio": 24800.0,
      "precio_anterior": null,
      "disponible": false,
      "preorden": false,
@@ -26250,7 +26250,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/protector-de-voltaje-kelyx-220v/p?skuId=3075"
     }
    ]
@@ -34246,7 +34246,7 @@
     "stockensucursal": "0",
     "IVA": "21%"
    },
-   "precio_desde": 32700.0,
+   "precio_desde": 33900.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -34258,7 +34258,7 @@
     {
      "sku": "417931",
      "opciones": {},
-     "precio": 32700.0,
+     "precio": 33900.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
@@ -34344,10 +34344,10 @@
    ],
    "descripcion": "Power Bank Kelyx Slim 20000mAh. Guardá una reserva de energía para el celular lejos de un enchufe.\n\nMarca Kelyx\n\nCapacidad 20000mAh",
    "caracteristicas": {
-    "stockensucursal": "1",
+    "stockensucursal": "0",
     "IVA": "21%"
    },
-   "precio_desde": 43200.0,
+   "precio_desde": 43800.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -34359,11 +34359,11 @@
     {
      "sku": "417932",
      "opciones": {},
-     "precio": 43200.0,
+     "precio": 43800.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/powerbank-kelyx-slim-20000mah-tipo-cusblightning/p?skuId=2652"
     }
    ]
@@ -38375,7 +38375,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/estabilizador-kelyx-6-tomas-600w-150-270v/p?skuId=2473"
     }
    ]
@@ -43123,7 +43123,7 @@
     "stockensucursal": "0",
     "Tipo de conexión": "USB"
    },
-   "precio_desde": 19000.0,
+   "precio_desde": 19200.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -43135,11 +43135,11 @@
     {
      "sku": "417302",
      "opciones": {},
-     "precio": 19000.0,
+     "precio": 19200.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/webcam-kelyx-1080p-full-hd-cmic/p?skuId=2256"
     }
    ]
@@ -60688,6 +60688,50 @@
    ]
   },
   {
+   "titulo": "Procesador AMD Ryzen 5 8600G 5 Ghz",
+   "url": "https://www.diamondcomputacion.com.ar/procesador-amd-ryzen-5-8600g/p",
+   "marca": "AMD",
+   "categorias": [
+    "Componentes de PC",
+    "Procesadores",
+    "AMD"
+   ],
+   "descripcion": "Armá tu PC con el AMD Ryzen 5 8600G y sus 6 núcleos y 12 hilos. Es una base para navegar, trabajar con documentos y alternar entre aplicaciones.\n\nUsa el zócalo AM5. Integra gráficos en el procesador.\n\nMarca AMD\n\nModelo Ryzen 5 8600G\n\nZócalo AM5\n\nCantidad de núcleos 6\n\nCantidad de subprocesos 12\n\nFrecuencia Base 2800 MHz\n\nGráficos integrados Si\n\nCooler incluido Si\n\nTDP 65 W",
+   "caracteristicas": {
+    "Cantidad de núcleos": "6",
+    "Cantidad de subprocesos": "12",
+    "Cooler Stock": "Si",
+    "IVA": "10.5%",
+    "Graficos Integrados": "Si",
+    "Interfaz": "PCIe 5.0",
+    "Frecuencia Base": "2800 MHz",
+    "stockensucursal": "0",
+    "Caché": "16MB",
+    "TDP": "65 W",
+    "Zocalo": "AM5"
+   },
+   "precio_desde": 395500.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/160210/860055_1.jpg?v=638536251858630000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/160211/860055_2.jpg?v=639155889335330000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/160212/860055_3.jpg?v=639155889335400000"
+   ],
+   "variantes": [
+    {
+     "sku": "860055",
+     "opciones": {},
+     "precio": 395500.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 10,
+     "url": "https://www.diamondcomputacion.com.ar/procesador-amd-ryzen-5-8600g/p?skuId=1058"
+    }
+   ]
+  },
+  {
    "titulo": "Memoria RAM DDR3 1600MHz Hiksemi Hiker",
    "url": "https://www.diamondcomputacion.com.ar/memoria-ram-ddr3-1600mhz-hiksemi-hiker/p",
    "marca": "Hiksemi",
@@ -61455,6 +61499,51 @@
      "preorden": false,
      "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/fuente-para-pc-noga-650w/p?skuId=958"
+    }
+   ]
+  },
+  {
+   "titulo": "SSD 120GB Netac SA500",
+   "url": "https://www.diamondcomputacion.com.ar/disco-solido-ssd-netac-sa500-120gb/p",
+   "marca": "Netac",
+   "categorias": [
+    "Componentes de PC",
+    "Discos Rígidos",
+    "Sólidos"
+   ],
+   "descripcion": "Renová tu PC o notebook con el Netac SA500. Este SSD se instala en una bahía de 2,5 pulgadas y usa una conexión SATA III.\n\nNetac SA500 es un SSD interno en formato 2.5 pulgadas con interfaz SATA III de 120 GB.\n\nAlcanza hasta 500 MB/s en lectura y 400 MB/s en escritura. Puede alojar el sistema, programas o archivos.\n\nMarca Netac\n\nModelo SA500\n\nInterfaz SATA III\n\nFactor de forma 2.5 pulgadas\n\nCapacidad 120 GB\n\nMáxima velocidad de lectura 500 MB/s\n\nMáxima velocidad de escritura 400 MB/s\n\nDimensiones 100 x 69.85 x 7 mm",
+   "caracteristicas": {
+    "Marca": "Netac",
+    "Interfaz": "SATA III",
+    "Garantía": "3 años",
+    "IVA": "10.5",
+    "Dimensiones": "100 x 69.85 x 7 mm",
+    "Factor de forma": "2.5 pulgadas",
+    "Máxima velocidad de lectura": "500MB/s",
+    "Máxima velocidad de escritura": "400MB/s",
+    "MTTF": "1.500.000 horas"
+   },
+   "precio_desde": 56300.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/159587/50025120_1.jpg?v=638300437533130000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/159588/50025120_2.jpg?v=639294073957600000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/159589/50025120_3.jpg?v=639294073957670000"
+   ],
+   "variantes": [
+    {
+     "sku": "81101",
+     "opciones": {
+      "Capacidad": "120GB",
+      "stockensucursal": "0"
+     },
+     "precio": 56300.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 100,
+     "url": "https://www.diamondcomputacion.com.ar/disco-solido-ssd-netac-sa500-120gb/p?skuId=953"
     }
    ]
   },
@@ -66899,53 +66988,6 @@
      "preorden": false,
      "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/monitor-hikvision-dsd5022qeb-22-led-full-hd-60hz-5ms/p?skuId=385"
-    }
-   ]
-  },
-  {
-   "titulo": "Monitor Philips 193V5LHSB2/55 19\" HD",
-   "url": "https://www.diamondcomputacion.com.ar/monitor-philips-193v5lhsb255-19-lcd-hd-60hz-5ms/p",
-   "marca": "Philips",
-   "categorias": [
-    "Monitores",
-    "Monitores de Oficina"
-   ],
-   "descripcion": "Trabajá con documentos y mirá videos en el Philips 193V5LHSB2/55. Tiene una pantalla LCD de 19 pulgadas con resolución HD.\n\nPhilips 193V5LHSB2/55 combina una pantalla de 19 pulgadas con resolución HD.\n\nLa frecuencia de actualización es de 60 Hz.\n\nMarca Philips\n\nModelo 193V5LHSB2/55\n\nPulgadas 19 pulgadas\n\nResolución HD\n\nPanel LCD\n\nTasa de refresco 60 Hz\n\nTiempo de respuesta 1 ms\n\nHDMI 1\n\nMontaje VESA 100 x 100 mm (M4 x 10 mm)",
-   "caracteristicas": {
-    "Tipo": "Plano",
-    "Relación de aspecto": "16:9",
-    "Panel": "LCD",
-    "Tiempo de respuesta": "1 ms",
-    "Resolución": "HD",
-    "Tasa de refresco": "60 Hz",
-    "Pulgadas": "19 pulgadas",
-    "IVA": "21%",
-    "HDMI": "1",
-    "VGA": "1",
-    "Jack 3.5mm": "No",
-    "Ethernet": "No",
-    "Montaje VESA": "100 x 100 mm (M4 x 10 mm)"
-   },
-   "precio_desde": 159900.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/156863/27341_2.jpg?v=638069061305000000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/156864/27341_3.jpg?v=639168753878700000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/156865/27341_4.jpg?v=639168753878870000"
-   ],
-   "variantes": [
-    {
-     "sku": "27341",
-     "opciones": {
-      "stockensucursal": "0"
-     },
-     "precio": 159900.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://www.diamondcomputacion.com.ar/monitor-philips-193v5lhsb255-19-lcd-hd-60hz-5ms/p?skuId=368"
     }
    ]
   },
