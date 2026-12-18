@@ -1,7 +1,7 @@
 {
  "tienda": "Rdargentina",
  "url": "https://www.rdargentina.com.ar",
- "generado": "2026-12-18T04:11:17+00:00",
+ "generado": "2026-12-18T05:09:29+00:00",
  "total": 369,
  "productos": [
   {
@@ -1379,7 +1379,7 @@
      "precio_anterior": 9900.0,
      "disponible": true,
      "preorden": false,
-     "stock": 1923,
+     "stock": 1921,
      "url": "https://www.rdargentina.com.ar/productos/tijera-multiuso-escolar-comercio-profesional-rd-19-5cm-1bfp6/?variant=1598174736"
     },
     {
@@ -1391,7 +1391,7 @@
      "precio_anterior": 9900.0,
      "disponible": true,
      "preorden": false,
-     "stock": 1668,
+     "stock": 1666,
      "url": "https://www.rdargentina.com.ar/productos/tijera-multiuso-escolar-comercio-profesional-rd-19-5cm-1bfp6/?variant=1598174737"
     },
     {
@@ -1403,7 +1403,7 @@
      "precio_anterior": 9900.0,
      "disponible": true,
      "preorden": false,
-     "stock": 1960,
+     "stock": 1958,
      "url": "https://www.rdargentina.com.ar/productos/tijera-multiuso-escolar-comercio-profesional-rd-19-5cm-1bfp6/?variant=1598174739"
     }
    ]
@@ -2304,49 +2304,76 @@
    ]
   },
   {
-   "titulo": "Sillón de Oficina Charles Bajo RD",
+   "titulo": "Error - 404",
    "url": "https://www.rdargentina.com.ar/productos/sillon-de-oficina-charles-bajo-rd/",
    "marca": "Rdargentina",
-   "categorias": [
-    "RD Chairs",
-    "Sillas de Oficina"
-   ],
-   "descripcion": "Somos RD Latam Producto: Sillón Ejecutivo Gerencial Silla Charles Oficina Escritorio Este sillón ejecutivo destaca por su diseño elegante y funcionalidades q...",
+   "categorias": [],
+   "descripcion": "",
    "caracteristicas": {},
-   "precio_desde": 244000.0,
+   "precio_desde": 6900.0,
    "moneda": "ARS",
    "disponible": true,
-   "imagenes": [
-    "https://acdn-us.mitiendanube.com/stores/006/387/875/products/00-charles_bajo_negro__bg_neutro-babf327855e831f82f17641824504922-1024-1024.webp",
-    "https://acdn-us.mitiendanube.com/stores/006/387/875/products/00-charles_bajo_blanco__bg_neutro-a70a988ddc4305dd5a17641824735238-1024-1024.webp",
-    "https://acdn-us.mitiendanube.com/stores/006/387/875/products/01-charles_bajo_negro__caracteristicas-d2d908ff6980c5808917641824502907-1024-1024.webp"
-   ],
+   "imagenes": [],
    "variantes": [
     {
-     "sku": "RDAR-SILL-CHBA",
+     "sku": "NM-E20324B",
      "opciones": {
-      "Color": "Negro",
-      "Material del tapizado": "Cuero sintético"
+      "Set de Opciones 1": "BLANCAS"
      },
-     "precio": 244000.0,
-     "precio_anterior": 284000.0,
-     "disponible": false,
-     "preorden": false,
-     "stock": 0,
-     "url": "https://www.rdargentina.com.ar/productos/sillon-de-oficina-charles-bajo-rd/?variant=1246051603"
-    },
-    {
-     "sku": "RDAR-SILL-CHBA",
-     "opciones": {
-      "Color": "Blanco",
-      "Material del tapizado": "Cuero sintético"
-     },
-     "precio": 244000.0,
-     "precio_anterior": 284000.0,
+     "precio": 8900.0,
+     "precio_anterior": 12000.0,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
-     "url": "https://www.rdargentina.com.ar/productos/sillon-de-oficina-charles-bajo-rd/?variant=1247881297"
+     "stock": 744,
+     "url": "https://www.rdargentina.com.ar/productos/sillon-de-oficina-charles-bajo-rd/?variant=1251719645"
+    },
+    {
+     "sku": "NM-E20324N",
+     "opciones": {
+      "Set de Opciones 1": "NEGRAS"
+     },
+     "precio": 6900.0,
+     "precio_anterior": 12000.0,
+     "disponible": true,
+     "preorden": false,
+     "stock": 631,
+     "url": "https://www.rdargentina.com.ar/productos/sillon-de-oficina-charles-bajo-rd/?variant=1251719651"
+    },
+    {
+     "sku": "NM-E20324R",
+     "opciones": {
+      "Set de Opciones 1": "ROSAS"
+     },
+     "precio": 8900.0,
+     "precio_anterior": 12000.0,
+     "disponible": true,
+     "preorden": false,
+     "stock": 668,
+     "url": "https://www.rdargentina.com.ar/productos/sillon-de-oficina-charles-bajo-rd/?variant=1251719655"
+    },
+    {
+     "sku": "NM-E20324C",
+     "opciones": {
+      "Set de Opciones 1": "CELESTES"
+     },
+     "precio": 8900.0,
+     "precio_anterior": 12000.0,
+     "disponible": true,
+     "preorden": false,
+     "stock": 738,
+     "url": "https://www.rdargentina.com.ar/productos/sillon-de-oficina-charles-bajo-rd/?variant=1251719658"
+    },
+    {
+     "sku": "NM-E20324V",
+     "opciones": {
+      "Set de Opciones 1": "VIOLETAS"
+     },
+     "precio": 8900.0,
+     "precio_anterior": 12000.0,
+     "disponible": true,
+     "preorden": false,
+     "stock": 517,
+     "url": "https://www.rdargentina.com.ar/productos/sillon-de-oficina-charles-bajo-rd/?variant=1251719662"
     }
    ]
   },
@@ -4797,7 +4824,7 @@
      "precio_anterior": 12500.0,
      "disponible": true,
      "preorden": false,
-     "stock": 2319,
+     "stock": 2316,
      "url": "https://www.rdargentina.com.ar/productos/clips-broches-prensa-telas-patchwork-x-20-unidades-tfeb1/?variant=1510985493"
     },
     {
@@ -5376,7 +5403,7 @@
      "precio_anterior": 5800.0,
      "disponible": true,
      "preorden": false,
-     "stock": 8044,
+     "stock": 8043,
      "url": "https://www.rdargentina.com.ar/productos/repuestos-10-cuchillas-para-cutter-bisturi-metalico-rd/"
     }
    ]
@@ -8194,7 +8221,7 @@
      "precio_anterior": 23000.0,
      "disponible": true,
      "preorden": false,
-     "stock": 81,
+     "stock": 82,
      "url": "https://www.rdargentina.com.ar/productos/abrochadora-brazo-largo-para-revistas-1000-broches-24-6/"
     }
    ]
@@ -10550,7 +10577,7 @@
      "precio_anterior": 12900.0,
      "disponible": true,
      "preorden": false,
-     "stock": 868,
+     "stock": 867,
      "url": "https://www.rdargentina.com.ar/productos/cinta-adhesiva-transparente-12mm-x-25-mtrs-x-12-unidades-1t36q/"
     }
    ]
@@ -10803,7 +10830,7 @@
      "precio_anterior": 18900.0,
      "disponible": true,
      "preorden": false,
-     "stock": 1926,
+     "stock": 1925,
      "url": "https://www.rdargentina.com.ar/productos/broches-para-abrochadoras-26-6-rd-caja-x-1000-unidades-x-5-cajas-l88qr/"
     }
    ]
@@ -12346,7 +12373,7 @@
      "precio_anterior": 18900.0,
      "disponible": true,
      "preorden": false,
-     "stock": 556,
+     "stock": 555,
      "url": "https://www.rdargentina.com.ar/productos/set-tijeras-multiuso-profesional-19-5cm-x-3-unidades-1a4a1/?variant=1598240431"
     },
     {
@@ -12358,7 +12385,7 @@
      "precio_anterior": 18900.0,
      "disponible": true,
      "preorden": false,
-     "stock": 641,
+     "stock": 640,
      "url": "https://www.rdargentina.com.ar/productos/set-tijeras-multiuso-profesional-19-5cm-x-3-unidades-1a4a1/?variant=1598240433"
     },
     {
@@ -12370,7 +12397,7 @@
      "precio_anterior": 18900.0,
      "disponible": true,
      "preorden": false,
-     "stock": 653,
+     "stock": 652,
      "url": "https://www.rdargentina.com.ar/productos/set-tijeras-multiuso-profesional-19-5cm-x-3-unidades-1a4a1/?variant=1598240434"
     },
     {
@@ -12382,7 +12409,7 @@
      "precio_anterior": 18900.0,
      "disponible": true,
      "preorden": false,
-     "stock": 1668,
+     "stock": 1666,
      "url": "https://www.rdargentina.com.ar/productos/set-tijeras-multiuso-profesional-19-5cm-x-3-unidades-1a4a1/?variant=1598240437"
     }
    ]
@@ -21067,7 +21094,7 @@
      "precio_anterior": 17500.0,
      "disponible": true,
      "preorden": false,
-     "stock": 1736,
+     "stock": 1734,
      "url": "https://www.rdargentina.com.ar/productos/racionador-cinta-escritorios-pesado-chico-6-cintas-12mm-rd-1nz27/?variant=1598442461"
     },
     {
@@ -21079,7 +21106,7 @@
      "precio_anterior": 17500.0,
      "disponible": true,
      "preorden": false,
-     "stock": 1736,
+     "stock": 1734,
      "url": "https://www.rdargentina.com.ar/productos/racionador-cinta-escritorios-pesado-chico-6-cintas-12mm-rd-1nz27/?variant=1598442463"
     },
     {
@@ -21091,7 +21118,7 @@
      "precio_anterior": 17500.0,
      "disponible": true,
      "preorden": false,
-     "stock": 1736,
+     "stock": 1734,
      "url": "https://www.rdargentina.com.ar/productos/racionador-cinta-escritorios-pesado-chico-6-cintas-12mm-rd-1nz27/?variant=1598442464"
     }
    ]
