@@ -1,8 +1,8 @@
 {
  "tienda": "Diamond Computacion",
  "url": "https://www.diamondcomputacion.com.ar",
- "generado": "2026-12-18T15:58:29+00:00",
- "total": 1525,
+ "generado": "2026-12-18T16:57:15+00:00",
+ "total": 1520,
  "productos": [
   {
    "titulo": "Carry Disk Netmak NM-CASEAL 2.5\" SATA",
@@ -894,7 +894,7 @@
       "Color": "Cian",
       "stockensucursal": "0"
      },
-     "precio": 25100.0,
+     "precio": 23600.0,
      "precio_anterior": null,
      "disponible": false,
      "preorden": false,
@@ -4849,7 +4849,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/pc-gamer-intel-core-i7-12700-rtx-5060-ti-32gb-ram-ssd-960gb/p?skuId=3976"
     },
     {
@@ -4864,7 +4864,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/pc-gamer-intel-core-i7-12700-rtx-5060-ti-32gb-ram-ssd-960gb/p?skuId=3977"
     }
    ]
@@ -8827,40 +8827,6 @@
    ]
   },
   {
-   "titulo": "Hidrolavadora Portátil Netmak NM-HIDRO",
-   "url": "https://www.diamondcomputacion.com.ar/hidrolavadora-portatil-netmak-nm-hidro/p",
-   "marca": "Netmak",
-   "categorias": [
-    "Mantenimiento",
-    "Limpieza"
-   ],
-   "descripcion": "La hidrolavadora portátil Netmak NM-HIDRO concentra el agua en un chorro para tareas de lavado en las que conviene trasladar la herramienta.\n\nNetmak especifica hasta 30 bar de presión y un caudal de 3 L/min. Incluye manguera de 5 m, filtro y boquillas para distintas tareas de lavado.",
-   "caracteristicas": {
-    "stockensucursal": "1",
-    "IVA": "10.5%"
-   },
-   "precio_desde": 39200.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/170579/sku3820foto01.png?v=639322537469300000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/170580/sku3820foto02.png?v=639322537473800000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/170581/sku3820foto03.png?v=639322537477830000"
-   ],
-   "variantes": [
-    {
-     "sku": "225807105",
-     "opciones": {},
-     "precio": 39200.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://www.diamondcomputacion.com.ar/hidrolavadora-portatil-netmak-nm-hidro/p?skuId=3820"
-    }
-   ]
-  },
-  {
    "titulo": "Parlantes Gamer Netmak NM-N10 USB Retroiluminados",
    "url": "https://www.diamondcomputacion.com.ar/parlantes-gamer-netmak-nm-n10-usb-retroiluminados/p",
    "marca": "Netmak",
@@ -9659,6 +9625,40 @@
      "preorden": false,
      "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/parlantes-gtc-spg-154-usb-3-5mm-rgb/p?skuId=3787"
+    }
+   ]
+  },
+  {
+   "titulo": "Hidrolavadora Portátil Netmak NM-HIDRO",
+   "url": "https://www.diamondcomputacion.com.ar/hidrolavadora-portatil-netmak-nm-hidro/p",
+   "marca": "Netmak",
+   "categorias": [
+    "Mantenimiento",
+    "Limpieza"
+   ],
+   "descripcion": "La hidrolavadora portátil Netmak NM-HIDRO concentra el agua en un chorro para tareas de lavado en las que conviene trasladar la herramienta.\n\nNetmak especifica hasta 30 bar de presión y un caudal de 3 L/min. Incluye manguera de 5 m, filtro y boquillas para distintas tareas de lavado.",
+   "caracteristicas": {
+    "stockensucursal": "0",
+    "IVA": "10.5%"
+   },
+   "precio_desde": 39200.0,
+   "moneda": "ARS",
+   "disponible": false,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/170579/sku3820foto01.png?v=639322537469300000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/170580/sku3820foto02.png?v=639322537473800000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/170581/sku3820foto03.png?v=639322537477830000"
+   ],
+   "variantes": [
+    {
+     "sku": "225807105",
+     "opciones": {},
+     "precio": 39200.0,
+     "precio_anterior": null,
+     "disponible": false,
+     "preorden": false,
+     "stock": 0,
+     "url": "https://www.diamondcomputacion.com.ar/hidrolavadora-portatil-netmak-nm-hidro/p?skuId=3820"
     }
    ]
   },
@@ -15789,7 +15789,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/memoria-ram-sodimm-8gb-ddr4-3200mhz-aimerican-telekinesis/p?skuId=3493"
     }
    ]
@@ -16148,7 +16148,7 @@
     "Conectores de alimentación": "1 x 8 pines",
     "OpenGL": "4.6",
     "IVA": "10.5%",
-    "stockensucursal": "0",
+    "stockensucursal": "1",
     "Bus Standard": "PCI Express 5.0",
     "Memoria de video": "8 GB GDDR6",
     "Engine Clock": "Modo OC: hasta 3330 MHz boost / 2760 MHz juego\nModo predeterminado: hasta 3310 MHz boost / 2740 MHz juego",
@@ -43664,101 +43664,6 @@
    ]
   },
   {
-   "titulo": "Gabinete Evolabs Artist EVO-200M C/FAN",
-   "url": "https://www.diamondcomputacion.com.ar/gabinete-evolabs-artist-evo-200m-cfan/p",
-   "marca": "Evolabs",
-   "categorias": [
-    "Componentes de PC",
-    "Gabinetes"
-   ],
-   "descripcion": "Armá tu PC en el Evolabs Artist EVO-200 M C/FAN. El gabinete admite placas madre M-ATX / ITX.\n\nAdmite placas de video de hasta 350 mm y disipadores de hasta 166 mm. El gabinete incluye puertos 1x USB 3.0 + 2x USB 2.0 + HD Audio.\n\nMarca Evolabs\n\nModelo Artist EVO-200M C/FAN\n\nFormato de placa madre admitido M-ATX / ITX\n\nLargo máximo de placa de video 350 mm\n\nAltura máxima de disipador 166 mm\n\nPuertos del gabinete 1x USB 3.0 + 2x USB 2.0 + HD Audio\n\nVentiladores admitidos Delantero: 3 x 120 mm o 2 x 140 mm / Trasero: 1 x 120 mm / Arriba: 2 x 120 mm o 2 x 140 mm\n\nRadiadores compatibles 120 / 240 / 280 / 360\n\nFuente incluida No",
-   "caracteristicas": {
-    "Ventiladores admitidos": "Delantero: 3 x 120 mm o 2 x 140 mm / Trasero: 1 x 120 mm / Arriba: 2 x 120 mm o 2 x 140 mm",
-    "Color": "Negro",
-    "Puertos de expansión": "7",
-    "Material": "Acero / Vidrio templado",
-    "Dimensiones": "370 x 215 x 410 mm",
-    "IVA": "10.5",
-    "Tamaño de mother": "M-ATX / ITX",
-    "Espacio de GPU": "350 mm",
-    "Espacio de CPU": "166 mm",
-    "Cooler de aire": "Delantero: 3x 120 mm o 2x 140 mm / Trasero: 1x 120 mm / Arriba: 2x 120 mm o 2x 140 mm",
-    "Refrigeración Liquida": "120 / 240 / 280 / 360",
-    "Fuente": "No",
-    "Bahía 3.5\"": "2",
-    "Bahía 2.5\"": "2",
-    "Puertos I/O": "1x USB 3.0 + 2x USB 2.0 + HD Audio"
-   },
-   "precio_desde": 72500.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/165007/1--4-.png?v=639159126118870000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/165008/3--3-.png?v=639159126119000000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/165009/4--3-.png?v=639159126119000000"
-   ],
-   "variantes": [
-    {
-     "sku": "400520044",
-     "opciones": {
-      "stockensucursal": "0"
-     },
-     "precio": 72500.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://www.diamondcomputacion.com.ar/gabinete-evolabs-artist-evo-200m-cfan/p?skuId=2226"
-    }
-   ]
-  },
-  {
-   "titulo": "Gabinete Evolabs Sophystix EVO-110A C/FAN",
-   "url": "https://www.diamondcomputacion.com.ar/gabinete-evolabs-sophystix-evo-110a-cfan/p",
-   "marca": "Evolabs",
-   "categorias": [
-    "Componentes de PC",
-    "Gabinetes"
-   ],
-   "descripcion": "Armá tu PC en el Evolabs Sophystix EVO-110A C/FAN. El gabinete admite placas madre ATX / Micro-ATX / Mini-ITX.\n\nAdmite placas de video de hasta 315 mm y disipadores de hasta 154 mm. El gabinete incluye puertos 1 × USB 3.0 + 2 × USB 2.0 + HD Audio.\n\nMarca Evolabs\n\nModelo Sophystix EVO-110A C/FAN\n\nFormato de placa madre admitido ATX / Micro-ATX / Mini-ITX\n\nLargo máximo de placa de video 315 mm\n\nAltura máxima de disipador 154 mm\n\nPuertos del gabinete 1 × USB 3.0 + 2 × USB 2.0 + HD Audio\n\nRadiadores compatibles 120/240/280 mm\n\nFuente incluida No",
-   "caracteristicas": {
-    "Color": "Negro",
-    "Puertos de expansión": "7",
-    "Material": "Acero / Vidrio templado",
-    "Dimensiones": "330×210×430 mm",
-    "IVA": "10.5",
-    "Tamaño de mother": "ATX / Micro-ATX / Mini-ITX",
-    "Espacio de GPU": "315 mm",
-    "Espacio de CPU": "154 mm",
-    "Cooler de aire": "3 × 120 mm RGB fijo",
-    "Refrigeración Liquida": "120/240/280mm",
-    "Fuente": "No",
-    "Puertos I/O": "1 × USB 3.0 + 2 × USB 2.0 + HD Audio"
-   },
-   "precio_desde": 63500.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/164996/1--3-.png?v=639159126040470000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/164997/3--2-.png?v=639159126040870000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/164998/4--2-.png?v=639159126040900000"
-   ],
-   "variantes": [
-    {
-     "sku": "54878110",
-     "opciones": {
-      "stockensucursal": "0"
-     },
-     "precio": 63500.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://www.diamondcomputacion.com.ar/gabinete-evolabs-sophystix-evo-110a-cfan/p?skuId=2224"
-    }
-   ]
-  },
-  {
    "titulo": "Fuente Evolabs Power Series",
    "url": "https://www.diamondcomputacion.com.ar/fuente-evolabs-power-series/p",
    "marca": "Evolabs",
@@ -48078,108 +47983,6 @@
      "preorden": false,
      "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/fuente-kelyx-550w-ps3/p?skuId=1990"
-    }
-   ]
-  },
-  {
-   "titulo": "Fuente Sentey 550W SNP550-GS 80+ White",
-   "url": "https://www.diamondcomputacion.com.ar/fuente-sentey-snp550-gs-80-plus-white/p",
-   "marca": "Sentey",
-   "categorias": [
-    "Componentes de PC",
-    "Fuentes"
-   ],
-   "descripcion": "Alimentá tu PC con la Sentey SNP550-GS 80+ de 550 W. Cuenta con certificación 80 PLUS White.\n\nSentey SNP550-GS 80+ es una fuente de alimentación de 550 W para PC de escritorio.\n\nSus conectores incluyen 1× 24-pin ATX, 1× 8-pin CPU, 2× 6+2 PCI-E, 4× SATA, 3× Molex.\n\nMarca Sentey\n\nModelo SNP550-GS 80+\n\nPotencia 550 W\n\nCertificación 80 PLUS White\n\nVersión ATX ATX v2.3, 12 V\n\nConectores 1× 24-pin ATX, 1× 8-pin CPU, 2× 6+2 PCI-E, 4× SATA, 3× Molex\n\nProtecciones OVP, OPP, SCP, OCP, UVP\n\nTamaño del ventilador 120 mm",
-   "caracteristicas": {
-    "Watts": "550 W",
-    "Certificación": "80 PLUS White",
-    "Color": "Negro",
-    "Atx Versión": "ATX v2.3, 12 V",
-    "Dimensiones": "150 x 140 x 86 mm",
-    "IVA": "21",
-    "Tamaño del ventilador": "120 mm",
-    "Salida máxima": "550W",
-    "Protecciones": "OVP, OPP, SCP, OCP, UVP",
-    "Regulaciones": "Estándar Intel ATX",
-    "Conectores": "1× 24-pin ATX, 1× 8-pin CPU, 2× 6+2 PCI-E, 4× SATA, 3× Molex"
-   },
-   "precio_desde": 123700.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/164131/SNP550-GS_03_2880X620.jpg?v=638930201454530000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/164132/SNP550-GS_01_2880X620.jpg?v=638930201454530000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/164133/SNP550-GS_02_2880X620.jpg?v=638930201454700000"
-   ],
-   "variantes": [
-    {
-     "sku": "5502545",
-     "opciones": {
-      "stockensucursal": "0"
-     },
-     "precio": 123700.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://www.diamondcomputacion.com.ar/fuente-sentey-snp550-gs-80-plus-white/p?skuId=1989"
-    }
-   ]
-  },
-  {
-   "titulo": "Fuente Thermaltake Smart BX3 80+ Bronze",
-   "url": "https://www.diamondcomputacion.com.ar/fuente-thermaltake-smart-bx3-80-plus-bronze/p",
-   "marca": "Thermaltake",
-   "categorias": [
-    "Componentes de PC",
-    "Fuentes"
-   ],
-   "descripcion": "Thermaltake Smart BX3 combina certificación 80 PLUS Bronze con formato ATX 3.1 y cableado fijo.\n\nPodés elegir entre distintas potencias.\n\nMarca Thermaltake\n\nModelo Smart BX3\n\nVersión ATX ATX 3.1\n\nTamaño del ventilador 120 mm\n\nCertificación 80 PLUS Bronze\n\nCableado Fijo\n\nVariantes\n\n550 W\n\n650 W",
-   "caracteristicas": {
-    "Certificación": "80 PLUS Bronze",
-    "Color": "Negro",
-    "Atx Versión": "ATX v2.31",
-    "Dimensiones": "150 x 140 x 86 mm",
-    "IVA": "21",
-    "Tamaño del ventilador": "120 mm",
-    "Protecciones": "OVP, OPP, SCP, OCP, UVP",
-    "Regulaciones": "Estándar Intel ATX",
-    "Conectores": "1× 24-pin ATX, 1× 8-pin CPU, 2× 6+2 PCI-E, 6× SATA, 3× Molex"
-   },
-   "precio_desde": 119200.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/161684/ps-spd-0550nnfabx-3_04.jpg.jpg?v=638802491981700000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/161685/ps-spd-0550nnfabx-3_06_2.jpg.jpg?v=638802491981870000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/161686/ps-spd-0550nnfabx-3_02.jpg.jpg?v=638802491981870000"
-   ],
-   "variantes": [
-    {
-     "sku": "416279",
-     "opciones": {
-      "Potencia": "550W",
-      "stockensucursal": "1"
-     },
-     "precio": 119200.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://www.diamondcomputacion.com.ar/fuente-thermaltake-smart-bx3-80-plus-bronze/p?skuId=1393"
-    },
-    {
-     "sku": "416278",
-     "opciones": {
-      "Potencia": "650W",
-      "stockensucursal": "0"
-     },
-     "precio": 128200.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 10,
-     "url": "https://www.diamondcomputacion.com.ar/fuente-thermaltake-smart-bx3-80-plus-bronze/p?skuId=1988"
     }
    ]
   },
@@ -56532,7 +56335,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/fuente-gigabyte-p-ss-80-plus-silver/p?skuId=1406"
     },
     {
@@ -58852,7 +58655,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/mouse-gamer-redragon-king-pro-m916-4k-wireless/p?skuId=1204"
     }
    ]
@@ -64498,130 +64301,6 @@
    ]
   },
   {
-   "titulo": "Mouse Gamer Logitech G203 Lightsync",
-   "url": "https://www.diamondcomputacion.com.ar/mouse-gamer-logitech-g203-lightsync/p",
-   "marca": "Logitech",
-   "categorias": [
-    "Perifericos",
-    "Mouse"
-   ],
-   "descripcion": "Tené más controles al alcance de la mano con el Logitech G203 Lightsync. Tiene 6 botones. El sensor ofrece una resolución de 200 - 8000 DPI.\n\nLogitech G203 Lightsync usa un sensor óptico con resolución de 200 - 8000 DPI.\n\nMarca Logitech\n\nModelo G203 Lightsync\n\nTipo de mouse Gamer\n\nSensor Óptico\n\nResolución 200 - 8000 DPI\n\nInalámbrico No\n\nBluetooth No\n\nCantidad de botones 6\n\nForma Diestro\n\nLongitud del cable 2.1 m\n\nVariantes\n\nColores · Negro, Azul, Blanco",
-   "caracteristicas": {
-    "Tipo de mouse": "Gamer",
-    "Inalámbrico": "No",
-    "Bluetooth": "No",
-    "Iluminación": "RGB",
-    "Garantía": "6 meses",
-    "Sensor": "Óptico",
-    "Resolución": "200 - 8000 DPI",
-    "Velocidad": "1000 Hz (1 ms)",
-    "Longitud del cable": "2.1 m",
-    "IVA": "10.5",
-    "Tamaño": "116.6 x 62.15 x 38.2 mm",
-    "Construcción": "Plástico",
-    "Forma": "Diestro",
-    "Cantidad de botones": "6",
-    "Peso": "85 g"
-   },
-   "precio_desde": 35700.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/158497/20341476_1.jpg?v=638162327015870000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/161477/97855155993_1.png?v=638684915402800000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/161478/97855155993_2.png?v=639172339862600000"
-   ],
-   "variantes": [
-    {
-     "sku": "20341476",
-     "opciones": {
-      "Color": "Negro",
-      "stockensucursal": "0"
-     },
-     "precio": 35700.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 100,
-     "url": "https://www.diamondcomputacion.com.ar/mouse-gamer-logitech-g203-lightsync/p?skuId=676"
-    },
-    {
-     "sku": "97855155993",
-     "opciones": {
-      "Color": "Azul",
-      "stockensucursal": "1"
-     },
-     "precio": 39500.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://www.diamondcomputacion.com.ar/mouse-gamer-logitech-g203-lightsync/p?skuId=1338"
-    },
-    {
-     "sku": "97855155986",
-     "opciones": {
-      "Color": "Blanco",
-      "stockensucursal": "0"
-     },
-     "precio": 35700.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 100,
-     "url": "https://www.diamondcomputacion.com.ar/mouse-gamer-logitech-g203-lightsync/p?skuId=1939"
-    }
-   ]
-  },
-  {
-   "titulo": "Gabinete Sentey P20 RGB",
-   "url": "https://www.diamondcomputacion.com.ar/gabinete-gamer-sentey-p20-rgb/p",
-   "marca": "Sentey",
-   "categorias": [
-    "Componentes de PC",
-    "Gabinetes"
-   ],
-   "descripcion": "Armá tu PC en el Sentey P20 RGB. El gabinete admite placas madre ATX / Micro - ATX.\n\nAdmite placas de video de hasta 320 mm y disipadores de hasta 160 mm. El gabinete incluye puertos USB 3.0 x1, USB 2.0 x2, Audio HD.\n\nMarca Sentey\n\nModelo P20 RGB\n\nFormato de placa madre admitido ATX / Micro - ATX\n\nLargo máximo de placa de video 320 mm\n\nAltura máxima de disipador 160 mm\n\nPuertos del gabinete USB 3.0 x1, USB 2.0 x2, Audio HD\n\nRadiadores compatibles Si\n\nFuente incluida No",
-   "caracteristicas": {
-    "Color": "Negro",
-    "Puertos de expansión": "7",
-    "Material": "Metal",
-    "Dimensiones": "430 mm x 196 mm x 334 mm",
-    "IVA": "10.5",
-    "Tamaño de mother": "ATX / Micro - ATX",
-    "Espacio de GPU": "320 mm",
-    "Espacio de CPU": "160 mm",
-    "Cooler de aire": "Si",
-    "Refrigeración Liquida": "Si",
-    "Fuente": "No",
-    "Bahía 3.5\"": "1",
-    "Bahía 2.5\"": "1",
-    "Puertos I/O": "USB 3.0 x1, USB 2.0 x2, Audio HD"
-   },
-   "precio_desde": 109800.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/158485/812366026545_1.jpg?v=638162320902570000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/158486/812366026545_2.jpg?v=639159111864200000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/158489/812366026545_3.jpg?v=639159111864200000"
-   ],
-   "variantes": [
-    {
-     "sku": "812366026545",
-     "opciones": {
-      "stockensucursal": "0"
-     },
-     "precio": 109800.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://www.diamondcomputacion.com.ar/gabinete-gamer-sentey-p20-rgb/p?skuId=674"
-    }
-   ]
-  },
-  {
    "titulo": "Mouse GTC Anime ANI-M01 Crystal",
    "url": "https://www.diamondcomputacion.com.ar/mouse-gamer-gtc-m01/p",
    "marca": "GTC",
@@ -64700,7 +64379,7 @@
       "Capacidad": "32GB Negro",
       "stockensucursal": "0"
      },
-     "precio": 12300.0,
+     "precio": 11300.0,
      "precio_anterior": null,
      "disponible": false,
      "preorden": false,
@@ -66940,6 +66619,54 @@
    ]
   },
   {
+   "titulo": "Teclado Redragon Draconic K530W Mecánico Inalámbrico Negro",
+   "url": "https://www.diamondcomputacion.com.ar/teclado-redragon-draconic-negro/p",
+   "marca": "Redragon",
+   "categorias": [
+    "Perifericos",
+    "Teclados"
+   ],
+   "descripcion": "Dejá más espacio para mover el mouse con el Redragon Draconic K530 W Mecánico. Su formato 60% ocupa menos que un teclado completo y usa switches Redragon Brown.\n\nTiene formato 60%, distribución en inglés, conexión USB-C.\n\nMarca Redragon\n\nModelo Draconic K530W Mecánico\n\nTipo de teclado Mecánico\n\nTamaño 60%\n\nIdioma Inglés\n\nTipo de switch Redragon Brown\n\nTipo de conector USB-C\n\nInalámbrico Sí\n\nColor de la retroiluminación RGB\n\nColor Negro",
+   "caracteristicas": {
+    "Garantía": "1 año",
+    "Tipo de switch": "Redragon Brown",
+    "IVA": "10.5%",
+    "Inalámbrico": "Sí",
+    "Color del teclado": "Negro",
+    "Color de la retroiluminación": "RGB",
+    "Tipo de conector": "USB-C",
+    "Peso": "800 g",
+    "Dimensiones": "291.7 x 101.7 x 36 mm",
+    "Tipo de teclado": "Mecánico",
+    "Idioma": "Inglés",
+    "Tamaño": "60%",
+    "Reposa muñecas": "No",
+    "Resistente a salpicaduras": "Sí",
+    "Antighosting": "Sí",
+    "Rollover": "61 key"
+   },
+   "precio_desde": 121500.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/156749/530204399_1.jpg?v=638024361223700000"
+   ],
+   "variantes": [
+    {
+     "sku": "530204399",
+     "opciones": {
+      "stockensucursal": "0"
+     },
+     "precio": 121500.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 1,
+     "url": "https://www.diamondcomputacion.com.ar/teclado-redragon-draconic-negro/p?skuId=337"
+    }
+   ]
+  },
+  {
    "titulo": "Teclado Genérico Membrana USB Negro",
    "url": "https://www.diamondcomputacion.com.ar/teclado-generico-usb-negro-membrana-espanol/p",
    "marca": "Genérico",
@@ -66962,7 +66689,7 @@
     "Resistente a salpicaduras": "No",
     "Antighosting": "No"
    },
-   "precio_desde": 5500.0,
+   "precio_desde": 5900.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -66974,7 +66701,7 @@
      "opciones": {
       "stockensucursal": "0"
      },
-     "precio": 5500.0,
+     "precio": 5900.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
@@ -67894,7 +67621,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/procesador-amd-ryzen-7-5700g/p?skuId=188"
     }
    ]
