@@ -1,7 +1,7 @@
 {
  "tienda": "Shaka Cmmnty",
  "url": "https://sh-aka.com.ar",
- "generado": "2026-12-18T19:56:06+00:00",
+ "generado": "2026-12-18T20:51:57+00:00",
  "total": 549,
  "productos": [
   {
@@ -2901,7 +2901,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 41,
+     "stock": 40,
      "url": "https://sh-aka.com.ar/productos/squared-boardshort-1q5h0/?variant=1645758143"
     },
     {
@@ -4021,7 +4021,7 @@
      "precio_anterior": 130000.0,
      "disponible": true,
      "preorden": false,
-     "stock": 8,
+     "stock": 7,
      "url": "https://sh-aka.com.ar/productos/tailored-smmr-pant-sastrero-16am7/?variant=1615134291"
     },
     {
@@ -5233,7 +5233,7 @@
      "precio_anterior": 85000.0,
      "disponible": true,
      "preorden": false,
-     "stock": 2,
+     "stock": 1,
      "url": "https://sh-aka.com.ar/productos/yin-yang-polo-1kv0q/?variant=1393870096"
     },
     {
@@ -15479,7 +15479,7 @@
      "precio_anterior": 70000.0,
      "disponible": true,
      "preorden": false,
-     "stock": 8,
+     "stock": 7,
      "url": "https://sh-aka.com.ar/productos/shk-washed-tee-vison-2ftnh/?variant=1496192865"
     },
     {
@@ -25846,7 +25846,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 7,
+     "stock": 6,
      "url": "https://sh-aka.com.ar/productos/sk8-waffle-tee-1p6am/?variant=1645757584"
     },
     {
@@ -26096,7 +26096,7 @@
      "precio_anterior": 60000.0,
      "disponible": true,
      "preorden": false,
-     "stock": 41,
+     "stock": 40,
      "url": "https://sh-aka.com.ar/productos/vntg-belt-yin-yang-5xvpi/"
     }
    ]
@@ -29247,9 +29247,7 @@
    "variantes": [
     {
      "sku": "747",
-     "opciones": {
-      "Talle": "S"
-     },
+     "opciones": {},
      "precio": 15000.0,
      "precio_anterior": 30000.0,
      "disponible": false,
@@ -29259,9 +29257,7 @@
     },
     {
      "sku": "748",
-     "opciones": {
-      "Talle": "M"
-     },
+     "opciones": {},
      "precio": 15000.0,
      "precio_anterior": 30000.0,
      "disponible": false,
@@ -29271,9 +29267,7 @@
     },
     {
      "sku": "749",
-     "opciones": {
-      "Talle": "L"
-     },
+     "opciones": {},
      "precio": 15000.0,
      "precio_anterior": 30000.0,
      "disponible": false,
@@ -33579,7 +33573,9 @@
    "variantes": [
     {
      "sku": "",
-     "opciones": {},
+     "opciones": {
+      "Talle": "35-36"
+     },
      "precio": 45000.0,
      "precio_anterior": null,
      "disponible": false,
@@ -33589,7 +33585,9 @@
     },
     {
      "sku": "",
-     "opciones": {},
+     "opciones": {
+      "Talle": "37-38"
+     },
      "precio": 45000.0,
      "precio_anterior": null,
      "disponible": false,
@@ -33599,7 +33597,9 @@
     },
     {
      "sku": "",
-     "opciones": {},
+     "opciones": {
+      "Talle": "39-40"
+     },
      "precio": 45000.0,
      "precio_anterior": null,
      "disponible": false,
@@ -33609,7 +33609,9 @@
     },
     {
      "sku": "",
-     "opciones": {},
+     "opciones": {
+      "Talle": "41-42"
+     },
      "precio": 45000.0,
      "precio_anterior": null,
      "disponible": false,
@@ -33619,7 +33621,9 @@
     },
     {
      "sku": "",
-     "opciones": {},
+     "opciones": {
+      "Talle": "43-44"
+     },
      "precio": 45000.0,
      "precio_anterior": null,
      "disponible": false,
@@ -33629,7 +33633,9 @@
     },
     {
      "sku": "",
-     "opciones": {},
+     "opciones": {
+      "Talle": "45-46"
+     },
      "precio": 45000.0,
      "precio_anterior": null,
      "disponible": false,

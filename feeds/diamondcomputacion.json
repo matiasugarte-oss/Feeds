@@ -1,8 +1,8 @@
 {
  "tienda": "Diamond Computacion",
  "url": "https://www.diamondcomputacion.com.ar",
- "generado": "2026-12-18T20:04:23+00:00",
- "total": 1524,
+ "generado": "2026-12-18T20:59:02+00:00",
+ "total": 1525,
  "productos": [
   {
    "titulo": "Carry Disk Netmak NM-CASEAL 2.5\" SATA",
@@ -882,13 +882,13 @@
      "sku": "544120",
      "opciones": {
       "Color": "Negro",
-      "stockensucursal": "1"
+      "stockensucursal": "0"
      },
      "precio": 23600.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/tinta-epson-544/p?skuId=794"
     },
     {
@@ -897,24 +897,24 @@
       "Color": "Cian",
       "stockensucursal": "0"
      },
-     "precio": 25100.0,
+     "precio": 23600.0,
      "precio_anterior": null,
-     "disponible": false,
+     "disponible": true,
      "preorden": false,
-     "stock": 0,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/tinta-epson-544/p?skuId=795"
     },
     {
      "sku": "544320",
      "opciones": {
       "Color": "Magenta",
-      "stockensucursal": "1"
+      "stockensucursal": "0"
      },
      "precio": 23600.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/tinta-epson-544/p?skuId=796"
     },
     {
@@ -2357,7 +2357,7 @@
     "TDP": "65 W",
     "Zocalo": "LGA1700"
    },
-   "precio_desde": 407400.0,
+   "precio_desde": 408400.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -2369,7 +2369,7 @@
     {
      "sku": "414101",
      "opciones": {},
-     "precio": 407400.0,
+     "precio": 408400.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
@@ -3338,7 +3338,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/cooler-netmak-12cm-nm-ring-con-led-azul/p?skuId=2411"
     }
    ]
@@ -3434,7 +3434,7 @@
     "Peso": "0,11 kg",
     "Durabilidad": "10 millones de clics"
    },
-   "precio_desde": 8400.0,
+   "precio_desde": 9000.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -3448,7 +3448,7 @@
      "opciones": {
       "stockensucursal": "0"
      },
-     "precio": 8400.0,
+     "precio": 9000.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
@@ -3796,11 +3796,11 @@
       "Capacidad": "512GB",
       "stockensucursal": "0"
      },
-     "precio": 197700.0,
+     "precio": 195100.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/ssd-hiksemi-wave-m-2-nvme/p?skuId=1109"
     },
     {
@@ -6240,7 +6240,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/soplador-raptor-cyclone-inalambrico-usb-c/p?skuId=3922"
     }
    ]
@@ -6868,7 +6868,7 @@
     "Tipo de dispositivo": "Cámara",
     "IVA": "21%"
    },
-   "precio_desde": 33500.0,
+   "precio_desde": 35300.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -6880,21 +6880,21 @@
     {
      "sku": "302954",
      "opciones": {},
-     "precio": 35700.0,
+     "precio": 35400.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/netmak-nm-kidcam/p?skuId=3894"
     },
     {
      "sku": "5457844",
      "opciones": {},
-     "precio": 33500.0,
+     "precio": 35300.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/netmak-nm-kidcam/p?skuId=3897"
     }
    ]
@@ -9921,7 +9921,7 @@
     "stockensucursal": "0",
     "IVA": "21%"
    },
-   "precio_desde": 42300.0,
+   "precio_desde": 44500.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -9932,11 +9932,11 @@
     {
      "sku": "211030125",
      "opciones": {},
-     "precio": 42300.0,
+     "precio": 44500.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/soporte-hidraulico-para-monitor-netmak-nm-st21-1030/p?skuId=3779"
     }
    ]
@@ -10624,7 +10624,7 @@
     "IVA": "21%",
     "stockensucursal": "0"
    },
-   "precio_desde": 11900.0,
+   "precio_desde": 12000.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -10634,7 +10634,7 @@
     {
      "sku": "417776",
      "opciones": {},
-     "precio": 11900.0,
+     "precio": 12000.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
@@ -15065,7 +15065,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/kit-raptor-3-en-1-teclado-mecanico-87-teclas-black/p?skuId=3517"
     }
    ]
@@ -16599,10 +16599,10 @@
    "caracteristicas": {
     "Ajustes de posición": "Inclinación",
     "Equipo compatible": "Volante\nPedales\nPalanca de cambios\nSilla",
-    "stockensucursal": "1",
+    "stockensucursal": "0",
     "IVA": "21%"
    },
-   "precio_desde": 221000.0,
+   "precio_desde": 222400.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -16614,11 +16614,11 @@
     {
      "sku": "418504",
      "opciones": {},
-     "precio": 221000.0,
+     "precio": 222400.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/simulador-raptor-overdrive/p?skuId=3468"
     }
    ]
@@ -19778,13 +19778,13 @@
      "sku": "618665",
      "opciones": {
       "Capacidad": "8GB",
-      "stockensucursal": "1"
+      "stockensucursal": "0"
      },
      "precio": 33000.0,
      "precio_anterior": null,
-     "disponible": true,
+     "disponible": false,
      "preorden": false,
-     "stock": 1,
+     "stock": 0,
      "url": "https://www.diamondcomputacion.com.ar/memoria-ram-ddr3-1600mhz-wicgtyp/p?skuId=3392"
     }
    ]
@@ -21632,6 +21632,41 @@
      "preorden": false,
      "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/mother-msi-pro-b760m-a-wifi-ddr5/p?skuId=3292"
+    }
+   ]
+  },
+  {
+   "titulo": "Simulador Raptor Overdrive Pulse",
+   "url": "https://www.diamondcomputacion.com.ar/simulador-raptor-overdrive-pulse/p",
+   "marca": "Raptor",
+   "categorias": [
+    "Perifericos",
+    "Joystick"
+   ],
+   "descripcion": "Raptor Overdrive Pulse incluye una butaca con tapizado textil y detalles de costura, con soportes para montar el volante y la pedalera.\n\nEl respaldo y el apoyo de pedales permiten adaptar la posición durante la conducción.\n\nMarca Raptor\n\nModelo Overdrive Pulse\n\nConfiguración Butaca, base para volante y apoyo de pedales\n\nTapizado Tela",
+   "caracteristicas": {
+    "Modelo": "Overdrive Pulse",
+    "IVA": "21%",
+    "stockensucursal": "0"
+   },
+   "precio_desde": 331100.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169167/000000000041850220468RAP-SIM002-OD-PULSE-RENDE-6 - -blanco.png?v=639251618338400000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169168/00000000004185020001208850000000000418502000225044RAP-SIM002-OD-PULSE-RENDE-1 - 1-.jpg?v=639251618338670000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169169/00000000004185020002208850000000000418502000325052RAP-SIM002-OD-PULSE-RENDE-1 - 2-.jpg?v=639251618338670000"
+   ],
+   "variantes": [
+    {
+     "sku": "418502",
+     "opciones": {},
+     "precio": 331100.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 10,
+     "url": "https://www.diamondcomputacion.com.ar/simulador-raptor-overdrive-pulse/p?skuId=3290"
     }
    ]
   },
@@ -24369,7 +24404,7 @@
    "caracteristicas": {
     "IVA": "21%"
    },
-   "precio_desde": 14400.0,
+   "precio_desde": 14600.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -24381,11 +24416,11 @@
      "opciones": {
       "stockensucursal": "0"
      },
-     "precio": 14400.0,
+     "precio": 14600.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/prolongador-kelyx-6-tomas-220v-con-protecci-n-1-5-metros/p?skuId=3173"
     }
    ]
@@ -26183,7 +26218,7 @@
    "caracteristicas": {
     "IVA": "10.5%"
    },
-   "precio_desde": 15700.0,
+   "precio_desde": 14400.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -26211,7 +26246,7 @@
       "Amperaje": "20A",
       "stockensucursal": "0"
      },
-     "precio": 15700.0,
+     "precio": 14400.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
@@ -27613,7 +27648,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/camara-ip-cloud-tp-link-tapo-c510w-2k-mov-remoto/p?skuId=3017"
     }
    ]
@@ -28071,7 +28106,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/monitor-27-raptor-qhd/p?skuId=3002"
     }
    ]
@@ -33890,7 +33925,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/extensor-de-seal-mercusys-mw300re-wifi-300mbps-col/p?skuId=2676"
     }
    ]
@@ -36208,7 +36243,7 @@
     "Elemento": "Condensador electret",
     "Patron Polar": "Unidireccional"
    },
-   "precio_desde": 53200.0,
+   "precio_desde": 55600.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -36222,11 +36257,11 @@
      "opciones": {
       "stockensucursal": "0"
      },
-     "precio": 53200.0,
+     "precio": 55600.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/auricular-raptor-inferno-pro-rgb-71-usb-negro/p?skuId=2572"
     }
    ]
@@ -36397,7 +36432,7 @@
     "Reposa muñecas": "No",
     "Resistente a salpicaduras": "No"
    },
-   "precio_desde": 36100.0,
+   "precio_desde": 35700.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -36425,7 +36460,7 @@
       "Color": "Negro",
       "stockensucursal": "0"
      },
-     "precio": 36100.0,
+     "precio": 35700.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
@@ -36486,7 +36521,7 @@
       "Color": "Blanco",
       "stockensucursal": "0"
      },
-     "precio": 41400.0,
+     "precio": 41600.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
@@ -36641,7 +36676,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/pad-mouse-raptor-ultra-glide-s-rapty-edition/p?skuId=2548"
     }
    ]
@@ -36768,7 +36803,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/memoria-ram-ddr4-3200mhz-hiksemi-sword-rgb/p?skuId=2542"
     }
    ]
@@ -38322,7 +38357,7 @@
     "Cantidad de tomas de salida": "6",
     "IVA": "21%"
    },
-   "precio_desde": 49100.0,
+   "precio_desde": 50600.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -38336,7 +38371,7 @@
      "opciones": {
       "stockensucursal": "0"
      },
-     "precio": 49100.0,
+     "precio": 50600.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
@@ -45335,7 +45370,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/soporte-raptor-arclaw-auricular/p?skuId=2158"
     }
    ]
@@ -48771,7 +48806,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/auricular-raptor-inferno-pro-x-7-1-wireless/p?skuId=1971"
     },
     {
@@ -48874,11 +48909,11 @@
       "Color": "Negro",
       "stockensucursal": "0"
      },
-     "precio": 375000.0,
+     "precio": 378700.0,
      "precio_anterior": null,
-     "disponible": false,
+     "disponible": true,
      "preorden": false,
-     "stock": 0,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/silla-gamer-raptor-throne-r1/p?skuId=1968"
     }
    ]
@@ -50436,7 +50471,7 @@
     "Compatible con PS5": "No",
     "Compatible con Nintendo Switch": "Sí"
    },
-   "precio_desde": 17500.0,
+   "precio_desde": 18400.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -50448,11 +50483,11 @@
     {
      "sku": "258415488",
      "opciones": {},
-     "precio": 17500.0,
+     "precio": 18400.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/joystick-netmak-nm-nitro-bt-5en1-soporte/p?skuId=1842"
     }
    ]
@@ -54239,6 +54274,53 @@
      "preorden": false,
      "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/teclado-redragon-fizz-rgb-k617ct-rgb/p?skuId=1584"
+    }
+   ]
+  },
+  {
+   "titulo": "Teclado Raptor Fireclaw M104 Retroiluminado Rainbow Gaming Membrana USB",
+   "url": "https://www.diamondcomputacion.com.ar/teclado-raptor-fireclaw-m104-memb-rainbow/p",
+   "marca": "Raptor",
+   "categorias": [
+    "Perifericos",
+    "Teclados"
+   ],
+   "descripcion": "Cargá números y trabajá con planillas con el Raptor Fireclaw M104 Retroiluminado Rainbow Gaming Membrana USB. Tiene formato completo y conserva el teclado numérico.\n\nRaptor Fireclaw M104 Retroiluminado Rainbow Gaming Membrana USB incorpora retroiluminación Rainbow en un teclado de membrana de formato 100%.\n\nMarca Raptor\n\nModelo Fireclaw M104 Retroiluminado Rainbow Gaming Membrana USB\n\nTipo de teclado Membrana\n\nTamaño 100%\n\nIdioma Español Latinoamérica\n\nTipo de conector USB\n\nInalámbrico No\n\nColor de la retroiluminación Rainbow\n\nCompatibilidad Pc\n\nConexión USB",
+   "caracteristicas": {
+    "Garantía": "6 meses",
+    "Compatibilidad": "Pc",
+    "IVA": "10.5",
+    "Inalámbrico": "No",
+    "Color del teclado": "Negro",
+    "Color de la retroiluminación": "Rainbow",
+    "Tipo de conector": "USB",
+    "Peso": "0,422 ± 0,02 kg",
+    "Tipo de teclado": "Membrana",
+    "Idioma": "Español Latinoamérica",
+    "Tamaño": "100%",
+    "Reposa muñecas": "No",
+    "Resistente a salpicaduras": "No"
+   },
+   "precio_desde": 16400.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/162444/01-04-2025-02-04-25_31-03-2025-06-03-36_00000000000007428322921531.jpg.jpg?v=638808487721170000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/162445/31-03-2025-06-03-35_0000000000000742832292153.1.jpg.jpg?v=638808487721930000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/162446/31-03-2025-06-03-34_0000000000000742832292153.2.jpg.jpg?v=638808487721930000"
+   ],
+   "variantes": [
+    {
+     "sku": "417095",
+     "opciones": {
+      "stockensucursal": "0"
+     },
+     "precio": 16400.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 100,
+     "url": "https://www.diamondcomputacion.com.ar/teclado-raptor-fireclaw-m104-memb-rainbow/p?skuId=1581"
     }
    ]
   },
@@ -61281,6 +61363,59 @@
    ]
   },
   {
+   "titulo": "Auricular HyperX Cloud Stinger 2 Wireless",
+   "url": "https://www.diamondcomputacion.com.ar/auriculares-gamer-cloud-stinger-2-wireless/p",
+   "marca": "HyperX",
+   "categorias": [
+    "Perifericos",
+    "Auriculares"
+   ],
+   "descripcion": "HyperX Cloud Stinger 2 Wireless se conecta a la PC por receptor USB inalámbrico y permite monitorear el micrófono para escuchar cómo entra la voz.\n\nHyperX NGENUITY incluye perfiles de ecualización para ajustar el audio en sistemas compatibles.\n\nMarca HyperX\n\nModelo Cloud Stinger 2 Wireless\n\nInalámbrico Sí\n\nBluetooth No\n\nDriver 50 mm\n\nForma Over-ear\n\nAlmohadillas Espuma viscoelástica\n\nLargo del Cable 0.5 m\n\nCompatibilidad PC\n\nConexión Inalámbrica por receptor USB\n\nSoftware HyperX NGENUITY",
+   "caracteristicas": {
+    "Marca": "HyperX",
+    "Color": "Negro",
+    "Garantía": "2 Años",
+    "Driver": "50mm",
+    "Forma": "Over-ear",
+    "Frecuencia": "10 Hz - 20.2 kHz",
+    "Sensibilidad": "104.5 dB SPL/mW at 1 kHz",
+    "T.H.D": "< 2%",
+    "Almohadillas": "Espuma viscoelástica",
+    "Impedancia": "32 Ω",
+    "IVA": "21",
+    "Inalámbrico": "Sí",
+    "Bluetooth": "No",
+    "Autonomía": "20 h",
+    "Peso": "0,275 kg",
+    "Largo del Cable": "0.5 m",
+    "Compatibilidad": "PC",
+    "Elemento": "Condensador electret",
+    "Patron Polar": "Bidireccional"
+   },
+   "precio_desde": 168800.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/159649/415494_1.jpg?v=638309051504900000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/159650/415494_2.jpg?v=639172325343600000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/159651/415494_3.jpg?v=639172325343600000"
+   ],
+   "variantes": [
+    {
+     "sku": "415494",
+     "opciones": {
+      "stockensucursal": "0"
+     },
+     "precio": 168800.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 10,
+     "url": "https://www.diamondcomputacion.com.ar/auriculares-gamer-cloud-stinger-2-wireless/p?skuId=964"
+    }
+   ]
+  },
+  {
    "titulo": "Fuente Noga 650W ATX 650NB",
    "url": "https://www.diamondcomputacion.com.ar/fuente-para-pc-noga-650w/p",
    "marca": "Noga",
@@ -63589,7 +63724,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 99999,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/parlante-genius-hf280-madera/p?skuId=720"
     }
    ]
@@ -64913,7 +65048,7 @@
     "Cantidad de botones": "3",
     "Peso": "0,085 kg"
    },
-   "precio_desde": 5700.0,
+   "precio_desde": 6100.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -64967,7 +65102,7 @@
       "Color": "Negro",
       "stockensucursal": "0"
      },
-     "precio": 5700.0,
+     "precio": 6100.0,
      "precio_anterior": null,
      "disponible": false,
      "preorden": false,
@@ -66159,7 +66294,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/impresora-laser-brother-hl1212w-wifi-monocromatica/p?skuId=463"
     }
    ]
@@ -66853,98 +66988,6 @@
      "preorden": false,
      "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/monitor-philips-221v8-22-va-full-hd-75hz-4ms/p?skuId=365"
-    }
-   ]
-  },
-  {
-   "titulo": "Cooler Gabinete Corsair ICUE QL120 120mm RGB",
-   "url": "https://www.diamondcomputacion.com.ar/cooler-corsair-icue-ql120-rgb-120mm-pwm/p",
-   "marca": "Corsair",
-   "categorias": [
-    "Componentes de PC",
-    "Coolers",
-    "Gabinete"
-   ],
-   "descripcion": "Sumá ventilación e iluminación RGB al gabinete con el Corsair ICUE QL120 120 mm RGB. El ventilador mide 120 x 120 x 25 mm.\n\nLa medida del ventilador es 120 x 120 x 25 mm. El ventilador gira a 525 - 1500 ±10% RPM.\n\nMarca Corsair\n\nModelo ICUE QL120 120mm RGB\n\nDimensión del ventilador 120 x 120 x 25 mm\n\nConexión 4 pines PWM + conector LED 3 pines\n\nVelocidad del ventilador 525 - 1500 ±10% RPM\n\nFlujo de aire máximo 41.8 CFM\n\nNivel de ruido 26 dBA\n\nIluminación RGB\n\nMedida 120mm",
-   "caracteristicas": {
-    "Flujo de aire máximo": "41.8 CFM",
-    "Voltaje de funcionamiento del ventilador": "12V DC",
-    "Dimensión del ventilador": "120 x 120 x 25mm",
-    "Nivel de ruido": "26 dBA",
-    "IVA": "21%",
-    "Conexión": "4 pines PWM + conector LED 3 pines",
-    "Disipación de potencia": "No especificado",
-    "Velocidad del ventilador": "525 - 1500 ±10% RPM",
-    "Iluminación": "RGB"
-   },
-   "precio_desde": 44600.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/156782/413589_1.jpg?v=638024400192630000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/156783/413589_2.jpg?v=639168621454200000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/156784/413589_3.jpg?v=639168621454530000"
-   ],
-   "variantes": [
-    {
-     "sku": "413589",
-     "opciones": {
-      "stockensucursal": "0"
-     },
-     "precio": 44600.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://www.diamondcomputacion.com.ar/cooler-corsair-icue-ql120-rgb-120mm-pwm/p?skuId=349"
-    }
-   ]
-  },
-  {
-   "titulo": "Teclado Redragon Draconic K530W Mecánico Inalámbrico Negro",
-   "url": "https://www.diamondcomputacion.com.ar/teclado-redragon-draconic-negro/p",
-   "marca": "Redragon",
-   "categorias": [
-    "Perifericos",
-    "Teclados"
-   ],
-   "descripcion": "Dejá más espacio para mover el mouse con el Redragon Draconic K530 W Mecánico. Su formato 60% ocupa menos que un teclado completo y usa switches Redragon Brown.\n\nTiene formato 60%, distribución en inglés, conexión USB-C.\n\nMarca Redragon\n\nModelo Draconic K530W Mecánico\n\nTipo de teclado Mecánico\n\nTamaño 60%\n\nIdioma Inglés\n\nTipo de switch Redragon Brown\n\nTipo de conector USB-C\n\nInalámbrico Sí\n\nColor de la retroiluminación RGB\n\nColor Negro",
-   "caracteristicas": {
-    "Garantía": "1 año",
-    "Tipo de switch": "Redragon Brown",
-    "IVA": "10.5%",
-    "Inalámbrico": "Sí",
-    "Color del teclado": "Negro",
-    "Color de la retroiluminación": "RGB",
-    "Tipo de conector": "USB-C",
-    "Peso": "0,8 kg",
-    "Dimensiones": "291.7 x 101.7 x 36 mm",
-    "Tipo de teclado": "Mecánico",
-    "Idioma": "Inglés",
-    "Tamaño": "60%",
-    "Reposa muñecas": "No",
-    "Resistente a salpicaduras": "Sí",
-    "Antighosting": "Sí",
-    "Rollover": "61 key"
-   },
-   "precio_desde": 121500.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/156749/530204399_1.jpg?v=638024361223700000"
-   ],
-   "variantes": [
-    {
-     "sku": "530204399",
-     "opciones": {
-      "stockensucursal": "0"
-     },
-     "precio": 121500.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://www.diamondcomputacion.com.ar/teclado-redragon-draconic-negro/p?skuId=337"
     }
    ]
   },
