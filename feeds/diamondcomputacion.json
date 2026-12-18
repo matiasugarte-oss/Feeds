@@ -1,7 +1,7 @@
 {
  "tienda": "Diamond Computacion",
  "url": "https://www.diamondcomputacion.com.ar",
- "generado": "2026-12-17T23:50:57+00:00",
+ "generado": "2026-12-18T01:19:15+00:00",
  "total": 1526,
  "productos": [
   {
@@ -205,77 +205,46 @@
    ]
   },
   {
-   "titulo": "Tinta Epson 544",
-   "url": "https://www.diamondcomputacion.com.ar/tinta-epson-544/p",
-   "marca": "Epson",
+   "titulo": "Tablet 10\" Coopers CP20 Pro Android 15 18GB 128GB",
+   "url": "https://www.diamondcomputacion.com.ar/tablet-10-pulgadas-coopers-cp20-pro-android-15-18gb-128gb/p",
+   "marca": "Coopers",
    "categorias": [
-    "Insumos Originales",
-    "Tintas Originales"
+    "Tablets y Digitalizadoras",
+    "Tablets"
    ],
-   "descripcion": "Epson 544 repone tinta en equipos EcoTank que usan botellas T544, como la multifunción L5590.\n\nLas presentaciones se diferencian por color.\n\nMarca Epson\n\nModelo 544\n\nReferencia Epson T544\n\nSistema EcoTank\n\nModelo de impresora de referencia EcoTank L5590\n\nVariantes\n\nColores · Negro, Cian, Magenta, Amarillo",
+   "descripcion": "La Coopers CP20 Pro viene con teclado y mouse para escribir un trabajo práctico o responder correos desde la tablet. También incluye lápiz táctil para tomar apuntes y una funda para llevarla en la mochila.\n\nSu pantalla IPS de 10,1 pulgadas te da espacio para leer un PDF o seguir una clase en video. Con 128 GB de almacenamiento interno, podés guardar tus aplicaciones y descargar archivos para tenerlos a mano.\n\nModelo Coopers CP20 Pro\n\nPantalla IPS táctil de 10,1 pulgadas, resolución 1280 × 800\n\nSistema operativo Android 15\n\nMemoria 4 GB de RAM física y hasta 14 GB de memoria virtual\n\nAlmacenamiento 128 GB, ampliable con microSD\n\nIncluye Teclado, mouse, lápiz táctil, funda y cable USB-C",
    "caracteristicas": {
-    "IVA": "21%"
+    "Almacenamiento (GB)": "128",
+    "Capacidad nominal de batería (mAh)": "6000",
+    "Conectividad móvil": "Sin conectividad móvil",
+    "Estándar Wi-Fi": "Wi-Fi 5",
+    "Expansión por tarjeta": "Sí",
+    "Lápices compatibles": "Si",
+    "Lápiz incluido": "Sí",
+    "Modelo de procesador": "Quad-core a 2,0 GHz",
+    "RAM (GB)": "4",
+    "Resolución de pantalla": "1280 × 800",
+    "Sistema operativo": "Android",
+    "Tamaño de pantalla (pulgadas)": "10.1",
+    "stockensucursal": "0",
+    "IVA": "10.5%"
    },
-   "precio_desde": 23500.0,
+   "precio_desde": 267200.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/159011/544120_1.jpg?v=638175942171800000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/159012/544220_1.jpg?v=638175942784970000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/159013/544320_1.jpg?v=638175943190370000"
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/170312/79657_1.png?v=639313192216530000"
    ],
    "variantes": [
     {
-     "sku": "544120",
-     "opciones": {
-      "Color": "Negro",
-      "stockensucursal": "1"
-     },
-     "precio": 23600.0,
+     "sku": "79657",
+     "opciones": {},
+     "precio": 267200.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
-     "url": "https://www.diamondcomputacion.com.ar/tinta-epson-544/p?skuId=794"
-    },
-    {
-     "sku": "544220",
-     "opciones": {
-      "Color": "Cian",
-      "stockensucursal": "0"
-     },
-     "precio": 23600.0,
-     "precio_anterior": null,
-     "disponible": false,
-     "preorden": false,
-     "stock": 0,
-     "url": "https://www.diamondcomputacion.com.ar/tinta-epson-544/p?skuId=795"
-    },
-    {
-     "sku": "544320",
-     "opciones": {
-      "Color": "Magenta",
-      "stockensucursal": "0"
-     },
-     "precio": 23600.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://www.diamondcomputacion.com.ar/tinta-epson-544/p?skuId=796"
-    },
-    {
-     "sku": "544420",
-     "opciones": {
-      "Color": "Amarillo",
-      "stockensucursal": "0"
-     },
-     "precio": 23500.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 10,
-     "url": "https://www.diamondcomputacion.com.ar/tinta-epson-544/p?skuId=797"
+     "stock": 100,
+     "url": "https://www.diamondcomputacion.com.ar/tablet-10-pulgadas-coopers-cp20-pro-android-15-18gb-128gb/p?skuId=3716"
     }
    ]
   },
@@ -886,6 +855,160 @@
    ]
   },
   {
+   "titulo": "Tinta Epson 544",
+   "url": "https://www.diamondcomputacion.com.ar/tinta-epson-544/p",
+   "marca": "Epson",
+   "categorias": [
+    "Insumos Originales",
+    "Tintas Originales"
+   ],
+   "descripcion": "Epson 544 repone tinta en equipos EcoTank que usan botellas T544, como la multifunción L5590.\n\nLas presentaciones se diferencian por color.\n\nMarca Epson\n\nModelo 544\n\nReferencia Epson T544\n\nSistema EcoTank\n\nModelo de impresora de referencia EcoTank L5590\n\nVariantes\n\nColores · Negro, Cian, Magenta, Amarillo",
+   "caracteristicas": {
+    "IVA": "21%"
+   },
+   "precio_desde": 23500.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/159011/544120_1.jpg?v=638175942171800000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/159012/544220_1.jpg?v=638175942784970000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/159013/544320_1.jpg?v=638175943190370000"
+   ],
+   "variantes": [
+    {
+     "sku": "544120",
+     "opciones": {
+      "Color": "Negro",
+      "stockensucursal": "1"
+     },
+     "precio": 23600.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 1,
+     "url": "https://www.diamondcomputacion.com.ar/tinta-epson-544/p?skuId=794"
+    },
+    {
+     "sku": "544220",
+     "opciones": {
+      "Color": "Cian",
+      "stockensucursal": "0"
+     },
+     "precio": 23600.0,
+     "precio_anterior": null,
+     "disponible": false,
+     "preorden": false,
+     "stock": 0,
+     "url": "https://www.diamondcomputacion.com.ar/tinta-epson-544/p?skuId=795"
+    },
+    {
+     "sku": "544320",
+     "opciones": {
+      "Color": "Magenta",
+      "stockensucursal": "0"
+     },
+     "precio": 23600.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 1,
+     "url": "https://www.diamondcomputacion.com.ar/tinta-epson-544/p?skuId=796"
+    },
+    {
+     "sku": "544420",
+     "opciones": {
+      "Color": "Amarillo",
+      "stockensucursal": "0"
+     },
+     "precio": 23500.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 10,
+     "url": "https://www.diamondcomputacion.com.ar/tinta-epson-544/p?skuId=797"
+    }
+   ]
+  },
+  {
+   "titulo": "Cable SATA",
+   "url": "https://www.diamondcomputacion.com.ar/cable-de-datos-sata/p",
+   "marca": "Genérico",
+   "categorias": [
+    "Conectividad",
+    "Cables"
+   ],
+   "descripcion": "Conectá un disco SATA interno a una placa madre compatible con este cable de datos SATA.\n\nCon Sata podés conectar equipos por SATA.\n\nModelo Sata\n\nConexión SATA",
+   "caracteristicas": {
+    "IVA": "21%"
+   },
+   "precio_desde": 1500.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/158917/3124_1.jpg?v=638170954470830000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/158918/3124_2.jpg?v=639326037742530000"
+   ],
+   "variantes": [
+    {
+     "sku": "3124",
+     "opciones": {
+      "stockensucursal": "0"
+     },
+     "precio": 1500.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 99999,
+     "url": "https://www.diamondcomputacion.com.ar/cable-de-datos-sata/p?skuId=763"
+    }
+   ]
+  },
+  {
+   "titulo": "Tablet 10\" Coopers CP20 Pro Android 15 18GB 128GB",
+   "url": "https://www.diamondcomputacion.com.ar/tablet-10--coopers-cp20-pro-android-15-18gb-128gb-pink/p",
+   "marca": "Coopers",
+   "categorias": [
+    "Tablets y Digitalizadoras",
+    "Tablets"
+   ],
+   "descripcion": "La Coopers CP20 Pro viene con teclado y mouse para escribir un trabajo práctico o responder correos desde la tablet. También incluye lápiz táctil para tomar apuntes y una funda para llevarla en la mochila.\n\nSu pantalla IPS de 10,1 pulgadas te da espacio para leer un PDF o seguir una clase en video. Con 128 GB de almacenamiento interno, podés guardar tus aplicaciones y descargar archivos para tenerlos a mano.\n\nModelo Coopers CP20 Pro\n\nPantalla IPS táctil de 10,1 pulgadas, resolución 1280 × 800\n\nSistema operativo Android 15\n\nMemoria 4 GB de RAM física y hasta 14 GB de memoria virtual\n\nAlmacenamiento 128 GB, ampliable con microSD\n\nIncluye Teclado, mouse, lápiz táctil, funda y cable USB-C",
+   "caracteristicas": {
+    "Almacenamiento (GB)": "128",
+    "Capacidad nominal de batería (mAh)": "6000",
+    "Conectividad móvil": "Sin conectividad móvil",
+    "Estándar Wi-Fi": "Wi-Fi 5",
+    "Expansión por tarjeta": "Sí",
+    "Lápices compatibles": "Si",
+    "Lápiz incluido": "Sí",
+    "Modelo de procesador": "Quad-core a 2,0 GHz",
+    "RAM (GB)": "4",
+    "Resolución de pantalla": "1280 × 800",
+    "Sistema operativo": "Android",
+    "Tamaño de pantalla (pulgadas)": "10.1",
+    "stockensucursal": "0",
+    "IVA": "10.5%"
+   },
+   "precio_desde": 259200.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/170944/1.png?v=639328695626700000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/170945/2.png?v=639328695626870000"
+   ],
+   "variantes": [
+    {
+     "sku": "80833",
+     "opciones": {},
+     "precio": 259200.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 10,
+     "url": "https://www.diamondcomputacion.com.ar/tablet-10--coopers-cp20-pro-android-15-18gb-128gb-pink/p?skuId=3949"
+    }
+   ]
+  },
+  {
    "titulo": "Teclado AULA Hero 84 Contour Line Dragon King",
    "url": "https://www.diamondcomputacion.com.ar/teclado-aula-hero-84-contour-line-dragon-king/p",
    "marca": "AULA",
@@ -960,52 +1083,6 @@
      "preorden": false,
      "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/filamento-flashforge-pla-lw-1-75mm/p?skuId=3613"
-    }
-   ]
-  },
-  {
-   "titulo": "Monitor MSI MAG 255F X24 25\" 240Hz",
-   "url": "https://www.diamondcomputacion.com.ar/monitor-msi-mag-255f-x24-25-240hz/p",
-   "marca": "MSI",
-   "categorias": [
-    "Monitores",
-    "Monitores Gamer"
-   ],
-   "descripcion": "Seguí movimientos rápidos durante una partida con el MSI MAG 255F X24. Su pantalla llega a 240 Hz en resolución 1920 x 1080.\n\nMSI MAG 255F X24 combina una pantalla de 25 pulgadas con resolución 1920 x 1080.\n\nLa frecuencia de actualización es de 240 Hz.\n\nMarca MSI\n\nModelo MAG 255F X24\n\nPulgadas 25 pulgadas\n\nResolución 1920 x 1080\n\nPanel Rapid IPS\n\nTasa de refresco 240 Hz\n\nTiempo de respuesta 0.5 ms GtG mínimo\n\nHDMI 2\n\nDisplayPort 1",
-   "caracteristicas": {
-    "Tipo": "Plano",
-    "Relación de aspecto": "16:9",
-    "Panel": "Rapid IPS",
-    "Tiempo de respuesta": "0.5 ms GtG mínimo",
-    "Resolución": "1920 x 1080",
-    "Tasa de refresco": "240 Hz",
-    "Tecnologías": "AMD FreeSync Premium",
-    "IVA": "21%",
-    "Pulgadas": "25 pulgadas",
-    "HDMI": "2",
-    "Displayport": "1",
-    "Jack 3.5mm": "1"
-   },
-   "precio_desde": 268200.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169022/MAG-255F-X24_01_1000x1000.png?v=639233529618230000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169023/MAG-255F-X24_03_1000x1000.png?v=639233529618400000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169024/MAG-255F-X24_02_1000x1000.png?v=639233529618530000"
-   ],
-   "variantes": [
-    {
-     "sku": "4711377395052",
-     "opciones": {
-      "stockensucursal": "0"
-     },
-     "precio": 268200.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://www.diamondcomputacion.com.ar/monitor-msi-mag-255f-x24-25-240hz/p?skuId=3242"
     }
    ]
   },
@@ -2151,40 +2228,6 @@
    ]
   },
   {
-   "titulo": "Cable SATA",
-   "url": "https://www.diamondcomputacion.com.ar/cable-de-datos-sata/p",
-   "marca": "Genérico",
-   "categorias": [
-    "Conectividad",
-    "Cables"
-   ],
-   "descripcion": "Conectá un disco SATA interno a una placa madre compatible con este cable de datos SATA.\n\nCon Sata podés conectar equipos por SATA.\n\nModelo Sata\n\nConexión SATA",
-   "caracteristicas": {
-    "IVA": "21%"
-   },
-   "precio_desde": 1500.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/158917/3124_1.jpg?v=638170954470830000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/158918/3124_2.jpg?v=639326037742530000"
-   ],
-   "variantes": [
-    {
-     "sku": "3124",
-     "opciones": {
-      "stockensucursal": "0"
-     },
-     "precio": 1500.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 99999,
-     "url": "https://www.diamondcomputacion.com.ar/cable-de-datos-sata/p?skuId=763"
-    }
-   ]
-  },
-  {
    "titulo": "Auricular Redragon Lamia 2 H320 RGB",
    "url": "https://www.diamondcomputacion.com.ar/auricular-redragon-lamia-2-h320-rgb/p",
    "marca": "Redragon",
@@ -2400,95 +2443,6 @@
      "preorden": false,
      "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/ssd-kingston-a400-sata/p?skuId=34"
-    }
-   ]
-  },
-  {
-   "titulo": "Tablet 10\" Coopers CP20 Pro Android 15 18GB 128GB",
-   "url": "https://www.diamondcomputacion.com.ar/tablet-10--coopers-cp20-pro-android-15-18gb-128gb-pink/p",
-   "marca": "Coopers",
-   "categorias": [
-    "Tablets y Digitalizadoras",
-    "Tablets"
-   ],
-   "descripcion": "La Coopers CP20 Pro viene con teclado y mouse para escribir un trabajo práctico o responder correos desde la tablet. También incluye lápiz táctil para tomar apuntes y una funda para llevarla en la mochila.\n\nSu pantalla IPS de 10,1 pulgadas te da espacio para leer un PDF o seguir una clase en video. Con 128 GB de almacenamiento interno, podés guardar tus aplicaciones y descargar archivos para tenerlos a mano.\n\nModelo Coopers CP20 Pro\n\nPantalla IPS táctil de 10,1 pulgadas, resolución 1280 × 800\n\nSistema operativo Android 15\n\nMemoria 4 GB de RAM física y hasta 14 GB de memoria virtual\n\nAlmacenamiento 128 GB, ampliable con microSD\n\nIncluye Teclado, mouse, lápiz táctil, funda y cable USB-C",
-   "caracteristicas": {
-    "Almacenamiento (GB)": "128",
-    "Capacidad nominal de batería (mAh)": "6000",
-    "Conectividad móvil": "Sin conectividad móvil",
-    "Estándar Wi-Fi": "Wi-Fi 5",
-    "Expansión por tarjeta": "Sí",
-    "Lápices compatibles": "Si",
-    "Lápiz incluido": "Sí",
-    "Modelo de procesador": "Quad-core a 2,0 GHz",
-    "RAM (GB)": "4",
-    "Resolución de pantalla": "1280 × 800",
-    "Sistema operativo": "Android",
-    "Tamaño de pantalla (pulgadas)": "10.1",
-    "stockensucursal": "0",
-    "IVA": "10.5%"
-   },
-   "precio_desde": 259200.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/170944/1.png?v=639328695626700000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/170945/2.png?v=639328695626870000"
-   ],
-   "variantes": [
-    {
-     "sku": "80833",
-     "opciones": {},
-     "precio": 259200.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 10,
-     "url": "https://www.diamondcomputacion.com.ar/tablet-10--coopers-cp20-pro-android-15-18gb-128gb-pink/p?skuId=3949"
-    }
-   ]
-  },
-  {
-   "titulo": "Tablet 10\" Coopers CP20 Pro Android 15 18GB 128GB",
-   "url": "https://www.diamondcomputacion.com.ar/tablet-10-pulgadas-coopers-cp20-pro-android-15-18gb-128gb/p",
-   "marca": "Coopers",
-   "categorias": [
-    "Tablets y Digitalizadoras",
-    "Tablets"
-   ],
-   "descripcion": "La Coopers CP20 Pro viene con teclado y mouse para escribir un trabajo práctico o responder correos desde la tablet. También incluye lápiz táctil para tomar apuntes y una funda para llevarla en la mochila.\n\nSu pantalla IPS de 10,1 pulgadas te da espacio para leer un PDF o seguir una clase en video. Con 128 GB de almacenamiento interno, podés guardar tus aplicaciones y descargar archivos para tenerlos a mano.\n\nModelo Coopers CP20 Pro\n\nPantalla IPS táctil de 10,1 pulgadas, resolución 1280 × 800\n\nSistema operativo Android 15\n\nMemoria 4 GB de RAM física y hasta 14 GB de memoria virtual\n\nAlmacenamiento 128 GB, ampliable con microSD\n\nIncluye Teclado, mouse, lápiz táctil, funda y cable USB-C",
-   "caracteristicas": {
-    "Almacenamiento (GB)": "128",
-    "Capacidad nominal de batería (mAh)": "6000",
-    "Conectividad móvil": "Sin conectividad móvil",
-    "Estándar Wi-Fi": "Wi-Fi 5",
-    "Expansión por tarjeta": "Sí",
-    "Lápices compatibles": "Si",
-    "Lápiz incluido": "Sí",
-    "Modelo de procesador": "Quad-core a 2,0 GHz",
-    "RAM (GB)": "4",
-    "Resolución de pantalla": "1280 × 800",
-    "Sistema operativo": "Android",
-    "Tamaño de pantalla (pulgadas)": "10.1",
-    "stockensucursal": "0",
-    "IVA": "10.5%"
-   },
-   "precio_desde": 267200.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/170312/79657_1.png?v=639313192216530000"
-   ],
-   "variantes": [
-    {
-     "sku": "79657",
-     "opciones": {},
-     "precio": 267200.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 100,
-     "url": "https://www.diamondcomputacion.com.ar/tablet-10-pulgadas-coopers-cp20-pro-android-15-18gb-128gb/p?skuId=3716"
     }
    ]
   },
@@ -2943,6 +2897,52 @@
      "preorden": false,
      "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/procesador-amd-ryzen-7-5800x3d-am4/p?skuId=3276"
+    }
+   ]
+  },
+  {
+   "titulo": "Monitor MSI MAG 255F X24 25\" 240Hz",
+   "url": "https://www.diamondcomputacion.com.ar/monitor-msi-mag-255f-x24-25-240hz/p",
+   "marca": "MSI",
+   "categorias": [
+    "Monitores",
+    "Monitores Gamer"
+   ],
+   "descripcion": "Seguí movimientos rápidos durante una partida con el MSI MAG 255F X24. Su pantalla llega a 240 Hz en resolución 1920 x 1080.\n\nMSI MAG 255F X24 combina una pantalla de 25 pulgadas con resolución 1920 x 1080.\n\nLa frecuencia de actualización es de 240 Hz.\n\nMarca MSI\n\nModelo MAG 255F X24\n\nPulgadas 25 pulgadas\n\nResolución 1920 x 1080\n\nPanel Rapid IPS\n\nTasa de refresco 240 Hz\n\nTiempo de respuesta 0.5 ms GtG mínimo\n\nHDMI 2\n\nDisplayPort 1",
+   "caracteristicas": {
+    "Tipo": "Plano",
+    "Relación de aspecto": "16:9",
+    "Panel": "Rapid IPS",
+    "Tiempo de respuesta": "0.5 ms GtG mínimo",
+    "Resolución": "1920 x 1080",
+    "Tasa de refresco": "240 Hz",
+    "Tecnologías": "AMD FreeSync Premium",
+    "IVA": "21%",
+    "Pulgadas": "25 pulgadas",
+    "HDMI": "2",
+    "Displayport": "1",
+    "Jack 3.5mm": "1"
+   },
+   "precio_desde": 268200.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169022/MAG-255F-X24_01_1000x1000.png?v=639233529618230000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169023/MAG-255F-X24_03_1000x1000.png?v=639233529618400000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169024/MAG-255F-X24_02_1000x1000.png?v=639233529618530000"
+   ],
+   "variantes": [
+    {
+     "sku": "4711377395052",
+     "opciones": {
+      "stockensucursal": "0"
+     },
+     "precio": 268200.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 1,
+     "url": "https://www.diamondcomputacion.com.ar/monitor-msi-mag-255f-x24-25-240hz/p?skuId=3242"
     }
    ]
   },
@@ -3637,6 +3637,87 @@
      "preorden": false,
      "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/placa-de-video-msi-gt710-2g-lp-ddr3/p?skuId=1723"
+    }
+   ]
+  },
+  {
+   "titulo": "SSD Hiksemi Wave M.2 NVMe",
+   "url": "https://www.diamondcomputacion.com.ar/ssd-hiksemi-wave-m-2-nvme/p",
+   "marca": "Hiksemi",
+   "categorias": [
+    "Componentes de PC",
+    "Discos Rígidos",
+    "Sólidos"
+   ],
+   "descripcion": "Hiksemi Wave es un SSD interno en formato M.2 2280 con interfaz PCIe.\n\nPuede usarse como unidad principal para el sistema y los programas o como almacenamiento adicional.\n\nMarca Hiksemi\n\nModelo Wave\n\nInterfaz PCIe\n\nFactor de forma M.2 2280\n\nVariantes\n\n128 GB\n\n256 GB\n\n512 GB\n\n1024 GB",
+   "caracteristicas": {
+    "Marca": "Hiksemi",
+    "Interfaz": "PCIe",
+    "Garantía": "3 años",
+    "IVA": "10.5",
+    "Factor de forma": "M.2 2280",
+    "MTTF": "1.500.000 horas"
+   },
+   "precio_desde": 58700.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/161851/6974202725662_1.jpg.jpg?v=638803237398500000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/162705/SSD-128GB-HIKSEMI-WAVE-NVME-M.2_2.png.png?v=639173847150770000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/163920/hiksemi2_1000.jpg?v=638911185788030000"
+   ],
+   "variantes": [
+    {
+     "sku": "6974202725693",
+     "opciones": {
+      "Capacidad": "128GB",
+      "stockensucursal": "0"
+     },
+     "precio": 58700.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 10,
+     "url": "https://www.diamondcomputacion.com.ar/ssd-hiksemi-wave-m-2-nvme/p?skuId=1476"
+    },
+    {
+     "sku": "6974202725709",
+     "opciones": {
+      "Capacidad": "256GB",
+      "stockensucursal": "0"
+     },
+     "precio": 102600.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 10,
+     "url": "https://www.diamondcomputacion.com.ar/ssd-hiksemi-wave-m-2-nvme/p?skuId=1647"
+    },
+    {
+     "sku": "51251255",
+     "opciones": {
+      "Capacidad": "512GB",
+      "stockensucursal": "0"
+     },
+     "precio": 197700.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 1,
+     "url": "https://www.diamondcomputacion.com.ar/ssd-hiksemi-wave-m-2-nvme/p?skuId=1109"
+    },
+    {
+     "sku": "6974202725723",
+     "opciones": {
+      "Capacidad": "1024GB",
+      "stockensucursal": "0"
+     },
+     "precio": 351300.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 10,
+     "url": "https://www.diamondcomputacion.com.ar/ssd-hiksemi-wave-m-2-nvme/p?skuId=1133"
     }
    ]
   },
@@ -20575,7 +20656,7 @@
    "caracteristicas": {
     "IVA": "21%"
    },
-   "precio_desde": 26400.0,
+   "precio_desde": 24800.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -20602,7 +20683,7 @@
       "Color": "Oro Rosado",
       "stockensucursal": "0"
      },
-     "precio": 26400.0,
+     "precio": 24800.0,
      "precio_anterior": null,
      "disponible": false,
      "preorden": false,
@@ -20755,7 +20836,7 @@
       "Color": "Amarillo",
       "stockensucursal": "0"
      },
-     "precio": 27600.0,
+     "precio": 25900.0,
      "precio_anterior": null,
      "disponible": false,
      "preorden": false,
@@ -52712,87 +52793,6 @@
      "preorden": false,
      "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/toner-hp-150a/p?skuId=1655"
-    }
-   ]
-  },
-  {
-   "titulo": "SSD Hiksemi Wave M.2 NVMe",
-   "url": "https://www.diamondcomputacion.com.ar/ssd-hiksemi-wave-m-2-nvme/p",
-   "marca": "Hiksemi",
-   "categorias": [
-    "Componentes de PC",
-    "Discos Rígidos",
-    "Sólidos"
-   ],
-   "descripcion": "Hiksemi Wave es un SSD interno en formato M.2 2280 con interfaz PCIe.\n\nPuede usarse como unidad principal para el sistema y los programas o como almacenamiento adicional.\n\nMarca Hiksemi\n\nModelo Wave\n\nInterfaz PCIe\n\nFactor de forma M.2 2280\n\nVariantes\n\n128 GB\n\n256 GB\n\n512 GB\n\n1024 GB",
-   "caracteristicas": {
-    "Marca": "Hiksemi",
-    "Interfaz": "PCIe",
-    "Garantía": "3 años",
-    "IVA": "10.5",
-    "Factor de forma": "M.2 2280",
-    "MTTF": "1.500.000 horas"
-   },
-   "precio_desde": 58700.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/161851/6974202725662_1.jpg.jpg?v=638803237398500000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/162705/SSD-128GB-HIKSEMI-WAVE-NVME-M.2_2.png.png?v=639173847150770000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/163920/hiksemi2_1000.jpg?v=638911185788030000"
-   ],
-   "variantes": [
-    {
-     "sku": "6974202725693",
-     "opciones": {
-      "Capacidad": "128GB",
-      "stockensucursal": "0"
-     },
-     "precio": 58700.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 10,
-     "url": "https://www.diamondcomputacion.com.ar/ssd-hiksemi-wave-m-2-nvme/p?skuId=1476"
-    },
-    {
-     "sku": "6974202725709",
-     "opciones": {
-      "Capacidad": "256GB",
-      "stockensucursal": "0"
-     },
-     "precio": 102600.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 10,
-     "url": "https://www.diamondcomputacion.com.ar/ssd-hiksemi-wave-m-2-nvme/p?skuId=1647"
-    },
-    {
-     "sku": "51251255",
-     "opciones": {
-      "Capacidad": "512GB",
-      "stockensucursal": "0"
-     },
-     "precio": 197700.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://www.diamondcomputacion.com.ar/ssd-hiksemi-wave-m-2-nvme/p?skuId=1109"
-    },
-    {
-     "sku": "6974202725723",
-     "opciones": {
-      "Capacidad": "1024GB",
-      "stockensucursal": "0"
-     },
-     "precio": 351300.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 10,
-     "url": "https://www.diamondcomputacion.com.ar/ssd-hiksemi-wave-m-2-nvme/p?skuId=1133"
     }
    ]
   },

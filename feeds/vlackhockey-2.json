@@ -1,7 +1,7 @@
 {
  "tienda": "Vlackhockey",
  "url": "https://www.vlackhockey.com.ar",
- "generado": "2026-12-17T23:50:11+00:00",
+ "generado": "2026-12-18T01:18:34+00:00",
  "total": 780,
  "productos": [
   {
@@ -12701,9 +12701,9 @@
      },
      "precio": 65000.0,
      "precio_anterior": null,
-     "disponible": true,
+     "disponible": false,
      "preorden": false,
-     "stock": 1,
+     "stock": 0,
      "url": "https://www.vlackhockey.com.ar/productos/badak-api-20262/?variant=1397200456"
     },
     {
@@ -13155,7 +13155,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 2,
+     "stock": 1,
      "url": "https://www.vlackhockey.com.ar/productos/botines-rh02/?variant=1069350611"
     },
     {
@@ -45201,13 +45201,13 @@
     {
      "sku": "26Q5799   49",
      "opciones": {
-      "Color": "Fucsia"
+      "Talle": "Fucsia"
      },
      "precio": 110000.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 9,
      "url": "https://www.vlackhockey.com.ar/productos/funda-skinny-nacional/"
     }
    ]
