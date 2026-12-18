@@ -1,7 +1,7 @@
 {
  "tienda": "Diamond Computacion",
  "url": "https://www.diamondcomputacion.com.ar",
- "generado": "2026-12-18T08:27:04+00:00",
+ "generado": "2026-12-18T10:05:43+00:00",
  "total": 1525,
  "productos": [
   {
@@ -85,7 +85,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 99999,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/memoria-microsd-hiksemi-neo/p?skuId=1552"
     },
     {
@@ -1513,9 +1513,9 @@
      },
      "precio": 1509200.0,
      "precio_anterior": null,
-     "disponible": true,
+     "disponible": false,
      "preorden": false,
-     "stock": 10,
+     "stock": 0,
      "url": "https://www.diamondcomputacion.com.ar/pc-armada-amd-ryzen-7-5700g/p?skuId=3341"
     }
    ]
@@ -3779,7 +3779,7 @@
       "Capacidad": "2TB",
       "stockensucursal": "0"
      },
-     "precio": 670500.0,
+     "precio": 629900.0,
      "precio_anterior": null,
      "disponible": false,
      "preorden": false,
@@ -6882,46 +6882,6 @@
      "preorden": false,
      "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/havit-sk809bt/p?skuId=3893"
-    }
-   ]
-  },
-  {
-   "titulo": "Micrófono Dinámico Maono PD100 XLR Cardioide",
-   "url": "https://www.diamondcomputacion.com.ar/maono-pd100/p",
-   "marca": "Genérico",
-   "categorias": [
-    "Perifericos",
-    "Micrófono"
-   ],
-   "descripcion": "Micrófono dinámico Maono PD100 con patrón cardioide y salida XLR. Incluye soporte de mesa y cable para conectarlo a una interfaz o mezcladora compatible.\n\nCápsula dinámica con patrón cardioide.\n\nRespuesta en frecuencia de 60 Hz a 14 kHz e impedancia de salida de 600 Ω.\n\nIncluye pie de mesa y cable XLR. Requiere una entrada XLR compatible.",
-   "caracteristicas": {
-    "Marca": "Maono",
-    "Modelo": "PD100",
-    "IVA": "21%",
-    "Frecuencia": "60 Hz – 14 kHz",
-    "Impedancia": "600 Ω",
-    "Sensibilidad": "−54 ± 3 dB (1 kHz)",
-    "Patron Polar": "Cardioide",
-    "Tipo de micrófono": "Dinámico",
-    "stockensucursal": "1",
-    "Tipo de conexión": "XLR"
-   },
-   "precio_desde": 75900.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/170831/sku3891foto01.png?v=639324217156730000"
-   ],
-   "variantes": [
-    {
-     "sku": "6972237681410",
-     "opciones": {},
-     "precio": 75900.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://www.diamondcomputacion.com.ar/maono-pd100/p?skuId=3891"
     }
    ]
   },
@@ -11682,6 +11642,38 @@
      "preorden": false,
      "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/toner-pantum-pd-219-negro/p?skuId=3719"
+    }
+   ]
+  },
+  {
+   "titulo": "Tablet 10\" Iweggo 18GB 128GB Android 15",
+   "url": "https://www.diamondcomputacion.com.ar/tablet-10-pulgadas-iwegoo-18gb-128gb-android-15/p",
+   "marca": "Genérico",
+   "categorias": [
+    "Tablets y Digitalizadoras",
+    "Tablets"
+   ],
+   "descripcion": "Leé apuntes o mirá videos en la Tablet 10\" Iweggo 18GB 128GB Android 15, con una pantalla de 10 pulgadas. Tiene 128 GB para tus aplicaciones y archivos.\n\nTablet 10\" Iweggo 18GB 128GB Android 15. Mide 10\".\n\nTamaño 10\"",
+   "caracteristicas": {
+    "stockensucursal": "0",
+    "IVA": "10.5%"
+   },
+   "precio_desde": 259300.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/170313/80101_1.jpg?v=639313202249400000"
+   ],
+   "variantes": [
+    {
+     "sku": "80101",
+     "opciones": {},
+     "precio": 259300.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 1,
+     "url": "https://www.diamondcomputacion.com.ar/tablet-10-pulgadas-iwegoo-18gb-128gb-android-15/p?skuId=3717"
     }
    ]
   },
@@ -20656,7 +20648,7 @@
    "caracteristicas": {
     "IVA": "21%"
    },
-   "precio_desde": 26400.0,
+   "precio_desde": 24800.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -20683,7 +20675,7 @@
       "Color": "Oro Rosado",
       "stockensucursal": "0"
      },
-     "precio": 26400.0,
+     "precio": 24800.0,
      "precio_anterior": null,
      "disponible": false,
      "preorden": false,
@@ -20836,7 +20828,7 @@
       "Color": "Amarillo",
       "stockensucursal": "0"
      },
-     "precio": 25900.0,
+     "precio": 27600.0,
      "precio_anterior": null,
      "disponible": false,
      "preorden": false,
@@ -36695,7 +36687,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/memoria-ram-ddr4-3200mhz-hiksemi-sword-rgb/p?skuId=2542"
     }
    ]
@@ -59090,9 +59082,9 @@
      },
      "precio": 1200.0,
      "precio_anterior": null,
-     "disponible": false,
+     "disponible": true,
      "preorden": false,
-     "stock": 0,
+     "stock": 99999,
      "url": "https://www.diamondcomputacion.com.ar/cable-patchcord-rj45/p?skuId=2636"
     },
     {
@@ -63614,7 +63606,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/parlante-genius-hf180-madera/p?skuId=718"
     }
    ]
