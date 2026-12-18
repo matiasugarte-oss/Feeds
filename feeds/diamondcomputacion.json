@@ -1,8 +1,8 @@
 {
  "tienda": "Diamond Computacion",
  "url": "https://www.diamondcomputacion.com.ar",
- "generado": "2026-12-18T05:05:39+00:00",
- "total": 1525,
+ "generado": "2026-12-18T06:03:27+00:00",
+ "total": 1526,
  "productos": [
   {
    "titulo": "Carry Disk Netmak NM-CASEAL 2.5\" SATA",
@@ -85,7 +85,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 99999,
      "url": "https://www.diamondcomputacion.com.ar/memoria-microsd-hiksemi-neo/p?skuId=1552"
     },
     {
@@ -894,7 +894,7 @@
       "Color": "Cian",
       "stockensucursal": "0"
      },
-     "precio": 23600.0,
+     "precio": 25100.0,
      "precio_anterior": null,
      "disponible": false,
      "preorden": false,
@@ -36695,7 +36695,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/memoria-ram-ddr4-3200mhz-hiksemi-sword-rgb/p?skuId=2542"
     }
    ]
@@ -38304,7 +38304,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/estabilizador-lyonn-tca-1200-n/p?skuId=2472"
     }
    ]
@@ -54634,7 +54634,7 @@
     "Garantía": "5 años (limitada)",
     "IVA": "21"
    },
-   "precio_desde": 13900.0,
+   "precio_desde": 12800.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -54649,7 +54649,7 @@
       "Capacidad": "32GB",
       "stockensucursal": "0"
      },
-     "precio": 13900.0,
+     "precio": 12800.0,
      "precio_anterior": null,
      "disponible": false,
      "preorden": false,
@@ -66921,6 +66921,54 @@
      "preorden": false,
      "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/cooler-corsair-icue-ql120-rgb-120mm-pwm/p?skuId=349"
+    }
+   ]
+  },
+  {
+   "titulo": "Teclado Redragon Draconic K530W Mecánico Inalámbrico Negro",
+   "url": "https://www.diamondcomputacion.com.ar/teclado-redragon-draconic-negro/p",
+   "marca": "Redragon",
+   "categorias": [
+    "Perifericos",
+    "Teclados"
+   ],
+   "descripcion": "Dejá más espacio para mover el mouse con el Redragon Draconic K530 W Mecánico. Su formato 60% ocupa menos que un teclado completo y usa switches Redragon Brown.\n\nTiene formato 60%, distribución en inglés, conexión USB-C.\n\nMarca Redragon\n\nModelo Draconic K530W Mecánico\n\nTipo de teclado Mecánico\n\nTamaño 60%\n\nIdioma Inglés\n\nTipo de switch Redragon Brown\n\nTipo de conector USB-C\n\nInalámbrico Sí\n\nColor de la retroiluminación RGB\n\nColor Negro",
+   "caracteristicas": {
+    "Garantía": "1 año",
+    "Tipo de switch": "Redragon Brown",
+    "IVA": "10.5%",
+    "Inalámbrico": "Sí",
+    "Color del teclado": "Negro",
+    "Color de la retroiluminación": "RGB",
+    "Tipo de conector": "USB-C",
+    "Peso": "800 g",
+    "Dimensiones": "291.7 x 101.7 x 36 mm",
+    "Tipo de teclado": "Mecánico",
+    "Idioma": "Inglés",
+    "Tamaño": "60%",
+    "Reposa muñecas": "No",
+    "Resistente a salpicaduras": "Sí",
+    "Antighosting": "Sí",
+    "Rollover": "61 key"
+   },
+   "precio_desde": 121500.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/156749/530204399_1.jpg?v=638024361223700000"
+   ],
+   "variantes": [
+    {
+     "sku": "530204399",
+     "opciones": {
+      "stockensucursal": "0"
+     },
+     "precio": 121500.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 1,
+     "url": "https://www.diamondcomputacion.com.ar/teclado-redragon-draconic-negro/p?skuId=337"
     }
    ]
   },
