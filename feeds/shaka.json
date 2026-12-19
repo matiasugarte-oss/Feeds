@@ -1,7 +1,7 @@
 {
  "tienda": "Shaka Cmmnty",
  "url": "https://sh-aka.com.ar",
- "generado": "2026-12-19T15:58:36+00:00",
+ "generado": "2026-12-19T19:53:16+00:00",
  "total": 550,
  "productos": [
   {
@@ -1088,7 +1088,9 @@
    "variantes": [
     {
      "sku": "",
-     "opciones": {},
+     "opciones": {
+      "Talle": "1"
+     },
      "precio": 90000.0,
      "precio_anterior": null,
      "disponible": true,
@@ -1098,7 +1100,9 @@
     },
     {
      "sku": "",
-     "opciones": {},
+     "opciones": {
+      "Talle": "2"
+     },
      "precio": 90000.0,
      "precio_anterior": null,
      "disponible": false,
@@ -1626,7 +1630,9 @@
    "variantes": [
     {
      "sku": "654",
-     "opciones": {},
+     "opciones": {
+      "Talle": "TALLE UNICO"
+     },
      "precio": 12000.0,
      "precio_anterior": null,
      "disponible": false,
@@ -1867,7 +1873,7 @@
      "precio_anterior": 60000.0,
      "disponible": true,
      "preorden": false,
-     "stock": 37,
+     "stock": 36,
      "url": "https://sh-aka.com.ar/productos/vntg-belt-amarillo-3-1tj7b/"
     }
    ]
@@ -2267,9 +2273,7 @@
    "variantes": [
     {
      "sku": "",
-     "opciones": {
-      "Talle": "1"
-     },
+     "opciones": {},
      "precio": 90000.0,
      "precio_anterior": null,
      "disponible": false,
@@ -2279,9 +2283,7 @@
     },
     {
      "sku": "",
-     "opciones": {
-      "Talle": "2"
-     },
+     "opciones": {},
      "precio": 90000.0,
      "precio_anterior": null,
      "disponible": false,
@@ -3551,7 +3553,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 12,
+     "stock": 11,
      "url": "https://sh-aka.com.ar/productos/squared-boardshort-1q5h0/?variant=1645758140"
     },
     {
@@ -3563,7 +3565,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 40,
+     "stock": 39,
      "url": "https://sh-aka.com.ar/productos/squared-boardshort-1q5h0/?variant=1645758143"
     },
     {
@@ -6663,7 +6665,7 @@
      "precio_anterior": 135000.0,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 9,
      "url": "https://sh-aka.com.ar/productos/the-stripes-knit-verde/?variant=1073291203"
     },
     {
@@ -8735,9 +8737,7 @@
    "variantes": [
     {
      "sku": "",
-     "opciones": {
-      "Talle": "S"
-     },
+     "opciones": {},
      "precio": 36000.0,
      "precio_anterior": 45000.0,
      "disponible": false,
@@ -8747,9 +8747,7 @@
     },
     {
      "sku": "368",
-     "opciones": {
-      "Talle": "M"
-     },
+     "opciones": {},
      "precio": 36000.0,
      "precio_anterior": 45000.0,
      "disponible": false,
@@ -8759,9 +8757,7 @@
     },
     {
      "sku": "369",
-     "opciones": {
-      "Talle": "L"
-     },
+     "opciones": {},
      "precio": 36000.0,
      "precio_anterior": 45000.0,
      "disponible": false,
@@ -12454,7 +12450,7 @@
    "caracteristicas": {},
    "precio_desde": 63000.0,
    "moneda": "ARS",
-   "disponible": true,
+   "disponible": false,
    "imagenes": [
     "https://acdn-us.mitiendanube.com/stores/001/708/518/products/artboard-75-a23a8133ab13939cac17784588810160-1024-1024.webp",
     "https://acdn-us.mitiendanube.com/stores/001/708/518/products/artboard-76-f3ca95d1465ac0b9c517784588804602-1024-1024.webp",
@@ -12480,9 +12476,9 @@
      },
      "precio": 63000.0,
      "precio_anterior": 70000.0,
-     "disponible": true,
+     "disponible": false,
      "preorden": false,
-     "stock": 1,
+     "stock": 0,
      "url": "https://sh-aka.com.ar/productos/shk-stripes-tee-gris-16ah7/?variant=1520297717"
     },
     {
@@ -15139,7 +15135,7 @@
      "precio_anterior": 135000.0,
      "disponible": true,
      "preorden": false,
-     "stock": 22,
+     "stock": 21,
      "url": "https://sh-aka.com.ar/productos/basic-knit-negro-1quks/?variant=1631288985"
     },
     {
@@ -16532,9 +16528,7 @@
    "variantes": [
     {
      "sku": "",
-     "opciones": {
-      "Talle": "S"
-     },
+     "opciones": {},
      "precio": 17500.0,
      "precio_anterior": 35000.0,
      "disponible": false,
@@ -16544,9 +16538,7 @@
     },
     {
      "sku": "371",
-     "opciones": {
-      "Talle": "M"
-     },
+     "opciones": {},
      "precio": 17500.0,
      "precio_anterior": 35000.0,
      "disponible": false,
@@ -16556,9 +16548,7 @@
     },
     {
      "sku": "372",
-     "opciones": {
-      "Talle": "L"
-     },
+     "opciones": {},
      "precio": 17500.0,
      "precio_anterior": 35000.0,
      "disponible": false,
@@ -18457,7 +18447,7 @@
      "precio_anterior": 60000.0,
      "disponible": true,
      "preorden": false,
-     "stock": 3,
+     "stock": 2,
      "url": "https://sh-aka.com.ar/productos/3-smoker-crudo-150ve/"
     }
    ]
@@ -23360,7 +23350,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 84,
+     "stock": 83,
      "url": "https://sh-aka.com.ar/productos/surfer-boardshort-1sacb/?variant=1645758175"
     },
     {
@@ -25760,9 +25750,7 @@
    "variantes": [
     {
      "sku": "654",
-     "opciones": {
-      "Talle": "TALLE UNICO"
-     },
+     "opciones": {},
      "precio": 12000.0,
      "precio_anterior": null,
      "disponible": false,
@@ -29871,7 +29859,9 @@
    "variantes": [
     {
      "sku": "",
-     "opciones": {},
+     "opciones": {
+      "Talle": "1"
+     },
      "precio": 90000.0,
      "precio_anterior": null,
      "disponible": true,
@@ -29881,7 +29871,9 @@
     },
     {
      "sku": "",
-     "opciones": {},
+     "opciones": {
+      "Talle": "2"
+     },
      "precio": 90000.0,
      "precio_anterior": null,
      "disponible": false,
@@ -29911,9 +29903,7 @@
    "variantes": [
     {
      "sku": "747",
-     "opciones": {
-      "Talle": "S"
-     },
+     "opciones": {},
      "precio": 15000.0,
      "precio_anterior": 30000.0,
      "disponible": false,
@@ -29923,9 +29913,7 @@
     },
     {
      "sku": "748",
-     "opciones": {
-      "Talle": "M"
-     },
+     "opciones": {},
      "precio": 15000.0,
      "precio_anterior": 30000.0,
      "disponible": false,
@@ -29935,9 +29923,7 @@
     },
     {
      "sku": "749",
-     "opciones": {
-      "Talle": "L"
-     },
+     "opciones": {},
      "precio": 15000.0,
      "precio_anterior": 30000.0,
      "disponible": false,
@@ -31577,7 +31563,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 110,
+     "stock": 109,
      "url": "https://sh-aka.com.ar/productos/shk-boxer/?variant=844275432"
     },
     {

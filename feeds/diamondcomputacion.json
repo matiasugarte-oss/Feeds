@@ -1,8 +1,8 @@
 {
  "tienda": "Diamond Computacion",
  "url": "https://www.diamondcomputacion.com.ar",
- "generado": "2026-12-19T16:05:43+00:00",
- "total": 1529,
+ "generado": "2026-12-19T20:00:52+00:00",
+ "total": 1526,
  "productos": [
   {
    "titulo": "Carry Disk Netmak NM-CASEAL 2.5\" SATA",
@@ -85,7 +85,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 99999,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/memoria-microsd-hiksemi-neo/p?skuId=1552"
     },
     {
@@ -1004,7 +1004,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/impresora-3d-elegoo-centauri-carbon-2-combo/p?skuId=3718"
     }
    ]
@@ -1177,6 +1177,43 @@
    ]
   },
   {
+   "titulo": "Pasta térmica Arctic MX-4 8g con espátula",
+   "url": "https://www.diamondcomputacion.com.ar/pasta-t-rmica-arctic-mx-4-8g-con-esp-tula/p",
+   "marca": "Arctic",
+   "categorias": [
+    "Mantenimiento",
+    "Pastas Termicas"
+   ],
+   "descripcion": "Arctic MX-4 8g con espátula. Incluye 8 de compuesto térmico.\n\nMarca Arctic\n\nModelo MX-4 8g con espátula\n\nTipo de compuesto Pasta térmica\n\nContenido neto (g) 8\n\nConductividad eléctrica No conductora\n\nContenido neto 8g",
+   "caracteristicas": {
+    "Conductividad eléctrica": "No conductora",
+    "Contenido neto (g)": "8",
+    "Tipo de compuesto": "Pasta térmica",
+    "stockensucursal": "0",
+    "IVA": "21%"
+   },
+   "precio_desde": 14900.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/168581/Arctic Pasta Termica 8g Metalica MX-4 Espatula 3.jpg?v=639195583376730000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/168582/Arctic Pasta Termica 8g Metalica MX-4 Espatula 2.jpg?v=639195583376900000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/168583/Arctic Pasta Termica 8g Metalica MX-4 Espatula.jpg?v=639195583377070000"
+   ],
+   "variantes": [
+    {
+     "sku": "4895213701662",
+     "opciones": {},
+     "precio": 14900.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 1,
+     "url": "https://www.diamondcomputacion.com.ar/pasta-t-rmica-arctic-mx-4-8g-con-esp-tula/p?skuId=3132"
+    }
+   ]
+  },
+  {
    "titulo": "Tinta Alternativa Epson T544 / T504",
    "url": "https://www.diamondcomputacion.com.ar/tinta-alternativa-epson-t544-t504/p",
    "marca": "Genérico",
@@ -1247,7 +1284,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/tinta-alternativa-epson-t544-t504/p?skuId=3174"
     }
    ]
@@ -1969,7 +2006,7 @@
      "sku": "416276",
      "opciones": {
       "Potencia": "750W",
-      "stockensucursal": "1"
+      "stockensucursal": "0"
      },
      "precio": 162700.0,
      "precio_anterior": null,
@@ -3205,9 +3242,9 @@
      },
      "precio": 24900.0,
      "precio_anterior": null,
-     "disponible": false,
+     "disponible": true,
      "preorden": false,
-     "stock": 0,
+     "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/mouse-gamer-redragon-m607-griffin/p?skuId=2894"
     }
    ]
@@ -3321,7 +3358,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/camara-ip-cloud-tp-link-tapo-c200-wifi-full-hd/p?skuId=2434"
     }
    ]
@@ -3800,7 +3837,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/ssd-hiksemi-wave-m-2-nvme/p?skuId=1476"
     },
     {
@@ -3826,7 +3863,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/ssd-hiksemi-wave-m-2-nvme/p?skuId=1109"
     },
     {
@@ -3946,7 +3983,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/fuente-lnz-zx-gz/p?skuId=1412"
     },
     {
@@ -4767,13 +4804,13 @@
      "opciones": {
       "Capacidad": "32GB",
       "Iluminación": "Con RGB",
-      "stockensucursal": "1"
+      "stockensucursal": "0"
      },
      "precio": 724100.0,
      "precio_anterior": null,
-     "disponible": true,
+     "disponible": false,
      "preorden": false,
-     "stock": 1,
+     "stock": 0,
      "url": "https://www.diamondcomputacion.com.ar/memoria-ram-ddr4-3200mhz-kingston-fury-beast/p?skuId=1241"
     }
    ]
@@ -7826,40 +7863,6 @@
    ]
   },
   {
-   "titulo": "Mini Aspiradora Portátil Netmak NM-JET",
-   "url": "https://www.diamondcomputacion.com.ar/mini-aspiradora-portatil-netmak-nm-jet/p",
-   "marca": "Netmak",
-   "categorias": [
-    "Mantenimiento",
-    "Limpieza"
-   ],
-   "descripcion": "Mini aspiradora inalámbrica Netmak para limpiar polvo y residuos livianos en el auto, el escritorio y otros espacios reducidos con distintas boquillas.\n\nFunciona como aspiradora, soplador, inflador y compresor de aire.\n\nSucción de 6000 Pa y depósito de 120 ml.\n\nBatería de 4000 mAh recargable por USB-C. Incluye seis boquillas.",
-   "caracteristicas": {
-    "stockensucursal": "1",
-    "IVA": "21%"
-   },
-   "precio_desde": 28700.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/170763/sku3857foto01.png?v=639324200852500000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/170764/sku3857foto02.png?v=639324200893030000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/170766/sku3857foto03.png?v=639324200930100000"
-   ],
-   "variantes": [
-    {
-     "sku": "30331959",
-     "opciones": {},
-     "precio": 28700.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://www.diamondcomputacion.com.ar/mini-aspiradora-portatil-netmak-nm-jet/p?skuId=3857"
-    }
-   ]
-  },
-  {
    "titulo": "Proyector Smart Netmak NM-PR300 Android 14",
    "url": "https://www.diamondcomputacion.com.ar/proyector-smart-netmak-nm-pr300-android-14/p",
    "marca": "Netmak",
@@ -9344,7 +9347,7 @@
    "descripcion": "El INTCO KQ008H reúne cuatro puertos USB 3.0. Los interruptores permiten controlar la conexión de los accesorios sin tener que retirarlos del hub.\n\nPuede servir para mantener a mano los puertos de una computadora cuyas conexiones quedan detrás del gabinete o fuera del alcance.",
    "caracteristicas": {
     "IVA": "10.5%",
-    "stockensucursal": "0"
+    "stockensucursal": "1"
    },
    "precio_desde": 19600.0,
    "moneda": "ARS",
@@ -11045,38 +11048,6 @@
      "preorden": false,
      "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/soporte-tv-netmak-nm-st25-base-3260/p?skuId=3742"
-    }
-   ]
-  },
-  {
-   "titulo": "Carry Disk Hiksemi MDR1 M.2 SATA/NVMe USB-C 3.2 RGB",
-   "url": "https://www.diamondcomputacion.com.ar/carry-disk-hiksemi-mdr1-m-2-sata-nvme-usb-c-3-2-rgb/p",
-   "marca": "Hiksemi",
-   "categorias": [
-    "Almacenamiento",
-    "Carry disk y Caddy"
-   ],
-   "descripcion": "Usá un SSD M.2 SATA o NVMe como unidad externa con la carcasa Hiksemi MDR1. Se conecta por USB-C e incorpora iluminación RGB.\n\nModelo MDR1\n\nDiscos compatibles SSD M.2 SATA o NVMe\n\nConexión externa USB-C 3.2\n\nIluminación RGB",
-   "caracteristicas": {
-    "IVA": "21%",
-    "stockensucursal": "1"
-   },
-   "precio_desde": 38800.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/170376/sku3737foto01.png?v=639319156832970000"
-   ],
-   "variantes": [
-    {
-     "sku": "6976695091255",
-     "opciones": {},
-     "precio": 38800.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://www.diamondcomputacion.com.ar/carry-disk-hiksemi-mdr1-m-2-sata-nvme-usb-c-3-2-rgb/p?skuId=3737"
     }
    ]
   },
@@ -15750,7 +15721,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/memoria-ram-sodimm-8gb-ddr4-3200mhz-aimerican-telekinesis/p?skuId=3493"
     }
    ]
@@ -17497,7 +17468,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/procesador-amd-ryzen-5-5600ge/p?skuId=3436"
     }
    ]
@@ -18944,6 +18915,52 @@
    ]
   },
   {
+   "titulo": "Gabinete Sentey 6100-SF White H10 con Cooler Fix RGB",
+   "url": "https://www.diamondcomputacion.com.ar/gabinete-sentey-6100-sf-white-h10-con-cooler-fix-rgb/p",
+   "marca": "Sentey",
+   "categorias": [
+    "Componentes de PC",
+    "Gabinetes"
+   ],
+   "descripcion": "Armá tu PC en el Sentey 6100-SF. El gabinete admite placas madre Micro ATX / Mini ITX.\n\nAdmite placas de video de hasta 305 mm y disipadores de hasta 160 mm. El gabinete incluye puertos 1 USB 3.0; 2 USB 2.0; HD Audio.\n\nMarca Sentey\n\nModelo 6100-SF\n\nFormato de placa madre admitido Micro ATX / Mini ITX\n\nLargo máximo de placa de video 305 mm\n\nAltura máxima de disipador 160 mm\n\nPuertos del gabinete 1 USB 3.0; 2 USB 2.0; HD Audio\n\nRadiadores compatibles Superior: 240 mm\n\nFuente incluida No",
+   "caracteristicas": {
+    "Color": "Blanco",
+    "Puertos de expansión": "4",
+    "Material": "Acero SPCC / Vidrio templado",
+    "Dimensiones": "310 x 195 x 410 mm (L x An x Al)",
+    "IVA": "10.5%",
+    "Tamaño de mother": "Micro ATX / Mini ITX",
+    "Espacio de GPU": "305 mm",
+    "Espacio de CPU": "160 mm",
+    "Cooler de aire": "120 mm RGB fijo",
+    "Refrigeración Liquida": "Superior: 240 mm",
+    "Fuente": "No",
+    "Bahía 3.5\"": "1",
+    "Bahía 2.5\"": "1 / 2 (sin unidad de 3.5 pulgadas)",
+    "Puertos I/O": "1 USB 3.0; 2 USB 2.0; HD Audio"
+   },
+   "precio_desde": 40500.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169381/6100454510_1.png?v=639268178554800000"
+   ],
+   "variantes": [
+    {
+     "sku": "6100454510",
+     "opciones": {
+      "stockensucursal": "0"
+     },
+     "precio": 40500.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 1,
+     "url": "https://www.diamondcomputacion.com.ar/gabinete-sentey-6100-sf-white-h10-con-cooler-fix-rgb/p?skuId=3394"
+    }
+   ]
+  },
+  {
    "titulo": "Memoria RAM Lexar 16GB DDR4 3200MHz SODIMM",
    "url": "https://www.diamondcomputacion.com.ar/memoria-ram-lexar-16gb-ddr4-3200mhz-sodimm/p",
    "marca": "Lexar",
@@ -19124,7 +19141,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/ssd-480gb-msi-spatium-s270-sata/p?skuId=3384"
     }
    ]
@@ -20735,13 +20752,13 @@
      "sku": "6937120325895",
      "opciones": {
       "Color": "Azul",
-      "stockensucursal": "1"
+      "stockensucursal": "0"
      },
      "precio": 27200.0,
      "precio_anterior": null,
-     "disponible": true,
+     "disponible": false,
      "preorden": false,
-     "stock": 1,
+     "stock": 0,
      "url": "https://www.diamondcomputacion.com.ar/filamento-flashforge-pla-lite-1-75mm/p?skuId=3607"
     },
     {
@@ -21657,6 +21674,40 @@
      "preorden": false,
      "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/procesador-amd-ryzen-7-7700x3d-am5/p?skuId=3287"
+    }
+   ]
+  },
+  {
+   "titulo": "Simulador Raptor Overdrive Pro",
+   "url": "https://www.diamondcomputacion.com.ar/simulador-raptor-overdrive-pro/p",
+   "marca": "Raptor",
+   "categorias": [
+    "Perifericos",
+    "Joystick"
+   ],
+   "descripcion": "Raptor Overdrive Pro combina una butaca de tela, soporte para volante y apoyo de pedales ajustable para un puesto fijo de simulación.\n\nLa estructura permite montar los mandos de conducción en el mismo conjunto.\n\nMarca Raptor\n\nModelo Overdrive Pro\n\nConfiguración Butaca de tela, base para volante y base para pedales\n\nApoyo de pedales Ajustable",
+   "caracteristicas": {
+    "IVA": "21",
+    "stockensucursal": "0"
+   },
+   "precio_desde": 641300.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169121/0000000000418503203810000000000418503000233436PRO-SILLA-y-BASE-6-800x800_800x800.png?v=639244854556500000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169122/0000000000418503000133435PRO-SILLA-y-BASE-7_800x800.png?v=639244854556800000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169123/0000000000418503000333437PRO-SILLA-y-BASE-4_800x800.png?v=639244854556800000"
+   ],
+   "variantes": [
+    {
+     "sku": "418503",
+     "opciones": {},
+     "precio": 641300.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 1,
+     "url": "https://www.diamondcomputacion.com.ar/simulador-raptor-overdrive-pro/p?skuId=3285"
     }
    ]
   },
@@ -23682,7 +23733,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/tp-link-deco-x10-mesh-ax1500-gigabit-pack-2/p?skuId=3202"
     }
    ]
@@ -24498,7 +24549,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/micr-fono-inal-mbrico-profesional-netmak-nm-mc16/p?skuId=3168"
     }
    ]
@@ -24828,13 +24879,13 @@
      "sku": "756058670879",
      "opciones": {
       "Procesador": "Ryzen 5 3500U",
-      "stockensucursal": "0"
+      "stockensucursal": "1"
      },
      "precio": 896400.0,
      "precio_anterior": null,
-     "disponible": false,
+     "disponible": true,
      "preorden": false,
-     "stock": 0,
+     "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/notebook-gfast-ryzen-8gb-240gb-ssd-15-6/p?skuId=3156"
     }
    ]
@@ -26231,7 +26282,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/powerbank-intco-k-100a-10000mah-carga-rapida/p?skuId=3077"
     }
    ]
@@ -27679,7 +27730,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/camara-ip-cloud-tp-link-tapo-c510w-2k-mov-remoto/p?skuId=3017"
     }
    ]
@@ -28707,7 +28758,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 99999,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/pila-2032-netmak-x5/p?skuId=2964"
     }
    ]
@@ -32135,7 +32186,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/parlante-genius-soundbar-200bt-rgb-bluetooth-51-us/p?skuId=2781"
     }
    ]
@@ -33131,72 +33182,94 @@
    ]
   },
   {
-   "titulo": "Mochila Notebook Klip Xtreme KNB-406BL 15.6\" Azul",
-   "url": "https://www.diamondcomputacion.com.ar/mochila-156-klipxtreme-knb-406bl-azul/p",
-   "marca": "Klipxtreme",
+   "titulo": "Escritorio Gamer Raptor Glow Station SE RGB",
+   "url": "https://www.diamondcomputacion.com.ar/escritorio-gamer-raptor-glow-station-se-rgb/p",
+   "marca": "Raptor",
    "categorias": [
-    "Accesorios Notebooks",
-    "Mochilas"
+    "Sillas y Escritorios",
+    "Escritorios"
    ],
-   "descripcion": "Llevá tu notebook y sus accesorios en la mochila Mochila Notebook Klip Xtreme KNB-406BL 15.6\" Azul. Está pensada para equipos de hasta 15.6\".\n\nMochila Notebook Klip Xtreme KNB-406BL 15.6\" Azul es una mochila de color azul para transportar una notebook de hasta 15,6\".\n\nMarca Klipxtreme\n\nColor Azul\n\nTamaño 15.6\"",
+   "descripcion": "Escritorio Gamer Raptor Glow Station SE RGB. La superficie o estructura usa madera mdf. Mide 120 x 60 x 75 cm.\n\nMarca Raptor\n\nMedidas 120 x 60 x 75 cm\n\nMaterial de la tapa Madera MDF\n\nMaterial de la estructura Metal\n\nPasacables Sí\n\nRegulación de altura No\n\nSoporte para monitor No",
    "caracteristicas": {
-    "IVA": "21%"
+    "Tipo de escritorio": "Gamer",
+    "Material de la tapa": "Madera MDF",
+    "Material de la estructura": "Metal",
+    "Color": "Negro",
+    "Medidas": "120 x 60 x 75 cm",
+    "Peso": "15 kg",
+    "IVA": "21%",
+    "Pasacables": "Sí",
+    "Soporte para monitor": "No",
+    "Soporte para CPU": "No",
+    "Gancho para auriculares": "Sí",
+    "Iluminación RGB": "Sí",
+    "Regulación de altura": "No",
+    "stockensucursal": "0"
    },
-   "precio_desde": 25700.0,
+   "precio_desde": 149100.0,
    "moneda": "ARS",
-   "disponible": true,
+   "disponible": false,
    "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/166605/Fotos-landing-KNB-406BL.jpg?v=639058148572200000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/166606/Fotos-detalle-KNB-406-1.jpg?v=639058148572330000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/166607/Fotos-detalle-KNB-406-2.jpg?v=639058148572500000"
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167076/0000000000418176000351252RAP-ESC-SE-RGB-005---1-.jpg?v=639172308177670000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167077/0000000000418176000251252RAP-ESC-SE-RGB-005---2-.jpg?v=639172308178030000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167078/0000000000418176000151251RAP-ESC-SE-RGB-005---3-.jpg?v=639172308178070000"
    ],
    "variantes": [
     {
-     "sku": "798302079687",
-     "opciones": {
-      "stockensucursal": "0"
-     },
-     "precio": 25700.0,
+     "sku": "418176",
+     "opciones": {},
+     "precio": 149100.0,
      "precio_anterior": null,
-     "disponible": true,
+     "disponible": false,
      "preorden": false,
-     "stock": 1,
-     "url": "https://www.diamondcomputacion.com.ar/mochila-156-klipxtreme-knb-406bl-azul/p?skuId=2717"
+     "stock": 0,
+     "url": "https://www.diamondcomputacion.com.ar/escritorio-gamer-raptor-glow-station-se-rgb/p?skuId=2812"
     }
    ]
   },
   {
-   "titulo": "Mochila Notebook Targus Ultra Slim 15\" Negra",
-   "url": "https://www.diamondcomputacion.com.ar/mochila-targus-15-ultra-slim-negra/p",
-   "marca": "Targus",
+   "titulo": "Escritorio Gamer Raptor Glow Station RGB",
+   "url": "https://www.diamondcomputacion.com.ar/escritorio-gamer-raptor-glow-station-rgb/p",
+   "marca": "Raptor",
    "categorias": [
-    "Accesorios Notebooks",
-    "Mochilas"
+    "Sillas y Escritorios",
+    "Escritorios"
    ],
-   "descripcion": "Llevá tu notebook y sus accesorios en la mochila Targus Ultra Slim 15\". Está pensada para equipos de hasta 15\".\n\nMide 15\".\n\nMarca Targus\n\nModelo Ultra Slim 15\"\n\nColor Negra\n\nTamaño 15\"",
+   "descripcion": "Escritorio Gamer Raptor Glow Station RGB. La superficie o estructura usa madera mdf. Mide 120 x 60 x 75 cm.\n\nMarca Raptor\n\nMedidas 120 x 60 x 75 cm\n\nMaterial de la tapa Madera MDF\n\nMaterial de la estructura Metal\n\nPasacables Sí\n\nRegulación de altura No\n\nSoporte para monitor No",
    "caracteristicas": {
-    "IVA": "21%"
+    "Tipo de escritorio": "Gamer",
+    "Material de la tapa": "Madera MDF",
+    "Material de la estructura": "Metal",
+    "Color": "Negro",
+    "Medidas": "120 x 60 x 75 cm",
+    "Peso": "15 kg",
+    "IVA": "21%",
+    "Pasacables": "Sí",
+    "Soporte para monitor": "No",
+    "Soporte para CPU": "No",
+    "Gancho para auriculares": "Sí",
+    "Iluminación RGB": "Sí",
+    "Regulación de altura": "No",
+    "stockensucursal": "0"
    },
-   "precio_desde": 84200.0,
+   "precio_desde": 418600.0,
    "moneda": "ARS",
-   "disponible": true,
+   "disponible": false,
    "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/166598/161622-1600-auto.jpg?v=639058144510630000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/166599/161623-1600-auto.jpg?v=639058144511100000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/166600/161624-1600-auto.jpg?v=639058144511100000"
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167079/000000000041817753015RAP-ESC-SE-RGB-005---1-.jpg?v=639172309276970000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167080/0000000000418177000253100RAP-ESC-SE-RGB-005---3-.jpg?v=639172309276970000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167081/0000000000418177000353100RAP-ESC-SE-RGB-005---2-.jpg?v=639172309276970000"
    ],
    "variantes": [
     {
-     "sku": "92636347819",
-     "opciones": {
-      "stockensucursal": "0"
-     },
-     "precio": 84200.0,
+     "sku": "418177",
+     "opciones": {},
+     "precio": 418600.0,
      "precio_anterior": null,
-     "disponible": true,
+     "disponible": false,
      "preorden": false,
-     "stock": 100,
-     "url": "https://www.diamondcomputacion.com.ar/mochila-targus-15-ultra-slim-negra/p?skuId=2715"
+     "stock": 0,
+     "url": "https://www.diamondcomputacion.com.ar/escritorio-gamer-raptor-glow-station-rgb/p?skuId=2803"
     }
    ]
   },
@@ -33843,7 +33916,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/webcam-c270-logitech-color-negro-hd/p?skuId=2680"
     }
    ]
@@ -37390,7 +37463,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/mouse-logitech-m280-wireless/p?skuId=2511"
     },
     {
@@ -39633,108 +39706,6 @@
      "preorden": false,
      "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/cooler-thermaltake-ux200-se-argb-intelamd-white/p?skuId=2416"
-    }
-   ]
-  },
-  {
-   "titulo": "Cooler CPU Thermaltake Astria 200 Air ARGB",
-   "url": "https://www.diamondcomputacion.com.ar/cooler-cpu-thermaltake-astria-200-air-argb/p",
-   "marca": "Thermaltake",
-   "categorias": [
-    "Componentes de PC",
-    "Coolers",
-    "Procesador"
-   ],
-   "descripcion": "Thermaltake Astria 200 Air ARGB disipa el calor del procesador y es compatible con LGA1851 / LGA1700 / LGA1200 / AM5 / AM4.\n\nLa medida del ventilador es 120 x 120 x 25 mm. El ventilador gira a 500 - 1800 RPM. El modelo incorpora iluminación ARGB.\n\nMarca Thermaltake\n\nModelo Astria 200 Air ARGB\n\nZócalo LGA1851 / LGA1700 / LGA1200 / AM5 / AM4\n\nTDP 210\n\nDimensión del ventilador 120 x 120 x 25 mm\n\nConexión PWM de 4 pines\n\nVelocidad del ventilador 500 - 1800 RPM\n\nNivel de ruido 26.8 dBA\n\nIluminación ARGB\n\nVariantes\n\nColores · Negro, Blanco",
-   "caracteristicas": {
-    "Zocalo": "LGA1851 / LGA1700 / LGA1200 / AM5 / AM4",
-    "Material": "Aluminio",
-    "Dimensión del ventilador": "120 x 120 x 25 mm",
-    "Nivel de ruido": "26.8 dBA",
-    "IVA": "21%",
-    "Conexión": "PWM de 4 pines",
-    "TDP": "210",
-    "Velocidad del ventilador": "500 - 1800 RPM",
-    "Iluminación": "ARGB"
-   },
-   "precio_desde": 84500.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/165673/4711475640931_1.jpg?v=639035731279170000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/165674/4711475640931_2.jpg?v=639035731279330000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/165675/4711475640931_3.jpg?v=639035731279500000"
-   ],
-   "variantes": [
-    {
-     "sku": "4711475640931",
-     "opciones": {
-      "Color": "Negro",
-      "stockensucursal": "0"
-     },
-     "precio": 84500.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 10,
-     "url": "https://www.diamondcomputacion.com.ar/cooler-cpu-thermaltake-astria-200-air-argb/p?skuId=2414"
-    },
-    {
-     "sku": "4711475647480",
-     "opciones": {
-      "Color": "Blanco",
-      "stockensucursal": "0"
-     },
-     "precio": 84800.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://www.diamondcomputacion.com.ar/cooler-cpu-thermaltake-astria-200-air-argb/p?skuId=2415"
-    }
-   ]
-  },
-  {
-   "titulo": "Cooler Gabinete Sentey F80 GS-1180 ARGB",
-   "url": "https://www.diamondcomputacion.com.ar/cooler-sentey-f80-gs-1180-argb/p",
-   "marca": "Sentey",
-   "categorias": [
-    "Componentes de PC",
-    "Coolers",
-    "Gabinete"
-   ],
-   "descripcion": "Sumá ventilación e iluminación ARGB al gabinete con el Sentey F80 GS-1180 ARGB. El ventilador mide 120 x 120 x 25 mm.\n\nSentey F80 GS-1180 ARGB incorpora un ventilador de 120 x 120 x 25mm con iluminación para el gabinete.\n\nLa conexión es 3 Pines.\n\nMarca Sentey\n\nModelo F80 GS-1180 ARGB\n\nDimensión del ventilador 120 x 120 x 25 mm\n\nConexión 3 Pines\n\nIluminación ARGB",
-   "caracteristicas": {
-    "Flujo de aire máximo": "No especificado",
-    "Voltaje de funcionamiento del ventilador": "12V DC",
-    "Dimensión del ventilador": "120 x 120 x 25mm",
-    "Nivel de ruido": "No especificado",
-    "IVA": "21%",
-    "Conexión": "3 Pines",
-    "Disipación de potencia": "No especificado",
-    "Velocidad del ventilador": "No especificado",
-    "Iluminación": "ARGB"
-   },
-   "precio_desde": 9500.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/165679/201180_1.jpg?v=639035733618900000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/165680/201180_2.jpg?v=639035733618900000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/165681/201180_3.jpg?v=639035733618900000"
-   ],
-   "variantes": [
-    {
-     "sku": "201180",
-     "opciones": {
-      "stockensucursal": "0"
-     },
-     "precio": 9500.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://www.diamondcomputacion.com.ar/cooler-sentey-f80-gs-1180-argb/p?skuId=2413"
     }
    ]
   },
@@ -42918,7 +42889,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/pasta-termica-pastermax-a90/p?skuId=2266"
     }
    ]
@@ -42997,7 +42968,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/memoria-microsd-kingston-canvas-150mb-s/p?skuId=2264"
     },
     {
@@ -47739,6 +47710,70 @@
    ]
   },
   {
+   "titulo": "Gabinete DeepCool Macube 110",
+   "url": "https://www.diamondcomputacion.com.ar/gabinete-deepcool-macube-110/p",
+   "marca": "Deepcool",
+   "categorias": [
+    "Componentes de PC",
+    "Gabinetes"
+   ],
+   "descripcion": "Armá tu PC en el Deepcool Macube 110. El gabinete admite placas madre Micro ATX, Mini ITX.\n\nAdmite placas de video de hasta 330 mm y disipadores de hasta 160 mm. El gabinete incluye puertos 1× USB 3.0, 1× USB 2.0, HD Audio.\n\nMarca Deepcool\n\nModelo Macube 110\n\nFormato de placa madre admitido Micro ATX, Mini ITX\n\nLargo máximo de placa de video 330 mm\n\nAltura máxima de disipador 160 mm\n\nPuertos del gabinete 1× USB 3.0, 1× USB 2.0, HD Audio\n\nFuente incluida No\n\nVariantes\n\nColores · Blanco, Negro",
+   "caracteristicas": {
+    "Ventiladores admitidos Frontal": "2 x 140 mm / 3 x 120 mm / Superior: 2 x 120 mm / Trasero: 1 x 120 mm",
+    "Radiadores compatibles Frontal": "hasta 280 mm - Superior: hasta 240 mm - Trasera: 120 mm",
+    "Ventiladores admitidos": "Frontal: 2 x 140 mm / 3 x 120 mm / Superior: 2 x 120 mm / Trasero: 1 x 120 mm",
+    "Puertos de expansión": "4",
+    "Material": "Acero / Vidrio templado",
+    "Dimensiones": "431 x 225 x 400 mm",
+    "IVA": "10.5",
+    "Tamaño de mother": "Micro ATX, Mini ITX",
+    "Espacio de GPU": "330 mm",
+    "Espacio de CPU": "160 mm",
+    "Cooler de aire": "Frontal: 2×140 mm / 3×120 mm - Superior: 2×120 mm - Trasero: 1×120 mm",
+    "Refrigeración Liquida": "Frontal: hasta 280 mm - Superior: hasta 240 mm - Trasera: 120 mm",
+    "Fuente": "No",
+    "Bahía 3.5\"": "2",
+    "Bahía 2.5\"": "2",
+    "Puertos I/O": "1× USB 3.0, 1× USB 2.0, HD Audio"
+   },
+   "precio_desde": 86900.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/164183/compragamer_Imganen_general_26385_Gabinete_Deepcool_MACUBE_110_WH_White_Vidrio_Templado_MATX_03364556-grn.jpg?v=638930247599330000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/164184/compragamer_Imganen_general_26389_Gabinete_Deepcool_MACUBE_110_WH_White_Vidrio_Templado_MATX_e759d73c-grn.jpg?v=638930247599500000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/164185/compragamer_Imganen_general_26386_Gabinete_Deepcool_MACUBE_110_WH_White_Vidrio_Templado_MATX_c1eaa703-grn.jpg?v=638930247599630000"
+   ],
+   "variantes": [
+    {
+     "sku": "20631",
+     "opciones": {
+      "Color": "Blanco",
+      "stockensucursal": "1"
+     },
+     "precio": 86900.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 1,
+     "url": "https://www.diamondcomputacion.com.ar/gabinete-deepcool-macube-110/p?skuId=2002"
+    },
+    {
+     "sku": "206411",
+     "opciones": {
+      "Color": "Negro",
+      "stockensucursal": "0"
+     },
+     "precio": 86900.0,
+     "precio_anterior": null,
+     "disponible": false,
+     "preorden": false,
+     "stock": 0,
+     "url": "https://www.diamondcomputacion.com.ar/gabinete-deepcool-macube-110/p?skuId=2003"
+    }
+   ]
+  },
+  {
    "titulo": "Gabinete Formula V Line Mana Geometry Black",
    "url": "https://www.diamondcomputacion.com.ar/gabinete-formula-v-line-case-mana-geometry-black/p",
    "marca": "Formula  V",
@@ -48052,94 +48087,6 @@
    ]
   },
   {
-   "titulo": "Fuente Kelyx 550W PS3",
-   "url": "https://www.diamondcomputacion.com.ar/fuente-kelyx-550w-ps3/p",
-   "marca": "Kelyx",
-   "categorias": [
-    "Componentes de PC",
-    "Fuentes"
-   ],
-   "descripcion": "Alimentá tu PC con la Kelyx PS3 de 550 W. Cuenta con certificación Reales sin certificar.\n\nKelyx PS3 es una fuente de alimentación de 550 W para PC de escritorio.\n\nSus conectores incluyen 1× 24 pines, 1× 4 pines CPU, 2× SATA, 2× Molex.\n\nMarca Kelyx\n\nModelo PS3\n\nPotencia 550 W\n\nCertificación Reales sin certificar\n\nVersión ATX ATX v2.3, 12 V\n\nConectores 1× 24 pines, 1× 4 pines CPU, 2× SATA, 2× Molex\n\nProtecciones OVP, OPP, SCP\n\nTamaño del ventilador 120 mm",
-   "caracteristicas": {
-    "Watts": "550 W",
-    "Certificación": "Reales sin certificar",
-    "Color": "Gris",
-    "Atx Versión": "ATX v2.3, 12 V",
-    "Dimensiones": "150 x 140 x 86 mm",
-    "IVA": "21",
-    "Tamaño del ventilador": "120 mm",
-    "Salida máxima": "550W",
-    "Protecciones": "OVP, OPP, SCP",
-    "Regulaciones": "Estándar",
-    "Conectores": "1× 24 pines, 1× 4 pines CPU, 2× SATA, 2× Molex"
-   },
-   "precio_desde": 28800.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/164314/000000000041532407268KL-PS3-550W--1-.png?v=638931201757670000"
-   ],
-   "variantes": [
-    {
-     "sku": "415324",
-     "opciones": {
-      "stockensucursal": "0"
-     },
-     "precio": 28800.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://www.diamondcomputacion.com.ar/fuente-kelyx-550w-ps3/p?skuId=1990"
-    }
-   ]
-  },
-  {
-   "titulo": "Fuente Sentey 550W SNP550-GS 80+ White",
-   "url": "https://www.diamondcomputacion.com.ar/fuente-sentey-snp550-gs-80-plus-white/p",
-   "marca": "Sentey",
-   "categorias": [
-    "Componentes de PC",
-    "Fuentes"
-   ],
-   "descripcion": "Alimentá tu PC con la Sentey SNP550-GS 80+ de 550 W. Cuenta con certificación 80 PLUS White.\n\nSentey SNP550-GS 80+ es una fuente de alimentación de 550 W para PC de escritorio.\n\nSus conectores incluyen 1× 24-pin ATX, 1× 8-pin CPU, 2× 6+2 PCI-E, 4× SATA, 3× Molex.\n\nMarca Sentey\n\nModelo SNP550-GS 80+\n\nPotencia 550 W\n\nCertificación 80 PLUS White\n\nVersión ATX ATX v2.3, 12 V\n\nConectores 1× 24-pin ATX, 1× 8-pin CPU, 2× 6+2 PCI-E, 4× SATA, 3× Molex\n\nProtecciones OVP, OPP, SCP, OCP, UVP\n\nTamaño del ventilador 120 mm",
-   "caracteristicas": {
-    "Watts": "550 W",
-    "Certificación": "80 PLUS White",
-    "Color": "Negro",
-    "Atx Versión": "ATX v2.3, 12 V",
-    "Dimensiones": "150 x 140 x 86 mm",
-    "IVA": "21",
-    "Tamaño del ventilador": "120 mm",
-    "Salida máxima": "550W",
-    "Protecciones": "OVP, OPP, SCP, OCP, UVP",
-    "Regulaciones": "Estándar Intel ATX",
-    "Conectores": "1× 24-pin ATX, 1× 8-pin CPU, 2× 6+2 PCI-E, 4× SATA, 3× Molex"
-   },
-   "precio_desde": 123700.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/164131/SNP550-GS_03_2880X620.jpg?v=638930201454530000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/164132/SNP550-GS_01_2880X620.jpg?v=638930201454530000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/164133/SNP550-GS_02_2880X620.jpg?v=638930201454700000"
-   ],
-   "variantes": [
-    {
-     "sku": "5502545",
-     "opciones": {
-      "stockensucursal": "0"
-     },
-     "precio": 123700.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://www.diamondcomputacion.com.ar/fuente-sentey-snp550-gs-80-plus-white/p?skuId=1989"
-    }
-   ]
-  },
-  {
    "titulo": "Fuente Thermaltake Smart BX3 80+ Bronze",
    "url": "https://www.diamondcomputacion.com.ar/fuente-thermaltake-smart-bx3-80-plus-bronze/p",
    "marca": "Thermaltake",
@@ -48407,7 +48354,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/cooler-raptor-cryo-rgb-95w-amd-intel/p?skuId=1981"
     }
    ]
@@ -49147,13 +49094,13 @@
      "sku": "97855183439",
      "opciones": {
       "Color": "Blanco",
-      "stockensucursal": "1"
+      "stockensucursal": "0"
      },
-     "precio": 14300.0,
+     "precio": 15271.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 99999,
      "url": "https://www.diamondcomputacion.com.ar/mouse-logitech-m170-inalambrico/p?skuId=1946"
     },
     {
@@ -51471,7 +51418,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/gabinete-formula-v-crystal-z1-plus-3f-frgb/p?skuId=1765"
     }
    ]
@@ -52616,7 +52563,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/teclado-y-mouse-gtc-gamer-cbg-025b-blanco-rgb/p?skuId=1681"
     }
    ]
@@ -54918,60 +54865,6 @@
      "preorden": false,
      "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/pendrive-hiksemi-classic-m200/p?skuId=1524"
-    }
-   ]
-  },
-  {
-   "titulo": "Pendrive ADATA UE800",
-   "url": "https://www.diamondcomputacion.com.ar/pendrive-adata-ue800/p",
-   "marca": "Adata",
-   "categorias": [
-    "Almacenamiento",
-    "Pendrives"
-   ],
-   "descripcion": "Adata UE800 se conecta mediante USB 3.2 Gen 1.\n\nLa capacidad depende de la variante seleccionada.\n\nMarca Adata\n\nModelo UE800\n\nCompatibilidad Computadoras (Windows, macOS, Linux), Tabletas y smartphones con USB-C\n\nDimensiones 73 mm x 21,3 mm x 8,9 mm\n\nInterfaz USB 3.2 Gen 1\n\nVariantes\n\n128 GB\n\n256 GB",
-   "caracteristicas": {
-    "Velocidad": "USB 3.2 Gen 1",
-    "Compatibilidad": "Computadoras (Windows, macOS, Linux), Tabletas y smartphones con USB-C",
-    "Dimensiones": "73 mm x 21,3 mm x 8,9 mm",
-    "Peso": "0,013 kg",
-    "Garantía": "5 años",
-    "IVA": "21"
-   },
-   "precio_desde": 53900.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/162186/p_ue800_128gb_1000x1000.png.png?v=638804955509530000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/162187/u800_p_01_1tb_1000x1000.png.png?v=638804955509830000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/162188/u800_p_03_1tb_1000x1000.png.png?v=638804955509830000"
-   ],
-   "variantes": [
-    {
-     "sku": "64945",
-     "opciones": {
-      "Capacidad": "128GB",
-      "stockensucursal": "0"
-     },
-     "precio": 53900.0,
-     "precio_anterior": null,
-     "disponible": false,
-     "preorden": false,
-     "stock": 0,
-     "url": "https://www.diamondcomputacion.com.ar/pendrive-adata-ue800/p?skuId=1514"
-    },
-    {
-     "sku": "64947",
-     "opciones": {
-      "Capacidad": "256GB",
-      "stockensucursal": "1"
-     },
-     "precio": 55700.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://www.diamondcomputacion.com.ar/pendrive-adata-ue800/p?skuId=1531"
     }
    ]
   },
@@ -61102,7 +60995,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/mouse-gamer-hyperx-pulsefire-haste-2-rgb/p?skuId=1004"
     }
    ]
@@ -61440,7 +61333,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/auriculares-gamer-cloud-stinger-2-wireless/p?skuId=964"
     }
    ]
@@ -61687,7 +61580,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/cartucho-alternativo-epson-t196-t197/p?skuId=875"
     },
     {
@@ -62861,7 +62754,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/cartucho-alternativo-epson-t296-t297/p?skuId=812"
     },
     {
@@ -63913,7 +63806,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/parlante-genius-hf180-negro/p?skuId=719"
     }
    ]
@@ -64000,7 +63893,7 @@
    "descripcion": "TP-Link TL-SG1005D ofrece 5 puertos Gigabit de 10/100/1000 Mb/s para conectar equipos por cable.\n\nSirve para conectar varios dispositivos cerca del router, como la PC, una consola o un NAS.\n\nMarca TP-Link\n\nModelo TL-SG1005D\n\nCantidad de puertos 5\n\nVelocidad de los puertos 10/100/1000 Mb/s",
    "caracteristicas": {
     "IVA": "10.5%",
-    "stockensucursal": "0"
+    "stockensucursal": "1"
    },
    "precio_desde": 25500.0,
    "moneda": "ARS",
@@ -65455,7 +65348,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/microfono-gamer-redragon-blazar-gm300-unidireccional/p?skuId=596"
     }
    ]
@@ -66210,6 +66103,41 @@
    ]
   },
   {
+   "titulo": "Impresora HP Smart Tank 720 WiFi Multifunción",
+   "url": "https://www.diamondcomputacion.com.ar/impresora-multifuncion-hp-smart-tank-720/p",
+   "marca": "HP",
+   "categorias": [
+    "Impresoras",
+    "Sistema continuo"
+   ],
+   "descripcion": "Imprimí apuntes e informes de ambos lados sin dar vuelta las hojas a mano. La HP Smart Tank 720 ofrece impresión a doble faz automática.\n\nHP Smart Tank 720 imprime automáticamente a doble faz con un sistema de tanques recargables.\n\nReúne impresión, copia y escaneo en el mismo equipo. El Wi-Fi permite usarla desde una red local.\n\nMarca HP\n\nModelo Smart Tank 720\n\nTipo de conexión WiFi\n\nTecnología Tanque de tinta\n\nFunciones Impresión, copia y escaneo\n\nDúplex de impresión Automático\n\nConexión Wi-Fi",
+   "caracteristicas": {
+    "stockensucursal": "0",
+    "IVA": "21",
+    "Peso": "6,38 kg"
+   },
+   "precio_desde": 525100.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/157466/72064646_1.jpg?v=638069064384770000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/157467/72064646_2.jpg?v=639168718655630000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/157468/72064646_3.jpg?v=639168718655930000"
+   ],
+   "variantes": [
+    {
+     "sku": "72064646",
+     "opciones": {},
+     "precio": 525100.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 1,
+     "url": "https://www.diamondcomputacion.com.ar/impresora-multifuncion-hp-smart-tank-720/p?skuId=488"
+    }
+   ]
+  },
+  {
    "titulo": "Impresora HP Smart Tank 530 WiFi Multifunción",
    "url": "https://www.diamondcomputacion.com.ar/impresora-multifuncion-hp-smart-tank-530/p",
    "marca": "HP",
@@ -66926,53 +66854,6 @@
      "preorden": false,
      "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/fuente-ds-atx-550w-24-pines/p?skuId=394"
-    }
-   ]
-  },
-  {
-   "titulo": "Monitor Hikvision DS-D5022QE-B 22\" FHD",
-   "url": "https://www.diamondcomputacion.com.ar/monitor-hikvision-dsd5022qeb-22-led-full-hd-60hz-5ms/p",
-   "marca": "Hikvision",
-   "categorias": [
-    "Monitores",
-    "Monitores de Oficina"
-   ],
-   "descripcion": "Trabajá con documentos y mirá videos en el Hikvision DS-D5022QE-B. Tiene una pantalla LED de 22 pulgadas con resolución Full HD.\n\nHikvision DS-D5022QE-B combina una pantalla de 22 pulgadas con resolución Full HD.\n\nLa frecuencia de actualización es de 60 Hz.\n\nMarca Hikvision\n\nModelo DS-D5022QE-B\n\nPulgadas 22 pulgadas\n\nResolución Full HD\n\nPanel LED\n\nTasa de refresco 60 Hz\n\nTiempo de respuesta 5 ms\n\nHDMI 1\n\nMontaje VESA 100 x 100 mm (M4 x 10 mm)",
-   "caracteristicas": {
-    "Tipo": "Plano",
-    "Relación de aspecto": "16:9",
-    "Panel": "LED",
-    "Tiempo de respuesta": "5 ms",
-    "Resolución": "Full HD",
-    "Tasa de refresco": "60 Hz",
-    "Parlantes": "No",
-    "Pulgadas": "22 pulgadas",
-    "IVA": "21%",
-    "HDMI": "1",
-    "VGA": "1",
-    "Jack 3.5mm": "No",
-    "Ethernet": "No",
-    "Montaje VESA": "100 x 100 mm (M4 x 10 mm)"
-   },
-   "precio_desde": 177100.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/156953/502222520_1.jpg?v=638069061773230000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/156954/502222520_4.jpg?v=639168753724600000"
-   ],
-   "variantes": [
-    {
-     "sku": "502222520",
-     "opciones": {
-      "stockensucursal": "0"
-     },
-     "precio": 177100.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 10,
-     "url": "https://www.diamondcomputacion.com.ar/monitor-hikvision-dsd5022qeb-22-led-full-hd-60hz-5ms/p?skuId=385"
     }
    ]
   },
