@@ -1,8 +1,8 @@
 {
  "tienda": "Diamond Computacion",
  "url": "https://www.diamondcomputacion.com.ar",
- "generado": "2026-12-18T23:53:39+00:00",
- "total": 1525,
+ "generado": "2026-12-19T05:24:27+00:00",
+ "total": 1528,
  "productos": [
   {
    "titulo": "Carry Disk Netmak NM-CASEAL 2.5\" SATA",
@@ -933,40 +933,6 @@
    ]
   },
   {
-   "titulo": "Cable SATA",
-   "url": "https://www.diamondcomputacion.com.ar/cable-de-datos-sata/p",
-   "marca": "Genérico",
-   "categorias": [
-    "Conectividad",
-    "Cables"
-   ],
-   "descripcion": "Conectá un disco SATA interno a una placa madre compatible con este cable de datos SATA.\n\nCon Sata podés conectar equipos por SATA.\n\nModelo Sata\n\nConexión SATA",
-   "caracteristicas": {
-    "IVA": "21%"
-   },
-   "precio_desde": 1500.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/158917/3124_1.jpg?v=638170954470830000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/158918/3124_2.jpg?v=639326037742530000"
-   ],
-   "variantes": [
-    {
-     "sku": "3124",
-     "opciones": {
-      "stockensucursal": "0"
-     },
-     "precio": 1500.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 99999,
-     "url": "https://www.diamondcomputacion.com.ar/cable-de-datos-sata/p?skuId=763"
-    }
-   ]
-  },
-  {
    "titulo": "Tablet 10\" Coopers CP20 Pro Android 15 18GB 128GB",
    "url": "https://www.diamondcomputacion.com.ar/tablet-10--coopers-cp20-pro-android-15-18gb-128gb-pink/p",
    "marca": "Coopers",
@@ -1255,7 +1221,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/tinta-alternativa-epson-t544-t504/p?skuId=3131"
     },
     {
@@ -1268,7 +1234,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/tinta-alternativa-epson-t544-t504/p?skuId=3137"
     },
     {
@@ -2271,6 +2237,40 @@
    ]
   },
   {
+   "titulo": "Cable SATA",
+   "url": "https://www.diamondcomputacion.com.ar/cable-de-datos-sata/p",
+   "marca": "Genérico",
+   "categorias": [
+    "Conectividad",
+    "Cables"
+   ],
+   "descripcion": "Conectá un disco SATA interno a una placa madre compatible con este cable de datos SATA.\n\nCon Sata podés conectar equipos por SATA.\n\nModelo Sata\n\nConexión SATA",
+   "caracteristicas": {
+    "IVA": "21%"
+   },
+   "precio_desde": 1500.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/158917/3124_1.jpg?v=638170954470830000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/158918/3124_2.jpg?v=639326037742530000"
+   ],
+   "variantes": [
+    {
+     "sku": "3124",
+     "opciones": {
+      "stockensucursal": "0"
+     },
+     "precio": 1500.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 99999,
+     "url": "https://www.diamondcomputacion.com.ar/cable-de-datos-sata/p?skuId=763"
+    }
+   ]
+  },
+  {
    "titulo": "Auricular Redragon Lamia 2 H320 RGB",
    "url": "https://www.diamondcomputacion.com.ar/auricular-redragon-lamia-2-h320-rgb/p",
    "marca": "Redragon",
@@ -2379,50 +2379,6 @@
    ]
   },
   {
-   "titulo": "Procesador AMD Ryzen 5 5500 4.2 Ghz",
-   "url": "https://www.diamondcomputacion.com.ar/procesador-amd-ryzen-5-5500-42-ghz/p",
-   "marca": "AMD",
-   "categorias": [
-    "Componentes de PC",
-    "Procesadores",
-    "AMD"
-   ],
-   "descripcion": "Armá tu PC con el AMD Ryzen 5 5500 y sus 6 núcleos. Es una base para navegar, trabajar con documentos y alternar entre aplicaciones.\n\nUsa el zócalo AM4 y alcanza hasta 4.2 GHz.\n\nMarca AMD\n\nModelo Ryzen 5 5500\n\nZócalo AM4\n\nCantidad de núcleos 6\n\nVelocidad máxima 4.2 GHz\n\nGráficos integrados No\n\nCooler incluido Si\n\nTDP 65 W",
-   "caracteristicas": {
-    "Modelo": "Ryzen 5 5500",
-    "Velocidad mínima": "3.6 GHz",
-    "Velocidad máxima": "4.2 GHz",
-    "Cantidad de núcleos": "6",
-    "Cooler Stock": "Si",
-    "IVA": "10.5%",
-    "Graficos Integrados": "No",
-    "stockensucursal": "0",
-    "Caché": "16MB",
-    "TDP": "65 W",
-    "Zocalo": "AM4"
-   },
-   "precio_desde": 221500.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/155947/550054000_4.jpg?v=638013505046870000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/155948/550054000_5.jpg?v=639159151158570000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/155944/550054000_1.jpg?v=639159151158570000"
-   ],
-   "variantes": [
-    {
-     "sku": "550054000",
-     "opciones": {},
-     "precio": 221500.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://www.diamondcomputacion.com.ar/procesador-amd-ryzen-5-5500-42-ghz/p?skuId=181"
-    }
-   ]
-  },
-  {
    "titulo": "SSD Kingston A400 SATA",
    "url": "https://www.diamondcomputacion.com.ar/ssd-kingston-a400-sata/p",
    "marca": "Kingston",
@@ -2486,6 +2442,46 @@
      "preorden": false,
      "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/ssd-kingston-a400-sata/p?skuId=34"
+    }
+   ]
+  },
+  {
+   "titulo": "Barra de Sonido GTC SPG-152 USB",
+   "url": "https://www.diamondcomputacion.com.ar/barra-de-sonido-gtc-spg-152-usb/p",
+   "marca": "GTC",
+   "categorias": [
+    "Perifericos",
+    "Parlantes"
+   ],
+   "descripcion": "La GTC SPG-152 concentra el sonido en una barra de 6 W para ubicar bajo el monitor, con audio de 3,5 mm y alimentación USB.\n\nSu formato horizontal deja libres los laterales del monitor y permite organizar el equipo alrededor de una sola unidad de audio.",
+   "caracteristicas": {
+    "Marca": "GTC",
+    "Modelo": "SPG-152",
+    "Conector de alimentación": "USB",
+    "Jack 3.5mm": "Si",
+    "Es inalámbrico": "No",
+    "Potencia de salida": "6 W",
+    "IVA": "21%",
+    "stockensucursal": "0"
+   },
+   "precio_desde": 12800.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/170429/sku3783foto01.png?v=639322493940430000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/170430/sku3783foto02.png?v=639322493943870000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/170431/sku3783foto03.png?v=639322493947600000"
+   ],
+   "variantes": [
+    {
+     "sku": "521524748",
+     "opciones": {},
+     "precio": 12800.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 1,
+     "url": "https://www.diamondcomputacion.com.ar/barra-de-sonido-gtc-spg-152-usb/p?skuId=3783"
     }
    ]
   },
@@ -2566,6 +2562,49 @@
      "preorden": false,
      "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/memoria-ram-8gb-ddr4-3200mhz-aimerican-telekinesis/p?skuId=3646"
+    }
+   ]
+  },
+  {
+   "titulo": "Mouse Pad Raptor Ultra Impermeable L",
+   "url": "https://www.diamondcomputacion.com.ar/mouse-pad-raptor-ultra-impermeable-l/p",
+   "marca": "Raptor",
+   "categorias": [
+    "Perifericos",
+    "Mouse pad"
+   ],
+   "descripcion": "Dale al mouse una superficie propia con el Raptor Ultra Impermeable L. Mide L y está hecho de Base de goma.\n\nLa superficie o estructura usa base de goma.\n\nMarca Raptor\n\nModelo Ultra Impermeable L\n\nTamaño L\n\nMaterial Base de goma\n\nAncho (mm) 300\n\nLargo (mm) 700\n\nEspesor (mm) 3",
+   "caracteristicas": {
+    "Ancho (mm)": "300",
+    "Categoría de tamaño": "L",
+    "Espesor (mm)": "3",
+    "Iluminación": "Sin iluminación",
+    "Largo (mm)": "700",
+    "Marca": "Raptor",
+    "Material": "Base de goma",
+    "Tamaño": "L",
+    "IVA": "21%"
+   },
+   "precio_desde": 10200.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169517/418519_1.png?v=639276850304600000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169518/418519_4.jpg?v=639276850304900000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169519/418519_3.jpg?v=639276850304900000"
+   ],
+   "variantes": [
+    {
+     "sku": "418519",
+     "opciones": {
+      "stockensucursal": "0"
+     },
+     "precio": 10200.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 100,
+     "url": "https://www.diamondcomputacion.com.ar/mouse-pad-raptor-ultra-impermeable-l/p?skuId=3460"
     }
    ]
   },
@@ -2945,52 +2984,6 @@
    ]
   },
   {
-   "titulo": "Monitor MSI MAG 255F X24 25\" 240Hz",
-   "url": "https://www.diamondcomputacion.com.ar/monitor-msi-mag-255f-x24-25-240hz/p",
-   "marca": "MSI",
-   "categorias": [
-    "Monitores",
-    "Monitores Gamer"
-   ],
-   "descripcion": "Seguí movimientos rápidos durante una partida con el MSI MAG 255F X24. Su pantalla llega a 240 Hz en resolución 1920 x 1080.\n\nMSI MAG 255F X24 combina una pantalla de 25 pulgadas con resolución 1920 x 1080.\n\nLa frecuencia de actualización es de 240 Hz.\n\nMarca MSI\n\nModelo MAG 255F X24\n\nPulgadas 25 pulgadas\n\nResolución 1920 x 1080\n\nPanel Rapid IPS\n\nTasa de refresco 240 Hz\n\nTiempo de respuesta 0.5 ms GtG mínimo\n\nHDMI 2\n\nDisplayPort 1",
-   "caracteristicas": {
-    "Tipo": "Plano",
-    "Relación de aspecto": "16:9",
-    "Panel": "Rapid IPS",
-    "Tiempo de respuesta": "0.5 ms GtG mínimo",
-    "Resolución": "1920 x 1080",
-    "Tasa de refresco": "240 Hz",
-    "Tecnologías": "AMD FreeSync Premium",
-    "IVA": "21%",
-    "Pulgadas": "25 pulgadas",
-    "HDMI": "2",
-    "Displayport": "1",
-    "Jack 3.5mm": "1"
-   },
-   "precio_desde": 268200.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169022/MAG-255F-X24_01_1000x1000.png?v=639233529618230000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169023/MAG-255F-X24_03_1000x1000.png?v=639233529618400000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169024/MAG-255F-X24_02_1000x1000.png?v=639233529618530000"
-   ],
-   "variantes": [
-    {
-     "sku": "4711377395052",
-     "opciones": {
-      "stockensucursal": "0"
-     },
-     "precio": 268200.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://www.diamondcomputacion.com.ar/monitor-msi-mag-255f-x24-25-240hz/p?skuId=3242"
-    }
-   ]
-  },
-  {
    "titulo": "Impresora multifunción Epson EcoTank L3350 WiFi",
    "url": "https://www.diamondcomputacion.com.ar/impresora-multifunci-n-epson-ecotank-l3350-wifi/p",
    "marca": "Epson",
@@ -3036,7 +3029,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/impresora-multifunci-n-epson-ecotank-l3350-wifi/p?skuId=3206"
     }
    ]
@@ -3920,7 +3913,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/fuente-lnz-zx-gz/p?skuId=1412"
     },
     {
@@ -4348,7 +4341,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/ssd-hiksemi-wave-sata-2-5/p?skuId=1130"
     },
     {
@@ -4520,81 +4513,6 @@
    ]
   },
   {
-   "titulo": "Tinta HP GT52 / GT53",
-   "url": "https://www.diamondcomputacion.com.ar/tinta-hp-gt52-gt53/p",
-   "marca": "HP",
-   "categorias": [
-    "Insumos Originales",
-    "Tintas Originales"
-   ],
-   "descripcion": "HP GT52 / GT53 agrupa botellas para tanques HP compatibles, con GT53 para tinta negra y GT52 para los colores cian, magenta y amarillo.\n\nLa versión de la botella depende de la opción que elijas.\n\nMarca HP\n\nModelo GT52 / GT53\n\nReferencias GT52 y GT53\n\nOpciones Negro GT53 o color GT52\n\nVariantes\n\nColores · Amarillo, Cian, Magenta, Negro",
-   "caracteristicas": {
-    "IVA": "21%"
-   },
-   "precio_desde": 21200.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/159043/4654346846_1.jpg?v=638175956528500000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/159044/4654346846_2.jpg?v=639149644672470000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/159045/54546545343_1.jpg?v=638175957123300000"
-   ],
-   "variantes": [
-    {
-     "sku": "4654346846",
-     "opciones": {
-      "Color": "Amarillo",
-      "stockensucursal": "0"
-     },
-     "precio": 23500.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 100,
-     "url": "https://www.diamondcomputacion.com.ar/tinta-hp-gt52-gt53/p?skuId=808"
-    },
-    {
-     "sku": "54546545343",
-     "opciones": {
-      "Color": "Cian",
-      "stockensucursal": "0"
-     },
-     "precio": 23100.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 100,
-     "url": "https://www.diamondcomputacion.com.ar/tinta-hp-gt52-gt53/p?skuId=809"
-    },
-    {
-     "sku": "54684313",
-     "opciones": {
-      "Color": "Magenta",
-      "stockensucursal": "0"
-     },
-     "precio": 21200.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 100,
-     "url": "https://www.diamondcomputacion.com.ar/tinta-hp-gt52-gt53/p?skuId=810"
-    },
-    {
-     "sku": "88535245",
-     "opciones": {
-      "Color": "Negro",
-      "stockensucursal": "0"
-     },
-     "precio": 23500.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 100,
-     "url": "https://www.diamondcomputacion.com.ar/tinta-hp-gt52-gt53/p?skuId=811"
-    }
-   ]
-  },
-  {
    "titulo": "Monitor DS MF240A 24\"",
    "url": "https://www.diamondcomputacion.com.ar/monitor-ds-24-mf240a/p",
    "marca": "DS",
@@ -4637,6 +4555,82 @@
      "preorden": false,
      "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/monitor-ds-24-mf240a/p?skuId=710"
+    }
+   ]
+  },
+  {
+   "titulo": "Mouse Gamer Logitech G203 Lightsync",
+   "url": "https://www.diamondcomputacion.com.ar/mouse-gamer-logitech-g203-lightsync/p",
+   "marca": "Logitech",
+   "categorias": [
+    "Perifericos",
+    "Mouse"
+   ],
+   "descripcion": "Tené más controles al alcance de la mano con el Logitech G203 Lightsync. Tiene 6 botones. El sensor ofrece una resolución de 200 - 8000 DPI.\n\nLogitech G203 Lightsync usa un sensor óptico con resolución de 200 - 8000 DPI.\n\nMarca Logitech\n\nModelo G203 Lightsync\n\nTipo de mouse Gamer\n\nSensor Óptico\n\nResolución 200 - 8000 DPI\n\nInalámbrico No\n\nBluetooth No\n\nCantidad de botones 6\n\nForma Diestro\n\nLongitud del cable 2.1 m\n\nVariantes\n\nColores · Negro, Azul, Blanco",
+   "caracteristicas": {
+    "Tipo de mouse": "Gamer",
+    "Inalámbrico": "No",
+    "Bluetooth": "No",
+    "Iluminación": "RGB",
+    "Garantía": "6 meses",
+    "Sensor": "Óptico",
+    "Resolución": "200 - 8000 DPI",
+    "Velocidad": "1000 Hz (1 ms)",
+    "Longitud del cable": "2.1 m",
+    "IVA": "10.5",
+    "Tamaño": "116.6 x 62.15 x 38.2 mm",
+    "Construcción": "Plástico",
+    "Forma": "Diestro",
+    "Cantidad de botones": "6",
+    "Peso": "0,085 kg"
+   },
+   "precio_desde": 35700.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/158497/20341476_1.jpg?v=638162327015870000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/161477/97855155993_1.png?v=638684915402800000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/161478/97855155993_2.png?v=639172339862600000"
+   ],
+   "variantes": [
+    {
+     "sku": "20341476",
+     "opciones": {
+      "Color": "Negro",
+      "stockensucursal": "0"
+     },
+     "precio": 35700.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 100,
+     "url": "https://www.diamondcomputacion.com.ar/mouse-gamer-logitech-g203-lightsync/p?skuId=676"
+    },
+    {
+     "sku": "97855155993",
+     "opciones": {
+      "Color": "Azul",
+      "stockensucursal": "1"
+     },
+     "precio": 39500.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 1,
+     "url": "https://www.diamondcomputacion.com.ar/mouse-gamer-logitech-g203-lightsync/p?skuId=1338"
+    },
+    {
+     "sku": "97855155986",
+     "opciones": {
+      "Color": "Blanco",
+      "stockensucursal": "0"
+     },
+     "precio": 35700.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 100,
+     "url": "https://www.diamondcomputacion.com.ar/mouse-gamer-logitech-g203-lightsync/p?skuId=1939"
     }
    ]
   },
@@ -4766,7 +4760,7 @@
     "Dimensiones": "78 x 109 x 14 mm",
     "IVA": "10.5"
    },
-   "precio_desde": 267500.0,
+   "precio_desde": 262300.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -4794,7 +4788,7 @@
       "Capacidad": "1TB",
       "stockensucursal": "0"
      },
-     "precio": 267500.0,
+     "precio": 262300.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
@@ -9743,46 +9737,6 @@
      "preorden": false,
      "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/mouse-inalambrico-gtc-mig-125/p?skuId=3784"
-    }
-   ]
-  },
-  {
-   "titulo": "Barra de Sonido GTC SPG-152 USB",
-   "url": "https://www.diamondcomputacion.com.ar/barra-de-sonido-gtc-spg-152-usb/p",
-   "marca": "GTC",
-   "categorias": [
-    "Perifericos",
-    "Parlantes"
-   ],
-   "descripcion": "La GTC SPG-152 concentra el sonido en una barra de 6 W para ubicar bajo el monitor, con audio de 3,5 mm y alimentación USB.\n\nSu formato horizontal deja libres los laterales del monitor y permite organizar el equipo alrededor de una sola unidad de audio.",
-   "caracteristicas": {
-    "Marca": "GTC",
-    "Modelo": "SPG-152",
-    "Conector de alimentación": "USB",
-    "Jack 3.5mm": "Si",
-    "Es inalámbrico": "No",
-    "Potencia de salida": "6 W",
-    "IVA": "21%",
-    "stockensucursal": "0"
-   },
-   "precio_desde": 12800.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/170429/sku3783foto01.png?v=639322493940430000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/170430/sku3783foto02.png?v=639322493943870000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/170431/sku3783foto03.png?v=639322493947600000"
-   ],
-   "variantes": [
-    {
-     "sku": "521524748",
-     "opciones": {},
-     "precio": 12800.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://www.diamondcomputacion.com.ar/barra-de-sonido-gtc-spg-152-usb/p?skuId=3783"
     }
    ]
   },
@@ -15601,7 +15555,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/monitor-samsung-ls22f320galxzb-22/p?skuId=3498"
     }
    ]
@@ -16772,49 +16726,6 @@
      "preorden": false,
      "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/pendrive-adata-uv240/p?skuId=3618"
-    }
-   ]
-  },
-  {
-   "titulo": "Mouse Pad Raptor Ultra Impermeable L",
-   "url": "https://www.diamondcomputacion.com.ar/mouse-pad-raptor-ultra-impermeable-l/p",
-   "marca": "Raptor",
-   "categorias": [
-    "Perifericos",
-    "Mouse pad"
-   ],
-   "descripcion": "Dale al mouse una superficie propia con el Raptor Ultra Impermeable L. Mide L y está hecho de Base de goma.\n\nLa superficie o estructura usa base de goma.\n\nMarca Raptor\n\nModelo Ultra Impermeable L\n\nTamaño L\n\nMaterial Base de goma\n\nAncho (mm) 300\n\nLargo (mm) 700\n\nEspesor (mm) 3",
-   "caracteristicas": {
-    "Ancho (mm)": "300",
-    "Categoría de tamaño": "L",
-    "Espesor (mm)": "3",
-    "Iluminación": "Sin iluminación",
-    "Largo (mm)": "700",
-    "Marca": "Raptor",
-    "Material": "Base de goma",
-    "Tamaño": "L",
-    "IVA": "21%"
-   },
-   "precio_desde": 10200.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169517/418519_1.png?v=639276850304600000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169518/418519_4.jpg?v=639276850304900000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169519/418519_3.jpg?v=639276850304900000"
-   ],
-   "variantes": [
-    {
-     "sku": "418519",
-     "opciones": {
-      "stockensucursal": "0"
-     },
-     "precio": 10200.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 100,
-     "url": "https://www.diamondcomputacion.com.ar/mouse-pad-raptor-ultra-impermeable-l/p?skuId=3460"
     }
    ]
   },
@@ -18996,52 +18907,6 @@
      "preorden": false,
      "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/fuente-msi-a550bn-550w-80-bronze/p?skuId=3395"
-    }
-   ]
-  },
-  {
-   "titulo": "Gabinete Sentey 6100-SF White H10 con Cooler Fix RGB",
-   "url": "https://www.diamondcomputacion.com.ar/gabinete-sentey-6100-sf-white-h10-con-cooler-fix-rgb/p",
-   "marca": "Sentey",
-   "categorias": [
-    "Componentes de PC",
-    "Gabinetes"
-   ],
-   "descripcion": "Armá tu PC en el Sentey 6100-SF. El gabinete admite placas madre Micro ATX / Mini ITX.\n\nAdmite placas de video de hasta 305 mm y disipadores de hasta 160 mm. El gabinete incluye puertos 1 USB 3.0; 2 USB 2.0; HD Audio.\n\nMarca Sentey\n\nModelo 6100-SF\n\nFormato de placa madre admitido Micro ATX / Mini ITX\n\nLargo máximo de placa de video 305 mm\n\nAltura máxima de disipador 160 mm\n\nPuertos del gabinete 1 USB 3.0; 2 USB 2.0; HD Audio\n\nRadiadores compatibles Superior: 240 mm\n\nFuente incluida No",
-   "caracteristicas": {
-    "Color": "Blanco",
-    "Puertos de expansión": "4",
-    "Material": "Acero SPCC / Vidrio templado",
-    "Dimensiones": "310 x 195 x 410 mm (L x An x Al)",
-    "IVA": "10.5%",
-    "Tamaño de mother": "Micro ATX / Mini ITX",
-    "Espacio de GPU": "305 mm",
-    "Espacio de CPU": "160 mm",
-    "Cooler de aire": "120 mm RGB fijo",
-    "Refrigeración Liquida": "Superior: 240 mm",
-    "Fuente": "No",
-    "Bahía 3.5\"": "1",
-    "Bahía 2.5\"": "1 / 2 (sin unidad de 3.5 pulgadas)",
-    "Puertos I/O": "1 USB 3.0; 2 USB 2.0; HD Audio"
-   },
-   "precio_desde": 40500.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169381/6100454510_1.png?v=639268178554800000"
-   ],
-   "variantes": [
-    {
-     "sku": "6100454510",
-     "opciones": {
-      "stockensucursal": "0"
-     },
-     "precio": 40500.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://www.diamondcomputacion.com.ar/gabinete-sentey-6100-sf-white-h10-con-cooler-fix-rgb/p?skuId=3394"
     }
    ]
   },
@@ -22900,6 +22765,52 @@
    ]
   },
   {
+   "titulo": "Monitor MSI MAG 255F X24 25\" 240Hz",
+   "url": "https://www.diamondcomputacion.com.ar/monitor-msi-mag-255f-x24-25-240hz/p",
+   "marca": "MSI",
+   "categorias": [
+    "Monitores",
+    "Monitores Gamer"
+   ],
+   "descripcion": "Seguí movimientos rápidos durante una partida con el MSI MAG 255F X24. Su pantalla llega a 240 Hz en resolución 1920 x 1080.\n\nMSI MAG 255F X24 combina una pantalla de 25 pulgadas con resolución 1920 x 1080.\n\nLa frecuencia de actualización es de 240 Hz.\n\nMarca MSI\n\nModelo MAG 255F X24\n\nPulgadas 25 pulgadas\n\nResolución 1920 x 1080\n\nPanel Rapid IPS\n\nTasa de refresco 240 Hz\n\nTiempo de respuesta 0.5 ms GtG mínimo\n\nHDMI 2\n\nDisplayPort 1",
+   "caracteristicas": {
+    "Tipo": "Plano",
+    "Relación de aspecto": "16:9",
+    "Panel": "Rapid IPS",
+    "Tiempo de respuesta": "0.5 ms GtG mínimo",
+    "Resolución": "1920 x 1080",
+    "Tasa de refresco": "240 Hz",
+    "Tecnologías": "AMD FreeSync Premium",
+    "IVA": "21%",
+    "Pulgadas": "25 pulgadas",
+    "HDMI": "2",
+    "Displayport": "1",
+    "Jack 3.5mm": "1"
+   },
+   "precio_desde": 268200.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169022/MAG-255F-X24_01_1000x1000.png?v=639233529618230000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169023/MAG-255F-X24_03_1000x1000.png?v=639233529618400000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169024/MAG-255F-X24_02_1000x1000.png?v=639233529618530000"
+   ],
+   "variantes": [
+    {
+     "sku": "4711377395052",
+     "opciones": {
+      "stockensucursal": "0"
+     },
+     "precio": 268200.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 1,
+     "url": "https://www.diamondcomputacion.com.ar/monitor-msi-mag-255f-x24-25-240hz/p?skuId=3242"
+    }
+   ]
+  },
+  {
    "titulo": "Impresora HP LaserJet M236SDW Multifunción",
    "url": "https://www.diamondcomputacion.com.ar/impresora-hp-laserjet-m236sdw-multifuncion/p",
    "marca": "HP",
@@ -23810,6 +23721,58 @@
      "preorden": false,
      "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/lector-de-c-digo-de-barras-l-ser-inal-mbrico-netmak-nm-lc502/p?skuId=3200"
+    }
+   ]
+  },
+  {
+   "titulo": "Impresora Epson EcoTank L4360 WiFi Sistema Continuo",
+   "url": "https://www.diamondcomputacion.com.ar/impresora-epson-ecotank-l4360-wifi-sistema-continuo/p",
+   "marca": "Epson",
+   "categorias": [
+    "Impresoras",
+    "Sistema continuo"
+   ],
+   "descripcion": "Epson EcoTank L4360 WiFi Sistema Continuo imprime mediante tecnología inyección de tinta micropiezo® de 4 colores (cmyk), con tecnología de inyección bajo demanda y cabezal de impresión precisioncore® 1s.\n\nLa conexión Wi-Fi permite enviar trabajos de impresión de forma inalámbrica.\n\nMarca Epson\n\nModelo EcoTank L4360 WiFi Sistema Continuo\n\nTecnología Inyección de tinta MicroPiezo® de 4 colores (CMYK), con tecnología de inyección bajo demanda y cabezal de impresión PrecisionCore® 1S\n\nVelocidad ISO 15,0 ISO ppm (negro), 8,0 ISO ppm (color), 11 ISO (negro), 5,5 ISO cpm (color)\n\nConexión WiFi",
+   "caracteristicas": {
+    "Tecnología": "Inyección de tinta MicroPiezo® de 4 colores (CMYK), con tecnología de inyección bajo demanda y cabezal de impresión PrecisionCore® 1S",
+    "Resolución": "4800 x 1200 (Maxima)",
+    "Velocidad ISO": "15,0 ISO ppm (negro), 8,0 ISO ppm (color)",
+    "stockensucursal": "0",
+    "IVA": "21%",
+    "Sistemas": "Windows® 11 (64-bit), Windows 10 (64-bit), Windows 8, 8.1 (32-bit, 64-bit), Windows 7 (32-bit, 64-bit), Mac® OS X®¹¹ 10.9.5 – macOS®¹² 14.x, ChromeOS",
+    "Dimensiones": "375 x 580 x 265 mm",
+    "Peso": "5,2 kg",
+    "País": "Filipinas",
+    "Tamaño maximo": "8.5\" x 11\"",
+    "Tipo": "Cama plana / sensor CIS color",
+    "Resolución Óptica": "2400 dpi",
+    "Profundidad bit de color": "Entrada: 48 bits / salida: 24 bits (RGB total)",
+    "Tamaños": "88.9 x 127 mm, 101.6 x 152.4 mm, 127 x 177.8 mm, 203.2 x 254 mm, 215.9 x 279.4 mm, 215.9 x 355.6 mm, A4, A6, media carta, legal, ejecutivo",
+    "Tamaño Máximo": "215.9 x 355.6 mm",
+    "Tipos": "Papel Normal, Blanco Brillante, Papel Fotográfico Brillante, Papel Fotográfico Premium Brillante, Papel Fotográfico Premium Semi-Brillante, Papel Fotográfico Ultra Premium Brillante, Papel para Presentaciones Mate, Papel Premium para Presentaciones Mate, Papel Premium para Presentaciones Mate a Doble Cara, Sobre",
+    "Capacidad": "Alimentación Trasera: 100 hojas de papel normal, 20 hojas de papel fotográfico, 10 sobres",
+    "Voltaje Nominal": "AC 100 V – 240 V",
+    "Frecuencia Nominal": "50 Hz – 60 Hz",
+    "Consumo de Energía": "Aprox. 13 W ISO 24712 (impresión de copia independiente), Aprox. 0.1 W (apagada)"
+   },
+   "precio_desde": 681400.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/168886/198390000981_1.jpg?v=639209348607030000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/168887/198390000981_2.jpg?v=639209348607200000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/168888/198390000981_3.jpg?v=639209348607370000"
+   ],
+   "variantes": [
+    {
+     "sku": "198390000981",
+     "opciones": {},
+     "precio": 681400.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 10,
+     "url": "https://www.diamondcomputacion.com.ar/impresora-epson-ecotank-l4360-wifi-sistema-continuo/p?skuId=3199"
     }
    ]
   },
@@ -24776,6 +24739,74 @@
    ]
   },
   {
+   "titulo": "Notebook Gfast Ryzen 8GB 240GB SSD 15.6\"",
+   "url": "https://www.diamondcomputacion.com.ar/notebook-gfast-ryzen-8gb-240gb-ssd-15-6/p",
+   "marca": "Gfast",
+   "categorias": [
+    "Notebooks",
+    "AMD"
+   ],
+   "descripcion": "Notebook Gfast se ofrece en las configuraciones de procesador, memoria o almacenamiento detalladas en las opciones.\n\nLa configuración incluye una pantalla de 15.6 pulgadas.\n\nMarca Gfast\n\nTamaño 15.6 pulgadas\n\nVariantes\n\nRyzen 7 5825U\n\nRyzen 3 3200U\n\nRyzen 5 3500U",
+   "caracteristicas": {
+    "Tamaño": "15.6 pulgadas",
+    "IVA": "10.5%",
+    "Capacidad SSD": "240GB",
+    "Capacidad": "8GB",
+    "Tipo": "DDR4",
+    "Marca Procesador": "AMD",
+    "Integrados": "Sí"
+   },
+   "precio_desde": 871200.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/168642/756058670886_1.png?v=639199148168100000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/168644/756058670473_1.jpg?v=639199156594400000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/168641/756058670879_1.png?v=639199141054700000"
+   ],
+   "variantes": [
+    {
+     "sku": "756058670886",
+     "opciones": {
+      "Procesador": "Ryzen 7 5825U",
+      "stockensucursal": "0"
+     },
+     "precio": 1261400.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 10,
+     "url": "https://www.diamondcomputacion.com.ar/notebook-gfast-ryzen-8gb-240gb-ssd-15-6/p?skuId=3148"
+    },
+    {
+     "sku": "756058670473",
+     "opciones": {
+      "Procesador": "Ryzen 3 3200U",
+      "stockensucursal": "0"
+     },
+     "precio": 871200.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 10,
+     "url": "https://www.diamondcomputacion.com.ar/notebook-gfast-ryzen-8gb-240gb-ssd-15-6/p?skuId=3152"
+    },
+    {
+     "sku": "756058670879",
+     "opciones": {
+      "Procesador": "Ryzen 5 3500U",
+      "stockensucursal": "0"
+     },
+     "precio": 896400.0,
+     "precio_anterior": null,
+     "disponible": false,
+     "preorden": false,
+     "stock": 0,
+     "url": "https://www.diamondcomputacion.com.ar/notebook-gfast-ryzen-8gb-240gb-ssd-15-6/p?skuId=3156"
+    }
+   ]
+  },
+  {
    "titulo": "Armado",
    "url": "https://www.diamondcomputacion.com.ar/armado-1/p",
    "marca": "Genérico",
@@ -24995,7 +25026,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/pila-recargable-aa-2700mah-noga-x2/p?skuId=3133"
     }
    ]
@@ -27615,7 +27646,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/camara-ip-cloud-tp-link-tapo-c510w-2k-mov-remoto/p?skuId=3017"
     }
    ]
@@ -28643,7 +28674,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 99999,
      "url": "https://www.diamondcomputacion.com.ar/pila-2032-netmak-x5/p?skuId=2964"
     }
    ]
@@ -28661,7 +28692,7 @@
    "caracteristicas": {
     "IVA": "21%"
    },
-   "precio_desde": 9700.0,
+   "precio_desde": 9900.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -28687,13 +28718,13 @@
      "sku": "798302108561",
      "opciones": {
       "Color": "Negro",
-      "stockensucursal": "1"
+      "stockensucursal": "0"
      },
-     "precio": 9700.0,
+     "precio": 20678.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 99999,
      "url": "https://www.diamondcomputacion.com.ar/protector-de-voltaje-forza-fvp-1202-900j-1800w/p?skuId=2963"
     }
    ]
@@ -34019,7 +34050,7 @@
     "IVA": "21%",
     "stockensucursal": "0"
    },
-   "precio_desde": 6600.0,
+   "precio_desde": 6400.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -34031,11 +34062,11 @@
     {
      "sku": "742832292078",
      "opciones": {},
-     "precio": 6600.0,
+     "precio": 6400.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/adaptador-hdmi-a-vga-con-audio-kelyx-kl-cbl-hdtv-vga/p?skuId=2670"
     }
    ]
@@ -35328,7 +35359,7 @@
    "caracteristicas": {
     "IVA": "10.5%"
    },
-   "precio_desde": 26500.0,
+   "precio_desde": 26700.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -35354,13 +35385,13 @@
      "sku": "889296597148",
      "opciones": {
       "Color": "Negro",
-      "stockensucursal": "1"
+      "stockensucursal": "0"
      },
-     "precio": 26500.0,
+     "precio": 27952.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 99999,
      "url": "https://www.diamondcomputacion.com.ar/cartucho-hp-664/p?skuId=3163"
     }
    ]
@@ -42914,7 +42945,7 @@
     "Garantia": "5 años con el fabricante",
     "IVA": "10.5%"
    },
-   "precio_desde": 56600.0,
+   "precio_desde": 55500.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -42929,7 +42960,7 @@
       "Capacidad": "128GB",
       "stockensucursal": "0"
      },
-     "precio": 56600.0,
+     "precio": 55500.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
@@ -43232,11 +43263,11 @@
       "Capacidad": "128GB",
       "stockensucursal": "0"
      },
-     "precio": 40319.0,
+     "precio": 36000.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 99999,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/pendrive-kingston-exodia-s-dtxs/p?skuId=2246"
     },
     {
@@ -46781,7 +46812,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 99999,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/gabinete-sentey-tm50-kit-cfuente-lnz-fb600-lx/p?skuId=2039"
     }
    ]
@@ -46921,7 +46952,7 @@
     "VGA": "1",
     "Montaje VESA": "75 x 75 mm (M4 x 10 mm)"
    },
-   "precio_desde": 149600.0,
+   "precio_desde": 144000.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -46934,11 +46965,11 @@
      "opciones": {
       "stockensucursal": "0"
      },
-     "precio": 149600.0,
+     "precio": 144000.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/monitor-19-lg-19m38l-b-hd-hdmi/p?skuId=2032"
     }
    ]
@@ -48178,6 +48209,64 @@
    ]
   },
   {
+   "titulo": "Fuente Gigabyte 850W GP-UD850GM PG5 80+ Gold",
+   "url": "https://www.diamondcomputacion.com.ar/fuente-gigabyte-850w-80-plus-gold-gp-ud850gm-pg5/p",
+   "marca": "Gigabyte",
+   "categorias": [
+    "Componentes de PC",
+    "Fuentes"
+   ],
+   "descripcion": "Gigabyte GP-UD850GM PG5 80+ Gold es una fuente de alimentación de 850 W para PC de escritorio.\n\nCuenta con certificación 80 PLUS Gold. Sus conectores incluyen 1× 24-pin ATX, 2× 8-pin CPU, 4× 6+2-pin PCI-E, 1× 16-pin PCIe 5.0, 8× SATA, 3× Molex.\n\nMarca Gigabyte\n\nModelo GP-UD850GM PG5 80+ Gold\n\nPotencia 850 W\n\nCertificación 80 PLUS Gold\n\nVersión ATX ATX v2.31\n\nConectores 1× 24-pin ATX, 2× 8-pin CPU, 4× 6+2-pin PCI-E, 1× 16-pin PCIe 5.0, 8× SATA, 3× Molex\n\nProtecciones OVP, OPP, SCP, OCP, UVP, OTP\n\nTamaño del ventilador 120 mm\n\nVariantes\n\nColores · Blanco, Negro",
+   "caracteristicas": {
+    "Watts": "850 W",
+    "Certificación": "80 PLUS Gold",
+    "Atx Versión": "ATX v2.31",
+    "Dimensiones": "150 x 140 x 86 mm",
+    "IVA": "21",
+    "Tamaño del ventilador": "120 mm",
+    "Salida máxima": "850W",
+    "Protecciones": "OVP, OPP, SCP, OCP, UVP, OTP",
+    "Regulaciones": "Cumple con estándares Intel ATX",
+    "Conectores": "1× 24-pin ATX, 2× 8-pin CPU, 4× 6+2-pin PCI-E, 1× 16-pin PCIe 5.0, 8× SATA, 3× Molex"
+   },
+   "precio_desde": 209300.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/161665/UD850GM-PG5W-07.png.png?v=639168697339000000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/161666/UD850GM-PG5W-04.png.png?v=639168697339000000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/161667/UD850GM-PG5W-05.png.png?v=639168697339170000"
+   ],
+   "variantes": [
+    {
+     "sku": "4719331553494",
+     "opciones": {
+      "Color": "Blanco",
+      "stockensucursal": "0"
+     },
+     "precio": 222800.0,
+     "precio_anterior": null,
+     "disponible": false,
+     "preorden": false,
+     "stock": 0,
+     "url": "https://www.diamondcomputacion.com.ar/fuente-gigabyte-850w-80-plus-gold-gp-ud850gm-pg5/p?skuId=1390"
+    },
+    {
+     "sku": "4719331553197",
+     "opciones": {
+      "Color": "Negro",
+      "stockensucursal": "0"
+     },
+     "precio": 209300.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 100,
+     "url": "https://www.diamondcomputacion.com.ar/fuente-gigabyte-850w-80-plus-gold-gp-ud850gm-pg5/p?skuId=1986"
+    }
+   ]
+  },
+  {
    "titulo": "Mouse Pad Raptor Ultra Glide L 450x400x3mm",
    "url": "https://www.diamondcomputacion.com.ar/pad-mouse-raptor-ultra-glide-l/p",
    "marca": "Raptor",
@@ -48384,7 +48473,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/mouse-raptor-storm-grip-9-botones-8000dpi/p?skuId=1980"
     },
     {
@@ -52949,7 +53038,7 @@
     "Slots RAM": "2",
     "IVA": "10.5%"
    },
-   "precio_desde": 133800.0,
+   "precio_desde": 142800.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -52964,7 +53053,7 @@
       "Tipo de memoria": "DDR4",
       "stockensucursal": "0"
      },
-     "precio": 133800.0,
+     "precio": 145800.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
@@ -57636,6 +57725,58 @@
    ]
   },
   {
+   "titulo": "Teclado Redragon Horus Mini Pro K632 Mecánico Inalámbrico RGB Black",
+   "url": "https://www.diamondcomputacion.com.ar/teclado-gamer-redragon-horus-mini-pro-k632-rgb-wireless-black/p",
+   "marca": "Redragon",
+   "categorias": [
+    "Perifericos",
+    "Teclados"
+   ],
+   "descripcion": "Dejá más espacio para mover el mouse con el Redragon Horus Mini Pro K632 Mecánico. Su formato 60% ocupa menos que un teclado completo y usa switches Redragon Red Ultra low profile.\n\nTiene formato 60%, distribución en inglés, conexión USB.\n\nMarca Redragon\n\nModelo Horus Mini Pro K632 Mecánico\n\nTipo de teclado Mecánico\n\nTamaño 60%\n\nIdioma Inglés\n\nTipo de switch Redragon Red Ultra low profile\n\nTipo de conector USB\n\nInalámbrico Sí\n\nColor de la retroiluminación RGB\n\nCompatibilidad Windows XP / Vista / 7 / 8 / 8.1 / 10 / 11",
+   "caracteristicas": {
+    "Garantía": "2 Años",
+    "Compatibilidad": "Windows XP / Vista / 7 / 8 / 8.1 / 10 / 11",
+    "Tipo de switch": "Redragon Red Ultra low profile",
+    "Operación": "Lineal",
+    "Fuerza": "45 g",
+    "IVA": "10.5%",
+    "Inalámbrico": "Sí",
+    "Color del teclado": "Negro",
+    "Color de la retroiluminación": "RGB",
+    "Tipo de conector": "USB",
+    "Peso": "0,377 kg",
+    "Dimensiones": "296 x 127 x 24 mm",
+    "Tipo de teclado": "Mecánico",
+    "Idioma": "Inglés",
+    "Tamaño": "60%",
+    "Reposa muñecas": "No",
+    "Resistente a salpicaduras": "Sí",
+    "Antighosting": "Sí"
+   },
+   "precio_desde": 100100.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/161338/6950376717481_1.jpg?v=638653753866600000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/161339/6950376717481_2.jpg?v=639172950808600000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/161340/6950376717481_3.jpg?v=639172950808600000"
+   ],
+   "variantes": [
+    {
+     "sku": "6950376717481",
+     "opciones": {
+      "stockensucursal": "0"
+     },
+     "precio": 100100.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 10,
+     "url": "https://www.diamondcomputacion.com.ar/teclado-gamer-redragon-horus-mini-pro-k632-rgb-wireless-black/p?skuId=1296"
+    }
+   ]
+  },
+  {
    "titulo": "Teclado Redragon Horus K618 Mecánico Inalámbrico RGB White",
    "url": "https://www.diamondcomputacion.com.ar/teclado-gamer-redragon-horus-k618-rgb-wireless-white/p",
    "marca": "Redragon",
@@ -60010,7 +60151,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/toner-alternativo-hp-58a-cf258a-con-chip/p?skuId=1088"
     }
    ]
@@ -62719,6 +62860,81 @@
    ]
   },
   {
+   "titulo": "Tinta HP GT52 / GT53",
+   "url": "https://www.diamondcomputacion.com.ar/tinta-hp-gt52-gt53/p",
+   "marca": "HP",
+   "categorias": [
+    "Insumos Originales",
+    "Tintas Originales"
+   ],
+   "descripcion": "HP GT52 / GT53 agrupa botellas para tanques HP compatibles, con GT53 para tinta negra y GT52 para los colores cian, magenta y amarillo.\n\nLa versión de la botella depende de la opción que elijas.\n\nMarca HP\n\nModelo GT52 / GT53\n\nReferencias GT52 y GT53\n\nOpciones Negro GT53 o color GT52\n\nVariantes\n\nColores · Amarillo, Cian, Magenta, Negro",
+   "caracteristicas": {
+    "IVA": "21%"
+   },
+   "precio_desde": 21200.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/159043/4654346846_1.jpg?v=638175956528500000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/159044/4654346846_2.jpg?v=639149644672470000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/159045/54546545343_1.jpg?v=638175957123300000"
+   ],
+   "variantes": [
+    {
+     "sku": "4654346846",
+     "opciones": {
+      "Color": "Amarillo",
+      "stockensucursal": "0"
+     },
+     "precio": 23500.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 100,
+     "url": "https://www.diamondcomputacion.com.ar/tinta-hp-gt52-gt53/p?skuId=808"
+    },
+    {
+     "sku": "54546545343",
+     "opciones": {
+      "Color": "Cian",
+      "stockensucursal": "0"
+     },
+     "precio": 23100.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 100,
+     "url": "https://www.diamondcomputacion.com.ar/tinta-hp-gt52-gt53/p?skuId=809"
+    },
+    {
+     "sku": "54684313",
+     "opciones": {
+      "Color": "Magenta",
+      "stockensucursal": "0"
+     },
+     "precio": 21200.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 100,
+     "url": "https://www.diamondcomputacion.com.ar/tinta-hp-gt52-gt53/p?skuId=810"
+    },
+    {
+     "sku": "88535245",
+     "opciones": {
+      "Color": "Negro",
+      "stockensucursal": "0"
+     },
+     "precio": 23500.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 100,
+     "url": "https://www.diamondcomputacion.com.ar/tinta-hp-gt52-gt53/p?skuId=811"
+    }
+   ]
+  },
+  {
    "titulo": "Tinta Epson T673",
    "url": "https://www.diamondcomputacion.com.ar/tinta-epson-t673/p",
    "marca": "Epson",
@@ -62863,7 +63079,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/tinta-epson-664/p?skuId=799"
     },
     {
@@ -62889,7 +63105,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/tinta-epson-664/p?skuId=801"
     }
    ]
@@ -63117,7 +63333,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/tinta-alternativa-epson-t664-t673/p?skuId=780"
     },
     {
@@ -64488,82 +64704,6 @@
      "preorden": false,
      "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/router-wifi-tp-link-tl-wr841hp/p?skuId=684"
-    }
-   ]
-  },
-  {
-   "titulo": "Mouse Gamer Logitech G203 Lightsync",
-   "url": "https://www.diamondcomputacion.com.ar/mouse-gamer-logitech-g203-lightsync/p",
-   "marca": "Logitech",
-   "categorias": [
-    "Perifericos",
-    "Mouse"
-   ],
-   "descripcion": "Tené más controles al alcance de la mano con el Logitech G203 Lightsync. Tiene 6 botones. El sensor ofrece una resolución de 200 - 8000 DPI.\n\nLogitech G203 Lightsync usa un sensor óptico con resolución de 200 - 8000 DPI.\n\nMarca Logitech\n\nModelo G203 Lightsync\n\nTipo de mouse Gamer\n\nSensor Óptico\n\nResolución 200 - 8000 DPI\n\nInalámbrico No\n\nBluetooth No\n\nCantidad de botones 6\n\nForma Diestro\n\nLongitud del cable 2.1 m\n\nVariantes\n\nColores · Negro, Azul, Blanco",
-   "caracteristicas": {
-    "Tipo de mouse": "Gamer",
-    "Inalámbrico": "No",
-    "Bluetooth": "No",
-    "Iluminación": "RGB",
-    "Garantía": "6 meses",
-    "Sensor": "Óptico",
-    "Resolución": "200 - 8000 DPI",
-    "Velocidad": "1000 Hz (1 ms)",
-    "Longitud del cable": "2.1 m",
-    "IVA": "10.5",
-    "Tamaño": "116.6 x 62.15 x 38.2 mm",
-    "Construcción": "Plástico",
-    "Forma": "Diestro",
-    "Cantidad de botones": "6",
-    "Peso": "0,085 kg"
-   },
-   "precio_desde": 35700.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/158497/20341476_1.jpg?v=638162327015870000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/161477/97855155993_1.png?v=638684915402800000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/161478/97855155993_2.png?v=639172339862600000"
-   ],
-   "variantes": [
-    {
-     "sku": "20341476",
-     "opciones": {
-      "Color": "Negro",
-      "stockensucursal": "0"
-     },
-     "precio": 35700.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 100,
-     "url": "https://www.diamondcomputacion.com.ar/mouse-gamer-logitech-g203-lightsync/p?skuId=676"
-    },
-    {
-     "sku": "97855155993",
-     "opciones": {
-      "Color": "Azul",
-      "stockensucursal": "1"
-     },
-     "precio": 39500.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://www.diamondcomputacion.com.ar/mouse-gamer-logitech-g203-lightsync/p?skuId=1338"
-    },
-    {
-     "sku": "97855155986",
-     "opciones": {
-      "Color": "Blanco",
-      "stockensucursal": "0"
-     },
-     "precio": 35700.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 100,
-     "url": "https://www.diamondcomputacion.com.ar/mouse-gamer-logitech-g203-lightsync/p?skuId=1939"
     }
    ]
   },
@@ -67942,6 +68082,50 @@
      "preorden": false,
      "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/procesador-amd-ryzen-7-5700g/p?skuId=188"
+    }
+   ]
+  },
+  {
+   "titulo": "Procesador AMD Ryzen 5 5500 4.2 Ghz",
+   "url": "https://www.diamondcomputacion.com.ar/procesador-amd-ryzen-5-5500-42-ghz/p",
+   "marca": "AMD",
+   "categorias": [
+    "Componentes de PC",
+    "Procesadores",
+    "AMD"
+   ],
+   "descripcion": "Armá tu PC con el AMD Ryzen 5 5500 y sus 6 núcleos. Es una base para navegar, trabajar con documentos y alternar entre aplicaciones.\n\nUsa el zócalo AM4 y alcanza hasta 4.2 GHz.\n\nMarca AMD\n\nModelo Ryzen 5 5500\n\nZócalo AM4\n\nCantidad de núcleos 6\n\nVelocidad máxima 4.2 GHz\n\nGráficos integrados No\n\nCooler incluido Si\n\nTDP 65 W",
+   "caracteristicas": {
+    "Modelo": "Ryzen 5 5500",
+    "Velocidad mínima": "3.6 GHz",
+    "Velocidad máxima": "4.2 GHz",
+    "Cantidad de núcleos": "6",
+    "Cooler Stock": "Si",
+    "IVA": "10.5%",
+    "Graficos Integrados": "No",
+    "stockensucursal": "0",
+    "Caché": "16MB",
+    "TDP": "65 W",
+    "Zocalo": "AM4"
+   },
+   "precio_desde": 221500.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/155947/550054000_4.jpg?v=638013505046870000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/155948/550054000_5.jpg?v=639159151158570000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/155944/550054000_1.jpg?v=639159151158570000"
+   ],
+   "variantes": [
+    {
+     "sku": "550054000",
+     "opciones": {},
+     "precio": 221500.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 1,
+     "url": "https://www.diamondcomputacion.com.ar/procesador-amd-ryzen-5-5500-42-ghz/p?skuId=181"
     }
    ]
   },
