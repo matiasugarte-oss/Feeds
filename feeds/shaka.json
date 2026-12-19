@@ -1,7 +1,7 @@
 {
  "tienda": "Shaka Cmmnty",
  "url": "https://sh-aka.com.ar",
- "generado": "2026-12-19T10:51:39+00:00",
+ "generado": "2026-12-19T15:58:36+00:00",
  "total": 550,
  "productos": [
   {
@@ -1088,9 +1088,7 @@
    "variantes": [
     {
      "sku": "",
-     "opciones": {
-      "Talle": "1"
-     },
+     "opciones": {},
      "precio": 90000.0,
      "precio_anterior": null,
      "disponible": true,
@@ -1100,9 +1098,7 @@
     },
     {
      "sku": "",
-     "opciones": {
-      "Talle": "2"
-     },
+     "opciones": {},
      "precio": 90000.0,
      "precio_anterior": null,
      "disponible": false,
@@ -1630,9 +1626,7 @@
    "variantes": [
     {
      "sku": "654",
-     "opciones": {
-      "Talle": "TALLE UNICO"
-     },
+     "opciones": {},
      "precio": 12000.0,
      "precio_anterior": null,
      "disponible": false,
@@ -5993,9 +5987,7 @@
    "variantes": [
     {
      "sku": "",
-     "opciones": {
-      "Talle": "S"
-     },
+     "opciones": {},
      "precio": 17500.0,
      "precio_anterior": 35000.0,
      "disponible": false,
@@ -6005,9 +5997,7 @@
     },
     {
      "sku": "371",
-     "opciones": {
-      "Talle": "M"
-     },
+     "opciones": {},
      "precio": 17500.0,
      "precio_anterior": 35000.0,
      "disponible": false,
@@ -6017,9 +6007,7 @@
     },
     {
      "sku": "372",
-     "opciones": {
-      "Talle": "L"
-     },
+     "opciones": {},
      "precio": 17500.0,
      "precio_anterior": 35000.0,
      "disponible": false,
@@ -15399,7 +15387,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 4,
+     "stock": 3,
      "url": "https://sh-aka.com.ar/productos/3-cap-negro-y-amarillo/"
     }
    ]
@@ -28142,9 +28130,9 @@
      },
      "precio": 150000.0,
      "precio_anterior": null,
-     "disponible": true,
+     "disponible": false,
      "preorden": false,
-     "stock": 1,
+     "stock": 0,
      "url": "https://sh-aka.com.ar/productos/costa-rica-knit-1ym6e/?variant=1496274464"
     },
     {
@@ -29883,9 +29871,7 @@
    "variantes": [
     {
      "sku": "",
-     "opciones": {
-      "Talle": "1"
-     },
+     "opciones": {},
      "precio": 90000.0,
      "precio_anterior": null,
      "disponible": true,
@@ -29895,9 +29881,7 @@
     },
     {
      "sku": "",
-     "opciones": {
-      "Talle": "2"
-     },
+     "opciones": {},
      "precio": 90000.0,
      "precio_anterior": null,
      "disponible": false,
@@ -34132,7 +34116,7 @@
      "precio_anterior": 125000.0,
      "disponible": true,
      "preorden": false,
-     "stock": 7,
+     "stock": 6,
      "url": "https://sh-aka.com.ar/productos/s-jort-1ejlm/?variant=1631289356"
     },
     {
@@ -34168,7 +34152,7 @@
      "precio_anterior": 125000.0,
      "disponible": true,
      "preorden": false,
-     "stock": 6,
+     "stock": 5,
      "url": "https://sh-aka.com.ar/productos/s-jort-1ejlm/?variant=1631289359"
     }
    ]

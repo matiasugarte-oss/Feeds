@@ -1,8 +1,8 @@
 {
  "tienda": "Diamond Computacion",
  "url": "https://www.diamondcomputacion.com.ar",
- "generado": "2026-12-19T10:59:21+00:00",
- "total": 1527,
+ "generado": "2026-12-19T16:05:43+00:00",
+ "total": 1529,
  "productos": [
   {
    "titulo": "Carry Disk Netmak NM-CASEAL 2.5\" SATA",
@@ -2267,6 +2267,39 @@
      "preorden": false,
      "stock": 99999,
      "url": "https://www.diamondcomputacion.com.ar/cable-de-datos-sata/p?skuId=763"
+    }
+   ]
+  },
+  {
+   "titulo": "Adaptador DisplayPort (M) a HDMI (H)",
+   "url": "https://www.diamondcomputacion.com.ar/adaptador-displayport-m-hdmi-h/p",
+   "marca": "Genérico",
+   "categorias": [
+    "Conectividad",
+    "Adaptadores"
+   ],
+   "descripcion": "Conectá equipos con puertos compatibles usando el Displayport (M) a HDMI (H).\n\nModelo Displayport (M) a HDMI (H)\n\nConexión DisplayPort / HDMI",
+   "caracteristicas": {
+    "IVA": "21%",
+    "stockensucursal": "0"
+   },
+   "precio_desde": 2400.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/157856/60096009_1.jpg?v=638151146294500000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/157857/60096009_2.jpg?v=638151146363900000"
+   ],
+   "variantes": [
+    {
+     "sku": "60096009",
+     "opciones": {},
+     "precio": 2400.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 1,
+     "url": "https://www.diamondcomputacion.com.ar/adaptador-displayport-m-hdmi-h/p?skuId=575"
     }
    ]
   },
@@ -6234,7 +6267,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/soplador-raptor-cyclone-inalambrico-usb-c/p?skuId=3922"
     }
    ]
@@ -19841,9 +19874,9 @@
      },
      "precio": 21200.0,
      "precio_anterior": null,
-     "disponible": true,
+     "disponible": false,
      "preorden": false,
-     "stock": 1,
+     "stock": 0,
      "url": "https://www.diamondcomputacion.com.ar/pendrive-kingston-exodia-g2-dtx-g2/p?skuId=3439"
     },
     {
@@ -20730,7 +20763,7 @@
       "Color": "Amarillo",
       "stockensucursal": "0"
      },
-     "precio": 27600.0,
+     "precio": 25900.0,
      "precio_anterior": null,
      "disponible": false,
      "preorden": false,
@@ -34260,7 +34293,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/powerbank-kelyx-mini-10000mah-tipo-cusblightning/p?skuId=2657"
     }
    ]
@@ -48428,7 +48461,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/mouse-raptor-storm-grip-9-botones-8000dpi/p?skuId=1980"
     },
     {
@@ -48853,7 +48886,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/silla-gamer-raptor-throne-r1/p?skuId=1967"
     },
     {
@@ -61456,6 +61489,51 @@
    ]
   },
   {
+   "titulo": "SSD 120GB Netac SA500",
+   "url": "https://www.diamondcomputacion.com.ar/disco-solido-ssd-netac-sa500-120gb/p",
+   "marca": "Netac",
+   "categorias": [
+    "Componentes de PC",
+    "Discos Rígidos",
+    "Sólidos"
+   ],
+   "descripcion": "Renová tu PC o notebook con el Netac SA500. Este SSD se instala en una bahía de 2,5 pulgadas y usa una conexión SATA III.\n\nNetac SA500 es un SSD interno en formato 2.5 pulgadas con interfaz SATA III de 120 GB.\n\nAlcanza hasta 500 MB/s en lectura y 400 MB/s en escritura. Puede alojar el sistema, programas o archivos.\n\nMarca Netac\n\nModelo SA500\n\nInterfaz SATA III\n\nFactor de forma 2.5 pulgadas\n\nCapacidad 120 GB\n\nMáxima velocidad de lectura 500 MB/s\n\nMáxima velocidad de escritura 400 MB/s\n\nDimensiones 100 x 69.85 x 7 mm",
+   "caracteristicas": {
+    "Marca": "Netac",
+    "Interfaz": "SATA III",
+    "Garantía": "3 años",
+    "IVA": "10.5",
+    "Dimensiones": "100 x 69.85 x 7 mm",
+    "Factor de forma": "2.5 pulgadas",
+    "Máxima velocidad de lectura": "500MB/s",
+    "Máxima velocidad de escritura": "400MB/s",
+    "MTTF": "1.500.000 horas"
+   },
+   "precio_desde": 56300.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/159587/50025120_1.jpg?v=638300437533130000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/159588/50025120_2.jpg?v=639294073957600000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/159589/50025120_3.jpg?v=639294073957670000"
+   ],
+   "variantes": [
+    {
+     "sku": "81101",
+     "opciones": {
+      "Capacidad": "120GB",
+      "stockensucursal": "0"
+     },
+     "precio": 56300.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 100,
+     "url": "https://www.diamondcomputacion.com.ar/disco-solido-ssd-netac-sa500-120gb/p?skuId=953"
+    }
+   ]
+  },
+  {
    "titulo": "Router TP-Link Archer C80 AC1900",
    "url": "https://www.diamondcomputacion.com.ar/router-wifi-tp-link-archer-c80/p",
    "marca": "TP Link",
@@ -65044,7 +65122,7 @@
     "Cantidad de botones": "3",
     "Peso": "0,085 kg"
    },
-   "precio_desde": 6100.0,
+   "precio_desde": 5700.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -65098,7 +65176,7 @@
       "Color": "Negro",
       "stockensucursal": "0"
      },
-     "precio": 6100.0,
+     "precio": 5700.0,
      "precio_anterior": null,
      "disponible": false,
      "preorden": false,
