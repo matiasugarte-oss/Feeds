@@ -1,8 +1,8 @@
 {
  "tienda": "Diamond Computacion",
  "url": "https://www.diamondcomputacion.com.ar",
- "generado": "2026-12-19T05:24:27+00:00",
- "total": 1528,
+ "generado": "2026-12-19T10:59:21+00:00",
+ "total": 1527,
  "productos": [
   {
    "titulo": "Carry Disk Netmak NM-CASEAL 2.5\" SATA",
@@ -3172,9 +3172,9 @@
      },
      "precio": 24900.0,
      "precio_anterior": null,
-     "disponible": true,
+     "disponible": false,
      "preorden": false,
-     "stock": 1,
+     "stock": 0,
      "url": "https://www.diamondcomputacion.com.ar/mouse-gamer-redragon-m607-griffin/p?skuId=2894"
     }
    ]
@@ -20730,7 +20730,7 @@
       "Color": "Amarillo",
       "stockensucursal": "0"
      },
-     "precio": 25900.0,
+     "precio": 27600.0,
      "precio_anterior": null,
      "disponible": false,
      "preorden": false,
@@ -27646,7 +27646,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/camara-ip-cloud-tp-link-tapo-c510w-2k-mov-remoto/p?skuId=3017"
     }
    ]
@@ -44118,51 +44118,6 @@
      "preorden": false,
      "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/gabinete-evolabs-innov8-evo-210m-cfan/p?skuId=2216"
-    }
-   ]
-  },
-  {
-   "titulo": "SSD 1TB Kingston Fury Renegade G5 M.2 NVMe",
-   "url": "https://www.diamondcomputacion.com.ar/ssd-1tb-nvme-kingston-fury-renegade-m-2-g5/p",
-   "marca": "Kingston",
-   "categorias": [
-    "Componentes de PC",
-    "Discos Rígidos",
-    "Sólidos"
-   ],
-   "descripcion": "Guardá juegos y proyectos en los 1 TB del Kingston Fury Renegade G5. Usa PCIe 5.0 x4 NVMe para cargar tus archivos y aplicaciones.\n\nKingston Fury Renegade G5 es un SSD interno en formato M.2 2280 con interfaz PCIe 5.0 x4 NVMe de 1 TB.\n\nAlcanza hasta 14,200 MB/s en lectura y 11,000 MB/s en escritura. Puede alojar el sistema, programas o archivos.\n\nMarca Kingston\n\nModelo Fury Renegade G5\n\nInterfaz PCIe 5.0 x4 NVMe\n\nFactor de forma M.2 2280\n\nCapacidad 1 TB\n\nMáxima velocidad de lectura 14,200 MB/s\n\nMáxima velocidad de escritura 11,000 MB/s\n\nDimensiones 8 x 2,2 x 0,36 cm",
-   "caracteristicas": {
-    "Marca": "Kingston",
-    "Capacidad": "1 TB",
-    "Interfaz": "PCIe 5.0 x4 NVMe",
-    "Garantía": "5 años (limitada)",
-    "IVA": "10.5",
-    "Dimensiones": "8 x 2,2 x 0,36 cm",
-    "Factor de forma": "M.2 2280",
-    "Máxima velocidad de lectura": "14,200 MB/s",
-    "Máxima velocidad de escritura": "11,000MB/s",
-    "MTTF": "2,000,000 horas"
-   },
-   "precio_desde": 560774.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/164935/SFYR2S_1024GB_pkg-zm-lg.jpg?v=638979621782500000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/164936/SFYR2S_1024GB-zm-lg.jpg?v=638979621783130000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/164937/SFYR2S_1024GB_angle-zm-lg.jpg?v=638979621783300000"
-   ],
-   "variantes": [
-    {
-     "sku": "740617349481",
-     "opciones": {
-      "stockensucursal": "0"
-     },
-     "precio": 560774.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 10,
-     "url": "https://www.diamondcomputacion.com.ar/ssd-1tb-nvme-kingston-fury-renegade-m-2-g5/p?skuId=2212"
     }
    ]
   },
@@ -65089,7 +65044,7 @@
     "Cantidad de botones": "3",
     "Peso": "0,085 kg"
    },
-   "precio_desde": 5700.0,
+   "precio_desde": 6100.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -65143,7 +65098,7 @@
       "Color": "Negro",
       "stockensucursal": "0"
      },
-     "precio": 5700.0,
+     "precio": 6100.0,
      "precio_anterior": null,
      "disponible": false,
      "preorden": false,
