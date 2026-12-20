@@ -1,7 +1,7 @@
 {
  "tienda": "Shaka Cmmnty",
  "url": "https://sh-aka.com.ar",
- "generado": "2026-12-20T19:22:44+00:00",
+ "generado": "2026-12-20T23:37:37+00:00",
  "total": 550,
  "productos": [
   {
@@ -2273,7 +2273,9 @@
    "variantes": [
     {
      "sku": "",
-     "opciones": {},
+     "opciones": {
+      "Talle": "1"
+     },
      "precio": 90000.0,
      "precio_anterior": null,
      "disponible": false,
@@ -2283,7 +2285,9 @@
     },
     {
      "sku": "",
-     "opciones": {},
+     "opciones": {
+      "Talle": "2"
+     },
      "precio": 90000.0,
      "precio_anterior": null,
      "disponible": false,
@@ -3553,7 +3557,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 11,
+     "stock": 10,
      "url": "https://sh-aka.com.ar/productos/squared-boardshort-1q5h0/?variant=1645758140"
     },
     {
@@ -6531,7 +6535,7 @@
    "caracteristicas": {},
    "precio_desde": 135000.0,
    "moneda": "ARS",
-   "disponible": true,
+   "disponible": false,
    "imagenes": [
     "https://acdn-us.mitiendanube.com/stores/001/708/518/products/artboard-6-57d63a14fcc90b7ed717784595150134-1024-1024.webp",
     "https://acdn-us.mitiendanube.com/stores/001/708/518/products/artboard-8-f6e8fd5cfd3a8e039617784595164212-1024-1024.webp",
@@ -6545,9 +6549,9 @@
      },
      "precio": 135000.0,
      "precio_anterior": null,
-     "disponible": true,
+     "disponible": false,
      "preorden": false,
-     "stock": 1,
+     "stock": 0,
      "url": "https://sh-aka.com.ar/productos/bigger-cmmnty-knit-celeste/?variant=1520719150"
     },
     {
@@ -8044,9 +8048,7 @@
    "variantes": [
     {
      "sku": "",
-     "opciones": {
-      "Talle": "35-36"
-     },
+     "opciones": {},
      "precio": 45000.0,
      "precio_anterior": null,
      "disponible": false,
@@ -8056,9 +8058,7 @@
     },
     {
      "sku": "",
-     "opciones": {
-      "Talle": "37-38"
-     },
+     "opciones": {},
      "precio": 45000.0,
      "precio_anterior": null,
      "disponible": false,
@@ -8068,9 +8068,7 @@
     },
     {
      "sku": "",
-     "opciones": {
-      "Talle": "39-40"
-     },
+     "opciones": {},
      "precio": 45000.0,
      "precio_anterior": null,
      "disponible": false,
@@ -8080,9 +8078,7 @@
     },
     {
      "sku": "",
-     "opciones": {
-      "Talle": "41-42"
-     },
+     "opciones": {},
      "precio": 45000.0,
      "precio_anterior": null,
      "disponible": false,
@@ -8092,9 +8088,7 @@
     },
     {
      "sku": "",
-     "opciones": {
-      "Talle": "43-44"
-     },
+     "opciones": {},
      "precio": 45000.0,
      "precio_anterior": null,
      "disponible": false,
@@ -8104,9 +8098,7 @@
     },
     {
      "sku": "",
-     "opciones": {
-      "Talle": "45-46"
-     },
+     "opciones": {},
      "precio": 45000.0,
      "precio_anterior": null,
      "disponible": false,
@@ -9270,7 +9262,7 @@
      "precio_anterior": 95000.0,
      "disponible": true,
      "preorden": false,
-     "stock": 3,
+     "stock": 2,
      "url": "https://sh-aka.com.ar/productos/fun-towel-polo-1xrri/?variant=1555351704"
     },
     {
@@ -10389,7 +10381,7 @@
      "precio_anterior": 120000.0,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 8,
      "url": "https://sh-aka.com.ar/productos/tailored-smmr-jort-crudo-8r6p6/?variant=1615128384"
     },
     {
@@ -14676,9 +14668,7 @@
    "variantes": [
     {
      "sku": "",
-     "opciones": {
-      "Talle": "S"
-     },
+     "opciones": {},
      "precio": 15000.0,
      "precio_anterior": 30000.0,
      "disponible": false,
@@ -14688,9 +14678,7 @@
     },
     {
      "sku": "368",
-     "opciones": {
-      "Talle": "M"
-     },
+     "opciones": {},
      "precio": 15000.0,
      "precio_anterior": 30000.0,
      "disponible": false,
@@ -14700,9 +14688,7 @@
     },
     {
      "sku": "369",
-     "opciones": {
-      "Talle": "L"
-     },
+     "opciones": {},
      "precio": 15000.0,
      "precio_anterior": 30000.0,
      "disponible": false,
@@ -18289,7 +18275,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 13,
+     "stock": 12,
      "url": "https://sh-aka.com.ar/productos/bigger-cmmnty-knit-negro/?variant=1251848894"
     },
     {
@@ -20445,9 +20431,7 @@
    "variantes": [
     {
      "sku": "299",
-     "opciones": {
-      "Talle": "S"
-     },
+     "opciones": {},
      "precio": 15000.0,
      "precio_anterior": 30000.0,
      "disponible": false,
@@ -20457,9 +20441,7 @@
     },
     {
      "sku": "300",
-     "opciones": {
-      "Talle": "M"
-     },
+     "opciones": {},
      "precio": 15000.0,
      "precio_anterior": 30000.0,
      "disponible": false,
@@ -20469,9 +20451,7 @@
     },
     {
      "sku": "301",
-     "opciones": {
-      "Talle": "L"
-     },
+     "opciones": {},
      "precio": 15000.0,
      "precio_anterior": 30000.0,
      "disponible": false,
@@ -22104,7 +22084,7 @@
      "precio_anterior": 95000.0,
      "disponible": true,
      "preorden": false,
-     "stock": 23,
+     "stock": 22,
      "url": "https://sh-aka.com.ar/productos/vntg-polo-azul-marino-10axs/?variant=1631288953"
     },
     {
@@ -23018,7 +22998,7 @@
      "precio_anterior": 135000.0,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 9,
      "url": "https://sh-aka.com.ar/productos/the-stripes-knit-marron-2nhuk/?variant=1628919314"
     },
     {
@@ -23494,7 +23474,7 @@
      "precio_anterior": 145000.0,
      "disponible": true,
      "preorden": false,
-     "stock": 14,
+     "stock": 13,
      "url": "https://sh-aka.com.ar/productos/samot-pant-tear-resistant-9tdzn/?variant=1590127428"
     },
     {
@@ -26767,14 +26747,12 @@
    "variantes": [
     {
      "sku": "",
-     "opciones": {
-      "Talle": "1"
-     },
+     "opciones": {},
      "precio": 54000.0,
      "precio_anterior": 60000.0,
      "disponible": true,
      "preorden": false,
-     "stock": 39,
+     "stock": 38,
      "url": "https://sh-aka.com.ar/productos/vntg-belt-yin-yang-5xvpi/"
     }
    ]
@@ -29448,7 +29426,7 @@
      "precio_anterior": 30000.0,
      "disponible": true,
      "preorden": false,
-     "stock": 29,
+     "stock": 28,
      "url": "https://sh-aka.com.ar/productos/shk-morley-top/?variant=1073285384"
     }
    ]
@@ -29925,9 +29903,7 @@
    "variantes": [
     {
      "sku": "747",
-     "opciones": {
-      "Talle": "S"
-     },
+     "opciones": {},
      "precio": 15000.0,
      "precio_anterior": 30000.0,
      "disponible": false,
@@ -29937,9 +29913,7 @@
     },
     {
      "sku": "748",
-     "opciones": {
-      "Talle": "M"
-     },
+     "opciones": {},
      "precio": 15000.0,
      "precio_anterior": 30000.0,
      "disponible": false,
@@ -29949,9 +29923,7 @@
     },
     {
      "sku": "749",
-     "opciones": {
-      "Talle": "L"
-     },
+     "opciones": {},
      "precio": 15000.0,
      "precio_anterior": 30000.0,
      "disponible": false,
@@ -31603,7 +31575,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 128,
+     "stock": 127,
      "url": "https://sh-aka.com.ar/productos/shk-boxer/?variant=844275436"
     },
     {
@@ -33480,7 +33452,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 7,
+     "stock": 6,
      "url": "https://sh-aka.com.ar/productos/the-shk-denim-azul/?variant=980322502"
     },
     {

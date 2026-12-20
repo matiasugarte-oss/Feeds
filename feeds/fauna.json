@@ -1,7 +1,7 @@
 {
  "tienda": "Fauna Deco",
  "url": "https://fauna.com.uy",
- "generado": "2026-12-20T19:24:56+00:00",
+ "generado": "2026-12-20T23:39:58+00:00",
  "total": 91,
  "productos": [
   {
@@ -1902,7 +1902,7 @@
    "caracteristicas": {},
    "precio_desde": 370.0,
    "moneda": "USD",
-   "disponible": true,
+   "disponible": false,
    "imagenes": [
     "https://cfluna.com/fauna.com.uy/cdn/files/tmp/compressed/normal/wbw82d34mlpsl5m02qs0.jpg",
     "https://cfluna.com/fauna.com.uy/cdn/files/tmp/compressed/normal/e2ru729lpnzrwkdpc5de.jpg"
@@ -1916,9 +1916,9 @@
      },
      "precio": 370.0,
      "precio_anterior": 0.0,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
+     "disponible": false,
+     "preorden": true,
+     "stock": 0,
      "url": "https://fauna.com.uy/p/ballena-grande-/354/445"
     }
    ]
