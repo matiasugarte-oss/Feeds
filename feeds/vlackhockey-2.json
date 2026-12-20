@@ -1,7 +1,7 @@
 {
  "tienda": "Vlackhockey",
  "url": "https://www.vlackhockey.com.ar",
- "generado": "2026-12-20T14:43:50+00:00",
+ "generado": "2026-12-20T19:28:40+00:00",
  "total": 780,
  "productos": [
   {
@@ -1444,7 +1444,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 2,
+     "stock": 1,
      "url": "https://www.vlackhockey.com.ar/productos/bufago-premium-negro/?variant=410672254"
     },
     {
@@ -1493,7 +1493,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 5,
+     "stock": 4,
      "url": "https://www.vlackhockey.com.ar/productos/canilleras-junior3/"
     }
    ]
@@ -4305,8 +4305,8 @@
     {
      "sku": "26F1900   102",
      "opciones": {
-      "Talle": "Negro",
-      "Color": "2"
+      "Color": "Negro",
+      "Talle": "2"
      },
      "precio": 13200.0,
      "precio_anterior": null,
@@ -4318,8 +4318,8 @@
     {
      "sku": "26F1900   103",
      "opciones": {
-      "Talle": "Negro",
-      "Color": "3"
+      "Color": "Negro",
+      "Talle": "3"
      },
      "precio": 13200.0,
      "precio_anterior": null,
@@ -4331,8 +4331,8 @@
     {
      "sku": "26F1900   104",
      "opciones": {
-      "Talle": "Negro",
-      "Color": "4"
+      "Color": "Negro",
+      "Talle": "4"
      },
      "precio": 13200.0,
      "precio_anterior": null,
@@ -4344,8 +4344,8 @@
     {
      "sku": "26F1900   105",
      "opciones": {
-      "Talle": "Negro",
-      "Color": "5"
+      "Color": "Negro",
+      "Talle": "5"
      },
      "precio": 13200.0,
      "precio_anterior": null,
@@ -12639,9 +12639,9 @@
      },
      "precio": 65000.0,
      "precio_anterior": null,
-     "disponible": true,
+     "disponible": false,
      "preorden": false,
-     "stock": 1,
+     "stock": 0,
      "url": "https://www.vlackhockey.com.ar/productos/badak-api-20262/?variant=1397200456"
     },
     {
@@ -14102,7 +14102,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 6,
+     "stock": 5,
      "url": "https://www.vlackhockey.com.ar/productos/sabah-10-90-20262/?variant=1397193921"
     },
     {
@@ -17301,7 +17301,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 7,
+     "stock": 6,
      "url": "https://www.vlackhockey.com.ar/productos/canilleras-junior1/"
     }
    ]
@@ -19117,7 +19117,7 @@
     {
      "sku": "26F0902   69",
      "opciones": {
-      "Talle": "Bordó"
+      "Color": "Bordó"
      },
      "precio": 210000.0,
      "precio_anterior": null,
@@ -29439,7 +29439,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 2,
+     "stock": 1,
      "url": "https://www.vlackhockey.com.ar/productos/badak-api-20263/?variant=1397200709"
     }
    ]
@@ -33689,7 +33689,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 9,
+     "stock": 8,
      "url": "https://www.vlackhockey.com.ar/productos/bucal-silicona3/?variant=547448583"
     }
    ]
@@ -42263,8 +42263,8 @@
     {
      "sku": "61E2600   AQXS",
      "opciones": {
-      "Color": "Aqua",
-      "Talle": "XS"
+      "Talle": "Aqua",
+      "Color": "XS"
      },
      "precio": 22400.0,
      "precio_anterior": null,
@@ -42276,8 +42276,8 @@
     {
      "sku": "61E2600   AQS",
      "opciones": {
-      "Color": "Aqua",
-      "Talle": "S"
+      "Talle": "Aqua",
+      "Color": "S"
      },
      "precio": 22400.0,
      "precio_anterior": null,
@@ -42289,8 +42289,8 @@
     {
      "sku": "61E2600   AQM",
      "opciones": {
-      "Color": "Aqua",
-      "Talle": "M"
+      "Talle": "Aqua",
+      "Color": "M"
      },
      "precio": 22400.0,
      "precio_anterior": null,
@@ -42302,8 +42302,8 @@
     {
      "sku": "61E2600   AQL",
      "opciones": {
-      "Color": "Aqua",
-      "Talle": "L"
+      "Talle": "Aqua",
+      "Color": "L"
      },
      "precio": 22400.0,
      "precio_anterior": null,
@@ -44099,7 +44099,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 9,
      "url": "https://www.vlackhockey.com.ar/productos/bucal-gel-max4/?variant=1002790177"
     }
    ]
@@ -49018,8 +49018,8 @@
     {
      "sku": "26P0919   2026",
      "opciones": {
-      "Talle": "26",
-      "Color": "Azul"
+      "Color": "26",
+      "Talle": "Azul"
      },
      "precio": 65000.0,
      "precio_anterior": null,
@@ -49031,8 +49031,8 @@
     {
      "sku": "26P0919   2028",
      "opciones": {
-      "Talle": "28",
-      "Color": "Azul"
+      "Color": "28",
+      "Talle": "Azul"
      },
      "precio": 65000.0,
      "precio_anterior": null,
@@ -49044,8 +49044,8 @@
     {
      "sku": "26P0919   2030",
      "opciones": {
-      "Talle": "30",
-      "Color": "Azul"
+      "Color": "30",
+      "Talle": "Azul"
      },
      "precio": 65000.0,
      "precio_anterior": null,
@@ -49057,8 +49057,8 @@
     {
      "sku": "26P0919   2032",
      "opciones": {
-      "Talle": "32",
-      "Color": "Azul"
+      "Color": "32",
+      "Talle": "Azul"
      },
      "precio": 65000.0,
      "precio_anterior": null,
@@ -49070,8 +49070,8 @@
     {
      "sku": "26P0919   2034",
      "opciones": {
-      "Talle": "34",
-      "Color": "Azul"
+      "Color": "34",
+      "Talle": "Azul"
      },
      "precio": 65000.0,
      "precio_anterior": null,
@@ -51279,7 +51279,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 9,
+     "stock": 8,
      "url": "https://www.vlackhockey.com.ar/productos/bocha-multicolor-vlack/"
     }
    ]
