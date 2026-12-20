@@ -1,7 +1,7 @@
 {
  "tienda": "Shaka Cmmnty",
  "url": "https://sh-aka.com.ar",
- "generado": "2026-12-20T01:58:17+00:00",
+ "generado": "2026-12-20T08:15:41+00:00",
  "total": 550,
  "productos": [
   {
@@ -1131,7 +1131,9 @@
    "variantes": [
     {
      "sku": "654",
-     "opciones": {},
+     "opciones": {
+      "Talle": "TALLE UNICO"
+     },
      "precio": 10000.0,
      "precio_anterior": null,
      "disponible": false,
@@ -5959,7 +5961,9 @@
    "variantes": [
     {
      "sku": "654",
-     "opciones": {},
+     "opciones": {
+      "Talle": "TALLE UNICO"
+     },
      "precio": 10000.0,
      "precio_anterior": null,
      "disponible": false,
@@ -8743,7 +8747,9 @@
    "variantes": [
     {
      "sku": "",
-     "opciones": {},
+     "opciones": {
+      "Talle": "S"
+     },
      "precio": 36000.0,
      "precio_anterior": 45000.0,
      "disponible": false,
@@ -8753,7 +8759,9 @@
     },
     {
      "sku": "368",
-     "opciones": {},
+     "opciones": {
+      "Talle": "M"
+     },
      "precio": 36000.0,
      "precio_anterior": 45000.0,
      "disponible": false,
@@ -8763,7 +8771,9 @@
     },
     {
      "sku": "369",
-     "opciones": {},
+     "opciones": {
+      "Talle": "L"
+     },
      "precio": 36000.0,
      "precio_anterior": 45000.0,
      "disponible": false,
@@ -14668,9 +14678,7 @@
    "variantes": [
     {
      "sku": "",
-     "opciones": {
-      "Talle": "S"
-     },
+     "opciones": {},
      "precio": 15000.0,
      "precio_anterior": 30000.0,
      "disponible": false,
@@ -14680,9 +14688,7 @@
     },
     {
      "sku": "368",
-     "opciones": {
-      "Talle": "M"
-     },
+     "opciones": {},
      "precio": 15000.0,
      "precio_anterior": 30000.0,
      "disponible": false,
@@ -14692,9 +14698,7 @@
     },
     {
      "sku": "369",
-     "opciones": {
-      "Talle": "L"
-     },
+     "opciones": {},
      "precio": 15000.0,
      "precio_anterior": 30000.0,
      "disponible": false,
@@ -16532,9 +16536,7 @@
    "variantes": [
     {
      "sku": "",
-     "opciones": {
-      "Talle": "S"
-     },
+     "opciones": {},
      "precio": 17500.0,
      "precio_anterior": 35000.0,
      "disponible": false,
@@ -16544,9 +16546,7 @@
     },
     {
      "sku": "371",
-     "opciones": {
-      "Talle": "M"
-     },
+     "opciones": {},
      "precio": 17500.0,
      "precio_anterior": 35000.0,
      "disponible": false,
@@ -16556,9 +16556,7 @@
     },
     {
      "sku": "372",
-     "opciones": {
-      "Talle": "L"
-     },
+     "opciones": {},
      "precio": 17500.0,
      "precio_anterior": 35000.0,
      "disponible": false,
@@ -17292,9 +17290,7 @@
    "variantes": [
     {
      "sku": "",
-     "opciones": {
-      "Talle": "35-36"
-     },
+     "opciones": {},
      "precio": 45000.0,
      "precio_anterior": null,
      "disponible": false,
@@ -17304,9 +17300,7 @@
     },
     {
      "sku": "",
-     "opciones": {
-      "Talle": "37-38"
-     },
+     "opciones": {},
      "precio": 45000.0,
      "precio_anterior": null,
      "disponible": false,
@@ -17316,9 +17310,7 @@
     },
     {
      "sku": "",
-     "opciones": {
-      "Talle": "39-40"
-     },
+     "opciones": {},
      "precio": 45000.0,
      "precio_anterior": null,
      "disponible": false,
@@ -17328,9 +17320,7 @@
     },
     {
      "sku": "",
-     "opciones": {
-      "Talle": "41-42"
-     },
+     "opciones": {},
      "precio": 45000.0,
      "precio_anterior": null,
      "disponible": false,
@@ -17340,9 +17330,7 @@
     },
     {
      "sku": "",
-     "opciones": {
-      "Talle": "43-44"
-     },
+     "opciones": {},
      "precio": 45000.0,
      "precio_anterior": null,
      "disponible": false,
@@ -17352,9 +17340,7 @@
     },
     {
      "sku": "",
-     "opciones": {
-      "Talle": "45-46"
-     },
+     "opciones": {},
      "precio": 45000.0,
      "precio_anterior": null,
      "disponible": false,
@@ -18218,9 +18204,7 @@
    "variantes": [
     {
      "sku": "654",
-     "opciones": {
-      "Talle": "TALLE UNICO"
-     },
+     "opciones": {},
      "precio": 10000.0,
      "precio_anterior": null,
      "disponible": false,
@@ -26763,9 +26747,7 @@
    "variantes": [
     {
      "sku": "",
-     "opciones": {
-      "Talle": "1"
-     },
+     "opciones": {},
      "precio": 54000.0,
      "precio_anterior": 60000.0,
      "disponible": true,
@@ -29921,7 +29903,9 @@
    "variantes": [
     {
      "sku": "747",
-     "opciones": {},
+     "opciones": {
+      "Talle": "S"
+     },
      "precio": 15000.0,
      "precio_anterior": 30000.0,
      "disponible": false,
@@ -29931,7 +29915,9 @@
     },
     {
      "sku": "748",
-     "opciones": {},
+     "opciones": {
+      "Talle": "M"
+     },
      "precio": 15000.0,
      "precio_anterior": 30000.0,
      "disponible": false,
@@ -29941,7 +29927,9 @@
     },
     {
      "sku": "749",
-     "opciones": {},
+     "opciones": {
+      "Talle": "L"
+     },
      "precio": 15000.0,
      "precio_anterior": 30000.0,
      "disponible": false,
