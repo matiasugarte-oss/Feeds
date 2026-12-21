@@ -1,9 +1,39 @@
 {
  "tienda": "Terzimayorista",
  "url": "https://terzimayorista.com.uy",
- "generado": "2026-12-21T15:38:26+00:00",
- "total": 288,
+ "generado": "2026-12-21T23:14:57+00:00",
+ "total": 271,
  "productos": [
+  {
+   "titulo": "Pantalón 25306-4C",
+   "url": "https://terzimayorista.com.uy/p/pantalon-25306-4c/442/483",
+   "marca": "Terzimayorista",
+   "categorias": [
+    "Catalogo",
+    "Pantalones"
+   ],
+   "descripcion": "Pantalón 26306-4C",
+   "caracteristicas": {},
+   "precio_desde": 690.0,
+   "moneda": "UYU",
+   "disponible": true,
+   "imagenes": [
+    "https://cfluna.com/terzimayorista.com.uy/cdn/files/tmp/compressed/normal/vp4tvf2m7rssvhysev3n.jpg",
+    "https://cfluna.com/terzimayorista.com.uy/cdn/files/tmp/compressed/normal/dcpcydnnvgt9gfcghw1i.jpg"
+   ],
+   "variantes": [
+    {
+     "sku": "487-0",
+     "opciones": {},
+     "precio": 690.0,
+     "precio_anterior": 0.0,
+     "disponible": true,
+     "preorden": false,
+     "stock": 60,
+     "url": "https://terzimayorista.com.uy/p/pantalon-25306-4c/442/483"
+    }
+   ]
+  },
   {
    "titulo": "Conjunto 243-0019",
    "url": "https://terzimayorista.com.uy/p/conjunto-243-0019/579/620",
@@ -32,36 +62,6 @@
      "preorden": false,
      "stock": 60,
      "url": "https://terzimayorista.com.uy/p/conjunto-243-0019/579/620"
-    }
-   ]
-  },
-  {
-   "titulo": "Sandalia G1129-F2",
-   "url": "https://terzimayorista.com.uy/p/sandalia-g1129-f2/496/537",
-   "marca": "Terzimayorista",
-   "categorias": [
-    "Catalogo",
-    "Championes"
-   ],
-   "descripcion": "Sandalia G1129-F2",
-   "caracteristicas": {},
-   "precio_desde": 490.0,
-   "moneda": "UYU",
-   "disponible": true,
-   "imagenes": [
-    "https://cfluna.com/terzimayorista.com.uy/cdn/files/tmp/compressed/normal/b58dmkz25eyk11y0aeaj.jpg",
-    "https://cfluna.com/terzimayorista.com.uy/cdn/files/tmp/compressed/normal/ki74fodo953qd2jtwmac.jpg"
-   ],
-   "variantes": [
-    {
-     "sku": "621-0",
-     "opciones": {},
-     "precio": 490.0,
-     "precio_anterior": 0.0,
-     "disponible": true,
-     "preorden": false,
-     "stock": 60,
-     "url": "https://terzimayorista.com.uy/p/sandalia-g1129-f2/496/537"
     }
    ]
   },
@@ -114,7 +114,7 @@
    ],
    "variantes": [
     {
-     "sku": "9C7FW",
+     "sku": "640-0",
      "opciones": {},
      "precio": 590.0,
      "precio_anterior": 0.0,
@@ -326,7 +326,7 @@
    ],
    "variantes": [
     {
-     "sku": "DDMUC",
+     "sku": "722-0",
      "opciones": {},
      "precio": 490.0,
      "precio_anterior": 0.0,
@@ -356,7 +356,7 @@
    ],
    "variantes": [
     {
-     "sku": "CEE3U",
+     "sku": "292-0",
      "opciones": {},
      "precio": 150.0,
      "precio_anterior": 0.0,
@@ -447,7 +447,7 @@
    ],
    "variantes": [
     {
-     "sku": "KUDUR",
+     "sku": "542-0",
      "opciones": {},
      "precio": 590.0,
      "precio_anterior": 0.0,
@@ -512,7 +512,7 @@
    ],
    "variantes": [
     {
-     "sku": "C6G32",
+     "sku": "390-0",
      "opciones": {},
      "precio": 240.0,
      "precio_anterior": 0.0,
@@ -858,36 +858,6 @@
    ]
   },
   {
-   "titulo": "Vestido 250066",
-   "url": "https://terzimayorista.com.uy/p/vestido-250066/594/635",
-   "marca": "Terzimayorista",
-   "categorias": [
-    "Catalogo",
-    "vestidos"
-   ],
-   "descripcion": "Vestido 250066",
-   "caracteristicas": {},
-   "precio_desde": 1250.0,
-   "moneda": "UYU",
-   "disponible": true,
-   "imagenes": [
-    "https://cfluna.com/terzimayorista.com.uy/cdn/files/tmp/compressed/normal/ms498hp9e60lrla3he4y.jpg",
-    "https://cfluna.com/terzimayorista.com.uy/cdn/files/tmp/compressed/normal/p80euysg7g43m53v7i4i.jpg"
-   ],
-   "variantes": [
-    {
-     "sku": "748-0",
-     "opciones": {},
-     "precio": 1250.0,
-     "precio_anterior": 0.0,
-     "disponible": true,
-     "preorden": false,
-     "stock": 60,
-     "url": "https://terzimayorista.com.uy/p/vestido-250066/594/635"
-    }
-   ]
-  },
-  {
    "titulo": "Musculosa 536B-1",
    "url": "https://terzimayorista.com.uy/p/musculosa-536b-1/598/639",
    "marca": "Terzimayorista",
@@ -897,7 +867,7 @@
    ],
    "descripcion": "Musculosa 536B-1",
    "caracteristicas": {},
-   "precio_desde": 190.0,
+   "precio_desde": 150.0,
    "moneda": "UYU",
    "disponible": true,
    "imagenes": [
@@ -908,7 +878,7 @@
     {
      "sku": "371-0",
      "opciones": {},
-     "precio": 190.0,
+     "precio": 150.0,
      "precio_anterior": 0.0,
      "disponible": true,
      "preorden": false,
@@ -997,7 +967,7 @@
    ],
    "variantes": [
     {
-     "sku": "2PRDR",
+     "sku": "687-0",
      "opciones": {},
      "precio": 340.0,
      "precio_anterior": 0.0,
@@ -1089,7 +1059,7 @@
    ],
    "variantes": [
     {
-     "sku": "GDTPE",
+     "sku": "274-0",
      "opciones": {},
      "precio": 590.0,
      "precio_anterior": 0.0,
@@ -1158,36 +1128,6 @@
      "preorden": false,
      "stock": 60,
      "url": "https://terzimayorista.com.uy/p/short-yne-7121/560/601"
-    }
-   ]
-  },
-  {
-   "titulo": "Musculosa 536B-1",
-   "url": "https://terzimayorista.com.uy/p/musculosa-536b-1/568/609",
-   "marca": "Terzimayorista",
-   "categorias": [
-    "Catalogo",
-    "Remeras"
-   ],
-   "descripcion": "Musculosa 536B-1",
-   "caracteristicas": {},
-   "precio_desde": 190.0,
-   "moneda": "UYU",
-   "disponible": true,
-   "imagenes": [
-    "https://cfluna.com/terzimayorista.com.uy/cdn/files/tmp/compressed/normal/jv25egw7u6rj4qopsp7z.jpg",
-    "https://cfluna.com/terzimayorista.com.uy/cdn/files/tmp/compressed/normal/3xsuxnt1zndqn4ucwy2l.jpg"
-   ],
-   "variantes": [
-    {
-     "sku": "HRGMZ",
-     "opciones": {},
-     "precio": 190.0,
-     "precio_anterior": 0.0,
-     "disponible": true,
-     "preorden": false,
-     "stock": 60,
-     "url": "https://terzimayorista.com.uy/p/musculosa-536b-1/568/609"
     }
    ]
   },
@@ -1271,7 +1211,7 @@
    ],
    "variantes": [
     {
-     "sku": "F6XRD",
+     "sku": "843-0",
      "opciones": {},
      "precio": 350.0,
      "precio_anterior": 0.0,
@@ -1332,7 +1272,7 @@
    ],
    "variantes": [
     {
-     "sku": "7AKE9",
+     "sku": "547-0",
      "opciones": {},
      "precio": 490.0,
      "precio_anterior": 0.0,
@@ -1392,7 +1332,7 @@
    ],
    "variantes": [
     {
-     "sku": "MFF3Z",
+     "sku": "557-0",
      "opciones": {},
      "precio": 290.0,
      "precio_anterior": 0.0,
@@ -1422,7 +1362,7 @@
    ],
    "variantes": [
     {
-     "sku": "KTTQC",
+     "sku": "437-0",
      "opciones": {},
      "precio": 270.0,
      "precio_anterior": 0.0,
@@ -1430,36 +1370,6 @@
      "preorden": false,
      "stock": 60,
      "url": "https://terzimayorista.com.uy/p/musculosa-con-brillos-lh8520/567/608"
-    }
-   ]
-  },
-  {
-   "titulo": "Monito D24055",
-   "url": "https://terzimayorista.com.uy/p/monito-d24055/574/615",
-   "marca": "Terzimayorista",
-   "categorias": [
-    "Catalogo",
-    "vestidos"
-   ],
-   "descripcion": "Monito D24055 talle unico\n\nULTIMAS DOCENA\n\n6 blanco y 6 color",
-   "caracteristicas": {},
-   "precio_desde": 590.0,
-   "moneda": "UYU",
-   "disponible": true,
-   "imagenes": [
-    "https://cfluna.com/terzimayorista.com.uy/cdn/files/tmp/compressed/normal/vj3aqb56ts0z0tybrmop.jpg",
-    "https://cfluna.com/terzimayorista.com.uy/cdn/files/tmp/compressed/normal/3ymy1jr65lqhy3rudenx.jpg"
-   ],
-   "variantes": [
-    {
-     "sku": "3HX7N",
-     "opciones": {},
-     "precio": 590.0,
-     "precio_anterior": 0.0,
-     "disponible": true,
-     "preorden": false,
-     "stock": 12,
-     "url": "https://terzimayorista.com.uy/p/monito-d24055/574/615"
     }
    ]
   },
@@ -1512,7 +1422,7 @@
    ],
    "variantes": [
     {
-     "sku": "F76FK",
+     "sku": "602-0",
      "opciones": {},
      "precio": 590.0,
      "precio_anterior": 0.0,
@@ -1542,7 +1452,7 @@
    ],
    "variantes": [
     {
-     "sku": "6JMNY",
+     "sku": "329-0",
      "opciones": {},
      "precio": 270.0,
      "precio_anterior": 0.0,
@@ -1602,7 +1512,7 @@
    ],
    "variantes": [
     {
-     "sku": "FR9T9",
+     "sku": "328-0",
      "opciones": {},
      "precio": 270.0,
      "precio_anterior": 0.0,
@@ -1723,7 +1633,7 @@
    ],
    "variantes": [
     {
-     "sku": "EUTWW",
+     "sku": "798-0",
      "opciones": {},
      "precio": 390.0,
      "precio_anterior": 0.0,
@@ -1753,7 +1663,7 @@
    ],
    "variantes": [
     {
-     "sku": "HZMFN",
+     "sku": "802-0",
      "opciones": {},
      "precio": 390.0,
      "precio_anterior": 0.0,
@@ -1814,7 +1724,7 @@
    ],
    "variantes": [
     {
-     "sku": "CHQA4",
+     "sku": "777-0",
      "opciones": {},
      "precio": 390.0,
      "precio_anterior": 0.0,
@@ -1844,7 +1754,7 @@
    ],
    "variantes": [
     {
-     "sku": "E932R",
+     "sku": "793-0",
      "opciones": {},
      "precio": 850.0,
      "precio_anterior": 0.0,
@@ -1874,7 +1784,7 @@
    ],
    "variantes": [
     {
-     "sku": "7Q367",
+     "sku": "795-0",
      "opciones": {},
      "precio": 890.0,
      "precio_anterior": 0.0,
@@ -1964,7 +1874,7 @@
    ],
    "variantes": [
     {
-     "sku": "6UMZR",
+     "sku": "803-0",
      "opciones": {},
      "precio": 390.0,
      "precio_anterior": 0.0,
@@ -2036,35 +1946,6 @@
    ]
   },
   {
-   "titulo": "Vestido 65043",
-   "url": "https://terzimayorista.com.uy/p/vestido-65043/526/567",
-   "marca": "Terzimayorista",
-   "categorias": [
-    "Catalogo",
-    "vestidos"
-   ],
-   "descripcion": "Vestido 65043",
-   "caracteristicas": {},
-   "precio_desde": 690.0,
-   "moneda": "UYU",
-   "disponible": true,
-   "imagenes": [
-    "https://cfluna.com/terzimayorista.com.uy/cdn/files/tmp/compressed/normal/tut9kcn0jcnaik8eoqh4.jpg"
-   ],
-   "variantes": [
-    {
-     "sku": "541-0",
-     "opciones": {},
-     "precio": 690.0,
-     "precio_anterior": 0.0,
-     "disponible": true,
-     "preorden": false,
-     "stock": 54,
-     "url": "https://terzimayorista.com.uy/p/vestido-65043/526/567"
-    }
-   ]
-  },
-  {
    "titulo": "Short TRZ009",
    "url": "https://terzimayorista.com.uy/p/short-trz009/533/574",
    "marca": "Terzimayorista",
@@ -2112,7 +1993,7 @@
    ],
    "variantes": [
     {
-     "sku": "PE64T",
+     "sku": "804-0",
      "opciones": {},
      "precio": 390.0,
      "precio_anterior": 0.0,
@@ -2203,7 +2084,7 @@
    ],
    "variantes": [
     {
-     "sku": "GXJE7",
+     "sku": "686-0",
      "opciones": {},
      "precio": 290.0,
      "precio_anterior": 0.0,
@@ -2293,7 +2174,7 @@
    ],
    "variantes": [
     {
-     "sku": "C4TDG",
+     "sku": "774-0",
      "opciones": {},
      "precio": 390.0,
      "precio_anterior": 0.0,
@@ -2323,7 +2204,7 @@
    ],
    "variantes": [
     {
-     "sku": "ETUPV",
+     "sku": "808-0",
      "opciones": {},
      "precio": 390.0,
      "precio_anterior": 0.0,
@@ -2452,37 +2333,6 @@
    ]
   },
   {
-   "titulo": "Blusa YM8726",
-   "url": "https://terzimayorista.com.uy/p/blusa-ym8726/487/528",
-   "marca": "Terzimayorista",
-   "categorias": [
-    "Catalogo",
-    "Blusa"
-   ],
-   "descripcion": "Blusa YM8726",
-   "caracteristicas": {},
-   "precio_desde": 550.0,
-   "moneda": "UYU",
-   "disponible": true,
-   "imagenes": [
-    "https://cfluna.com/terzimayorista.com.uy/cdn/files/tmp/compressed/normal/x68im9lrjpvfayi1rezf.jpg",
-    "https://cfluna.com/terzimayorista.com.uy/cdn/files/tmp/compressed/normal/adnqnaq9d0wse24qe59j.jpg",
-    "https://cfluna.com/terzimayorista.com.uy/cdn/files/tmp/compressed/normal/pc25fll5xkaevmpmbe3d.jpg"
-   ],
-   "variantes": [
-    {
-     "sku": "564",
-     "opciones": {},
-     "precio": 550.0,
-     "precio_anterior": 0.0,
-     "disponible": true,
-     "preorden": false,
-     "stock": 60,
-     "url": "https://terzimayorista.com.uy/p/blusa-ym8726/487/528"
-    }
-   ]
-  },
-  {
    "titulo": "Musculosa LH8539",
    "url": "https://terzimayorista.com.uy/p/musculosa-lh8539/469/510",
    "marca": "Terzimayorista",
@@ -2492,7 +2342,7 @@
    ],
    "descripcion": "Musculosa LH8539",
    "caracteristicas": {},
-   "precio_desde": 250.0,
+   "precio_desde": 170.0,
    "moneda": "UYU",
    "disponible": true,
    "imagenes": [
@@ -2503,7 +2353,7 @@
     {
      "sku": "428-0",
      "opciones": {},
-     "precio": 250.0,
+     "precio": 170.0,
      "precio_anterior": 0.0,
      "disponible": true,
      "preorden": false,
@@ -2704,7 +2554,7 @@
    ],
    "descripcion": "Musculosa LH8536",
    "caracteristicas": {},
-   "precio_desde": 250.0,
+   "precio_desde": 190.0,
    "moneda": "UYU",
    "disponible": true,
    "imagenes": [
@@ -2715,7 +2565,7 @@
     {
      "sku": "426-0",
      "opciones": {},
-     "precio": 250.0,
+     "precio": 190.0,
      "precio_anterior": 0.0,
      "disponible": true,
      "preorden": false,
@@ -2795,7 +2645,7 @@
    ],
    "descripcion": "Musculosa LH8573",
    "caracteristicas": {},
-   "precio_desde": 250.0,
+   "precio_desde": 190.0,
    "moneda": "UYU",
    "disponible": true,
    "imagenes": [
@@ -2807,7 +2657,7 @@
     {
      "sku": "433-0",
      "opciones": {},
-     "precio": 250.0,
+     "precio": 190.0,
      "precio_anterior": 0.0,
      "disponible": true,
      "preorden": false,
@@ -2856,7 +2706,7 @@
    ],
    "descripcion": "Musculosa LH8560",
    "caracteristicas": {},
-   "precio_desde": 230.0,
+   "precio_desde": 190.0,
    "moneda": "UYU",
    "disponible": true,
    "imagenes": [
@@ -2867,7 +2717,7 @@
     {
      "sku": "430-0",
      "opciones": {},
-     "precio": 230.0,
+     "precio": 190.0,
      "precio_anterior": 0.0,
      "disponible": true,
      "preorden": false,
@@ -3006,7 +2856,7 @@
    ],
    "descripcion": "Musculosa LH8542",
    "caracteristicas": {},
-   "precio_desde": 240.0,
+   "precio_desde": 170.0,
    "moneda": "UYU",
    "disponible": true,
    "imagenes": [
@@ -3017,7 +2867,7 @@
     {
      "sku": "467-0",
      "opciones": {},
-     "precio": 240.0,
+     "precio": 170.0,
      "precio_anterior": 0.0,
      "disponible": true,
      "preorden": false,
@@ -3036,7 +2886,7 @@
    ],
    "descripcion": "Musculosa LH8537",
    "caracteristicas": {},
-   "precio_desde": 220.0,
+   "precio_desde": 170.0,
    "moneda": "UYU",
    "disponible": true,
    "imagenes": [
@@ -3047,7 +2897,7 @@
     {
      "sku": "427-0",
      "opciones": {},
-     "precio": 220.0,
+     "precio": 170.0,
      "precio_anterior": 0.0,
      "disponible": true,
      "preorden": false,
@@ -3066,7 +2916,7 @@
    ],
    "descripcion": "Musculosa LH8549",
    "caracteristicas": {},
-   "precio_desde": 250.0,
+   "precio_desde": 190.0,
    "moneda": "UYU",
    "disponible": true,
    "imagenes": [
@@ -3077,7 +2927,7 @@
     {
      "sku": "429-0",
      "opciones": {},
-     "precio": 250.0,
+     "precio": 190.0,
      "precio_anterior": 0.0,
      "disponible": true,
      "preorden": false,
@@ -3096,7 +2946,7 @@
    ],
    "descripcion": "Remera Deportiva JYMD020",
    "caracteristicas": {},
-   "precio_desde": 420.0,
+   "precio_desde": 390.0,
    "moneda": "UYU",
    "disponible": true,
    "imagenes": [
@@ -3107,7 +2957,7 @@
     {
      "sku": "787-0",
      "opciones": {},
-     "precio": 420.0,
+     "precio": 390.0,
      "precio_anterior": 0.0,
      "disponible": true,
      "preorden": false,
@@ -3126,7 +2976,7 @@
    ],
    "descripcion": "Musculosa LH8515",
    "caracteristicas": {},
-   "precio_desde": 250.0,
+   "precio_desde": 190.0,
    "moneda": "UYU",
    "disponible": true,
    "imagenes": [
@@ -3138,71 +2988,12 @@
     {
      "sku": "425-0",
      "opciones": {},
-     "precio": 250.0,
+     "precio": 190.0,
      "precio_anterior": 0.0,
      "disponible": true,
      "preorden": false,
      "stock": 60,
      "url": "https://terzimayorista.com.uy/p/musculosa-lh8515/465/506"
-    }
-   ]
-  },
-  {
-   "titulo": "Short 553A-2",
-   "url": "https://terzimayorista.com.uy/p/short-553a-2/425/466",
-   "marca": "Terzimayorista",
-   "categorias": [
-    "Catalogo",
-    "Short"
-   ],
-   "descripcion": "Short 553A-2",
-   "caracteristicas": {},
-   "precio_desde": 130.0,
-   "moneda": "UYU",
-   "disponible": true,
-   "imagenes": [
-    "https://cfluna.com/terzimayorista.com.uy/cdn/files/tmp/compressed/normal/9bcs3hihg48oeyeh7ng2.jpg"
-   ],
-   "variantes": [
-    {
-     "sku": "2RAUK",
-     "opciones": {},
-     "precio": 130.0,
-     "precio_anterior": 0.0,
-     "disponible": true,
-     "preorden": false,
-     "stock": 60,
-     "url": "https://terzimayorista.com.uy/p/short-553a-2/425/466"
-    }
-   ]
-  },
-  {
-   "titulo": "Blusa 68134",
-   "url": "https://terzimayorista.com.uy/p/blusa-68134/457/498",
-   "marca": "Terzimayorista",
-   "categorias": [
-    "Catalogo",
-    "Blusa"
-   ],
-   "descripcion": "Blusa 68134",
-   "caracteristicas": {},
-   "precio_desde": 490.0,
-   "moneda": "UYU",
-   "disponible": true,
-   "imagenes": [
-    "https://cfluna.com/terzimayorista.com.uy/cdn/files/tmp/compressed/normal/mhe0y8vnhzr5wc1kp2rh.jpg",
-    "https://cfluna.com/terzimayorista.com.uy/cdn/files/tmp/compressed/normal/zo5qq3dxbdvf4il0cc5t.jpg"
-   ],
-   "variantes": [
-    {
-     "sku": "554-0",
-     "opciones": {},
-     "precio": 490.0,
-     "precio_anterior": 0.0,
-     "disponible": true,
-     "preorden": false,
-     "stock": 60,
-     "url": "https://terzimayorista.com.uy/p/blusa-68134/457/498"
     }
    ]
   },
@@ -3315,7 +3106,7 @@
    ],
    "variantes": [
     {
-     "sku": "JM7EX",
+     "sku": "340-0",
      "opciones": {},
      "precio": 250.0,
      "precio_anterior": 0.0,
@@ -3405,7 +3196,7 @@
    ],
    "variantes": [
     {
-     "sku": "HZQ6R",
+     "sku": "549-0",
      "opciones": {},
      "precio": 490.0,
      "precio_anterior": 0.0,
@@ -3435,7 +3226,7 @@
    ],
    "variantes": [
     {
-     "sku": "9JVXH",
+     "sku": "303-0",
      "opciones": {},
      "precio": 320.0,
      "precio_anterior": 0.0,
@@ -3443,66 +3234,6 @@
      "preorden": false,
      "stock": 60,
      "url": "https://terzimayorista.com.uy/p/musculosa-66976/452/493"
-    }
-   ]
-  },
-  {
-   "titulo": "Top Deportivo JYMN069",
-   "url": "https://terzimayorista.com.uy/p/top-deportivo-jymn069/414/455",
-   "marca": "Terzimayorista",
-   "categorias": [
-    "Catalogo",
-    "tops"
-   ],
-   "descripcion": "Top Deportivo JYMN069",
-   "caracteristicas": {},
-   "precio_desde": 420.0,
-   "moneda": "UYU",
-   "disponible": true,
-   "imagenes": [
-    "https://cfluna.com/terzimayorista.com.uy/cdn/files/tmp/compressed/normal/nxv8luqdtxjwmxp8pa9y.jpg",
-    "https://cfluna.com/terzimayorista.com.uy/cdn/files/tmp/compressed/normal/j0kvd6nycakjm3n8s211.jpg"
-   ],
-   "variantes": [
-    {
-     "sku": "D3U4T",
-     "opciones": {},
-     "precio": 420.0,
-     "precio_anterior": 0.0,
-     "disponible": true,
-     "preorden": false,
-     "stock": 54,
-     "url": "https://terzimayorista.com.uy/p/top-deportivo-jymn069/414/455"
-    }
-   ]
-  },
-  {
-   "titulo": "Blusa 68133",
-   "url": "https://terzimayorista.com.uy/p/blusa-68133/456/497",
-   "marca": "Terzimayorista",
-   "categorias": [
-    "Catalogo",
-    "Blusa"
-   ],
-   "descripcion": "Blusa 68133",
-   "caracteristicas": {},
-   "precio_desde": 490.0,
-   "moneda": "UYU",
-   "disponible": true,
-   "imagenes": [
-    "https://cfluna.com/terzimayorista.com.uy/cdn/files/tmp/compressed/normal/dzda48mc7qx6uhpod8un.jpg",
-    "https://cfluna.com/terzimayorista.com.uy/cdn/files/tmp/compressed/normal/he7nv515ao3u2ba5midz.jpg"
-   ],
-   "variantes": [
-    {
-     "sku": "E9YTD",
-     "opciones": {},
-     "precio": 490.0,
-     "precio_anterior": 0.0,
-     "disponible": true,
-     "preorden": false,
-     "stock": 54,
-     "url": "https://terzimayorista.com.uy/p/blusa-68133/456/497"
     }
    ]
   },
@@ -3554,7 +3285,7 @@
    ],
    "variantes": [
     {
-     "sku": "ARWGR",
+     "sku": "515-0",
      "opciones": {},
      "precio": 150.0,
      "precio_anterior": 0.0,
@@ -3575,7 +3306,7 @@
    ],
    "descripcion": "Short 7771",
    "caracteristicas": {},
-   "precio_desde": 270.0,
+   "precio_desde": 190.0,
    "moneda": "UYU",
    "disponible": true,
    "imagenes": [
@@ -3587,7 +3318,7 @@
     {
      "sku": "314-0",
      "opciones": {},
-     "precio": 270.0,
+     "precio": 190.0,
      "precio_anterior": 0.0,
      "disponible": true,
      "preorden": false,
@@ -3606,7 +3337,7 @@
    ],
    "descripcion": "Musculosa LH8502",
    "caracteristicas": {},
-   "precio_desde": 250.0,
+   "precio_desde": 190.0,
    "moneda": "UYU",
    "disponible": true,
    "imagenes": [
@@ -3615,9 +3346,9 @@
    ],
    "variantes": [
     {
-     "sku": "4RT9N",
+     "sku": "424-0",
      "opciones": {},
-     "precio": 250.0,
+     "precio": 190.0,
      "precio_anterior": 0.0,
      "disponible": true,
      "preorden": false,
@@ -3645,7 +3376,7 @@
    ],
    "variantes": [
     {
-     "sku": "NEKW4",
+     "sku": "652-0",
      "opciones": {},
      "precio": 490.0,
      "precio_anterior": 0.0,
@@ -3653,36 +3384,6 @@
      "preorden": false,
      "stock": 60,
      "url": "https://terzimayorista.com.uy/p/remera-l3091/415/456"
-    }
-   ]
-  },
-  {
-   "titulo": "Pantalón 26306-4C",
-   "url": "https://terzimayorista.com.uy/p/pantalon-26306-4c/442/483",
-   "marca": "Terzimayorista",
-   "categorias": [
-    "Catalogo",
-    "Pantalones"
-   ],
-   "descripcion": "Pantalón 26306-4C",
-   "caracteristicas": {},
-   "precio_desde": 690.0,
-   "moneda": "UYU",
-   "disponible": true,
-   "imagenes": [
-    "https://cfluna.com/terzimayorista.com.uy/cdn/files/tmp/compressed/normal/vp4tvf2m7rssvhysev3n.jpg",
-    "https://cfluna.com/terzimayorista.com.uy/cdn/files/tmp/compressed/normal/dcpcydnnvgt9gfcghw1i.jpg"
-   ],
-   "variantes": [
-    {
-     "sku": "M22VU",
-     "opciones": {},
-     "precio": 690.0,
-     "precio_anterior": 0.0,
-     "disponible": true,
-     "preorden": false,
-     "stock": 60,
-     "url": "https://terzimayorista.com.uy/p/pantalon-26306-4c/442/483"
     }
    ]
   },
@@ -3705,7 +3406,7 @@
    ],
    "variantes": [
     {
-     "sku": "4Q26W",
+     "sku": "633-0",
      "opciones": {},
      "precio": 250.0,
      "precio_anterior": 0.0,
@@ -3747,36 +3448,6 @@
    ]
   },
   {
-   "titulo": "Musculosa 66962",
-   "url": "https://terzimayorista.com.uy/p/musculosa-66962/451/492",
-   "marca": "Terzimayorista",
-   "categorias": [
-    "Catalogo",
-    "Remeras"
-   ],
-   "descripcion": "Musculosa 66962",
-   "caracteristicas": {},
-   "precio_desde": 320.0,
-   "moneda": "UYU",
-   "disponible": true,
-   "imagenes": [
-    "https://cfluna.com/terzimayorista.com.uy/cdn/files/tmp/compressed/normal/tedrr5mzs13ydr4ocm50.jpg",
-    "https://cfluna.com/terzimayorista.com.uy/cdn/files/tmp/compressed/normal/vl9ehzalwx0czlhukv69.jpg"
-   ],
-   "variantes": [
-    {
-     "sku": "302-0",
-     "opciones": {},
-     "precio": 320.0,
-     "precio_anterior": 0.0,
-     "disponible": true,
-     "preorden": false,
-     "stock": 54,
-     "url": "https://terzimayorista.com.uy/p/musculosa-66962/451/492"
-    }
-   ]
-  },
-  {
    "titulo": "Short 7911",
    "url": "https://terzimayorista.com.uy/p/short-7911/439/480",
    "marca": "Terzimayorista",
@@ -3795,7 +3466,7 @@
    ],
    "variantes": [
     {
-     "sku": "PHQGU",
+     "sku": "343-0",
      "opciones": {},
      "precio": 250.0,
      "precio_anterior": 0.0,
@@ -3825,7 +3496,7 @@
    ],
    "variantes": [
     {
-     "sku": "MURCW",
+     "sku": "251-0",
      "opciones": {},
      "precio": 290.0,
      "precio_anterior": 0.0,
@@ -3846,7 +3517,7 @@
    ],
    "descripcion": "Musculosa LH2419B",
    "caracteristicas": {},
-   "precio_desde": 270.0,
+   "precio_desde": 190.0,
    "moneda": "UYU",
    "disponible": true,
    "imagenes": [
@@ -3857,7 +3528,7 @@
     {
      "sku": "423-0",
      "opciones": {},
-     "precio": 270.0,
+     "precio": 190.0,
      "precio_anterior": 0.0,
      "disponible": true,
      "preorden": false,
@@ -4005,7 +3676,7 @@
    ],
    "variantes": [
     {
-     "sku": "6QCPZ",
+     "sku": "735-0",
      "opciones": {},
      "precio": 390.0,
      "precio_anterior": 0.0,
@@ -4157,7 +3828,7 @@
    ],
    "variantes": [
     {
-     "sku": "J3KN7",
+     "sku": "313-0",
      "opciones": {},
      "precio": 320.0,
      "precio_anterior": 0.0,
@@ -4248,7 +3919,7 @@
    ],
    "variantes": [
     {
-     "sku": "MJ3XK",
+     "sku": "265-0",
      "opciones": {},
      "precio": 350.0,
      "precio_anterior": 0.0,
@@ -4308,7 +3979,7 @@
    ],
    "variantes": [
     {
-     "sku": "FPQ9X",
+     "sku": "407-0",
      "opciones": {},
      "precio": 490.0,
      "precio_anterior": 0.0,
@@ -4316,36 +3987,6 @@
      "preorden": false,
      "stock": 60,
      "url": "https://terzimayorista.com.uy/p/palazzo-689/400/441"
-    }
-   ]
-  },
-  {
-   "titulo": "Palazzo 66618",
-   "url": "https://terzimayorista.com.uy/p/palazzo-66618/368/409",
-   "marca": "Terzimayorista",
-   "categorias": [
-    "Catalogo",
-    "Palazzos"
-   ],
-   "descripcion": "Palazzo 66618",
-   "caracteristicas": {},
-   "precio_desde": 590.0,
-   "moneda": "UYU",
-   "disponible": true,
-   "imagenes": [
-    "https://cfluna.com/terzimayorista.com.uy/cdn/files/tmp/compressed/normal/3nq0w1bcm7pvbfwylwwi.jpg",
-    "https://cfluna.com/terzimayorista.com.uy/cdn/files/tmp/compressed/normal/8dpurj9nvm5q4mf0vnld.jpg"
-   ],
-   "variantes": [
-    {
-     "sku": "MTMN2",
-     "opciones": {},
-     "precio": 590.0,
-     "precio_anterior": 0.0,
-     "disponible": true,
-     "preorden": false,
-     "stock": 60,
-     "url": "https://terzimayorista.com.uy/p/palazzo-66618/368/409"
     }
    ]
   },
@@ -4368,7 +4009,7 @@
    ],
    "variantes": [
     {
-     "sku": "MVMF4",
+     "sku": "725-0",
      "opciones": {},
      "precio": 490.0,
      "precio_anterior": 0.0,
@@ -4376,36 +4017,6 @@
      "preorden": false,
      "stock": 60,
      "url": "https://terzimayorista.com.uy/p/pollera-68150/369/410"
-    }
-   ]
-  },
-  {
-   "titulo": "Remera 69002",
-   "url": "https://terzimayorista.com.uy/p/remera-69002/398/439",
-   "marca": "Terzimayorista",
-   "categorias": [
-    "Catalogo",
-    "Remeras"
-   ],
-   "descripcion": "Remera 69002",
-   "caracteristicas": {},
-   "precio_desde": 390.0,
-   "moneda": "UYU",
-   "disponible": true,
-   "imagenes": [
-    "https://cfluna.com/terzimayorista.com.uy/cdn/files/tmp/compressed/normal/mhd5ym6tcr725t4gdl6l.jpg",
-    "https://cfluna.com/terzimayorista.com.uy/cdn/files/tmp/compressed/normal/oh3vrup5ho1bfpnvcymr.jpg"
-   ],
-   "variantes": [
-    {
-     "sku": "MC4NK",
-     "opciones": {},
-     "precio": 390.0,
-     "precio_anterior": 0.0,
-     "disponible": true,
-     "preorden": false,
-     "stock": 43,
-     "url": "https://terzimayorista.com.uy/p/remera-69002/398/439"
     }
    ]
   },
@@ -4428,7 +4039,7 @@
    ],
    "variantes": [
     {
-     "sku": "6DMED",
+     "sku": "364-0",
      "opciones": {},
      "precio": 290.0,
      "precio_anterior": 0.0,
@@ -4490,7 +4101,7 @@
    ],
    "variantes": [
     {
-     "sku": "CQTWK",
+     "sku": "357-0",
      "opciones": {},
      "precio": 250.0,
      "precio_anterior": 0.0,
@@ -4703,7 +4314,7 @@
    ],
    "variantes": [
     {
-     "sku": "AU4Y3",
+     "sku": "719-0",
      "opciones": {},
      "precio": 390.0,
      "precio_anterior": 0.0,
@@ -5007,7 +4618,7 @@
    ],
    "variantes": [
     {
-     "sku": "AECPZ",
+     "sku": "287-0",
      "opciones": {},
      "precio": 390.0,
      "precio_anterior": 0.0,
@@ -5037,7 +4648,7 @@
    ],
    "variantes": [
     {
-     "sku": "KG9K6",
+     "sku": "289-0",
      "opciones": {},
      "precio": 250.0,
      "precio_anterior": 0.0,
@@ -5128,7 +4739,7 @@
    ],
    "variantes": [
     {
-     "sku": "KRXKZ",
+     "sku": "713-0",
      "opciones": {},
      "precio": 490.0,
      "precio_anterior": 0.0,
@@ -5189,7 +4800,7 @@
    ],
    "variantes": [
     {
-     "sku": "Q3CXN",
+     "sku": "193-0",
      "opciones": {},
      "precio": 220.0,
      "precio_anterior": 0.0,
@@ -5496,36 +5107,6 @@
      "preorden": false,
      "stock": 60,
      "url": "https://terzimayorista.com.uy/p/blusa-de-lunares-t801/308/349"
-    }
-   ]
-  },
-  {
-   "titulo": "Blusa con Lunares D3274",
-   "url": "https://terzimayorista.com.uy/p/blusa-con-lunares-d3274/300/341",
-   "marca": "Terzimayorista",
-   "categorias": [
-    "Catalogo",
-    "Blusa"
-   ],
-   "descripcion": "⚠️ Información importante sobre tu compra: Para poder ofrecerte el mejor precio mayorista, todos nuestros packs se preparan de forma surtida. Esto significa que los colores y talles se envían de manera aleatoria y no son a elección. Para más detalles o dudas, te sugerimos leer atentamente nuestras políticas de cambios y devoluciones antes de finalizar tu compra.",
-   "caracteristicas": {},
-   "precio_desde": 520.0,
-   "moneda": "UYU",
-   "disponible": true,
-   "imagenes": [
-    "https://cfluna.com/terzimayorista.com.uy/cdn/files/tmp/compressed/normal/weuudq53di7af46dkamq.jpg",
-    "https://cfluna.com/terzimayorista.com.uy/cdn/files/tmp/compressed/normal/pu112x0jn3djjr3om8bn.jpg"
-   ],
-   "variantes": [
-    {
-     "sku": "597-0",
-     "opciones": {},
-     "precio": 520.0,
-     "precio_anterior": 0.0,
-     "disponible": true,
-     "preorden": false,
-     "stock": 60,
-     "url": "https://terzimayorista.com.uy/p/blusa-con-lunares-d3274/300/341"
     }
    ]
   },
@@ -6130,37 +5711,6 @@
      "preorden": false,
      "stock": 60,
      "url": "https://terzimayorista.com.uy/p/jean-ae12044/260/301"
-    }
-   ]
-  },
-  {
-   "titulo": "Jean AE12031",
-   "url": "https://terzimayorista.com.uy/p/jean-ae12031/255/296",
-   "marca": "Terzimayorista",
-   "categorias": [
-    "Catalogo",
-    "jeans"
-   ],
-   "descripcion": "⚠️ Información importante sobre tu compra: Para poder ofrecerte el mejor precio mayorista, todos nuestros packs se preparan de forma surtida. Esto significa que los colores y talles se envían de manera aleatoria y no son a elección. Para más detalles o dudas, te sugerimos leer atentamente nuestras políticas de cambios y devoluciones antes de finalizar tu compra.",
-   "caracteristicas": {},
-   "precio_desde": 650.0,
-   "moneda": "UYU",
-   "disponible": true,
-   "imagenes": [
-    "https://cfluna.com/terzimayorista.com.uy/cdn/files/tmp/compressed/normal/5tukqqf553xz0vidousf.jpg",
-    "https://cfluna.com/terzimayorista.com.uy/cdn/files/tmp/compressed/normal/u7hu2qujd8emz52te3rp.jpg",
-    "https://cfluna.com/terzimayorista.com.uy/cdn/files/tmp/compressed/normal/zubpbvq9ejv6rc0jn31l.jpg"
-   ],
-   "variantes": [
-    {
-     "sku": "567-0",
-     "opciones": {},
-     "precio": 650.0,
-     "precio_anterior": 0.0,
-     "disponible": true,
-     "preorden": false,
-     "stock": 54,
-     "url": "https://terzimayorista.com.uy/p/jean-ae12031/255/296"
     }
    ]
   },
@@ -6924,36 +6474,6 @@
    ]
   },
   {
-   "titulo": "Body 26889",
-   "url": "https://terzimayorista.com.uy/p/body-26889/208/249",
-   "marca": "Terzimayorista",
-   "categorias": [
-    "Catalogo",
-    "Bodys"
-   ],
-   "descripcion": "⚠️ Información importante sobre tu compra: Para poder ofrecerte el mejor precio mayorista, todos nuestros packs se preparan de forma surtida. Esto significa que los colores y talles se envían de manera aleatoria y no son a elección. Para más detalles o dudas, te sugerimos leer atentamente nuestras políticas de cambios y devoluciones antes de finalizar tu compra.",
-   "caracteristicas": {},
-   "precio_desde": 390.0,
-   "moneda": "UYU",
-   "disponible": true,
-   "imagenes": [
-    "https://cfluna.com/terzimayorista.com.uy/cdn/files/tmp/compressed/normal/ekntgrug1hf8pa1f5oir.jpg",
-    "https://cfluna.com/terzimayorista.com.uy/cdn/files/tmp/compressed/normal/rdf7eb0sofk0t5e15m1o.jpg"
-   ],
-   "variantes": [
-    {
-     "sku": "507-0",
-     "opciones": {},
-     "precio": 390.0,
-     "precio_anterior": 0.0,
-     "disponible": true,
-     "preorden": false,
-     "stock": 60,
-     "url": "https://terzimayorista.com.uy/p/body-26889/208/249"
-    }
-   ]
-  },
-  {
    "titulo": "Camisa 2568",
    "url": "https://terzimayorista.com.uy/p/camisa-2568/190/231",
    "marca": "Terzimayorista",
@@ -6993,7 +6513,7 @@
    ],
    "descripcion": "⚠️ Información importante sobre tu compra: Para poder ofrecerte el mejor precio mayorista, todos nuestros packs se preparan de forma surtida. Esto significa que los colores y talles se envían de manera aleatoria y no son a elección. Para más detalles o dudas, te sugerimos leer atentamente nuestras políticas de cambios y devoluciones antes de finalizar tu compra.",
    "caracteristicas": {},
-   "precio_desde": 750.0,
+   "precio_desde": 650.0,
    "moneda": "UYU",
    "disponible": true,
    "imagenes": [
@@ -7004,7 +6524,7 @@
     {
      "sku": "504-0",
      "opciones": {},
-     "precio": 750.0,
+     "precio": 650.0,
      "precio_anterior": 0.0,
      "disponible": true,
      "preorden": false,
@@ -7023,7 +6543,7 @@
    ],
    "descripcion": "⚠️ Información importante sobre tu compra: Para poder ofrecerte el mejor precio mayorista, todos nuestros packs se preparan de forma surtida. Esto significa que los colores y talles se envían de manera aleatoria y no son a elección. Para más detalles o dudas, te sugerimos leer atentamente nuestras políticas de cambios y devoluciones antes de finalizar tu compra.",
    "caracteristicas": {},
-   "precio_desde": 390.0,
+   "precio_desde": 290.0,
    "moneda": "UYU",
    "disponible": true,
    "imagenes": [
@@ -7034,42 +6554,12 @@
     {
      "sku": "503-0",
      "opciones": {},
-     "precio": 390.0,
+     "precio": 290.0,
      "precio_anterior": 0.0,
      "disponible": true,
      "preorden": false,
      "stock": 60,
      "url": "https://terzimayorista.com.uy/p/body-a-rayas-26117/213/254"
-    }
-   ]
-  },
-  {
-   "titulo": "Blusa DG007",
-   "url": "https://terzimayorista.com.uy/p/blusa-dg007/237/278",
-   "marca": "Terzimayorista",
-   "categorias": [
-    "Catalogo",
-    "vestidos"
-   ],
-   "descripcion": "⚠️ Información importante sobre tu compra: Para poder ofrecerte el mejor precio mayorista, todos nuestros packs se preparan de forma surtida. Esto significa que los colores y talles se envían de manera aleatoria y no son a elección. Para más detalles o dudas, te sugerimos leer atentamente nuestras políticas de cambios y devoluciones antes de finalizar tu compra.",
-   "caracteristicas": {},
-   "precio_desde": 490.0,
-   "moneda": "UYU",
-   "disponible": true,
-   "imagenes": [
-    "https://cfluna.com/terzimayorista.com.uy/cdn/files/tmp/compressed/normal/xq7einy2gnh5hrbtmdpt.jpg",
-    "https://cfluna.com/terzimayorista.com.uy/cdn/files/tmp/compressed/normal/63rmlukwcaw9r5rdv7lu.jpg"
-   ],
-   "variantes": [
-    {
-     "sku": "604-0",
-     "opciones": {},
-     "precio": 490.0,
-     "precio_anterior": 0.0,
-     "disponible": true,
-     "preorden": false,
-     "stock": 60,
-     "url": "https://terzimayorista.com.uy/p/blusa-dg007/237/278"
     }
    ]
   },
@@ -7173,7 +6663,7 @@
    ],
    "descripcion": "⚠️ Información importante sobre tu compra: Para poder ofrecerte el mejor precio mayorista, todos nuestros packs se preparan de forma surtida. Esto significa que los colores y talles se envían de manera aleatoria y no son a elección. Para más detalles o dudas, te sugerimos leer atentamente nuestras políticas de cambios y devoluciones antes de finalizar tu compra.",
    "caracteristicas": {},
-   "precio_desde": 390.0,
+   "precio_desde": 290.0,
    "moneda": "UYU",
    "disponible": true,
    "imagenes": [
@@ -7184,7 +6674,7 @@
     {
      "sku": "508-0",
      "opciones": {},
-     "precio": 390.0,
+     "precio": 290.0,
      "precio_anterior": 0.0,
      "disponible": true,
      "preorden": false,
@@ -7504,7 +6994,7 @@
    ],
    "descripcion": "⚠️ Información importante sobre tu compra: Para poder ofrecerte el mejor precio mayorista, todos nuestros packs se preparan de forma surtida. Esto significa que los colores y talles se envían de manera aleatoria y no son a elección. Para más detalles o dudas, te sugerimos leer atentamente nuestras políticas de cambios y devoluciones antes de finalizar tu compra.",
    "caracteristicas": {},
-   "precio_desde": 390.0,
+   "precio_desde": 290.0,
    "moneda": "UYU",
    "disponible": true,
    "imagenes": [
@@ -7516,7 +7006,7 @@
     {
      "sku": "492-0",
      "opciones": {},
-     "precio": 390.0,
+     "precio": 290.0,
      "precio_anterior": 0.0,
      "disponible": true,
      "preorden": false,
@@ -7655,7 +7145,7 @@
    ],
    "descripcion": "⚠️ Información importante sobre tu compra: Para poder ofrecerte el mejor precio mayorista, todos nuestros packs se preparan de forma surtida. Esto significa que los colores y talles se envían de manera aleatoria y no son a elección. Para más detalles o dudas, te sugerimos leer atentamente nuestras políticas de cambios y devoluciones antes de finalizar tu compra.",
    "caracteristicas": {},
-   "precio_desde": 390.0,
+   "precio_desde": 290.0,
    "moneda": "UYU",
    "disponible": true,
    "imagenes": [
@@ -7666,7 +7156,7 @@
     {
      "sku": "489-0",
      "opciones": {},
-     "precio": 390.0,
+     "precio": 290.0,
      "precio_anterior": 0.0,
      "disponible": true,
      "preorden": false,

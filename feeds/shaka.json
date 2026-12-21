@@ -1,7 +1,7 @@
 {
  "tienda": "Shaka Cmmnty",
  "url": "https://sh-aka.com.ar",
- "generado": "2026-12-21T15:27:37+00:00",
+ "generado": "2026-12-21T23:05:25+00:00",
  "total": 550,
  "productos": [
   {
@@ -2028,7 +2028,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 15,
+     "stock": 14,
      "url": "https://sh-aka.com.ar/productos/3-or-die-tee-rosa-11ihe/?variant=1645755588"
     },
     {
@@ -3581,7 +3581,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 41,
+     "stock": 40,
      "url": "https://sh-aka.com.ar/productos/squared-boardshort-1q5h0/?variant=1645758144"
     },
     {
@@ -5993,7 +5993,9 @@
    "variantes": [
     {
      "sku": "",
-     "opciones": {},
+     "opciones": {
+      "Talle": "S"
+     },
      "precio": 17500.0,
      "precio_anterior": 35000.0,
      "disponible": false,
@@ -6003,7 +6005,9 @@
     },
     {
      "sku": "371",
-     "opciones": {},
+     "opciones": {
+      "Talle": "M"
+     },
      "precio": 17500.0,
      "precio_anterior": 35000.0,
      "disponible": false,
@@ -6013,7 +6017,9 @@
     },
     {
      "sku": "372",
-     "opciones": {},
+     "opciones": {
+      "Talle": "L"
+     },
      "precio": 17500.0,
      "precio_anterior": 35000.0,
      "disponible": false,
@@ -6470,7 +6476,7 @@
      "precio_anterior": 75000.0,
      "disponible": true,
      "preorden": false,
-     "stock": 24,
+     "stock": 23,
      "url": "https://sh-aka.com.ar/productos/3-waffle-tee-vison-1hs3r/?variant=1602866518"
     },
     {
@@ -6681,7 +6687,7 @@
      "precio_anterior": 135000.0,
      "disponible": true,
      "preorden": false,
-     "stock": 6,
+     "stock": 5,
      "url": "https://sh-aka.com.ar/productos/the-stripes-knit-verde/?variant=1073291206"
     }
    ]
@@ -7341,7 +7347,7 @@
      "precio_anterior": 70000.0,
      "disponible": true,
      "preorden": false,
-     "stock": 43,
+     "stock": 42,
      "url": "https://sh-aka.com.ar/productos/smmr-tee-gris-topo-pxndm/?variant=1615052905"
     },
     {
@@ -8741,9 +8747,7 @@
    "variantes": [
     {
      "sku": "",
-     "opciones": {
-      "Talle": "S"
-     },
+     "opciones": {},
      "precio": 36000.0,
      "precio_anterior": 45000.0,
      "disponible": false,
@@ -8753,9 +8757,7 @@
     },
     {
      "sku": "368",
-     "opciones": {
-      "Talle": "M"
-     },
+     "opciones": {},
      "precio": 36000.0,
      "precio_anterior": 45000.0,
      "disponible": false,
@@ -8765,9 +8767,7 @@
     },
     {
      "sku": "369",
-     "opciones": {
-      "Talle": "L"
-     },
+     "opciones": {},
      "precio": 36000.0,
      "precio_anterior": 45000.0,
      "disponible": false,
@@ -9800,7 +9800,7 @@
      "precio_anterior": 70000.0,
      "disponible": true,
      "preorden": false,
-     "stock": 24,
+     "stock": 23,
      "url": "https://sh-aka.com.ar/productos/smmr-tee-vison-e27ff/?variant=1615038584"
     },
     {
@@ -9910,9 +9910,9 @@
      },
      "precio": 130500.0,
      "precio_anterior": 145000.0,
-     "disponible": true,
+     "disponible": false,
      "preorden": false,
-     "stock": 1,
+     "stock": 0,
      "url": "https://sh-aka.com.ar/productos/smmr-zip-gris-melange-zwx6u/?variant=1615068881"
     },
     {
@@ -9924,7 +9924,7 @@
      "precio_anterior": 145000.0,
      "disponible": true,
      "preorden": false,
-     "stock": 14,
+     "stock": 13,
      "url": "https://sh-aka.com.ar/productos/smmr-zip-gris-melange-zwx6u/?variant=1615068883"
     },
     {
@@ -11020,7 +11020,7 @@
      "precio_anterior": 60000.0,
      "disponible": true,
      "preorden": false,
-     "stock": 28,
+     "stock": 26,
      "url": "https://sh-aka.com.ar/productos/vntg-belt-flame-16yg0/"
     }
    ]
@@ -11924,7 +11924,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 5,
+     "stock": 4,
      "url": "https://sh-aka.com.ar/productos/washed-blue-stripe-jort-vix6d/?variant=1602834041"
     },
     {
@@ -12826,9 +12826,9 @@
      },
      "precio": 95000.0,
      "precio_anterior": null,
-     "disponible": true,
+     "disponible": false,
      "preorden": false,
-     "stock": 5,
+     "stock": 0,
      "url": "https://sh-aka.com.ar/productos/samot-longsleeve-tee-1swxu/?variant=1590100254"
     },
     {
@@ -14672,9 +14672,7 @@
    "variantes": [
     {
      "sku": "",
-     "opciones": {
-      "Talle": "S"
-     },
+     "opciones": {},
      "precio": 15000.0,
      "precio_anterior": 30000.0,
      "disponible": false,
@@ -14684,9 +14682,7 @@
     },
     {
      "sku": "368",
-     "opciones": {
-      "Talle": "M"
-     },
+     "opciones": {},
      "precio": 15000.0,
      "precio_anterior": 30000.0,
      "disponible": false,
@@ -14696,9 +14692,7 @@
     },
     {
      "sku": "369",
-     "opciones": {
-      "Talle": "L"
-     },
+     "opciones": {},
      "precio": 15000.0,
      "precio_anterior": 30000.0,
      "disponible": false,
@@ -15143,7 +15137,7 @@
      "precio_anterior": 135000.0,
      "disponible": true,
      "preorden": false,
-     "stock": 21,
+     "stock": 20,
      "url": "https://sh-aka.com.ar/productos/basic-knit-negro-1quks/?variant=1631288985"
     },
     {
@@ -16536,7 +16530,9 @@
    "variantes": [
     {
      "sku": "",
-     "opciones": {},
+     "opciones": {
+      "Talle": "S"
+     },
      "precio": 17500.0,
      "precio_anterior": 35000.0,
      "disponible": false,
@@ -16546,7 +16542,9 @@
     },
     {
      "sku": "371",
-     "opciones": {},
+     "opciones": {
+      "Talle": "M"
+     },
      "precio": 17500.0,
      "precio_anterior": 35000.0,
      "disponible": false,
@@ -16556,7 +16554,9 @@
     },
     {
      "sku": "372",
-     "opciones": {},
+     "opciones": {
+      "Talle": "L"
+     },
      "precio": 17500.0,
      "precio_anterior": 35000.0,
      "disponible": false,
@@ -18267,7 +18267,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 12,
+     "stock": 11,
      "url": "https://sh-aka.com.ar/productos/bigger-cmmnty-knit-negro/?variant=1251848881"
     },
     {
@@ -20581,7 +20581,9 @@
    "variantes": [
     {
      "sku": "",
-     "opciones": {},
+     "opciones": {
+      "Talle": "1"
+     },
      "precio": 90000.0,
      "precio_anterior": null,
      "disponible": false,
@@ -20591,7 +20593,9 @@
     },
     {
      "sku": "",
-     "opciones": {},
+     "opciones": {
+      "Talle": "2"
+     },
      "precio": 90000.0,
      "precio_anterior": null,
      "disponible": false,
@@ -22076,7 +22080,7 @@
      "precio_anterior": 95000.0,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 9,
      "url": "https://sh-aka.com.ar/productos/vntg-polo-azul-marino-10axs/?variant=1631288952"
     },
     {
@@ -22088,7 +22092,7 @@
      "precio_anterior": 95000.0,
      "disponible": true,
      "preorden": false,
-     "stock": 22,
+     "stock": 21,
      "url": "https://sh-aka.com.ar/productos/vntg-polo-azul-marino-10axs/?variant=1631288953"
     },
     {
@@ -23490,7 +23494,7 @@
      "precio_anterior": 145000.0,
      "disponible": true,
      "preorden": false,
-     "stock": 6,
+     "stock": 5,
      "url": "https://sh-aka.com.ar/productos/samot-pant-tear-resistant-9tdzn/?variant=1590127429"
     },
     {
@@ -23836,7 +23840,7 @@
      "precio_anterior": 135000.0,
      "disponible": true,
      "preorden": false,
-     "stock": 6,
+     "stock": 5,
      "url": "https://sh-aka.com.ar/productos/basic-knit-rojo-1glhq/?variant=1631289292"
     },
     {
@@ -24427,7 +24431,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 4,
+     "stock": 3,
      "url": "https://sh-aka.com.ar/productos/3-cap/"
     }
    ]
@@ -24693,7 +24697,7 @@
    "caracteristicas": {},
    "precio_desde": 85000.0,
    "moneda": "ARS",
-   "disponible": true,
+   "disponible": false,
    "imagenes": [
     "https://acdn-us.mitiendanube.com/stores/001/708/518/products/camisa-cuadros-marron-hombre-1-b64024fc391905ee0017955611550912-1024-1024.webp",
     "https://acdn-us.mitiendanube.com/stores/001/708/518/products/camisa-cuadros-marron-mujer-detalle-6fd4bb4fbf3c36126917955611551103-1024-1024.webp",
@@ -24719,9 +24723,9 @@
      },
      "precio": 85000.0,
      "precio_anterior": null,
-     "disponible": true,
+     "disponible": false,
      "preorden": false,
-     "stock": 2,
+     "stock": 0,
      "url": "https://sh-aka.com.ar/productos/fire-3-shirt-marron-1962n/?variant=1645756640"
     },
     {
@@ -25754,9 +25758,7 @@
    "variantes": [
     {
      "sku": "654",
-     "opciones": {
-      "Talle": "TALLE UNICO"
-     },
+     "opciones": {},
      "precio": 12000.0,
      "precio_anterior": null,
      "disponible": false,
@@ -26496,7 +26498,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 2,
+     "stock": 1,
      "url": "https://sh-aka.com.ar/productos/sk8-waffle-tee-1p6am/?variant=1645757581"
     },
     {
@@ -28862,7 +28864,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 15,
+     "stock": 14,
      "url": "https://sh-aka.com.ar/productos/flame-jort-gris-ux3p0/?variant=1645757303"
     },
     {
@@ -29909,7 +29911,9 @@
    "variantes": [
     {
      "sku": "747",
-     "opciones": {},
+     "opciones": {
+      "Talle": "S"
+     },
      "precio": 15000.0,
      "precio_anterior": 30000.0,
      "disponible": false,
@@ -29919,7 +29923,9 @@
     },
     {
      "sku": "748",
-     "opciones": {},
+     "opciones": {
+      "Talle": "M"
+     },
      "precio": 15000.0,
      "precio_anterior": 30000.0,
      "disponible": false,
@@ -29929,7 +29935,9 @@
     },
     {
      "sku": "749",
-     "opciones": {},
+     "opciones": {
+      "Talle": "L"
+     },
      "precio": 15000.0,
      "precio_anterior": 30000.0,
      "disponible": false,
@@ -30310,7 +30318,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 4,
+     "stock": 3,
      "url": "https://sh-aka.com.ar/productos/3-jort-gris-melange-18swx/?variant=1631289723"
     },
     {
@@ -30790,7 +30798,7 @@
      "precio_anterior": 70000.0,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 9,
      "url": "https://sh-aka.com.ar/productos/smmr-ranglan-tee-beige-a79j2/?variant=1628929548"
     },
     {
@@ -31581,7 +31589,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 127,
+     "stock": 124,
      "url": "https://sh-aka.com.ar/productos/shk-boxer/?variant=844275436"
     },
     {
@@ -31593,7 +31601,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 11,
+     "stock": 9,
      "url": "https://sh-aka.com.ar/productos/shk-boxer/?variant=844275441"
     }
    ]
@@ -32749,9 +32757,9 @@
      },
      "precio": 56000.0,
      "precio_anterior": 70000.0,
-     "disponible": true,
+     "disponible": false,
      "preorden": false,
-     "stock": 4,
+     "stock": 0,
      "url": "https://sh-aka.com.ar/productos/easy-big-c-tee-11mye/?variant=1555341723"
     },
     {
@@ -34144,7 +34152,7 @@
      "precio_anterior": 125000.0,
      "disponible": true,
      "preorden": false,
-     "stock": 5,
+     "stock": 3,
      "url": "https://sh-aka.com.ar/productos/s-jort-1ejlm/?variant=1631289359"
     }
    ]

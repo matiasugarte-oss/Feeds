@@ -1,7 +1,7 @@
 {
  "tienda": "Vlackhockey",
  "url": "https://www.vlackhockey.com.ar",
- "generado": "2026-12-21T15:35:31+00:00",
+ "generado": "2026-12-21T23:12:16+00:00",
  "total": 780,
  "productos": [
   {
@@ -4329,8 +4329,8 @@
     {
      "sku": "26F1900   102",
      "opciones": {
-      "Color": "Negro",
-      "Talle": "2"
+      "Talle": "Negro",
+      "Color": "2"
      },
      "precio": 13200.0,
      "precio_anterior": null,
@@ -4342,8 +4342,8 @@
     {
      "sku": "26F1900   103",
      "opciones": {
-      "Color": "Negro",
-      "Talle": "3"
+      "Talle": "Negro",
+      "Color": "3"
      },
      "precio": 13200.0,
      "precio_anterior": null,
@@ -4355,8 +4355,8 @@
     {
      "sku": "26F1900   104",
      "opciones": {
-      "Color": "Negro",
-      "Talle": "4"
+      "Talle": "Negro",
+      "Color": "4"
      },
      "precio": 13200.0,
      "precio_anterior": null,
@@ -4368,8 +4368,8 @@
     {
      "sku": "26F1900   105",
      "opciones": {
-      "Color": "Negro",
-      "Talle": "5"
+      "Talle": "Negro",
+      "Color": "5"
      },
      "precio": 13200.0,
      "precio_anterior": null,
@@ -6643,8 +6643,8 @@
     {
      "sku": "23B0001   AQ34",
      "opciones": {
-      "Color": "34",
-      "Talle": "Aqua"
+      "Talle": "34",
+      "Color": "Aqua"
      },
      "precio": 113750.0,
      "precio_anterior": 175000.0,
@@ -6656,8 +6656,8 @@
     {
      "sku": "23B0001   AQ35",
      "opciones": {
-      "Color": "35",
-      "Talle": "Aqua"
+      "Talle": "35",
+      "Color": "Aqua"
      },
      "precio": 113750.0,
      "precio_anterior": 175000.0,
@@ -6669,8 +6669,8 @@
     {
      "sku": "23B0001   AQ36",
      "opciones": {
-      "Color": "36",
-      "Talle": "Aqua"
+      "Talle": "36",
+      "Color": "Aqua"
      },
      "precio": 113750.0,
      "precio_anterior": 175000.0,
@@ -6682,8 +6682,8 @@
     {
      "sku": "23B0001   AQ37",
      "opciones": {
-      "Color": "37",
-      "Talle": "Aqua"
+      "Talle": "37",
+      "Color": "Aqua"
      },
      "precio": 113750.0,
      "precio_anterior": 175000.0,
@@ -6695,8 +6695,8 @@
     {
      "sku": "23B0001   AQ38",
      "opciones": {
-      "Color": "38",
-      "Talle": "Aqua"
+      "Talle": "38",
+      "Color": "Aqua"
      },
      "precio": 113750.0,
      "precio_anterior": 175000.0,
@@ -6708,8 +6708,8 @@
     {
      "sku": "23B0001   AQ39",
      "opciones": {
-      "Color": "39",
-      "Talle": "Aqua"
+      "Talle": "39",
+      "Color": "Aqua"
      },
      "precio": 113750.0,
      "precio_anterior": 175000.0,
@@ -6721,8 +6721,8 @@
     {
      "sku": "23B0001   AQ40",
      "opciones": {
-      "Color": "40",
-      "Talle": "Aqua"
+      "Talle": "40",
+      "Color": "Aqua"
      },
      "precio": 113750.0,
      "precio_anterior": 175000.0,
@@ -6734,8 +6734,8 @@
     {
      "sku": "23B0001   AQ41",
      "opciones": {
-      "Color": "41",
-      "Talle": "Aqua"
+      "Talle": "41",
+      "Color": "Aqua"
      },
      "precio": 113750.0,
      "precio_anterior": 175000.0,
@@ -6747,8 +6747,8 @@
     {
      "sku": "23B0001   AQ42",
      "opciones": {
-      "Color": "42",
-      "Talle": "Aqua"
+      "Talle": "42",
+      "Color": "Aqua"
      },
      "precio": 113750.0,
      "precio_anterior": 175000.0,
@@ -9667,7 +9667,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 6,
      "url": "https://www.vlackhockey.com.ar/productos/over-grip-vlack-pgj14/"
     }
    ]
@@ -9833,9 +9833,9 @@
      },
      "precio": 26800.0,
      "precio_anterior": null,
-     "disponible": false,
+     "disponible": true,
      "preorden": false,
-     "stock": 0,
+     "stock": 4,
      "url": "https://www.vlackhockey.com.ar/productos/calza-branis/?variant=1321039451"
     }
    ]
@@ -12210,6 +12210,7 @@
     {
      "sku": "26P5326   AQXXS",
      "opciones": {
+      "Talle": "Aqua",
       "Color": "XXS"
      },
      "precio": 65000.0,
@@ -12222,6 +12223,7 @@
     {
      "sku": "26P5326   AQXS",
      "opciones": {
+      "Talle": "Aqua",
       "Color": "XS"
      },
      "precio": 65000.0,
@@ -12597,7 +12599,7 @@
    "caracteristicas": {},
    "precio_desde": 65000.0,
    "moneda": "ARS",
-   "disponible": false,
+   "disponible": true,
    "imagenes": [
     "https://acdn-us.mitiendanube.com/stores/001/979/534/products/copia-de-badak-api_fucsia_0220-5901037b88531b4e9717697013874581-1024-1024.webp",
     "https://acdn-us.mitiendanube.com/stores/001/979/534/products/badak-api_fucsia_0220-07de81d4d20dd5d6bf17695361207233-1024-1024.webp",
@@ -12638,9 +12640,9 @@
      },
      "precio": 65000.0,
      "precio_anterior": null,
-     "disponible": false,
+     "disponible": true,
      "preorden": false,
-     "stock": 0,
+     "stock": 5,
      "url": "https://www.vlackhockey.com.ar/productos/badak-api-20262/?variant=1397200448"
     },
     {
@@ -12651,9 +12653,9 @@
      },
      "precio": 65000.0,
      "precio_anterior": null,
-     "disponible": false,
+     "disponible": true,
      "preorden": false,
-     "stock": 0,
+     "stock": 5,
      "url": "https://www.vlackhockey.com.ar/productos/badak-api-20262/?variant=1397200456"
     },
     {
@@ -13262,7 +13264,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 12,
+     "stock": 11,
      "url": "https://www.vlackhockey.com.ar/productos/funda-hockey-compact-rhino6/"
     }
    ]
@@ -16259,8 +16261,8 @@
     {
      "sku": "23B0002   2030",
      "opciones": {
-      "Talle": "30",
-      "Color": "Azul"
+      "Color": "30",
+      "Talle": "Azul"
      },
      "precio": 85000.0,
      "precio_anterior": null,
@@ -16272,8 +16274,8 @@
     {
      "sku": "23B0002   2031",
      "opciones": {
-      "Talle": "31",
-      "Color": "Azul"
+      "Color": "31",
+      "Talle": "Azul"
      },
      "precio": 85000.0,
      "precio_anterior": null,
@@ -16285,8 +16287,8 @@
     {
      "sku": "23B0002   2032",
      "opciones": {
-      "Talle": "32",
-      "Color": "Azul"
+      "Color": "32",
+      "Talle": "Azul"
      },
      "precio": 85000.0,
      "precio_anterior": null,
@@ -16298,8 +16300,8 @@
     {
      "sku": "23B0002   2033",
      "opciones": {
-      "Talle": "33",
-      "Color": "Azul"
+      "Color": "33",
+      "Talle": "Azul"
      },
      "precio": 85000.0,
      "precio_anterior": null,
@@ -16311,8 +16313,8 @@
     {
      "sku": "23B0002   2034",
      "opciones": {
-      "Talle": "34",
-      "Color": "Azul"
+      "Color": "34",
+      "Talle": "Azul"
      },
      "precio": 85000.0,
      "precio_anterior": null,
@@ -16324,8 +16326,8 @@
     {
      "sku": "23B0002   2035",
      "opciones": {
-      "Talle": "35",
-      "Color": "Azul"
+      "Color": "35",
+      "Talle": "Azul"
      },
      "precio": 85000.0,
      "precio_anterior": null,
@@ -16337,8 +16339,8 @@
     {
      "sku": "23B0002   2036",
      "opciones": {
-      "Talle": "36",
-      "Color": "Azul"
+      "Color": "36",
+      "Talle": "Azul"
      },
      "precio": 85000.0,
      "precio_anterior": null,
@@ -20883,7 +20885,7 @@
      "precio_anterior": 175000.0,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 9,
      "url": "https://www.vlackhockey.com.ar/productos/botines-rh01/?variant=811553993"
     },
     {
@@ -22797,8 +22799,8 @@
     {
      "sku": "61E1701   01XS",
      "opciones": {
-      "Color": "XS",
-      "Talle": "Blanco"
+      "Talle": "XS",
+      "Color": "Blanco"
      },
      "precio": 26100.0,
      "precio_anterior": null,
@@ -22810,8 +22812,8 @@
     {
      "sku": "61E1701   01S",
      "opciones": {
-      "Color": "S",
-      "Talle": "Blanco"
+      "Talle": "S",
+      "Color": "Blanco"
      },
      "precio": 26100.0,
      "precio_anterior": null,
@@ -22823,8 +22825,8 @@
     {
      "sku": "61E1701   01M",
      "opciones": {
-      "Color": "M",
-      "Talle": "Blanco"
+      "Talle": "M",
+      "Color": "Blanco"
      },
      "precio": 26100.0,
      "precio_anterior": null,
@@ -22836,8 +22838,8 @@
     {
      "sku": "61E1701   01L",
      "opciones": {
-      "Color": "L",
-      "Talle": "Blanco"
+      "Talle": "L",
+      "Color": "Blanco"
      },
      "precio": 26100.0,
      "precio_anterior": null,
@@ -22849,8 +22851,8 @@
     {
      "sku": "61E1701   01XL",
      "opciones": {
-      "Color": "XL",
-      "Talle": "Blanco"
+      "Talle": "XL",
+      "Color": "Blanco"
      },
      "precio": 26100.0,
      "precio_anterior": null,
@@ -24686,7 +24688,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 4,
+     "stock": 3,
      "url": "https://www.vlackhockey.com.ar/productos/botines-rh023/?variant=1083577085"
     },
     {
@@ -24922,7 +24924,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 9,
+     "stock": 7,
      "url": "https://www.vlackhockey.com.ar/productos/skinny-rhino6/"
     }
    ]
@@ -25028,7 +25030,7 @@
      "precio_anterior": 175000.0,
      "disponible": true,
      "preorden": false,
-     "stock": 6,
+     "stock": 5,
      "url": "https://www.vlackhockey.com.ar/productos/botines-rh011/?variant=811556904"
     },
     {
@@ -29072,7 +29074,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 4,
+     "stock": 3,
      "url": "https://www.vlackhockey.com.ar/productos/badak-api-2026/?variant=1397200015"
     }
    ]
@@ -29394,7 +29396,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 6,
      "url": "https://www.vlackhockey.com.ar/productos/badak-api-20263/?variant=1397200659"
     },
     {
@@ -29405,9 +29407,9 @@
      },
      "precio": 65000.0,
      "precio_anterior": null,
-     "disponible": false,
+     "disponible": true,
      "preorden": false,
-     "stock": 0,
+     "stock": 5,
      "url": "https://www.vlackhockey.com.ar/productos/badak-api-20263/?variant=1397200676"
     },
     {
@@ -29431,9 +29433,9 @@
      },
      "precio": 65000.0,
      "precio_anterior": null,
-     "disponible": false,
+     "disponible": true,
      "preorden": false,
-     "stock": 0,
+     "stock": 5,
      "url": "https://www.vlackhockey.com.ar/productos/badak-api-20263/?variant=1397200709"
     }
    ]
@@ -30208,8 +30210,8 @@
     {
      "sku": "26F1900   432",
      "opciones": {
-      "Color": "Rosa",
-      "Talle": "2"
+      "Talle": "Rosa",
+      "Color": "2"
      },
      "precio": 13200.0,
      "precio_anterior": null,
@@ -30221,8 +30223,8 @@
     {
      "sku": "26F1900   433",
      "opciones": {
-      "Color": "Rosa",
-      "Talle": "3"
+      "Talle": "Rosa",
+      "Color": "3"
      },
      "precio": 13200.0,
      "precio_anterior": null,
@@ -30234,8 +30236,8 @@
     {
      "sku": "26F1900   434",
      "opciones": {
-      "Color": "Rosa",
-      "Talle": "4"
+      "Talle": "Rosa",
+      "Color": "4"
      },
      "precio": 13200.0,
      "precio_anterior": null,
@@ -30247,8 +30249,8 @@
     {
      "sku": "26F1900   435",
      "opciones": {
-      "Color": "Rosa",
-      "Talle": "5"
+      "Talle": "Rosa",
+      "Color": "5"
      },
      "precio": 13200.0,
      "precio_anterior": null,
@@ -30415,7 +30417,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 3,
+     "stock": 2,
      "url": "https://www.vlackhockey.com.ar/productos/wit-3d-extreme-100-00-2026/"
     }
    ]
@@ -31217,8 +31219,8 @@
     {
      "sku": "26H5674   70SR",
      "opciones": {
-      "Talle": "Violeta",
-      "Color": "SR"
+      "Color": "Violeta",
+      "Talle": "SR"
      },
      "precio": 6000.0,
      "precio_anterior": null,
@@ -31230,8 +31232,8 @@
     {
      "sku": "26H5674   70JR",
      "opciones": {
-      "Talle": "Violeta",
-      "Color": "JR"
+      "Color": "Violeta",
+      "Talle": "JR"
      },
      "precio": 6000.0,
      "precio_anterior": null,
@@ -35253,8 +35255,8 @@
     {
      "sku": "41B1200   21XS",
      "opciones": {
-      "Color": "XS",
-      "Talle": "Azul marino"
+      "Talle": "XS",
+      "Color": "Azul marino"
      },
      "precio": 34500.0,
      "precio_anterior": null,
@@ -35266,8 +35268,8 @@
     {
      "sku": "41B1200   21S",
      "opciones": {
-      "Color": "S",
-      "Talle": "Azul marino"
+      "Talle": "S",
+      "Color": "Azul marino"
      },
      "precio": 34500.0,
      "precio_anterior": null,
@@ -35279,8 +35281,8 @@
     {
      "sku": "41B1200   21M",
      "opciones": {
-      "Color": "M",
-      "Talle": "Azul marino"
+      "Talle": "M",
+      "Color": "Azul marino"
      },
      "precio": 34500.0,
      "precio_anterior": null,
@@ -35292,8 +35294,8 @@
     {
      "sku": "41B1200   21L",
      "opciones": {
-      "Color": "L",
-      "Talle": "Azul marino"
+      "Talle": "L",
+      "Color": "Azul marino"
      },
      "precio": 34500.0,
      "precio_anterior": null,
@@ -35305,8 +35307,8 @@
     {
      "sku": "41B1200   21XL",
      "opciones": {
-      "Color": "XL",
-      "Talle": "Azul marino"
+      "Talle": "XL",
+      "Color": "Azul marino"
      },
      "precio": 34500.0,
      "precio_anterior": null,
@@ -36189,7 +36191,7 @@
     {
      "sku": "26P5327   10",
      "opciones": {
-      "Talle": "Negro"
+      "Color": "Negro"
      },
      "precio": 110000.0,
      "precio_anterior": null,
@@ -36907,6 +36909,7 @@
     {
      "sku": "26P0917   2035",
      "opciones": {
+      "Talle": "Azul",
       "Color": "35\""
      },
      "precio": 160000.0,
@@ -36919,6 +36922,7 @@
     {
      "sku": "26P0917   20375",
      "opciones": {
+      "Talle": "Azul",
       "Color": "37.5\""
      },
      "precio": 160000.0,
@@ -43298,8 +43302,8 @@
     {
      "sku": "26H5672   39JR",
      "opciones": {
-      "Color": "Verde",
-      "Talle": "JR"
+      "Talle": "Verde",
+      "Color": "JR"
      },
      "precio": 6000.0,
      "precio_anterior": null,
@@ -43311,8 +43315,8 @@
     {
      "sku": "26H5672   39SR",
      "opciones": {
-      "Color": "Verde",
-      "Talle": "SR"
+      "Talle": "Verde",
+      "Color": "SR"
      },
      "precio": 6000.0,
      "precio_anterior": null,
@@ -44820,9 +44824,9 @@
      },
      "precio": 34500.0,
      "precio_anterior": null,
-     "disponible": true,
+     "disponible": false,
      "preorden": false,
-     "stock": 1,
+     "stock": 0,
      "url": "https://www.vlackhockey.com.ar/productos/short-huila-damas/?variant=1016599518"
     }
    ]
@@ -46486,9 +46490,9 @@
      },
      "precio": 35500.0,
      "precio_anterior": null,
-     "disponible": true,
+     "disponible": false,
      "preorden": false,
-     "stock": 1,
+     "stock": 0,
      "url": "https://www.vlackhockey.com.ar/productos/pollera-pilmay-ninas4/?variant=458602683"
     },
     {
@@ -47586,7 +47590,7 @@
      "precio_anterior": 65000.0,
      "disponible": true,
      "preorden": false,
-     "stock": 5,
+     "stock": 4,
      "url": "https://www.vlackhockey.com.ar/productos/badak-api1/?variant=980087430"
     },
     {
@@ -48979,21 +48983,21 @@
     {
      "sku": "26P0919   2026",
      "opciones": {
-      "Talle": "26",
-      "Color": "Azul"
+      "Color": "26",
+      "Talle": "Azul"
      },
      "precio": 65000.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 4,
+     "stock": 3,
      "url": "https://www.vlackhockey.com.ar/productos/badak-api-20261/?variant=1544730348"
     },
     {
      "sku": "26P0919   2028",
      "opciones": {
-      "Talle": "28",
-      "Color": "Azul"
+      "Color": "28",
+      "Talle": "Azul"
      },
      "precio": 65000.0,
      "precio_anterior": null,
@@ -49005,8 +49009,8 @@
     {
      "sku": "26P0919   2030",
      "opciones": {
-      "Talle": "30",
-      "Color": "Azul"
+      "Color": "30",
+      "Talle": "Azul"
      },
      "precio": 65000.0,
      "precio_anterior": null,
@@ -49018,21 +49022,21 @@
     {
      "sku": "26P0919   2032",
      "opciones": {
-      "Talle": "32",
-      "Color": "Azul"
+      "Color": "32",
+      "Talle": "Azul"
      },
      "precio": 65000.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 6,
      "url": "https://www.vlackhockey.com.ar/productos/badak-api-20261/?variant=1397200180"
     },
     {
      "sku": "26P0919   2034",
      "opciones": {
-      "Talle": "34",
-      "Color": "Azul"
+      "Color": "34",
+      "Talle": "Azul"
      },
      "precio": 65000.0,
      "precio_anterior": null,
@@ -51231,7 +51235,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 16,
+     "stock": 15,
      "url": "https://www.vlackhockey.com.ar/productos/bocha-multicolor-vlack/"
     }
    ]
@@ -54515,7 +54519,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 8,
+     "stock": 7,
      "url": "https://www.vlackhockey.com.ar/productos/funda-hockey-compact-rhino10/"
     }
    ]
@@ -55667,7 +55671,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 5,
+     "stock": 4,
      "url": "https://www.vlackhockey.com.ar/productos/badak-api-20264/?variant=1397201114"
     },
     {
