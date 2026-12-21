@@ -1,7 +1,7 @@
 {
  "tienda": "Vlackhockey",
  "url": "https://www.vlackhockey.com.ar",
- "generado": "2026-12-20T23:44:05+00:00",
+ "generado": "2026-12-21T05:52:35+00:00",
  "total": 780,
  "productos": [
   {
@@ -1457,7 +1457,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 2,
+     "stock": 1,
      "url": "https://www.vlackhockey.com.ar/productos/bufago-premium-negro/?variant=410672256"
     }
    ]
@@ -5827,9 +5827,9 @@
      },
      "precio": 24100.0,
      "precio_anterior": null,
-     "disponible": true,
+     "disponible": false,
      "preorden": false,
-     "stock": 2,
+     "stock": 0,
      "url": "https://www.vlackhockey.com.ar/productos/top-addo5/?variant=1044293573"
     }
    ]
@@ -13251,7 +13251,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 14,
+     "stock": 13,
      "url": "https://www.vlackhockey.com.ar/productos/funda-hockey-compact-rhino6/"
     }
    ]
@@ -16142,7 +16142,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 5,
+     "stock": 4,
      "url": "https://www.vlackhockey.com.ar/productos/nile-premium-80-20-20261/"
     }
    ]
@@ -29400,7 +29400,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 3,
+     "stock": 1,
      "url": "https://www.vlackhockey.com.ar/productos/badak-api-20263/?variant=1397200659"
     },
     {
@@ -35795,6 +35795,7 @@
     {
      "sku": "51E1702   2110",
      "opciones": {
+      "Talle": "10",
       "Color": "Azul Marino"
      },
      "precio": 24100.0,
@@ -35807,6 +35808,7 @@
     {
      "sku": "51E1702   2112",
      "opciones": {
+      "Talle": "12",
       "Color": "Azul Marino"
      },
      "precio": 24100.0,
@@ -35819,13 +35821,14 @@
     {
      "sku": "51E1702   2114",
      "opciones": {
+      "Talle": "14",
       "Color": "Azul Marino"
      },
      "precio": 24100.0,
      "precio_anterior": null,
-     "disponible": true,
+     "disponible": false,
      "preorden": false,
-     "stock": 1,
+     "stock": 0,
      "url": "https://www.vlackhockey.com.ar/productos/top-addo3/?variant=1044291581"
     }
    ]
@@ -49679,7 +49682,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 3,
+     "stock": 2,
      "url": "https://www.vlackhockey.com.ar/productos/top-addo1/?variant=1044289383"
     }
    ]
@@ -53014,9 +53017,9 @@
      },
      "precio": 85000.0,
      "precio_anterior": null,
-     "disponible": true,
+     "disponible": false,
      "preorden": false,
-     "stock": 1,
+     "stock": 0,
      "url": "https://www.vlackhockey.com.ar/productos/botines-rh024/?variant=1083622867"
     },
     {
