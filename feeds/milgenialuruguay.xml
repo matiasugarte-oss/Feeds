@@ -5,6 +5,464 @@
     <link>https://milgenialuruguay.com</link>
     <description>Catalogo completo de productos</description>
     <item>
+      <g:id>2162-0</g:id>
+      <g:title>Juego de Varilla Magnético 25 Piezas</g:title>
+      <g:description>.mg-magnetic {
+
+--mg-green: #0D8B48;
+
+--mg-text: #222222;
+
+--mg-muted: #626262;
+
+--mg-background: #F6F7F6; width: 100%; max-width: 850px; margin: 0 auto; font-family: 'Fredoka', sans-serif; color: var(--mg-text); text-align: center; line-height: 1.6;
+
+}
+
+.mg-magnetic *,
+
+.mg-magnetic h2,
+
+.mg-magnetic h3,
+
+.mg-magnetic h2 { font-size: clamp(28px, 4.5vw, 38px); font-weight: 600; line-height: 1.2; color: var(--mg-text);
+
+.mg-magnetic.mg-demo { width: 100%; max-width: 580px; margin: 26px auto 0; overflow: hidden; border-radius: 16px; background: var(--mg-background);
+
+.mg-magnetic.mg-benefits-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; margin-top: 30px;
+
+.mg-magnetic.mg-icon { display: grid; place-items: center; width: 58px; height: 58px; border-radius: 16px; background: #E5F1E9; color: var(--mg-green); margin-bottom: 4px;
+
+.mg-magnetic.mg-icon svg { width: 28px; height: 28px; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round;
+
+.mg-magnetic.mg-detail { display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 15px 4px; border-bottom: 1px solid #E6E6E6; font-size: 16px;
+
+.mg-magnetic.mg-reveal.mg-pending { opacity: 0; transform: translateY(14px);
+
+.mg-magnetic.mg-reveal { transition opacity 0.65s ease, transform 0.65s ease;
+
+.mg-magnetic.mg-benefits-grid { grid-template-columns: 1fr; gap: 26px;
+
+.mg-magnetic.mg-reveal,
+
+.mg-magnetic.mg-reveal.mg-pending { opacity: 1; transform: none; transition: none;
+
+25 piezas, infinitas ideas.
+
+Transformá cada momento de juego en una nueva aventura. Con sus piezas magnéticas, los más chicos pueden unir, construir y crear sus propias figuras.
+
+Aprender también puede ser divertido.
+
+Más creatividad
+
+Imaginá nuevas formas y convertí cada idea en una construcción diferente.
+
+Aprendizaje jugando
+
+Ejercitá la coordinación y la motricidad fina mientras unís las piezas.
+
+Diversión sin pantallas
+
+Una alternativa para disfrutar del juego y explorar nuevas ideas lejos del celular.
+
+Armá, desarmá y volvé a crear.
+
+Sus conexiones magnéticas permiten combinar las piezas de diferentes maneras, haciendo que cada partida sea una oportunidad para construir algo nuevo.
+
+Cantidad de piezas
+
+25
+
+Tipo de conexión
+
+Magnética
+
+Tipo de juego
+
+Construcción creativa
+
+(() =&gt; { const sections = document.querySelectorAll(
+
+); sections.forEach((section) =&gt; { section.setAttribute('data-mg-ready', 'true'); const reducedMotion = window.matchMedia(
+
+).matches; if ( reducedMotion ||
+
+!('IntersectionObserver' in window)
+
+) return; const elements = section.querySelectorAll('.mg-reveal'); const observer = new IntersectionObserver(
+
+(entries) =&gt; { entries.forEach((entry) =&gt; { if (!entry.isIntersecting) return; entry.target.classList.remove('mg-pending'); observer.unobserve(entry.target);
+
+});
+
+},
+
+); elements.forEach((element) =&gt; { if ( element.getBoundingClientRect().top &gt; window.innerHeight
+
+) { element.classList.add('mg-pending'); observer.observe(element);
+
+})();
+
+Características:
+- @import url('https: //fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600&amp;display=swap')
+- .mg-magnetic *: :before
+- .mg-magnetic p { font-family: inherit; margin: 0; letter-spacing: normal
+- .mg-magnetic h3 { font-size: 19px; font-weight: 500; line-height: 1.3
+- .mg-magnetic p { font-size: 17px; font-weight: 400; color: var(--mg-muted); line-height: 1.65
+- .mg-magnetic.mg-highlight { color: var(--mg-green)
+- .mg-magnetic.mg-section { padding: 38px 16px
+- .mg-magnetic.mg-intro { max-width: 640px; margin: 16px auto 0
+- .mg-magnetic.mg-demo img { display: block; width: 100%; height: auto; margin: 0; border-radius: 16px
+- .mg-magnetic.mg-benefits { background: var(--mg-background); border-radius: 20px; padding: 38px 20px
+- .mg-magnetic.mg-benefit { display: flex; flex-direction: column; align-items: center; gap: 10px
+- .mg-magnetic.mg-benefit p { font-size: 15px; line-height: 1.5
+- .mg-magnetic.mg-details { max-width: 580px; margin: 26px auto 0; border-top: 1px solid #E6E6E6; text-align: left
+- .mg-magnetic.mg-detail dt { font-weight: 500
+- .mg-magnetic.mg-detail dd { margin: 0; color: var(--mg-muted); text-align: right
+- @media (max-width: 600px) {
+- .mg-magnetic.mg-benefits { padding: 38px 20px; margin: 0 16px
+- .mg-magnetic.mg-benefit { max-width: 280px; margin: 0 auto
+- .mg-magnetic.mg-demo { margin-top: 22px
+- .mg-magnetic.mg-detail { font-size: 15px
+- @media (prefers-reduced-motion: reduce) {
+- '[data-mg-magnetic]: not([data-mg-ready])'
+- '(prefers-reduced-motion: reduce)'
+- { threshold: 0.08 }</g:description>
+      <g:link>https://milgenialuruguay.com/products/juego-de-varilla-magnetico-130-piezas?variant=50264800198970</g:link>
+      <g:image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/portada_ffe1d1d7-dc4f-4e7d-8d23-aa359293f8fa.png?v=1797857217</g:image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo1_ceb24ed6-8471-4924-ad31-a4cfaf7f8c8d.png?v=1797857217</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo2_f5abe239-e1b2-4198-80f2-bb521286e0a3.png?v=1797857217</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo3_89536b76-25cf-4d54-b6d9-ddd0d20f3581.png?v=1797857217</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo5_825372db-c878-4348-942d-ef4f99fc0323.png?v=1797857217</g:additional_image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>2390.00 UYU</g:price>
+      <g:sale_price>1890.00 UYU</g:sale_price>
+      <g:brand>MilGenial Uruguay</g:brand>
+      <g:mpn>2162-0</g:mpn>
+      <g:condition>new</g:condition>
+      <g:product_type>Juegos y Juguetes</g:product_type>
+      <g:age_group>kids</g:age_group>
+      <g:color>var(--mg-green)</g:color>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>@import url('https</g:attribute_name><g:attribute_value>//fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600&amp;display=swap')</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-magnetic *</g:attribute_name><g:attribute_value>:before</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-magnetic p { font-family</g:attribute_name><g:attribute_value>inherit; margin: 0; letter-spacing: normal</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-magnetic h3 { font-size</g:attribute_name><g:attribute_value>19px; font-weight: 500; line-height: 1.3</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-magnetic p { font-size</g:attribute_name><g:attribute_value>17px; font-weight: 400; color: var(--mg-muted); line-height: 1.65</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-magnetic.mg-highlight { color</g:attribute_name><g:attribute_value>var(--mg-green)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-magnetic.mg-section { padding</g:attribute_name><g:attribute_value>38px 16px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-magnetic.mg-intro { max-width</g:attribute_name><g:attribute_value>640px; margin: 16px auto 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-magnetic.mg-demo img { display</g:attribute_name><g:attribute_value>block; width: 100%; height: auto; margin: 0; border-radius: 16px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-magnetic.mg-benefits { background</g:attribute_name><g:attribute_value>var(--mg-background); border-radius: 20px; padding: 38px 20px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-magnetic.mg-benefit { display</g:attribute_name><g:attribute_value>flex; flex-direction: column; align-items: center; gap: 10px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-magnetic.mg-benefit p { font-size</g:attribute_name><g:attribute_value>15px; line-height: 1.5</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-magnetic.mg-details { max-width</g:attribute_name><g:attribute_value>580px; margin: 26px auto 0; border-top: 1px solid #E6E6E6; text-align: left</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-magnetic.mg-detail dt { font-weight</g:attribute_name><g:attribute_value>500</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-magnetic.mg-detail dd { margin</g:attribute_name><g:attribute_value>0; color: var(--mg-muted); text-align: right</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>@media (max-width</g:attribute_name><g:attribute_value>600px) {</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-magnetic.mg-benefits { padding</g:attribute_name><g:attribute_value>38px 20px; margin: 0 16px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-magnetic.mg-benefit { max-width</g:attribute_name><g:attribute_value>280px; margin: 0 auto</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-magnetic.mg-demo { margin-top</g:attribute_name><g:attribute_value>22px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-magnetic.mg-detail { font-size</g:attribute_name><g:attribute_value>15px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>@media (prefers-reduced-motion</g:attribute_name><g:attribute_value>reduce) {</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>'[data-mg-magnetic]</g:attribute_name><g:attribute_value>not([data-mg-ready])'</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>'(prefers-reduced-motion</g:attribute_name><g:attribute_value>reduce)'</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>{ threshold</g:attribute_name><g:attribute_value>0.08 }</g:attribute_value></g:product_detail>
+    </item>
+    <item>
+      <g:id>3490-0</g:id>
+      <g:title>Pato o Nada +8 años Chau Pantallas</g:title>
+      <g:description>#mg-pato {
+
+--mg-green: #0D8B48;
+
+--mg-green-hover: #117C40;
+
+--mg-green-light: #EDF7F1;
+
+--mg-dark: #222222;
+
+--mg-muted: #626262;
+
+--mg-white: #FFFFFF;
+
+--mg-gray: #F6F7F6;
+
+--mg-border: #E5E8E6;
+
+--mg-radius: 22px; width: 100%; max-width: 1080px; margin: 0 auto; font-family: 'Fredoka', sans-serif; color: var(--mg-dark); font-size: 17px; line-height: 1.55; isolation: isolate;
+
+}
+
+#mg-pato *,
+
+#mg-pato h2,
+
+#mg-pato h3,
+
+#mg-pato p { margin: 0; padding: 0; font-family: inherit; letter-spacing: normal; text-transform: none;
+
+#mg-pato h2 { font-size: clamp(29px, 4.8vw, 43px); font-weight: 600; line-height: 1.15; color: var(--mg-dark); text-wrap: balance;
+
+#mg-pato p { font-size: clamp(16px, 2vw, 18px); font-weight: 400; line-height: 1.55; color: var(--mg-muted);
+
+#mg-pato.mg-icon { display: block; width: 26px; height: 26px; flex-shrink: 0; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round;
+
+/* =================================
+
+HERO
+
+================================= */
+
+#mg-pato.mg-hero { position: relative; overflow: hidden; padding: 54px 24px 35px; border: 1px solid var(--mg-border); border-radius: var(--mg-radius); background: var(--mg-gray); text-align: center;
+
+#mg-pato.mg-eyebrow { display: inline-flex; align-items: center; gap: 7px; margin-bottom: 20px; padding: 7px 15px; border-radius: 30px; background: var(--mg-green-light); color: var(--mg-green); font-size: 13px; font-weight: 500; letter-spacing: 1px;
+
+#mg-pato.mg-decoration { position: absolute; pointer-events: none; border: 1px solid var(--mg-green); border-radius: 24px; opacity:.1;
+
+DATOS PRINCIPALES
+
+#mg-pato.mg-facts { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); max-width: 600px; margin: 34px auto 0; padding-top: 26px; border-top: 1px solid var(--mg-border);
+
+#mg-pato.mg-fact { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 7px; padding: 4px 10px;
+
+DEMOSTRACIÓN ANIMADA
+
+#mg-pato.mg-demo { max-width: 660px; margin: 0 auto; padding: 28px 20px; border: 1px solid var(--mg-border); border-radius: var(--mg-radius); background: var(--mg-gray); text-align: center;
+
+#mg-pato.mg-demo-caption { display: inline-block; color: var(--mg-muted); font-size: 12px; font-weight: 500; letter-spacing: 1px; text-transform: uppercase;
+
+#mg-pato.mg-demo-stage { position: relative; display: grid; place-items: center; min-height: 190px; margin: 14px auto;
+
+#mg-pato.mg-demo-card { position: relative; z-index: 2; display: flex; flex-direction: column; justify-content: center; align-items: center; gap: 10px; width: 148px; height: 174px; padding: 12px; border: 1px solid #D9DFDA; border-radius: 17px; background: var(--mg-white); box-shadow: 0 7px 20px rgba(0,0,0,.07); transition transform.35s cubic-bezier(.2,.8,.2,1), background.35s ease, border-color.35s ease;
+
+#mg-pato.mg-demo-card-back { position: absolute; width: 148px; height: 174px; border: 1px solid #D9DFDA; border-radius: 17px; background: #E7EBE8; transform: rotate(-9deg) translate(-8px, 2px);
+
+#mg-pato.mg-demo-card.is-changing { transform: translateY(-10px) rotate(5deg) scale(.95);
+
+#mg-pato.mg-demo-card.is-match { border-color: var(--mg-green); background: var(--mg-green-light); animation: mgPatoMatch.65s ease both;
+
+#mg-pato.mg-demo-symbol { display: grid; place-items: center; width: 60px; height: 60px; border-radius: 18px; background: var(--mg-green-light); color: var(--mg-green); font-size: 36px; font-weight: 600; line-height: 1;
+
+#mg-pato.mg-demo-card.is-match.mg-demo-symbol { background: var(--mg-green); color: var(--mg-white);
+
+#mg-pato.mg-demo-dot { width: 7px; height: 7px; border-radius: 10px; background: #D3DAD5; transition width.3s ease, background.3s ease;
+
+@keyframes mgPatoMatch {
+
+PASOS DEL JUEGO
+
+#mg-pato.mg-steps { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; margin-top: 22px;
+
+#mg-pato.mg-step { padding: 24px 18px; border: 1px solid var(--mg-border); border-radius: 18px; background: var(--mg-white); text-align: center;
+
+#mg-pato.mg-step-number { display: grid; place-items: center; width: 38px; height: 38px; margin: 0 auto 15px; border-radius: 50%; background: var(--mg-green-light); color: var(--mg-green); font-size: 20px; font-weight: 500;
+
+COMPETITIVIDAD
+
+#mg-pato.mg-challenge { position: relative; overflow: hidden; padding: 46px 26px; border: 1px solid var(--mg-border); border-radius: var(--mg-radius); background: var(--mg-gray); text-align: center;
+
+#mg-pato.mg-challenge-content { max-width: 650px; margin: 0 auto;
+
+#mg-pato.mg-challenge-icon { display: grid; place-items: center; width: 65px; height: 65px; margin: 0 auto 22px; border: 1px solid #D7EBDD; border-radius: 20px; background: var(--mg-green-light); color: var(--mg-green); transform: rotate(-6deg);
+
+#mg-pato.mg-skill { display: inline-flex; align-items: center; gap: 7px; padding: 7px 15px; border: 1px solid var(--mg-border); border-radius: 30px; background: var(--mg-white); color: var(--mg-dark</g:description>
+      <g:link>https://milgenialuruguay.com/products/pato-o-nada-8-anos-chau-pantallas?variant=68397711327546</g:link>
+      <g:image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/portada_6954e8eb-eaf2-4a61-95e3-8791d464b989.png?v=1797856829</g:image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo3_089016c3-7136-4bd7-94c8-cbaad9af9e63.png?v=1797856829</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo4_fdb00064-f0c2-464c-bcf8-5eed26860132.png?v=1797856829</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo1_bb714843-5057-4b02-a93a-88efcc63d3ac.png?v=1797856829</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo2_68bad148-0374-469b-8cab-9e1e8124ce24.png?v=1797856829</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo5_4fe1996d-2bf9-4d8d-8dfc-6b0cc654eb90.png?v=1797856829</g:additional_image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>990.00 UYU</g:price>
+      <g:sale_price>890.00 UYU</g:sale_price>
+      <g:brand>MilGenial Uruguay</g:brand>
+      <g:mpn>3490-0</g:mpn>
+      <g:condition>new</g:condition>
+      <g:color>var(--mg-green)</g:color>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>@import url('https</g:attribute_name><g:attribute_value>//fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600&amp;display=swap')</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-pato *</g:attribute_name><g:attribute_value>:before</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-pato h3 { font-size</g:attribute_name><g:attribute_value>22px; font-weight: 500; line-height: 1.25; color: var(--mg-dark)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-pato.mg-accent { color</g:attribute_name><g:attribute_value>var(--mg-green)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-pato.mg-section { padding</g:attribute_name><g:attribute_value>58px 24px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-pato.mg-container { max-width</g:attribute_name><g:attribute_value>880px; margin: 0 auto</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-pato.mg-heading { max-width</g:attribute_name><g:attribute_value>700px; margin: 0 auto 30px; text-align: center</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-pato.mg-heading p { max-width</g:attribute_name><g:attribute_value>560px; margin: 15px auto 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-pato.mg-hero-content { position</g:attribute_name><g:attribute_value>relative; z-index: 2; max-width: 740px; margin: 0 auto</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-pato.mg-hero h2 { font-size</g:attribute_name><g:attribute_value>clamp(36px, 6vw, 56px); line-height: 1.12</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-pato.mg-hero p { max-width</g:attribute_name><g:attribute_value>530px; margin: 20px auto 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-pato.mg-decoration-one { top</g:attribute_name><g:attribute_value>-55px; left: -65px; width: 150px; height: 190px; transform: rotate(-25deg)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-pato.mg-decoration-two { bottom</g:attribute_name><g:attribute_value>-90px; right: -45px; width: 145px; height: 190px; transform: rotate(25deg)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-pato.mg-fact +.mg-fact { border-left</g:attribute_name><g:attribute_value>1px solid var(--mg-border)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-pato.mg-fact.mg-icon { color</g:attribute_name><g:attribute_value>var(--mg-green)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-pato.mg-fact strong { font-size</g:attribute_name><g:attribute_value>23px; font-weight: 500; line-height: 1.2</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-pato.mg-fact span { color</g:attribute_name><g:attribute_value>var(--mg-muted); font-size: 14px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-pato.mg-demo-word { font-size</g:attribute_name><g:attribute_value>19px; font-weight: 500</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-pato.mg-demo-message { min-height</g:attribute_name><g:attribute_value>32px; color: var(--mg-dark); font-size: 20px; font-weight: 500</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-pato.mg-demo-progress { display</g:attribute_name><g:attribute_value>flex; justify-content: center; gap: 6px; margin-top: 15px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-pato.mg-demo-dot.is-active { width</g:attribute_name><g:attribute_value>24px; background: var(--mg-green)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-pato.mg-demo-note { margin-top</g:attribute_name><g:attribute_value>15px; color: var(--mg-muted); font-size: 12px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>0%, 100% { transform</g:attribute_name><g:attribute_value>scale(1)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>35% { transform</g:attribute_name><g:attribute_value>scale(1.07) rotate(-3deg)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>70% { transform</g:attribute_name><g:attribute_value>scale(.98) rotate(2deg)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-pato.mg-step h3 { margin-bottom</g:attribute_name><g:attribute_value>8px; font-size: 21px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-pato.mg-step p { font-size</g:attribute_name><g:attribute_value>15px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-pato.mg-challenge-icon svg { width</g:attribute_name><g:attribute_value>32px; height: 32px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-pato.mg-challenge p { max-width</g:attribute_name><g:attribute_value>500px; margin: 16px auto 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-pato.mg-skills { display</g:attribute_name><g:attribute_value>flex; justify-content: center; flex-wrap: wrap; gap: 8px; margin-top: 24px</g:attribute_value></g:product_detail>
+    </item>
+    <item>
+      <g:id>3491-0</g:id>
+      <g:title>Mensualmente +10 años Chau Pantallas</g:title>
+      <g:description>#mg-mensualmente {
+
+--mg-green: #0D8B48;
+
+--mg-dark: #222222;
+
+--mg-muted: #626262;
+
+--mg-gray: #F6F7F6;
+
+--mg-soft: #EDF7F1;
+
+--mg-border: #E4E8E5; width: 100%; max-width: 900px; margin: 0 auto; font-family: 'Fredoka', sans-serif; color: var(--mg-dark); line-height: 1.5; isolation: isolate;
+
+}
+
+#mg-mensualmente *,
+
+#mg-mensualmente h2,
+
+#mg-mensualmente h3,
+
+#mg-mensualmente p { margin: 0; padding: 0; font-family: inherit; letter-spacing: normal; text-transform: none;
+
+#mg-mensualmente h2 { font-size: clamp(28px, 4.5vw, 40px); font-weight: 600; line-height: 1.15; color: var(--mg-dark); text-wrap: balance;
+
+#mg-mensualmente.mm-heading p { max-width: 480px; margin: 12px auto 0;
+
+#mg-mensualmente.mm-icon { width: 25px; height: 25px; display: block; flex-shrink: 0; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round;
+
+/* HERO */
+
+#mg-mensualmente.mm-hero { padding: 38px 24px; border: 1px solid var(--mg-border); border-radius: 20px; background: var(--mg-gray); text-align: center;
+
+#mg-mensualmente.mm-brand { display: inline-block; margin-bottom: 14px; color: var(--mg-green); font-size: 12px; font-weight: 500; letter-spacing: 2px;
+
+#mg-mensualmente.mm-facts { display: flex; justify-content: center; align-items: center; flex-wrap: wrap; gap: 12px 20px; margin-top: 24px;
+
+/* DEMOSTRACIÓN DE LOS MESES */
+
+#mg-mensualmente.mm-demo { max-width: 500px; margin: 0 auto; padding: 24px 20px 20px; border: 1px solid var(--mg-border); border-radius: 18px; background: var(--mg-gray);
+
+#mg-mensualmente.mm-demo-label { display: block; color: var(--mg-muted); font-size: 11px; font-weight: 500; letter-spacing: 1.5px;
+
+#mg-mensualmente.mm-track { display: grid; grid-template-columns minmax(0, 1fr) 20px minmax(0, 1fr) 20px minmax(0, 1fr); align-items: center; gap: 8px; max-width: 360px; margin: 22px auto 18px;
+
+#mg-mensualmente.mm-card { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px; min-width: 0; aspect-ratio: 3 / 4; padding: 10px 4px; border: 1px solid var(--mg-border); border-radius: 12px; background: #FFFFFF; transition transform.3s ease, opacity.3s ease, border-color.3s ease;
+
+#mg-mensualmente.mm-card.is-current { background: var(--mg-soft); border-color: var(--mg-green); transform: translateY(-5px);
+
+#mg-mensualmente.mm-card.is-changing { opacity:.25; transform: translateY(6px) scale(.96);
+
+#mg-mensualmente.mm-number { font-size: clamp(30px, 5vw, 42px); font-weight: 500; line-height: 1; color: var(--mg-green); font-variant-numeric: tabular-nums;
+
+#mg-mensualmente.mm-arrow.mm-icon { width: 18px; height: 18px;
+
+#mg-mensualmente.mm-demo-message { min-height: 44px; display: flex; align-items: center; justify-content: center; color: var(--mg-green); font-size: 15px; font-weight: 500; line-height: 1.35;
+
+#mg-mensualmente.mm-progress span { flex: 1; height: 3px; border-radius: 4px; background: #DDE3DF; transition: background.3s ease;
+
+#mg-mensualmente.mm-progress span.is-active { background: var(--mg-green);
+
+/* BENEFICIOS */
+
+#mg-mensualmente.mm-benefits-section { padding-top: 8px;
+
+#mg-mensualmente.mm-benefits { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; max-width: 740px; margin: 0 auto;
+
+#mg-mensualmente.mm-benefit-icon { display: grid; place-items: center; width: 46px; height: 46px; margin: 0 auto 12px; border-radius: 14px; background: var(--mg-soft); color: var(--mg-green);
+
+#mg-mensualmente.mm-benefit h3 { margin-bottom: 6px;
+
+#mg-mensualmente.mm-benefit p { font-size: 14px;
+
+/* CONTENIDO DEL PRODUCTO */
+
+#mg-mensualmente.mm-contents { padding: 30px 20px; border: 1px solid var(--mg-border); border-radius: 18px; background: var(--mg-gray); text-align: center;
+
+#mg-mensualmente.mm-contents h2 { font-size: clamp(26px, 4vw, 34px);
+
+#mg-mensualmente.mm-contents-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); max-width: 420px; margin: 24px auto 0;
+
+#mg-mensualmente.mm-content-item { display: flex; flex-direction: column; align-items: center; gap: 7px; padding: 4px 12px;
+
+#mg-mensualmente.mm-content-item +.mm-content-item { border-left: 1px solid var(--mg-border);
+
+#mg-mensualmente.mm-content-number { font-size: 48px; font-weight: 500; line-height: 1; color: var(--mg-green);
+
+#mg-mensualmente.mm-contents &gt; p { max-width: 400px; margin: 20px auto 0; font-size: 15px;
+
+/* ANIMACIONES DE ENTRADA */
+
+#mg-mensualmente.mm-motion.mm-reveal { opacity: 0; transform: translateY(12px); transition opacity.55s ease, transform.55s cubic-bezier(.2,.75,.25,1);
+
+#mg-mensualmente.mm-motion.mm-reveal.is-visible { opacity: 1; transform: translateY(0);
+
+/* RESPONSIVE */
+
+#mg-mensualmente.mm-heading { margin-bottom: 20px;
+
+#mg-mensualmente.mm-track { grid-template-columns minmax(0, 1fr) 14px minmax(0, 1fr) 14px minmax(0, 1fr); gap: 5px; max-width: 290px;
+
+#mg-mensualmente.mm-arrow.mm-icon { width: 14px; height: 14px;
+
+#mg-mensualmente.mm-benefits-section { padding-top: 0;
+
+#mg-mensualmente.mm-benefits { gri</g:description>
+      <g:link>https://milgenialuruguay.com/products/mensualmente-10-anos-chau-pantallas?variant=68397859602746</g:link>
+      <g:image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/portada_f375b689-2eaa-4a25-92a5-40ca12705756.png?v=1797859723</g:image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo2_8459fba5-b0a7-4880-86f8-0daf56de3825.png?v=1797859723</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo1_e2ff3412-d1c5-442c-a571-6053c96148c0.png?v=1797859723</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo4_abb87741-4063-4e0b-88cc-38362d557b11.png?v=1797859723</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo3_918d84f6-b971-4024-806e-1e6ad39d7131.png?v=1797859723</g:additional_image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>790.00 UYU</g:price>
+      <g:brand>MilGenial Uruguay</g:brand>
+      <g:mpn>3491-0</g:mpn>
+      <g:condition>new</g:condition>
+      <g:color>var(--mg-green)</g:color>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>@import url('https</g:attribute_name><g:attribute_value>//fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600&amp;display=swap')</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-mensualmente *</g:attribute_name><g:attribute_value>:before</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-mensualmente h3 { font-size</g:attribute_name><g:attribute_value>19px; font-weight: 500; line-height: 1.25; color: var(--mg-dark)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-mensualmente p { font-size</g:attribute_name><g:attribute_value>16px; font-weight: 400; line-height: 1.5; color: var(--mg-muted)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-mensualmente.mm-green { color</g:attribute_name><g:attribute_value>var(--mg-green)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-mensualmente.mm-section { padding</g:attribute_name><g:attribute_value>38px 20px; text-align: center</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-mensualmente.mm-heading { max-width</g:attribute_name><g:attribute_value>580px; margin: 0 auto 24px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-mensualmente.mm-hero h2 { font-size</g:attribute_name><g:attribute_value>clamp(34px, 5.8vw, 48px); line-height: 1.08</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-mensualmente.mm-hero p { max-width</g:attribute_name><g:attribute_value>480px; margin: 16px auto 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-mensualmente.mm-fact { display</g:attribute_name><g:attribute_value>inline-flex; align-items: center; gap: 7px; font-size: 15px; font-weight: 500</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-mensualmente.mm-fact.mm-icon { width</g:attribute_name><g:attribute_value>20px; height: 20px; color: var(--mg-green)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-mensualmente.mm-month { font-size</g:attribute_name><g:attribute_value>clamp(11px, 2.5vw, 16px); font-weight: 500; color: var(--mg-dark)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-mensualmente.mm-arrow { display</g:attribute_name><g:attribute_value>grid; place-items: center; color: var(--mg-green)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-mensualmente.mm-progress { display</g:attribute_name><g:attribute_value>flex; gap: 4px; max-width: 250px; margin: 12px auto 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-mensualmente.mm-demo-note { display</g:attribute_name><g:attribute_value>block; margin-top: 12px; font-size: 11px; color: var(--mg-muted)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-mensualmente.mm-benefit { text-align</g:attribute_name><g:attribute_value>center</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>@media (max-width</g:attribute_name><g:attribute_value>600px) {</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-mensualmente.mm-hero { padding</g:attribute_name><g:attribute_value>30px 16px; border-radius: 16px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-mensualmente.mm-facts { gap</g:attribute_name><g:attribute_value>16px; margin-top: 20px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-mensualmente.mm-fact { font-size</g:attribute_name><g:attribute_value>13px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-mensualmente.mm-demo { padding</g:attribute_name><g:attribute_value>20px 12px 16px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-mensualmente.mm-contents { padding</g:attribute_name><g:attribute_value>26px 16px; border-radius: 16px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>@media (prefers-reduced-motion</g:attribute_name><g:attribute_value>reduce) {</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>'(prefers-reduced-motion</g:attribute_name><g:attribute_value>reduce)'</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>{ threshold</g:attribute_name><g:attribute_value>0.08</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>{ values</g:attribute_name><g:attribute_value>[10, 11, 0], message: 'Diciembre y enero también son consecutivos.'</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>}, current === 0? 3500</g:attribute_name><g:attribute_value>2700)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>'shopify</g:attribute_name><g:attribute_value>section:unload', handleUnload</g:attribute_value></g:product_detail>
+    </item>
+    <item>
       <g:id>3489-0</g:id>
       <g:title>Emulsión Anticelulitis CELLULIX by glowara</g:title>
       <g:description>/* ==================================================
@@ -23336,7 +23794,7 @@ Características:
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/steps.png?v=1792412371</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/info_fa7ef0e8-1386-4123-b910-70d5a644f172.png?v=1792412477</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo4_ac14d621-d601-4728-a73e-e1f4306ae607.png?v=1792412371</g:additional_image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>990.00 UYU</g:price>
       <g:brand>Grato Home Deco (0.0 Unidades - 0,00 $)</g:brand>
       <g:gtin>8900202466616</g:gtin>
@@ -34389,46 +34847,136 @@ Características:
     <item>
       <g:id>2801-0</g:id>
       <g:title>Estantería de Estilo Industrial de 4 Niveles</g:title>
-      <g:description>¿Cansado de que tus cosas no tengan lugar?
+      <g:description>.mg-industrial {
 
-Esta estantería tipo escalera transforma cualquier rincón en una zona de almacenamiento eficiente, aprovechando la altura sin robarte espacio del piso.
+--mg-green: #0D8B48;
 
-Tu solución definitiva para espacios reducidos
+--mg-text: #222222;
 
-Con sus 4 niveles escalonados, esta estantería te permite organizar libros, plantas, decoración y lo que necesites, manteniendo todo visible y al alcance. Su diseño inteligente aprovecha cada centímetro vertical de tu hogar.
+--mg-muted: #626262;
 
-¿Por qué elegir esta estantería escalera?
+--mg-border: #E5E7E5;
 
-🏠 Maximiza espacios pequeños - Perfecta para departamentos, estudios y dormitorios
+--mg-surface: #F6F7F6; width: 100%; max-width: 850px; margin: 0 auto; font-family: 'Nunito', sans-serif; color: var(--mg-text); text-align: center;
 
-💪 Estructura ultra resistente - Marco de metal reforzado que soporta hasta 22kg por estante
+-webkit-font-smoothing: antialiased;
 
-🎨 Estilo industrial moderno - Combina metal negro y madera para un look que nunca pasa de moda
+}
 
-💰 Calidad premium sin gastar de más - Materiales de primera a precio accesible
+.mg-industrial *,
 
-⚡ Montaje súper fácil - Lista en minutos con instrucciones claras
+.mg-industrial h2,
 
-¿Cómo funciona?
+.mg-industrial h3,
 
-Su diseño escalera permite que cada nivel tenga diferente profundidad, optimizando el espacio disponible. Se apoya contra la pared de forma estable, y podés usarla en living, dormitorio, oficina o donde necesites.
+.mg-industrial h2 { font-size: clamp(27px, 4vw, 36px); font-weight: 600; line-height: 1.25; color: var(--mg-text); text-wrap: balance;
 
-Invertí en una estantería que realmente aprovecha tu espacio. Con materiales de calidad y un diseño pensado para durar, es la solución inteligente que tu hogar necesita. ¡Pedila hoy y transformá tu espacio!
+.mg-industrial p { max-width: 620px; margin: 16px auto 0; font-size: 17px; font-weight: 400; line-height: 1.7; color: var(--mg-muted); text-wrap: pretty;
 
-Características:
-- Modelo: Laterales negros + estantes color madera
-- Dimensiones: 146 x 61 x 33 cm (aproximado)
-- Material: Marco de metal con acabado en polvo + estantes de MDF
-- Capacidad: Hasta 22kg por estante
-- Niveles: 4 estantes escalonados
-- Montaje: Fácil ensamblaje con herramientas incluidas
-- Estilo: Industrial moderno</g:description>
+/* SECCIONES PRINCIPALES */
+
+.mg-industrial.mg-section +.mg-section { border-top: 1px solid var(--mg-border);
+
+/* IMÁGENES */
+
+.mg-industrial.mg-image { width: 100%; max-width: 650px; margin: 28px auto 0; overflow: hidden; border-radius: 14px;
+
+/* MATERIALES Y TERMINACIONES */
+
+.mg-industrial.mg-materials-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; max-width: 700px; margin: 32px auto 0;
+
+.mg-industrial.mg-material-item { display: flex; flex-direction: column; align-items: center; gap: 10px;
+
+.mg-industrial.mg-icon { display: grid; place-items: center; width: 54px; height: 54px; border-radius: 14px; background: #FFFFFF; border: 1px solid var(--mg-border); color: var(--mg-green); margin-bottom: 4px;
+
+.mg-industrial.mg-icon svg { width: 27px; height: 27px; fill: none; stroke: currentColor; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round;
+
+.mg-industrial.mg-material-item h3 { font-size: 17px; font-weight: 600; line-height: 1.3; color: var(--mg-text);
+
+.mg-industrial.mg-material-item p { margin: 0; font-size: 15px; line-height: 1.6;
+
+/* MEDIDAS DEL PRODUCTO */
+
+.mg-industrial.mg-dimensions-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); max-width: 620px; margin: 30px auto 0; border: 1px solid var(--mg-border); border-radius: 16px; background: #FFFFFF; overflow: hidden;
+
+.mg-industrial.mg-dimension { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 5px; padding: 26px 12px;
+
+.mg-industrial.mg-dimension +.mg-dimension { border-left: 1px solid var(--mg-border);
+
+.mg-industrial.mg-dimension svg { width: 26px; height: 26px; margin-bottom: 7px; fill: none; stroke: var(--mg-green); stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round;
+
+.mg-industrial.mg-dimension-value { display: block; font-size: clamp(25px, 4vw, 36px); font-weight: 600; line-height: 1.2; color: var(--mg-text); white-space: nowrap; font-variant-numeric: tabular-nums;
+
+.mg-industrial.mg-dimension-unit { font-size: 15px; font-weight: 500; color: var(--mg-muted);
+
+.mg-industrial.mg-dimension-label { font-size: 14px; font-weight: 500; color: var(--mg-muted);
+
+.mg-industrial.mg-dimensions-note { margin-top: 15px; font-size: 13px; color: var(--mg-muted);
+
+/* CARACTERÍSTICAS */
+
+.mg-industrial.mg-specifications { padding: 42px 24px; margin: 12px 0 24px; background: var(--mg-surface); border-radius: 18px;
+
+.mg-industrial.mg-spec-row { display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: 20px; padding: 16px 0; border-bottom: 1px solid var(--mg-border);
+
+.mg-industrial.mg-spec-row dt { font-size: 15px; font-weight: 600; line-height: 1.5; color: var(--mg-text);
+
+.mg-industrial.mg-spec-row dd { margin: 0; font-size: 15px; font-weight: 400; line-height: 1.5; color: var(--mg-muted); text-align: right;
+
+/* ANIMACIONES */
+
+.mg-industrial.mg-reveal { transition opacity 0.7s ease, transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+
+.mg-industrial.mg-reveal.mg-pending { opacity: 0; transform: translateY(18px);
+
+/* RESPONSIVE */
+
+.mg-industrial.mg-section,
+
+.mg-industrial.mg-materials,
+
+.mg-industrial.mg-specifications { margin: 12px 16px; padding: 32px 20px; border-radius: 16px;
+
+.mg-industrial.mg-materials-grid { grid-template-columns: 1fr; gap: 26px; margin-top: 28px;
+
+.mg-industrial.mg-material-item { max-width: 280px; margin: 0 auto;
+
+.mg-industrial.mg-material-item p { font-size: 15px;
+
+.mg-industrial.mg-dimensions-grid { margin-top: 24px; border-radius: 12px;
+
+.mg-industrial.mg-dimension-value { font-size: 26px;
+
+.mg-industrial.mg-dimension-unit { font-size: 12px;
+
+.mg-industrial.mg-dimension-label { font-size: 12px;
+
+.mg-industrial.mg-dimensions-note { font-size: 12px;
+
+.mg-industrial.mg-spec-row dt,
+
+.mg-industrial.mg-spec-row dd { font-size: 14px;
+
+.mg-industrial.mg-reveal,
+
+.mg-industrial.mg-reveal.mg-pending { opacity: 1; transform: none; transition: none;
+
+Más espacio, mejor organizado.
+
+Transformá esos rincones desaprovechados de tu hogar en espacios funcionales. Sus cuatro niveles escalonados te permiten aprovechar la altura sin ocupar demasiado lugar.
+
+Todo en su lugar, siempre a mano.
+
+Organizá libros, plantas, adornos y objetos cotidianos en un mismo lugar, liberando espacio sobre otros muebles y manteniendo el orden en tu hogar.
+
+El equilibrio entre diseño y funcionalidad.
+</g:description>
       <g:link>https://milgenialuruguay.com/products/estanteria-de-estilo-industrial-de-4-niveles?variant=53124654530874</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/hero-1776187310920.jpg?v=1776193795</g:image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/lifestyle-1776187331403.jpg?v=1776193795</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/beneficio-1776187353866.jpg?v=1776193795</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/fondo-blanco-1776193632409.jpg?v=1776193795</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/situacional-1776193653443.jpg?v=1776193795</g:additional_image_link>
+      <g:image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/portada_2c180195-53e2-4c6e-9a4f-3bad183e949a.png?v=1797860228</g:image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo2_512f53b4-f5fb-427b-9535-3f6f0ddcaab7.png?v=1797860228</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo4_cd718674-dfcd-4c0d-bfe7-c5c9603a2da7.png?v=1797860228</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo_0add05d6-f141-450c-9729-fc10fe62b061.png?v=1797860228</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/mdoelo1_49e6cadf-8c95-4687-85d7-69f894aede6f.png?v=1797860228</g:additional_image_link>
       <g:availability>in_stock</g:availability>
       <g:price>2290.00 UYU</g:price>
       <g:sale_price>1890.00 UYU</g:sale_price>
@@ -34437,14 +34985,31 @@ Características:
       <g:mpn>2801-0</g:mpn>
       <g:condition>new</g:condition>
       <g:product_type>Percheros y Organizadores</g:product_type>
-      <g:material>Marco de metal con acabado en polvo + estantes de MDF</g:material>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>Modelo</g:attribute_name><g:attribute_value>Laterales negros + estantes color madera</g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>Dimensiones</g:attribute_name><g:attribute_value>146 x 61 x 33 cm (aproximado)</g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>Material</g:attribute_name><g:attribute_value>Marco de metal con acabado en polvo + estantes de MDF</g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>Capacidad</g:attribute_name><g:attribute_value>Hasta 22kg por estante</g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>Niveles</g:attribute_name><g:attribute_value>4 estantes escalonados</g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>Montaje</g:attribute_name><g:attribute_value>Fácil ensamblaje con herramientas incluidas</g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>Estilo</g:attribute_name><g:attribute_value>Industrial moderno</g:attribute_value></g:product_detail>
+      <g:color>var(--mg-green); font-weight: 600</g:color>
+      <g:material>42px 24px; margin: 12px 0; background: var(--mg-surface); border-radius: 18px</g:material>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>@import url('https</g:attribute_name><g:attribute_value>//fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700&amp;display=swap')</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-industrial *</g:attribute_name><g:attribute_value>:before</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-industrial p { font-family</g:attribute_name><g:attribute_value>inherit; margin: 0; letter-spacing: normal; text-transform: none</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-industrial.mg-accent { color</g:attribute_name><g:attribute_value>var(--mg-green); font-weight: 600</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-industrial.mg-section { padding</g:attribute_name><g:attribute_value>48px 24px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-industrial.mg-image img { display</g:attribute_name><g:attribute_value>block; width: 100%; height: auto; margin: 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-industrial.mg-materials { padding</g:attribute_name><g:attribute_value>42px 24px; margin: 12px 0; background: var(--mg-surface); border-radius: 18px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-industrial.mg-dimensions { padding</g:attribute_name><g:attribute_value>48px 24px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-industrial.mg-spec-list { max-width</g:attribute_name><g:attribute_value>600px; margin: 28px auto 0; text-align: left</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-industrial.mg-spec-row</g:attribute_name><g:attribute_value>last-child { border-bottom: 0; padding-bottom: 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>@media (max-width</g:attribute_name><g:attribute_value>600px) {</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-industrial h2 { font-size</g:attribute_name><g:attribute_value>27px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-industrial p { font-size</g:attribute_name><g:attribute_value>16px; line-height: 1.65; margin-top: 12px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-industrial.mg-image { margin-top</g:attribute_name><g:attribute_value>22px; border-radius: 12px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-industrial.mg-dimension { padding</g:attribute_name><g:attribute_value>20px 6px; gap: 5px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-industrial.mg-dimension svg { width</g:attribute_name><g:attribute_value>23px; height: 23px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-industrial.mg-spec-row { gap</g:attribute_name><g:attribute_value>12px; padding: 14px 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>@media (prefers-reduced-motion</g:attribute_name><g:attribute_value>reduce) {</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>'[data-mg-industrial]</g:attribute_name><g:attribute_value>not([data-mg-ready])'</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>'(prefers-reduced-motion</g:attribute_name><g:attribute_value>reduce)'</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>{ threshold</g:attribute_name><g:attribute_value>0.08</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>{ once</g:attribute_name><g:attribute_value>true }</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>'shopify</g:attribute_name><g:attribute_value>section:load', initialize</g:attribute_value></g:product_detail>
     </item>
     <item>
       <g:id>2945-0</g:id>
@@ -67471,7 +68036,7 @@ Características:
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/6_6_11zon_1838faa7-bda8-4db1-b193-2a1a7beefb85.webp?v=1767198483</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/1_1_11zon_c5927fa2-8052-42ab-b484-7f9cf257aeb2.webp?v=1767198483</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/4_4_11zon_f4420085-2b5c-49c3-9627-329c8ff0d5dd.webp?v=1767198483</g:additional_image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>399.00 UYU</g:price>
       <g:sale_price>327.00 UYU</g:sale_price>
       <g:brand>MilGenial Uruguay</g:brand>
@@ -72249,7 +72814,7 @@ Pedila hoy y completá tu espacio con diseño inteligente.</g:description>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/3_3_11zon_9a1ac472-6ca4-4003-a242-27e7114629ae.webp?v=1762563393</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/1_1_11zon_339ac4b7-6db1-44b5-b35c-cc4e45e62a8d.webp?v=1762563393</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/4_4_11zon_3b008501-744f-4381-9b75-3d5d19a698bc.webp?v=1762563393</g:additional_image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>2590.00 UYU</g:price>
       <g:brand>MilGenial Uruguay</g:brand>
       <g:mpn>2776-0</g:mpn>
@@ -73412,7 +73977,7 @@ Características:
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo2_e0f7e4d2-3fff-4419-8f5b-358b7e5922db.png?v=1795711940</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo5_cb7715dd-8dcf-4fce-b54d-0bdc671f98f0.png?v=1795711940</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo4_90bde1a2-2d9c-46a5-b3e4-a926c5391a37.png?v=1795711940</g:additional_image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>1090.00 UYU</g:price>
       <g:sale_price>690.00 UYU</g:sale_price>
       <g:brand>MilGenial Uruguay</g:brand>
@@ -88935,7 +89500,7 @@ Características:
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/71oPvIKkC-L._AC_SL1500.jpg?v=1755793400</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/71dNDMTBkmL._AC_SL1500.jpg?v=1755793420</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/port-2_da2dd140-8d57-403d-86ec-7a1237023f04.jpg?v=1755793366</g:additional_image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>1890.00 UYU</g:price>
       <g:sale_price>1590.00 UYU</g:sale_price>
       <g:brand>MilGenial Uruguay</g:brand>
@@ -93983,7 +94548,7 @@ Risas, tensión y adrenalina… con cada movimiento la torre tiembla, ¿quién s
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/img1_2a3f4e0a-e1c6-4423-b4d7-0d91af4ccf7b.jpg?v=1753194345</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/0173140_fdf78d60657224dcbe79bd2c857e3982381372eacbcc45e06e18971d27a37efd_600.jpg?v=1753194345</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/0173142_7d00dae9b2b415ce052dfa95d9f67a0c13d55b800813d7ae5fb8d2a6c9f24a1b_600.jpg?v=1753194345</g:additional_image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>1290.00 UYU</g:price>
       <g:sale_price>990.00 UYU</g:sale_price>
       <g:brand>MilGenial Uruguay</g:brand>
