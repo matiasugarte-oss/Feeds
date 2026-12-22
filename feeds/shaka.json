@@ -1,7 +1,7 @@
 {
  "tienda": "Shaka Cmmnty",
  "url": "https://sh-aka.com.ar",
- "generado": "2026-12-22T11:41:51+00:00",
+ "generado": "2026-12-22T19:23:29+00:00",
  "total": 550,
  "productos": [
   {
@@ -1131,7 +1131,9 @@
    "variantes": [
     {
      "sku": "654",
-     "opciones": {},
+     "opciones": {
+      "Talle": "TALLE UNICO"
+     },
      "precio": 10000.0,
      "precio_anterior": null,
      "disponible": false,
@@ -3567,7 +3569,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 39,
+     "stock": 38,
      "url": "https://sh-aka.com.ar/productos/squared-boardshort-1q5h0/?variant=1645758143"
     },
     {
@@ -3579,7 +3581,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 40,
+     "stock": 39,
      "url": "https://sh-aka.com.ar/productos/squared-boardshort-1q5h0/?variant=1645758144"
     },
     {
@@ -5959,9 +5961,7 @@
    "variantes": [
     {
      "sku": "654",
-     "opciones": {
-      "Talle": "TALLE UNICO"
-     },
+     "opciones": {},
      "precio": 10000.0,
      "precio_anterior": null,
      "disponible": false,
@@ -6468,7 +6468,7 @@
      "precio_anterior": 75000.0,
      "disponible": true,
      "preorden": false,
-     "stock": 23,
+     "stock": 22,
      "url": "https://sh-aka.com.ar/productos/3-waffle-tee-vison-1hs3r/?variant=1602866518"
     },
     {
@@ -7339,7 +7339,7 @@
      "precio_anterior": 70000.0,
      "disponible": true,
      "preorden": false,
-     "stock": 42,
+     "stock": 41,
      "url": "https://sh-aka.com.ar/productos/smmr-tee-gris-topo-pxndm/?variant=1615052905"
     },
     {
@@ -10210,9 +10210,9 @@
      },
      "precio": 56000.0,
      "precio_anterior": 70000.0,
-     "disponible": true,
+     "disponible": false,
      "preorden": false,
-     "stock": 1,
+     "stock": 0,
      "url": "https://sh-aka.com.ar/productos/shk-washed-tee-azul-batik-1q1ef/?variant=1496197853"
     }
    ]
@@ -11012,7 +11012,7 @@
      "precio_anterior": 60000.0,
      "disponible": true,
      "preorden": false,
-     "stock": 26,
+     "stock": 25,
      "url": "https://sh-aka.com.ar/productos/vntg-belt-flame-16yg0/"
     }
    ]
@@ -13786,9 +13786,7 @@
    "variantes": [
     {
      "sku": "470",
-     "opciones": {
-      "Talle": "TALLE UNICO"
-     },
+     "opciones": {},
      "precio": 20000.0,
      "precio_anterior": null,
      "disponible": false,
@@ -19672,7 +19670,7 @@
      "precio_anterior": 75000.0,
      "disponible": true,
      "preorden": false,
-     "stock": 4,
+     "stock": 3,
      "url": "https://sh-aka.com.ar/productos/3-waffle-tee-beige-1rmtq/?variant=1602867925"
     }
    ]
@@ -20768,7 +20766,7 @@
      "precio_anterior": 135000.0,
      "disponible": true,
      "preorden": false,
-     "stock": 6,
+     "stock": 5,
      "url": "https://sh-aka.com.ar/productos/basic-knit-crudo-1mxhn/?variant=1631289173"
     },
     {
@@ -22080,7 +22078,7 @@
      "precio_anterior": 95000.0,
      "disponible": true,
      "preorden": false,
-     "stock": 9,
+     "stock": 8,
      "url": "https://sh-aka.com.ar/productos/vntg-polo-azul-marino-10axs/?variant=1631288952"
     },
     {
@@ -23370,7 +23368,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 85,
+     "stock": 84,
      "url": "https://sh-aka.com.ar/productos/surfer-boardshort-1sacb/?variant=1645758179"
     },
     {
@@ -24028,7 +24026,7 @@
      "precio_anterior": 70000.0,
      "disponible": true,
      "preorden": false,
-     "stock": 4,
+     "stock": 3,
      "url": "https://sh-aka.com.ar/productos/smmr-ranglan-tee-rosa-hxivp/?variant=1628930006"
     },
     {
@@ -25758,7 +25756,9 @@
    "variantes": [
     {
      "sku": "654",
-     "opciones": {},
+     "opciones": {
+      "Talle": "TALLE UNICO"
+     },
      "precio": 12000.0,
      "precio_anterior": null,
      "disponible": false,
@@ -26753,14 +26753,12 @@
    "variantes": [
     {
      "sku": "",
-     "opciones": {
-      "Talle": "1"
-     },
+     "opciones": {},
      "precio": 54000.0,
      "precio_anterior": 60000.0,
      "disponible": true,
      "preorden": false,
-     "stock": 38,
+     "stock": 37,
      "url": "https://sh-aka.com.ar/productos/vntg-belt-yin-yang-5xvpi/"
     }
    ]
@@ -29867,9 +29865,7 @@
    "variantes": [
     {
      "sku": "",
-     "opciones": {
-      "Talle": "1"
-     },
+     "opciones": {},
      "precio": 90000.0,
      "precio_anterior": null,
      "disponible": true,
@@ -29879,9 +29875,7 @@
     },
     {
      "sku": "",
-     "opciones": {
-      "Talle": "2"
-     },
+     "opciones": {},
      "precio": 90000.0,
      "precio_anterior": null,
      "disponible": false,
@@ -29911,9 +29905,7 @@
    "variantes": [
     {
      "sku": "747",
-     "opciones": {
-      "Talle": "S"
-     },
+     "opciones": {},
      "precio": 15000.0,
      "precio_anterior": 30000.0,
      "disponible": false,
@@ -29923,9 +29915,7 @@
     },
     {
      "sku": "748",
-     "opciones": {
-      "Talle": "M"
-     },
+     "opciones": {},
      "precio": 15000.0,
      "precio_anterior": 30000.0,
      "disponible": false,
@@ -29935,9 +29925,7 @@
     },
     {
      "sku": "749",
-     "opciones": {
-      "Talle": "L"
-     },
+     "opciones": {},
      "precio": 15000.0,
      "precio_anterior": 30000.0,
      "disponible": false,
@@ -31507,9 +31495,9 @@
      },
      "precio": 56000.0,
      "precio_anterior": 70000.0,
-     "disponible": true,
+     "disponible": false,
      "preorden": false,
-     "stock": 1,
+     "stock": 0,
      "url": "https://sh-aka.com.ar/productos/not-easy-tee-1jfpp/?variant=1532379208"
     },
     {
@@ -31589,7 +31577,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 124,
+     "stock": 123,
      "url": "https://sh-aka.com.ar/productos/shk-boxer/?variant=844275436"
     },
     {
@@ -32073,7 +32061,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 20,
+     "stock": 19,
      "url": "https://sh-aka.com.ar/productos/black-tailored-jort-1d0pq/?variant=1645756333"
     },
     {
@@ -32771,7 +32759,7 @@
      "precio_anterior": 70000.0,
      "disponible": true,
      "preorden": false,
-     "stock": 3,
+     "stock": 1,
      "url": "https://sh-aka.com.ar/productos/easy-big-c-tee-11mye/?variant=1555341725"
     },
     {
@@ -33150,7 +33138,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 3,
+     "stock": 1,
      "url": "https://sh-aka.com.ar/productos/squared-smmr-shirt-verde-ipkt1/?variant=1615148521"
     },
     {

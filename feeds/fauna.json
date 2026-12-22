@@ -1,8 +1,8 @@
 {
  "tienda": "Fauna Deco",
  "url": "https://fauna.com.uy",
- "generado": "2026-12-22T11:43:56+00:00",
- "total": 91,
+ "generado": "2026-12-22T19:25:26+00:00",
+ "total": 90,
  "productos": [
   {
    "titulo": "Tero Chico | Turquesa",
@@ -46,7 +46,7 @@
    "caracteristicas": {},
    "precio_desde": 180.0,
    "moneda": "USD",
-   "disponible": false,
+   "disponible": true,
    "imagenes": [
     "https://cfluna.com/fauna.com.uy/cdn/files/tmp/compressed/normal/hoa3smhi95n8qg0hup1e.jpg",
     "https://cfluna.com/fauna.com.uy/cdn/files/tmp/compressed/normal/eai8p67xsk1ogtzt9jl9.jpg",
@@ -58,9 +58,9 @@
      "opciones": {},
      "precio": 180.0,
      "precio_anterior": 0.0,
-     "disponible": false,
-     "preorden": true,
-     "stock": 0,
+     "disponible": true,
+     "preorden": false,
+     "stock": 1,
      "url": "https://fauna.com.uy/p/tero-chico-amarillo/317/404"
     }
    ]
@@ -926,10 +926,10 @@
    "caracteristicas": {},
    "precio_desde": 130.0,
    "moneda": "USD",
-   "disponible": true,
+   "disponible": false,
    "imagenes": [
-    "https://cfluna.com/fauna.com.uy/cdn/files/tmp/compressed/normal/78uvrandgnsfmyhliyq4.jpg",
     "https://cfluna.com/fauna.com.uy/cdn/files/tmp/compressed/normal/pat0y0uahmgrs939c7eu.jpg",
+    "https://cfluna.com/fauna.com.uy/cdn/files/tmp/compressed/normal/78uvrandgnsfmyhliyq4.jpg",
     "https://cfluna.com/fauna.com.uy/cdn/files/tmp/compressed/normal/wrsi03ssf1p4qdoizxy9.jpg"
    ],
    "variantes": [
@@ -938,9 +938,9 @@
      "opciones": {},
      "precio": 130.0,
      "precio_anterior": 0.0,
-     "disponible": true,
+     "disponible": false,
      "preorden": false,
-     "stock": 2,
+     "stock": 0,
      "url": "https://fauna.com.uy/p/libelula-plata/276/351"
     }
    ]
@@ -988,7 +988,7 @@
    "caracteristicas": {},
    "precio_desde": 120.0,
    "moneda": "USD",
-   "disponible": true,
+   "disponible": false,
    "imagenes": [
     "https://cfluna.com/fauna.com.uy/cdn/files/tmp/compressed/normal/wayr2eseg4e6gmdeevle.jpg",
     "https://cfluna.com/fauna.com.uy/cdn/files/tmp/compressed/normal/9nrvnlmxoigbjzuvhx0t.jpg",
@@ -1000,9 +1000,9 @@
      "opciones": {},
      "precio": 120.0,
      "precio_anterior": 0.0,
-     "disponible": true,
+     "disponible": false,
      "preorden": false,
-     "stock": 2,
+     "stock": 0,
      "url": "https://fauna.com.uy/p/mariposa-plata/341/432"
     }
    ]
@@ -1406,7 +1406,7 @@
    "caracteristicas": {},
    "precio_desde": 120.0,
    "moneda": "USD",
-   "disponible": true,
+   "disponible": false,
    "imagenes": [
     "https://cfluna.com/fauna.com.uy/cdn/files/tmp/compressed/normal/lsj1ms3394m9jv6jv7v6.jpg",
     "https://cfluna.com/fauna.com.uy/cdn/files/tmp/compressed/normal/va6e4ngrcf28j24v9yox.jpg",
@@ -1418,9 +1418,9 @@
      "opciones": {},
      "precio": 120.0,
      "precio_anterior": 0.0,
-     "disponible": true,
+     "disponible": false,
      "preorden": false,
-     "stock": 3,
+     "stock": 0,
      "url": "https://fauna.com.uy/p/abeja-plata/266/341"
     }
    ]
@@ -1451,7 +1451,7 @@
      "precio_anterior": 0.0,
      "disponible": true,
      "preorden": false,
-     "stock": 4,
+     "stock": 1,
      "url": "https://fauna.com.uy/p/libelula-dorada/186/253"
     }
    ]
@@ -1468,7 +1468,7 @@
    "caracteristicas": {},
    "precio_desde": 120.0,
    "moneda": "USD",
-   "disponible": true,
+   "disponible": false,
    "imagenes": [
     "https://cfluna.com/fauna.com.uy/cdn/files/tmp/compressed/normal/g4g950bq3k8kcmcgl1pl.jpg",
     "https://cfluna.com/fauna.com.uy/cdn/files/tmp/compressed/normal/89lmsknwypt3fvqitnkb.jpg",
@@ -1480,9 +1480,9 @@
      "opciones": {},
      "precio": 120.0,
      "precio_anterior": 0.0,
-     "disponible": true,
+     "disponible": false,
      "preorden": false,
-     "stock": 2,
+     "stock": 0,
      "url": "https://fauna.com.uy/p/abeja-dorada/167/234"
     }
    ]
@@ -2288,7 +2288,7 @@
    "caracteristicas": {},
    "precio_desde": 320.0,
    "moneda": "USD",
-   "disponible": false,
+   "disponible": true,
    "imagenes": [
     "https://cfluna.com/fauna.com.uy/cdn/files/tmp/compressed/normal/2tq22fdfsvbp0rplhc5w.jpg",
     "https://cfluna.com/fauna.com.uy/cdn/files/tmp/compressed/normal/gng9wn68qy71euuxdqyr.jpg",
@@ -2300,9 +2300,9 @@
      "opciones": {},
      "precio": 320.0,
      "precio_anterior": 0.0,
-     "disponible": false,
+     "disponible": true,
      "preorden": false,
-     "stock": 0,
+     "stock": 1,
      "url": "https://fauna.com.uy/p/tero-golfista/217/284"
     }
    ]
@@ -2334,7 +2334,7 @@
      "precio_anterior": 0.0,
      "disponible": true,
      "preorden": false,
-     "stock": 2,
+     "stock": 3,
      "url": "https://fauna.com.uy/p/tero-grande-verde-y-plata-/326/417"
     }
    ]
@@ -2441,7 +2441,7 @@
    "caracteristicas": {},
    "precio_desde": 180.0,
    "moneda": "USD",
-   "disponible": true,
+   "disponible": false,
    "imagenes": [
     "https://cfluna.com/fauna.com.uy/cdn/files/tmp/compressed/normal/yp6dpki578f3i5a5ohlg.jpg",
     "https://cfluna.com/fauna.com.uy/cdn/files/tmp/compressed/normal/adjvcbolfht15lzb8bij.jpg"
@@ -2452,9 +2452,9 @@
      "opciones": {},
      "precio": 180.0,
      "precio_anterior": 0.0,
-     "disponible": true,
+     "disponible": false,
      "preorden": false,
-     "stock": 2,
+     "stock": 0,
      "url": "https://fauna.com.uy/p/tero-chico-plata/360/451"
     }
    ]
@@ -2491,37 +2491,6 @@
    ]
   },
   {
-   "titulo": "Set Teros Rojos",
-   "url": "https://fauna.com.uy/p/set-teros-rojos/356/447",
-   "marca": "Fauna Deco",
-   "categorias": [
-    "Teros",
-    "Combinados"
-   ],
-   "descripcion": "El tero es el ave nacional de Uruguay, parte inseparable del paisaje en cada rincón del país y símbolo de vigilancia y libertad.\n\n2 piezas, grande y chico combinados.\n\nGrande 30 x 25 cm - Chico 25 x 22 cm - Peso 1.4kg\n\nCada pieza incluye una ficha informativa que cuenta brevemente sobre el animal, la misión de Fauna y nuestro compromiso con el reciclaje. Cuenta con un packaging ideal para viajes y regalos.",
-   "caracteristicas": {},
-   "precio_desde": 390.0,
-   "moneda": "USD",
-   "disponible": true,
-   "imagenes": [
-    "https://cfluna.com/fauna.com.uy/cdn/files/tmp/compressed/normal/2qgtc0e7r7ckye0f4463.jpg",
-    "https://cfluna.com/fauna.com.uy/cdn/files/tmp/compressed/normal/nbe7ezlx8lnvxa55y2n7.jpg",
-    "https://cfluna.com/fauna.com.uy/cdn/files/tmp/compressed/normal/cmizw6hei8a3kui1pj7n.jpg"
-   ],
-   "variantes": [
-    {
-     "sku": "TEROAZ",
-     "opciones": {},
-     "precio": 390.0,
-     "precio_anterior": 0.0,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://fauna.com.uy/p/set-teros-rojos/356/447"
-    }
-   ]
-  },
-  {
    "titulo": "Tero Chico | Rojo",
    "url": "https://fauna.com.uy/p/tero-chico-rojo/315/402",
    "marca": "Fauna Deco",
@@ -2533,7 +2502,7 @@
    "caracteristicas": {},
    "precio_desde": 180.0,
    "moneda": "USD",
-   "disponible": true,
+   "disponible": false,
    "imagenes": [
     "https://cfluna.com/fauna.com.uy/cdn/files/tmp/compressed/normal/ddqj3n4ufleibk92w7g5.jpg",
     "https://cfluna.com/fauna.com.uy/cdn/files/tmp/compressed/normal/6njmr63vdy80x8kd66ej.jpg",
@@ -2545,9 +2514,9 @@
      "opciones": {},
      "precio": 180.0,
      "precio_anterior": 0.0,
-     "disponible": true,
+     "disponible": false,
      "preorden": false,
-     "stock": 1,
+     "stock": 0,
      "url": "https://fauna.com.uy/p/tero-chico-rojo/315/402"
     }
    ]
@@ -2762,7 +2731,7 @@
      "precio_anterior": 0.0,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 2,
      "url": "https://fauna.com.uy/p/tero-grande-plata/328/419"
     }
    ]
