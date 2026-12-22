@@ -1,7 +1,7 @@
 {
  "tienda": "Diamond Computacion",
  "url": "https://www.diamondcomputacion.com.ar",
- "generado": "2026-12-22T04:04:54+00:00",
+ "generado": "2026-12-22T11:50:27+00:00",
  "total": 1526,
  "productos": [
   {
@@ -1080,7 +1080,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/tinta-alternativa-epson-t544-t504/p?skuId=3137"
     },
     {
@@ -1093,7 +1093,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/tinta-alternativa-epson-t544-t504/p?skuId=3174"
     }
    ]
@@ -4124,9 +4124,9 @@
      },
      "precio": 41700.0,
      "precio_anterior": null,
-     "disponible": true,
+     "disponible": false,
      "preorden": false,
-     "stock": 1,
+     "stock": 0,
      "url": "https://www.diamondcomputacion.com.ar/auricular-redragon-h260-hylas-rgb/p?skuId=1353"
     },
     {
@@ -10451,7 +10451,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/tablet-lenovo-tab-plus-11-5-2k-8gb-128gb-con-moto-buds/p?skuId=3760"
     }
    ]
@@ -12570,7 +12570,7 @@
     "Fuente recomendada": "350W",
     "OpenGL": "OpenGL® 4.6 DirectX® 12 Shader Model 6.7",
     "IVA": "10.5%",
-    "stockensucursal": "0",
+    "stockensucursal": "1",
     "Bus Standard": "PCI Express 3.0",
     "Memoria de video": "8GB",
     "Engine Clock": "1206MHz",
@@ -18708,44 +18708,6 @@
    ]
   },
   {
-   "titulo": "Memoria RAM Lexar 16GB DDR4 3200MHz SODIMM",
-   "url": "https://www.diamondcomputacion.com.ar/memoria-ram-lexar-16gb-ddr4-3200mhz-sodimm/p",
-   "marca": "Lexar",
-   "categorias": [
-    "Componentes de PC",
-    "Memorias Ram",
-    "Notebook"
-   ],
-   "descripcion": "Dale más espacio a tus aplicaciones con la Lexar LD4AS016G-B3200GSST. Suma 16 GB en 1 módulo DDR4 a tu notebook compatible y trabaja a 3200 MT/s.\n\nLexar LD4AS016G-B3200GSST aporta 16 GB en un solo módulo de notebook y usa el perfil estándar JEDEC de 3200 MT/s.\n\nEl formato SO-DIMM de 260 pines trabaja a 1,2 V con latencia CL22.\n\nMarca Lexar\n\nModelo LD4AS016G-B3200GSST\n\nCapacidad 16 GB en 1 módulo\n\nTipo de memoria DDR4\n\nFormato SO-DIMM de 260 pines\n\nVelocidad 3200 MT/s\n\nLatencia CL22\n\nTensión 1,2 V",
-   "caracteristicas": {
-    "Marca": "Lexar",
-    "Capacidad": "16GB",
-    "IVA": "10.5%",
-    "Tipo": "DDR4",
-    "Velocidad": "3200 MHz"
-   },
-   "precio_desde": 266735.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169464/memoria-sodimm-16gb-ddr4-3200-lexar-0 -1-.jpg?v=639269818162130000"
-   ],
-   "variantes": [
-    {
-     "sku": "843367123773",
-     "opciones": {
-      "stockensucursal": "0"
-     },
-     "precio": 266735.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 99999,
-     "url": "https://www.diamondcomputacion.com.ar/memoria-ram-lexar-16gb-ddr4-3200mhz-sodimm/p?skuId=3389"
-    }
-   ]
-  },
-  {
    "titulo": "SSD Wicgtyp S900 2.5 Sata Iii",
    "url": "https://www.diamondcomputacion.com.ar/ssd-wicgtyp-s900-2-5-sata-iii/p",
    "marca": "Genérico",
@@ -21851,7 +21813,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/impresora-3d-bambu-lab-a1/p?skuId=3209"
     }
    ]
@@ -25454,47 +25416,6 @@
      "preorden": false,
      "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/tablet-samsung-galaxy-tab-s6-10-4-4gb-128gb-gray/p?skuId=3097"
-    }
-   ]
-  },
-  {
-   "titulo": "Memoria RAM SODIMM 16GB DDR5 5600MHz Lexar",
-   "url": "https://www.diamondcomputacion.com.ar/memoria-ram-sodimm-16gb-ddr5-5600mhz-lexar/p",
-   "marca": "Lexar",
-   "categorias": [
-    "Componentes de PC",
-    "Memorias Ram",
-    "Notebook"
-   ],
-   "descripcion": "Dale más espacio a tus aplicaciones con la Lexar LD5S16G56C46ST-BGS. Suma 16 GB DDR5 a tu notebook compatible y trabaja a 5.600 MT/s.\n\nLexar LD5S16G56C46ST-BGS ofrece 16 GB en formato DDR5 SO-DIMM a 5.600 MT/s y latencia CL46.\n\nEl módulo compacto está destinado a equipos con ranura SO-DIMM DDR5.\n\nMarca Lexar\n\nModelo LD5S16G56C46ST-BGS\n\nTipo de memoria DDR5\n\nCapacidad 16 GB\n\nVelocidad 5.600 MT/s\n\nFormato SO-DIMM\n\nLatencia CL46",
-   "caracteristicas": {
-    "Marca": "Lexar",
-    "Capacidad": "16GB",
-    "IVA": "10.5%",
-    "Tipo": "DDR5",
-    "Velocidad": "5600MHz",
-    "RGB": "No"
-   },
-   "precio_desde": 565757.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/168434/843367132454_1.png?v=639179095472800000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/168435/843367132454_2.png?v=639179095473130000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/168436/843367132454_3.png?v=639179095473130000"
-   ],
-   "variantes": [
-    {
-     "sku": "843367132454",
-     "opciones": {
-      "stockensucursal": "0"
-     },
-     "precio": 565757.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 99999,
-     "url": "https://www.diamondcomputacion.com.ar/memoria-ram-sodimm-16gb-ddr5-5600mhz-lexar/p?skuId=3096"
     }
    ]
   },
@@ -31524,7 +31445,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/tablet-lenovo-idea-tab-8gb-128gb-android-15-con-te/p?skuId=2800"
     }
    ]
@@ -33435,7 +33356,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/mouse-gamer-redragon-king-m724/p?skuId=2687"
     },
     {
@@ -36602,7 +36523,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/memoria-ram-ddr4-3200mhz-hiksemi-sword-rgb/p?skuId=2542"
     }
    ]
@@ -36628,7 +36549,7 @@
     "Cantidad de botones": "3",
     "Peso": "0,09 kg"
    },
-   "precio_desde": 7798.0,
+   "precio_desde": 7300.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -36641,11 +36562,11 @@
      "opciones": {
       "stockensucursal": "0"
      },
-     "precio": 7798.0,
+     "precio": 7300.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 99999,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/mouse-logitech-m90-usb/p?skuId=2537"
     }
    ]
@@ -37017,7 +36938,7 @@
       "Color": "Gris",
       "stockensucursal": "0"
      },
-     "precio": 18286.0,
+     "precio": 17100.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
@@ -41300,52 +41221,6 @@
    ]
   },
   {
-   "titulo": "Monitor Teros TE-2764G 27\" FHD 240Hz VA Curvo",
-   "url": "https://www.diamondcomputacion.com.ar/monitor-27-teros-te-2764g-curvo-va-fhd-240hz-1ms/p",
-   "marca": "Teros",
-   "categorias": [
-    "Monitores",
-    "Monitores Gamer"
-   ],
-   "descripcion": "Seguí movimientos rápidos durante una partida con el Teros TE-2764G. Su pantalla llega a 240 Hz en resolución Full HD.\n\nTeros TE-2764G combina una pantalla VA de 27 pulgadas con resolución Full HD.\n\nLa frecuencia de actualización es de 240 Hz.\n\nMarca Teros\n\nModelo TE-2764G\n\nPulgadas 27 pulgadas\n\nResolución Full HD\n\nPanel VA\n\nTasa de refresco 240 Hz\n\nTiempo de respuesta 1 ms\n\nHDMI 2\n\nDisplayPort 1\n\nMontaje VESA 75 x 75 mm (M4 x 10 mm)",
-   "caracteristicas": {
-    "Tipo": "Curvo",
-    "Relación de aspecto": "16:9",
-    "Panel": "VA",
-    "Tiempo de respuesta": "1 ms",
-    "Resolución": "Full HD",
-    "Tasa de refresco": "240 Hz",
-    "IVA": "21%",
-    "Pulgadas": "27 pulgadas",
-    "HDMI": "2",
-    "Displayport": "1",
-    "Jack 3.5mm": "Sí",
-    "Montaje VESA": "75 x 75 mm (M4 x 10 mm)"
-   },
-   "precio_desde": 446600.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/165264/MON27CTE2764G_1759769737-600x600.jpg?v=639005541531870000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/165265/MON27CTE2764G_1_1759769737-600x600.jpg?v=639005541532330000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/165266/MON27CTE2764G_2_1759769737-600x600.jpg?v=639005541532330000"
-   ],
-   "variantes": [
-    {
-     "sku": "782752506183",
-     "opciones": {
-      "stockensucursal": "0"
-     },
-     "precio": 446600.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://www.diamondcomputacion.com.ar/monitor-27-teros-te-2764g-curvo-va-fhd-240hz-1ms/p?skuId=2319"
-    }
-   ]
-  },
-  {
    "titulo": "Adaptador USB-C (M) a Audio 3.5mm (H)",
    "url": "https://www.diamondcomputacion.com.ar/adaptador-tipo-c-m-a-audio-35-h/p",
    "marca": "Genérico",
@@ -43886,6 +43761,51 @@
      "preorden": false,
      "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/gabinete-evolabs-innov8-evo-210m-cfan/p?skuId=2216"
+    }
+   ]
+  },
+  {
+   "titulo": "SSD 1TB Kingston Fury Renegade G5 M.2 NVMe",
+   "url": "https://www.diamondcomputacion.com.ar/ssd-1tb-nvme-kingston-fury-renegade-m-2-g5/p",
+   "marca": "Kingston",
+   "categorias": [
+    "Componentes de PC",
+    "Discos Rígidos",
+    "Sólidos"
+   ],
+   "descripcion": "Guardá juegos y proyectos en los 1 TB del Kingston Fury Renegade G5. Usa PCIe 5.0 x4 NVMe para cargar tus archivos y aplicaciones.\n\nKingston Fury Renegade G5 es un SSD interno en formato M.2 2280 con interfaz PCIe 5.0 x4 NVMe de 1 TB.\n\nAlcanza hasta 14,200 MB/s en lectura y 11,000 MB/s en escritura. Puede alojar el sistema, programas o archivos.\n\nMarca Kingston\n\nModelo Fury Renegade G5\n\nInterfaz PCIe 5.0 x4 NVMe\n\nFactor de forma M.2 2280\n\nCapacidad 1 TB\n\nMáxima velocidad de lectura 14,200 MB/s\n\nMáxima velocidad de escritura 11,000 MB/s\n\nDimensiones 8 x 2,2 x 0,36 cm",
+   "caracteristicas": {
+    "Marca": "Kingston",
+    "Capacidad": "1 TB",
+    "Interfaz": "PCIe 5.0 x4 NVMe",
+    "Garantía": "5 años (limitada)",
+    "IVA": "10.5",
+    "Dimensiones": "8 x 2,2 x 0,36 cm",
+    "Factor de forma": "M.2 2280",
+    "Máxima velocidad de lectura": "14,200 MB/s",
+    "Máxima velocidad de escritura": "11,000MB/s",
+    "MTTF": "2,000,000 horas"
+   },
+   "precio_desde": 560774.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/164935/SFYR2S_1024GB_pkg-zm-lg.jpg?v=638979621782500000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/164936/SFYR2S_1024GB-zm-lg.jpg?v=638979621783130000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/164937/SFYR2S_1024GB_angle-zm-lg.jpg?v=638979621783300000"
+   ],
+   "variantes": [
+    {
+     "sku": "740617349481",
+     "opciones": {
+      "stockensucursal": "0"
+     },
+     "precio": 560774.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 10,
+     "url": "https://www.diamondcomputacion.com.ar/ssd-1tb-nvme-kingston-fury-renegade-m-2-g5/p?skuId=2212"
     }
    ]
   },
@@ -52570,7 +52490,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/ssd-hiksemi-wave-m-2-nvme/p?skuId=1476"
     },
     {
@@ -53732,6 +53652,43 @@
    ]
   },
   {
+   "titulo": "Kit Logitech MK270 Teclado y Mouse Inalámbrico",
+   "url": "https://www.diamondcomputacion.com.ar/teclado-y-mouse-logitech-inal-mk270/p",
+   "marca": "Logitech",
+   "categorias": [
+    "Perifericos",
+    "Kits"
+   ],
+   "descripcion": "Dejá el escritorio más despejado con el Logitech MK270. El combo trae teclado y mouse con conexión inalámbrica.\n\nLogitech MK270 combina un teclado inalámbrico de tamaño completo con ocho teclas rápidas para audio e Internet y un mouse compacto.\n\nAmbos se conectan por radiofrecuencia a través de un receptor USB.\n\nMarca Logitech\n\nModelo MK270\n\nComponentes Teclado completo y mouse compacto\n\nTipo de conexión Inalámbrica\n\nConexión Inalámbrica por receptor USB\n\nAtajos 8 teclas rápidas",
+   "caracteristicas": {
+    "Componentes incluidos y cantidad": "Teclado: 1\nMouse: 1",
+    "Conexión de cada componente": "Teclado: RF 2,4 GHz\nMouse: RF 2,4 GHz",
+    "Receptor compartido": "Sí",
+    "IVA": "10.5",
+    "stockensucursal": "0"
+   },
+   "precio_desde": 43900.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/162383/mk270-gallery-1-new.webp.webp?v=638808455109800000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/162384/mk270-gallery-2-new.webp.webp?v=638808455109800000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/162385/mk270-gallery-3-new.webp.webp?v=638808455109970000"
+   ],
+   "variantes": [
+    {
+     "sku": "97855088864",
+     "opciones": {},
+     "precio": 43900.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 100,
+     "url": "https://www.diamondcomputacion.com.ar/teclado-y-mouse-logitech-inal-mk270/p?skuId=1596"
+    }
+   ]
+  },
+  {
    "titulo": "Kit INTCO RDKM-906 Rosa Teclado y Mouse Bluetooth Rosa",
    "url": "https://www.diamondcomputacion.com.ar/teclado-y-mouse-intco-bluetooth-rdkm-906-pink/p",
    "marca": "Genérico",
@@ -54844,7 +54801,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/ssd-512gb-hiksemi-future-lite-nvme-pcie-4-0/p?skuId=1477"
     }
    ]
@@ -56697,6 +56654,84 @@
      "preorden": false,
      "stock": 99999,
      "url": "https://www.diamondcomputacion.com.ar/microfono-hyperx-quadcast-2-black/p?skuId=1385"
+    }
+   ]
+  },
+  {
+   "titulo": "Disco externo Kingston XS1000",
+   "url": "https://www.diamondcomputacion.com.ar/disco-externo-kingston-xs1000/p",
+   "marca": "Kingston",
+   "categorias": [
+    "Almacenamiento",
+    "Discos Externos"
+   ],
+   "descripcion": "Kingston XS1000 es un SSD externo de menos de 29 g que alcanza hasta 1.050 MB/s de lectura para llevar archivos y proyectos fuera de la PC.\n\nFunciona por USB 3.2 Gen 2 y la capacidad se elige entre las variantes publicadas.\n\nMarca Kingston\n\nModelo XS1000\n\nInterfaz USB 3.2 Gen 2\n\nDimensiones 69.54 x 32.58 x 13.5 mm\n\nPeso 28.7 g\n\nTecnología de almacenamiento SSD\n\nLectura secuencial Hasta 1.050 MB/s\n\nEscritura secuencial Hasta 1.000 MB/s\n\nVariantes\n\n2 TB Negro · Hasta 1.050 MB/s de lectura y 1.000 MB/s de escritura\n\n2 TB Rojo · Hasta 1.050 MB/s de lectura y 1.000 MB/s de escritura\n\n1 TB Negro · Hasta 1.050 MB/s de lectura y 1.000 MB/s de escritura\n\n1 TB Rojo · Hasta 1.050 MB/s de lectura y 1.000 MB/s de escritura\n\nLas velocidades máximas pueden variar según el equipo.",
+   "caracteristicas": {
+    "Interfaz": "USB 3.2",
+    "Peso": "0,0287 kg",
+    "Dimensiones": "69.54 x 32.58 x 13.5 mm",
+    "IVA": "21%"
+   },
+   "precio_desde": 200500.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/163434/SXS1000_1000GB-zm-lg--1-.jpg?v=638847316310770000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/163435/SXS1000_1000GB-angle-zm-lg--1-.jpg?v=638847316311100000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/163436/SXS1000_1000GB_pkg-zm-lg.jpg?v=638847316160930000"
+   ],
+   "variantes": [
+    {
+     "sku": "415750",
+     "opciones": {
+      "Capacidad": "1TB Negro",
+      "stockensucursal": "0"
+     },
+     "precio": 200500.0,
+     "precio_anterior": null,
+     "disponible": false,
+     "preorden": false,
+     "stock": 0,
+     "url": "https://www.diamondcomputacion.com.ar/disco-externo-kingston-xs1000/p?skuId=1818"
+    },
+    {
+     "sku": "740617338508",
+     "opciones": {
+      "Capacidad": "2TB Negro",
+      "stockensucursal": "0"
+     },
+     "precio": 884427.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 1,
+     "url": "https://www.diamondcomputacion.com.ar/disco-externo-kingston-xs1000/p?skuId=1380"
+    },
+    {
+     "sku": "740617341782",
+     "opciones": {
+      "Capacidad": "2TB Rojo",
+      "stockensucursal": "0"
+     },
+     "precio": 290500.0,
+     "precio_anterior": null,
+     "disponible": false,
+     "preorden": false,
+     "stock": 0,
+     "url": "https://www.diamondcomputacion.com.ar/disco-externo-kingston-xs1000/p?skuId=1381"
+    },
+    {
+     "sku": "740617343748",
+     "opciones": {
+      "Capacidad": "1TB Rojo",
+      "stockensucursal": "0"
+     },
+     "precio": 200500.0,
+     "precio_anterior": null,
+     "disponible": false,
+     "preorden": false,
+     "stock": 0,
+     "url": "https://www.diamondcomputacion.com.ar/disco-externo-kingston-xs1000/p?skuId=2211"
     }
    ]
   },
@@ -59866,7 +59901,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/toner-alternativo-hp-58a-cf258a-con-chip/p?skuId=1088"
     }
    ]
@@ -60308,7 +60343,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 99999,
      "url": "https://www.diamondcomputacion.com.ar/toner-alternativo-brother-tn1060-1070-1030-175/p?skuId=1073"
     }
    ]
@@ -61627,7 +61662,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/cartucho-alternativo-epson-t196-t197/p?skuId=876"
     },
     {
@@ -61884,7 +61919,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/cartucho-alternativo-epson-t073/p?skuId=863"
     },
     {
@@ -61897,7 +61932,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/cartucho-alternativo-epson-t073/p?skuId=864"
     },
     {
@@ -61923,7 +61958,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/cartucho-alternativo-epson-t073/p?skuId=866"
     }
    ]
@@ -63293,7 +63328,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/tinta-alternativa-epson-t664-t673/p?skuId=780"
     },
     {
@@ -63801,7 +63836,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 99999,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/parlante-genius-hf280-madera/p?skuId=720"
     }
    ]
@@ -65049,7 +65084,7 @@
     "Cantidad de botones": "3",
     "Peso": "0,085 kg"
    },
-   "precio_desde": 5700.0,
+   "precio_desde": 6100.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -65103,7 +65138,7 @@
       "Color": "Negro",
       "stockensucursal": "0"
      },
-     "precio": 5700.0,
+     "precio": 6100.0,
      "precio_anterior": null,
      "disponible": false,
      "preorden": false,
@@ -66479,7 +66514,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/mouse-pad-redragon-flick/p?skuId=457"
     }
    ]
@@ -67238,7 +67273,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/teclado-redragon-fizz-pro-k616-mecanico-rgb/p?skuId=747"
     },
     {

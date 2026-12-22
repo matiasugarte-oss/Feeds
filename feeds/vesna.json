@@ -1,9 +1,43 @@
 {
  "tienda": "Vesna",
  "url": "https://vesna.com.ar",
- "generado": "2026-12-22T04:09:41+00:00",
- "total": 250,
+ "generado": "2026-12-22T12:05:39+00:00",
+ "total": 251,
  "productos": [
+  {
+   "titulo": "Pantalon Memphis",
+   "url": "https://vesna.com.ar/productos/pantalon-memphis-1uk2c/",
+   "marca": "Vesna",
+   "categorias": [
+    "Verano 2026/2027",
+    "Pantalones y Jeans"
+   ],
+   "descripcion": "El Pantalón Memphis está confeccionado en denim tencel.\n\nEs de corte palazzo con recortes laterales y tiro medio con ruedo alto.\n\nPresenta bolsillo escondido en los laterales y tipo ojal en la espalda.\n\nSe accede por cierre reforzado y botón.\n\nComposición\n\n100% Tencel",
+   "caracteristicas": {},
+   "precio_desde": 200000.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://acdn-us.mitiendanube.com/stores/006/867/643/products/c20039fa-95bd-4651-be4b-4e0270e7485d-4dede086bfae638ca517978717584226-3840-3840.webp",
+    "https://acdn-us.mitiendanube.com/stores/006/867/643/products/d490a715-dc20-42c7-8cfd-10b4ea0d6c2f-5962a1b32f7879386e17978717606504-3840-3840.webp",
+    "https://acdn-us.mitiendanube.com/stores/006/867/643/products/d87e7136-e9d7-426c-881c-91d45c43ac39-e237ceca2148ebaa4417978717630745-3840-3840.webp"
+   ],
+   "variantes": [
+    {
+     "sku": "S27PAMEM#AZ#28",
+     "opciones": {
+      "Color": "AZUL",
+      "Talle": "28"
+     },
+     "precio": 200000.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 1,
+     "url": "https://vesna.com.ar/productos/pantalon-memphis-1uk2c/"
+    }
+   ]
+  },
   {
    "titulo": "Cinto Navajo",
    "url": "https://vesna.com.ar/productos/cinto-navajo/",
@@ -4030,7 +4064,6 @@
     {
      "sku": "S27CAGIA#BE#L",
      "opciones": {
-      "Color": "BEIGE",
       "Talle": "L"
      },
      "precio": 220000.0,
@@ -4043,7 +4076,6 @@
     {
      "sku": "S27CAGIA#BE#M",
      "opciones": {
-      "Color": "BEIGE",
       "Talle": "M"
      },
      "precio": 220000.0,
@@ -4056,7 +4088,6 @@
     {
      "sku": "S27CAGIA#BE#S",
      "opciones": {
-      "Color": "BEIGE",
       "Talle": "S"
      },
      "precio": 220000.0,
@@ -4069,7 +4100,6 @@
     {
      "sku": "S27CAGIA#CEL#M",
      "opciones": {
-      "Color": "CELESTE",
       "Talle": "M"
      },
      "precio": 220000.0,
@@ -4082,7 +4112,6 @@
     {
      "sku": "S27CAGIA#NE#L",
      "opciones": {
-      "Color": "NEGRO",
       "Talle": "L"
      },
      "precio": 220000.0,
@@ -4095,7 +4124,6 @@
     {
      "sku": "S27CAGIA#NE#M",
      "opciones": {
-      "Color": "NEGRO",
       "Talle": "M"
      },
      "precio": 220000.0,
@@ -4108,7 +4136,6 @@
     {
      "sku": "S27CAGIA#NE#S",
      "opciones": {
-      "Color": "NEGRO",
       "Talle": "S"
      },
      "precio": 220000.0,
@@ -4121,7 +4148,6 @@
     {
      "sku": "S27CAGIA#VE#L",
      "opciones": {
-      "Color": "VERDE",
       "Talle": "L"
      },
      "precio": 220000.0,
@@ -4134,7 +4160,6 @@
     {
      "sku": "S27CAGIA#VE#M",
      "opciones": {
-      "Color": "VERDE",
       "Talle": "M"
      },
      "precio": 220000.0,
@@ -4147,7 +4172,6 @@
     {
      "sku": "S27CAGIA#VE#S",
      "opciones": {
-      "Color": "VERDE",
       "Talle": "S"
      },
      "precio": 220000.0,
@@ -4391,6 +4415,7 @@
     {
      "sku": "S27CAZON#BE#L",
      "opciones": {
+      "Color": "BEIGE",
       "Talle": "L"
      },
      "precio": 175000.0,
@@ -4403,6 +4428,7 @@
     {
      "sku": "S27CAZON#BE#XL",
      "opciones": {
+      "Color": "BEIGE",
       "Talle": "XL"
      },
      "precio": 175000.0,
@@ -4415,6 +4441,7 @@
     {
      "sku": "S27CAZON#VI#L",
      "opciones": {
+      "Color": "VISON",
       "Talle": "L"
      },
      "precio": 175000.0,
@@ -4427,6 +4454,7 @@
     {
      "sku": "S27CAZON#VI#XL",
      "opciones": {
+      "Color": "VISON",
       "Talle": "XL"
      },
      "precio": 175000.0,
@@ -8527,7 +8555,7 @@
     {
      "sku": "H232HC##0",
      "opciones": {
-      "Talle": "TALLE UNICO"
+      "Color": "TALLE UNICO"
      },
      "precio": 56000.0,
      "precio_anterior": null,
@@ -13291,7 +13319,7 @@
     {
      "sku": "ZV167A##0",
      "opciones": {
-      "Color": "TALLE UNICO"
+      "Talle": "TALLE UNICO"
      },
      "precio": 229000.0,
      "precio_anterior": null,
@@ -17265,7 +17293,7 @@
     {
      "sku": "H273PF##0",
      "opciones": {
-      "Talle": "TALLE UNICO"
+      "Color": "TALLE UNICO"
      },
      "precio": 45000.0,
      "precio_anterior": null,
@@ -17498,7 +17526,7 @@
     {
      "sku": "ZV163A##0",
      "opciones": {
-      "Color": "TALLE UNICO (0)"
+      "Talle": "TALLE UNICO (0)"
      },
      "precio": 280000.0,
      "precio_anterior": null,
@@ -17510,7 +17538,7 @@
     {
      "sku": "ZV163A##TU",
      "opciones": {
-      "Color": "TALLE UNICO (TU)"
+      "Talle": "TALLE UNICO (TU)"
      },
      "precio": 280000.0,
      "precio_anterior": null,
@@ -20010,7 +20038,7 @@
     {
      "sku": "H237MC##0",
      "opciones": {
-      "Talle": "TALLE UNICO"
+      "Color": "TALLE UNICO"
      },
      "precio": 60000.0,
      "precio_anterior": null,
