@@ -1,7 +1,7 @@
 {
  "tienda": "Shaka Cmmnty",
  "url": "https://sh-aka.com.ar",
- "generado": "2026-12-21T23:05:25+00:00",
+ "generado": "2026-12-22T03:58:33+00:00",
  "total": 550,
  "productos": [
   {
@@ -4701,7 +4701,7 @@
      "precio_anterior": 130000.0,
      "disponible": true,
      "preorden": false,
-     "stock": 5,
+     "stock": 4,
      "url": "https://sh-aka.com.ar/productos/tailored-smmr-pant-sastrero-16am7/?variant=1615134292"
     },
     {
@@ -5993,9 +5993,7 @@
    "variantes": [
     {
      "sku": "",
-     "opciones": {
-      "Talle": "S"
-     },
+     "opciones": {},
      "precio": 17500.0,
      "precio_anterior": 35000.0,
      "disponible": false,
@@ -6005,9 +6003,7 @@
     },
     {
      "sku": "371",
-     "opciones": {
-      "Talle": "M"
-     },
+     "opciones": {},
      "precio": 17500.0,
      "precio_anterior": 35000.0,
      "disponible": false,
@@ -6017,9 +6013,7 @@
     },
     {
      "sku": "372",
-     "opciones": {
-      "Talle": "L"
-     },
+     "opciones": {},
      "precio": 17500.0,
      "precio_anterior": 35000.0,
      "disponible": false,
@@ -8747,7 +8741,9 @@
    "variantes": [
     {
      "sku": "",
-     "opciones": {},
+     "opciones": {
+      "Talle": "S"
+     },
      "precio": 36000.0,
      "precio_anterior": 45000.0,
      "disponible": false,
@@ -8757,7 +8753,9 @@
     },
     {
      "sku": "368",
-     "opciones": {},
+     "opciones": {
+      "Talle": "M"
+     },
      "precio": 36000.0,
      "precio_anterior": 45000.0,
      "disponible": false,
@@ -8767,7 +8765,9 @@
     },
     {
      "sku": "369",
-     "opciones": {},
+     "opciones": {
+      "Talle": "L"
+     },
      "precio": 36000.0,
      "precio_anterior": 45000.0,
      "disponible": false,
@@ -13794,7 +13794,9 @@
    "variantes": [
     {
      "sku": "470",
-     "opciones": {},
+     "opciones": {
+      "Talle": "TALLE UNICO"
+     },
      "precio": 20000.0,
      "precio_anterior": null,
      "disponible": false,
@@ -23494,7 +23496,7 @@
      "precio_anterior": 145000.0,
      "disponible": true,
      "preorden": false,
-     "stock": 5,
+     "stock": 4,
      "url": "https://sh-aka.com.ar/productos/samot-pant-tear-resistant-9tdzn/?variant=1590127429"
     },
     {
@@ -24431,7 +24433,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 3,
+     "stock": 2,
      "url": "https://sh-aka.com.ar/productos/3-cap/"
     }
    ]
@@ -25758,7 +25760,9 @@
    "variantes": [
     {
      "sku": "654",
-     "opciones": {},
+     "opciones": {
+      "Talle": "TALLE UNICO"
+     },
      "precio": 12000.0,
      "precio_anterior": null,
      "disponible": false,
@@ -34243,9 +34247,7 @@
    "variantes": [
     {
      "sku": "",
-     "opciones": {
-      "Talle": "35-36"
-     },
+     "opciones": {},
      "precio": 45000.0,
      "precio_anterior": null,
      "disponible": false,
@@ -34255,9 +34257,7 @@
     },
     {
      "sku": "",
-     "opciones": {
-      "Talle": "37-38"
-     },
+     "opciones": {},
      "precio": 45000.0,
      "precio_anterior": null,
      "disponible": false,
@@ -34267,9 +34267,7 @@
     },
     {
      "sku": "",
-     "opciones": {
-      "Talle": "39-40"
-     },
+     "opciones": {},
      "precio": 45000.0,
      "precio_anterior": null,
      "disponible": false,
@@ -34279,9 +34277,7 @@
     },
     {
      "sku": "",
-     "opciones": {
-      "Talle": "41-42"
-     },
+     "opciones": {},
      "precio": 45000.0,
      "precio_anterior": null,
      "disponible": false,
@@ -34291,9 +34287,7 @@
     },
     {
      "sku": "",
-     "opciones": {
-      "Talle": "43-44"
-     },
+     "opciones": {},
      "precio": 45000.0,
      "precio_anterior": null,
      "disponible": false,
@@ -34303,9 +34297,7 @@
     },
     {
      "sku": "",
-     "opciones": {
-      "Talle": "45-46"
-     },
+     "opciones": {},
      "precio": 45000.0,
      "precio_anterior": null,
      "disponible": false,

@@ -1,8 +1,8 @@
 {
  "tienda": "Diamond Computacion",
  "url": "https://www.diamondcomputacion.com.ar",
- "generado": "2026-12-21T23:13:04+00:00",
- "total": 1528,
+ "generado": "2026-12-22T04:04:54+00:00",
+ "total": 1526,
  "productos": [
   {
    "titulo": "Memoria MicroSD Hiksemi Neo Con Adaptador",
@@ -312,6 +312,81 @@
      "preorden": false,
      "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/teclado-redragon-olaf-k648gg-rgb/p?skuId=1363"
+    }
+   ]
+  },
+  {
+   "titulo": "Tinta Epson 544",
+   "url": "https://www.diamondcomputacion.com.ar/tinta-epson-544/p",
+   "marca": "Epson",
+   "categorias": [
+    "Insumos Originales",
+    "Tintas Originales"
+   ],
+   "descripcion": "Epson 544 repone tinta en equipos EcoTank que usan botellas T544, como la multifunción L5590.\n\nLas presentaciones se diferencian por color.\n\nMarca Epson\n\nModelo 544\n\nReferencia Epson T544\n\nSistema EcoTank\n\nModelo de impresora de referencia EcoTank L5590\n\nVariantes\n\nColores · Negro, Cian, Magenta, Amarillo",
+   "caracteristicas": {
+    "IVA": "21%"
+   },
+   "precio_desde": 23500.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/159011/544120_1.jpg?v=638175942171800000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/159012/544220_1.jpg?v=638175942784970000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/159013/544320_1.jpg?v=638175943190370000"
+   ],
+   "variantes": [
+    {
+     "sku": "544120",
+     "opciones": {
+      "Color": "Negro",
+      "stockensucursal": "0"
+     },
+     "precio": 23600.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 100,
+     "url": "https://www.diamondcomputacion.com.ar/tinta-epson-544/p?skuId=794"
+    },
+    {
+     "sku": "544220",
+     "opciones": {
+      "Color": "Cian",
+      "stockensucursal": "0"
+     },
+     "precio": 23600.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 100,
+     "url": "https://www.diamondcomputacion.com.ar/tinta-epson-544/p?skuId=795"
+    },
+    {
+     "sku": "544320",
+     "opciones": {
+      "Color": "Magenta",
+      "stockensucursal": "0"
+     },
+     "precio": 23600.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 100,
+     "url": "https://www.diamondcomputacion.com.ar/tinta-epson-544/p?skuId=796"
+    },
+    {
+     "sku": "544420",
+     "opciones": {
+      "Color": "Amarillo",
+      "stockensucursal": "0"
+     },
+     "precio": 23500.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 1,
+     "url": "https://www.diamondcomputacion.com.ar/tinta-epson-544/p?skuId=797"
     }
    ]
   },
@@ -674,6 +749,46 @@
      "preorden": false,
      "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/auricular-jbl-quantum-360p/p?skuId=2328"
+    }
+   ]
+  },
+  {
+   "titulo": "Barra de Sonido GTC SPG-152 USB",
+   "url": "https://www.diamondcomputacion.com.ar/barra-de-sonido-gtc-spg-152-usb/p",
+   "marca": "GTC",
+   "categorias": [
+    "Perifericos",
+    "Parlantes"
+   ],
+   "descripcion": "La GTC SPG-152 concentra el sonido en una barra de 6 W para ubicar bajo el monitor, con audio de 3,5 mm y alimentación USB.\n\nSu formato horizontal deja libres los laterales del monitor y permite organizar el equipo alrededor de una sola unidad de audio.",
+   "caracteristicas": {
+    "Marca": "GTC",
+    "Modelo": "SPG-152",
+    "Conector de alimentación": "USB",
+    "Jack 3.5mm": "Si",
+    "Es inalámbrico": "No",
+    "Potencia de salida": "6 W",
+    "IVA": "21%",
+    "stockensucursal": "0"
+   },
+   "precio_desde": 12800.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/170429/sku3783foto01.png?v=639322493940430000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/170430/sku3783foto02.png?v=639322493943870000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/170431/sku3783foto03.png?v=639322493947600000"
+   ],
+   "variantes": [
+    {
+     "sku": "521524748",
+     "opciones": {},
+     "precio": 12800.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 1,
+     "url": "https://www.diamondcomputacion.com.ar/barra-de-sonido-gtc-spg-152-usb/p?skuId=3783"
     }
    ]
   },
@@ -2067,81 +2182,6 @@
    ]
   },
   {
-   "titulo": "Tinta Epson 544",
-   "url": "https://www.diamondcomputacion.com.ar/tinta-epson-544/p",
-   "marca": "Epson",
-   "categorias": [
-    "Insumos Originales",
-    "Tintas Originales"
-   ],
-   "descripcion": "Epson 544 repone tinta en equipos EcoTank que usan botellas T544, como la multifunción L5590.\n\nLas presentaciones se diferencian por color.\n\nMarca Epson\n\nModelo 544\n\nReferencia Epson T544\n\nSistema EcoTank\n\nModelo de impresora de referencia EcoTank L5590\n\nVariantes\n\nColores · Negro, Cian, Magenta, Amarillo",
-   "caracteristicas": {
-    "IVA": "21%"
-   },
-   "precio_desde": 23500.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/159011/544120_1.jpg?v=638175942171800000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/159012/544220_1.jpg?v=638175942784970000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/159013/544320_1.jpg?v=638175943190370000"
-   ],
-   "variantes": [
-    {
-     "sku": "544120",
-     "opciones": {
-      "Color": "Negro",
-      "stockensucursal": "0"
-     },
-     "precio": 23600.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 100,
-     "url": "https://www.diamondcomputacion.com.ar/tinta-epson-544/p?skuId=794"
-    },
-    {
-     "sku": "544220",
-     "opciones": {
-      "Color": "Cian",
-      "stockensucursal": "0"
-     },
-     "precio": 23600.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 100,
-     "url": "https://www.diamondcomputacion.com.ar/tinta-epson-544/p?skuId=795"
-    },
-    {
-     "sku": "544320",
-     "opciones": {
-      "Color": "Magenta",
-      "stockensucursal": "0"
-     },
-     "precio": 23600.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 100,
-     "url": "https://www.diamondcomputacion.com.ar/tinta-epson-544/p?skuId=796"
-    },
-    {
-     "sku": "544420",
-     "opciones": {
-      "Color": "Amarillo",
-      "stockensucursal": "0"
-     },
-     "precio": 23500.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://www.diamondcomputacion.com.ar/tinta-epson-544/p?skuId=797"
-    }
-   ]
-  },
-  {
    "titulo": "Cable SATA",
    "url": "https://www.diamondcomputacion.com.ar/cable-de-datos-sata/p",
    "marca": "Genérico",
@@ -2172,6 +2212,52 @@
      "preorden": false,
      "stock": 99999,
      "url": "https://www.diamondcomputacion.com.ar/cable-de-datos-sata/p?skuId=763"
+    }
+   ]
+  },
+  {
+   "titulo": "Monitor DS MF240A 24\"",
+   "url": "https://www.diamondcomputacion.com.ar/monitor-ds-24-mf240a/p",
+   "marca": "DS",
+   "categorias": [
+    "Monitores",
+    "Monitores Gamer"
+   ],
+   "descripcion": "Trabajá con documentos y mirá videos en el MF240A. Tiene una pantalla IPS de 24 pulgadas con resolución Full HD.\n\nDS MF240A combina una pantalla IPS de 24 pulgadas con resolución Full HD.\n\nLa frecuencia de actualización es de 75 Hz.\n\nMarca DS\n\nModelo MF240A\n\nPulgadas 24 pulgadas\n\nResolución Full HD\n\nPanel IPS\n\nTasa de refresco 75 Hz\n\nTiempo de respuesta 5 ms\n\nHDMI 1\n\nMontaje VESA 100 x 100 mm (M4 x 10 mm)",
+   "caracteristicas": {
+    "Tipo": "Plano",
+    "Relación de aspecto": "16:9",
+    "Panel": "IPS",
+    "Tiempo de respuesta": "5 ms",
+    "Resolución": "Full HD",
+    "Tasa de refresco": "75 Hz",
+    "Parlantes": "No",
+    "IVA": "21%",
+    "Pulgadas": "24 pulgadas",
+    "HDMI": "1",
+    "VGA": "1",
+    "Montaje VESA": "100 x 100 mm (M4 x 10 mm)"
+   },
+   "precio_desde": 144300.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/165412/1.jpg?v=639032337975200000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/165413/2.jpg?v=639032337975530000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/165414/3.jpg?v=639032337975670000"
+   ],
+   "variantes": [
+    {
+     "sku": "6970462901242",
+     "opciones": {
+      "stockensucursal": "0"
+     },
+     "precio": 144300.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 100,
+     "url": "https://www.diamondcomputacion.com.ar/monitor-ds-24-mf240a/p?skuId=710"
     }
    ]
   },
@@ -2393,46 +2479,6 @@
      "preorden": false,
      "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/ssd-kingston-a400-sata/p?skuId=34"
-    }
-   ]
-  },
-  {
-   "titulo": "Barra de Sonido GTC SPG-152 USB",
-   "url": "https://www.diamondcomputacion.com.ar/barra-de-sonido-gtc-spg-152-usb/p",
-   "marca": "GTC",
-   "categorias": [
-    "Perifericos",
-    "Parlantes"
-   ],
-   "descripcion": "La GTC SPG-152 concentra el sonido en una barra de 6 W para ubicar bajo el monitor, con audio de 3,5 mm y alimentación USB.\n\nSu formato horizontal deja libres los laterales del monitor y permite organizar el equipo alrededor de una sola unidad de audio.",
-   "caracteristicas": {
-    "Marca": "GTC",
-    "Modelo": "SPG-152",
-    "Conector de alimentación": "USB",
-    "Jack 3.5mm": "Si",
-    "Es inalámbrico": "No",
-    "Potencia de salida": "6 W",
-    "IVA": "21%",
-    "stockensucursal": "0"
-   },
-   "precio_desde": 12800.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/170429/sku3783foto01.png?v=639322493940430000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/170430/sku3783foto02.png?v=639322493943870000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/170431/sku3783foto03.png?v=639322493947600000"
-   ],
-   "variantes": [
-    {
-     "sku": "521524748",
-     "opciones": {},
-     "precio": 12800.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://www.diamondcomputacion.com.ar/barra-de-sonido-gtc-spg-152-usb/p?skuId=3783"
     }
    ]
   },
@@ -3080,6 +3126,50 @@
    ]
   },
   {
+   "titulo": "Fuente MSI MAG 600W A600DN 80+ White",
+   "url": "https://www.diamondcomputacion.com.ar/fuente-msi-mag-600w-a600dn-80-white/p",
+   "marca": "MSI",
+   "categorias": [
+    "Componentes de PC",
+    "Fuentes"
+   ],
+   "descripcion": "Alimentá tu PC con la MSI MAG A600DN 80+ de 600 W. Cuenta con certificación 80 PLUS White.\n\nMSI MAG A600DN 80+ es una fuente de alimentación de 600 W para PC de escritorio.\n\nSus conectores incluyen 1 x ATX 24 pines, 1 x EPS 4+4 pines, 2 x PCIe 6+2 pines, 5 x SATA, 2 x Molex 4 pines, 1 x FDD 4 pines.\n\nMarca MSI\n\nModelo MAG A600DN 80+\n\nPotencia 600 W\n\nCertificación 80 PLUS White\n\nConectores 1 x ATX 24 pines, 1 x EPS 4+4 pines, 2 x PCIe 6+2 pines, 5 x SATA, 2 x Molex 4 pines, 1 x FDD 4 pines\n\nProtecciones OCP, OVP, OPP y SCP\n\nTamaño del ventilador 120 mm",
+   "caracteristicas": {
+    "Watts": "600 W",
+    "Certificación": "80 PLUS White",
+    "Color": "Negro",
+    "Dimensiones": "150 x 140 x 86 mm",
+    "IVA": "21%",
+    "Tamaño del ventilador": "120 mm",
+    "Salida máxima": "600 W",
+    "Protecciones": "OCP, OVP, OPP y SCP",
+    "Regulaciones": "PFC activo, entrada 110-240 V, frecuencia 50-60 Hz",
+    "Conectores": "1 x ATX 24 pines, 1 x EPS 4+4 pines, 2 x PCIe 6+2 pines, 5 x SATA, 2 x Molex 4 pines, 1 x FDD 4 pines"
+   },
+   "precio_desde": 83400.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169038/MSI_MAG_A600DN_01_1000x1000.png?v=639233537498130000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169039/MSI_MAG_A600DN_04_1000x1000.png?v=639233537498770000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169040/MSI_MAG_A600DN_03_1000x1000.png?v=639233537498770000"
+   ],
+   "variantes": [
+    {
+     "sku": "418506",
+     "opciones": {
+      "stockensucursal": "0"
+     },
+     "precio": 83400.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 1,
+     "url": "https://www.diamondcomputacion.com.ar/fuente-msi-mag-600w-a600dn-80-white/p?skuId=3246"
+    }
+   ]
+  },
+  {
    "titulo": "Impresora multifunción Epson EcoTank L3350 WiFi",
    "url": "https://www.diamondcomputacion.com.ar/impresora-multifunci-n-epson-ecotank-l3350-wifi/p",
    "marca": "Epson",
@@ -3220,47 +3310,6 @@
      "preorden": false,
      "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/monitor-24-raptor-hawk-eye-slim-fhd-100hz-5ms/p?skuId=2961"
-    }
-   ]
-  },
-  {
-   "titulo": "Impresora 3D Bambu Lab A1 Mini Combo",
-   "url": "https://www.diamondcomputacion.com.ar/impresora-3d-bambu-lab-a1-mini-combo/p",
-   "marca": "Bambu Lab",
-   "categorias": [
-    "Impresoras 3D"
-   ],
-   "descripcion": "Bambu Lab A1 mini Combo incluye el AMS lite para alternar hasta cuatro colores automáticamente en una misma pieza, dentro de un volumen de 180 × 180 × 180 mm.\n\nEs una opción compacta para figuras con detalles de color, etiquetas y piezas pequeñas. La calibración automática prepara la impresora y la cámara integrada permite seguir el trabajo.\n\nMarca Bambu Lab\n\nModelo A1 mini Combo\n\nTecnología de impresión 3D FDM/FFF\n\nMateriales compatibles PLA, PETG, TPU, PVA\n\nDiámetro de boquilla 0,4 mm\n\nTemperatura máxima de boquilla 300 °C\n\nTemperatura máxima de cama 80 °C\n\nSistema multicolor AMS lite incluido, hasta cuatro colores\n\nVolumen de impresión 180 × 180 × 180 mm",
-   "caracteristicas": {
-    "Diámetro de boquilla": "0.4",
-    "Materiales compatibles": "PLA, PETG, TPU, PVA",
-    "Tecnología de impresión 3D": "FDM/FFF",
-    "Temperatura máxima de boquilla": "300",
-    "Temperatura máxima de cama": "80",
-    "Volumen de impresión (ancho x profundidad x alto, mm)": "180 x 180 x 180",
-    "stockensucursal": "1",
-    "IVA": "10.5%"
-   },
-   "precio_desde": 876400.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/168472/impresora-bambulab-a1-mini-combo -2-.png?v=639180743276800000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/168473/impresora-bambulab-a1-mini-combo.png?v=639180743277100000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/168474/impresora-bambulab-a1-mini-combo -1-.png?v=639180743277270000"
-   ],
-   "variantes": [
-    {
-     "sku": "31447411",
-     "opciones": {
-      "Stockensucursal": "0"
-     },
-     "precio": 876400.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://www.diamondcomputacion.com.ar/impresora-3d-bambu-lab-a1-mini-combo/p?skuId=2916"
     }
    ]
   },
@@ -3653,6 +3702,50 @@
    ]
   },
   {
+   "titulo": "Joystick Netmak Nm-nitro BT",
+   "url": "https://www.diamondcomputacion.com.ar/joystick-netmak-nm-nitro-bt-5en1-soporte/p",
+   "marca": "Netmak",
+   "categorias": [
+    "Perifericos",
+    "Joystick"
+   ],
+   "descripcion": "Netmak NM-Nitro BT es un joystick compatible con Windows, PS4, PS3, Nintendo Switch.\n\nLa conexión es Bluetooth. El mando incorpora vibración.\n\nMarca Netmak\n\nModelo NM-Nitro BT\n\nInalámbrico Sí\n\nTipo de alimentación Batería integrada\n\nCompatible con Windows Sí\n\nCompatible con PS5 No\n\nCompatible con PS4 Sí\n\nCompatible con PS3 Sí\n\nCompatible con Nintendo Switch Sí\n\nCon vibración Sí\n\nConexión Bluetooth",
+   "caracteristicas": {
+    "Modelo": "NM-Nitro BT",
+    "Inalámbrico": "Sí",
+    "Tipo de alimentación": "Batería integrada",
+    "Compatible con Windows": "Sí",
+    "IVA": "21%",
+    "stockensucursal": "0",
+    "Con sensor de movimiento": "Sí",
+    "Con vibración": "Sí",
+    "Compatible con PS3": "Sí",
+    "Compatible con PS4": "Sí",
+    "Compatible con PS5": "No",
+    "Compatible con Nintendo Switch": "Sí"
+   },
+   "precio_desde": 18400.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/163985/ChatGPT Image 18 ago 2025, 12_47_51 p.m..png?v=638911289048970000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/163986/ChatGPT Image 18 ago 2025, 12_43_21 p.m..png?v=638911289049270000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/163987/ChatGPT Image 18 ago 2025, 12_47_01 p.m..png?v=638911289049270000"
+   ],
+   "variantes": [
+    {
+     "sku": "258415488",
+     "opciones": {},
+     "precio": 18400.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 100,
+     "url": "https://www.diamondcomputacion.com.ar/joystick-netmak-nm-nitro-bt-5en1-soporte/p?skuId=1842"
+    }
+   ]
+  },
+  {
    "titulo": "SSD Western Digital Green SATA",
    "url": "https://www.diamondcomputacion.com.ar/ssd-western-digital-green-sata/p",
    "marca": "Western Digital",
@@ -3867,63 +3960,6 @@
      "preorden": false,
      "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/placa-de-video-msi-gt710-2g-lp-ddr3/p?skuId=1723"
-    }
-   ]
-  },
-  {
-   "titulo": "Impresora HP Smart Tank 580 Multifunción",
-   "url": "https://www.diamondcomputacion.com.ar/impresora-hp-mf-580-smart-tank/p",
-   "marca": "HP",
-   "categorias": [
-    "Impresoras",
-    "Sistema continuo"
-   ],
-   "descripcion": "Imprimí un trabajo, escaneá un comprobante o sacá una copia desde el mismo equipo. La HP Smart Tank 580 reúne esas tres funciones.\n\nHP Smart Tank 580 permite imprimir por Wi-Fi Direct desde un dispositivo compatible, incluso sin conectarlo al mismo router.\n\nTambién se puede integrar a una red Wi-Fi de 2,4 GHz o conectar por USB. Incluye escáner plano para digitalizar y copiar.\n\nMarca HP\n\nModelo Smart Tank 580\n\nTecnología Inyección de tinta con tanques recargables\n\nFunciones Impresión, copia y escaneo\n\nConexiones Wi-Fi 2,4 GHz, Wi-Fi Direct y USB 2.0\n\nDoble faz Manual",
-   "caracteristicas": {
-    "Tecnología": "Inyección térmica de tinta HP",
-    "Resolución": "Hasta 1.200 x 1.200 dpi",
-    "Velocidad": "Hasta 22 ppm (negro borrador), hasta 16 ppm (color borrador)",
-    "Velocidad ISO": "Hasta 12 ipm (negro) / 5 ipm (color)",
-    "stockensucursal": "0",
-    "IVA": "21",
-    "Sistemas": "Windows 11/10/7, macOS 10.14 y superior",
-    "Dimensiones": "434.66 x 361.53 x 157.3 mm",
-    "Peso": "5,14 kg",
-    "garantía": "1 año limitada con HP",
-    "Tamaño maximo": "Hasta 216 x 297 mm (tamaño carta/A4)",
-    "Tipo": "Cama plana",
-    "Resolución Óptica": "Hasta 1200 dpi",
-    "Profundidad bit de color": "24 bits",
-    "Profundidad del  bit monocromatico": "1 bit",
-    "Profundidad Escala de Grises del Bit": "8 bits",
-    "Superficie de Digitalización": "Hasta 216 x 297 mm (tamaño carta/A4)",
-    "Tamaños": "A4, B5, A6, sobres DL, papel fotográfico 10x15 cm",
-    "Tamaño Máximo": "A4",
-    "Tipos": "Normal, reciclado, fotográfico, sobres, etiquetas",
-    "Capacidad": "Entrada: 100 hojas / Salida: 30 hojas",
-    "Software Incluido": "HP Smart, drivers, instalador desde la nube",
-    "Voltaje Nominal": "100-240 V CA",
-    "Frecuencia Nominal": "50-60 Hz",
-    "Consumo de Energía": "0.46 W (reposo), 1.65 W (espera), 12 W (impresión)"
-   },
-   "precio_desde": 378700.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/163867/Impresora-Hp-Smart-Tank-580-Wifi-Multifuncion_46296_1.jpg?v=638881978443900000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/163868/Impresora-Hp-Smart-Tank-580-Wifi-Multifuncion_46296_2.jpg?v=638881978444370000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/163869/Impresora-Hp-Smart-Tank-580-Wifi-Multifuncion_46296_3.jpg?v=638881978444530000"
-   ],
-   "variantes": [
-    {
-     "sku": "61894",
-     "opciones": {},
-     "precio": 378700.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://www.diamondcomputacion.com.ar/impresora-hp-mf-580-smart-tank/p?skuId=1624"
     }
    ]
   },
@@ -4566,52 +4602,6 @@
      "preorden": false,
      "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/toner-alternativo-pantum-pd219/p?skuId=934"
-    }
-   ]
-  },
-  {
-   "titulo": "Monitor DS MF240A 24\"",
-   "url": "https://www.diamondcomputacion.com.ar/monitor-ds-24-mf240a/p",
-   "marca": "DS",
-   "categorias": [
-    "Monitores",
-    "Monitores Gamer"
-   ],
-   "descripcion": "Trabajá con documentos y mirá videos en el MF240A. Tiene una pantalla IPS de 24 pulgadas con resolución Full HD.\n\nDS MF240A combina una pantalla IPS de 24 pulgadas con resolución Full HD.\n\nLa frecuencia de actualización es de 75 Hz.\n\nMarca DS\n\nModelo MF240A\n\nPulgadas 24 pulgadas\n\nResolución Full HD\n\nPanel IPS\n\nTasa de refresco 75 Hz\n\nTiempo de respuesta 5 ms\n\nHDMI 1\n\nMontaje VESA 100 x 100 mm (M4 x 10 mm)",
-   "caracteristicas": {
-    "Tipo": "Plano",
-    "Relación de aspecto": "16:9",
-    "Panel": "IPS",
-    "Tiempo de respuesta": "5 ms",
-    "Resolución": "Full HD",
-    "Tasa de refresco": "75 Hz",
-    "Parlantes": "No",
-    "IVA": "21%",
-    "Pulgadas": "24 pulgadas",
-    "HDMI": "1",
-    "VGA": "1",
-    "Montaje VESA": "100 x 100 mm (M4 x 10 mm)"
-   },
-   "precio_desde": 144300.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/165412/1.jpg?v=639032337975200000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/165413/2.jpg?v=639032337975530000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/165414/3.jpg?v=639032337975670000"
-   ],
-   "variantes": [
-    {
-     "sku": "6970462901242",
-     "opciones": {
-      "stockensucursal": "0"
-     },
-     "precio": 144300.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 100,
-     "url": "https://www.diamondcomputacion.com.ar/monitor-ds-24-mf240a/p?skuId=710"
     }
    ]
   },
@@ -8035,53 +8025,6 @@
      "preorden": false,
      "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/auricular-xtech-avid-xth-356-con-microfono/p?skuId=3852"
-    }
-   ]
-  },
-  {
-   "titulo": "Auricular Xtech XTS-220 con Micrófono",
-   "url": "https://www.diamondcomputacion.com.ar/auricular-xtech-xts-220-con-microfono/p",
-   "marca": "Genérico",
-   "categorias": [
-    "Perifericos",
-    "Auriculares"
-   ],
-   "descripcion": "Auricular Xtech de vincha para escuchar audio y conversar, con micrófono ajustable y conexión por cable para usar con equipos compatibles.\n\nAuricular estéreo con parlantes de 27 mm y conector de 3,5 mm.\n\nMicrófono omnidireccional con brazo ajustable.\n\nCable de 1,80 m y respuesta de 20 Hz a 20 kHz.",
-   "caracteristicas": {
-    "Marca": "Xtech",
-    "Modelo": "XTS-220",
-    "Driver": "27 mm",
-    "Forma": "Vincha",
-    "Frecuencia": "20 Hz – 20 kHz",
-    "Sensibilidad": "105 ± 3 dB",
-    "Impedancia": "32 Ω",
-    "IVA": "21%",
-    "stockensucursal": "1",
-    "Inalámbrico": "No",
-    "Bluetooth": "No",
-    "Largo del Cable": "1,8 m",
-    "Patron Polar": "Omnidireccional"
-   },
-   "precio_desde": 2300.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/170740/sku3851foto01.png?v=639324198828730000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/170744/sku3851foto02.png?v=639324198867900000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/170748/sku3851foto03.png?v=639324198912300000"
-   ],
-   "variantes": [
-    {
-     "sku": "798302167513",
-     "opciones": {
-      "Color": "Negro"
-     },
-     "precio": 2300.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://www.diamondcomputacion.com.ar/auricular-xtech-xts-220-con-microfono/p?skuId=3851"
     }
    ]
   },
@@ -13406,7 +13349,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/mouse-gamer-raptor-storm-grip-wireless-9-botones/p?skuId=3645"
     },
     {
@@ -20350,7 +20293,7 @@
    "caracteristicas": {
     "IVA": "21%"
    },
-   "precio_desde": 26400.0,
+   "precio_desde": 24800.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -20377,7 +20320,7 @@
       "Color": "Oro Rosado",
       "stockensucursal": "0"
      },
-     "precio": 26400.0,
+     "precio": 24800.0,
      "precio_anterior": null,
      "disponible": false,
      "preorden": false,
@@ -22514,50 +22457,6 @@
    ]
   },
   {
-   "titulo": "Fuente MSI MAG 600W A600DN 80+ White",
-   "url": "https://www.diamondcomputacion.com.ar/fuente-msi-mag-600w-a600dn-80-white/p",
-   "marca": "MSI",
-   "categorias": [
-    "Componentes de PC",
-    "Fuentes"
-   ],
-   "descripcion": "Alimentá tu PC con la MSI MAG A600DN 80+ de 600 W. Cuenta con certificación 80 PLUS White.\n\nMSI MAG A600DN 80+ es una fuente de alimentación de 600 W para PC de escritorio.\n\nSus conectores incluyen 1 x ATX 24 pines, 1 x EPS 4+4 pines, 2 x PCIe 6+2 pines, 5 x SATA, 2 x Molex 4 pines, 1 x FDD 4 pines.\n\nMarca MSI\n\nModelo MAG A600DN 80+\n\nPotencia 600 W\n\nCertificación 80 PLUS White\n\nConectores 1 x ATX 24 pines, 1 x EPS 4+4 pines, 2 x PCIe 6+2 pines, 5 x SATA, 2 x Molex 4 pines, 1 x FDD 4 pines\n\nProtecciones OCP, OVP, OPP y SCP\n\nTamaño del ventilador 120 mm",
-   "caracteristicas": {
-    "Watts": "600 W",
-    "Certificación": "80 PLUS White",
-    "Color": "Negro",
-    "Dimensiones": "150 x 140 x 86 mm",
-    "IVA": "21%",
-    "Tamaño del ventilador": "120 mm",
-    "Salida máxima": "600 W",
-    "Protecciones": "OCP, OVP, OPP y SCP",
-    "Regulaciones": "PFC activo, entrada 110-240 V, frecuencia 50-60 Hz",
-    "Conectores": "1 x ATX 24 pines, 1 x EPS 4+4 pines, 2 x PCIe 6+2 pines, 5 x SATA, 2 x Molex 4 pines, 1 x FDD 4 pines"
-   },
-   "precio_desde": 83400.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169038/MSI_MAG_A600DN_01_1000x1000.png?v=639233537498130000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169039/MSI_MAG_A600DN_04_1000x1000.png?v=639233537498770000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169040/MSI_MAG_A600DN_03_1000x1000.png?v=639233537498770000"
-   ],
-   "variantes": [
-    {
-     "sku": "418506",
-     "opciones": {
-      "stockensucursal": "0"
-     },
-     "precio": 83400.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://www.diamondcomputacion.com.ar/fuente-msi-mag-600w-a600dn-80-white/p?skuId=3246"
-    }
-   ]
-  },
-  {
    "titulo": "Fuente Sentey 750W MBP750-CM",
    "url": "https://www.diamondcomputacion.com.ar/fuente-sentey-750w-mbp750-cm/p",
    "marca": "Sentey",
@@ -22989,7 +22888,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/cable-usb-a-a-usb-c-noga-sb-c-4-1-8-metros/p?skuId=3222"
     }
    ]
@@ -23890,7 +23789,7 @@
     "Velocidad del ventilador": "400–2000 RPM ±10%",
     "Iluminación": "RGB"
    },
-   "precio_desde": 283200.0,
+   "precio_desde": 208600.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -23902,7 +23801,7 @@
      "opciones": {
       "stockensucursal": "0"
      },
-     "precio": 283200.0,
+     "precio": 208600.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
@@ -33661,7 +33560,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/cartucho-alternativo-epson-206/p?skuId=2683"
     },
     {
@@ -34911,7 +34810,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/cargador-celular-netmak-nm-cp28-qcpd-20w-ccable/p?skuId=2626"
     }
    ]
@@ -36703,7 +36602,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/memoria-ram-ddr4-3200mhz-hiksemi-sword-rgb/p?skuId=2542"
     }
    ]
@@ -37229,11 +37128,11 @@
       "Color": "Azul",
       "stockensucursal": "0"
      },
-     "precio": 22919.0,
+     "precio": 21600.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 99999,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/mouse-logitech-m280-wireless/p?skuId=2509"
     },
     {
@@ -40026,7 +39925,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/soporte-netmak-celular-brazo-flexible-auto-nm-hc21/p?skuId=2397"
     }
    ]
@@ -48986,9 +48885,9 @@
      },
      "precio": 14500.0,
      "precio_anterior": null,
-     "disponible": false,
+     "disponible": true,
      "preorden": false,
-     "stock": 0,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/mouse-logitech-m170-inalambrico/p?skuId=1945"
     },
     {
@@ -49014,7 +48913,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/mouse-logitech-m170-inalambrico/p?skuId=1947"
     },
     {
@@ -49169,7 +49068,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/mouse-intco-gamer-rdl-352/p?skuId=1936"
     }
    ]
@@ -50243,50 +50142,6 @@
      "preorden": false,
      "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/joystick-netmak-nm-p401-bt-ps4/p?skuId=1843"
-    }
-   ]
-  },
-  {
-   "titulo": "Joystick Netmak Nm-nitro BT",
-   "url": "https://www.diamondcomputacion.com.ar/joystick-netmak-nm-nitro-bt-5en1-soporte/p",
-   "marca": "Netmak",
-   "categorias": [
-    "Perifericos",
-    "Joystick"
-   ],
-   "descripcion": "Netmak NM-Nitro BT es un joystick compatible con Windows, PS4, PS3, Nintendo Switch.\n\nLa conexión es Bluetooth. El mando incorpora vibración.\n\nMarca Netmak\n\nModelo NM-Nitro BT\n\nInalámbrico Sí\n\nTipo de alimentación Batería integrada\n\nCompatible con Windows Sí\n\nCompatible con PS5 No\n\nCompatible con PS4 Sí\n\nCompatible con PS3 Sí\n\nCompatible con Nintendo Switch Sí\n\nCon vibración Sí\n\nConexión Bluetooth",
-   "caracteristicas": {
-    "Modelo": "NM-Nitro BT",
-    "Inalámbrico": "Sí",
-    "Tipo de alimentación": "Batería integrada",
-    "Compatible con Windows": "Sí",
-    "IVA": "21%",
-    "stockensucursal": "0",
-    "Con sensor de movimiento": "Sí",
-    "Con vibración": "Sí",
-    "Compatible con PS3": "Sí",
-    "Compatible con PS4": "Sí",
-    "Compatible con PS5": "No",
-    "Compatible con Nintendo Switch": "Sí"
-   },
-   "precio_desde": 18400.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/163985/ChatGPT Image 18 ago 2025, 12_47_51 p.m..png?v=638911289048970000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/163986/ChatGPT Image 18 ago 2025, 12_43_21 p.m..png?v=638911289049270000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/163987/ChatGPT Image 18 ago 2025, 12_47_01 p.m..png?v=638911289049270000"
-   ],
-   "variantes": [
-    {
-     "sku": "258415488",
-     "opciones": {},
-     "precio": 18400.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 100,
-     "url": "https://www.diamondcomputacion.com.ar/joystick-netmak-nm-nitro-bt-5en1-soporte/p?skuId=1842"
     }
    ]
   },
@@ -53218,6 +53073,63 @@
      "preorden": false,
      "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/microfono-redragon-fenris-gm301/p?skuId=1626"
+    }
+   ]
+  },
+  {
+   "titulo": "Impresora HP Smart Tank 580 Multifunción",
+   "url": "https://www.diamondcomputacion.com.ar/impresora-hp-mf-580-smart-tank/p",
+   "marca": "HP",
+   "categorias": [
+    "Impresoras",
+    "Sistema continuo"
+   ],
+   "descripcion": "Imprimí un trabajo, escaneá un comprobante o sacá una copia desde el mismo equipo. La HP Smart Tank 580 reúne esas tres funciones.\n\nHP Smart Tank 580 permite imprimir por Wi-Fi Direct desde un dispositivo compatible, incluso sin conectarlo al mismo router.\n\nTambién se puede integrar a una red Wi-Fi de 2,4 GHz o conectar por USB. Incluye escáner plano para digitalizar y copiar.\n\nMarca HP\n\nModelo Smart Tank 580\n\nTecnología Inyección de tinta con tanques recargables\n\nFunciones Impresión, copia y escaneo\n\nConexiones Wi-Fi 2,4 GHz, Wi-Fi Direct y USB 2.0\n\nDoble faz Manual",
+   "caracteristicas": {
+    "Tecnología": "Inyección térmica de tinta HP",
+    "Resolución": "Hasta 1.200 x 1.200 dpi",
+    "Velocidad": "Hasta 22 ppm (negro borrador), hasta 16 ppm (color borrador)",
+    "Velocidad ISO": "Hasta 12 ipm (negro) / 5 ipm (color)",
+    "stockensucursal": "0",
+    "IVA": "21",
+    "Sistemas": "Windows 11/10/7, macOS 10.14 y superior",
+    "Dimensiones": "434.66 x 361.53 x 157.3 mm",
+    "Peso": "5,14 kg",
+    "garantía": "1 año limitada con HP",
+    "Tamaño maximo": "Hasta 216 x 297 mm (tamaño carta/A4)",
+    "Tipo": "Cama plana",
+    "Resolución Óptica": "Hasta 1200 dpi",
+    "Profundidad bit de color": "24 bits",
+    "Profundidad del  bit monocromatico": "1 bit",
+    "Profundidad Escala de Grises del Bit": "8 bits",
+    "Superficie de Digitalización": "Hasta 216 x 297 mm (tamaño carta/A4)",
+    "Tamaños": "A4, B5, A6, sobres DL, papel fotográfico 10x15 cm",
+    "Tamaño Máximo": "A4",
+    "Tipos": "Normal, reciclado, fotográfico, sobres, etiquetas",
+    "Capacidad": "Entrada: 100 hojas / Salida: 30 hojas",
+    "Software Incluido": "HP Smart, drivers, instalador desde la nube",
+    "Voltaje Nominal": "100-240 V CA",
+    "Frecuencia Nominal": "50-60 Hz",
+    "Consumo de Energía": "0.46 W (reposo), 1.65 W (espera), 12 W (impresión)"
+   },
+   "precio_desde": 378700.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/163867/Impresora-Hp-Smart-Tank-580-Wifi-Multifuncion_46296_1.jpg?v=638881978443900000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/163868/Impresora-Hp-Smart-Tank-580-Wifi-Multifuncion_46296_2.jpg?v=638881978444370000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/163869/Impresora-Hp-Smart-Tank-580-Wifi-Multifuncion_46296_3.jpg?v=638881978444530000"
+   ],
+   "variantes": [
+    {
+     "sku": "61894",
+     "opciones": {},
+     "precio": 378700.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 1,
+     "url": "https://www.diamondcomputacion.com.ar/impresora-hp-mf-580-smart-tank/p?skuId=1624"
     }
    ]
   },
@@ -62876,7 +62788,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/cartucho-alternativo-epson-t296-t297/p?skuId=812"
     },
     {
@@ -62889,7 +62801,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/cartucho-alternativo-epson-t296-t297/p?skuId=813"
     },
     {
@@ -64882,7 +64794,7 @@
       "Capacidad": "32GB Negro",
       "stockensucursal": "0"
      },
-     "precio": 12300.0,
+     "precio": 11300.0,
      "precio_anterior": null,
      "disponible": false,
      "preorden": false,
