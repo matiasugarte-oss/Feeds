@@ -1,8 +1,8 @@
 {
  "tienda": "Diamond Computacion",
  "url": "https://www.diamondcomputacion.com.ar",
- "generado": "2026-12-23T00:38:14+00:00",
- "total": 1502,
+ "generado": "2026-12-23T07:25:04+00:00",
+ "total": 1504,
  "productos": [
   {
    "titulo": "Memoria MicroSD Hiksemi Neo Con Adaptador",
@@ -148,9 +148,9 @@
      },
      "precio": 23400.0,
      "precio_anterior": null,
-     "disponible": true,
+     "disponible": false,
      "preorden": false,
-     "stock": 1,
+     "stock": 0,
      "url": "https://www.diamondcomputacion.com.ar/tinta-epson-504/p?skuId=792"
     },
     {
@@ -610,7 +610,7 @@
     "Tecnología": "Inyección térmica de tinta HP",
     "Resolución": "Hasta 1200 x 1200 dpi",
     "Velocidad ISO": "Hasta 12 ppm",
-    "stockensucursal": "0",
+    "stockensucursal": "1",
     "IVA": "21",
     "Peso": "5,03 kg",
     "Tipo": "Cama plana",
@@ -1999,6 +1999,80 @@
    ]
   },
   {
+   "titulo": "Auricular Redragon H260 Hylas RGB",
+   "url": "https://www.diamondcomputacion.com.ar/auricular-redragon-h260-hylas-rgb/p",
+   "marca": "Redragon",
+   "categorias": [
+    "Perifericos",
+    "Auriculares"
+   ],
+   "descripcion": "Redragon Hylas H260 RGB tiene parlantes de 50 mm y una rueda de volumen integrada al auricular.\n\nUsa conectores de 3,5 mm separadas para audio y micrófono, con un adaptador en Y incluido. El USB alimenta la iluminación RGB.\n\nMarca Redragon\n\nModelo Hylas H260 RGB\n\nParlantes 50 mm\n\nMicrófono Flexible y omnidireccional\n\nConexiones 3,5 mm para audio y micrófono, USB para iluminación\n\nLargo del cable 1,8 m\n\nVariantes\n\nColores · Rosa, Blanco, Negro",
+   "caracteristicas": {
+    "Marca": "Redragon",
+    "Modelo": "Hylas H260",
+    "Forma": "Over-ear",
+    "Frecuencia": "20 - 20k Hz",
+    "Sensibilidad": "-38 dB+/-3 dB",
+    "Almohadillas": "Cuero sintético",
+    "Impedancia": "2.2k Ohm",
+    "IVA": "21",
+    "Inalámbrico": "No",
+    "Bluetooth": "No",
+    "Peso": "0,295 kg",
+    "Largo del Cable": "2 m",
+    "Patron Polar": "Omnidireccional"
+   },
+   "precio_desde": 41700.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/161506/23455623123_1.png?v=638701436036870000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/158163/6950376707567_1.jpg?v=638151347260800000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/158164/6950376707567_2.jpg?v=639307926712930000"
+   ],
+   "variantes": [
+    {
+     "sku": "23455623123",
+     "opciones": {
+      "Color": "Negro",
+      "stockensucursal": "0"
+     },
+     "precio": 41700.0,
+     "precio_anterior": null,
+     "disponible": false,
+     "preorden": false,
+     "stock": 0,
+     "url": "https://www.diamondcomputacion.com.ar/auricular-redragon-h260-hylas-rgb/p?skuId=1353"
+    },
+    {
+     "sku": "6950376707567",
+     "opciones": {
+      "Color": "Rosa",
+      "stockensucursal": "0"
+     },
+     "precio": 50100.0,
+     "precio_anterior": null,
+     "disponible": false,
+     "preorden": false,
+     "stock": 0,
+     "url": "https://www.diamondcomputacion.com.ar/auricular-redragon-h260-hylas-rgb/p?skuId=503"
+    },
+    {
+     "sku": "690376708403",
+     "opciones": {
+      "Color": "Blanco",
+      "stockensucursal": "0"
+     },
+     "precio": 46400.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 10,
+     "url": "https://www.diamondcomputacion.com.ar/auricular-redragon-h260-hylas-rgb/p?skuId=1175"
+    }
+   ]
+  },
+  {
    "titulo": "Tablet Samsung Galaxy Tab A8 10.5\"",
    "url": "https://www.diamondcomputacion.com.ar/tablet-samsung-galaxy-tab-a8-silver-10-/p",
    "marca": "Samsung",
@@ -3354,51 +3428,6 @@
    ]
   },
   {
-   "titulo": "Monitor Raptor Hawk Eye Slim 24\" FHD 100Hz",
-   "url": "https://www.diamondcomputacion.com.ar/monitor-24-raptor-hawk-eye-slim-fhd-100hz-5ms/p",
-   "marca": "Raptor",
-   "categorias": [
-    "Monitores",
-    "Monitores Gamer"
-   ],
-   "descripcion": "Trabajá con documentos y mirá videos en el Raptor Hawk Eye Slim. Tiene una pantalla TN de 24 pulgadas con resolución Full HD.\n\nRaptor Hawk Eye Slim combina una pantalla TN de 24 pulgadas con resolución Full HD.\n\nLa frecuencia de actualización es de 100 Hz.\n\nMarca Raptor\n\nModelo Hawk Eye Slim\n\nPulgadas 24 pulgadas\n\nResolución Full HD\n\nPanel TN\n\nTasa de refresco 100 Hz\n\nTiempo de respuesta 5 ms\n\nHDMI 1",
-   "caracteristicas": {
-    "Tipo": "Plano",
-    "Relación de aspecto": "16:9",
-    "Panel": "TN",
-    "Tiempo de respuesta": "5 ms",
-    "Resolución": "Full HD",
-    "Tasa de refresco": "100 Hz",
-    "Parlantes": "No",
-    "IVA": "21%",
-    "Pulgadas": "24 pulgadas",
-    "HDMI": "1",
-    "VGA": "1"
-   },
-   "precio_desde": 145100.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167548/418275_1.png?v=639156643711200000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167549/418275_2.png?v=639156643711500000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167550/418275_3.png?v=639156643711500000"
-   ],
-   "variantes": [
-    {
-     "sku": "418275",
-     "opciones": {
-      "stockensucursal": "0"
-     },
-     "precio": 145100.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://www.diamondcomputacion.com.ar/monitor-24-raptor-hawk-eye-slim-fhd-100hz-5ms/p?skuId=2961"
-    }
-   ]
-  },
-  {
    "titulo": "Mouse Gamer Netmak NM-Expert",
    "url": "https://www.diamondcomputacion.com.ar/mouse-gamer-netmak-nm-expert/p",
    "marca": "Netmak",
@@ -3450,6 +3479,43 @@
      "preorden": false,
      "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/mouse-gamer-netmak-nm-expert/p?skuId=2892"
+    }
+   ]
+  },
+  {
+   "titulo": "Monitor Gigabyte GS25F2 24.5\" FHD",
+   "url": "https://www.diamondcomputacion.com.ar/monitor-gigabyte-gs-gs25f2-245-fhd-gamer-negro-neg/p",
+   "marca": "Gigabyte",
+   "categorias": [
+    "Monitores",
+    "Monitores Gamer"
+   ],
+   "descripcion": "Seguí movimientos rápidos durante una partida con el Gigabyte GS25F2. Su pantalla llega a 200 Hz en resolución FHD.\n\nGigabyte GS25F2 combina una pantalla de 24.5 pulgadas con resolución FHD.\n\nLa frecuencia de actualización es de 200 Hz.\n\nMarca Gigabyte\n\nModelo GS25F2\n\nPulgadas 24.5 pulgadas\n\nTasa de refresco 200 Hz\n\nResolución FHD",
+   "caracteristicas": {
+    "Tasa de refresco": "200 Hz",
+    "IVA": "21%",
+    "Pulgadas": "24.5 pulgadas"
+   },
+   "precio_desde": 289100.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/166990/Image-1.jpg?v=639096251971000000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/166991/Image-2.jpg?v=639096251971500000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/166992/Image-3.jpg?v=639096251971500000"
+   ],
+   "variantes": [
+    {
+     "sku": "4719331866297",
+     "opciones": {
+      "stockensucursal": "0"
+     },
+     "precio": 289100.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 100,
+     "url": "https://www.diamondcomputacion.com.ar/monitor-gigabyte-gs-gs25f2-245-fhd-gamer-negro-neg/p?skuId=2792"
     }
    ]
   },
@@ -3768,7 +3834,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/gabinete-raptor-thunder-strike-tg-x2-mt-rgb/p?skuId=1972"
     },
     {
@@ -3907,9 +3973,9 @@
      },
      "precio": 480900.0,
      "precio_anterior": null,
-     "disponible": false,
+     "disponible": true,
      "preorden": false,
-     "stock": 0,
+     "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/ssd-western-digital-green-sata/p?skuId=1828"
     }
    ]
@@ -4169,80 +4235,6 @@
    ]
   },
   {
-   "titulo": "Auricular Redragon H260 Hylas RGB",
-   "url": "https://www.diamondcomputacion.com.ar/auricular-redragon-h260-hylas-rgb/p",
-   "marca": "Redragon",
-   "categorias": [
-    "Perifericos",
-    "Auriculares"
-   ],
-   "descripcion": "Redragon Hylas H260 RGB tiene parlantes de 50 mm y una rueda de volumen integrada al auricular.\n\nUsa conectores de 3,5 mm separadas para audio y micrófono, con un adaptador en Y incluido. El USB alimenta la iluminación RGB.\n\nMarca Redragon\n\nModelo Hylas H260 RGB\n\nParlantes 50 mm\n\nMicrófono Flexible y omnidireccional\n\nConexiones 3,5 mm para audio y micrófono, USB para iluminación\n\nLargo del cable 1,8 m\n\nVariantes\n\nColores · Rosa, Blanco, Negro",
-   "caracteristicas": {
-    "Marca": "Redragon",
-    "Modelo": "Hylas H260",
-    "Forma": "Over-ear",
-    "Frecuencia": "20 - 20k Hz",
-    "Sensibilidad": "-38 dB+/-3 dB",
-    "Almohadillas": "Cuero sintético",
-    "Impedancia": "2.2k Ohm",
-    "IVA": "21",
-    "Inalámbrico": "No",
-    "Bluetooth": "No",
-    "Peso": "0,295 kg",
-    "Largo del Cable": "2 m",
-    "Patron Polar": "Omnidireccional"
-   },
-   "precio_desde": 41700.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/161506/23455623123_1.png?v=638701436036870000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/158163/6950376707567_1.jpg?v=638151347260800000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/158164/6950376707567_2.jpg?v=639307926712930000"
-   ],
-   "variantes": [
-    {
-     "sku": "23455623123",
-     "opciones": {
-      "Color": "Negro",
-      "stockensucursal": "0"
-     },
-     "precio": 41700.0,
-     "precio_anterior": null,
-     "disponible": false,
-     "preorden": false,
-     "stock": 0,
-     "url": "https://www.diamondcomputacion.com.ar/auricular-redragon-h260-hylas-rgb/p?skuId=1353"
-    },
-    {
-     "sku": "6950376707567",
-     "opciones": {
-      "Color": "Rosa",
-      "stockensucursal": "0"
-     },
-     "precio": 50100.0,
-     "precio_anterior": null,
-     "disponible": false,
-     "preorden": false,
-     "stock": 0,
-     "url": "https://www.diamondcomputacion.com.ar/auricular-redragon-h260-hylas-rgb/p?skuId=503"
-    },
-    {
-     "sku": "690376708403",
-     "opciones": {
-      "Color": "Blanco",
-      "stockensucursal": "0"
-     },
-     "precio": 46400.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 10,
-     "url": "https://www.diamondcomputacion.com.ar/auricular-redragon-h260-hylas-rgb/p?skuId=1175"
-    }
-   ]
-  },
-  {
    "titulo": "Teclado Redragon Mitra K551 Mecánico RGB",
    "url": "https://www.diamondcomputacion.com.ar/teclado-redragon-mitra-k551-rgb/p",
    "marca": "Redragon",
@@ -4427,139 +4419,6 @@
      "preorden": false,
      "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/memoria-ram-ddr4-3200mhz-hiksemi-armor/p?skuId=1142"
-    }
-   ]
-  },
-  {
-   "titulo": "SSD Hiksemi Wave SATA 2.5\"",
-   "url": "https://www.diamondcomputacion.com.ar/ssd-hiksemi-wave-sata-2-5/p",
-   "marca": "Hiksemi",
-   "categorias": [
-    "Componentes de PC",
-    "Discos Rígidos",
-    "Sólidos"
-   ],
-   "descripcion": "Renová tu PC o notebook con el Hiksemi WAVE(S). Este SSD se instala en una bahía de 2,5 pulgadas y usa una conexión SATA III.\n\nHiksemi WAVE(S) usa formato de 2,5 pulgadas e interfaz SATA III, así que puede reemplazar un disco rígido de ese formato o sumar almacenamiento en una bahía libre.\n\nLa unidad usa memoria 3D NAND. Las opciones se diferencian por la capacidad.\n\nMarca Hiksemi\n\nModelo WAVE(S)\n\nFormato 2,5 pulgadas\n\nInterfaz SATA III\n\nMemoria 3D NAND\n\nVariantes\n\n120 GB\n\n128 GB\n\n240 GB\n\n256 GB\n\n480 GB\n\n960 GB\n\n1920 GB\n\n2048 GB",
-   "caracteristicas": {
-    "Marca": "Hiksemi",
-    "Interfaz": "SATA III",
-    "Garantía": "3 años",
-    "IVA": "10.5",
-    "Factor de forma": "2.5 pulgadas",
-    "MTTF": "1.500.000 horas"
-   },
-   "precio_desde": 57700.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/163930/ssd_wave2_1000.jpg?v=638911193622530000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/163931/ssd_wave1_1000.jpg?v=638911193622830000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/164646/ab063b5fda46454599fd0433b73dcd49.jpg?v=638938021391200000"
-   ],
-   "variantes": [
-    {
-     "sku": "212011210",
-     "opciones": {
-      "Capacidad": "120GB",
-      "stockensucursal": "0"
-     },
-     "precio": 57700.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://www.diamondcomputacion.com.ar/ssd-hiksemi-wave-sata-2-5/p?skuId=1125"
-    },
-    {
-     "sku": "284745541",
-     "opciones": {
-      "Capacidad": "128GB",
-      "stockensucursal": "0"
-     },
-     "precio": 66800.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://www.diamondcomputacion.com.ar/ssd-hiksemi-wave-sata-2-5/p?skuId=2108"
-    },
-    {
-     "sku": "2401874",
-     "opciones": {
-      "Capacidad": "240GB",
-      "stockensucursal": "0"
-     },
-     "precio": 76200.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://www.diamondcomputacion.com.ar/ssd-hiksemi-wave-sata-2-5/p?skuId=1126"
-    },
-    {
-     "sku": "25622019",
-     "opciones": {
-      "Capacidad": "256GB",
-      "stockensucursal": "0"
-     },
-     "precio": 100300.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 99999,
-     "url": "https://www.diamondcomputacion.com.ar/ssd-hiksemi-wave-sata-2-5/p?skuId=2784"
-    },
-    {
-     "sku": "6974202725563",
-     "opciones": {
-      "Capacidad": "480GB",
-      "stockensucursal": "0"
-     },
-     "precio": 156600.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://www.diamondcomputacion.com.ar/ssd-hiksemi-wave-sata-2-5/p?skuId=1130"
-    },
-    {
-     "sku": "960252621",
-     "opciones": {
-      "Capacidad": "960GB",
-      "stockensucursal": "0"
-     },
-     "precio": 247200.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 100,
-     "url": "https://www.diamondcomputacion.com.ar/ssd-hiksemi-wave-sata-2-5/p?skuId=1212"
-    },
-    {
-     "sku": "920120158",
-     "opciones": {
-      "Capacidad": "1920GB",
-      "stockensucursal": "0"
-     },
-     "precio": 340900.0,
-     "precio_anterior": null,
-     "disponible": false,
-     "preorden": false,
-     "stock": 0,
-     "url": "https://www.diamondcomputacion.com.ar/ssd-hiksemi-wave-sata-2-5/p?skuId=2461"
-    },
-    {
-     "sku": "2048120",
-     "opciones": {
-      "Capacidad": "2048GB",
-      "stockensucursal": "0"
-     },
-     "precio": 356400.0,
-     "precio_anterior": null,
-     "disponible": false,
-     "preorden": false,
-     "stock": 0,
-     "url": "https://www.diamondcomputacion.com.ar/ssd-hiksemi-wave-sata-2-5/p?skuId=2460"
     }
    ]
   },
@@ -6019,7 +5878,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/auricular-jbl-c50hi-in-ear-3-5-mm/p?skuId=3917"
     }
    ]
@@ -7272,7 +7131,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/camara-vehicular-netmak-nm-ca300-dashcam/p?skuId=3867"
     }
    ]
@@ -7496,7 +7355,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/proyector-smart-netmak-nm-pr300-android-14/p?skuId=3864"
     }
    ]
@@ -9170,7 +9029,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/parlante-bluetooth-kelyx-kl-parlante-b002-5w-rgb-microsd-usb/p?skuId=3788"
     }
    ]
@@ -9652,7 +9511,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/auriculares-bluetooth-havit-tw888-tws/p?skuId=3821"
     },
     {
@@ -11116,7 +10975,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/toner-pantum-pd-219-negro/p?skuId=3719"
     }
    ]
@@ -15572,7 +15431,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/mouse-gamer-t-dagger-darkangel-t-tgm209-lit/p?skuId=3481"
     }
    ]
@@ -23686,7 +23545,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/micr-fono-inal-mbrico-profesional-netmak-nm-mc16/p?skuId=3168"
     }
    ]
@@ -27904,6 +27763,51 @@
    ]
   },
   {
+   "titulo": "Monitor Raptor Hawk Eye Slim 24\" FHD 100Hz",
+   "url": "https://www.diamondcomputacion.com.ar/monitor-24-raptor-hawk-eye-slim-fhd-100hz-5ms/p",
+   "marca": "Raptor",
+   "categorias": [
+    "Monitores",
+    "Monitores Gamer"
+   ],
+   "descripcion": "Trabajá con documentos y mirá videos en el Raptor Hawk Eye Slim. Tiene una pantalla TN de 24 pulgadas con resolución Full HD.\n\nRaptor Hawk Eye Slim combina una pantalla TN de 24 pulgadas con resolución Full HD.\n\nLa frecuencia de actualización es de 100 Hz.\n\nMarca Raptor\n\nModelo Hawk Eye Slim\n\nPulgadas 24 pulgadas\n\nResolución Full HD\n\nPanel TN\n\nTasa de refresco 100 Hz\n\nTiempo de respuesta 5 ms\n\nHDMI 1",
+   "caracteristicas": {
+    "Tipo": "Plano",
+    "Relación de aspecto": "16:9",
+    "Panel": "TN",
+    "Tiempo de respuesta": "5 ms",
+    "Resolución": "Full HD",
+    "Tasa de refresco": "100 Hz",
+    "Parlantes": "No",
+    "IVA": "21%",
+    "Pulgadas": "24 pulgadas",
+    "HDMI": "1",
+    "VGA": "1"
+   },
+   "precio_desde": 145100.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167548/418275_1.png?v=639156643711200000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167549/418275_2.png?v=639156643711500000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167550/418275_3.png?v=639156643711500000"
+   ],
+   "variantes": [
+    {
+     "sku": "418275",
+     "opciones": {
+      "stockensucursal": "0"
+     },
+     "precio": 145100.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 1,
+     "url": "https://www.diamondcomputacion.com.ar/monitor-24-raptor-hawk-eye-slim-fhd-100hz-5ms/p?skuId=2961"
+    }
+   ]
+  },
+  {
    "titulo": "Mouse Genius DX-123 Y USB Negro y Gris",
    "url": "https://www.diamondcomputacion.com.ar/mouse-genius-dx-123-usb-black-grey/p",
    "marca": "Genius",
@@ -27940,7 +27844,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/mouse-genius-dx-123-usb-black-grey/p?skuId=2960"
     }
    ]
@@ -28349,7 +28253,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/maletin-porta-notebook-15-6-pulgadas-netmak-nm-ml1p-rosa/p?skuId=2939"
     }
    ]
@@ -28419,7 +28323,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/funda-notebook-netmak-nm-fn16-15-6/p?skuId=2937"
     },
     {
@@ -30489,6 +30393,52 @@
    ]
   },
   {
+   "titulo": "Escritorio Gamer Raptor Glow Station SE RGB",
+   "url": "https://www.diamondcomputacion.com.ar/escritorio-gamer-raptor-glow-station-se-rgb/p",
+   "marca": "Raptor",
+   "categorias": [
+    "Sillas y Escritorios",
+    "Escritorios"
+   ],
+   "descripcion": "Escritorio Gamer Raptor Glow Station SE RGB. La superficie o estructura usa madera mdf. Mide 120 x 60 x 75 cm.\n\nMarca Raptor\n\nMedidas 120 x 60 x 75 cm\n\nMaterial de la tapa Madera MDF\n\nMaterial de la estructura Metal\n\nPasacables Sí\n\nRegulación de altura No\n\nSoporte para monitor No",
+   "caracteristicas": {
+    "Tipo de escritorio": "Gamer",
+    "Material de la tapa": "Madera MDF",
+    "Material de la estructura": "Metal",
+    "Color": "Negro",
+    "Medidas": "120 x 60 x 75 cm",
+    "Peso": "15 kg",
+    "IVA": "21%",
+    "Pasacables": "Sí",
+    "Soporte para monitor": "No",
+    "Soporte para CPU": "No",
+    "Gancho para auriculares": "Sí",
+    "Iluminación RGB": "Sí",
+    "Regulación de altura": "No",
+    "stockensucursal": "0"
+   },
+   "precio_desde": 158900.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167076/0000000000418176000351252RAP-ESC-SE-RGB-005---1-.jpg?v=639172308177670000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167077/0000000000418176000251252RAP-ESC-SE-RGB-005---2-.jpg?v=639172308178030000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167078/0000000000418176000151251RAP-ESC-SE-RGB-005---3-.jpg?v=639172308178070000"
+   ],
+   "variantes": [
+    {
+     "sku": "418176",
+     "opciones": {},
+     "precio": 158900.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 10,
+     "url": "https://www.diamondcomputacion.com.ar/escritorio-gamer-raptor-glow-station-se-rgb/p?skuId=2812"
+    }
+   ]
+  },
+  {
    "titulo": "Placa de video MSI GeForce RTX 5050 Ventus 2X OC 8GB",
    "url": "https://www.diamondcomputacion.com.ar/placa-de-video-msi-rtx-5050-ventus-2x-oc-8g/p",
    "marca": "MSI",
@@ -30703,6 +30653,52 @@
    ]
   },
   {
+   "titulo": "Escritorio Gamer Raptor Glow Station RGB",
+   "url": "https://www.diamondcomputacion.com.ar/escritorio-gamer-raptor-glow-station-rgb/p",
+   "marca": "Raptor",
+   "categorias": [
+    "Sillas y Escritorios",
+    "Escritorios"
+   ],
+   "descripcion": "Escritorio Gamer Raptor Glow Station RGB. La superficie o estructura usa madera mdf. Mide 120 x 60 x 75 cm.\n\nMarca Raptor\n\nMedidas 120 x 60 x 75 cm\n\nMaterial de la tapa Madera MDF\n\nMaterial de la estructura Metal\n\nPasacables Sí\n\nRegulación de altura No\n\nSoporte para monitor No",
+   "caracteristicas": {
+    "Tipo de escritorio": "Gamer",
+    "Material de la tapa": "Madera MDF",
+    "Material de la estructura": "Metal",
+    "Color": "Negro",
+    "Medidas": "120 x 60 x 75 cm",
+    "Peso": "15 kg",
+    "IVA": "21%",
+    "Pasacables": "Sí",
+    "Soporte para monitor": "No",
+    "Soporte para CPU": "No",
+    "Gancho para auriculares": "Sí",
+    "Iluminación RGB": "Sí",
+    "Regulación de altura": "No",
+    "stockensucursal": "0"
+   },
+   "precio_desde": 425500.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167079/000000000041817753015RAP-ESC-SE-RGB-005---1-.jpg?v=639172309276970000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167080/0000000000418177000253100RAP-ESC-SE-RGB-005---3-.jpg?v=639172309276970000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167081/0000000000418177000353100RAP-ESC-SE-RGB-005---2-.jpg?v=639172309276970000"
+   ],
+   "variantes": [
+    {
+     "sku": "418177",
+     "opciones": {},
+     "precio": 425500.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 10,
+     "url": "https://www.diamondcomputacion.com.ar/escritorio-gamer-raptor-glow-station-rgb/p?skuId=2803"
+    }
+   ]
+  },
+  {
    "titulo": "Tablet Lenovo Idea Tab 8GB 128GB 11\" Polar Blue con Teclado y Lápiz",
    "url": "https://www.diamondcomputacion.com.ar/tablet-lenovo-idea-tab-8gb-128gb-android-15-con-te/p",
    "marca": "Lenovo",
@@ -30888,43 +30884,6 @@
      "preorden": false,
      "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/monitor-gamer-27-samsung-full-hd-ips-100hz-ls27d30/p?skuId=2793"
-    }
-   ]
-  },
-  {
-   "titulo": "Monitor Gigabyte GS25F2 24.5\" FHD",
-   "url": "https://www.diamondcomputacion.com.ar/monitor-gigabyte-gs-gs25f2-245-fhd-gamer-negro-neg/p",
-   "marca": "Gigabyte",
-   "categorias": [
-    "Monitores",
-    "Monitores Gamer"
-   ],
-   "descripcion": "Seguí movimientos rápidos durante una partida con el Gigabyte GS25F2. Su pantalla llega a 200 Hz en resolución FHD.\n\nGigabyte GS25F2 combina una pantalla de 24.5 pulgadas con resolución FHD.\n\nLa frecuencia de actualización es de 200 Hz.\n\nMarca Gigabyte\n\nModelo GS25F2\n\nPulgadas 24.5 pulgadas\n\nTasa de refresco 200 Hz\n\nResolución FHD",
-   "caracteristicas": {
-    "Tasa de refresco": "200 Hz",
-    "IVA": "21%",
-    "Pulgadas": "24.5 pulgadas"
-   },
-   "precio_desde": 289100.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/166990/Image-1.jpg?v=639096251971000000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/166991/Image-2.jpg?v=639096251971500000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/166992/Image-3.jpg?v=639096251971500000"
-   ],
-   "variantes": [
-    {
-     "sku": "4719331866297",
-     "opciones": {
-      "stockensucursal": "0"
-     },
-     "precio": 289100.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 100,
-     "url": "https://www.diamondcomputacion.com.ar/monitor-gigabyte-gs-gs25f2-245-fhd-gamer-negro-neg/p?skuId=2792"
     }
    ]
   },
@@ -38864,7 +38823,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/ssd-adata-su650-sata/p?skuId=3818"
     }
    ]
@@ -48121,7 +48080,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/mouse-logitech-m170-inalambrico/p?skuId=1947"
     },
     {
@@ -48748,7 +48707,7 @@
      "sku": "4710268250920",
      "opciones": {
       "Color": "Rojo",
-      "stockensucursal": "0"
+      "stockensucursal": "1"
      },
      "precio": 12100.0,
      "precio_anterior": null,
@@ -57750,9 +57709,9 @@
      },
      "precio": 380400.0,
      "precio_anterior": null,
-     "disponible": false,
+     "disponible": true,
      "preorden": false,
-     "stock": 0,
+     "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/memoria-ram-sodimm-ddr4-3200mhz-kingston-fury-impact/p?skuId=1216"
     },
     {
@@ -58524,6 +58483,139 @@
      "preorden": false,
      "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/impresora-hp-mf-520-smart-tank/p?skuId=1146"
+    }
+   ]
+  },
+  {
+   "titulo": "SSD Hiksemi Wave SATA 2.5\"",
+   "url": "https://www.diamondcomputacion.com.ar/ssd-hiksemi-wave-sata-2-5/p",
+   "marca": "Hiksemi",
+   "categorias": [
+    "Componentes de PC",
+    "Discos Rígidos",
+    "Sólidos"
+   ],
+   "descripcion": "Renová tu PC o notebook con el Hiksemi WAVE(S). Este SSD se instala en una bahía de 2,5 pulgadas y usa una conexión SATA III.\n\nHiksemi WAVE(S) usa formato de 2,5 pulgadas e interfaz SATA III, así que puede reemplazar un disco rígido de ese formato o sumar almacenamiento en una bahía libre.\n\nLa unidad usa memoria 3D NAND. Las opciones se diferencian por la capacidad.\n\nMarca Hiksemi\n\nModelo WAVE(S)\n\nFormato 2,5 pulgadas\n\nInterfaz SATA III\n\nMemoria 3D NAND\n\nVariantes\n\n120 GB\n\n128 GB\n\n240 GB\n\n256 GB\n\n480 GB\n\n960 GB\n\n1920 GB\n\n2048 GB",
+   "caracteristicas": {
+    "Marca": "Hiksemi",
+    "Interfaz": "SATA III",
+    "Garantía": "3 años",
+    "IVA": "10.5",
+    "Factor de forma": "2.5 pulgadas",
+    "MTTF": "1.500.000 horas"
+   },
+   "precio_desde": 57700.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/163930/ssd_wave2_1000.jpg?v=638911193622530000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/163931/ssd_wave1_1000.jpg?v=638911193622830000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/164646/ab063b5fda46454599fd0433b73dcd49.jpg?v=638938021391200000"
+   ],
+   "variantes": [
+    {
+     "sku": "212011210",
+     "opciones": {
+      "Capacidad": "120GB",
+      "stockensucursal": "0"
+     },
+     "precio": 57700.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 1,
+     "url": "https://www.diamondcomputacion.com.ar/ssd-hiksemi-wave-sata-2-5/p?skuId=1125"
+    },
+    {
+     "sku": "284745541",
+     "opciones": {
+      "Capacidad": "128GB",
+      "stockensucursal": "0"
+     },
+     "precio": 66800.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 1,
+     "url": "https://www.diamondcomputacion.com.ar/ssd-hiksemi-wave-sata-2-5/p?skuId=2108"
+    },
+    {
+     "sku": "2401874",
+     "opciones": {
+      "Capacidad": "240GB",
+      "stockensucursal": "0"
+     },
+     "precio": 76200.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 1,
+     "url": "https://www.diamondcomputacion.com.ar/ssd-hiksemi-wave-sata-2-5/p?skuId=1126"
+    },
+    {
+     "sku": "25622019",
+     "opciones": {
+      "Capacidad": "256GB",
+      "stockensucursal": "0"
+     },
+     "precio": 100300.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 99999,
+     "url": "https://www.diamondcomputacion.com.ar/ssd-hiksemi-wave-sata-2-5/p?skuId=2784"
+    },
+    {
+     "sku": "6974202725563",
+     "opciones": {
+      "Capacidad": "480GB",
+      "stockensucursal": "0"
+     },
+     "precio": 156600.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 1,
+     "url": "https://www.diamondcomputacion.com.ar/ssd-hiksemi-wave-sata-2-5/p?skuId=1130"
+    },
+    {
+     "sku": "960252621",
+     "opciones": {
+      "Capacidad": "960GB",
+      "stockensucursal": "0"
+     },
+     "precio": 247200.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 100,
+     "url": "https://www.diamondcomputacion.com.ar/ssd-hiksemi-wave-sata-2-5/p?skuId=1212"
+    },
+    {
+     "sku": "920120158",
+     "opciones": {
+      "Capacidad": "1920GB",
+      "stockensucursal": "0"
+     },
+     "precio": 340900.0,
+     "precio_anterior": null,
+     "disponible": false,
+     "preorden": false,
+     "stock": 0,
+     "url": "https://www.diamondcomputacion.com.ar/ssd-hiksemi-wave-sata-2-5/p?skuId=2461"
+    },
+    {
+     "sku": "2048120",
+     "opciones": {
+      "Capacidad": "2048GB",
+      "stockensucursal": "0"
+     },
+     "precio": 356400.0,
+     "precio_anterior": null,
+     "disponible": false,
+     "preorden": false,
+     "stock": 0,
+     "url": "https://www.diamondcomputacion.com.ar/ssd-hiksemi-wave-sata-2-5/p?skuId=2460"
     }
    ]
   },
@@ -60532,6 +60624,51 @@
      "preorden": false,
      "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/fuente-para-pc-noga-650w/p?skuId=958"
+    }
+   ]
+  },
+  {
+   "titulo": "SSD 120GB Netac SA500",
+   "url": "https://www.diamondcomputacion.com.ar/disco-solido-ssd-netac-sa500-120gb/p",
+   "marca": "Netac",
+   "categorias": [
+    "Componentes de PC",
+    "Discos Rígidos",
+    "Sólidos"
+   ],
+   "descripcion": "Renová tu PC o notebook con el Netac SA500. Este SSD se instala en una bahía de 2,5 pulgadas y usa una conexión SATA III.\n\nNetac SA500 es un SSD interno en formato 2.5 pulgadas con interfaz SATA III de 120 GB.\n\nAlcanza hasta 500 MB/s en lectura y 400 MB/s en escritura. Puede alojar el sistema, programas o archivos.\n\nMarca Netac\n\nModelo SA500\n\nInterfaz SATA III\n\nFactor de forma 2.5 pulgadas\n\nCapacidad 120 GB\n\nMáxima velocidad de lectura 500 MB/s\n\nMáxima velocidad de escritura 400 MB/s\n\nDimensiones 100 x 69.85 x 7 mm",
+   "caracteristicas": {
+    "Marca": "Netac",
+    "Interfaz": "SATA III",
+    "Garantía": "3 años",
+    "IVA": "10.5",
+    "Dimensiones": "100 x 69.85 x 7 mm",
+    "Factor de forma": "2.5 pulgadas",
+    "Máxima velocidad de lectura": "500MB/s",
+    "Máxima velocidad de escritura": "400MB/s",
+    "MTTF": "1.500.000 horas"
+   },
+   "precio_desde": 56300.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/159587/50025120_1.jpg?v=638300437533130000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/159588/50025120_2.jpg?v=639294073957600000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/159589/50025120_3.jpg?v=639294073957670000"
+   ],
+   "variantes": [
+    {
+     "sku": "81101",
+     "opciones": {
+      "Capacidad": "120GB",
+      "stockensucursal": "0"
+     },
+     "precio": 56300.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 100,
+     "url": "https://www.diamondcomputacion.com.ar/disco-solido-ssd-netac-sa500-120gb/p?skuId=953"
     }
    ]
   },
@@ -63026,51 +63163,6 @@
    ]
   },
   {
-   "titulo": "SSD 120GB Netac SA500",
-   "url": "https://www.diamondcomputacion.com.ar/disco-solido-ssd-netac-sa500-120gb/p",
-   "marca": "Netac",
-   "categorias": [
-    "Componentes de PC",
-    "Discos Rígidos",
-    "Sólidos"
-   ],
-   "descripcion": "Renová tu PC o notebook con el Netac SA500. Este SSD se instala en una bahía de 2,5 pulgadas y usa una conexión SATA III.\n\nNetac SA500 es un SSD interno en formato 2.5 pulgadas con interfaz SATA III de 120 GB.\n\nAlcanza hasta 500 MB/s en lectura y 400 MB/s en escritura. Puede alojar el sistema, programas o archivos.\n\nMarca Netac\n\nModelo SA500\n\nInterfaz SATA III\n\nFactor de forma 2.5 pulgadas\n\nCapacidad 120 GB\n\nMáxima velocidad de lectura 500 MB/s\n\nMáxima velocidad de escritura 400 MB/s\n\nDimensiones 100 x 69.85 x 7 mm",
-   "caracteristicas": {
-    "Marca": "Netac",
-    "Interfaz": "SATA III",
-    "Garantía": "3 años",
-    "IVA": "10.5",
-    "Dimensiones": "100 x 69.85 x 7 mm",
-    "Factor de forma": "2.5 pulgadas",
-    "Máxima velocidad de lectura": "500MB/s",
-    "Máxima velocidad de escritura": "400MB/s",
-    "MTTF": "1.500.000 horas"
-   },
-   "precio_desde": 56300.0,
-   "moneda": "ARS",
-   "disponible": false,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/159587/50025120_1.jpg?v=638300437533130000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/159588/50025120_2.jpg?v=639294073957600000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/159589/50025120_3.jpg?v=639294073957670000"
-   ],
-   "variantes": [
-    {
-     "sku": "81101",
-     "opciones": {
-      "Capacidad": "120GB",
-      "stockensucursal": "0"
-     },
-     "precio": 56300.0,
-     "precio_anterior": null,
-     "disponible": false,
-     "preorden": false,
-     "stock": 0,
-     "url": "https://www.diamondcomputacion.com.ar/disco-solido-ssd-netac-sa500-120gb/p?skuId=953"
-    }
-   ]
-  },
-  {
    "titulo": "Auricular Logitech H151",
    "url": "https://www.diamondcomputacion.com.ar/auricular-logitech-h151/p",
    "marca": "Logitech",
@@ -63914,7 +64006,7 @@
       "Capacidad": "32GB Negro",
       "stockensucursal": "0"
      },
-     "precio": 12300.0,
+     "precio": 11300.0,
      "precio_anterior": null,
      "disponible": false,
      "preorden": false,
@@ -67269,7 +67361,7 @@
     "Cooler Stock": "Si",
     "IVA": "10.5%",
     "Graficos Integrados": "No",
-    "stockensucursal": "0",
+    "stockensucursal": "1",
     "Caché": "8MB",
     "TDP": "65 W",
     "Zocalo": "AM4"

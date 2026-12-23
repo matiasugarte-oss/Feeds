@@ -1,7 +1,7 @@
 {
  "tienda": "Vesna",
  "url": "https://vesna.com.ar",
- "generado": "2026-12-23T00:42:55+00:00",
+ "generado": "2026-12-23T07:29:40+00:00",
  "total": 251,
  "productos": [
   {
@@ -60,6 +60,7 @@
     {
      "sku": "S27CNNAV#MR#TU",
      "opciones": {
+      "Color": "MARRON",
       "Talle": "TALLE UNICO"
      },
      "precio": 65000.0,
@@ -72,6 +73,7 @@
     {
      "sku": "S27CNNAV#SU#TU",
      "opciones": {
+      "Color": "SUELA",
       "Talle": "TALLE UNICO"
      },
      "precio": 65000.0,
@@ -4423,7 +4425,6 @@
     {
      "sku": "S27CAZON#BE#L",
      "opciones": {
-      "Color": "BEIGE",
       "Talle": "L"
      },
      "precio": 175000.0,
@@ -4436,7 +4437,6 @@
     {
      "sku": "S27CAZON#BE#XL",
      "opciones": {
-      "Color": "BEIGE",
       "Talle": "XL"
      },
      "precio": 175000.0,
@@ -4449,7 +4449,6 @@
     {
      "sku": "S27CAZON#VI#L",
      "opciones": {
-      "Color": "VISON",
       "Talle": "L"
      },
      "precio": 175000.0,
@@ -4462,7 +4461,6 @@
     {
      "sku": "S27CAZON#VI#XL",
      "opciones": {
-      "Color": "VISON",
       "Talle": "XL"
      },
      "precio": 175000.0,
@@ -8552,7 +8550,7 @@
     {
      "sku": "H232HC##0",
      "opciones": {
-      "Talle": "TALLE UNICO"
+      "Color": "TALLE UNICO"
      },
      "precio": 56000.0,
      "precio_anterior": null,
@@ -9011,19 +9009,6 @@
     "https://acdn-us.mitiendanube.com/stores/006/867/643/products/13f59527-9b15-432a-8d0b-1b1669be9749-95e856c15480ae81dd17925132757611-1024-1024.webp"
    ],
    "variantes": [
-    {
-     "sku": "S27FAVER#BE#L",
-     "opciones": {
-      "Color": "BEIGE",
-      "Talle": "L"
-     },
-     "precio": 170000.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://vesna.com.ar/productos/falda-verus/?variant=1618859629"
-    },
     {
      "sku": "S27FAVER#BE#M",
      "opciones": {
@@ -17219,7 +17204,7 @@
     {
      "sku": "ZV168F##0",
      "opciones": {
-      "Color": "TALLE UNICO (0)"
+      "Talle": "TALLE UNICO (0)"
      },
      "precio": 192000.0,
      "precio_anterior": null,
@@ -17231,7 +17216,7 @@
     {
      "sku": "ZV168F##TU",
      "opciones": {
-      "Color": "TALLE UNICO (TU)"
+      "Talle": "TALLE UNICO (TU)"
      },
      "precio": 192000.0,
      "precio_anterior": null,
@@ -17497,7 +17482,7 @@
     {
      "sku": "ZV163A##0",
      "opciones": {
-      "Color": "TALLE UNICO (0)"
+      "Talle": "TALLE UNICO (0)"
      },
      "precio": 280000.0,
      "precio_anterior": null,
@@ -17509,7 +17494,7 @@
     {
      "sku": "ZV163A##TU",
      "opciones": {
-      "Color": "TALLE UNICO (TU)"
+      "Talle": "TALLE UNICO (TU)"
      },
      "precio": 280000.0,
      "precio_anterior": null,
@@ -18056,7 +18041,6 @@
     {
      "sku": "S27JEFAR#MA#24",
      "opciones": {
-      "Color": "MATIZADO",
       "Talle": "24"
      },
      "precio": 175000.0,
@@ -18069,7 +18053,6 @@
     {
      "sku": "S27JEFAR#MA#26",
      "opciones": {
-      "Color": "MATIZADO",
       "Talle": "26"
      },
      "precio": 175000.0,
@@ -18082,7 +18065,6 @@
     {
      "sku": "S27JEFAR#MA#28",
      "opciones": {
-      "Color": "MATIZADO",
       "Talle": "28"
      },
      "precio": 175000.0,
@@ -18095,7 +18077,6 @@
     {
      "sku": "S27JEFAR#MA#30",
      "opciones": {
-      "Color": "MATIZADO",
       "Talle": "30"
      },
      "precio": 175000.0,
@@ -18108,7 +18089,6 @@
     {
      "sku": "S27JEFAR#MA#32",
      "opciones": {
-      "Color": "MATIZADO",
       "Talle": "32"
      },
      "precio": 175000.0,
@@ -18142,6 +18122,7 @@
     {
      "sku": "S27ACTWI#VE#TU",
      "opciones": {
+      "Color": "VERDE",
       "Talle": "TALLE UNICO"
      },
      "precio": 30000.0,
@@ -19996,7 +19977,7 @@
     {
      "sku": "H237MC##0",
      "opciones": {
-      "Talle": "TALLE UNICO"
+      "Color": "TALLE UNICO"
      },
      "precio": 60000.0,
      "precio_anterior": null,
