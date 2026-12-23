@@ -1,7 +1,7 @@
 {
  "tienda": "Vesna",
  "url": "https://vesna.com.ar",
- "generado": "2026-12-22T19:37:05+00:00",
+ "generado": "2026-12-23T00:42:55+00:00",
  "total": 251,
  "productos": [
   {
@@ -60,7 +60,6 @@
     {
      "sku": "S27CNNAV#MR#TU",
      "opciones": {
-      "Color": "MARRON",
       "Talle": "TALLE UNICO"
      },
      "precio": 65000.0,
@@ -73,7 +72,6 @@
     {
      "sku": "S27CNNAV#SU#TU",
      "opciones": {
-      "Color": "SUELA",
       "Talle": "TALLE UNICO"
      },
      "precio": 65000.0,
@@ -6329,20 +6327,7 @@
      "disponible": true,
      "preorden": false,
      "stock": 1,
-     "url": "https://vesna.com.ar/productos/faja-usha-1a8gr/?variant=1638754491"
-    },
-    {
-     "sku": "S27CNUSH#BE#TU",
-     "opciones": {
-      "Color": "BEIGE",
-      "Talle": "TALLE UNICO"
-     },
-     "precio": 60000.0,
-     "precio_anterior": null,
-     "disponible": false,
-     "preorden": false,
-     "stock": 0,
-     "url": "https://vesna.com.ar/productos/faja-usha-1a8gr/?variant=1660419491"
+     "url": "https://vesna.com.ar/productos/faja-usha-1a8gr/"
     }
    ]
   },
@@ -8567,7 +8552,7 @@
     {
      "sku": "H232HC##0",
      "opciones": {
-      "Color": "TALLE UNICO"
+      "Talle": "TALLE UNICO"
      },
      "precio": 56000.0,
      "precio_anterior": null,
@@ -9051,19 +9036,6 @@
      "preorden": false,
      "stock": 2,
      "url": "https://vesna.com.ar/productos/falda-verus/?variant=1618859639"
-    },
-    {
-     "sku": "S27FAVER#CH#M",
-     "opciones": {
-      "Color": "CHOCOLATE",
-      "Talle": "M"
-     },
-     "precio": 170000.0,
-     "precio_anterior": null,
-     "disponible": false,
-     "preorden": false,
-     "stock": 0,
-     "url": "https://vesna.com.ar/productos/falda-verus/?variant=1618859665"
     },
     {
      "sku": "S27FAVER#CH#S",
@@ -13305,7 +13277,7 @@
     {
      "sku": "ZV167A##0",
      "opciones": {
-      "Talle": "TALLE UNICO"
+      "Color": "TALLE UNICO"
      },
      "precio": 229000.0,
      "precio_anterior": null,
@@ -13620,6 +13592,7 @@
     {
      "sku": "S27BABEA#NA#L",
      "opciones": {
+      "Color": "NATURAL",
       "Talle": "L"
      },
      "precio": 165000.0,
@@ -13632,6 +13605,7 @@
     {
      "sku": "S27BABEA#NA#S",
      "opciones": {
+      "Color": "NATURAL",
       "Talle": "S"
      },
      "precio": 165000.0,
@@ -13644,6 +13618,7 @@
     {
      "sku": "S27BABEA#NA#XL",
      "opciones": {
+      "Color": "NATURAL",
       "Talle": "XL"
      },
      "precio": 165000.0,
@@ -13656,6 +13631,7 @@
     {
      "sku": "S27BABEA#SU#L",
      "opciones": {
+      "Color": "SUELA",
       "Talle": "L"
      },
      "precio": 165000.0,
@@ -13668,6 +13644,7 @@
     {
      "sku": "S27BABEA#SU#M",
      "opciones": {
+      "Color": "SUELA",
       "Talle": "M"
      },
      "precio": 165000.0,
@@ -13680,6 +13657,7 @@
     {
      "sku": "S27BABEA#SU#S",
      "opciones": {
+      "Color": "SUELA",
       "Talle": "S"
      },
      "precio": 165000.0,
@@ -13692,6 +13670,7 @@
     {
      "sku": "S27BABEA#SU#XL",
      "opciones": {
+      "Color": "SUELA",
       "Talle": "XL"
      },
      "precio": 165000.0,
@@ -16962,6 +16941,19 @@
      "preorden": false,
      "stock": 1,
      "url": "https://vesna.com.ar/productos/pantalon-dixie/?variant=1604838241"
+    },
+    {
+     "sku": "S27PADIX#NE#XL",
+     "opciones": {
+      "Color": "NEGRO",
+      "Talle": "XL"
+     },
+     "precio": 190000.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 1,
+     "url": "https://vesna.com.ar/productos/pantalon-dixie/?variant=1665194633"
     }
    ]
   },
@@ -18125,19 +18117,6 @@
      "preorden": false,
      "stock": 2,
      "url": "https://vesna.com.ar/productos/jean-farrah/?variant=1605144847"
-    },
-    {
-     "sku": "S27JEFAR#MA#34",
-     "opciones": {
-      "Color": "MATIZADO",
-      "Talle": "34"
-     },
-     "precio": 175000.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://vesna.com.ar/productos/jean-farrah/?variant=1656889146"
     }
    ]
   },
@@ -18163,7 +18142,6 @@
     {
      "sku": "S27ACTWI#VE#TU",
      "opciones": {
-      "Color": "VERDE",
       "Talle": "TALLE UNICO"
      },
      "precio": 30000.0,
@@ -19710,6 +19688,7 @@
     {
      "sku": "S27CRSED#CH#TU",
      "opciones": {
+      "Color": "CHOCOLATE",
       "Talle": "TALLE UNICO"
      },
      "precio": 240000.0,
@@ -20017,7 +19996,7 @@
     {
      "sku": "H237MC##0",
      "opciones": {
-      "Color": "TALLE UNICO"
+      "Talle": "TALLE UNICO"
      },
      "precio": 60000.0,
      "precio_anterior": null,

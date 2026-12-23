@@ -5,6 +5,186 @@
     <link>https://milgenialuruguay.com</link>
     <description>Catalogo completo de productos</description>
     <item>
+      <g:id>3077-0</g:id>
+      <g:title>Mueble Organizador de Baño en Bambu</g:title>
+      <g:description>@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700&amp;family=Poppins:wght@400;500;600&amp;display=swap');
+
+.mgb {
+
+--green: #0D8B48;
+
+--dark: #222222;
+
+--gray: #555555;
+
+--light: #F5F7F5;
+
+--border: #E5E9E6; max-width: 820px; margin: 0 auto; padding: 38px 24px 48px; background: #ffffff; color: var(--dark); font-family: 'Nunito', Arial, sans-serif; box-sizing: border-box;
+
+}
+
+.mgb h2,
+
+.mgb h3 { font-family: 'Poppins', Arial, sans-serif!important; color: var(--dark); text-transform: none!important; letter-spacing: -0.8px;
+
+.mgb h2 { font-size: clamp(28px, 4.5vw, 40px); font-weight: 600!important; line-height: 1.25; margin: 0 0 14px;
+
+.mgb h3 { font-size: clamp(24px, 3.5vw, 32px); font-weight: 500!important; line-height: 1.3; margin: 0 0 12px;
+
+.mgb p { font-family: 'Nunito', Arial, sans-serif!important; font-size: 16px; font-weight: 400; color: var(--gray); line-height: 1.65; margin: 0;
+
+/* HERO INTEGRADO */
+
+.mgb.mgb-hero { position: relative; overflow: hidden; border-radius: 16px; background: var(--light); margin-bottom: 30px;
+
+.mgb.mgb-eyebrow { display: inline-flex; align-items: center; justify-content: center; gap: 8px; font-family: 'Poppins', Arial, sans-serif; font-size: 10px; font-weight: 500; letter-spacing: 1.7px; text-transform: uppercase; color: var(--green); margin-bottom: 14px;
+
+.mgb.mgb-eyebrow::after { content: ""; display: block; width: 16px; height: 1px; background: var(--green); opacity: 0.5;
+
+.mgb.mgb-hero-media img { display: block; width: 100%; height: auto; border-radius: 10px; margin: 0; object-fit: contain;
+
+/* ALMACENAMIENTO */
+
+.mgb.mgb-storage { border: 1px solid var(--border); border-radius: 16px; overflow: hidden; margin-bottom: 30px; background: #ffffff;
+
+/* INDICADORES DE ALMACENAMIENTO */
+
+.mgb.mgb-storage-types { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin-top: 20px;
+
+.mgb.mgb-storage-type { display: flex; align-items: center; gap: 12px; padding: 12px 14px; background: var(--light); border-radius: 8px;
+
+.mgb.mgb-storage-number { font-family: 'Poppins', Arial, sans-serif!important; font-size: 30px; font-weight: 500; color: var(--green); line-height: 1;
+
+.mgb.mgb-storage-media img { display: block; width: 100%; height: auto; margin: 0; border-radius: 10px; object-fit: contain;
+
+/* CARACTERÍSTICAS INTEGRADAS */
+
+.mgb.mgb-feature { display: flex; flex-direction: column; align-items: center; justify-content: flex-start; text-align: center; padding: 4px 10px; gap: 9px; border-right: 1px solid var(--border);
+
+.mgb.mgb-feature span { font-family: 'Nunito', Arial, sans-serif; font-size: 13px; font-weight: 600; color: var(--dark); line-height: 1.35;
+
+/* DIMENSIONES */
+
+.mgb.mgb-dimensions { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); background: var(--light); border-radius: 12px; padding: 23px 10px; margin-top: 22px;
+
+.mgb.mgb-measurement { display: block; color: var(--green); font-family: 'Poppins', Arial, sans-serif!important; font-size: 38px; font-weight: 500; letter-spacing: -1.5px; line-height: 1.2; white-space: nowrap;
+
+.mgb.mgb-unit { font-family: 'Nunito', Arial, sans-serif; font-size: 13px; font-weight: 500; color: var(--gray); letter-spacing: 0;
+
+/* MOBILE */
+
+.mgb h2 { font-size: clamp(25px, 6.8vw, 30px); letter-spacing: -0.8px; line-height: 1.25; margin-bottom: 12px;
+
+.mgb.mgb-hero,
+
+.mgb.mgb-hero-media img,
+
+.mgb.mgb-storage-media img { border-radius: 7px;
+
+Diseño y funcionalidad
+
+Un baño ordenado, sin tener todo a la vista.
+
+Liberá espacio en tu mesada y organizá tus productos de higiene con un mueble de bambú natural que también forma parte de la decoración de tu hogar.
+
+Lo que necesitás a mano.
+
+El resto, guardado.
+
+Tené tus productos de uso diario al alcance y guardá los repuestos y accesorios detrás de su puerta de listones.
+
+3
+
+Niveles abiertos
+
+Niveles interiores
+
+Bambú natural
+
+Cierre magnético
+
+Agarre integrado
+
+Fácil de armar
+
+Más espacio, sin ocupar de más.
+
+Con solo 33 cm de profundidad, su diseño compacto se adapta al baño, dormitorio, living o lavadero.
+
+66 cm
+
+Ancho
+
+33 cm
+
+Profundidad
+
+87 cm
+
+Altura
+
+Características:
+- .mgb * { box-sizing: border-box
+- .mgb.mgb-accent { color: var(--green); font-family: inherit!important; font-weight: inherit!important
+- .mgb strong { font-weight: 700
+- .mgb.mgb-hero-content { padding: 32px 26px 26px; text-align: center
+- .mgb.mgb-eyebrow: :before
+- .mgb.mgb-hero-content p { max-width: 550px; margin: 0 auto
+- .mgb.mgb-hero-media { position: relative; padding: 0 12px 12px
+- .mgb.mgb-storage-content { padding: 28px 24px 24px
+- .mgb.mgb-storage-content p { max-width: 600px
+- .mgb.mgb-storage-label { font-size: 14px; font-weight: 600; color: var(--dark); line-height: 1.3
+- .mgb.mgb-storage-media { padding: 0 12px
+- .mgb.mgb-features { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); padding: 24px 12px
+- .mgb.mgb-feature: last-child { border-right: 0
+- .mgb.mgb-feature svg { width: 28px; height: 28px; color: var(--green); flex-sh</g:description>
+      <g:link>https://milgenialuruguay.com/products/mueble-organizador-de-bano-en-bambu?variant=53611066065210</g:link>
+      <g:image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/portada_30e2b08e-ad25-41e8-8b24-25a93e80b710.png?v=1796407322</g:image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo2_5fb5d952-2371-47a8-b904-5fe7261caa11.png?v=1796407322</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo3_6015c085-7f78-487f-88e9-51f898faf888.png?v=1796407323</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo1_d2195df4-b82a-4266-a4fd-6dc7e0ffd868.png?v=1796407322</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo4_c1ce02d5-1fa9-48fb-b29d-1441351bcace.png?v=1796407322</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/medidas_fc54ee7e-f50b-43e1-9033-d6d54c0e8430.png?v=1796409265</g:additional_image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>3990.00 UYU</g:price>
+      <g:brand>MilGenial Uruguay</g:brand>
+      <g:gtin>6141215874001</g:gtin>
+      <g:mpn>3077-0</g:mpn>
+      <g:condition>new</g:condition>
+      <g:product_type>Organizadores (baño)</g:product_type>
+      <g:color>var(--green); font-family: inherit!important; font-weight: inherit!important</g:color>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mgb * { box-sizing</g:attribute_name><g:attribute_value>border-box</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mgb.mgb-accent { color</g:attribute_name><g:attribute_value>var(--green); font-family: inherit!important; font-weight: inherit!important</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mgb strong { font-weight</g:attribute_name><g:attribute_value>700</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mgb.mgb-hero-content { padding</g:attribute_name><g:attribute_value>32px 26px 26px; text-align: center</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mgb.mgb-eyebrow</g:attribute_name><g:attribute_value>:before</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mgb.mgb-hero-content p { max-width</g:attribute_name><g:attribute_value>550px; margin: 0 auto</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mgb.mgb-hero-media { position</g:attribute_name><g:attribute_value>relative; padding: 0 12px 12px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mgb.mgb-storage-content { padding</g:attribute_name><g:attribute_value>28px 24px 24px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mgb.mgb-storage-content p { max-width</g:attribute_name><g:attribute_value>600px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mgb.mgb-storage-label { font-size</g:attribute_name><g:attribute_value>14px; font-weight: 600; color: var(--dark); line-height: 1.3</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mgb.mgb-storage-media { padding</g:attribute_name><g:attribute_value>0 12px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mgb.mgb-features { display</g:attribute_name><g:attribute_value>grid; grid-template-columns: repeat(4, minmax(0, 1fr)); padding: 24px 12px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mgb.mgb-feature</g:attribute_name><g:attribute_value>last-child { border-right: 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mgb.mgb-feature svg { width</g:attribute_name><g:attribute_value>28px; height: 28px; color: var(--green); flex-shrink: 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mgb.mgb-size-section { text-align</g:attribute_name><g:attribute_value>center</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mgb.mgb-size-section h3 { margin-bottom</g:attribute_name><g:attribute_value>10px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mgb.mgb-size-section &gt; p { max-width</g:attribute_name><g:attribute_value>560px; margin: 0 auto</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mgb.mgb-dimension { text-align</g:attribute_name><g:attribute_value>center; border-right: 1px solid #DDE3DE</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mgb.mgb-dimension</g:attribute_name><g:attribute_value>last-child { border-right: none</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mgb.mgb-dimension-label { display</g:attribute_name><g:attribute_value>block; font-size: 12px; font-weight: 600; color: var(--gray); margin-top: 5px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>@media (max-width</g:attribute_name><g:attribute_value>600px) {</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mgb { padding</g:attribute_name><g:attribute_value>38px 16px 48px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mgb h3 { font-size</g:attribute_name><g:attribute_value>clamp(23px, 6.2vw, 27px); letter-spacing: -0.6px; margin-bottom: 10px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mgb p { font-size</g:attribute_name><g:attribute_value>15px; line-height: 1.65</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mgb.mgb-storage { border-radius</g:attribute_name><g:attribute_value>12px; margin-bottom: 26px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mgb.mgb-eyebrow { font-size</g:attribute_name><g:attribute_value>9px; letter-spacing: 1.2px; margin-bottom: 12px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mgb.mgb-hero-media { padding</g:attribute_name><g:attribute_value>0 8px 8px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mgb.mgb-storage-types { gap</g:attribute_name><g:attribute_value>8px; margin-top: 17px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mgb.mgb-storage-type { padding</g:attribute_name><g:attribute_value>10px; gap: 9px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mgb.mgb-storage-number { font-size</g:attribute_name><g:attribute_value>27px</g:attribute_value></g:product_detail>
+    </item>
+    <item>
       <g:id>2162-0</g:id>
       <g:title>Juego de Varilla Magnético 25 Piezas</g:title>
       <g:description>.mg-magnetic {
@@ -174244,7 +174424,7 @@ Características:
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/Sfc4f9fcde16a4bc885e0dce0ad1eabcfk.webp?v=1769796430</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/S773e8d4305b9460eb1f68c49545ce7e05.webp?v=1769796430</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/S9eb4e01667234d349db0b3b0aa55f9b5j.webp?v=1769796430</g:additional_image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>690.00 UYU</g:price>
       <g:sale_price>590.00 UYU</g:sale_price>
       <g:brand>Mil Genial Uruguay</g:brand>
