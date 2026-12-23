@@ -1,7 +1,7 @@
 {
  "tienda": "Fauna Deco",
  "url": "https://fauna.com.uy",
- "generado": "2026-12-23T15:02:53+00:00",
+ "generado": "2026-12-23T20:47:14+00:00",
  "total": 89,
  "productos": [
   {
@@ -1721,10 +1721,11 @@
    "caracteristicas": {},
    "precio_desde": 230.0,
    "moneda": "USD",
-   "disponible": false,
+   "disponible": true,
    "imagenes": [
-    "https://cfluna.com/fauna.com.uy/cdn/files/tmp/compressed/normal/e3u1478ux27nntez63ps.jpg",
-    "https://cfluna.com/fauna.com.uy/cdn/files/tmp/compressed/normal/hweb42hx7nqjqjemwwxr.jpg"
+    "https://cfluna.com/fauna.com.uy/cdn/files/tmp/compressed/normal/nzyrsf18j1ed5lv0fzzg.jpg",
+    "https://cfluna.com/fauna.com.uy/cdn/files/tmp/compressed/normal/hweb42hx7nqjqjemwwxr.jpg",
+    "https://cfluna.com/fauna.com.uy/cdn/files/tmp/compressed/normal/e3u1478ux27nntez63ps.jpg"
    ],
    "variantes": [
     {
@@ -1732,9 +1733,9 @@
      "opciones": {},
      "precio": 230.0,
      "precio_anterior": 0.0,
-     "disponible": false,
+     "disponible": true,
      "preorden": false,
-     "stock": 0,
+     "stock": 1,
      "url": "https://fauna.com.uy/p/colibri-mediano-verde/365/456"
     }
    ]

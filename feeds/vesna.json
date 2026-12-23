@@ -1,7 +1,7 @@
 {
  "tienda": "Vesna",
  "url": "https://vesna.com.ar",
- "generado": "2026-12-23T15:12:15+00:00",
+ "generado": "2026-12-23T21:07:32+00:00",
  "total": 251,
  "productos": [
   {
@@ -59,7 +59,6 @@
     {
      "sku": "S27CNNAV#MR#TU",
      "opciones": {
-      "Color": "MARRON",
       "Talle": "TALLE UNICO"
      },
      "precio": 65000.0,
@@ -72,7 +71,6 @@
     {
      "sku": "S27CNNAV#SU#TU",
      "opciones": {
-      "Color": "SUELA",
       "Talle": "TALLE UNICO"
      },
      "precio": 65000.0,
@@ -317,6 +315,19 @@
      "preorden": false,
      "stock": 1,
      "url": "https://vesna.com.ar/productos/blusa-lute-zaohk/?variant=1658577778"
+    },
+    {
+     "sku": "S27BALUT#AZ#L",
+     "opciones": {
+      "Color": "AZUL",
+      "Talle": "L"
+     },
+     "precio": 215000.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 1,
+     "url": "https://vesna.com.ar/productos/blusa-lute-zaohk/?variant=1665620194"
     }
    ]
   },
@@ -1271,19 +1282,6 @@
      "preorden": false,
      "stock": 1,
      "url": "https://vesna.com.ar/productos/musculosa-irupe/?variant=1597318077"
-    },
-    {
-     "sku": "S27MUIRU#RO#L",
-     "opciones": {
-      "Color": "ROJO",
-      "Talle": "L"
-     },
-     "precio": 80000.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://vesna.com.ar/productos/musculosa-irupe/?variant=1597318081"
     },
     {
      "sku": "S27MUIRU#RO#M",
@@ -2605,19 +2603,6 @@
      "preorden": false,
      "stock": 2,
      "url": "https://vesna.com.ar/productos/pantalon-rayen/?variant=1609985281"
-    },
-    {
-     "sku": "S27PARAY#NE#M",
-     "opciones": {
-      "Color": "NEGRO",
-      "Talle": "M"
-     },
-     "precio": 185000.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://vesna.com.ar/productos/pantalon-rayen/?variant=1609985360"
     },
     {
      "sku": "S27PARAY#VI#L",
@@ -4063,7 +4048,6 @@
     {
      "sku": "S27CAGIA#BE#L",
      "opciones": {
-      "Color": "BEIGE",
       "Talle": "L"
      },
      "precio": 220000.0,
@@ -4076,7 +4060,6 @@
     {
      "sku": "S27CAGIA#BE#M",
      "opciones": {
-      "Color": "BEIGE",
       "Talle": "M"
      },
      "precio": 220000.0,
@@ -4089,7 +4072,6 @@
     {
      "sku": "S27CAGIA#BE#S",
      "opciones": {
-      "Color": "BEIGE",
       "Talle": "S"
      },
      "precio": 220000.0,
@@ -4102,7 +4084,6 @@
     {
      "sku": "S27CAGIA#CEL#M",
      "opciones": {
-      "Color": "CELESTE",
       "Talle": "M"
      },
      "precio": 220000.0,
@@ -4115,7 +4096,6 @@
     {
      "sku": "S27CAGIA#NE#L",
      "opciones": {
-      "Color": "NEGRO",
       "Talle": "L"
      },
      "precio": 220000.0,
@@ -4128,7 +4108,6 @@
     {
      "sku": "S27CAGIA#NE#M",
      "opciones": {
-      "Color": "NEGRO",
       "Talle": "M"
      },
      "precio": 220000.0,
@@ -4141,7 +4120,6 @@
     {
      "sku": "S27CAGIA#NE#S",
      "opciones": {
-      "Color": "NEGRO",
       "Talle": "S"
      },
      "precio": 220000.0,
@@ -4154,7 +4132,6 @@
     {
      "sku": "S27CAGIA#VE#L",
      "opciones": {
-      "Color": "VERDE",
       "Talle": "L"
      },
      "precio": 220000.0,
@@ -4167,7 +4144,6 @@
     {
      "sku": "S27CAGIA#VE#M",
      "opciones": {
-      "Color": "VERDE",
       "Talle": "M"
      },
      "precio": 220000.0,
@@ -4180,7 +4156,6 @@
     {
      "sku": "S27CAGIA#VE#S",
      "opciones": {
-      "Color": "VERDE",
       "Talle": "S"
      },
      "precio": 220000.0,
@@ -4424,6 +4399,7 @@
     {
      "sku": "S27CAZON#BE#L",
      "opciones": {
+      "Color": "BEIGE",
       "Talle": "L"
      },
      "precio": 175000.0,
@@ -4436,6 +4412,7 @@
     {
      "sku": "S27CAZON#BE#XL",
      "opciones": {
+      "Color": "BEIGE",
       "Talle": "XL"
      },
      "precio": 175000.0,
@@ -4448,6 +4425,7 @@
     {
      "sku": "S27CAZON#VI#L",
      "opciones": {
+      "Color": "VISON",
       "Talle": "L"
      },
      "precio": 175000.0,
@@ -4460,6 +4438,7 @@
     {
      "sku": "S27CAZON#VI#XL",
      "opciones": {
+      "Color": "VISON",
       "Talle": "XL"
      },
      "precio": 175000.0,
@@ -4616,19 +4595,6 @@
    ],
    "variantes": [
     {
-     "sku": "S27MUSYD#BE#L",
-     "opciones": {
-      "Color": "BEIGE",
-      "Talle": "L"
-     },
-     "precio": 105000.0,
-     "precio_anterior": null,
-     "disponible": false,
-     "preorden": false,
-     "stock": 0,
-     "url": "https://vesna.com.ar/productos/musculosa-syd/?variant=1570666625"
-    },
-    {
      "sku": "S27MUSYD#BE#M",
      "opciones": {
       "Color": "BEIGE",
@@ -4653,19 +4619,6 @@
      "preorden": false,
      "stock": 1,
      "url": "https://vesna.com.ar/productos/musculosa-syd/?variant=1570666644"
-    },
-    {
-     "sku": "S27MUSYD#BE#XL",
-     "opciones": {
-      "Color": "BEIGE",
-      "Talle": "XL"
-     },
-     "precio": 105000.0,
-     "precio_anterior": null,
-     "disponible": false,
-     "preorden": false,
-     "stock": 0,
-     "url": "https://vesna.com.ar/productos/musculosa-syd/?variant=1570666652"
     },
     {
      "sku": "S27MUSYD#BE#XS",
@@ -4718,19 +4671,6 @@
      "preorden": false,
      "stock": 1,
      "url": "https://vesna.com.ar/productos/musculosa-syd/?variant=1570666754"
-    },
-    {
-     "sku": "S27MUSYD#CH#L",
-     "opciones": {
-      "Color": "CHOCOLATE",
-      "Talle": "L"
-     },
-     "precio": 105000.0,
-     "precio_anterior": null,
-     "disponible": false,
-     "preorden": false,
-     "stock": 0,
-     "url": "https://vesna.com.ar/productos/musculosa-syd/?variant=1570666762"
     },
     {
      "sku": "S27MUSYD#CH#S",
@@ -4866,19 +4806,6 @@
    ],
    "variantes": [
     {
-     "sku": "S27FAVIS#BE#S",
-     "opciones": {
-      "Color": "BEIGE",
-      "Talle": "S"
-     },
-     "precio": 150000.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://vesna.com.ar/productos/falda-vish-1xqkh/?variant=1631864280"
-    },
-    {
      "sku": "S27FAVIS#BL#L",
      "opciones": {
       "Color": "BLANCO",
@@ -4916,19 +4843,6 @@
      "preorden": false,
      "stock": 1,
      "url": "https://vesna.com.ar/productos/falda-vish-1xqkh/?variant=1631864341"
-    },
-    {
-     "sku": "S27FAVIS#NE#L",
-     "opciones": {
-      "Color": "NEGRO",
-      "Talle": "L"
-     },
-     "precio": 150000.0,
-     "precio_anterior": null,
-     "disponible": false,
-     "preorden": false,
-     "stock": 0,
-     "url": "https://vesna.com.ar/productos/falda-vish-1xqkh/?variant=1631864344"
     },
     {
      "sku": "S27FAVIS#NE#M",
@@ -5017,19 +4931,6 @@
      "url": "https://vesna.com.ar/productos/remera-kanab/?variant=1619500012"
     },
     {
-     "sku": "S27REKAN#BL#L",
-     "opciones": {
-      "Color": "BLANCO",
-      "Talle": "L"
-     },
-     "precio": 95000.0,
-     "precio_anterior": null,
-     "disponible": false,
-     "preorden": false,
-     "stock": 0,
-     "url": "https://vesna.com.ar/productos/remera-kanab/?variant=1619500034"
-    },
-    {
      "sku": "S27REKAN#BL#M",
      "opciones": {
       "Color": "BLANCO",
@@ -5056,19 +4957,6 @@
      "url": "https://vesna.com.ar/productos/remera-kanab/?variant=1619500052"
     },
     {
-     "sku": "S27REKAN#BL#XL",
-     "opciones": {
-      "Color": "BLANCO",
-      "Talle": "XL"
-     },
-     "precio": 95000.0,
-     "precio_anterior": null,
-     "disponible": false,
-     "preorden": false,
-     "stock": 0,
-     "url": "https://vesna.com.ar/productos/remera-kanab/?variant=1619500061"
-    },
-    {
      "sku": "S27REKAN#CRU#L",
      "opciones": {
       "Color": "CRUDO",
@@ -5093,19 +4981,6 @@
      "preorden": false,
      "stock": 1,
      "url": "https://vesna.com.ar/productos/remera-kanab/?variant=1619500082"
-    },
-    {
-     "sku": "S27REKAN#CRU#S",
-     "opciones": {
-      "Color": "CRUDO",
-      "Talle": "S"
-     },
-     "precio": 95000.0,
-     "precio_anterior": null,
-     "disponible": false,
-     "preorden": false,
-     "stock": 0,
-     "url": "https://vesna.com.ar/productos/remera-kanab/?variant=1619500092"
     },
     {
      "sku": "S27REKAN#CRU#XL",
@@ -6185,19 +6060,6 @@
      "preorden": false,
      "stock": 1,
      "url": "https://vesna.com.ar/productos/chaqueta-abner/?variant=1571506866"
-    },
-    {
-     "sku": "S27CQABN#CRU#XL",
-     "opciones": {
-      "Color": "CRUDO",
-      "Talle": "XL"
-     },
-     "precio": 285000.0,
-     "precio_anterior": null,
-     "disponible": false,
-     "preorden": false,
-     "stock": 0,
-     "url": "https://vesna.com.ar/productos/chaqueta-abner/?variant=1571506890"
     },
     {
      "sku": "S27CQABN#VE#M",
@@ -7904,19 +7766,6 @@
    ],
    "variantes": [
     {
-     "sku": "S27REFLI#NA#L",
-     "opciones": {
-      "Color": "NATURAL",
-      "Talle": "L"
-     },
-     "precio": 110000.0,
-     "precio_anterior": null,
-     "disponible": false,
-     "preorden": false,
-     "stock": 0,
-     "url": "https://vesna.com.ar/productos/remera-flint/?variant=1572729388"
-    },
-    {
      "sku": "S27REFLI#NA#M",
      "opciones": {
       "Color": "NATURAL",
@@ -7928,19 +7777,6 @@
      "preorden": false,
      "stock": 1,
      "url": "https://vesna.com.ar/productos/remera-flint/?variant=1572729394"
-    },
-    {
-     "sku": "S27REFLI#NE#L",
-     "opciones": {
-      "Color": "NEGRO",
-      "Talle": "L"
-     },
-     "precio": 110000.0,
-     "precio_anterior": null,
-     "disponible": false,
-     "preorden": false,
-     "stock": 0,
-     "url": "https://vesna.com.ar/productos/remera-flint/?variant=1572729419"
     },
     {
      "sku": "S27REFLI#NE#M",
@@ -8547,7 +8383,7 @@
     {
      "sku": "H232HC##0",
      "opciones": {
-      "Talle": "TALLE UNICO"
+      "Color": "TALLE UNICO"
      },
      "precio": 56000.0,
      "precio_anterior": null,
@@ -8779,19 +8615,6 @@
    ],
    "variantes": [
     {
-     "sku": "S27PAGLA#CRU#28",
-     "opciones": {
-      "Color": "CRUDO",
-      "Talle": "28"
-     },
-     "precio": 170000.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://vesna.com.ar/productos/pantalon-glasto/?variant=1590753561"
-    },
-    {
      "sku": "S27PAGLA#CRU#32",
      "opciones": {
       "Color": "CRUDO",
@@ -8802,7 +8625,7 @@
      "disponible": true,
      "preorden": false,
      "stock": 1,
-     "url": "https://vesna.com.ar/productos/pantalon-glasto/?variant=1590753576"
+     "url": "https://vesna.com.ar/productos/pantalon-glasto/"
     }
    ]
   },
@@ -9129,7 +8952,20 @@
      "disponible": true,
      "preorden": false,
      "stock": 5,
-     "url": "https://vesna.com.ar/productos/panuelo-desert-1lmzv/"
+     "url": "https://vesna.com.ar/productos/panuelo-desert-1lmzv/?variant=1657639724"
+    },
+    {
+     "sku": "S27ACDES#MR#TU",
+     "opciones": {
+      "Color": "MARRON",
+      "Talle": "TALLE UNICO"
+     },
+     "precio": 30000.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 1,
+     "url": "https://vesna.com.ar/productos/panuelo-desert-1lmzv/?variant=1665620117"
     }
    ]
   },
@@ -9463,7 +9299,7 @@
     {
      "sku": "ZV167I##0",
      "opciones": {
-      "Talle": "TALLE UNICO"
+      "Color": "TALLE UNICO"
      },
      "precio": 229000.0,
      "precio_anterior": null,
@@ -10439,19 +10275,6 @@
    ],
    "variantes": [
     {
-     "sku": "S27SHVER#MA#28",
-     "opciones": {
-      "Color": "MATIZADO",
-      "Talle": "28"
-     },
-     "precio": 145000.0,
-     "precio_anterior": null,
-     "disponible": false,
-     "preorden": false,
-     "stock": 0,
-     "url": "https://vesna.com.ar/productos/short-vernon/?variant=1605148059"
-    },
-    {
      "sku": "S27SHVER#CEL#24",
      "opciones": {
       "Color": "CELESTE",
@@ -11256,19 +11079,6 @@
    ],
    "variantes": [
     {
-     "sku": "S27MUFAY#BE#L",
-     "opciones": {
-      "Color": "BEIGE",
-      "Talle": "L"
-     },
-     "precio": 100000.0,
-     "precio_anterior": null,
-     "disponible": false,
-     "preorden": false,
-     "stock": 0,
-     "url": "https://vesna.com.ar/productos/musculosa-fay/?variant=1604837408"
-    },
-    {
      "sku": "S27MUFAY#BE#M",
      "opciones": {
       "Color": "BEIGE",
@@ -11293,19 +11103,6 @@
      "preorden": false,
      "stock": 1,
      "url": "https://vesna.com.ar/productos/musculosa-fay/?variant=1604837431"
-    },
-    {
-     "sku": "S27MUFAY#BE#XL",
-     "opciones": {
-      "Color": "BEIGE",
-      "Talle": "XL"
-     },
-     "precio": 100000.0,
-     "precio_anterior": null,
-     "disponible": false,
-     "preorden": false,
-     "stock": 0,
-     "url": "https://vesna.com.ar/productos/musculosa-fay/?variant=1604837442"
     },
     {
      "sku": "S27MUFAY#BE#XS",
@@ -11984,19 +11781,6 @@
      "url": "https://vesna.com.ar/productos/camisa-fonda-1bun0/?variant=1634427428"
     },
     {
-     "sku": "S27CAFON#CEL#XL",
-     "opciones": {
-      "Color": "CELESTE",
-      "Talle": "XL"
-     },
-     "precio": 215000.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://vesna.com.ar/productos/camisa-fonda-1bun0/?variant=1634427434"
-    },
-    {
      "sku": "S27CAFON#RS#L",
      "opciones": {
       "Color": "ROSA",
@@ -12283,19 +12067,6 @@
    ],
    "variantes": [
     {
-     "sku": "S27MUJOP#BE#L",
-     "opciones": {
-      "Color": "BEIGE",
-      "Talle": "L"
-     },
-     "precio": 90000.0,
-     "precio_anterior": null,
-     "disponible": false,
-     "preorden": false,
-     "stock": 0,
-     "url": "https://vesna.com.ar/productos/musculosa-joplin/?variant=1599334895"
-    },
-    {
      "sku": "S27MUJOP#BE#M",
      "opciones": {
       "Color": "BEIGE",
@@ -12333,19 +12104,6 @@
      "preorden": false,
      "stock": 1,
      "url": "https://vesna.com.ar/productos/musculosa-joplin/?variant=1599334941"
-    },
-    {
-     "sku": "S27MUJOP#CH#L",
-     "opciones": {
-      "Color": "CHOCOLATE",
-      "Talle": "L"
-     },
-     "precio": 90000.0,
-     "precio_anterior": null,
-     "disponible": false,
-     "preorden": false,
-     "stock": 0,
-     "url": "https://vesna.com.ar/productos/musculosa-joplin/?variant=1599334949"
     },
     {
      "sku": "S27MUJOP#CH#XL",
@@ -13132,19 +12890,6 @@
    ],
    "variantes": [
     {
-     "sku": "S27JEYOK#MA#24",
-     "opciones": {
-      "Color": "MATIZADO",
-      "Talle": "24"
-     },
-     "precio": 165000.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://vesna.com.ar/productos/jean-yoko/?variant=1614634930"
-    },
-    {
      "sku": "S27JEYOK#MA#26",
      "opciones": {
       "Color": "MATIZADO",
@@ -13349,45 +13094,6 @@
    ],
    "variantes": [
     {
-     "sku": "S27MUISH#AZ#M",
-     "opciones": {
-      "Color": "AZUL",
-      "Talle": "M"
-     },
-     "precio": 120000.0,
-     "precio_anterior": null,
-     "disponible": false,
-     "preorden": false,
-     "stock": 0,
-     "url": "https://vesna.com.ar/productos/musculosa-isha/?variant=1608780172"
-    },
-    {
-     "sku": "S27MUISH#AZ#S",
-     "opciones": {
-      "Color": "AZUL",
-      "Talle": "S"
-     },
-     "precio": 120000.0,
-     "precio_anterior": null,
-     "disponible": false,
-     "preorden": false,
-     "stock": 0,
-     "url": "https://vesna.com.ar/productos/musculosa-isha/?variant=1608780189"
-    },
-    {
-     "sku": "S27MUISH#CH#L",
-     "opciones": {
-      "Color": "CHOCOLATE",
-      "Talle": "L"
-     },
-     "precio": 120000.0,
-     "precio_anterior": null,
-     "disponible": false,
-     "preorden": false,
-     "stock": 0,
-     "url": "https://vesna.com.ar/productos/musculosa-isha/?variant=1608780197"
-    },
-    {
      "sku": "S27MUISH#CH#M",
      "opciones": {
       "Color": "CHOCOLATE",
@@ -13453,32 +13159,6 @@
      "url": "https://vesna.com.ar/productos/musculosa-isha/?variant=1608780267"
     },
     {
-     "sku": "S27MUISH#NE#L",
-     "opciones": {
-      "Color": "NEGRO",
-      "Talle": "L"
-     },
-     "precio": 120000.0,
-     "precio_anterior": null,
-     "disponible": false,
-     "preorden": false,
-     "stock": 0,
-     "url": "https://vesna.com.ar/productos/musculosa-isha/?variant=1608780279"
-    },
-    {
-     "sku": "S27MUISH#NE#M",
-     "opciones": {
-      "Color": "NEGRO",
-      "Talle": "M"
-     },
-     "precio": 120000.0,
-     "precio_anterior": null,
-     "disponible": false,
-     "preorden": false,
-     "stock": 0,
-     "url": "https://vesna.com.ar/productos/musculosa-isha/?variant=1608780301"
-    },
-    {
      "sku": "S27MUISH#NE#S",
      "opciones": {
       "Color": "NEGRO",
@@ -13503,19 +13183,6 @@
      "preorden": false,
      "stock": 1,
      "url": "https://vesna.com.ar/productos/musculosa-isha/?variant=1608780323"
-    },
-    {
-     "sku": "S27MUISH#VI#S",
-     "opciones": {
-      "Color": "VISON",
-      "Talle": "S"
-     },
-     "precio": 120000.0,
-     "precio_anterior": null,
-     "disponible": false,
-     "preorden": false,
-     "stock": 0,
-     "url": "https://vesna.com.ar/productos/musculosa-isha/?variant=1608780358"
     }
    ]
   },
@@ -13710,19 +13377,6 @@
      "url": "https://vesna.com.ar/productos/cardigan-halcon-1gy1l/?variant=1631863046"
     },
     {
-     "sku": "S27CDHAL#BE#L",
-     "opciones": {
-      "Color": "BEIGE",
-      "Talle": "L"
-     },
-     "precio": 220000.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://vesna.com.ar/productos/cardigan-halcon-1gy1l/?variant=1631863054"
-    },
-    {
      "sku": "S27CDHAL#BE#M",
      "opciones": {
       "Color": "BEIGE",
@@ -13786,6 +13440,32 @@
      "preorden": false,
      "stock": 4,
      "url": "https://vesna.com.ar/productos/cardigan-halcon-1gy1l/?variant=1631863152"
+    },
+    {
+     "sku": "S27CDHAL#AZ#L",
+     "opciones": {
+      "Color": "AZUL",
+      "Talle": "L"
+     },
+     "precio": 220000.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 1,
+     "url": "https://vesna.com.ar/productos/cardigan-halcon-1gy1l/?variant=1665713141"
+    },
+    {
+     "sku": "S27CDHAL#BE#L",
+     "opciones": {
+      "Color": "BEIGE",
+      "Talle": "L"
+     },
+     "precio": 220000.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 2,
+     "url": "https://vesna.com.ar/productos/cardigan-halcon-1gy1l/?variant=1665713159"
     }
    ]
   },
@@ -14147,7 +13827,7 @@
     {
      "sku": "D676P##24",
      "opciones": {
-      "Color": "24"
+      "Talle": "24"
      },
      "precio": 190000.0,
      "precio_anterior": null,
@@ -14159,7 +13839,7 @@
     {
      "sku": "D676P##26",
      "opciones": {
-      "Color": "26"
+      "Talle": "26"
      },
      "precio": 190000.0,
      "precio_anterior": null,
@@ -14171,7 +13851,7 @@
     {
      "sku": "D676P##28",
      "opciones": {
-      "Color": "28"
+      "Talle": "28"
      },
      "precio": 190000.0,
      "precio_anterior": null,
@@ -14183,7 +13863,7 @@
     {
      "sku": "D676P##30",
      "opciones": {
-      "Color": "30"
+      "Talle": "30"
      },
      "precio": 190000.0,
      "precio_anterior": null,
@@ -14195,7 +13875,7 @@
     {
      "sku": "D676P##32",
      "opciones": {
-      "Color": "32"
+      "Talle": "32"
      },
      "precio": 190000.0,
      "precio_anterior": null,
@@ -15340,7 +15020,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 2,
      "url": "https://vesna.com.ar/productos/panuelo-shanty-4wshh/?variant=1660592445"
     }
    ]
@@ -16824,19 +16504,6 @@
      "preorden": false,
      "stock": 1,
      "url": "https://vesna.com.ar/productos/vestido-nayra-1lth0/?variant=1655301699"
-    },
-    {
-     "sku": "S27VENAY#BE#S",
-     "opciones": {
-      "Color": "BEIGE",
-      "Talle": "S"
-     },
-     "precio": 240000.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://vesna.com.ar/productos/vestido-nayra-1lth0/?variant=1658529891"
     }
    ]
   },
@@ -16862,7 +16529,6 @@
     {
      "sku": "S27PADIX#CRU#L",
      "opciones": {
-      "Color": "CRUDO",
       "Talle": "L"
      },
      "precio": 190000.0,
@@ -16875,7 +16541,6 @@
     {
      "sku": "S27PADIX#CRU#M",
      "opciones": {
-      "Color": "CRUDO",
       "Talle": "M"
      },
      "precio": 190000.0,
@@ -16888,7 +16553,6 @@
     {
      "sku": "S27PADIX#CRU#S",
      "opciones": {
-      "Color": "CRUDO",
       "Talle": "S"
      },
      "precio": 190000.0,
@@ -16901,7 +16565,6 @@
     {
      "sku": "S27PADIX#NE#M",
      "opciones": {
-      "Color": "NEGRO",
       "Talle": "M"
      },
      "precio": 190000.0,
@@ -16914,7 +16577,6 @@
     {
      "sku": "S27PADIX#NE#S",
      "opciones": {
-      "Color": "NEGRO",
       "Talle": "S"
      },
      "precio": 190000.0,
@@ -16927,7 +16589,6 @@
     {
      "sku": "S27PADIX#NE#XL",
      "opciones": {
-      "Color": "NEGRO",
       "Talle": "XL"
      },
      "precio": 190000.0,
@@ -17246,7 +16907,7 @@
     {
      "sku": "H273PF##0",
      "opciones": {
-      "Talle": "TALLE UNICO"
+      "Color": "TALLE UNICO"
      },
      "precio": 45000.0,
      "precio_anterior": null,
@@ -17286,7 +16947,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 2,
+     "stock": 1,
      "url": "https://vesna.com.ar/productos/sweater-ethel/?variant=1605953374"
     },
     {
@@ -17479,7 +17140,7 @@
     {
      "sku": "ZV163A##0",
      "opciones": {
-      "Talle": "TALLE UNICO (0)"
+      "Color": "TALLE UNICO (0)"
      },
      "precio": 280000.0,
      "precio_anterior": null,
@@ -17491,7 +17152,7 @@
     {
      "sku": "ZV163A##TU",
      "opciones": {
-      "Talle": "TALLE UNICO (TU)"
+      "Color": "TALLE UNICO (TU)"
      },
      "precio": 280000.0,
      "precio_anterior": null,
@@ -18132,7 +17793,20 @@
      "disponible": true,
      "preorden": false,
      "stock": 1,
-     "url": "https://vesna.com.ar/productos/panuelo-twiggy-2idu4/"
+     "url": "https://vesna.com.ar/productos/panuelo-twiggy-2idu4/?variant=1660035559"
+    },
+    {
+     "sku": "S27ACTWI#AZ#TU",
+     "opciones": {
+      "Color": "AZUL",
+      "Talle": "TALLE UNICO"
+     },
+     "precio": 30000.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 1,
+     "url": "https://vesna.com.ar/productos/panuelo-twiggy-2idu4/?variant=1665620157"
     }
    ]
   },
@@ -18311,19 +17985,6 @@
      "url": "https://vesna.com.ar/productos/short-tanvi-72lnu/?variant=1662222823"
     },
     {
-     "sku": "S27SHTAN#MA#32",
-     "opciones": {
-      "Color": "MATIZADO",
-      "Talle": "32"
-     },
-     "precio": 145000.0,
-     "precio_anterior": null,
-     "disponible": false,
-     "preorden": false,
-     "stock": 0,
-     "url": "https://vesna.com.ar/productos/short-tanvi-72lnu/?variant=1662222828"
-    },
-    {
      "sku": "S27SHTAN#CEL#26",
      "opciones": {
       "Color": "CELESTE",
@@ -18473,6 +18134,19 @@
      "preorden": false,
      "stock": 1,
      "url": "https://vesna.com.ar/productos/musculosa-jallu/?variant=1570666595"
+    },
+    {
+     "sku": "S27MUJAL#CRU#S",
+     "opciones": {
+      "Color": "CRUDO",
+      "Talle": "S"
+     },
+     "precio": 95000.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 1,
+     "url": "https://vesna.com.ar/productos/musculosa-jallu/?variant=1665712426"
     }
    ]
   },
@@ -19671,6 +19345,7 @@
     {
      "sku": "S27CRSED#CH#TU",
      "opciones": {
+      "Color": "CHOCOLATE",
       "Talle": "TALLE UNICO"
      },
      "precio": 240000.0,
@@ -19711,7 +19386,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 2,
      "url": "https://vesna.com.ar/productos/panuelo-kazique-6fgu1/?variant=1632825742"
     },
     {
@@ -19737,7 +19412,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 2,
+     "stock": 1,
      "url": "https://vesna.com.ar/productos/panuelo-kazique-6fgu1/?variant=1632825757"
     },
     {
@@ -19750,8 +19425,21 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 3,
      "url": "https://vesna.com.ar/productos/panuelo-kazique-6fgu1/?variant=1658455075"
+    },
+    {
+     "sku": "S27ACKAZ#BE#TU",
+     "opciones": {
+      "Color": "BEIGE",
+      "Talle": "TALLE UNICO"
+     },
+     "precio": 30000.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 12,
+     "url": "https://vesna.com.ar/productos/panuelo-kazique-6fgu1/?variant=1665620125"
     }
    ]
   },

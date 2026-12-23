@@ -53750,7 +53750,7 @@ Medidas: 260 x 160 x 60 centímetros
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/Port-1_68448688-1758-4184-97f2-1dc06add0bb7.jpg?v=1771004988</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/port_0aebe2b8-4d73-4511-9c5d-442fd7ea93f7.jpg?v=1771004988</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/port-5_35b5b654-ed55-4ef8-bb2a-26a0db7d59af.jpg?v=1771004478</g:additional_image_link>
-      <g:availability>out_of_stock</g:availability>
+      <g:availability>in_stock</g:availability>
       <g:price>5199.00 UYU</g:price>
       <g:sale_price>2490.00 UYU</g:sale_price>
       <g:brand>MilGenial Uruguay</g:brand>
@@ -54819,7 +54819,7 @@ Características:
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/compare_2ee034f4-f476-4806-bb9b-d6f65a989ccf.png?v=1795032786</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/gravedad_zero_4.png?v=1787250789</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo2_49200592-1cd0-425e-894d-c37ecb25fce0.png?v=1795032786</g:additional_image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>2590.00 UYU</g:price>
       <g:sale_price>2490.00 UYU</g:sale_price>
       <g:brand>MilGenial Uruguay</g:brand>
@@ -66548,7 +66548,7 @@ Características:
     </item>
     <item>
       <g:id>2594-0</g:id>
-      <g:title>Ventilador de Torre Vertical Silencioso Oscilante Con Timmer</g:title>
+      <g:title>Ventilador de Torre Vertical Silencioso Oscilante</g:title>
       <g:description>.mg-tower {
 
 --mg-green: #0D8B48;
@@ -66633,8 +66633,6 @@ Que el calor no interrumpa tus mejores momentos.
 
 Disfrutá de una brisa agradable mientras descansás, trabajás o compartís tiempo en casa. Su diseño vertical, funcionamiento silencioso y velocidad regulable te permiten disfrutar del verano con mayor comodidad, sin ocupar espacio de más.
 
---&gt;
-
 Pensado para acompañar tu día a día.
 
 Aire en más direcciones
@@ -66648,10 +66646,6 @@ Su funcionamiento silencioso resulta ideal para acompañarte mientras dormís, e
 Más espacio para vos
 
 Su estructura vertical y delgada permite ubicarlo junto a la cama, el escritorio o el sillón sin ocupar demasiado espacio.
-
-Descansá sin preocuparte por apagarlo
-
-Programá su funcionamiento con el temporizador para disfrutar de la brisa y dejar que se apague automáticamente.
 
 Cada momento tiene su intensidad.
 
@@ -66673,7 +66667,7 @@ Velocidades 3 niveles
 
 Oscilación lateral Sí
 
-Temporizador Sí
+Temporizador No
 
 Alimentación 220 V / 50 Hz
 
@@ -66689,7 +66683,13 @@ Color Negro
 
 ) { return;
 
-} var observer = new IntersectionObserver( function (entries) { entries.forEach(function (entry) { if (entry.isIntersecting) { entry.target.classList.remove('mg-pend</g:description>
+} var observer = new IntersectionObserver( function (entries) { entries.forEach(function (entry) { if (entry.isIntersecting) { entry.target.classList.remove('mg-pending'); entry.target.classList.add('mg-visible'); observer.unobserve(entry.target);
+
+});
+
+},
+
+); elements.forEach(function (element) { if ( element.getBounding</g:description>
       <g:link>https://milgenialuruguay.com/products/ventilador-de-torre-electrico?variant=52125185999162</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/portada_3be2964a-3c82-40d5-90fe-84a32229c7b3.png?v=1796935081</g:image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo1_9a11c939-82bf-4363-b711-dfdd9bca637f.png?v=1796935081</g:additional_image_link>
@@ -75300,7 +75300,7 @@ String(color === button)
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/en-acci-n-en-el-patio-10ac5d68-9fbc-48fc-9692-fe6402021f18.jpg?v=1795012595</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo2_1b62b535-9a5d-422e-9df3-f9f90ec3ed6a.png?v=1795024191</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo3_ae4d79d4-e2da-4283-990c-74df0ea2a38b.png?v=1795025542</g:additional_image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>1390.00 UYU</g:price>
       <g:sale_price>990.00 UYU</g:sale_price>
       <g:brand>MilGenial Uruguay</g:brand>
