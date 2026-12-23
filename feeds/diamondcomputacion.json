@@ -1,8 +1,8 @@
 {
  "tienda": "Diamond Computacion",
  "url": "https://www.diamondcomputacion.com.ar",
- "generado": "2026-12-23T07:25:04+00:00",
- "total": 1504,
+ "generado": "2026-12-23T15:07:30+00:00",
+ "total": 1498,
  "productos": [
   {
    "titulo": "Memoria MicroSD Hiksemi Neo Con Adaptador",
@@ -148,9 +148,9 @@
      },
      "precio": 23400.0,
      "precio_anterior": null,
-     "disponible": false,
+     "disponible": true,
      "preorden": false,
-     "stock": 0,
+     "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/tinta-epson-504/p?skuId=792"
     },
     {
@@ -207,7 +207,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/tablet-10-pulgadas-coopers-cp20-pro-android-15-18gb-128gb/p?skuId=3716"
     }
    ]
@@ -592,7 +592,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 99999,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/auricular-hyperx-cloud-flight-2-wireless/p?skuId=3293"
     }
    ]
@@ -635,53 +635,6 @@
      "preorden": false,
      "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/impresora-hp-smart-tank-585-multifuncion/p?skuId=3268"
-    }
-   ]
-  },
-  {
-   "titulo": "Gabinete Sentey Coyote BLKA ARGB Black",
-   "url": "https://www.diamondcomputacion.com.ar/gabinete-sentey-coyote-blka-argb-black/p",
-   "marca": "Sentey",
-   "categorias": [
-    "Componentes de PC",
-    "Gabinetes"
-   ],
-   "descripcion": "Armá tu PC en el Sentey Coyote BLKA ARGB. El gabinete admite placas madre Micro ATX / ITX.\n\nAdmite placas de video de hasta 290 mm y disipadores de hasta 160 mm. El gabinete incluye puertos USB 3.0 + USB 2.0 + HD AUDIO.\n\nMarca Sentey\n\nModelo Coyote BLKA ARGB\n\nFormato de placa madre admitido Micro ATX / ITX\n\nLargo máximo de placa de video 290 mm\n\nAltura máxima de disipador 160 mm\n\nPuertos del gabinete USB 3.0 + USB 2.0 + HD AUDIO\n\nRadiadores compatibles Si de 240 mm en el top\n\nFuente incluida No",
-   "caracteristicas": {
-    "Color": "Negro",
-    "Puertos de expansión": "4",
-    "Dimensiones": "375 x 192 x 300 mm",
-    "IVA": "10.5%",
-    "Tamaño de mother": "Micro ATX / ITX",
-    "Espacio de GPU": "290 mm",
-    "Espacio de CPU": "160 mm",
-    "Cooler de aire": "120 mm",
-    "Refrigeración Liquida": "Si de 240mm en el top",
-    "Fuente": "No",
-    "Bahía 3.5\"": "2",
-    "Bahía 2.5\"": "1",
-    "Puertos I/O": "USB 3.0 + USB 2.0 + HD AUDIO"
-   },
-   "precio_desde": 43100.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/168945/31333175_1.jpg?v=639229204778600000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/168946/31333175_2.png?v=639229204778800000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/168947/31333175_3.jpg?v=639229204778870000"
-   ],
-   "variantes": [
-    {
-     "sku": "31333175",
-     "opciones": {
-      "stockensucursal": "0"
-     },
-     "precio": 43100.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 10,
-     "url": "https://www.diamondcomputacion.com.ar/gabinete-sentey-coyote-blka-argb-black/p?skuId=3218"
     }
    ]
   },
@@ -3279,7 +3232,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/procesador-amd-ryzen-7-5800x3d-am4/p?skuId=3276"
     }
    ]
@@ -5737,6 +5690,45 @@
      "preorden": false,
      "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/pc-armada-intel-pentium-gold-g7400-16gb-ssd-480gb/p?skuId=3948"
+    }
+   ]
+  },
+  {
+   "titulo": "Procesador AMD Ryzen 5 7600X3D",
+   "url": "https://www.diamondcomputacion.com.ar/procesador-amd-ryzen-5-7600x3d/p",
+   "marca": "AMD",
+   "categorias": [
+    "Componentes de PC",
+    "Procesadores",
+    "AMD"
+   ],
+   "descripcion": "Procesador AMD Ryzen 5 7600X3D para socket AM5, con 6 núcleos y 12 hilos. Sus características incluyen 96 MB de caché L3 con tecnología AMD 3D V-Cache.",
+   "caracteristicas": {
+    "Modelo": "Ryzen 5 7600X3D",
+    "Cantidad de núcleos": "6",
+    "Cantidad de subprocesos": "12",
+    "Cooler Stock": "No",
+    "IVA": "10.5%",
+    "Graficos Integrados": "No",
+    "stockensucursal": "0",
+    "Zocalo": "AM5"
+   },
+   "precio_desde": 557087.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/170910/sku3927foto01.png?v=639335747794700000"
+   ],
+   "variantes": [
+    {
+     "sku": "730143317160",
+     "opciones": {},
+     "precio": 557087.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 100,
+     "url": "https://www.diamondcomputacion.com.ar/procesador-amd-ryzen-5-7600x3d/p?skuId=3927"
     }
    ]
   },
@@ -9029,7 +9021,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/parlante-bluetooth-kelyx-kl-parlante-b002-5w-rgb-microsd-usb/p?skuId=3788"
     }
    ]
@@ -11167,7 +11159,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/placa-de-video-arktek-radeon-r7-350-4gb-ddr3-low-profile/p?skuId=3704"
     }
    ]
@@ -12225,7 +12217,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/auricular-jbl-endurance-peak-4/p?skuId=3664"
     }
    ]
@@ -12387,55 +12379,6 @@
      "preorden": false,
      "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/mouse-genius-nx-7010-inalambrico/p?skuId=3707"
-    }
-   ]
-  },
-  {
-   "titulo": "Motherboard MSI PRO B840M-P WiFi 6E DDR5",
-   "url": "https://www.diamondcomputacion.com.ar/motherboard-msi-pro-b840m-p-wifi-6e-ddr5/p",
-   "marca": "MSI",
-   "categorias": [
-    "Componentes de PC",
-    "Motherboards",
-    "AMD"
-   ],
-   "descripcion": "Armá tu PC sobre la MSI PRO B840 M-P WiFi 6E. Usa zócalo AM5 y tiene 4 ranuras DDR5 para distribuir la memoria del equipo.\n\nMSI PRO B840M-P WiFi 6E combina el zócalo AM5 y el chipset B840 en la placa madre.\n\nTiene 4 ranuras para memorias DDR5.\n\nMarca MSI\n\nModelo PRO B840M-P WiFi 6E\n\nZócalo AM5\n\nChipset B840\n\nDiseño mATX\n\nRAM DDR5\n\nSlots RAM 4\n\nInterfaz de almacenamiento 2x M.2, 4x SATA 6G\n\nPuertos de expansión 1x PCI-E x16 slot\n\nLAN Realtek® 8125D 2.5G LAN",
-   "caracteristicas": {
-    "Chipset": "B840",
-    "RAM": "DDR5",
-    "Audio": "Realtek® ALC897 7.1-Channel High Definition Audio",
-    "LAN": "Realtek® 8125D 2.5G LAN",
-    "Wireless": "Wi-Fi 6E",
-    "Diseño": "mATX",
-    "Zocalo": "AM5",
-    "Slots RAM": "4",
-    "IVA": "10.5%",
-    "Puertos de expansión": "1x PCI-E x16 slot",
-    "Interfaz de almacenamiento": "2x M.2, 4x SATA 6G",
-    "Conectores internos E/S": "1x Power Connector(ATX_PWR) 1x Power Connector(CPU_PWR) 1x CPU Fan 1x PUMP_SYS Fan 3x System Fan 2x Front Panel (JFP) 1x Chassis Intrusion (JCI) 1x Front Audio (JAUD) 1x Com Port (JCOM) 1x Tuning Controller connector(JDASH) 3x Addressable V2 RGB LED connector (JARGB_V2) 1x RGB LED connector(JRGB) 1x TPM pin header(Support TPM 2.0) 4x USB 2.0 ports 2x USB 5Gbps Type A ports 1x USB 5Gbps Type C ports",
-    "Conectores del panel trasero": "Clear CMOS Button, HDMI™, USB 10Gbps Type-A, USB 2.0, 2.5G LAN, Wi-Fi / Bluetooth, Audio connectors, Flash BIOS Button, USB 10Gbps Type-C, USB 5Gbps Type-A"
-   },
-   "precio_desde": 255500.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/170035/4711377361804_1.png?v=639312273797770000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/170036/4711377361804_2.png?v=639312273798070000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/170037/4711377361804_3.png?v=639312273798170000"
-   ],
-   "variantes": [
-    {
-     "sku": "4711377361804",
-     "opciones": {
-      "WiFi": "Con WiFi",
-      "stockensucursal": "0"
-     },
-     "precio": 255500.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://www.diamondcomputacion.com.ar/motherboard-msi-pro-b840m-p-wifi-6e-ddr5/p?skuId=3660"
     }
    ]
   },
@@ -13621,6 +13564,55 @@
      "preorden": false,
      "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/filamento-flashforge-pla-1-75mm/p?skuId=3614"
+    }
+   ]
+  },
+  {
+   "titulo": "Motherboard MSI PRO B840M-P WiFi 6E DDR5",
+   "url": "https://www.diamondcomputacion.com.ar/motherboard-msi-pro-b840m-p-wifi-6e-ddr5/p",
+   "marca": "MSI",
+   "categorias": [
+    "Componentes de PC",
+    "Motherboards",
+    "AMD"
+   ],
+   "descripcion": "Armá tu PC sobre la MSI PRO B840 M-P WiFi 6E. Usa zócalo AM5 y tiene 4 ranuras DDR5 para distribuir la memoria del equipo.\n\nMSI PRO B840M-P WiFi 6E combina el zócalo AM5 y el chipset B840 en la placa madre.\n\nTiene 4 ranuras para memorias DDR5.\n\nMarca MSI\n\nModelo PRO B840M-P WiFi 6E\n\nZócalo AM5\n\nChipset B840\n\nDiseño mATX\n\nRAM DDR5\n\nSlots RAM 4\n\nInterfaz de almacenamiento 2x M.2, 4x SATA 6G\n\nPuertos de expansión 1x PCI-E x16 slot\n\nLAN Realtek® 8125D 2.5G LAN",
+   "caracteristicas": {
+    "Chipset": "B840",
+    "RAM": "DDR5",
+    "Audio": "Realtek® ALC897 7.1-Channel High Definition Audio",
+    "LAN": "Realtek® 8125D 2.5G LAN",
+    "Wireless": "Wi-Fi 6E",
+    "Diseño": "mATX",
+    "Zocalo": "AM5",
+    "Slots RAM": "4",
+    "IVA": "10.5%",
+    "Puertos de expansión": "1x PCI-E x16 slot",
+    "Interfaz de almacenamiento": "2x M.2, 4x SATA 6G",
+    "Conectores internos E/S": "1x Power Connector(ATX_PWR) 1x Power Connector(CPU_PWR) 1x CPU Fan 1x PUMP_SYS Fan 3x System Fan 2x Front Panel (JFP) 1x Chassis Intrusion (JCI) 1x Front Audio (JAUD) 1x Com Port (JCOM) 1x Tuning Controller connector(JDASH) 3x Addressable V2 RGB LED connector (JARGB_V2) 1x RGB LED connector(JRGB) 1x TPM pin header(Support TPM 2.0) 4x USB 2.0 ports 2x USB 5Gbps Type A ports 1x USB 5Gbps Type C ports",
+    "Conectores del panel trasero": "Clear CMOS Button, HDMI™, USB 10Gbps Type-A, USB 2.0, 2.5G LAN, Wi-Fi / Bluetooth, Audio connectors, Flash BIOS Button, USB 10Gbps Type-C, USB 5Gbps Type-A"
+   },
+   "precio_desde": 255500.0,
+   "moneda": "ARS",
+   "disponible": false,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/170035/4711377361804_1.png?v=639312273797770000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/170036/4711377361804_2.png?v=639312273798070000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/170037/4711377361804_3.png?v=639312273798170000"
+   ],
+   "variantes": [
+    {
+     "sku": "4711377361804",
+     "opciones": {
+      "WiFi": "Con WiFi",
+      "stockensucursal": "0"
+     },
+     "precio": 255500.0,
+     "precio_anterior": null,
+     "disponible": false,
+     "preorden": false,
+     "stock": 0,
+     "url": "https://www.diamondcomputacion.com.ar/motherboard-msi-pro-b840m-p-wifi-6e-ddr5/p?skuId=3660"
     }
    ]
   },
@@ -18413,7 +18405,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/gabinete-evolabs-luma-dark-evo-315mb-con-fan/p?skuId=3378"
     }
    ]
@@ -20135,13 +20127,13 @@
      "sku": "502030119",
      "opciones": {
       "Color": "Rojo",
-      "stockensucursal": "0"
+      "stockensucursal": "1"
      },
      "precio": 26000.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/filamento-elegoo-pla-plus-rapido-1-75mm-1kg/p?skuId=3584"
     },
     {
@@ -23626,7 +23618,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/cartucho-hp-122/p?skuId=2967"
     }
    ]
@@ -24524,52 +24516,6 @@
    ]
   },
   {
-   "titulo": "Monitor 24\" Raptor Hawk Eye Frameless FHD 200MHz 1m",
-   "url": "https://www.diamondcomputacion.com.ar/monitor-raptor-hawk-eye-frameless-fhd-200mhz-1m/p",
-   "marca": "Raptor",
-   "categorias": [
-    "Monitores",
-    "Monitores Gamer"
-   ],
-   "descripcion": "Seguí movimientos rápidos durante una partida con el Raptor Hawk Eye Frameless. Su pantalla llega a 200 Hz en resolución Full HD.\n\nRaptor Hawk Eye Frameless combina una pantalla IPS de 24 pulgadas con resolución Full HD.\n\nLa frecuencia de actualización es de 200 Hz.\n\nMarca Raptor\n\nModelo Hawk Eye Frameless\n\nPulgadas 24 pulgadas\n\nResolución Full HD\n\nPanel IPS\n\nTasa de refresco 200 Hz\n\nTiempo de respuesta 1 ms\n\nHDMI 1\n\nDisplayPort 1",
-   "caracteristicas": {
-    "Tipo": "Plano",
-    "Relación de aspecto": "16:9",
-    "Panel": "IPS",
-    "Tiempo de respuesta": "1 ms",
-    "Resolución": "Full HD",
-    "Tasa de refresco": "200 Hz",
-    "Parlantes": "No",
-    "IVA": "21%",
-    "Pulgadas": "24 pulgadas",
-    "HDMI": "1",
-    "Displayport": "1",
-    "USB Tipo A": "1"
-   },
-   "precio_desde": 213900.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/168520/418276_1.png?v=639181007118130000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/168521/418276_2.png?v=639181007118600000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/168522/418276_3.png?v=639181007118730000"
-   ],
-   "variantes": [
-    {
-     "sku": "418276",
-     "opciones": {
-      "stockensucursal": "0"
-     },
-     "precio": 213900.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://www.diamondcomputacion.com.ar/monitor-raptor-hawk-eye-frameless-fhd-200mhz-1m/p?skuId=3115"
-    }
-   ]
-  },
-  {
    "titulo": "Toner alternativo HP CE255X",
    "url": "https://www.diamondcomputacion.com.ar/toner-alternativo-hp-ce255x/p",
    "marca": "Genérico",
@@ -25100,67 +25046,6 @@
      "preorden": false,
      "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/mouse-gtc-mig-122v-inal-mbrico-verde/p?skuId=3863"
-    }
-   ]
-  },
-  {
-   "titulo": "Placa de video MSI GeForce RTX 5060 Gaming Trio OC 8GB",
-   "url": "https://www.diamondcomputacion.com.ar/placa-de-video-msi-geforce-rtx-5060-gaming-trio-oc-8gb/p",
-   "marca": "MSI",
-   "categorias": [
-    "Componentes de PC",
-    "Placas de Video",
-    "Nvidia"
-   ],
-   "descripcion": "MSI RTX 5060 integra el chip gráfico RTX 5060 y 8 GB de memoria GDDR7.\n\nMarca MSI\n\nModelo RTX 5060\n\nMemoria de video 8 GB\n\nTipo de memoria GDDR7\n\nBus Standard 128-bit\n\nConectores de alimentación 1 x 8 pines\n\nFuente recomendada 550 W\n\nHDMI 1 x HDMI 2.1\n\nDisplayPort 3 x DisplayPort 2.1\n\nVariantes\n\nColores · Blanco, Negro",
-   "caracteristicas": {
-    "Modelo": "RTX 5060",
-    "Memoria de video": "8GB",
-    "Tipo de memoria": "GDDR7",
-    "Velocidad de memoria": "28 Gbps",
-    "IVA": "10.5%",
-    "Resolución máxima": "7680 x 4320",
-    "Bus Standard": "128-bit",
-    "Fuente recomendada": "550 W",
-    "Conectores de alimentación": "1 x 8 pines",
-    "CUDA Cores": "3840",
-    "HDMI": "1 x HDMI 2.1",
-    "Displayport": "3 x DisplayPort 2.1"
-   },
-   "precio_desde": 980800.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/166493/Image-1.jpg?v=639050276331230000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/166494/Image-2.jpg?v=639050276331700000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/166495/Image-3.jpg?v=639050276331700000"
-   ],
-   "variantes": [
-    {
-     "sku": "4711377342582",
-     "opciones": {
-      "Color": "Blanco",
-      "stockensucursal": "0"
-     },
-     "precio": 1107900.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://www.diamondcomputacion.com.ar/placa-de-video-msi-geforce-rtx-5060-gaming-trio-oc-8gb/p?skuId=2691"
-    },
-    {
-     "sku": "4711377342568",
-     "opciones": {
-      "Color": "Negro",
-      "stockensucursal": "0"
-     },
-     "precio": 980800.0,
-     "precio_anterior": null,
-     "disponible": false,
-     "preorden": false,
-     "stock": 0,
-     "url": "https://www.diamondcomputacion.com.ar/placa-de-video-msi-geforce-rtx-5060-gaming-trio-oc-8gb/p?skuId=3080"
     }
    ]
   },
@@ -30393,52 +30278,6 @@
    ]
   },
   {
-   "titulo": "Escritorio Gamer Raptor Glow Station SE RGB",
-   "url": "https://www.diamondcomputacion.com.ar/escritorio-gamer-raptor-glow-station-se-rgb/p",
-   "marca": "Raptor",
-   "categorias": [
-    "Sillas y Escritorios",
-    "Escritorios"
-   ],
-   "descripcion": "Escritorio Gamer Raptor Glow Station SE RGB. La superficie o estructura usa madera mdf. Mide 120 x 60 x 75 cm.\n\nMarca Raptor\n\nMedidas 120 x 60 x 75 cm\n\nMaterial de la tapa Madera MDF\n\nMaterial de la estructura Metal\n\nPasacables Sí\n\nRegulación de altura No\n\nSoporte para monitor No",
-   "caracteristicas": {
-    "Tipo de escritorio": "Gamer",
-    "Material de la tapa": "Madera MDF",
-    "Material de la estructura": "Metal",
-    "Color": "Negro",
-    "Medidas": "120 x 60 x 75 cm",
-    "Peso": "15 kg",
-    "IVA": "21%",
-    "Pasacables": "Sí",
-    "Soporte para monitor": "No",
-    "Soporte para CPU": "No",
-    "Gancho para auriculares": "Sí",
-    "Iluminación RGB": "Sí",
-    "Regulación de altura": "No",
-    "stockensucursal": "0"
-   },
-   "precio_desde": 158900.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167076/0000000000418176000351252RAP-ESC-SE-RGB-005---1-.jpg?v=639172308177670000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167077/0000000000418176000251252RAP-ESC-SE-RGB-005---2-.jpg?v=639172308178030000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167078/0000000000418176000151251RAP-ESC-SE-RGB-005---3-.jpg?v=639172308178070000"
-   ],
-   "variantes": [
-    {
-     "sku": "418176",
-     "opciones": {},
-     "precio": 158900.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 10,
-     "url": "https://www.diamondcomputacion.com.ar/escritorio-gamer-raptor-glow-station-se-rgb/p?skuId=2812"
-    }
-   ]
-  },
-  {
    "titulo": "Placa de video MSI GeForce RTX 5050 Ventus 2X OC 8GB",
    "url": "https://www.diamondcomputacion.com.ar/placa-de-video-msi-rtx-5050-ventus-2x-oc-8g/p",
    "marca": "MSI",
@@ -30649,52 +30488,6 @@
      "preorden": false,
      "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/placa-de-video-msi-gt1030-4g-lp-ddr4-oc/p?skuId=2804"
-    }
-   ]
-  },
-  {
-   "titulo": "Escritorio Gamer Raptor Glow Station RGB",
-   "url": "https://www.diamondcomputacion.com.ar/escritorio-gamer-raptor-glow-station-rgb/p",
-   "marca": "Raptor",
-   "categorias": [
-    "Sillas y Escritorios",
-    "Escritorios"
-   ],
-   "descripcion": "Escritorio Gamer Raptor Glow Station RGB. La superficie o estructura usa madera mdf. Mide 120 x 60 x 75 cm.\n\nMarca Raptor\n\nMedidas 120 x 60 x 75 cm\n\nMaterial de la tapa Madera MDF\n\nMaterial de la estructura Metal\n\nPasacables Sí\n\nRegulación de altura No\n\nSoporte para monitor No",
-   "caracteristicas": {
-    "Tipo de escritorio": "Gamer",
-    "Material de la tapa": "Madera MDF",
-    "Material de la estructura": "Metal",
-    "Color": "Negro",
-    "Medidas": "120 x 60 x 75 cm",
-    "Peso": "15 kg",
-    "IVA": "21%",
-    "Pasacables": "Sí",
-    "Soporte para monitor": "No",
-    "Soporte para CPU": "No",
-    "Gancho para auriculares": "Sí",
-    "Iluminación RGB": "Sí",
-    "Regulación de altura": "No",
-    "stockensucursal": "0"
-   },
-   "precio_desde": 425500.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167079/000000000041817753015RAP-ESC-SE-RGB-005---1-.jpg?v=639172309276970000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167080/0000000000418177000253100RAP-ESC-SE-RGB-005---3-.jpg?v=639172309276970000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167081/0000000000418177000353100RAP-ESC-SE-RGB-005---2-.jpg?v=639172309276970000"
-   ],
-   "variantes": [
-    {
-     "sku": "418177",
-     "opciones": {},
-     "precio": 425500.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 10,
-     "url": "https://www.diamondcomputacion.com.ar/escritorio-gamer-raptor-glow-station-rgb/p?skuId=2803"
     }
    ]
   },
@@ -32906,7 +32699,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/extensor-de-rango-tp-link-para-pared-tl-wa850re-v7/p?skuId=2675"
     }
    ]
@@ -37273,7 +37066,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/monitor-16-redragon-portable-onyx-rd-mp1601-144hz/p?skuId=2474"
     }
    ]
@@ -43017,6 +42810,51 @@
      "preorden": false,
      "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/gabinete-evolabs-innov8-evo-210m-cfan/p?skuId=2216"
+    }
+   ]
+  },
+  {
+   "titulo": "SSD 1TB Kingston Fury Renegade G5 M.2 NVMe",
+   "url": "https://www.diamondcomputacion.com.ar/ssd-1tb-nvme-kingston-fury-renegade-m-2-g5/p",
+   "marca": "Kingston",
+   "categorias": [
+    "Componentes de PC",
+    "Discos Rígidos",
+    "Sólidos"
+   ],
+   "descripcion": "Guardá juegos y proyectos en los 1 TB del Kingston Fury Renegade G5. Usa PCIe 5.0 x4 NVMe para cargar tus archivos y aplicaciones.\n\nKingston Fury Renegade G5 es un SSD interno en formato M.2 2280 con interfaz PCIe 5.0 x4 NVMe de 1 TB.\n\nAlcanza hasta 14,200 MB/s en lectura y 11,000 MB/s en escritura. Puede alojar el sistema, programas o archivos.\n\nMarca Kingston\n\nModelo Fury Renegade G5\n\nInterfaz PCIe 5.0 x4 NVMe\n\nFactor de forma M.2 2280\n\nCapacidad 1 TB\n\nMáxima velocidad de lectura 14,200 MB/s\n\nMáxima velocidad de escritura 11,000 MB/s\n\nDimensiones 8 x 2,2 x 0,36 cm",
+   "caracteristicas": {
+    "Marca": "Kingston",
+    "Capacidad": "1 TB",
+    "Interfaz": "PCIe 5.0 x4 NVMe",
+    "Garantía": "5 años (limitada)",
+    "IVA": "10.5",
+    "Dimensiones": "8 x 2,2 x 0,36 cm",
+    "Factor de forma": "M.2 2280",
+    "Máxima velocidad de lectura": "14,200 MB/s",
+    "Máxima velocidad de escritura": "11,000MB/s",
+    "MTTF": "2,000,000 horas"
+   },
+   "precio_desde": 560774.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/164935/SFYR2S_1024GB_pkg-zm-lg.jpg?v=638979621782500000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/164936/SFYR2S_1024GB-zm-lg.jpg?v=638979621783130000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/164937/SFYR2S_1024GB_angle-zm-lg.jpg?v=638979621783300000"
+   ],
+   "variantes": [
+    {
+     "sku": "740617349481",
+     "opciones": {
+      "stockensucursal": "0"
+     },
+     "precio": 560774.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 10,
+     "url": "https://www.diamondcomputacion.com.ar/ssd-1tb-nvme-kingston-fury-renegade-m-2-g5/p?skuId=2212"
     }
    ]
   },
@@ -49424,7 +49262,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/pad-mouse-raptor-ultra-glide-xl/p?skuId=1816"
     }
    ]
@@ -53788,7 +53626,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 99999,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/pendrive-hiksemi-classic-m200/p?skuId=1536"
     },
     {
@@ -57511,47 +57349,6 @@
    ]
   },
   {
-   "titulo": "Memoria Ram 16GB DDR5 4800MHZ Adata CL40",
-   "url": "https://www.diamondcomputacion.com.ar/memoria-ram-adata-cl40-16gb-ddr5-4800mhz/p",
-   "marca": "Adata",
-   "categorias": [
-    "Componentes de PC",
-    "Memorias Ram",
-    "PC"
-   ],
-   "descripcion": "Dale más espacio a tus aplicaciones con la Adata CL40. Suma 16 GB DDR5 a tu PC compatible y trabaja a 4800 MHZ.\n\nAdata CL40 es un módulo DDR5 de 16 GB para PC de escritorio con latencia CL40.\n\nSu velocidad nominal es de 4800 MT/s.\n\nMarca Adata\n\nModelo CL40\n\nTipo de memoria DDR5\n\nCapacidad 16 GB\n\nVelocidad 4800 MHZ\n\nRGB No",
-   "caracteristicas": {
-    "Marca": "Adata",
-    "Modelo": "CL40",
-    "Capacidad": "16GB",
-    "IVA": "10.5",
-    "Tipo": "DDR5",
-    "Velocidad": "4800MHZ",
-    "RGB": "No"
-   },
-   "precio_desde": 626567.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/160978/4711085936448.jpg?v=638639234541400000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/160979/4711085936448_2.jpg?v=638639234629100000"
-   ],
-   "variantes": [
-    {
-     "sku": "4711085936448",
-     "opciones": {
-      "stockensucursal": "0"
-     },
-     "precio": 626567.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 99999,
-     "url": "https://www.diamondcomputacion.com.ar/memoria-ram-adata-cl40-16gb-ddr5-4800mhz/p?skuId=1226"
-    }
-   ]
-  },
-  {
    "titulo": "Memoria RAM SODIMM DDR4 3200MHz Kingston",
    "url": "https://www.diamondcomputacion.com.ar/memoria-ram-sodimm-ddr4-3200mhz-kingston/p",
    "marca": "Kingston",
@@ -58588,7 +58385,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/ssd-hiksemi-wave-sata-2-5/p?skuId=1212"
     },
     {
@@ -59945,58 +59742,6 @@
    ]
   },
   {
-   "titulo": "Auricular HyperX Cloud III Negro",
-   "url": "https://www.diamondcomputacion.com.ar/auriculares-gamer-cloud-3-dts/p",
-   "marca": "HyperX",
-   "categorias": [
-    "Perifericos",
-    "Auriculares"
-   ],
-   "descripcion": "HyperX Cloud III tiene un diseño over-ear de color negro.\n\nMarca HyperX\n\nModelo Cloud III\n\nInalámbrico No\n\nBluetooth No\n\nDriver 53 mm\n\nForma Over-ear\n\nLargo del Cable 1.3 m\n\nCompatibilidad PC, PS5, PS4, Xbox Series X|S, Xbox One, Nintendo Switch, Mac y dispositivos móviles\n\nColor Negro",
-   "caracteristicas": {
-    "Marca": "HyperX",
-    "Color": "Negro",
-    "Garantía": "2 Años",
-    "Driver": "53mm",
-    "Forma": "Over-ear",
-    "Frecuencia": "10 Hz - 21 kHz",
-    "Sensibilidad": "100 dB SPL/mW at 1 kHz",
-    "T.H.D": "< 2%",
-    "Impedancia": "64 Ω",
-    "IVA": "21",
-    "Inalámbrico": "No",
-    "Bluetooth": "No",
-    "Peso": "0,32 kg",
-    "Largo del Cable": "1.3 m",
-    "Compatibilidad": "PC, PS5, PS4, Xbox Series X|S, Xbox One, Nintendo Switch, Mac y dispositivos móviles",
-    "Batería": "N/A",
-    "Elemento": "Condensador electret",
-    "Patron Polar": "Unidireccional"
-   },
-   "precio_desde": 182600.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/160081/197029008220_1.jpg?v=638506170747600000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/160082/197029008220_2.jpg?v=638757416835030000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/160083/197029008220_3.jpg?v=638757416835170000"
-   ],
-   "variantes": [
-    {
-     "sku": "197029008220",
-     "opciones": {
-      "stockensucursal": "0"
-     },
-     "precio": 182600.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://www.diamondcomputacion.com.ar/auriculares-gamer-cloud-3-dts/p?skuId=1036"
-    }
-   ]
-  },
-  {
    "titulo": "Toner Alternativo HP LaserJet P1005 P1006 P1505 1210MFP M1132",
    "url": "https://www.diamondcomputacion.com.ar/toner-alternativo-hp-cb435a-436a-ce285a/p",
    "marca": "Genérico",
@@ -60624,51 +60369,6 @@
      "preorden": false,
      "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/fuente-para-pc-noga-650w/p?skuId=958"
-    }
-   ]
-  },
-  {
-   "titulo": "SSD 120GB Netac SA500",
-   "url": "https://www.diamondcomputacion.com.ar/disco-solido-ssd-netac-sa500-120gb/p",
-   "marca": "Netac",
-   "categorias": [
-    "Componentes de PC",
-    "Discos Rígidos",
-    "Sólidos"
-   ],
-   "descripcion": "Renová tu PC o notebook con el Netac SA500. Este SSD se instala en una bahía de 2,5 pulgadas y usa una conexión SATA III.\n\nNetac SA500 es un SSD interno en formato 2.5 pulgadas con interfaz SATA III de 120 GB.\n\nAlcanza hasta 500 MB/s en lectura y 400 MB/s en escritura. Puede alojar el sistema, programas o archivos.\n\nMarca Netac\n\nModelo SA500\n\nInterfaz SATA III\n\nFactor de forma 2.5 pulgadas\n\nCapacidad 120 GB\n\nMáxima velocidad de lectura 500 MB/s\n\nMáxima velocidad de escritura 400 MB/s\n\nDimensiones 100 x 69.85 x 7 mm",
-   "caracteristicas": {
-    "Marca": "Netac",
-    "Interfaz": "SATA III",
-    "Garantía": "3 años",
-    "IVA": "10.5",
-    "Dimensiones": "100 x 69.85 x 7 mm",
-    "Factor de forma": "2.5 pulgadas",
-    "Máxima velocidad de lectura": "500MB/s",
-    "Máxima velocidad de escritura": "400MB/s",
-    "MTTF": "1.500.000 horas"
-   },
-   "precio_desde": 56300.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/159587/50025120_1.jpg?v=638300437533130000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/159588/50025120_2.jpg?v=639294073957600000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/159589/50025120_3.jpg?v=639294073957670000"
-   ],
-   "variantes": [
-    {
-     "sku": "81101",
-     "opciones": {
-      "Capacidad": "120GB",
-      "stockensucursal": "0"
-     },
-     "precio": 56300.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 100,
-     "url": "https://www.diamondcomputacion.com.ar/disco-solido-ssd-netac-sa500-120gb/p?skuId=953"
     }
    ]
   },
@@ -68024,9 +67724,9 @@
     "Procesos de flujo": "3584",
     "Velocidad de memoria": "20 Gbps"
    },
-   "precio_desde": 1771400.0,
+   "precio_desde": 2486315.0,
    "moneda": "ARS",
-   "disponible": false,
+   "disponible": true,
    "imagenes": [
     "https://diamondsystemar.vteximg.com.br/arquivos/ids/168684/1741956324_4.png?v=639202519493800000",
     "https://diamondsystemar.vteximg.com.br/arquivos/ids/168685/1741956324_3.png?v=639202519493970000",
@@ -68036,11 +67736,11 @@
     {
      "sku": "4719331356156",
      "opciones": {},
-     "precio": 1771400.0,
+     "precio": 2486315.0,
      "precio_anterior": null,
-     "disponible": false,
+     "disponible": true,
      "preorden": false,
-     "stock": 0,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/placa-de-video-gigabyte-radeon-rx-9070-gaming-16gb/p?skuId=3179"
     }
    ]
