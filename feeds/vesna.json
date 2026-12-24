@@ -1,9 +1,189 @@
 {
  "tienda": "Vesna",
  "url": "https://vesna.com.ar",
- "generado": "2026-12-23T21:07:32+00:00",
+ "generado": "2026-12-24T01:44:38+00:00",
  "total": 251,
  "productos": [
+  {
+   "titulo": "Chaqueta Graceland",
+   "url": "https://vesna.com.ar/productos/chaqueta-graceland/",
+   "marca": "Vesna",
+   "categorias": [
+    "Verano 2026/2027",
+    "Chaquetas y Blazers"
+   ],
+   "descripcion": "La Chaqueta Graceland esta confeccionada en denim rígido de algodón.\n\nEs regular fit y su largo es la altura de la primera cadera.\n\nPresenta mangas bombé y cuenta con bolsillos plaqué con tapa en delantero.\n\nSe destaca por llevar volados en los puños y el péplum.\n\nSe accede por broches.\n\nComposición\n\n100% Algodón\n\nCompleta el look con el Jean Marlowe!",
+   "caracteristicas": {},
+   "precio_desde": 285000.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://acdn-us.mitiendanube.com/stores/006/867/643/products/c3aab616-63e8-4f96-aa7a-54add2fb420b-1ca12bbcff3af18ef817864610907419-1024-1024.webp",
+    "https://acdn-us.mitiendanube.com/stores/006/867/643/products/9e391c64-c84f-4cd2-8067-e02b355631e6-26ea7b1d7467ae745e17864610928081-1024-1024.webp",
+    "https://acdn-us.mitiendanube.com/stores/006/867/643/products/0f182a1e-5ad2-4aa6-9a39-bdb601ba0b01-a54996b2f6f1ba2ece17864610821256-1024-1024.webp"
+   ],
+   "variantes": [
+    {
+     "sku": "S27CQGRA#CEL#L",
+     "opciones": {
+      "Color": "CELESTE",
+      "Talle": "L"
+     },
+     "precio": 285000.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 1,
+     "url": "https://vesna.com.ar/productos/chaqueta-graceland/?variant=1655225403"
+    },
+    {
+     "sku": "S27CQGRA#MA#M",
+     "opciones": {
+      "Color": "MATIZADO",
+      "Talle": "M"
+     },
+     "precio": 285000.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 1,
+     "url": "https://vesna.com.ar/productos/chaqueta-graceland/?variant=1655225409"
+    },
+    {
+     "sku": "S27CQGRA#MA#S",
+     "opciones": {
+      "Color": "MATIZADO",
+      "Talle": "S"
+     },
+     "precio": 285000.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 1,
+     "url": "https://vesna.com.ar/productos/chaqueta-graceland/?variant=1661516610"
+    }
+   ]
+  },
+  {
+   "titulo": "Jean Nicks",
+   "url": "https://vesna.com.ar/productos/jean-nicks/",
+   "marca": "Vesna",
+   "categorias": [
+    "Verano 2026/2027",
+    "Pantalones y Jeans"
+   ],
+   "descripcion": "El Jean Nicks está confeccionado en denim elastizado.\n\nEs de corte oxford y tiro medio.\n\nPresenta canesú en delantero, multiples recortes y doble pasador con cinto desmontable.\n\nCuenta con bolsillos funcionales de acceso diagonal.\n\nSe accede por cierre reforzado y botón.\n\nComposición\n\n98% Algodón | 2% Elastano",
+   "caracteristicas": {},
+   "precio_desde": 185000.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://acdn-us.mitiendanube.com/stores/006/867/643/products/fff9583a-4db6-4608-839a-6118169b4687-5277d3be7bd1afd36917882751390130-1024-1024.webp",
+    "https://acdn-us.mitiendanube.com/stores/006/867/643/products/41fe0312-5c38-4823-a9ae-20db0ac65e3a-08fea938e4997d240c17882751409987-1024-1024.webp",
+    "https://acdn-us.mitiendanube.com/stores/006/867/643/products/6ef8179f-b3cd-4b69-ad81-a639e7c2c29c-30d3d6bf017738545a17882751428224-1024-1024.webp"
+   ],
+   "variantes": [
+    {
+     "sku": "S27JENIC#CEL#28",
+     "opciones": {
+      "Color": "CELESTE",
+      "Talle": "28"
+     },
+     "precio": 185000.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 1,
+     "url": "https://vesna.com.ar/productos/jean-nicks/?variant=1588240833"
+    },
+    {
+     "sku": "S27JENIC#CEL#32",
+     "opciones": {
+      "Color": "CELESTE",
+      "Talle": "32"
+     },
+     "precio": 185000.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 1,
+     "url": "https://vesna.com.ar/productos/jean-nicks/?variant=1653822360"
+    },
+    {
+     "sku": "S27JENIC#CEL#26",
+     "opciones": {
+      "Color": "CELESTE",
+      "Talle": "26"
+     },
+     "precio": 185000.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 1,
+     "url": "https://vesna.com.ar/productos/jean-nicks/?variant=1658525628"
+    }
+   ]
+  },
+  {
+   "titulo": "Jean Altamont",
+   "url": "https://vesna.com.ar/productos/jean-altamont/",
+   "marca": "Vesna",
+   "categorias": [
+    "Verano 2026/2027",
+    "Pantalones y Jeans"
+   ],
+   "descripcion": "El Jean Altamont está confeccionado en denim rígido de algodón.\n\nEs un cinco bolsillos de corte wide leg y tiro medio.\n\nPresenta canesú y bolsillos plaqué en la espalda.\n\nSe destaca por sus recortes laterales con franjas resultado del lavado.\n\nSe accede por cierre reforzado y botón.\n\nComposición\n\n100% Algodón",
+   "caracteristicas": {},
+   "precio_desde": 185000.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://acdn-us.mitiendanube.com/stores/006/867/643/products/camisa-gigi-natural-2-d140ce22f021cc6c8a17863299629045-1024-1024.webp",
+    "https://acdn-us.mitiendanube.com/stores/006/867/643/products/ad52296e-7c6a-4772-980c-90fc43a02c61-8b6e139891e8d2aa7317858640885885-1024-1024.webp",
+    "https://acdn-us.mitiendanube.com/stores/006/867/643/products/29f859c5-4c27-4e66-aad6-851483ea92bc-1d01f81eb26106519e17858640906361-1024-1024.webp"
+   ],
+   "variantes": [
+    {
+     "sku": "S27JEALT#AZ#24",
+     "opciones": {
+      "Color": "AZUL",
+      "Talle": "24"
+     },
+     "precio": 185000.0,
+     "precio_anterior": null,
+     "disponible": false,
+     "preorden": false,
+     "stock": 0,
+     "url": "https://vesna.com.ar/productos/jean-altamont/?variant=1570747787"
+    },
+    {
+     "sku": "S27JEALT#MA#22",
+     "opciones": {
+      "Color": "MATIZADO",
+      "Talle": "22"
+     },
+     "precio": 185000.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 1,
+     "url": "https://vesna.com.ar/productos/jean-altamont/?variant=1570747864"
+    },
+    {
+     "sku": "S27JEALT#MA#30",
+     "opciones": {
+      "Color": "MATIZADO",
+      "Talle": "30"
+     },
+     "precio": 185000.0,
+     "precio_anterior": null,
+     "disponible": false,
+     "preorden": false,
+     "stock": 0,
+     "url": "https://vesna.com.ar/productos/jean-altamont/?variant=1617258988"
+    }
+   ]
+  },
   {
    "titulo": "Pantalon Memphis",
    "url": "https://vesna.com.ar/productos/pantalon-memphis-1uk2c/",
@@ -59,6 +239,7 @@
     {
      "sku": "S27CNNAV#MR#TU",
      "opciones": {
+      "Color": "MARRON",
       "Talle": "TALLE UNICO"
      },
      "precio": 65000.0,
@@ -71,6 +252,7 @@
     {
      "sku": "S27CNNAV#SU#TU",
      "opciones": {
+      "Color": "SUELA",
       "Talle": "TALLE UNICO"
      },
      "precio": 65000.0,
@@ -4048,6 +4230,7 @@
     {
      "sku": "S27CAGIA#BE#L",
      "opciones": {
+      "Color": "BEIGE",
       "Talle": "L"
      },
      "precio": 220000.0,
@@ -4060,6 +4243,7 @@
     {
      "sku": "S27CAGIA#BE#M",
      "opciones": {
+      "Color": "BEIGE",
       "Talle": "M"
      },
      "precio": 220000.0,
@@ -4072,6 +4256,7 @@
     {
      "sku": "S27CAGIA#BE#S",
      "opciones": {
+      "Color": "BEIGE",
       "Talle": "S"
      },
      "precio": 220000.0,
@@ -4084,6 +4269,7 @@
     {
      "sku": "S27CAGIA#CEL#M",
      "opciones": {
+      "Color": "CELESTE",
       "Talle": "M"
      },
      "precio": 220000.0,
@@ -4096,6 +4282,7 @@
     {
      "sku": "S27CAGIA#NE#L",
      "opciones": {
+      "Color": "NEGRO",
       "Talle": "L"
      },
      "precio": 220000.0,
@@ -4108,6 +4295,7 @@
     {
      "sku": "S27CAGIA#NE#M",
      "opciones": {
+      "Color": "NEGRO",
       "Talle": "M"
      },
      "precio": 220000.0,
@@ -4120,6 +4308,7 @@
     {
      "sku": "S27CAGIA#NE#S",
      "opciones": {
+      "Color": "NEGRO",
       "Talle": "S"
      },
      "precio": 220000.0,
@@ -4132,6 +4321,7 @@
     {
      "sku": "S27CAGIA#VE#L",
      "opciones": {
+      "Color": "VERDE",
       "Talle": "L"
      },
      "precio": 220000.0,
@@ -4144,6 +4334,7 @@
     {
      "sku": "S27CAGIA#VE#M",
      "opciones": {
+      "Color": "VERDE",
       "Talle": "M"
      },
      "precio": 220000.0,
@@ -4156,6 +4347,7 @@
     {
      "sku": "S27CAGIA#VE#S",
      "opciones": {
+      "Color": "VERDE",
       "Talle": "S"
      },
      "precio": 220000.0,
@@ -4451,66 +4643,6 @@
    ]
   },
   {
-   "titulo": "Chaqueta Graceland",
-   "url": "https://vesna.com.ar/productos/chaqueta-graceland/",
-   "marca": "Vesna",
-   "categorias": [
-    "Verano 2026/2027",
-    "Chaquetas y Blazers"
-   ],
-   "descripcion": "La Chaqueta Graceland esta confeccionada en denim rígido de algodón.\n\nEs regular fit y su largo es la altura de la primera cadera.\n\nPresenta mangas bombé y cuenta con bolsillos plaqué con tapa en delantero.\n\nSe destaca por llevar volados en los puños y el péplum.\n\nSe accede por broches.\n\nComposición\n\n100% Algodón\n\nCompleta el look con el Jean Marlowe!",
-   "caracteristicas": {},
-   "precio_desde": 285000.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://acdn-us.mitiendanube.com/stores/006/867/643/products/c3aab616-63e8-4f96-aa7a-54add2fb420b-1ca12bbcff3af18ef817864610907419-1024-1024.webp",
-    "https://acdn-us.mitiendanube.com/stores/006/867/643/products/9e391c64-c84f-4cd2-8067-e02b355631e6-26ea7b1d7467ae745e17864610928081-1024-1024.webp",
-    "https://acdn-us.mitiendanube.com/stores/006/867/643/products/0f182a1e-5ad2-4aa6-9a39-bdb601ba0b01-a54996b2f6f1ba2ece17864610821256-1024-1024.webp"
-   ],
-   "variantes": [
-    {
-     "sku": "S27CQGRA#CEL#L",
-     "opciones": {
-      "Color": "CELESTE",
-      "Talle": "L"
-     },
-     "precio": 285000.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://vesna.com.ar/productos/chaqueta-graceland/?variant=1655225403"
-    },
-    {
-     "sku": "S27CQGRA#MA#M",
-     "opciones": {
-      "Color": "MATIZADO",
-      "Talle": "M"
-     },
-     "precio": 285000.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://vesna.com.ar/productos/chaqueta-graceland/?variant=1655225409"
-    },
-    {
-     "sku": "S27CQGRA#MA#S",
-     "opciones": {
-      "Color": "MATIZADO",
-      "Talle": "S"
-     },
-     "precio": 285000.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://vesna.com.ar/productos/chaqueta-graceland/?variant=1661516610"
-    }
-   ]
-  },
-  {
    "titulo": "Remera Muscari Chocolate",
    "url": "https://vesna.com.ar/productos/remera-muscari-chocolate/",
    "marca": "Vesna",
@@ -4723,66 +4855,6 @@
      "preorden": false,
      "stock": 1,
      "url": "https://vesna.com.ar/productos/musculosa-syd/?variant=1570666907"
-    }
-   ]
-  },
-  {
-   "titulo": "Jean Nicks",
-   "url": "https://vesna.com.ar/productos/jean-nicks/",
-   "marca": "Vesna",
-   "categorias": [
-    "Verano 2026/2027",
-    "Pantalones y Jeans"
-   ],
-   "descripcion": "El Jean Nicks está confeccionado en denim elastizado.\n\nEs de corte oxford y tiro medio.\n\nPresenta canesú en delantero, multiples recortes y doble pasador con cinto desmontable.\n\nCuenta con bolsillos funcionales de acceso diagonal.\n\nSe accede por cierre reforzado y botón.\n\nComposición\n\n98% Algodón | 2% Elastano",
-   "caracteristicas": {},
-   "precio_desde": 185000.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://acdn-us.mitiendanube.com/stores/006/867/643/products/fff9583a-4db6-4608-839a-6118169b4687-5277d3be7bd1afd36917882751390130-1024-1024.webp",
-    "https://acdn-us.mitiendanube.com/stores/006/867/643/products/41fe0312-5c38-4823-a9ae-20db0ac65e3a-08fea938e4997d240c17882751409987-1024-1024.webp",
-    "https://acdn-us.mitiendanube.com/stores/006/867/643/products/6ef8179f-b3cd-4b69-ad81-a639e7c2c29c-30d3d6bf017738545a17882751428224-1024-1024.webp"
-   ],
-   "variantes": [
-    {
-     "sku": "S27JENIC#CEL#28",
-     "opciones": {
-      "Color": "CELESTE",
-      "Talle": "28"
-     },
-     "precio": 185000.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://vesna.com.ar/productos/jean-nicks/?variant=1588240833"
-    },
-    {
-     "sku": "S27JENIC#CEL#32",
-     "opciones": {
-      "Color": "CELESTE",
-      "Talle": "32"
-     },
-     "precio": 185000.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://vesna.com.ar/productos/jean-nicks/?variant=1653822360"
-    },
-    {
-     "sku": "S27JENIC#CEL#26",
-     "opciones": {
-      "Color": "CELESTE",
-      "Talle": "26"
-     },
-     "precio": 185000.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://vesna.com.ar/productos/jean-nicks/?variant=1658525628"
     }
    ]
   },
@@ -7000,66 +7072,6 @@
    ]
   },
   {
-   "titulo": "Jean Altamont",
-   "url": "https://vesna.com.ar/productos/jean-altamont/",
-   "marca": "Vesna",
-   "categorias": [
-    "Verano 2026/2027",
-    "Pantalones y Jeans"
-   ],
-   "descripcion": "El Jean Altamont está confeccionado en denim rígido de algodón.\n\nEs un cinco bolsillos de corte wide leg y tiro medio.\n\nPresenta canesú y bolsillos plaqué en la espalda.\n\nSe destaca por sus recortes laterales con franjas resultado del lavado.\n\nSe accede por cierre reforzado y botón.\n\nComposición\n\n100% Algodón",
-   "caracteristicas": {},
-   "precio_desde": 185000.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://acdn-us.mitiendanube.com/stores/006/867/643/products/camisa-gigi-natural-2-d140ce22f021cc6c8a17863299629045-1024-1024.webp",
-    "https://acdn-us.mitiendanube.com/stores/006/867/643/products/ad52296e-7c6a-4772-980c-90fc43a02c61-8b6e139891e8d2aa7317858640885885-1024-1024.webp",
-    "https://acdn-us.mitiendanube.com/stores/006/867/643/products/29f859c5-4c27-4e66-aad6-851483ea92bc-1d01f81eb26106519e17858640906361-1024-1024.webp"
-   ],
-   "variantes": [
-    {
-     "sku": "S27JEALT#AZ#24",
-     "opciones": {
-      "Color": "AZUL",
-      "Talle": "24"
-     },
-     "precio": 185000.0,
-     "precio_anterior": null,
-     "disponible": false,
-     "preorden": false,
-     "stock": 0,
-     "url": "https://vesna.com.ar/productos/jean-altamont/?variant=1570747787"
-    },
-    {
-     "sku": "S27JEALT#MA#22",
-     "opciones": {
-      "Color": "MATIZADO",
-      "Talle": "22"
-     },
-     "precio": 185000.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://vesna.com.ar/productos/jean-altamont/?variant=1570747864"
-    },
-    {
-     "sku": "S27JEALT#MA#30",
-     "opciones": {
-      "Color": "MATIZADO",
-      "Talle": "30"
-     },
-     "precio": 185000.0,
-     "precio_anterior": null,
-     "disponible": false,
-     "preorden": false,
-     "stock": 0,
-     "url": "https://vesna.com.ar/productos/jean-altamont/?variant=1617258988"
-    }
-   ]
-  },
-  {
    "titulo": "Cinto Laramie",
    "url": "https://vesna.com.ar/productos/cinto-laramie/",
    "marca": "Vesna",
@@ -7081,6 +7093,7 @@
     {
      "sku": "S27CNLAR#NA#U",
      "opciones": {
+      "Color": "NATURAL",
       "Talle": "U"
      },
      "precio": 70000.0,
@@ -7093,6 +7106,7 @@
     {
      "sku": "S27CNLAR#SU#U",
      "opciones": {
+      "Color": "SUELA",
       "Talle": "U"
      },
      "precio": 70000.0,
@@ -13004,7 +13018,7 @@
     {
      "sku": "ZV167A##0",
      "opciones": {
-      "Color": "TALLE UNICO"
+      "Talle": "TALLE UNICO"
      },
      "precio": 229000.0,
      "precio_anterior": null,
@@ -13827,7 +13841,7 @@
     {
      "sku": "D676P##24",
      "opciones": {
-      "Talle": "24"
+      "Color": "24"
      },
      "precio": 190000.0,
      "precio_anterior": null,
@@ -13839,7 +13853,7 @@
     {
      "sku": "D676P##26",
      "opciones": {
-      "Talle": "26"
+      "Color": "26"
      },
      "precio": 190000.0,
      "precio_anterior": null,
@@ -13851,7 +13865,7 @@
     {
      "sku": "D676P##28",
      "opciones": {
-      "Talle": "28"
+      "Color": "28"
      },
      "precio": 190000.0,
      "precio_anterior": null,
@@ -13863,7 +13877,7 @@
     {
      "sku": "D676P##30",
      "opciones": {
-      "Talle": "30"
+      "Color": "30"
      },
      "precio": 190000.0,
      "precio_anterior": null,
@@ -13875,7 +13889,7 @@
     {
      "sku": "D676P##32",
      "opciones": {
-      "Talle": "32"
+      "Color": "32"
      },
      "precio": 190000.0,
      "precio_anterior": null,
@@ -16529,6 +16543,7 @@
     {
      "sku": "S27PADIX#CRU#L",
      "opciones": {
+      "Color": "CRUDO",
       "Talle": "L"
      },
      "precio": 190000.0,
@@ -16541,6 +16556,7 @@
     {
      "sku": "S27PADIX#CRU#M",
      "opciones": {
+      "Color": "CRUDO",
       "Talle": "M"
      },
      "precio": 190000.0,
@@ -16553,6 +16569,7 @@
     {
      "sku": "S27PADIX#CRU#S",
      "opciones": {
+      "Color": "CRUDO",
       "Talle": "S"
      },
      "precio": 190000.0,
@@ -16565,6 +16582,7 @@
     {
      "sku": "S27PADIX#NE#M",
      "opciones": {
+      "Color": "NEGRO",
       "Talle": "M"
      },
      "precio": 190000.0,
@@ -16577,6 +16595,7 @@
     {
      "sku": "S27PADIX#NE#S",
      "opciones": {
+      "Color": "NEGRO",
       "Talle": "S"
      },
      "precio": 190000.0,
@@ -16589,6 +16608,7 @@
     {
      "sku": "S27PADIX#NE#XL",
      "opciones": {
+      "Color": "NEGRO",
       "Talle": "XL"
      },
      "precio": 190000.0,
@@ -17699,7 +17719,6 @@
     {
      "sku": "S27JEFAR#MA#24",
      "opciones": {
-      "Color": "MATIZADO",
       "Talle": "24"
      },
      "precio": 175000.0,
@@ -17712,7 +17731,6 @@
     {
      "sku": "S27JEFAR#MA#26",
      "opciones": {
-      "Color": "MATIZADO",
       "Talle": "26"
      },
      "precio": 175000.0,
@@ -17725,7 +17743,6 @@
     {
      "sku": "S27JEFAR#MA#28",
      "opciones": {
-      "Color": "MATIZADO",
       "Talle": "28"
      },
      "precio": 175000.0,
@@ -17738,7 +17755,6 @@
     {
      "sku": "S27JEFAR#MA#30",
      "opciones": {
-      "Color": "MATIZADO",
       "Talle": "30"
      },
      "precio": 175000.0,
@@ -17751,7 +17767,6 @@
     {
      "sku": "S27JEFAR#MA#32",
      "opciones": {
-      "Color": "MATIZADO",
       "Talle": "32"
      },
      "precio": 175000.0,
@@ -19666,7 +19681,7 @@
     {
      "sku": "H237MC##0",
      "opciones": {
-      "Color": "TALLE UNICO"
+      "Talle": "TALLE UNICO"
      },
      "precio": 60000.0,
      "precio_anterior": null,
