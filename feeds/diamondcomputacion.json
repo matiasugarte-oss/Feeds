@@ -1,8 +1,8 @@
 {
  "tienda": "Diamond Computacion",
  "url": "https://www.diamondcomputacion.com.ar",
- "generado": "2026-12-24T01:39:29+00:00",
- "total": 1497,
+ "generado": "2026-12-24T09:02:23+00:00",
+ "total": 1500,
  "productos": [
   {
    "titulo": "Memoria MicroSD Hiksemi Neo Con Adaptador",
@@ -326,7 +326,7 @@
     "Antighosting": "Sí",
     "Rollover": "si"
    },
-   "precio_desde": 69999.0,
+   "precio_desde": 103500.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -340,8 +340,8 @@
      "opciones": {
       "stockensucursal": "0"
      },
-     "precio": 69999.0,
-     "precio_anterior": 103500.0,
+     "precio": 103500.0,
+     "precio_anterior": null,
      "disponible": true,
      "preorden": false,
      "stock": 10,
@@ -450,7 +450,7 @@
     "Compatibilidad": "PC, MAC, PlayStation",
     "Patron Polar": "Omnidireccional"
    },
-   "precio_desde": 60999.0,
+   "precio_desde": 66200.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -465,8 +465,8 @@
       "Color": "Negro",
       "stockensucursal": "0"
      },
-     "precio": 60999.0,
-     "precio_anterior": 66200.0,
+     "precio": 66200.0,
+     "precio_anterior": null,
      "disponible": false,
      "preorden": false,
      "stock": 0,
@@ -2903,7 +2903,7 @@
     "Compatibilidad": "PC / Mac / Celulares / Nintendo Switch / PlayStation / Xbox",
     "Patron Polar": "Omnidireccional"
    },
-   "precio_desde": 59999.0,
+   "precio_desde": 65800.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -2917,8 +2917,8 @@
      "opciones": {
       "stockensucursal": "0"
      },
-     "precio": 59999.0,
-     "precio_anterior": 65800.0,
+     "precio": 65800.0,
+     "precio_anterior": null,
      "disponible": true,
      "preorden": false,
      "stock": 100,
@@ -4180,7 +4180,7 @@
     "Tamaño": "100%",
     "Reposa muñecas": "No"
    },
-   "precio_desde": 69999.0,
+   "precio_desde": 57600.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -4194,8 +4194,8 @@
      "opciones": {
       "stockensucursal": "0"
      },
-     "precio": 69999.0,
-     "precio_anterior": 73000.0,
+     "precio": 57600.0,
+     "precio_anterior": null,
      "disponible": true,
      "preorden": false,
      "stock": 99999,
@@ -8912,7 +8912,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/parlante-bluetooth-kelyx-kl-parlante-b002-5w-rgb-microsd-usb/p?skuId=3788"
     }
    ]
@@ -13379,7 +13379,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/cooler-sentey-f75-gamer-pwm-argb/p?skuId=3621"
     }
    ]
@@ -15853,6 +15853,44 @@
      "preorden": false,
      "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/lector-de-codigo-de-barras-laser-usb-nm-lc401/p?skuId=3459"
+    }
+   ]
+  },
+  {
+   "titulo": "Joystick Redragon Wargrip G831 PS5",
+   "url": "https://www.diamondcomputacion.com.ar/joystick-redragon-wargrip-g831-ps5/p",
+   "marca": "Redragon",
+   "categorias": [
+    "Perifericos",
+    "Joystick"
+   ],
+   "descripcion": "Redragon Wargrip G831 PS5 es un joystick compatible con PS5.\n\nLa conexión es inalámbrica.\n\nMarca Redragon\n\nModelo Wargrip G831 PS5\n\nInalámbrico Sí\n\nTipo de alimentación Batería recargable de 1000 mAh\n\nCompatible con PS5 Sí\n\nCon vibración Sí (en PS5)",
+   "caracteristicas": {
+    "Modelo": "G831 Wargrip",
+    "Inalámbrico": "Sí",
+    "Tipo de alimentación": "Batería recargable de 1000 mAh",
+    "IVA": "21%",
+    "stockensucursal": "0",
+    "Con sensor de movimiento": "Sí",
+    "Con vibración": "Sí (en PS5)",
+    "Compatible con PS5": "Sí"
+   },
+   "precio_desde": 139600.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169528/6950376737687_1.png?v=639276888263430000"
+   ],
+   "variantes": [
+    {
+     "sku": "6950376737687",
+     "opciones": {},
+     "precio": 139600.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 100,
+     "url": "https://www.diamondcomputacion.com.ar/joystick-redragon-wargrip-g831-ps5/p?skuId=3458"
     }
    ]
   },
@@ -24252,45 +24290,6 @@
    ]
   },
   {
-   "titulo": "Memoria RAM SODIMM Patriot 8GB DDR5 5600MHz",
-   "url": "https://www.diamondcomputacion.com.ar/memoria-ram-sodimm-patriot-8gb-ddr5-5600mhz/p",
-   "marca": "Patriot",
-   "categorias": [
-    "Componentes de PC",
-    "Memorias Ram",
-    "Notebook"
-   ],
-   "descripcion": "Dale más espacio a tus aplicaciones con la Memoria RAM SODIMM Patriot 8GB DDR5 5600MHz. Suma 8 GB DDR5 a tu notebook compatible y trabaja a 5600 MHz.\n\nMemoria RAM SODIMM Patriot 8GB DDR5 5600MHz es un módulo DDR5 de 8 GB SO-DIMM para notebook.\n\nMarca Patriot\n\nTipo de memoria DDR5\n\nCapacidad 8 GB\n\nVelocidad 5600 MHz",
-   "caracteristicas": {
-    "Marca": "Patriot",
-    "Capacidad": "8GB",
-    "IVA": "10.5%",
-    "Tipo": "DDR5",
-    "Velocidad": "5600MHz",
-    "RGB": "No"
-   },
-   "precio_desde": 196800.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/168559/4711378422221_1.png?v=639186076465000000"
-   ],
-   "variantes": [
-    {
-     "sku": "4711378422221",
-     "opciones": {
-      "stockensucursal": "0"
-     },
-     "precio": 196800.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://www.diamondcomputacion.com.ar/memoria-ram-sodimm-patriot-8gb-ddr5-5600mhz/p?skuId=3120"
-    }
-   ]
-  },
-  {
    "titulo": "Motherboard ASUS Prime B840M-A AM5 DDR5",
    "url": "https://www.diamondcomputacion.com.ar/motherboard-asus-prime-b840m-a-am5-ddr5/p",
    "marca": "ASUS",
@@ -30283,52 +30282,6 @@
    ]
   },
   {
-   "titulo": "Escritorio Gamer Raptor Glow Station SE RGB",
-   "url": "https://www.diamondcomputacion.com.ar/escritorio-gamer-raptor-glow-station-se-rgb/p",
-   "marca": "Raptor",
-   "categorias": [
-    "Sillas y Escritorios",
-    "Escritorios"
-   ],
-   "descripcion": "Escritorio Gamer Raptor Glow Station SE RGB. La superficie o estructura usa madera mdf. Mide 120 x 60 x 75 cm.\n\nMarca Raptor\n\nMedidas 120 x 60 x 75 cm\n\nMaterial de la tapa Madera MDF\n\nMaterial de la estructura Metal\n\nPasacables Sí\n\nRegulación de altura No\n\nSoporte para monitor No",
-   "caracteristicas": {
-    "Tipo de escritorio": "Gamer",
-    "Material de la tapa": "Madera MDF",
-    "Material de la estructura": "Metal",
-    "Color": "Negro",
-    "Medidas": "120 x 60 x 75 cm",
-    "Peso": "15 kg",
-    "IVA": "21%",
-    "Pasacables": "Sí",
-    "Soporte para monitor": "No",
-    "Soporte para CPU": "No",
-    "Gancho para auriculares": "Sí",
-    "Iluminación RGB": "Sí",
-    "Regulación de altura": "No",
-    "stockensucursal": "0"
-   },
-   "precio_desde": 158900.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167076/0000000000418176000351252RAP-ESC-SE-RGB-005---1-.jpg?v=639172308177670000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167077/0000000000418176000251252RAP-ESC-SE-RGB-005---2-.jpg?v=639172308178030000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167078/0000000000418176000151251RAP-ESC-SE-RGB-005---3-.jpg?v=639172308178070000"
-   ],
-   "variantes": [
-    {
-     "sku": "418176",
-     "opciones": {},
-     "precio": 158900.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 10,
-     "url": "https://www.diamondcomputacion.com.ar/escritorio-gamer-raptor-glow-station-se-rgb/p?skuId=2812"
-    }
-   ]
-  },
-  {
    "titulo": "Placa de video MSI GeForce RTX 5050 Ventus 2X OC 8GB",
    "url": "https://www.diamondcomputacion.com.ar/placa-de-video-msi-rtx-5050-ventus-2x-oc-8g/p",
    "marca": "MSI",
@@ -30539,52 +30492,6 @@
      "preorden": false,
      "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/placa-de-video-msi-gt1030-4g-lp-ddr4-oc/p?skuId=2804"
-    }
-   ]
-  },
-  {
-   "titulo": "Escritorio Gamer Raptor Glow Station RGB",
-   "url": "https://www.diamondcomputacion.com.ar/escritorio-gamer-raptor-glow-station-rgb/p",
-   "marca": "Raptor",
-   "categorias": [
-    "Sillas y Escritorios",
-    "Escritorios"
-   ],
-   "descripcion": "Escritorio Gamer Raptor Glow Station RGB. La superficie o estructura usa madera mdf. Mide 120 x 60 x 75 cm.\n\nMarca Raptor\n\nMedidas 120 x 60 x 75 cm\n\nMaterial de la tapa Madera MDF\n\nMaterial de la estructura Metal\n\nPasacables Sí\n\nRegulación de altura No\n\nSoporte para monitor No",
-   "caracteristicas": {
-    "Tipo de escritorio": "Gamer",
-    "Material de la tapa": "Madera MDF",
-    "Material de la estructura": "Metal",
-    "Color": "Negro",
-    "Medidas": "120 x 60 x 75 cm",
-    "Peso": "15 kg",
-    "IVA": "21%",
-    "Pasacables": "Sí",
-    "Soporte para monitor": "No",
-    "Soporte para CPU": "No",
-    "Gancho para auriculares": "Sí",
-    "Iluminación RGB": "Sí",
-    "Regulación de altura": "No",
-    "stockensucursal": "0"
-   },
-   "precio_desde": 425500.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167079/000000000041817753015RAP-ESC-SE-RGB-005---1-.jpg?v=639172309276970000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167080/0000000000418177000253100RAP-ESC-SE-RGB-005---3-.jpg?v=639172309276970000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167081/0000000000418177000353100RAP-ESC-SE-RGB-005---2-.jpg?v=639172309276970000"
-   ],
-   "variantes": [
-    {
-     "sku": "418177",
-     "opciones": {},
-     "precio": 425500.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 10,
-     "url": "https://www.diamondcomputacion.com.ar/escritorio-gamer-raptor-glow-station-rgb/p?skuId=2803"
     }
    ]
   },
@@ -31454,6 +31361,40 @@
    ]
   },
   {
+   "titulo": "Toner Alternativo HP CF382A/CC532A/CE412A Amarillo",
+   "url": "https://www.diamondcomputacion.com.ar/toner-alt-hp-cf382acc532ace412a-amarillo/p",
+   "marca": "Genérico",
+   "categorias": [
+    "Insumos Alternativos",
+    "Toners Alternativos"
+   ],
+   "descripcion": "Retomá tus impresiones con el tóner CF382A para impresoras compatibles de HP.\n\nCF382A. Reponé el consumible con la referencia CF382A. Viene en color amarillo. Es compatible con la línea de impresoras HP que usa esta referencia.\n\nCompatible con HP\n\nColor Amarillo\n\nReferencia CF382A\n\nModelo CF382A",
+   "caracteristicas": {
+    "IVA": "21%",
+    "Compatible con": "HP"
+   },
+   "precio_desde": 11200.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/168849/toner_amarillo_transparente.png?v=639204180146970000"
+   ],
+   "variantes": [
+    {
+     "sku": "352130",
+     "opciones": {
+      "stockensucursal": "0"
+     },
+     "precio": 11200.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 10,
+     "url": "https://www.diamondcomputacion.com.ar/toner-alt-hp-cf382acc532ace412a-amarillo/p?skuId=2738"
+    }
+   ]
+  },
+  {
    "titulo": "Toner Alternativo HP CE255A",
    "url": "https://www.diamondcomputacion.com.ar/toner-alt-hp-ce255a/p",
    "marca": "Genérico",
@@ -31484,6 +31425,98 @@
      "preorden": false,
      "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/toner-alt-hp-ce255a/p?skuId=2737"
+    }
+   ]
+  },
+  {
+   "titulo": "Escritorio Gamer Raptor Glow Station SE RGB",
+   "url": "https://www.diamondcomputacion.com.ar/escritorio-gamer-raptor-glow-station-se-rgb/p",
+   "marca": "Raptor",
+   "categorias": [
+    "Sillas y Escritorios",
+    "Escritorios"
+   ],
+   "descripcion": "Escritorio Gamer Raptor Glow Station SE RGB. La superficie o estructura usa madera mdf. Mide 120 x 60 x 75 cm.\n\nMarca Raptor\n\nMedidas 120 x 60 x 75 cm\n\nMaterial de la tapa Madera MDF\n\nMaterial de la estructura Metal\n\nPasacables Sí\n\nRegulación de altura No\n\nSoporte para monitor No",
+   "caracteristicas": {
+    "Tipo de escritorio": "Gamer",
+    "Material de la tapa": "Madera MDF",
+    "Material de la estructura": "Metal",
+    "Color": "Negro",
+    "Medidas": "120 x 60 x 75 cm",
+    "Peso": "15 kg",
+    "IVA": "21%",
+    "Pasacables": "Sí",
+    "Soporte para monitor": "No",
+    "Soporte para CPU": "No",
+    "Gancho para auriculares": "Sí",
+    "Iluminación RGB": "Sí",
+    "Regulación de altura": "No",
+    "stockensucursal": "0"
+   },
+   "precio_desde": 149100.0,
+   "moneda": "ARS",
+   "disponible": false,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167076/0000000000418176000351252RAP-ESC-SE-RGB-005---1-.jpg?v=639172308177670000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167077/0000000000418176000251252RAP-ESC-SE-RGB-005---2-.jpg?v=639172308178030000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167078/0000000000418176000151251RAP-ESC-SE-RGB-005---3-.jpg?v=639172308178070000"
+   ],
+   "variantes": [
+    {
+     "sku": "418176",
+     "opciones": {},
+     "precio": 149100.0,
+     "precio_anterior": null,
+     "disponible": false,
+     "preorden": false,
+     "stock": 0,
+     "url": "https://www.diamondcomputacion.com.ar/escritorio-gamer-raptor-glow-station-se-rgb/p?skuId=2812"
+    }
+   ]
+  },
+  {
+   "titulo": "Escritorio Gamer Raptor Glow Station RGB",
+   "url": "https://www.diamondcomputacion.com.ar/escritorio-gamer-raptor-glow-station-rgb/p",
+   "marca": "Raptor",
+   "categorias": [
+    "Sillas y Escritorios",
+    "Escritorios"
+   ],
+   "descripcion": "Escritorio Gamer Raptor Glow Station RGB. La superficie o estructura usa madera mdf. Mide 120 x 60 x 75 cm.\n\nMarca Raptor\n\nMedidas 120 x 60 x 75 cm\n\nMaterial de la tapa Madera MDF\n\nMaterial de la estructura Metal\n\nPasacables Sí\n\nRegulación de altura No\n\nSoporte para monitor No",
+   "caracteristicas": {
+    "Tipo de escritorio": "Gamer",
+    "Material de la tapa": "Madera MDF",
+    "Material de la estructura": "Metal",
+    "Color": "Negro",
+    "Medidas": "120 x 60 x 75 cm",
+    "Peso": "15 kg",
+    "IVA": "21%",
+    "Pasacables": "Sí",
+    "Soporte para monitor": "No",
+    "Soporte para CPU": "No",
+    "Gancho para auriculares": "Sí",
+    "Iluminación RGB": "Sí",
+    "Regulación de altura": "No",
+    "stockensucursal": "0"
+   },
+   "precio_desde": 418600.0,
+   "moneda": "ARS",
+   "disponible": false,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167079/000000000041817753015RAP-ESC-SE-RGB-005---1-.jpg?v=639172309276970000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167080/0000000000418177000253100RAP-ESC-SE-RGB-005---3-.jpg?v=639172309276970000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167081/0000000000418177000353100RAP-ESC-SE-RGB-005---2-.jpg?v=639172309276970000"
+   ],
+   "variantes": [
+    {
+     "sku": "418177",
+     "opciones": {},
+     "precio": 418600.0,
+     "precio_anterior": null,
+     "disponible": false,
+     "preorden": false,
+     "stock": 0,
+     "url": "https://www.diamondcomputacion.com.ar/escritorio-gamer-raptor-glow-station-rgb/p?skuId=2803"
     }
    ]
   },
@@ -32264,7 +32297,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/raton-inalmbrico-redragon-king-pro-m916-pro/p?skuId=2693"
     },
     {
@@ -41840,6 +41873,40 @@
    ]
   },
   {
+   "titulo": "Base Notebook Genius G-STAND M200 Plegable",
+   "url": "https://www.diamondcomputacion.com.ar/base-notebook-plegable-genius-g-stand-m200/p",
+   "marca": "Genius",
+   "categorias": [
+    "Accesorios Notebooks",
+    "Soportes y Bases"
+   ],
+   "descripcion": "Genius G-STAND M200 Plegable tiene un diseño plegable pensado para ubicar el equipo sobre el soporte.\n\nMarca Genius\n\nModelo G-STAND M200 Plegable\n\nDiseño Plegable",
+   "caracteristicas": {
+    "stockensucursal": "0",
+    "IVA": "21%"
+   },
+   "precio_desde": 24500.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/165126/PIC_2025010616_259144122.png?v=639002047744330000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/165127/PIC_2025010617_155de4573.png?v=639002047744670000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/165128/PIC_2025010617_1befa1475.png?v=639002047744670000"
+   ],
+   "variantes": [
+    {
+     "sku": "4710268260516",
+     "opciones": {},
+     "precio": 24500.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 10,
+     "url": "https://www.diamondcomputacion.com.ar/base-notebook-plegable-genius-g-stand-m200/p?skuId=2260"
+    }
+   ]
+  },
+  {
    "titulo": "Base Notebook Genius M250 Plegable de Aluminio",
    "url": "https://www.diamondcomputacion.com.ar/base-notebook-plegable-genius-aluminio-m250/p",
    "marca": "Genius",
@@ -46143,6 +46210,51 @@
      "preorden": false,
      "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/monitor-27-teros-te-2786g-ips-fhd-200hz-1ms/p?skuId=2023"
+    }
+   ]
+  },
+  {
+   "titulo": "Monitor Teros TE-2753G 27\" QHD 180Hz IPS",
+   "url": "https://www.diamondcomputacion.com.ar/monitor-27-teros-te-2753g-ips-qhd-180hz-1ms/p",
+   "marca": "Teros",
+   "categorias": [
+    "Monitores",
+    "Monitores Gamer"
+   ],
+   "descripcion": "Seguí movimientos rápidos durante una partida con el Teros TE-2753G. Su pantalla llega a 180 Hz en resolución QHD.\n\nTeros TE-2753G combina una pantalla IPS de 27 pulgadas con resolución QHD.\n\nLa frecuencia de actualización es de 180 Hz.\n\nMarca Teros\n\nModelo TE-2753G\n\nPulgadas 27 pulgadas\n\nResolución QHD\n\nPanel IPS\n\nTasa de refresco 180 Hz\n\nTiempo de respuesta 1 ms\n\nHDMI 2\n\nDisplayPort 1\n\nMontaje VESA 100 x 100 mm (M4 x 10 mm)",
+   "caracteristicas": {
+    "Tipo": "Plano",
+    "Relación de aspecto": "16:9",
+    "Panel": "IPS",
+    "Tiempo de respuesta": "1 ms",
+    "Resolución": "QHD",
+    "Tasa de refresco": "180 Hz",
+    "Tecnologías": "AMD FreeSync",
+    "Parlantes": "No",
+    "IVA": "21%",
+    "Pulgadas": "27 pulgadas",
+    "HDMI": "2",
+    "Displayport": "1",
+    "Montaje VESA": "100 x 100 mm (M4 x 10 mm)"
+   },
+   "precio_desde": 436200.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/164335/TE-2753G--1-.png?v=639168749696670000"
+   ],
+   "variantes": [
+    {
+     "sku": "782752507326",
+     "opciones": {
+      "stockensucursal": "0"
+     },
+     "precio": 436200.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 1,
+     "url": "https://www.diamondcomputacion.com.ar/monitor-27-teros-te-2753g-ips-qhd-180hz-1ms/p?skuId=2020"
     }
    ]
   },
@@ -55890,7 +56002,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 99999,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/microfono-hyperx-quadcast-2-black/p?skuId=1385"
     }
    ]
@@ -67181,7 +67293,7 @@
     "Cooler Stock": "Si",
     "IVA": "10.5%",
     "Graficos Integrados": "No",
-    "stockensucursal": "1",
+    "stockensucursal": "0",
     "Caché": "8MB",
     "TDP": "65 W",
     "Zocalo": "AM4"
@@ -67700,6 +67812,60 @@
    ]
   },
   {
+   "titulo": "Disco duro Seagate SkyHawk",
+   "url": "https://www.diamondcomputacion.com.ar/disco-duro-seagate-skyhawk/p",
+   "marca": "Seagate",
+   "categorias": [
+    "Componentes de PC",
+    "Discos Rígidos",
+    "Mecánicos"
+   ],
+   "descripcion": "Seagate SkyHawk es un disco rígido interno.\n\nUsa interfaz SATA y tiene formato de 3.5 pulgadas y gira a 5400 RPM.\n\nMarca Seagate\n\nModelo SkyHawk\n\nInterfaz SATA\n\nFactor de forma 3.5 pulgadas\n\nVelocidad 5400 RPM\n\nVariantes\n\n2 TB\n\n4 TB",
+   "caracteristicas": {
+    "Marca": "Seagate",
+    "Velocidad": "5400 RPM",
+    "Interfaz": "SATA",
+    "Factor de forma": "3.5 pulgadas",
+    "IVA": "10.5"
+   },
+   "precio_desde": 389500.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/155421/6131646_3.jpg?v=638013502584070000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/155422/6131646_4.jpg?v=638881952601930000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/155423/6131646_5.jpg?v=638881952602230000"
+   ],
+   "variantes": [
+    {
+     "sku": "6131646",
+     "opciones": {
+      "Capacidad": "2TB",
+      "stockensucursal": "0"
+     },
+     "precio": 389500.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 100,
+     "url": "https://www.diamondcomputacion.com.ar/disco-duro-seagate-skyhawk/p?skuId=9"
+    },
+    {
+     "sku": "4001440",
+     "opciones": {
+      "Capacidad": "4TB",
+      "stockensucursal": "0"
+     },
+     "precio": 412500.0,
+     "precio_anterior": null,
+     "disponible": false,
+     "preorden": false,
+     "stock": 0,
+     "url": "https://www.diamondcomputacion.com.ar/disco-duro-seagate-skyhawk/p?skuId=711"
+    }
+   ]
+  },
+  {
    "titulo": "Disco duro Western Digital Purple",
    "url": "https://www.diamondcomputacion.com.ar/disco-duro-western-digital-purple/p",
    "marca": "Western Digital",
@@ -67762,36 +67928,6 @@
      "preorden": false,
      "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/disco-duro-western-digital-purple/p?skuId=1472"
-    }
-   ]
-  },
-  {
-   "titulo": "Armado",
-   "url": "https://www.diamondcomputacion.com.ar/armado-2/p",
-   "marca": "DS",
-   "categorias": [
-    "Armado"
-   ],
-   "descripcion": "Armado de PC. Servicio de montaje para los componentes elegidos para el equipo.\n\nMarca DS",
-   "caracteristicas": {
-    "stockensucursal": "0"
-   },
-   "precio_desde": 30000.0,
-   "moneda": "ARS",
-   "disponible": false,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/168564/diamond-LOGO-2.png?v=639189656554670000"
-   ],
-   "variantes": [
-    {
-     "sku": "22222",
-     "opciones": {},
-     "precio": 30000.0,
-     "precio_anterior": null,
-     "disponible": false,
-     "preorden": false,
-     "stock": 0,
-     "url": "https://www.diamondcomputacion.com.ar/armado-2/p?skuId=3144"
     }
    ]
   }
