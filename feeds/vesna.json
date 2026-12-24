@@ -1,7 +1,7 @@
 {
  "tienda": "Vesna",
  "url": "https://vesna.com.ar",
- "generado": "2026-12-24T16:46:04+00:00",
+ "generado": "2026-12-24T22:13:21+00:00",
  "total": 248,
  "productos": [
   {
@@ -60,7 +60,6 @@
     {
      "sku": "S27CNNAV#MR#TU",
      "opciones": {
-      "Color": "MARRON",
       "Talle": "TALLE UNICO"
      },
      "precio": 65000.0,
@@ -73,7 +72,6 @@
     {
      "sku": "S27CNNAV#SU#TU",
      "opciones": {
-      "Color": "SUELA",
       "Talle": "TALLE UNICO"
      },
      "precio": 65000.0,
@@ -4422,6 +4420,7 @@
     {
      "sku": "S27CAZON#BE#L",
      "opciones": {
+      "Color": "BEIGE",
       "Talle": "L"
      },
      "precio": 175000.0,
@@ -4434,6 +4433,7 @@
     {
      "sku": "S27CAZON#BE#XL",
      "opciones": {
+      "Color": "BEIGE",
       "Talle": "XL"
      },
      "precio": 175000.0,
@@ -4446,6 +4446,7 @@
     {
      "sku": "S27CAZON#VI#L",
      "opciones": {
+      "Color": "VISON",
       "Talle": "L"
      },
      "precio": 175000.0,
@@ -4458,6 +4459,7 @@
     {
      "sku": "S27CAZON#VI#XL",
      "opciones": {
+      "Color": "VISON",
       "Talle": "XL"
      },
      "precio": 175000.0,
@@ -6942,7 +6944,6 @@
     {
      "sku": "S27CNLAR#NA#U",
      "opciones": {
-      "Color": "NATURAL",
       "Talle": "U"
      },
      "precio": 70000.0,
@@ -6955,7 +6956,6 @@
     {
      "sku": "S27CNLAR#SU#U",
      "opciones": {
-      "Color": "SUELA",
       "Talle": "U"
      },
      "precio": 70000.0,
@@ -9170,7 +9170,7 @@
     {
      "sku": "ZV167I##0",
      "opciones": {
-      "Color": "TALLE UNICO"
+      "Talle": "TALLE UNICO"
      },
      "precio": 229000.0,
      "precio_anterior": null,
@@ -12859,7 +12859,7 @@
     {
      "sku": "ZV167A##0",
      "opciones": {
-      "Talle": "TALLE UNICO"
+      "Color": "TALLE UNICO"
      },
      "precio": 229000.0,
      "precio_anterior": null,
@@ -13784,7 +13784,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 2,
+     "stock": 1,
      "url": "https://vesna.com.ar/productos/remera-eagly/?variant=1583353824"
     },
     {
@@ -16352,19 +16352,6 @@
      "preorden": false,
      "stock": 1,
      "url": "https://vesna.com.ar/productos/vestido-nayra-1lth0/?variant=1625058504"
-    },
-    {
-     "sku": "S27VENAY#CH#S",
-     "opciones": {
-      "Color": "CHOCOLATE",
-      "Talle": "S"
-     },
-     "precio": 240000.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://vesna.com.ar/productos/vestido-nayra-1lth0/?variant=1655301699"
     }
    ]
   },
@@ -16390,7 +16377,6 @@
     {
      "sku": "S27PADIX#CRU#L",
      "opciones": {
-      "Color": "CRUDO",
       "Talle": "L"
      },
      "precio": 190000.0,
@@ -16403,7 +16389,6 @@
     {
      "sku": "S27PADIX#CRU#M",
      "opciones": {
-      "Color": "CRUDO",
       "Talle": "M"
      },
      "precio": 190000.0,
@@ -16416,7 +16401,6 @@
     {
      "sku": "S27PADIX#CRU#S",
      "opciones": {
-      "Color": "CRUDO",
       "Talle": "S"
      },
      "precio": 190000.0,
@@ -16429,7 +16413,6 @@
     {
      "sku": "S27PADIX#NE#M",
      "opciones": {
-      "Color": "NEGRO",
       "Talle": "M"
      },
      "precio": 190000.0,
@@ -16442,7 +16425,6 @@
     {
      "sku": "S27PADIX#NE#S",
      "opciones": {
-      "Color": "NEGRO",
       "Talle": "S"
      },
      "precio": 190000.0,
@@ -16455,7 +16437,6 @@
     {
      "sku": "S27PADIX#NE#XL",
      "opciones": {
-      "Color": "NEGRO",
       "Talle": "XL"
      },
      "precio": 190000.0,
@@ -16730,7 +16711,7 @@
     {
      "sku": "ZV168F##0",
      "opciones": {
-      "Talle": "TALLE UNICO (0)"
+      "Color": "TALLE UNICO (0)"
      },
      "precio": 192000.0,
      "precio_anterior": null,
@@ -16742,7 +16723,7 @@
     {
      "sku": "ZV168F##TU",
      "opciones": {
-      "Talle": "TALLE UNICO (TU)"
+      "Color": "TALLE UNICO (TU)"
      },
      "precio": 192000.0,
      "precio_anterior": null,
@@ -16994,7 +16975,7 @@
     {
      "sku": "ZV163A##0",
      "opciones": {
-      "Color": "TALLE UNICO (0)"
+      "Talle": "TALLE UNICO (0)"
      },
      "precio": 280000.0,
      "precio_anterior": null,
@@ -17006,7 +16987,7 @@
     {
      "sku": "ZV163A##TU",
      "opciones": {
-      "Color": "TALLE UNICO (TU)"
+      "Talle": "TALLE UNICO (TU)"
      },
      "precio": 280000.0,
      "precio_anterior": null,
@@ -17641,6 +17622,7 @@
     {
      "sku": "S27ACTWI#VE#TU",
      "opciones": {
+      "Color": "VERDE",
       "Talle": "TALLE UNICO"
      },
      "precio": 30000.0,
@@ -17653,6 +17635,7 @@
     {
      "sku": "S27ACTWI#AZ#TU",
      "opciones": {
+      "Color": "AZUL",
       "Talle": "TALLE UNICO"
      },
      "precio": 30000.0,
@@ -19202,6 +19185,7 @@
     {
      "sku": "S27CRSED#CH#TU",
      "opciones": {
+      "Color": "CHOCOLATE",
       "Talle": "TALLE UNICO"
      },
      "precio": 240000.0,
