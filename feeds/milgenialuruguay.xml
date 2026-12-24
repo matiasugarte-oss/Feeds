@@ -5,6 +5,904 @@
     <link>https://milgenialuruguay.com</link>
     <description>Catalogo completo de productos</description>
     <item>
+      <g:id>2961-0</g:id>
+      <g:title>Tiras de Blanqueamiento Dental +V34 con PAP+ Luminex</g:title>
+      <g:description>/* ========================================
+
+LUMINEX | MILGENIAL | 2961-0
+
+======================================== */
+
+#mg-tiras-2961 {
+
+--green: #0D8B48;
+
+--ink: #222222;
+
+--muted: #626963;
+
+--line: #E5EAE6;
+
+--soft: #F6F8F6;
+
+--ease: cubic-bezier(.22,1,.36,1); width: 100%; max-width: 800px; margin: 0 auto; background: #fff; color: var(--ink); font-family: "Nunito", sans-serif; font-size: 16px; font-weight: 400; line-height: 1.55; text-align: left; isolation: isolate;
+
+-webkit-font-smoothing: antialiased;
+
+}
+
+#mg-tiras-2961,
+
+#mg-tiras-2961 h2,
+
+#mg-tiras-2961 h3,
+
+#mg-tiras-2961 p,
+
+#mg-tiras-2961 h2 { font-size: clamp(27px, 4vw, 36px); font-weight: 600; line-height: 1.15; letter-spacing: -.035em; text-transform: none; text-wrap: balance;
+
+#mg-tiras-2961 h3 { font-size: 17px; font-weight: 600; line-height: 1.35; letter-spacing: -.015em; text-transform: none;
+
+#mg-tiras-2961.mt-section +.mt-section { border-top: 1px solid var(--line);
+
+#mg-tiras-2961.mt-header p { max-width: 510px; margin: 12px auto 0; color: var(--muted); font-size: 16px; line-height: 1.55; text-wrap: pretty;
+
+INFORMACIÓN PRINCIPAL
+
+#mg-tiras-2961.mt-facts { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 8px; margin-top: 18px;
+
+#mg-tiras-2961.mt-facts span { display: inline-flex; justify-content: center; align-items: center; padding: 8px 13px; border: 1px solid var(--line); border-radius: 9px; background: var(--soft); color: var(--ink); font-size: 14px; font-weight: 600; line-height: 1.3; white-space: nowrap; transition transform.35s var(--ease), border-color.35s ease;
+
+VIDEO LUMINEX
+
+#mg-tiras-2961.mt-video { position: relative; width: 100%; max-width: 420px; margin: 22px auto 0; overflow: hidden; border-radius: 18px; background: #F3F0F6; isolation: isolate;
+
+#mg-tiras-2961.mt-video video { display: block; width: 100%; height: auto; max-width: 100%; aspect-ratio: 1; margin: 0; padding: 0; border: 0; border-radius: 0; object-fit: contain; background: #F3F0F6;
+
+#mg-tiras-2961.mt-formula { max-width: 510px; margin: 16px auto 0; color: var(--muted); font-size: 15px; line-height: 1.65; text-align: center;
+
+ANTES Y DESPUÉS
+
+#mg-tiras-2961.mt-slider {
+
+--position: 50%;
+
+--after-scale: 1.036;
+
+--after-y: 0%; position: relative; display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); width: 100%; overflow: hidden; border-radius: 20px; background: #F0EFED; isolation: isolate; user-select: none;
+
+-webkit-user-select: none;
+
+-webkit-tap-highlight-color: transparent;
+
+#mg-tiras-2961.mt-slider img { display: block!important; width: 100%!important; max-width: none!important; height: auto!important; margin: 0!important; padding: 0!important; border: 0!important; border-radius: 0!important; box-shadow: none!important; pointer-events: none;
+
+-webkit-user-drag: none;
+
+#mg-tiras-2961.mt-slider.is-ready { display: block; aspect-ratio: 1;
+
+#mg-tiras-2961.mt-slider.is-ready img { position: absolute; inset: 0; width: 100%!important; height: 100%!important; object-fit: cover; object-position: center;
+
+/* Ajuste de alineación de la segunda sonrisa */
+
+#mg-tiras-2961.mt-slider.is-ready.mt-after { z-index: 1; transform-origin: 50% 100%; transform translate3d(0,var(--after-y),0) scale(var(--after-scale));
+
+#mg-tiras-2961.mt-slider.is-ready.mt-before { z-index: 2; clip-path: inset(
+
+0 calc(100% - var(--position)) 0 0
+
+);
+
+-webkit-clip-path: inset(
+
+ETIQUETAS DEL COMPARADOR
+
+#mg-tiras-2961.mt-tag { position: absolute; top: 15px; z-index: 4; display: inline-flex; align-items: center; justify-content: center; padding: 7px 15px; border: 1px solid rgba(255,255,255,.45); border-radius: 100px; background: rgba(255,255,255,.92); backdrop-filter: blur(12px);
+
+-webkit-backdrop-filter: blur(12px); color: #222; font-size: 13px; font-weight: 600; line-height: 1.2; pointer-events: none; transition opacity.25s ease, transform.35s var(--ease);
+
+#mg-tiras-2961.hide-before.mt-tag-before { opacity: 0; transform: translateX(-8px);
+
+#mg-tiras-2961.hide-after.mt-tag-after { opacity: 0; transform: translateX(8px);
+
+DIVISOR INTERACTIVO
+
+#mg-tiras-2961.is-ready.mt-divider { position: absolute; display: block; top: 0; bottom: 0; left: var(--position); width: 2px; z-index: 5; background: #fff; transform: translateX(-50%); pointer-events: none; box-shadow: 0 0 5px rgba(0,0,0,.12);
+
+#mg-tiras-2961.mt-handle { position: absolute; top: 76%; left: 50%; display: flex; justify-content: center; align-items: center; width: 46px; height: 46px; border: 1px solid rgba(255,255,255,.7); border-radius: 50%; background: rgba(255,255,255,.97); box-shadow
+
+0 4px 18px rgba(0,0,0,.14),
+
+0 1px 4px rgba(0,0,0,.08); transform: translate(-50%,-50%); transition background.25s ease, box-shadow.3s ease, scale.3s var(--ease);
+
+#mg-tiras-2961.mt-handle svg { display: block; width: 23px; height: 23px; fill: none; stroke: #222; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; transition: stroke.25s ease;
+
+#mg-tiras-2961.is-dragging.mt-handle { background: var(--gr</g:description>
+      <g:link>https://milgenialuruguay.com/products/tiras-de-blanqueamiento-dental-con-pap-v34?variant=53039382364474</g:link>
+      <g:image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/Captura_de_pantalla_2026-12-18_a_la_s_18.48.13.png?v=1797630519</g:image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo4.avif?v=1797685812</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo2.avif?v=1797685812</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo3.avif?v=1797685812</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo1.avif?v=1797685812</g:additional_image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>1190.00 UYU</g:price>
+      <g:brand>MilGenial Uruguay</g:brand>
+      <g:gtin>634855417432</g:gtin>
+      <g:mpn>2961-0</g:mpn>
+      <g:condition>new</g:condition>
+      <g:product_type>Gravado Tasa Básica</g:product_type>
+      <g:color>var(--green)</g:color>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>@import url('https</g:attribute_name><g:attribute_value>//fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700&amp;display=swap')</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-tiras-2961 * { box-sizing</g:attribute_name><g:attribute_value>border-box</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-tiras-2961 figure { margin</g:attribute_name><g:attribute_value>0; padding: 0; color: inherit; font-family: inherit</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-tiras-2961.mt-section { padding</g:attribute_name><g:attribute_value>32px 24px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-tiras-2961.mt-header { max-width</g:attribute_name><g:attribute_value>600px; margin: 0 auto; text-align: center</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-tiras-2961.mt-green { color</g:attribute_name><g:attribute_value>var(--green)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>@media (hover</g:attribute_name><g:attribute_value>hover) {</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-tiras-2961.mt-facts span</g:attribute_name><g:attribute_value>hover { transform: translateY(-3px); border-color: #BDDCCB</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-tiras-2961.mt-formula strong { color</g:attribute_name><g:attribute_value>var(--ink); font-weight: 600</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-tiras-2961.mt-comparison { width</g:attribute_name><g:attribute_value>100%; max-width: 460px; margin: 22px auto 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-tiras-2961.mt-tag-before { left</g:attribute_name><g:attribute_value>15px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-tiras-2961.mt-tag-after { right</g:attribute_name><g:attribute_value>15px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-tiras-2961.mt-divider { display</g:attribute_name><g:attribute_value>none</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-tiras-2961.mt-slider</g:attribute_name><g:attribute_value>hover.mt-handle { box-shadow: 0 6px 24px rgba(0,0,0,.22)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-tiras-2961.mt-range { display</g:attribute_name><g:attribute_value>none</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-tiras-2961.mt-range</g:attribute_name><g:attribute_value>:-webkit-slider-thumb { appearance: none</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-tiras-2961.mt-instruction { display</g:attribute_name><g:attribute_value>none</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>0%,100% { transform</g:attribute_name><g:attribute_value>translateX(0)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>25% { transform</g:attribute_name><g:attribute_value>translateX(-4px)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>75% { transform</g:attribute_name><g:attribute_value>translateX(4px)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-tiras-2961.mt-steps { position</g:attribute_name><g:attribute_value>relative; max-width: 510px; margin: 24px auto 0; display: grid; gap: 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-tiras-2961.mt-step</g:attribute_name><g:attribute_value>last-child { padding-bottom: 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-tiras-2961.mt-step h3 { margin</g:attribute_name><g:attribute_value>1px 0 4px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-tiras-2961.mt-step p { color</g:attribute_name><g:attribute_value>var(--muted); font-size: 15px; line-height: 1.5; text-wrap: pretty</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-tiras-2961.mt-faq { max-width</g:attribute_name><g:attribute_value>560px; margin: 20px auto 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-tiras-2961.mt-faq details</g:attribute_name><g:attribute_value>first-child { border-top: 1px solid var(--line)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-tiras-2961.mt-faq summary</g:attribute_name><g:attribute_value>:-webkit-details-marker { display: none</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>@media (max-width</g:attribute_name><g:attribute_value>600px) {</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-tiras-2961 h2 { font-size</g:attribute_name><g:attribute_value>clamp(25px,6.8vw,30px); line-height: 1.16; letter-spacing: -.035em</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-tiras-2961 h3 { font-size</g:attribute_name><g:attribute_value>16px</g:attribute_value></g:product_detail>
+    </item>
+    <item>
+      <g:id>2960-0</g:id>
+      <g:title>Corrector de Color para los Dientes V34 Luminex</g:title>
+      <g:description>/* LUMINEX V34 | MILGENIAL | 2960-0 */
+
+#mg-v34-2960 {
+
+--green: #0D8B48;
+
+--ink: #222222;
+
+--muted: #626963;
+
+--line: #E5EAE6;
+
+--soft: #F5F8F6;
+
+--purple: #7950A8;
+
+--ease: cubic-bezier(.22,1,.36,1); width: 100%; max-width: 760px; margin: 0 auto; background: #fff; color: var(--ink); font-family: 'Nunito', sans-serif; font-size: 16px; font-weight: 400; line-height: 1.55; text-align: left; isolation: isolate;
+
+-webkit-font-smoothing: antialiased;
+
+}
+
+#mg-v34-2960,
+
+#mg-v34-2960 h2,
+
+#mg-v34-2960 h3,
+
+#mg-v34-2960 p,
+
+#mg-v34-2960 h2 { font-size: clamp(27px,4.5vw,36px); font-weight: 600; line-height: 1.15; letter-spacing: -.035em; text-transform: none; text-wrap: balance;
+
+#mg-v34-2960 h3 { font-size: 17px; font-weight: 600; line-height: 1.35; text-transform: none; letter-spacing: -.015em;
+
+#mg-v34-2960.v34-section +.v34-section { border-top: 1px solid var(--line);
+
+#mg-v34-2960.v34-header p { max-width: 490px; margin: 12px auto 0; color: var(--muted); font-size: 16px; line-height: 1.6; text-wrap: pretty;
+
+/* BENEFICIOS PRINCIPALES */
+
+#mg-v34-2960.v34-facts span { display: inline-flex; align-items: center; justify-content: center; padding: 7px 12px; border: 1px solid var(--line); border-radius: 8px; background: var(--soft); color: var(--ink); font-size: 13px; font-weight: 600; line-height: 1.4;
+
+/* VIDEO DEMOSTRATIVO CORREGIDO */
+
+#mg-v34-2960.v34-video { position: relative; width: 100%; max-width: 270px; margin: 22px auto 0; padding: 0; overflow: hidden; border: 0; border-radius: 18px; background: transparent!important; box-shadow: none; isolation: isolate;
+
+#mg-v34-2960.v34-video video { display: block!important; width: 100%!important; max-width: 100%!important; height: auto!important; max-height: none!important; aspect-ratio: 9 / 16; object-fit: cover; object-position: center; margin: 0!important; padding: 0!important; border: 0!important; border-radius: 18px!important; background: transparent!important; box-shadow: none!important; overflow: hidden;
+
+/* COMPARADOR INTERACTIVO */
+
+#mg-v34-2960.v34-slider {
+
+--position: 50%;
+
+--before-scale: 1.06;
+
+--before-x: 0%;
+
+--before-y: 0%;
+
+--after-scale: 1.17;
+
+--after-x: 0%;
+
+--after-y: 2%; position: relative; display: grid; grid-template-columns: 1fr 1fr; width: 100%; overflow: hidden; border-radius: 16px; background: #EEE; isolation: isolate; user-select: none;
+
+-webkit-user-select: none;
+
+-webkit-tap-highlight-color: transparent;
+
+#mg-v34-2960.v34-layer img { display: block!important; width: 100%!important; height: auto!important; max-width: none!important; margin: 0!important; padding: 0!important; border: 0!important; border-radius: 0!important; box-shadow: none!important; pointer-events: none;
+
+-webkit-user-drag: none;
+
+#mg-v34-2960.v34-slider.is-ready { display: block; aspect-ratio: 1;
+
+#mg-v34-2960.is-ready.v34-layer { position: absolute; inset: 0; width: 100%; height: 100%;
+
+#mg-v34-2960.is-ready.v34-layer img { position: absolute; inset: 0; width: 100%!important; height: 100%!important; object-fit: cover; object-position: center; transform-origin: center;
+
+#mg-v34-2960.is-ready.v34-after { z-index: 1;
+
+#mg-v34-2960.is-ready.v34-before { z-index: 2; clip-path: inset(
+
+0 calc(100% - var(--position)) 0 0
+
+);
+
+#mg-v34-2960.is-ready.v34-before img { transform translate3d( var(--before-x), var(--before-y),
+
+0
+
+) scale(var(--before-scale));
+
+#mg-v34-2960.is-ready.v34-after img { transform translate3d( var(--after-x), var(--after-y),
+
+) scale(var(--after-scale));
+
+/* ETIQUETAS DEL COMPARADOR */
+
+#mg-v34-2960.v34-tag { position: absolute; top: 13px; z-index: 4; display: inline-flex; align-items: center; justify-content: center; padding: 7px 14px; border-radius: 100px; background: rgba(255,255,255,.94); color: #222; font-size: 12px; font-weight: 600; line-height: 1.2; pointer-events: none; transition: opacity.2s ease;
+
+#mg-v34-2960.hide-before.v34-tag-before,
+
+#mg-v34-2960.hide-after.v34-tag-after { opacity: 0;
+
+/* DIVISOR INTERACTIVO */
+
+#mg-v34-2960.is-ready.v34-divider { position: absolute; display: block; top: 0; bottom: 0; left: var(--position); z-index: 5; width: 2px; background: #fff; transform: translateX(-50%); pointer-events: none; box-shadow: 0 0 5px rgba(0,0,0,.12);
+
+#mg-v34-2960.v34-handle { position: absolute; top: 78%; left: 50%; display: grid; place-items: center; width: 44px; height: 44px; border: 1px solid #fff; border-radius: 50%; background: #fff; box-shadow: 0 3px 14px rgba(0,0,0,.17); transform: translate(-50%,-50%); transition background.25s ease, box-shadow.3s ease;
+
+#mg-v34-2960.v34-handle svg { display: block; width: 22px; height: 22px; fill: none; stroke: #222; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round;
+
+#mg-v34-2960.is-dragging.v34-handle { background: var(--green); box-shadow: 0 4px 18px rgba(13,139,72,.25);
+
+#mg-v34-2960.is-dragging.v34-handle svg { stroke: #fff;
+
+/* CONTROL TÁCTIL */
+
+#mg-v34-2960.is-ready.v34-range { position: absolute!important; display: block!important; inset: 0!important; z-index: 10!impor</g:description>
+      <g:link>https://milgenialuruguay.com/products/caorrector-de-color-para-los-dientes-v34?variant=53039374467386</g:link>
+      <g:image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/luminex-v34-packshot.avif?v=1797691552</g:image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/obsessive-purple-v34-03-1x1.avif?v=1797691552</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/luminex-v34-comparativa.avif?v=1797691552</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/luminex-v34-gel.avif?v=1797691552</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/786d857d-85dc-4614-8c06-fb7aba0c796a.png?v=1797691552</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/obsessive-purple-v34-04-1x1.avif?v=1797691552</g:additional_image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>1190.00 UYU</g:price>
+      <g:brand>MilGenial Uruguay</g:brand>
+      <g:gtin>634855416954</g:gtin>
+      <g:mpn>2960-0</g:mpn>
+      <g:condition>new</g:condition>
+      <g:product_type>Gravado Tasa Básica</g:product_type>
+      <g:color>var(--green)</g:color>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>@import url('https</g:attribute_name><g:attribute_value>//fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700&amp;display=swap')</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-v34-2960 * { box-sizing</g:attribute_name><g:attribute_value>border-box</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-v34-2960 figure { margin</g:attribute_name><g:attribute_value>0; padding: 0; font-family: inherit; color: inherit</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-v34-2960.v34-green { color</g:attribute_name><g:attribute_value>var(--green)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-v34-2960.v34-section { padding</g:attribute_name><g:attribute_value>32px 24px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-v34-2960.v34-header { max-width</g:attribute_name><g:attribute_value>540px; margin: 0 auto; text-align: center</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-v34-2960.v34-facts { display</g:attribute_name><g:attribute_value>flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-top: 18px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-v34-2960.v34-comparison { width</g:attribute_name><g:attribute_value>100%; max-width: 440px; margin: 22px auto 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-v34-2960.v34-layer { position</g:attribute_name><g:attribute_value>relative; overflow: hidden</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-v34-2960.v34-tag-before { left</g:attribute_name><g:attribute_value>13px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-v34-2960.v34-tag-after { right</g:attribute_name><g:attribute_value>13px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-v34-2960.v34-divider { display</g:attribute_name><g:attribute_value>none</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-v34-2960.v34-range { display</g:attribute_name><g:attribute_value>none</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-v34-2960.v34-instruction { display</g:attribute_name><g:attribute_value>none</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-v34-2960.v34-yellow { background</g:attribute_name><g:attribute_value>#DCC77F; border: 1px solid #D3BC72</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-v34-2960.v34-purple { background</g:attribute_name><g:attribute_value>#7950A8; border: 1px solid #70469F</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-v34-2960.v34-neutral { background</g:attribute_name><g:attribute_value>#F5F3ED; border: 1px solid #DCDDD6</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>0%,100% { transform</g:attribute_name><g:attribute_value>scale(1)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>20% { transform</g:attribute_name><g:attribute_value>scale(1.09)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>40%,80% { transform</g:attribute_name><g:attribute_value>scale(1)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>0%,20%,100% { transform</g:attribute_name><g:attribute_value>scale(1)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>40% { transform</g:attribute_name><g:attribute_value>scale(1.09)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>60%,80% { transform</g:attribute_name><g:attribute_value>scale(1)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>0%,20% { background</g:attribute_name><g:attribute_value>#DCC77F; transform: scale(1)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>45% { background</g:attribute_name><g:attribute_value>#B7A4B7; transform: scale(.96)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>70%,100% { background</g:attribute_name><g:attribute_value>#F5F3ED; transform: scale(1)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-v34-2960.v34-steps { display</g:attribute_name><g:attribute_value>grid; max-width: 480px; margin: 24px auto 0; gap: 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-v34-2960.v34-step</g:attribute_name><g:attribute_value>last-child { padding-bottom: 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-v34-2960.v34-step h3 { margin</g:attribute_name><g:attribute_value>0 0 4px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-v34-2960.v34-step p { color</g:attribute_name><g:attribute_value>var(--muted); font-size: 15px; line-height: 1.5</g:attribute_value></g:product_detail>
+    </item>
+    <item>
+      <g:id>2959-0</g:id>
+      <g:title>Tiras de Blanqueamiento Dental con PAP+ Luminex</g:title>
+      <g:description>#mg-pap-2959 {
+
+--green: #0D8B48;
+
+--ink: #222222;
+
+--muted: #686E69;
+
+--line: #E5EAE6;
+
+--soft: #F5F8F6;
+
+--ease: cubic-bezier(.22,1,.36,1); width: 100%; max-width: 760px; margin: 0 auto; background: #FFFFFF; color: var(--ink); font-family: 'Nunito', sans-serif; font-size: 16px; font-weight: 400; line-height: 1.55; text-align: left; isolation: isolate;
+
+-webkit-font-smoothing: antialiased;
+
+}
+
+#mg-pap-2959,
+
+#mg-pap-2959 h2,
+
+#mg-pap-2959 h3,
+
+#mg-pap-2959 p,
+
+#mg-pap-2959 h2 { font-size: clamp(27px, 4.5vw, 36px); font-weight: 600; line-height: 1.18; letter-spacing: -.035em; text-wrap: balance;
+
+#mg-pap-2959.pap-section +.pap-section { border-top: 1px solid var(--line);
+
+#mg-pap-2959.pap-header p { max-width: 470px; margin: 12px auto 0; color: var(--muted); font-size: 15px; line-height: 1.65; text-wrap: pretty;
+
+#mg-pap-2959.pap-eyebrow { display: block; margin-bottom: 10px; color: var(--green); font-size: 10px; font-weight: 700; letter-spacing:.14em; text-transform: uppercase;
+
+#mg-pap-2959.pap-caption { max-width: 520px; margin: 14px auto 0; color: var(--muted); font-size: 11px; line-height: 1.5; text-align: center;
+
+/* ========================================
+
+PRESENTACIÓN
+
+======================================== */
+
+#mg-pap-2959.pap-facts { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); max-width: 480px; margin: 24px auto 0; padding: 18px 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line);
+
+#mg-pap-2959.pap-fact +.pap-fact { border-left: 1px solid var(--line);
+
+#mg-pap-2959.pap-fact strong { display: block; color: var(--green); font-size: clamp(24px,5vw,32px); font-weight: 600; line-height: 1.1; letter-spacing: -.04em;
+
+EVOLUCIÓN PROGRESIVA
+
+#mg-pap-2959.pap-evolution-photo { position: relative; overflow: hidden; border-radius: 14px; isolation: isolate;
+
+#mg-pap-2959.pap-evolution-photo img { display: block!important; width: 100%!important; max-width: none!important; height: auto!important; margin: 0!important; padding: 0!important; border: 0!important; border-radius: 0!important; box-shadow: none!important;
+
+#mg-pap-2959.pap-photo-divider { position: absolute; top: 0; bottom: 0; width: 1px; background: rgba(255,255,255,.85); pointer-events: none;
+
+#mg-pap-2959.pap-photo-divider.first { left: 33.333%;
+
+#mg-pap-2959.pap-photo-divider.second { left: 66.666%;
+
+#mg-pap-2959.pap-evolution-track { position: relative; display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); align-items: center; height: 20px; margin-top: 16px;
+
+#mg-pap-2959.pap-evolution-line { position: absolute; top: 50%; left: 16.666%; right: 16.666%; height: 2px; overflow: hidden; border-radius: 4px; background: #E0E9E2; transform: translateY(-50%);
+
+#mg-pap-2959.pap-evolution-fill { display: block; width: 100%; height: 100%; background: var(--green); transform-origin: left center;
+
+#mg-pap-2959.pap-evolution-dot { position: relative; z-index: 1; justify-self: center; width: 10px; height: 10px; border: 2px solid var(--green); border-radius: 50%; background: #FFFFFF;
+
+#mg-pap-2959.pap-evolution-labels { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 6px; margin-top: 8px;
+
+#mg-pap-2959.pap-evolution-label { min-width: 0; text-align: center;
+
+#mg-pap-2959.pap-evolution-label strong { display: block; font-size: 14px; font-weight: 600; line-height: 1.35;
+
+#mg-pap-2959.pap-evolution-label small { display: block; margin-top: 4px; color: var(--muted); font-size: 11px; line-height: 1.4;
+
+#mg-pap-2959.pap-evolution.is-visible
+
+BENEFICIOS
+
+#mg-pap-2959.pap-benefit { display: grid; grid-template-columns: 38px minmax(0,1fr); align-items: center; gap: 13px; padding: 14px; border: 1px solid var(--line); border-radius: 12px; background: #FFFFFF;
+
+#mg-pap-2959.pap-icon { display: grid; place-items: center; width: 38px; height: 38px; border-radius: 10px; background: #EDF6F0; color: var(--green);
+
+#mg-pap-2959.pap-icon svg { display: block; width: 21px; height: 21px; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round;
+
+IMAGEN DEMOSTRATIVA CON DATOS FLOTANTES
+
+#mg-pap-2959.pap-use-visual { position: relative; width: 100%; max-width: 460px; margin: 24px auto 0; overflow: hidden; border-radius: 18px; isolation: isolate; background: #F5F5F5;
+
+#mg-pap-2959.pap-use-visual &gt; img { display: block!important; width: 100%!important; max-width: none!important; height: auto!important; margin: 0!important; padding: 0!important; border: 0!important; border-radius: 0!important; box-shadow: none!important;
+
+/* Datos sobre la fotografía */
+
+#mg-pap-2959.pap-floating-data { position: absolute; z-index: 2; display: flex; align-items: center; gap: 10px; max-width: calc(100% - 28px); padding: 12px 15px; border: 1px solid rgba(255,255,255,.8); border-radius: 13px; background: rgba(255,255,255,.94); box-shadow: 0 5px 24px rgba(0,0,0,.10); backdrop-filter: blur(12px);
+
+-webkit-backdrop-filter: blur(12px);
+
+#mg-pap-2959.pap-floating-treatment { bottom: 5%; right: 4%;
+
+#</g:description>
+      <g:link>https://milgenialuruguay.com/products/tiras-de-blanqueamiento-dental-con-pap?variant=53039345959226</g:link>
+      <g:image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/PAP.png?v=1797694672</g:image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/luminex-tiras-pap-sonrisa.avif?v=1797694672</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/luminex-tiras-pap-tira.avif?v=1797694672</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/luminex-tiras-aplicacion_7a7bbeaf-dec8-4bd1-8ae3-911c03823a85.avif?v=1797694672</g:additional_image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>1190.00 UYU</g:price>
+      <g:brand>MilGenial Uruguay</g:brand>
+      <g:gtin>634855417937</g:gtin>
+      <g:mpn>2959-0</g:mpn>
+      <g:condition>new</g:condition>
+      <g:product_type>Gravado Tasa Básica</g:product_type>
+      <g:color>var(--green)</g:color>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>@import url('https</g:attribute_name><g:attribute_value>//fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700&amp;display=swap')</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-pap-2959 * { box-sizing</g:attribute_name><g:attribute_value>border-box</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-pap-2959 figure { margin</g:attribute_name><g:attribute_value>0; padding: 0; font-family: inherit; color: inherit; text-transform: none</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-pap-2959 h3 { font-size</g:attribute_name><g:attribute_value>16px; font-weight: 600; line-height: 1.4</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-pap-2959.pap-green { color</g:attribute_name><g:attribute_value>var(--green)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-pap-2959.pap-section { padding</g:attribute_name><g:attribute_value>38px 24px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-pap-2959.pap-header { max-width</g:attribute_name><g:attribute_value>530px; margin: 0 auto; text-align: center</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-pap-2959.pap-hero { padding-top</g:attribute_name><g:attribute_value>24px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-pap-2959.pap-fact { min-width</g:attribute_name><g:attribute_value>0; padding: 0 8px; text-align: center</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-pap-2959.pap-fact span { display</g:attribute_name><g:attribute_value>block; margin-top: 6px; color: var(--muted); font-size: 12px; line-height: 1.4</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-pap-2959.pap-evolution { max-width</g:attribute_name><g:attribute_value>650px; margin: 24px auto 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-pap-2959.pap-evolution-dot</g:attribute_name><g:attribute_value>last-child { background: var(--green); box-shadow: 0 0 0 4px #E5F2E9</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-pap-2959.pap-evolution-label</g:attribute_name><g:attribute_value>last-child strong { color: var(--green)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.pap-evolution-fill { animation</g:attribute_name><g:attribute_value>mgPapLine 2s var(--ease) both</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.pap-evolution-label { animation</g:attribute_name><g:attribute_value>mgPapRise.7s var(--ease) both; animation-delay: calc(var(--i) *.65s)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.pap-evolution-dot { animation</g:attribute_name><g:attribute_value>mgPapDot.6s var(--ease) both; animation-delay: calc(var(--i) *.65s)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-pap-2959.pap-benefits { display</g:attribute_name><g:attribute_value>grid; max-width: 500px; margin: 22px auto 0; gap: 10px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-pap-2959.pap-benefit p { margin-top</g:attribute_name><g:attribute_value>3px; color: var(--muted); font-size: 13px; line-height: 1.5</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-pap-2959.pap-floating-time { top</g:attribute_name><g:attribute_value>5%; left: 4%</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-pap-2959.pap-clock-track { stroke</g:attribute_name><g:attribute_value>#DCEBE1; stroke-width: 2.5</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.pap-floating-time { animation</g:attribute_name><g:attribute_value>mgPapFloatLeft.85s var(--ease) both</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.pap-floating-treatment { animation</g:attribute_name><g:attribute_value>mgPapFloatRight.85s.45s var(--ease) both</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.pap-clock-ring { animation</g:attribute_name><g:attribute_value>mgPapClock 1.8s.4s var(--ease) both</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-pap-2959.pap-steps { position</g:attribute_name><g:attribute_value>relative; display: grid; max-width: 460px; margin: 28px auto 0; gap: 21px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-pap-2959.pap-step p { margin-top</g:attribute_name><g:attribute_value>3px; color: var(--muted); font-size: 13px; line-height: 1.55</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.pap-steps-line span { animation</g:attribute_name><g:attribute_value>mgPapVertical 1.8s var(--ease) both</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.pap-step-content { animation</g:attribute_name><g:attribute_value>mgPapStep.65s var(--ease) both; animation-delay: calc(var(--i) *.25s)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-pap-2959.pap-progress-label</g:attribute_name><g:attribute_value>nth-child(2) { text-align: center</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-pap-2959.pap-faq { max-width</g:attribute_name><g:attribute_value>540px; margin: 22px auto 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-pap-2959.pap-faq details</g:attribute_name><g:attribute_value>first-child { border-top: 1px solid var(--line)</g:attribute_value></g:product_detail>
+    </item>
+    <item>
+      <g:id>3603-0</g:id>
+      <g:title>Picantemas +16 Chau Pantallas</g:title>
+      <g:description>@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600&amp;family=Nunito:wght@400;500;600;700;800&amp;display=swap');
+
+.mg-picantemas {
+
+--mg-green: #0D8B48;
+
+--mg-dark: #222222;
+
+--mg-muted: #626262;
+
+--mg-soft: #F5F6F5;
+
+--mg-border: #E4E7E4;
+
+--mg-orange: #C76B20;
+
+--mg-red: #BF3838; width: 100%; max-width: 800px; margin: 0 auto; font-family: 'Nunito', sans-serif; font-size: 16px; line-height: 1.6; color: var(--mg-dark);
+
+}
+
+.mg-picantemas *,
+
+.mg-picantemas h2,
+
+.mg-picantemas h3 { font-family: 'Fredoka', sans-serif; font-weight: 500; line-height: 1.2; letter-spacing: -0.02em; color: var(--mg-dark); margin: 0;
+
+.mg-picantemas svg { display: block; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round;
+
+/* =========================================
+
+PRESENTACIÓN
+
+========================================= */
+
+.mg-picantemas.mg-eyebrow { display: inline-block; margin-bottom: 12px; font-size: 11px; font-weight: 800; letter-spacing: 1.4px; text-transform: uppercase; color: var(--mg-green);
+
+.mg-picantemas.mg-info-item { display: inline-flex; align-items: center; gap: 6px; padding: 7px 12px; border: 1px solid var(--mg-border); border-radius: 50px; font-size: 13px; font-weight: 700;
+
+MODALIDADES DE JUEGO
+
+.mg-picantemas.mg-modes { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin-top: 22px;
+
+.mg-picantemas.mg-mode { position: relative; display: flex; flex-direction: column; align-items: flex-start; padding: 22px; border: 1px solid var(--mg-border); border-radius: 16px; overflow: hidden;
+
+.mg-picantemas.mg-mode--orange { background: #FFF6ED; border-color: #EFD8C2;
+
+--mode-color: var(--mg-orange);
+
+--mode-icon-bg: #F9E5D2;
+
+--mode-color: var(--mg-red);
+
+--mode-icon-bg: #F7DDDD;
+
+.mg-picantemas.mg-mode-icon { display: grid; place-items: center; width: 44px; height: 44px; margin-bottom: 14px; border-radius: 12px; background: var(--mode-icon-bg); color: var(--mode-color);
+
+.mg-picantemas.mg-mode h3 { margin-bottom: 8px; font-size: clamp(20px, 3vw, 25px); font-weight: 500; color: var(--mode-color);
+
+.mg-picantemas.mg-intensity span { width: 22px; height: 5px; border-radius: 4px; background: var(--mode-color); opacity: 0.18;
+
+.mg-picantemas.mg-intensity span.mg-active { opacity: 1;
+
+EXPERIENCIA
+
+.mg-picantemas.mg-experience { text-align: center;
+
+.mg-picantemas.mg-experience p { max-width: 580px; margin-inline: auto;
+
+.mg-picantemas.mg-benefits { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; margin-top: 22px;
+
+.mg-picantemas.mg-benefit { display: flex; flex-direction: column; align-items: center; justify-content: flex-start; gap: 10px; padding: 20px 12px; background: #FFFFFF; border: 1px solid var(--mg-border); border-radius: 14px;
+
+.mg-picantemas.mg-benefit-icon { display: grid; place-items: center; width: 40px; height: 40px; border-radius: 11px; background: #EAF5EE; color: var(--mg-green);
+
+.mg-picantemas.mg-benefit-icon svg { width: 23px; height: 23px;
+
+.mg-picantemas.mg-specs-section { padding-top: 24px;
+
+.mg-picantemas.mg-spec { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: start; gap: 14px; padding: 12px 0; border-bottom: 1px solid var(--mg-border); font-size: 14px;
+
+ANIMACIONES
+
+.mg-picantemas.mg-animated.mg-reveal { opacity: 0; transform: translateY(12px); transition opacity 450ms ease, transform 450ms ease;
+
+.mg-picantemas.mg-animated.mg-reveal.mg-visible { opacity: 1; transform: translateY(0);
+
+.mg-picantemas.mg-benefit { transition transform 200ms ease, border-color 200ms ease;
+
+RESPONSIVE
+
+.mg-picantemas.mg-modes { grid-template-columns: 1fr;
+
+.mg-picantemas.mg-benefits { grid-template-columns: 1fr;
+
+.mg-picantemas.mg-benefit { flex-direction: row; justify-content: flex-start; text-align: left; padding: 12px;
+
+.mg-picantemas.mg-benefit-icon { flex-shrink: 0;
+
+.mg-picantemas.mg-animated.mg-reveal { opacity: 1; transform: none;
+
+Picantemas · Chau Pantallas
+
+¿Qué tanto conocés realmente a tus amigos?
+
+Descubrí respuestas inesperadas, opiniones y confesiones con Picantemas. Un juego de preguntas que transforma cualquier juntada en una conversación llena de risas y picardía.
+
++16 años
+
+2 o más jugadores
+
+Vos elegís qué tan picante se pone
+
+Dos niveles de intensidad para adaptar la conversación a la confianza del grupo.
+
+Cartas naranjas
+
+Empezá con preguntas más tranquilas, rompé el hielo y entrá en confianza con tus amigos.
+
+Cartas rojas
+
+Subí la intensidad con esas preguntas que normalmente nadie se anima a hacer.
+
+Sacá una carta, leé la pregunta en voz alta y dejá que empiece la conversación.
+
+Lo que pasa en la mesa, queda en la mesa
+
+Una forma diferente de disfrutar tus previas, descubrir nuevas facetas de tus amigos y compartir momentos sin estar pendiente del celular.
+
+Rompé el hielo
+
+Respuestas inesperadas
+
+Momentos sin pantallas
+
+Marca
+
+Chau Pantallas
+
+Modelo
+
+Picantemas
+
+Edad recomendada
+
+Jugadores
+
+2 o más
+
+Idioma
+
+Español
+
+Modalidades
+
+Dos nive</g:description>
+      <g:link>https://milgenialuruguay.com/products/picantemas-16-chau-pantallas?variant=68455173783866</g:link>
+      <g:image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/portada_a45edbb5-7fad-4ba1-bde3-5990364a11be.png?v=1798114382</g:image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo1_30fa935b-93a1-49a7-b6fd-23909eeb5d70.png?v=1798114677</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo3_c3f00d09-422f-430d-b484-1815238ad7a5.png?v=1798114831</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo4_3cd04ac0-db8d-4088-8f4b-5d8b81b997a6.png?v=1798115169</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo2_e87f3462-1e31-4c82-8fa2-f2233b8c9296.png?v=1798114708</g:additional_image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>720.00 UYU</g:price>
+      <g:brand>MilGenial Uruguay</g:brand>
+      <g:gtin>7730992131507</g:gtin>
+      <g:mpn>3603-0</g:mpn>
+      <g:condition>new</g:condition>
+      <g:color>var(--mg-green)</g:color>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-picantemas *</g:attribute_name><g:attribute_value>:before</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-picantemas h2 { font-size</g:attribute_name><g:attribute_value>clamp(26px, 4vw, 34px); margin-bottom: 14px; text-wrap: balance</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-picantemas h3 { font-size</g:attribute_name><g:attribute_value>21px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-picantemas p { margin</g:attribute_name><g:attribute_value>0; font-size: 16px; color: var(--mg-muted)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-picantemas.mg-accent { color</g:attribute_name><g:attribute_value>var(--mg-green)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-picantemas.mg-section { padding</g:attribute_name><g:attribute_value>32px 16px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-picantemas.mg-center { text-align</g:attribute_name><g:attribute_value>center</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-picantemas.mg-intro { max-width</g:attribute_name><g:attribute_value>580px; margin-inline: auto</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-picantemas.mg-hero { padding</g:attribute_name><g:attribute_value>38px 16px 32px; text-align: center</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-picantemas.mg-hero h2 { max-width</g:attribute_name><g:attribute_value>620px; margin: 0 auto 14px; font-size: clamp(32px, 5vw, 42px)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-picantemas.mg-hero p { max-width</g:attribute_name><g:attribute_value>580px; margin-inline: auto</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-picantemas.mg-info { display</g:attribute_name><g:attribute_value>flex; justify-content: center; flex-wrap: wrap; gap: 8px; margin-top: 20px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-picantemas.mg-info-item svg { width</g:attribute_name><g:attribute_value>17px; height: 17px; color: var(--mg-green)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-picantemas.mg-game { background</g:attribute_name><g:attribute_value>var(--mg-soft); border-radius: 20px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-picantemas.mg-mode--red { background</g:attribute_name><g:attribute_value>#FFF1F1; border-color: #EBCBCB</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-picantemas.mg-mode-icon svg { width</g:attribute_name><g:attribute_value>25px; height: 25px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-picantemas.mg-mode p { font-size</g:attribute_name><g:attribute_value>15px; line-height: 1.55</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-picantemas.mg-intensity { display</g:attribute_name><g:attribute_value>flex; align-items: center; gap: 5px; margin-bottom: 12px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-picantemas.mg-game-note { max-width</g:attribute_name><g:attribute_value>540px; margin: 20px auto 0; text-align: center; font-size: 14px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-picantemas.mg-benefit h3 { font-size</g:attribute_name><g:attribute_value>clamp(17px, 2.5vw, 21px); line-height: 1.3</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-picantemas.mg-specs { margin</g:attribute_name><g:attribute_value>18px 0 0; border-top: 1px solid var(--mg-border)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-picantemas.mg-spec dt { color</g:attribute_name><g:attribute_value>var(--mg-muted)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-picantemas.mg-spec dd { margin</g:attribute_name><g:attribute_value>0; font-weight: 700; text-align: right; overflow-wrap: anywhere</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>@media (hover</g:attribute_name><g:attribute_value>hover) and (pointer: fine) {</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-picantemas.mg-benefit</g:attribute_name><g:attribute_value>hover { transform: translateY(-3px); border-color: #A8D2B7</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>@media (max-width</g:attribute_name><g:attribute_value>600px) {</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-picantemas.mg-hero h2 { font-size</g:attribute_name><g:attribute_value>32px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-picantemas p { font-size</g:attribute_name><g:attribute_value>15px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-picantemas.mg-modes { gap</g:attribute_name><g:attribute_value>10px; margin-top: 18px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-picantemas.mg-mode { padding</g:attribute_name><g:attribute_value>16px 12px</g:attribute_value></g:product_detail>
+    </item>
+    <item>
+      <g:id>3602-0</g:id>
+      <g:title>A Cara de Perro +16 Chau Pantallas</g:title>
+      <g:description>@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600&amp;family=Nunito:wght@400;500;600;700;800&amp;display=swap');
+
+.mg-acdp {
+
+--mg-green: #0D8B48;
+
+--mg-dark: #222222;
+
+--mg-muted: #626262;
+
+--mg-soft: #F5F6F5;
+
+--mg-border: #E4E7E4; width: 100%; max-width: 800px; margin: 0 auto; font-family: 'Nunito', sans-serif; font-size: 16px; line-height: 1.6; color: var(--mg-dark);
+
+}
+
+.mg-acdp *,
+
+.mg-acdp h2,
+
+.mg-acdp h3 { font-family: 'Fredoka', sans-serif; font-weight: 500; line-height: 1.2; letter-spacing: -0.02em; color: var(--mg-dark); margin: 0;
+
+/* PRESENTACIÓN */
+
+.mg-acdp.mg-eyebrow { display: inline-block; margin-bottom: 12px; font-size: 11px; font-weight: 800; letter-spacing: 1.4px; text-transform: uppercase; color: var(--mg-green);
+
+.mg-acdp.mg-info-item { display: inline-flex; align-items: center; gap: 6px; padding: 7px 12px; border: 1px solid var(--mg-border); border-radius: 50px; font-size: 13px; font-weight: 700;
+
+/* ICONOS */
+
+.mg-acdp svg { display: block; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round;
+
+/* CÓMO SE JUEGA */
+
+.mg-acdp.mg-modes { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin-top: 22px;
+
+.mg-acdp.mg-mode { padding: 22px; background: #FFFFFF; border: 1px solid var(--mg-border); border-radius: 16px;
+
+.mg-acdp.mg-mode-icon { display: grid; place-items: center; width: 42px; height: 42px; margin-bottom: 14px; border-radius: 11px; background: var(--mg-soft); color: var(--mg-dark);
+
+.mg-acdp.mg-mode--group.mg-mode-icon { background: #DDEFE3; color: var(--mg-green);
+
+.mg-acdp.mg-winner { display: flex; justify-content: center; align-items: center; gap: 10px; max-width: 550px; margin: 22px auto 0; text-align: left;
+
+/* EJEMPLOS DE DESAFÍOS */
+
+.mg-acdp.mg-challenges { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; margin-top: 22px;
+
+.mg-acdp.mg-challenge { display: flex; flex-direction: column; align-items: flex-start; gap: 12px; padding: 18px; background: #FFFFFF; border: 1px solid var(--mg-border); border-radius: 14px; transition transform 200ms ease, border-color 200ms ease;
+
+.mg-acdp.mg-challenge-icon { display: grid; place-items: center; width: 36px; height: 36px; border-radius: 10px; background: #EAF5EE; color: var(--mg-green);
+
+.mg-acdp.mg-challenge-icon--red { background: #FBEDED;
+
+/* CARACTERÍSTICAS */
+
+.mg-acdp.mg-spec { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 14px; align-items: start; padding: 12px 0; border-bottom: 1px solid var(--mg-border); font-size: 14px;
+
+/* ANIMACIONES */
+
+.mg-acdp.mg-animated.mg-reveal { opacity: 0; transform: translateY(12px); transition opacity 450ms ease, transform 450ms ease;
+
+.mg-acdp.mg-animated.mg-reveal.mg-visible { opacity: 1; transform: translateY(0);
+
+/* RESPONSIVE */
+
+.mg-acdp.mg-modes,
+
+.mg-acdp.mg-challenges { grid-template-columns: 1fr;
+
+A Cara de Perro · Chau Pantallas
+
+¡Pensá rápido, actuá primero y ganá!
+
+Desafiá a tus amigos con pruebas de velocidad e ingenio que convertirán cualquier juntada en una competencia llena de risas.
+
++16 años
+
+2 o más jugadores
+
+¿Cómo se juega?
+
+Sacá una carta, leé la consigna en voz alta y descubrí quién tiene que cumplir el desafío.
+
+SOLO
+
+Cumplí el desafío individual y quedate con la carta.
+
+TODOS JUEGAN
+
+Competí contra tus amigos.
+
+El primero en completar el desafío se queda con la carta.
+
+Al terminar el mazo, quien tenga más cartas gana la partida.
+
+¿Te animás al desafío?
+
+Nunca sabés qué te va a tocar.
+
+Estos son algunos de los desafíos que podés encontrar durante la partida.
+
+Encontrá y traé algo verde
+
+Tocá algo rojo con la nariz
+
+Sé el primero en sentarte en el piso
+
+Traé un objeto que no te pertenezca
+
+Marca
+
+Chau Pantallas
+
+Modelo
+
+A Cara de Perro
+
+Edad recomendada
+
+Jugadores
+
+2 o más
+
+Idioma
+
+Español
+
+Material de las cartas
+
+Cartón
+
+Contenido
+
+Mazo de cartas y caja
+
+(() =&gt; {
+
+'use strict'; const roots = document.querySelectorAll(
+
+); roots.forEach((root) =&gt; { root.setAttribute('data-mg-ready', 'true'); const reducedMotion = window.matchMedia(
+
+).matches; if ( reducedMotion ||
+
+!('IntersectionObserver' in window)
+
+) { return;
+
+} const elements = root.querySelectorAll('.mg-reveal'); const observer = new IntersectionObserver(
+
+(entries) =&gt; { entries.forEach((entry) =&gt; { if (!entry.isIntersecting) return; entry.target.classList.add('mg-visible'); observer.unobserve(entry.target);
+
+});
+
+},
+
+); root.classList.add('mg-animated'); elements.forEach((element) =&gt; { const rect = element.getBoundingClientRect(); if ( rect.top 0
+
+) { element.classList.add('mg-visible');
+
+} else { observer.observe(element);
+
+})();
+
+Características:
+- .mg-acdp *: :before
+- .mg-acdp h2 { font-size: clamp(26px, 4vw, 34px); margin-bottom: 14px; text-wrap: balance
+- .mg-acdp h3 { font-size: 21px
+- .mg-acdp p { margin: 0; font-size: 16px; color: var(--mg-muted)
+- .mg-acdp.mg-accent { color: var(--mg-green)
+- .mg-acdp.mg-section { padding: 32px 16px
+- .mg-acdp.mg-cent</g:description>
+      <g:link>https://milgenialuruguay.com/products/a-cara-de-perro-16-chau-pantallas?variant=68455061717306</g:link>
+      <g:image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/portadaCara.png?v=1798113647</g:image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo3_186ad2f7-2157-47ed-a8a8-2681ba48c19c.png?v=1798113639</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo4_ebdfbf40-c891-4f8c-a77b-fa4a4aa3be1c.png?v=1798113813</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo1_1172dd25-71ec-46d2-aa2f-8776392db318.png?v=1798113849</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo2_3b2c0361-3b47-4d60-b2b7-f17d4bd1951b.png?v=1798113639</g:additional_image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>720.00 UYU</g:price>
+      <g:brand>MilGenial Uruguay</g:brand>
+      <g:gtin>7730992131361</g:gtin>
+      <g:mpn>3602-0</g:mpn>
+      <g:condition>new</g:condition>
+      <g:color>var(--mg-green)</g:color>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-acdp *</g:attribute_name><g:attribute_value>:before</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-acdp h2 { font-size</g:attribute_name><g:attribute_value>clamp(26px, 4vw, 34px); margin-bottom: 14px; text-wrap: balance</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-acdp h3 { font-size</g:attribute_name><g:attribute_value>21px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-acdp p { margin</g:attribute_name><g:attribute_value>0; font-size: 16px; color: var(--mg-muted)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-acdp.mg-accent { color</g:attribute_name><g:attribute_value>var(--mg-green)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-acdp.mg-section { padding</g:attribute_name><g:attribute_value>32px 16px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-acdp.mg-center { text-align</g:attribute_name><g:attribute_value>center</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-acdp.mg-intro { max-width</g:attribute_name><g:attribute_value>580px; margin-inline: auto</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-acdp.mg-hero { padding</g:attribute_name><g:attribute_value>38px 16px 32px; text-align: center</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-acdp.mg-hero h2 { max-width</g:attribute_name><g:attribute_value>620px; margin: 0 auto 14px; font-size: clamp(32px, 5vw, 42px)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-acdp.mg-hero p { max-width</g:attribute_name><g:attribute_value>580px; margin-inline: auto</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-acdp.mg-info { display</g:attribute_name><g:attribute_value>flex; justify-content: center; flex-wrap: wrap; gap: 8px; margin-top: 20px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-acdp.mg-info-item svg { width</g:attribute_name><g:attribute_value>17px; height: 17px; color: var(--mg-green)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-acdp.mg-game { background</g:attribute_name><g:attribute_value>var(--mg-soft); border-radius: 20px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-acdp.mg-mode--group { background</g:attribute_name><g:attribute_value>#EFF7F2; border-color: #BFDCC9</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-acdp.mg-mode-icon svg { width</g:attribute_name><g:attribute_value>23px; height: 23px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-acdp.mg-mode h3 { margin-bottom</g:attribute_name><g:attribute_value>8px; font-size: clamp(20px, 3vw, 25px); font-weight: 600</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-acdp.mg-mode--group h3 { color</g:attribute_name><g:attribute_value>var(--mg-green)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-acdp.mg-mode p { font-size</g:attribute_name><g:attribute_value>15px; line-height: 1.55</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-acdp.mg-winner svg { width</g:attribute_name><g:attribute_value>26px; height: 26px; flex-shrink: 0; color: var(--mg-green)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-acdp.mg-winner p { font-size</g:attribute_name><g:attribute_value>14px; font-weight: 700; color: var(--mg-dark)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-acdp.mg-challenge-icon svg { width</g:attribute_name><g:attribute_value>21px; height: 21px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-acdp.mg-challenge h3 { font-size</g:attribute_name><g:attribute_value>clamp(17px, 2.5vw, 21px); line-height: 1.3</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-acdp.mg-dot { display</g:attribute_name><g:attribute_value>block; width: 17px; height: 17px; border-radius: 50%</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-acdp.mg-dot--green { background</g:attribute_name><g:attribute_value>var(--mg-green)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-acdp.mg-dot--red { background</g:attribute_name><g:attribute_value>#C74747</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-acdp.mg-specs-section { padding-top</g:attribute_name><g:attribute_value>24px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-acdp.mg-specs { margin</g:attribute_name><g:attribute_value>18px 0 0; border-top: 1px solid var(--mg-border)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-acdp.mg-spec dt { color</g:attribute_name><g:attribute_value>var(--mg-muted)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-acdp.mg-spec dd { margin</g:attribute_name><g:attribute_value>0; font-weight: 700; text-align: right; overflow-wrap: anywhere</g:attribute_value></g:product_detail>
+    </item>
+    <item>
       <g:id>1546-0</g:id>
       <g:title>Caja Organizadora Abierta Estructural MilGenial</g:title>
       <g:description>.org-box * { font-family: 'Bricolage Grotesque', sans-serif; }.org-box p { font-size: 1rem; line-height: 1.7; color: #222; margin-bottom: 1rem; }.org-box ul { padding-left: 1.2rem; margin-bottom: 1rem; }.org-box li { margin-bottom: 0.5rem; font-size: 1rem; color: #222; line-height: 1.6; }.org-box strong { color: #111; }
@@ -17447,6 +18345,30 @@ Características:
 
 .mg3106.mg-play-note { margin: 25px auto 0; max-width: 570px; border-radius: 14px; padding: 17px 23px; border: 1px solid #d7ebde; background: #fff; font-size: 14px; font-weight: 650; color: #316849; text-align: center;
 
+/* GUIA DE TALLES */
+
+.mg3106.mg-eva-info { display: inline-flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: 8px; margin: 22px auto 0; padding: 11px 18px; background: var(--light); border: 1px solid var(--border); border-radius: 10px; color: var(--muted); font-size: 13px;
+
+.mg3106.mg-table-frame { width: 100%; max-width: 740px; margin: 22px auto 0; border: 1px solid var(--border); border-radius: 14px; overflow: hidden; background: #fff; box-shadow: 0 8px 28px rgba(18, 52, 33,.05);
+
+-webkit-overflow-scrolling: touch; scrollbar-width: thin; scrollbar-color: #b4d9c5 #f3faf6;
+
+.mg3106.mg-size-table { width: 100%; min-width: 640px; table-layout: fixed; border-collapse: separate; border-spacing: 0; border: 0; margin: 0; padding: 0; box-shadow: none; font-family: inherit; font-size: 12px; line-height: 1.5; text-align: center;
+
+.mg3106.mg-size-table thead th { padding: 17px 7px; color: #23734d; background: #edf8f2; font-size: 11px; font-weight: 700; line-height: 1.45; text-align: center; vertical-align: middle; border: 0; border-bottom: 1px solid var(--border);
+
+.mg3106.mg-size-table tbody th,
+
+.mg3106.mg-size-table tbody td { padding: 17px 7px; border: 0; border-bottom: 1px solid var(--border); text-align: center; vertical-align: middle; background: #fff; font-variant-numeric: tabular-nums; white-space: nowrap;
+
+/* Mantener el talle visible al deslizar */
+
+.mg3106.mg-size-table tr &gt;:first-child { position: sticky; left: 0; z-index: 1; border-right: 1px solid var(--border);
+
+.mg3106.mg-scroll-hint { display: none; align-items: center; justify-content: center; gap: 7px; margin-top: 11px; font-size: 11px; color: var(--muted);
+
+.mg3106.mg-guide-note { display: flex; align-items: flex-start; gap: 10px; max-width: 740px; margin: 17px auto 0; padding: 14px 16px; border-radius: 10px; background: #f6f9f7; text-align: left;
+
 /* VARIANTES */
 
 .mg3106.mg-size-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 11px; margin: 28px auto 0; max-width: 600px;
@@ -17471,6 +18393,8 @@ Características:
 
 .mg3106.mg-benefit,
 
+/* GUIA DE TALLES RESPONSIVE */
+
 Canilleras de fútbol cortas
 
 Protegé tus piernas sin llevar canilleras aparatosas.
@@ -17483,40 +18407,7 @@ Diseño compacto
 
 Más compactas. Menos aparatosas.
 
-Su formato corto ocupa menos espacio sobre la espinilla que una canillera larga, para quienes prefieren llevar una protección de tamaño reducido.
-
-En cada partido
-
-En la cancha, cada movimiento cuenta.
-
-Corrés, frenás, cambiás de dirección y disputás cada pelota. Por eso es importante elegir canilleras que se adapten correctamente a tus piernas y a tu forma de jugar.
-
-Protección en un formato reducido, para jugar a tu manera.
-
-Características:
-- .mg3106 *: :before
-- .mg3106.mg-wrap { max-width: 780px; padding: 0 20px; margin: 0 auto
-- .mg3106 p { margin: 0; padding: 0
-- .mg3106 p { font-size: 15px; color: var(--muted); line-height: 1.75
-- .mg3106.mg-green { color: var(--green)
-- .mg3106.mg-center { text-align: center
-- .mg3106.mg-hero { padding: 54px 0 52px; text-align: center; background: linear-gradient(
-- .mg3106.mg-hero h2 { max-width: 690px; margin: auto; font-size: clamp(32px, 6vw, 49px); letter-spacing: -1.7px
-- .mg3106.mg-hero p { max-width: 600px; margin: 19px auto 0
-- .mg3106.mg-pills { display: flex; justify-content: center; flex-wrap: wrap; gap: 9px; margin-top: 25px
-- .mg3106.mg-benefit { padding: 48px 0 53px
-- .mg3106.mg-benefit h2 { max-width: 650px; margin: auto
-- .mg3106.mg-benefit p { max-width: 620px; margin: 17px auto 0
-- .mg3106.mg-image-area { margin: 28px auto 0; max-width: 650px; width: 100%
-- .mg3106.mg-play { padding: 47px 0; background: var(--light)
-- .mg3106.mg-play p { max-width: 610px; margin: 16px auto 0
-- .mg3106.mg-variants { padding: 53px 0 42px
-- .mg3106.mg-variants h2 { font-size: clamp(26px, 4.5vw, 34px)
-- .mg3106.mg-variants p { max-width: 550px; margin: 12px auto 0
-- .mg3106.mg-size: hover:not(:disabled) { border-color: #8fcda7
-- .mg3106.mg-size-name { display: block; font-size: 23px; line-height: 1.25; font-weight: 800
-- .mg3106.mg-size-sku { display: block; font-size: 10px; color: var(--muted); margin-top: 5px; font-weight: 600
-- .mg3106.mg-size-help p { font-size: 12</g:description>
+Su formato corto ocupa menos espacio sobre </g:description>
       <g:link>https://milgenialuruguay.com/products/canilleras-de-futbol-cortas?variant=67951836660026</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/Portada_5f6d6087-d244-46c6-9a28-a38489537f48.png?v=1794251912</g:image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo1_03b3f708-3d61-4d8d-a59e-bfe9470bf97f.png?v=1794251239</g:additional_image_link>
@@ -17548,20 +18439,20 @@ Características:
       <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg3106.mg-image-area { margin</g:attribute_name><g:attribute_value>28px auto 0; max-width: 650px; width: 100%</g:attribute_value></g:product_detail>
       <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg3106.mg-play { padding</g:attribute_name><g:attribute_value>47px 0; background: var(--light)</g:attribute_value></g:product_detail>
       <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg3106.mg-play p { max-width</g:attribute_name><g:attribute_value>610px; margin: 16px auto 0</g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg3106.mg-variants { padding</g:attribute_name><g:attribute_value>53px 0 42px</g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg3106.mg-variants h2 { font-size</g:attribute_name><g:attribute_value>clamp(26px, 4.5vw, 34px)</g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg3106.mg-variants p { max-width</g:attribute_name><g:attribute_value>550px; margin: 12px auto 0</g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg3106.mg-size</g:attribute_name><g:attribute_value>hover:not(:disabled) { border-color: #8fcda7</g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg3106.mg-size-name { display</g:attribute_name><g:attribute_value>block; font-size: 23px; line-height: 1.25; font-weight: 800</g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg3106.mg-size-sku { display</g:attribute_name><g:attribute_value>block; font-size: 10px; color: var(--muted); margin-top: 5px; font-weight: 600</g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg3106.mg-size-help p { font-size</g:attribute_name><g:attribute_value>12px</g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg3106.mg-final { text-align</g:attribute_name><g:attribute_value>center; background: var(--light); padding: 48px 0 60px</g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg3106.mg-final h2 { max-width</g:attribute_name><g:attribute_value>620px; margin: auto; font-size: clamp(27px, 5vw, 36px)</g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg3106.mg-final p { max-width</g:attribute_name><g:attribute_value>530px; margin: 15px auto 0</g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg3106.mg-cart</g:attribute_name><g:attribute_value>hover:not(:disabled) { background: #117c40; transform: translateY(-2px)</g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg3106.mg-cart svg { width</g:attribute_name><g:attribute_value>21px; height: 21px; position: absolute; top: 50%; transform: translateY(-50%)</g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg3106.mg-cart-icon { left</g:attribute_name><g:attribute_value>20px</g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg3106.mg-cart-arrow { right</g:attribute_name><g:attribute_value>20px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg3106.mg-size-guide { padding</g:attribute_name><g:attribute_value>53px 0 48px; background: #fff</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg3106.mg-size-guide h2 { font-size</g:attribute_name><g:attribute_value>clamp(26px, 4.5vw, 34px)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg3106.mg-guide-intro { max-width</g:attribute_name><g:attribute_value>550px; margin: 14px auto 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg3106.mg-eva-info strong { color</g:attribute_name><g:attribute_value>var(--green); font-weight: 750</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg3106.mg-table-scroll { width</g:attribute_name><g:attribute_value>100%; overflow-x: auto; overscroll-behavior-x: contain</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg3106.mg-table-scroll</g:attribute_name><g:attribute_value>focus-visible { outline: 2px solid var(--green); outline-offset: -2px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg3106.mg-size-table col</g:attribute_name><g:attribute_value>first-child { width: 8%</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg3106.mg-size-table tbody th { color</g:attribute_name><g:attribute_value>var(--green); font-weight: 800; font-size: 14px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg3106.mg-size-table tbody td { color</g:attribute_name><g:attribute_value>var(--dark); font-weight: 500</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg3106.mg-size-table tbody tr</g:attribute_name><g:attribute_value>nth-child(even) th</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg3106.mg-table-unit { font-size</g:attribute_name><g:attribute_value>.9em; color: var(--muted); font-weight: 500</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg3106.mg-scroll-hint svg { width</g:attribute_name><g:attribute_value>16px; height: 16px; color: var(--green)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg3106.mg-guide-note svg { width</g:attribute_name><g:attribute_value>17px; height: 17px; flex: 0 0 17px; margin-top: 2px; color: var(--green)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg3106.mg-guide-note p { font-size</g:attribute_name><g:attribute_value>12px; line-height: 1.65</g:attribute_value></g:product_detail>
     </item>
     <item>
       <g:id>3106-2</g:id>
@@ -17617,6 +18508,30 @@ Características:
 
 .mg3106.mg-play-note { margin: 25px auto 0; max-width: 570px; border-radius: 14px; padding: 17px 23px; border: 1px solid #d7ebde; background: #fff; font-size: 14px; font-weight: 650; color: #316849; text-align: center;
 
+/* GUIA DE TALLES */
+
+.mg3106.mg-eva-info { display: inline-flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: 8px; margin: 22px auto 0; padding: 11px 18px; background: var(--light); border: 1px solid var(--border); border-radius: 10px; color: var(--muted); font-size: 13px;
+
+.mg3106.mg-table-frame { width: 100%; max-width: 740px; margin: 22px auto 0; border: 1px solid var(--border); border-radius: 14px; overflow: hidden; background: #fff; box-shadow: 0 8px 28px rgba(18, 52, 33,.05);
+
+-webkit-overflow-scrolling: touch; scrollbar-width: thin; scrollbar-color: #b4d9c5 #f3faf6;
+
+.mg3106.mg-size-table { width: 100%; min-width: 640px; table-layout: fixed; border-collapse: separate; border-spacing: 0; border: 0; margin: 0; padding: 0; box-shadow: none; font-family: inherit; font-size: 12px; line-height: 1.5; text-align: center;
+
+.mg3106.mg-size-table thead th { padding: 17px 7px; color: #23734d; background: #edf8f2; font-size: 11px; font-weight: 700; line-height: 1.45; text-align: center; vertical-align: middle; border: 0; border-bottom: 1px solid var(--border);
+
+.mg3106.mg-size-table tbody th,
+
+.mg3106.mg-size-table tbody td { padding: 17px 7px; border: 0; border-bottom: 1px solid var(--border); text-align: center; vertical-align: middle; background: #fff; font-variant-numeric: tabular-nums; white-space: nowrap;
+
+/* Mantener el talle visible al deslizar */
+
+.mg3106.mg-size-table tr &gt;:first-child { position: sticky; left: 0; z-index: 1; border-right: 1px solid var(--border);
+
+.mg3106.mg-scroll-hint { display: none; align-items: center; justify-content: center; gap: 7px; margin-top: 11px; font-size: 11px; color: var(--muted);
+
+.mg3106.mg-guide-note { display: flex; align-items: flex-start; gap: 10px; max-width: 740px; margin: 17px auto 0; padding: 14px 16px; border-radius: 10px; background: #f6f9f7; text-align: left;
+
 /* VARIANTES */
 
 .mg3106.mg-size-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 11px; margin: 28px auto 0; max-width: 600px;
@@ -17641,6 +18556,8 @@ Características:
 
 .mg3106.mg-benefit,
 
+/* GUIA DE TALLES RESPONSIVE */
+
 Canilleras de fútbol cortas
 
 Protegé tus piernas sin llevar canilleras aparatosas.
@@ -17653,40 +18570,7 @@ Diseño compacto
 
 Más compactas. Menos aparatosas.
 
-Su formato corto ocupa menos espacio sobre la espinilla que una canillera larga, para quienes prefieren llevar una protección de tamaño reducido.
-
-En cada partido
-
-En la cancha, cada movimiento cuenta.
-
-Corrés, frenás, cambiás de dirección y disputás cada pelota. Por eso es importante elegir canilleras que se adapten correctamente a tus piernas y a tu forma de jugar.
-
-Protección en un formato reducido, para jugar a tu manera.
-
-Características:
-- .mg3106 *: :before
-- .mg3106.mg-wrap { max-width: 780px; padding: 0 20px; margin: 0 auto
-- .mg3106 p { margin: 0; padding: 0
-- .mg3106 p { font-size: 15px; color: var(--muted); line-height: 1.75
-- .mg3106.mg-green { color: var(--green)
-- .mg3106.mg-center { text-align: center
-- .mg3106.mg-hero { padding: 54px 0 52px; text-align: center; background: linear-gradient(
-- .mg3106.mg-hero h2 { max-width: 690px; margin: auto; font-size: clamp(32px, 6vw, 49px); letter-spacing: -1.7px
-- .mg3106.mg-hero p { max-width: 600px; margin: 19px auto 0
-- .mg3106.mg-pills { display: flex; justify-content: center; flex-wrap: wrap; gap: 9px; margin-top: 25px
-- .mg3106.mg-benefit { padding: 48px 0 53px
-- .mg3106.mg-benefit h2 { max-width: 650px; margin: auto
-- .mg3106.mg-benefit p { max-width: 620px; margin: 17px auto 0
-- .mg3106.mg-image-area { margin: 28px auto 0; max-width: 650px; width: 100%
-- .mg3106.mg-play { padding: 47px 0; background: var(--light)
-- .mg3106.mg-play p { max-width: 610px; margin: 16px auto 0
-- .mg3106.mg-variants { padding: 53px 0 42px
-- .mg3106.mg-variants h2 { font-size: clamp(26px, 4.5vw, 34px)
-- .mg3106.mg-variants p { max-width: 550px; margin: 12px auto 0
-- .mg3106.mg-size: hover:not(:disabled) { border-color: #8fcda7
-- .mg3106.mg-size-name { display: block; font-size: 23px; line-height: 1.25; font-weight: 800
-- .mg3106.mg-size-sku { display: block; font-size: 10px; color: var(--muted); margin-top: 5px; font-weight: 600
-- .mg3106.mg-size-help p { font-size: 12</g:description>
+Su formato corto ocupa menos espacio sobre </g:description>
       <g:link>https://milgenialuruguay.com/products/canilleras-de-futbol-cortas?variant=67951836594490</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/Portada_5f6d6087-d244-46c6-9a28-a38489537f48.png?v=1794251912</g:image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo1_03b3f708-3d61-4d8d-a59e-bfe9470bf97f.png?v=1794251239</g:additional_image_link>
@@ -17718,20 +18602,20 @@ Características:
       <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg3106.mg-image-area { margin</g:attribute_name><g:attribute_value>28px auto 0; max-width: 650px; width: 100%</g:attribute_value></g:product_detail>
       <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg3106.mg-play { padding</g:attribute_name><g:attribute_value>47px 0; background: var(--light)</g:attribute_value></g:product_detail>
       <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg3106.mg-play p { max-width</g:attribute_name><g:attribute_value>610px; margin: 16px auto 0</g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg3106.mg-variants { padding</g:attribute_name><g:attribute_value>53px 0 42px</g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg3106.mg-variants h2 { font-size</g:attribute_name><g:attribute_value>clamp(26px, 4.5vw, 34px)</g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg3106.mg-variants p { max-width</g:attribute_name><g:attribute_value>550px; margin: 12px auto 0</g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg3106.mg-size</g:attribute_name><g:attribute_value>hover:not(:disabled) { border-color: #8fcda7</g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg3106.mg-size-name { display</g:attribute_name><g:attribute_value>block; font-size: 23px; line-height: 1.25; font-weight: 800</g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg3106.mg-size-sku { display</g:attribute_name><g:attribute_value>block; font-size: 10px; color: var(--muted); margin-top: 5px; font-weight: 600</g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg3106.mg-size-help p { font-size</g:attribute_name><g:attribute_value>12px</g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg3106.mg-final { text-align</g:attribute_name><g:attribute_value>center; background: var(--light); padding: 48px 0 60px</g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg3106.mg-final h2 { max-width</g:attribute_name><g:attribute_value>620px; margin: auto; font-size: clamp(27px, 5vw, 36px)</g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg3106.mg-final p { max-width</g:attribute_name><g:attribute_value>530px; margin: 15px auto 0</g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg3106.mg-cart</g:attribute_name><g:attribute_value>hover:not(:disabled) { background: #117c40; transform: translateY(-2px)</g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg3106.mg-cart svg { width</g:attribute_name><g:attribute_value>21px; height: 21px; position: absolute; top: 50%; transform: translateY(-50%)</g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg3106.mg-cart-icon { left</g:attribute_name><g:attribute_value>20px</g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg3106.mg-cart-arrow { right</g:attribute_name><g:attribute_value>20px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg3106.mg-size-guide { padding</g:attribute_name><g:attribute_value>53px 0 48px; background: #fff</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg3106.mg-size-guide h2 { font-size</g:attribute_name><g:attribute_value>clamp(26px, 4.5vw, 34px)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg3106.mg-guide-intro { max-width</g:attribute_name><g:attribute_value>550px; margin: 14px auto 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg3106.mg-eva-info strong { color</g:attribute_name><g:attribute_value>var(--green); font-weight: 750</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg3106.mg-table-scroll { width</g:attribute_name><g:attribute_value>100%; overflow-x: auto; overscroll-behavior-x: contain</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg3106.mg-table-scroll</g:attribute_name><g:attribute_value>focus-visible { outline: 2px solid var(--green); outline-offset: -2px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg3106.mg-size-table col</g:attribute_name><g:attribute_value>first-child { width: 8%</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg3106.mg-size-table tbody th { color</g:attribute_name><g:attribute_value>var(--green); font-weight: 800; font-size: 14px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg3106.mg-size-table tbody td { color</g:attribute_name><g:attribute_value>var(--dark); font-weight: 500</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg3106.mg-size-table tbody tr</g:attribute_name><g:attribute_value>nth-child(even) th</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg3106.mg-table-unit { font-size</g:attribute_name><g:attribute_value>.9em; color: var(--muted); font-weight: 500</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg3106.mg-scroll-hint svg { width</g:attribute_name><g:attribute_value>16px; height: 16px; color: var(--green)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg3106.mg-guide-note svg { width</g:attribute_name><g:attribute_value>17px; height: 17px; flex: 0 0 17px; margin-top: 2px; color: var(--green)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg3106.mg-guide-note p { font-size</g:attribute_name><g:attribute_value>12px; line-height: 1.65</g:attribute_value></g:product_detail>
     </item>
     <item>
       <g:id>3106-3</g:id>
@@ -17787,6 +18671,30 @@ Características:
 
 .mg3106.mg-play-note { margin: 25px auto 0; max-width: 570px; border-radius: 14px; padding: 17px 23px; border: 1px solid #d7ebde; background: #fff; font-size: 14px; font-weight: 650; color: #316849; text-align: center;
 
+/* GUIA DE TALLES */
+
+.mg3106.mg-eva-info { display: inline-flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: 8px; margin: 22px auto 0; padding: 11px 18px; background: var(--light); border: 1px solid var(--border); border-radius: 10px; color: var(--muted); font-size: 13px;
+
+.mg3106.mg-table-frame { width: 100%; max-width: 740px; margin: 22px auto 0; border: 1px solid var(--border); border-radius: 14px; overflow: hidden; background: #fff; box-shadow: 0 8px 28px rgba(18, 52, 33,.05);
+
+-webkit-overflow-scrolling: touch; scrollbar-width: thin; scrollbar-color: #b4d9c5 #f3faf6;
+
+.mg3106.mg-size-table { width: 100%; min-width: 640px; table-layout: fixed; border-collapse: separate; border-spacing: 0; border: 0; margin: 0; padding: 0; box-shadow: none; font-family: inherit; font-size: 12px; line-height: 1.5; text-align: center;
+
+.mg3106.mg-size-table thead th { padding: 17px 7px; color: #23734d; background: #edf8f2; font-size: 11px; font-weight: 700; line-height: 1.45; text-align: center; vertical-align: middle; border: 0; border-bottom: 1px solid var(--border);
+
+.mg3106.mg-size-table tbody th,
+
+.mg3106.mg-size-table tbody td { padding: 17px 7px; border: 0; border-bottom: 1px solid var(--border); text-align: center; vertical-align: middle; background: #fff; font-variant-numeric: tabular-nums; white-space: nowrap;
+
+/* Mantener el talle visible al deslizar */
+
+.mg3106.mg-size-table tr &gt;:first-child { position: sticky; left: 0; z-index: 1; border-right: 1px solid var(--border);
+
+.mg3106.mg-scroll-hint { display: none; align-items: center; justify-content: center; gap: 7px; margin-top: 11px; font-size: 11px; color: var(--muted);
+
+.mg3106.mg-guide-note { display: flex; align-items: flex-start; gap: 10px; max-width: 740px; margin: 17px auto 0; padding: 14px 16px; border-radius: 10px; background: #f6f9f7; text-align: left;
+
 /* VARIANTES */
 
 .mg3106.mg-size-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 11px; margin: 28px auto 0; max-width: 600px;
@@ -17811,6 +18719,8 @@ Características:
 
 .mg3106.mg-benefit,
 
+/* GUIA DE TALLES RESPONSIVE */
+
 Canilleras de fútbol cortas
 
 Protegé tus piernas sin llevar canilleras aparatosas.
@@ -17823,40 +18733,7 @@ Diseño compacto
 
 Más compactas. Menos aparatosas.
 
-Su formato corto ocupa menos espacio sobre la espinilla que una canillera larga, para quienes prefieren llevar una protección de tamaño reducido.
-
-En cada partido
-
-En la cancha, cada movimiento cuenta.
-
-Corrés, frenás, cambiás de dirección y disputás cada pelota. Por eso es importante elegir canilleras que se adapten correctamente a tus piernas y a tu forma de jugar.
-
-Protección en un formato reducido, para jugar a tu manera.
-
-Características:
-- .mg3106 *: :before
-- .mg3106.mg-wrap { max-width: 780px; padding: 0 20px; margin: 0 auto
-- .mg3106 p { margin: 0; padding: 0
-- .mg3106 p { font-size: 15px; color: var(--muted); line-height: 1.75
-- .mg3106.mg-green { color: var(--green)
-- .mg3106.mg-center { text-align: center
-- .mg3106.mg-hero { padding: 54px 0 52px; text-align: center; background: linear-gradient(
-- .mg3106.mg-hero h2 { max-width: 690px; margin: auto; font-size: clamp(32px, 6vw, 49px); letter-spacing: -1.7px
-- .mg3106.mg-hero p { max-width: 600px; margin: 19px auto 0
-- .mg3106.mg-pills { display: flex; justify-content: center; flex-wrap: wrap; gap: 9px; margin-top: 25px
-- .mg3106.mg-benefit { padding: 48px 0 53px
-- .mg3106.mg-benefit h2 { max-width: 650px; margin: auto
-- .mg3106.mg-benefit p { max-width: 620px; margin: 17px auto 0
-- .mg3106.mg-image-area { margin: 28px auto 0; max-width: 650px; width: 100%
-- .mg3106.mg-play { padding: 47px 0; background: var(--light)
-- .mg3106.mg-play p { max-width: 610px; margin: 16px auto 0
-- .mg3106.mg-variants { padding: 53px 0 42px
-- .mg3106.mg-variants h2 { font-size: clamp(26px, 4.5vw, 34px)
-- .mg3106.mg-variants p { max-width: 550px; margin: 12px auto 0
-- .mg3106.mg-size: hover:not(:disabled) { border-color: #8fcda7
-- .mg3106.mg-size-name { display: block; font-size: 23px; line-height: 1.25; font-weight: 800
-- .mg3106.mg-size-sku { display: block; font-size: 10px; color: var(--muted); margin-top: 5px; font-weight: 600
-- .mg3106.mg-size-help p { font-size: 12</g:description>
+Su formato corto ocupa menos espacio sobre </g:description>
       <g:link>https://milgenialuruguay.com/products/canilleras-de-futbol-cortas?variant=67951836627258</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/Portada_5f6d6087-d244-46c6-9a28-a38489537f48.png?v=1794251912</g:image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo1_03b3f708-3d61-4d8d-a59e-bfe9470bf97f.png?v=1794251239</g:additional_image_link>
@@ -17888,20 +18765,20 @@ Características:
       <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg3106.mg-image-area { margin</g:attribute_name><g:attribute_value>28px auto 0; max-width: 650px; width: 100%</g:attribute_value></g:product_detail>
       <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg3106.mg-play { padding</g:attribute_name><g:attribute_value>47px 0; background: var(--light)</g:attribute_value></g:product_detail>
       <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg3106.mg-play p { max-width</g:attribute_name><g:attribute_value>610px; margin: 16px auto 0</g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg3106.mg-variants { padding</g:attribute_name><g:attribute_value>53px 0 42px</g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg3106.mg-variants h2 { font-size</g:attribute_name><g:attribute_value>clamp(26px, 4.5vw, 34px)</g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg3106.mg-variants p { max-width</g:attribute_name><g:attribute_value>550px; margin: 12px auto 0</g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg3106.mg-size</g:attribute_name><g:attribute_value>hover:not(:disabled) { border-color: #8fcda7</g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg3106.mg-size-name { display</g:attribute_name><g:attribute_value>block; font-size: 23px; line-height: 1.25; font-weight: 800</g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg3106.mg-size-sku { display</g:attribute_name><g:attribute_value>block; font-size: 10px; color: var(--muted); margin-top: 5px; font-weight: 600</g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg3106.mg-size-help p { font-size</g:attribute_name><g:attribute_value>12px</g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg3106.mg-final { text-align</g:attribute_name><g:attribute_value>center; background: var(--light); padding: 48px 0 60px</g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg3106.mg-final h2 { max-width</g:attribute_name><g:attribute_value>620px; margin: auto; font-size: clamp(27px, 5vw, 36px)</g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg3106.mg-final p { max-width</g:attribute_name><g:attribute_value>530px; margin: 15px auto 0</g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg3106.mg-cart</g:attribute_name><g:attribute_value>hover:not(:disabled) { background: #117c40; transform: translateY(-2px)</g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg3106.mg-cart svg { width</g:attribute_name><g:attribute_value>21px; height: 21px; position: absolute; top: 50%; transform: translateY(-50%)</g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg3106.mg-cart-icon { left</g:attribute_name><g:attribute_value>20px</g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg3106.mg-cart-arrow { right</g:attribute_name><g:attribute_value>20px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg3106.mg-size-guide { padding</g:attribute_name><g:attribute_value>53px 0 48px; background: #fff</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg3106.mg-size-guide h2 { font-size</g:attribute_name><g:attribute_value>clamp(26px, 4.5vw, 34px)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg3106.mg-guide-intro { max-width</g:attribute_name><g:attribute_value>550px; margin: 14px auto 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg3106.mg-eva-info strong { color</g:attribute_name><g:attribute_value>var(--green); font-weight: 750</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg3106.mg-table-scroll { width</g:attribute_name><g:attribute_value>100%; overflow-x: auto; overscroll-behavior-x: contain</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg3106.mg-table-scroll</g:attribute_name><g:attribute_value>focus-visible { outline: 2px solid var(--green); outline-offset: -2px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg3106.mg-size-table col</g:attribute_name><g:attribute_value>first-child { width: 8%</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg3106.mg-size-table tbody th { color</g:attribute_name><g:attribute_value>var(--green); font-weight: 800; font-size: 14px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg3106.mg-size-table tbody td { color</g:attribute_name><g:attribute_value>var(--dark); font-weight: 500</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg3106.mg-size-table tbody tr</g:attribute_name><g:attribute_value>nth-child(even) th</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg3106.mg-table-unit { font-size</g:attribute_name><g:attribute_value>.9em; color: var(--muted); font-weight: 500</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg3106.mg-scroll-hint svg { width</g:attribute_name><g:attribute_value>16px; height: 16px; color: var(--green)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg3106.mg-guide-note svg { width</g:attribute_name><g:attribute_value>17px; height: 17px; flex: 0 0 17px; margin-top: 2px; color: var(--green)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg3106.mg-guide-note p { font-size</g:attribute_name><g:attribute_value>12px; line-height: 1.65</g:attribute_value></g:product_detail>
     </item>
     <item>
       <g:id>3106-4</g:id>
@@ -17957,6 +18834,30 @@ Características:
 
 .mg3106.mg-play-note { margin: 25px auto 0; max-width: 570px; border-radius: 14px; padding: 17px 23px; border: 1px solid #d7ebde; background: #fff; font-size: 14px; font-weight: 650; color: #316849; text-align: center;
 
+/* GUIA DE TALLES */
+
+.mg3106.mg-eva-info { display: inline-flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: 8px; margin: 22px auto 0; padding: 11px 18px; background: var(--light); border: 1px solid var(--border); border-radius: 10px; color: var(--muted); font-size: 13px;
+
+.mg3106.mg-table-frame { width: 100%; max-width: 740px; margin: 22px auto 0; border: 1px solid var(--border); border-radius: 14px; overflow: hidden; background: #fff; box-shadow: 0 8px 28px rgba(18, 52, 33,.05);
+
+-webkit-overflow-scrolling: touch; scrollbar-width: thin; scrollbar-color: #b4d9c5 #f3faf6;
+
+.mg3106.mg-size-table { width: 100%; min-width: 640px; table-layout: fixed; border-collapse: separate; border-spacing: 0; border: 0; margin: 0; padding: 0; box-shadow: none; font-family: inherit; font-size: 12px; line-height: 1.5; text-align: center;
+
+.mg3106.mg-size-table thead th { padding: 17px 7px; color: #23734d; background: #edf8f2; font-size: 11px; font-weight: 700; line-height: 1.45; text-align: center; vertical-align: middle; border: 0; border-bottom: 1px solid var(--border);
+
+.mg3106.mg-size-table tbody th,
+
+.mg3106.mg-size-table tbody td { padding: 17px 7px; border: 0; border-bottom: 1px solid var(--border); text-align: center; vertical-align: middle; background: #fff; font-variant-numeric: tabular-nums; white-space: nowrap;
+
+/* Mantener el talle visible al deslizar */
+
+.mg3106.mg-size-table tr &gt;:first-child { position: sticky; left: 0; z-index: 1; border-right: 1px solid var(--border);
+
+.mg3106.mg-scroll-hint { display: none; align-items: center; justify-content: center; gap: 7px; margin-top: 11px; font-size: 11px; color: var(--muted);
+
+.mg3106.mg-guide-note { display: flex; align-items: flex-start; gap: 10px; max-width: 740px; margin: 17px auto 0; padding: 14px 16px; border-radius: 10px; background: #f6f9f7; text-align: left;
+
 /* VARIANTES */
 
 .mg3106.mg-size-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 11px; margin: 28px auto 0; max-width: 600px;
@@ -17981,6 +18882,8 @@ Características:
 
 .mg3106.mg-benefit,
 
+/* GUIA DE TALLES RESPONSIVE */
+
 Canilleras de fútbol cortas
 
 Protegé tus piernas sin llevar canilleras aparatosas.
@@ -17993,40 +18896,7 @@ Diseño compacto
 
 Más compactas. Menos aparatosas.
 
-Su formato corto ocupa menos espacio sobre la espinilla que una canillera larga, para quienes prefieren llevar una protección de tamaño reducido.
-
-En cada partido
-
-En la cancha, cada movimiento cuenta.
-
-Corrés, frenás, cambiás de dirección y disputás cada pelota. Por eso es importante elegir canilleras que se adapten correctamente a tus piernas y a tu forma de jugar.
-
-Protección en un formato reducido, para jugar a tu manera.
-
-Características:
-- .mg3106 *: :before
-- .mg3106.mg-wrap { max-width: 780px; padding: 0 20px; margin: 0 auto
-- .mg3106 p { margin: 0; padding: 0
-- .mg3106 p { font-size: 15px; color: var(--muted); line-height: 1.75
-- .mg3106.mg-green { color: var(--green)
-- .mg3106.mg-center { text-align: center
-- .mg3106.mg-hero { padding: 54px 0 52px; text-align: center; background: linear-gradient(
-- .mg3106.mg-hero h2 { max-width: 690px; margin: auto; font-size: clamp(32px, 6vw, 49px); letter-spacing: -1.7px
-- .mg3106.mg-hero p { max-width: 600px; margin: 19px auto 0
-- .mg3106.mg-pills { display: flex; justify-content: center; flex-wrap: wrap; gap: 9px; margin-top: 25px
-- .mg3106.mg-benefit { padding: 48px 0 53px
-- .mg3106.mg-benefit h2 { max-width: 650px; margin: auto
-- .mg3106.mg-benefit p { max-width: 620px; margin: 17px auto 0
-- .mg3106.mg-image-area { margin: 28px auto 0; max-width: 650px; width: 100%
-- .mg3106.mg-play { padding: 47px 0; background: var(--light)
-- .mg3106.mg-play p { max-width: 610px; margin: 16px auto 0
-- .mg3106.mg-variants { padding: 53px 0 42px
-- .mg3106.mg-variants h2 { font-size: clamp(26px, 4.5vw, 34px)
-- .mg3106.mg-variants p { max-width: 550px; margin: 12px auto 0
-- .mg3106.mg-size: hover:not(:disabled) { border-color: #8fcda7
-- .mg3106.mg-size-name { display: block; font-size: 23px; line-height: 1.25; font-weight: 800
-- .mg3106.mg-size-sku { display: block; font-size: 10px; color: var(--muted); margin-top: 5px; font-weight: 600
-- .mg3106.mg-size-help p { font-size: 12</g:description>
+Su formato corto ocupa menos espacio sobre </g:description>
       <g:link>https://milgenialuruguay.com/products/canilleras-de-futbol-cortas?variant=67951836692794</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/Portada_5f6d6087-d244-46c6-9a28-a38489537f48.png?v=1794251912</g:image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo1_03b3f708-3d61-4d8d-a59e-bfe9470bf97f.png?v=1794251239</g:additional_image_link>
@@ -18058,20 +18928,20 @@ Características:
       <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg3106.mg-image-area { margin</g:attribute_name><g:attribute_value>28px auto 0; max-width: 650px; width: 100%</g:attribute_value></g:product_detail>
       <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg3106.mg-play { padding</g:attribute_name><g:attribute_value>47px 0; background: var(--light)</g:attribute_value></g:product_detail>
       <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg3106.mg-play p { max-width</g:attribute_name><g:attribute_value>610px; margin: 16px auto 0</g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg3106.mg-variants { padding</g:attribute_name><g:attribute_value>53px 0 42px</g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg3106.mg-variants h2 { font-size</g:attribute_name><g:attribute_value>clamp(26px, 4.5vw, 34px)</g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg3106.mg-variants p { max-width</g:attribute_name><g:attribute_value>550px; margin: 12px auto 0</g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg3106.mg-size</g:attribute_name><g:attribute_value>hover:not(:disabled) { border-color: #8fcda7</g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg3106.mg-size-name { display</g:attribute_name><g:attribute_value>block; font-size: 23px; line-height: 1.25; font-weight: 800</g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg3106.mg-size-sku { display</g:attribute_name><g:attribute_value>block; font-size: 10px; color: var(--muted); margin-top: 5px; font-weight: 600</g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg3106.mg-size-help p { font-size</g:attribute_name><g:attribute_value>12px</g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg3106.mg-final { text-align</g:attribute_name><g:attribute_value>center; background: var(--light); padding: 48px 0 60px</g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg3106.mg-final h2 { max-width</g:attribute_name><g:attribute_value>620px; margin: auto; font-size: clamp(27px, 5vw, 36px)</g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg3106.mg-final p { max-width</g:attribute_name><g:attribute_value>530px; margin: 15px auto 0</g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg3106.mg-cart</g:attribute_name><g:attribute_value>hover:not(:disabled) { background: #117c40; transform: translateY(-2px)</g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg3106.mg-cart svg { width</g:attribute_name><g:attribute_value>21px; height: 21px; position: absolute; top: 50%; transform: translateY(-50%)</g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg3106.mg-cart-icon { left</g:attribute_name><g:attribute_value>20px</g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg3106.mg-cart-arrow { right</g:attribute_name><g:attribute_value>20px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg3106.mg-size-guide { padding</g:attribute_name><g:attribute_value>53px 0 48px; background: #fff</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg3106.mg-size-guide h2 { font-size</g:attribute_name><g:attribute_value>clamp(26px, 4.5vw, 34px)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg3106.mg-guide-intro { max-width</g:attribute_name><g:attribute_value>550px; margin: 14px auto 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg3106.mg-eva-info strong { color</g:attribute_name><g:attribute_value>var(--green); font-weight: 750</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg3106.mg-table-scroll { width</g:attribute_name><g:attribute_value>100%; overflow-x: auto; overscroll-behavior-x: contain</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg3106.mg-table-scroll</g:attribute_name><g:attribute_value>focus-visible { outline: 2px solid var(--green); outline-offset: -2px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg3106.mg-size-table col</g:attribute_name><g:attribute_value>first-child { width: 8%</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg3106.mg-size-table tbody th { color</g:attribute_name><g:attribute_value>var(--green); font-weight: 800; font-size: 14px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg3106.mg-size-table tbody td { color</g:attribute_name><g:attribute_value>var(--dark); font-weight: 500</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg3106.mg-size-table tbody tr</g:attribute_name><g:attribute_value>nth-child(even) th</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg3106.mg-table-unit { font-size</g:attribute_name><g:attribute_value>.9em; color: var(--muted); font-weight: 500</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg3106.mg-scroll-hint svg { width</g:attribute_name><g:attribute_value>16px; height: 16px; color: var(--green)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg3106.mg-guide-note svg { width</g:attribute_name><g:attribute_value>17px; height: 17px; flex: 0 0 17px; margin-top: 2px; color: var(--green)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg3106.mg-guide-note p { font-size</g:attribute_name><g:attribute_value>12px; line-height: 1.65</g:attribute_value></g:product_detail>
     </item>
     <item>
       <g:id>3105-1</g:id>
@@ -18095,7 +18965,25 @@ Características:
 
 #mg3105.mg-size[aria-pressed="true"]{ border-color:var(--g); background:var(--g); color:#fff;
 
+/* GUIA DE TALLES */
+
+#mg3105.mg-table-wrap{ width:100%; max-width:100%; overflow-x:auto; margin-top:20px; border:1px solid #dcebe3; border-radius:12px;
+
+-webkit-overflow-scrolling:touch; overscroll-behavior-x:contain; scrollbar-width:thin; scrollbar-color:#b4d9c5 #eff8f3;
+
+#mg3105 table{ border-collapse:separate; border-spacing:0; width:100%; min-width:540px; margin:0; font-size:14px; font-variant-numeric:tabular-nums; border:0; box-shadow:none;
+
+#mg3105 th{ background:var(--g); color:#fff; padding:13px 10px; text-align:center; font-weight:700; border:0; line-height:1.4;
+
+#mg3105 td{ padding:13px 10px; text-align:center; border:0; border-bottom:1px solid #dcebe3; color:var(--ink); white-space:nowrap; background:#fff;
+
 #mg3105 tbody tr[data-selected="true"]{ background:#d8f3e5; box-shadow:inset 4px 0 var(--g);
+
+#mg3105 tbody tr[data-selected="true"] td,
+
+#mg3105 tbody tr[data-selected="true"] th{ background:#d8f3e5;
+
+#mg3105.mg-scroll-hint{ display:none; align-items:center; justify-content:center; gap:7px; margin-top:10px; color:#5c7167; font-size:11px;
 
 #mg3105.mg-buy{ display:flex; align-items:center; gap:12px; justify-content:center; width:100%; margin-top:23px; padding:17px 20px; background:var(--g); border:0; border-radius:12px; color:#fff; font-family:inherit; font-size:17px; font-weight:700; cursor:pointer;
 
@@ -18104,6 +18992,8 @@ Características:
 #mg3105-cart button{ padding:10px 14px; border:0; border-radius:8px; background:#eff8f3; font:inherit; cursor:pointer;
 
 #mg3105-cart.mg-cart-link{ display:block; margin-top:20px; padding:15px; background:#08a56e; color:#fff; text-decoration:none; text-align:center; border-radius:10px; font-weight:700;
+
+/* RESPONSIVE */
 
 Canilleras de fútbol largas · Color negro
 
@@ -18129,41 +19019,61 @@ Contorno superior
 
 Contorno inferior
 
+Peso orientativo
+
+XS
+
+27 cm
+
+26,5 cm
+
+17 cm
+
+Hasta 30 kg
+
 S
 
-28 cm
+28,5 cm
 
-24–30 cm
+18 cm
 
-14–17 cm
+Hasta 50 kg
 
 M
 
-29 cm
-
-26–32 cm
-
-16–19 cm
-
-L
+28 cm
 
 30 cm
 
-28–34 cm
+19 cm
 
-18–21 cm
+Hasta 65 kg
+
+L
+
+29 cm
+
+32 cm
+
+20,5 cm
+
+Hasta 75 kg
 
 XL
 
-31 cm
+34 cm
 
-30–38 cm
+22 cm
 
-20–23 cm
+Hasta 100 kg
+
+Deslizá para ver todas las medidas
 
 Cómo medirte
 
 De pie, rodeá la pierna por debajo de la rodilla con una cinta métrica, sin apretar, para comparar el contorno superior. Medí también donde termina la manga para comparar el contorno inferior y verificá el largo total.
+
+Las medidas son aproximadas y pueden presentar pequeñas variaciones. El peso indicado es orientativo.
 
 Lo que necesitás saber.
 
@@ -18194,24 +19104,7 @@ Lavalas a mano y dejalas secar de forma natural. Evitá la exposición intensa a
 Características:
 - #mg3105 *{box-sizing: border-box}
 - #mg3105 h2,#mg3105 h3,#mg3105 p{margin: 0}
-- #mg3105.mg-hero{ padding: 34px 26px; background:var(--soft); border-radius:20px
-- #mg3105 h2{ font-size: clamp(27px,4.5vw,40px); line-height:1.16; letter-spacing:-.8px; font-weight:750
-- #mg3105 h2 span{color: var(--g)}
-- #mg3105.mg-hero p{ margin-top: 18px; max-width:670px; font-size:17px
-- #mg3105.mg-section{padding: 28px 5px}
-- #mg3105 h3{ font-size: clamp(22px,3.4vw,28px); line-height:1.25; letter-spacing:-.4px; font-weight:700
-- #mg3105.mg-section p{ margin-top: 12px; font-size:16px
-- #mg3105.mg-points{ list-style: none; margin:20px 0 0; padding:0
-- #mg3105.mg-points li{ position: relative; padding:0 0 0 20px; margin-top:12px; font-size:16px
-- #mg3105.mg-image{margin: 0 0 25px}
-- #mg3105.mg-image[hidden]{display: none}
-- #mg3105.mg-image img{ display: block; width:100%; height:auto; border-radius:16px
-- #mg3105.mg-sizebox{ padding: 25px; border:1px solid #dcebe3; border-radius:18px; background:#fff
-- #mg3105.mg-sizes{ display: flex; flex-wrap:wrap; gap:10px; margin:18px 0
-- #mg3105.mg-size: disabled{ opacity:.4; text-decoration:line-through; cursor:not-allowed
-- #mg3105.mg-choice{ min-height: 25px; font-size:14px
-- #mg3105.mg-table-wrap{ overflow-x: auto; margin-top:20px; border:1px solid #dcebe3; border-radius:12px
-- #mg3105 table{ border-collapse:</g:description>
+- #mg3105.mg-hero{ padding: 34px 26px; background:var(--soft); bo</g:description>
       <g:link>https://milgenialuruguay.com/products/canilleras-de-futbol-largas?variant=67951835709754</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/Portada_bd66eb2a-b633-466c-a7e2-4c872698c311.png?v=1794250911</g:image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo1_ac27e5d5-6873-4339-ad21-f5827ad9f587.png?v=1794251192</g:additional_image_link>
@@ -18245,18 +19138,18 @@ Características:
       <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg3105.mg-sizes{ display</g:attribute_name><g:attribute_value>flex; flex-wrap:wrap; gap:10px; margin:18px 0</g:attribute_value></g:product_detail>
       <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg3105.mg-size</g:attribute_name><g:attribute_value>disabled{ opacity:.4; text-decoration:line-through; cursor:not-allowed</g:attribute_value></g:product_detail>
       <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg3105.mg-choice{ min-height</g:attribute_name><g:attribute_value>25px; font-size:14px</g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg3105.mg-table-wrap{ overflow-x</g:attribute_name><g:attribute_value>auto; margin-top:20px; border:1px solid #dcebe3; border-radius:12px</g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg3105 table{ border-collapse</g:attribute_name><g:attribute_value>collapse; width:100%; min-width:420px; margin:0; font-size:14px</g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg3105 th{ background</g:attribute_name><g:attribute_value>var(--g); color:#fff; padding:13px 10px; text-align:center; font-weight:700</g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg3105 td{ padding</g:attribute_name><g:attribute_value>13px 10px; text-align:center; border-bottom:1px solid #dcebe3; color:var(--ink)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg3105.mg-table-wrap</g:attribute_name><g:attribute_value>focus-visible{ outline:2px solid var(--g); outline-offset:3px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg3105 tbody th{ background</g:attribute_name><g:attribute_value>#fff; color:var(--g); font-weight:750; border-bottom:1px solid #dcebe3</g:attribute_value></g:product_detail>
       <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg3105 tbody tr</g:attribute_name><g:attribute_value>nth-child(even){ background:var(--soft)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg3105 table tr &gt;</g:attribute_name><g:attribute_value>first-child{ position:sticky; left:0; z-index:1; border-right:1px solid #dcebe3</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg3105.mg-table-unit{ font-size</g:attribute_name><g:attribute_value>.9em; font-weight:500</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg3105.mg-scroll-hint svg{ width</g:attribute_name><g:attribute_value>16px; height:16px; color:var(--g)</g:attribute_value></g:product_detail>
       <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg3105.mg-measure{ margin-top</g:attribute_name><g:attribute_value>18px; padding:17px; background:var(--soft); border-radius:12px; font-size:14px</g:attribute_value></g:product_detail>
       <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg3105.mg-measure p{ margin</g:attribute_name><g:attribute_value>7px 0 0</g:attribute_value></g:product_detail>
       <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg3105.mg-note{ margin-top</g:attribute_name><g:attribute_value>10px; font-size:12px; color:#5c7167</g:attribute_value></g:product_detail>
       <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg3105.mg-buy</g:attribute_name><g:attribute_value>hover{ background:#07885b</g:attribute_value></g:product_detail>
       <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg3105.mg-buy svg{ width</g:attribute_name><g:attribute_value>23px; height:23px; flex-shrink:0</g:attribute_value></g:product_detail>
       <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg3105.mg-buy span{ flex</g:attribute_name><g:attribute_value>1</g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg3105 button</g:attribute_name><g:attribute_value>focus-visible</g:attribute_value></g:product_detail>
     </item>
     <item>
       <g:id>3105-2</g:id>
@@ -18280,7 +19173,25 @@ Características:
 
 #mg3105.mg-size[aria-pressed="true"]{ border-color:var(--g); background:var(--g); color:#fff;
 
+/* GUIA DE TALLES */
+
+#mg3105.mg-table-wrap{ width:100%; max-width:100%; overflow-x:auto; margin-top:20px; border:1px solid #dcebe3; border-radius:12px;
+
+-webkit-overflow-scrolling:touch; overscroll-behavior-x:contain; scrollbar-width:thin; scrollbar-color:#b4d9c5 #eff8f3;
+
+#mg3105 table{ border-collapse:separate; border-spacing:0; width:100%; min-width:540px; margin:0; font-size:14px; font-variant-numeric:tabular-nums; border:0; box-shadow:none;
+
+#mg3105 th{ background:var(--g); color:#fff; padding:13px 10px; text-align:center; font-weight:700; border:0; line-height:1.4;
+
+#mg3105 td{ padding:13px 10px; text-align:center; border:0; border-bottom:1px solid #dcebe3; color:var(--ink); white-space:nowrap; background:#fff;
+
 #mg3105 tbody tr[data-selected="true"]{ background:#d8f3e5; box-shadow:inset 4px 0 var(--g);
+
+#mg3105 tbody tr[data-selected="true"] td,
+
+#mg3105 tbody tr[data-selected="true"] th{ background:#d8f3e5;
+
+#mg3105.mg-scroll-hint{ display:none; align-items:center; justify-content:center; gap:7px; margin-top:10px; color:#5c7167; font-size:11px;
 
 #mg3105.mg-buy{ display:flex; align-items:center; gap:12px; justify-content:center; width:100%; margin-top:23px; padding:17px 20px; background:var(--g); border:0; border-radius:12px; color:#fff; font-family:inherit; font-size:17px; font-weight:700; cursor:pointer;
 
@@ -18289,6 +19200,8 @@ Características:
 #mg3105-cart button{ padding:10px 14px; border:0; border-radius:8px; background:#eff8f3; font:inherit; cursor:pointer;
 
 #mg3105-cart.mg-cart-link{ display:block; margin-top:20px; padding:15px; background:#08a56e; color:#fff; text-decoration:none; text-align:center; border-radius:10px; font-weight:700;
+
+/* RESPONSIVE */
 
 Canilleras de fútbol largas · Color negro
 
@@ -18314,41 +19227,61 @@ Contorno superior
 
 Contorno inferior
 
+Peso orientativo
+
+XS
+
+27 cm
+
+26,5 cm
+
+17 cm
+
+Hasta 30 kg
+
 S
 
-28 cm
+28,5 cm
 
-24–30 cm
+18 cm
 
-14–17 cm
+Hasta 50 kg
 
 M
 
-29 cm
-
-26–32 cm
-
-16–19 cm
-
-L
+28 cm
 
 30 cm
 
-28–34 cm
+19 cm
 
-18–21 cm
+Hasta 65 kg
+
+L
+
+29 cm
+
+32 cm
+
+20,5 cm
+
+Hasta 75 kg
 
 XL
 
-31 cm
+34 cm
 
-30–38 cm
+22 cm
 
-20–23 cm
+Hasta 100 kg
+
+Deslizá para ver todas las medidas
 
 Cómo medirte
 
 De pie, rodeá la pierna por debajo de la rodilla con una cinta métrica, sin apretar, para comparar el contorno superior. Medí también donde termina la manga para comparar el contorno inferior y verificá el largo total.
+
+Las medidas son aproximadas y pueden presentar pequeñas variaciones. El peso indicado es orientativo.
 
 Lo que necesitás saber.
 
@@ -18379,24 +19312,7 @@ Lavalas a mano y dejalas secar de forma natural. Evitá la exposición intensa a
 Características:
 - #mg3105 *{box-sizing: border-box}
 - #mg3105 h2,#mg3105 h3,#mg3105 p{margin: 0}
-- #mg3105.mg-hero{ padding: 34px 26px; background:var(--soft); border-radius:20px
-- #mg3105 h2{ font-size: clamp(27px,4.5vw,40px); line-height:1.16; letter-spacing:-.8px; font-weight:750
-- #mg3105 h2 span{color: var(--g)}
-- #mg3105.mg-hero p{ margin-top: 18px; max-width:670px; font-size:17px
-- #mg3105.mg-section{padding: 28px 5px}
-- #mg3105 h3{ font-size: clamp(22px,3.4vw,28px); line-height:1.25; letter-spacing:-.4px; font-weight:700
-- #mg3105.mg-section p{ margin-top: 12px; font-size:16px
-- #mg3105.mg-points{ list-style: none; margin:20px 0 0; padding:0
-- #mg3105.mg-points li{ position: relative; padding:0 0 0 20px; margin-top:12px; font-size:16px
-- #mg3105.mg-image{margin: 0 0 25px}
-- #mg3105.mg-image[hidden]{display: none}
-- #mg3105.mg-image img{ display: block; width:100%; height:auto; border-radius:16px
-- #mg3105.mg-sizebox{ padding: 25px; border:1px solid #dcebe3; border-radius:18px; background:#fff
-- #mg3105.mg-sizes{ display: flex; flex-wrap:wrap; gap:10px; margin:18px 0
-- #mg3105.mg-size: disabled{ opacity:.4; text-decoration:line-through; cursor:not-allowed
-- #mg3105.mg-choice{ min-height: 25px; font-size:14px
-- #mg3105.mg-table-wrap{ overflow-x: auto; margin-top:20px; border:1px solid #dcebe3; border-radius:12px
-- #mg3105 table{ border-collapse:</g:description>
+- #mg3105.mg-hero{ padding: 34px 26px; background:var(--soft); bo</g:description>
       <g:link>https://milgenialuruguay.com/products/canilleras-de-futbol-largas?variant=67951835644218</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/Portada_bd66eb2a-b633-466c-a7e2-4c872698c311.png?v=1794250911</g:image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo1_ac27e5d5-6873-4339-ad21-f5827ad9f587.png?v=1794251192</g:additional_image_link>
@@ -18430,18 +19346,18 @@ Características:
       <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg3105.mg-sizes{ display</g:attribute_name><g:attribute_value>flex; flex-wrap:wrap; gap:10px; margin:18px 0</g:attribute_value></g:product_detail>
       <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg3105.mg-size</g:attribute_name><g:attribute_value>disabled{ opacity:.4; text-decoration:line-through; cursor:not-allowed</g:attribute_value></g:product_detail>
       <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg3105.mg-choice{ min-height</g:attribute_name><g:attribute_value>25px; font-size:14px</g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg3105.mg-table-wrap{ overflow-x</g:attribute_name><g:attribute_value>auto; margin-top:20px; border:1px solid #dcebe3; border-radius:12px</g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg3105 table{ border-collapse</g:attribute_name><g:attribute_value>collapse; width:100%; min-width:420px; margin:0; font-size:14px</g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg3105 th{ background</g:attribute_name><g:attribute_value>var(--g); color:#fff; padding:13px 10px; text-align:center; font-weight:700</g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg3105 td{ padding</g:attribute_name><g:attribute_value>13px 10px; text-align:center; border-bottom:1px solid #dcebe3; color:var(--ink)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg3105.mg-table-wrap</g:attribute_name><g:attribute_value>focus-visible{ outline:2px solid var(--g); outline-offset:3px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg3105 tbody th{ background</g:attribute_name><g:attribute_value>#fff; color:var(--g); font-weight:750; border-bottom:1px solid #dcebe3</g:attribute_value></g:product_detail>
       <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg3105 tbody tr</g:attribute_name><g:attribute_value>nth-child(even){ background:var(--soft)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg3105 table tr &gt;</g:attribute_name><g:attribute_value>first-child{ position:sticky; left:0; z-index:1; border-right:1px solid #dcebe3</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg3105.mg-table-unit{ font-size</g:attribute_name><g:attribute_value>.9em; font-weight:500</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg3105.mg-scroll-hint svg{ width</g:attribute_name><g:attribute_value>16px; height:16px; color:var(--g)</g:attribute_value></g:product_detail>
       <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg3105.mg-measure{ margin-top</g:attribute_name><g:attribute_value>18px; padding:17px; background:var(--soft); border-radius:12px; font-size:14px</g:attribute_value></g:product_detail>
       <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg3105.mg-measure p{ margin</g:attribute_name><g:attribute_value>7px 0 0</g:attribute_value></g:product_detail>
       <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg3105.mg-note{ margin-top</g:attribute_name><g:attribute_value>10px; font-size:12px; color:#5c7167</g:attribute_value></g:product_detail>
       <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg3105.mg-buy</g:attribute_name><g:attribute_value>hover{ background:#07885b</g:attribute_value></g:product_detail>
       <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg3105.mg-buy svg{ width</g:attribute_name><g:attribute_value>23px; height:23px; flex-shrink:0</g:attribute_value></g:product_detail>
       <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg3105.mg-buy span{ flex</g:attribute_name><g:attribute_value>1</g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg3105 button</g:attribute_name><g:attribute_value>focus-visible</g:attribute_value></g:product_detail>
     </item>
     <item>
       <g:id>3105-3</g:id>
@@ -18465,7 +19381,25 @@ Características:
 
 #mg3105.mg-size[aria-pressed="true"]{ border-color:var(--g); background:var(--g); color:#fff;
 
+/* GUIA DE TALLES */
+
+#mg3105.mg-table-wrap{ width:100%; max-width:100%; overflow-x:auto; margin-top:20px; border:1px solid #dcebe3; border-radius:12px;
+
+-webkit-overflow-scrolling:touch; overscroll-behavior-x:contain; scrollbar-width:thin; scrollbar-color:#b4d9c5 #eff8f3;
+
+#mg3105 table{ border-collapse:separate; border-spacing:0; width:100%; min-width:540px; margin:0; font-size:14px; font-variant-numeric:tabular-nums; border:0; box-shadow:none;
+
+#mg3105 th{ background:var(--g); color:#fff; padding:13px 10px; text-align:center; font-weight:700; border:0; line-height:1.4;
+
+#mg3105 td{ padding:13px 10px; text-align:center; border:0; border-bottom:1px solid #dcebe3; color:var(--ink); white-space:nowrap; background:#fff;
+
 #mg3105 tbody tr[data-selected="true"]{ background:#d8f3e5; box-shadow:inset 4px 0 var(--g);
+
+#mg3105 tbody tr[data-selected="true"] td,
+
+#mg3105 tbody tr[data-selected="true"] th{ background:#d8f3e5;
+
+#mg3105.mg-scroll-hint{ display:none; align-items:center; justify-content:center; gap:7px; margin-top:10px; color:#5c7167; font-size:11px;
 
 #mg3105.mg-buy{ display:flex; align-items:center; gap:12px; justify-content:center; width:100%; margin-top:23px; padding:17px 20px; background:var(--g); border:0; border-radius:12px; color:#fff; font-family:inherit; font-size:17px; font-weight:700; cursor:pointer;
 
@@ -18474,6 +19408,8 @@ Características:
 #mg3105-cart button{ padding:10px 14px; border:0; border-radius:8px; background:#eff8f3; font:inherit; cursor:pointer;
 
 #mg3105-cart.mg-cart-link{ display:block; margin-top:20px; padding:15px; background:#08a56e; color:#fff; text-decoration:none; text-align:center; border-radius:10px; font-weight:700;
+
+/* RESPONSIVE */
 
 Canilleras de fútbol largas · Color negro
 
@@ -18499,41 +19435,61 @@ Contorno superior
 
 Contorno inferior
 
+Peso orientativo
+
+XS
+
+27 cm
+
+26,5 cm
+
+17 cm
+
+Hasta 30 kg
+
 S
 
-28 cm
+28,5 cm
 
-24–30 cm
+18 cm
 
-14–17 cm
+Hasta 50 kg
 
 M
 
-29 cm
-
-26–32 cm
-
-16–19 cm
-
-L
+28 cm
 
 30 cm
 
-28–34 cm
+19 cm
 
-18–21 cm
+Hasta 65 kg
+
+L
+
+29 cm
+
+32 cm
+
+20,5 cm
+
+Hasta 75 kg
 
 XL
 
-31 cm
+34 cm
 
-30–38 cm
+22 cm
 
-20–23 cm
+Hasta 100 kg
+
+Deslizá para ver todas las medidas
 
 Cómo medirte
 
 De pie, rodeá la pierna por debajo de la rodilla con una cinta métrica, sin apretar, para comparar el contorno superior. Medí también donde termina la manga para comparar el contorno inferior y verificá el largo total.
+
+Las medidas son aproximadas y pueden presentar pequeñas variaciones. El peso indicado es orientativo.
 
 Lo que necesitás saber.
 
@@ -18564,24 +19520,7 @@ Lavalas a mano y dejalas secar de forma natural. Evitá la exposición intensa a
 Características:
 - #mg3105 *{box-sizing: border-box}
 - #mg3105 h2,#mg3105 h3,#mg3105 p{margin: 0}
-- #mg3105.mg-hero{ padding: 34px 26px; background:var(--soft); border-radius:20px
-- #mg3105 h2{ font-size: clamp(27px,4.5vw,40px); line-height:1.16; letter-spacing:-.8px; font-weight:750
-- #mg3105 h2 span{color: var(--g)}
-- #mg3105.mg-hero p{ margin-top: 18px; max-width:670px; font-size:17px
-- #mg3105.mg-section{padding: 28px 5px}
-- #mg3105 h3{ font-size: clamp(22px,3.4vw,28px); line-height:1.25; letter-spacing:-.4px; font-weight:700
-- #mg3105.mg-section p{ margin-top: 12px; font-size:16px
-- #mg3105.mg-points{ list-style: none; margin:20px 0 0; padding:0
-- #mg3105.mg-points li{ position: relative; padding:0 0 0 20px; margin-top:12px; font-size:16px
-- #mg3105.mg-image{margin: 0 0 25px}
-- #mg3105.mg-image[hidden]{display: none}
-- #mg3105.mg-image img{ display: block; width:100%; height:auto; border-radius:16px
-- #mg3105.mg-sizebox{ padding: 25px; border:1px solid #dcebe3; border-radius:18px; background:#fff
-- #mg3105.mg-sizes{ display: flex; flex-wrap:wrap; gap:10px; margin:18px 0
-- #mg3105.mg-size: disabled{ opacity:.4; text-decoration:line-through; cursor:not-allowed
-- #mg3105.mg-choice{ min-height: 25px; font-size:14px
-- #mg3105.mg-table-wrap{ overflow-x: auto; margin-top:20px; border:1px solid #dcebe3; border-radius:12px
-- #mg3105 table{ border-collapse:</g:description>
+- #mg3105.mg-hero{ padding: 34px 26px; background:var(--soft); bo</g:description>
       <g:link>https://milgenialuruguay.com/products/canilleras-de-futbol-largas?variant=67951835676986</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/Portada_bd66eb2a-b633-466c-a7e2-4c872698c311.png?v=1794250911</g:image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo1_ac27e5d5-6873-4339-ad21-f5827ad9f587.png?v=1794251192</g:additional_image_link>
@@ -18615,18 +19554,18 @@ Características:
       <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg3105.mg-sizes{ display</g:attribute_name><g:attribute_value>flex; flex-wrap:wrap; gap:10px; margin:18px 0</g:attribute_value></g:product_detail>
       <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg3105.mg-size</g:attribute_name><g:attribute_value>disabled{ opacity:.4; text-decoration:line-through; cursor:not-allowed</g:attribute_value></g:product_detail>
       <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg3105.mg-choice{ min-height</g:attribute_name><g:attribute_value>25px; font-size:14px</g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg3105.mg-table-wrap{ overflow-x</g:attribute_name><g:attribute_value>auto; margin-top:20px; border:1px solid #dcebe3; border-radius:12px</g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg3105 table{ border-collapse</g:attribute_name><g:attribute_value>collapse; width:100%; min-width:420px; margin:0; font-size:14px</g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg3105 th{ background</g:attribute_name><g:attribute_value>var(--g); color:#fff; padding:13px 10px; text-align:center; font-weight:700</g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg3105 td{ padding</g:attribute_name><g:attribute_value>13px 10px; text-align:center; border-bottom:1px solid #dcebe3; color:var(--ink)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg3105.mg-table-wrap</g:attribute_name><g:attribute_value>focus-visible{ outline:2px solid var(--g); outline-offset:3px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg3105 tbody th{ background</g:attribute_name><g:attribute_value>#fff; color:var(--g); font-weight:750; border-bottom:1px solid #dcebe3</g:attribute_value></g:product_detail>
       <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg3105 tbody tr</g:attribute_name><g:attribute_value>nth-child(even){ background:var(--soft)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg3105 table tr &gt;</g:attribute_name><g:attribute_value>first-child{ position:sticky; left:0; z-index:1; border-right:1px solid #dcebe3</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg3105.mg-table-unit{ font-size</g:attribute_name><g:attribute_value>.9em; font-weight:500</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg3105.mg-scroll-hint svg{ width</g:attribute_name><g:attribute_value>16px; height:16px; color:var(--g)</g:attribute_value></g:product_detail>
       <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg3105.mg-measure{ margin-top</g:attribute_name><g:attribute_value>18px; padding:17px; background:var(--soft); border-radius:12px; font-size:14px</g:attribute_value></g:product_detail>
       <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg3105.mg-measure p{ margin</g:attribute_name><g:attribute_value>7px 0 0</g:attribute_value></g:product_detail>
       <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg3105.mg-note{ margin-top</g:attribute_name><g:attribute_value>10px; font-size:12px; color:#5c7167</g:attribute_value></g:product_detail>
       <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg3105.mg-buy</g:attribute_name><g:attribute_value>hover{ background:#07885b</g:attribute_value></g:product_detail>
       <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg3105.mg-buy svg{ width</g:attribute_name><g:attribute_value>23px; height:23px; flex-shrink:0</g:attribute_value></g:product_detail>
       <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg3105.mg-buy span{ flex</g:attribute_name><g:attribute_value>1</g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg3105 button</g:attribute_name><g:attribute_value>focus-visible</g:attribute_value></g:product_detail>
     </item>
     <item>
       <g:id>3105-4</g:id>
@@ -18650,7 +19589,25 @@ Características:
 
 #mg3105.mg-size[aria-pressed="true"]{ border-color:var(--g); background:var(--g); color:#fff;
 
+/* GUIA DE TALLES */
+
+#mg3105.mg-table-wrap{ width:100%; max-width:100%; overflow-x:auto; margin-top:20px; border:1px solid #dcebe3; border-radius:12px;
+
+-webkit-overflow-scrolling:touch; overscroll-behavior-x:contain; scrollbar-width:thin; scrollbar-color:#b4d9c5 #eff8f3;
+
+#mg3105 table{ border-collapse:separate; border-spacing:0; width:100%; min-width:540px; margin:0; font-size:14px; font-variant-numeric:tabular-nums; border:0; box-shadow:none;
+
+#mg3105 th{ background:var(--g); color:#fff; padding:13px 10px; text-align:center; font-weight:700; border:0; line-height:1.4;
+
+#mg3105 td{ padding:13px 10px; text-align:center; border:0; border-bottom:1px solid #dcebe3; color:var(--ink); white-space:nowrap; background:#fff;
+
 #mg3105 tbody tr[data-selected="true"]{ background:#d8f3e5; box-shadow:inset 4px 0 var(--g);
+
+#mg3105 tbody tr[data-selected="true"] td,
+
+#mg3105 tbody tr[data-selected="true"] th{ background:#d8f3e5;
+
+#mg3105.mg-scroll-hint{ display:none; align-items:center; justify-content:center; gap:7px; margin-top:10px; color:#5c7167; font-size:11px;
 
 #mg3105.mg-buy{ display:flex; align-items:center; gap:12px; justify-content:center; width:100%; margin-top:23px; padding:17px 20px; background:var(--g); border:0; border-radius:12px; color:#fff; font-family:inherit; font-size:17px; font-weight:700; cursor:pointer;
 
@@ -18659,6 +19616,8 @@ Características:
 #mg3105-cart button{ padding:10px 14px; border:0; border-radius:8px; background:#eff8f3; font:inherit; cursor:pointer;
 
 #mg3105-cart.mg-cart-link{ display:block; margin-top:20px; padding:15px; background:#08a56e; color:#fff; text-decoration:none; text-align:center; border-radius:10px; font-weight:700;
+
+/* RESPONSIVE */
 
 Canilleras de fútbol largas · Color negro
 
@@ -18684,41 +19643,61 @@ Contorno superior
 
 Contorno inferior
 
+Peso orientativo
+
+XS
+
+27 cm
+
+26,5 cm
+
+17 cm
+
+Hasta 30 kg
+
 S
 
-28 cm
+28,5 cm
 
-24–30 cm
+18 cm
 
-14–17 cm
+Hasta 50 kg
 
 M
 
-29 cm
-
-26–32 cm
-
-16–19 cm
-
-L
+28 cm
 
 30 cm
 
-28–34 cm
+19 cm
 
-18–21 cm
+Hasta 65 kg
+
+L
+
+29 cm
+
+32 cm
+
+20,5 cm
+
+Hasta 75 kg
 
 XL
 
-31 cm
+34 cm
 
-30–38 cm
+22 cm
 
-20–23 cm
+Hasta 100 kg
+
+Deslizá para ver todas las medidas
 
 Cómo medirte
 
 De pie, rodeá la pierna por debajo de la rodilla con una cinta métrica, sin apretar, para comparar el contorno superior. Medí también donde termina la manga para comparar el contorno inferior y verificá el largo total.
+
+Las medidas son aproximadas y pueden presentar pequeñas variaciones. El peso indicado es orientativo.
 
 Lo que necesitás saber.
 
@@ -18749,24 +19728,7 @@ Lavalas a mano y dejalas secar de forma natural. Evitá la exposición intensa a
 Características:
 - #mg3105 *{box-sizing: border-box}
 - #mg3105 h2,#mg3105 h3,#mg3105 p{margin: 0}
-- #mg3105.mg-hero{ padding: 34px 26px; background:var(--soft); border-radius:20px
-- #mg3105 h2{ font-size: clamp(27px,4.5vw,40px); line-height:1.16; letter-spacing:-.8px; font-weight:750
-- #mg3105 h2 span{color: var(--g)}
-- #mg3105.mg-hero p{ margin-top: 18px; max-width:670px; font-size:17px
-- #mg3105.mg-section{padding: 28px 5px}
-- #mg3105 h3{ font-size: clamp(22px,3.4vw,28px); line-height:1.25; letter-spacing:-.4px; font-weight:700
-- #mg3105.mg-section p{ margin-top: 12px; font-size:16px
-- #mg3105.mg-points{ list-style: none; margin:20px 0 0; padding:0
-- #mg3105.mg-points li{ position: relative; padding:0 0 0 20px; margin-top:12px; font-size:16px
-- #mg3105.mg-image{margin: 0 0 25px}
-- #mg3105.mg-image[hidden]{display: none}
-- #mg3105.mg-image img{ display: block; width:100%; height:auto; border-radius:16px
-- #mg3105.mg-sizebox{ padding: 25px; border:1px solid #dcebe3; border-radius:18px; background:#fff
-- #mg3105.mg-sizes{ display: flex; flex-wrap:wrap; gap:10px; margin:18px 0
-- #mg3105.mg-size: disabled{ opacity:.4; text-decoration:line-through; cursor:not-allowed
-- #mg3105.mg-choice{ min-height: 25px; font-size:14px
-- #mg3105.mg-table-wrap{ overflow-x: auto; margin-top:20px; border:1px solid #dcebe3; border-radius:12px
-- #mg3105 table{ border-collapse:</g:description>
+- #mg3105.mg-hero{ padding: 34px 26px; background:var(--soft); bo</g:description>
       <g:link>https://milgenialuruguay.com/products/canilleras-de-futbol-largas?variant=67951835742522</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/Portada_bd66eb2a-b633-466c-a7e2-4c872698c311.png?v=1794250911</g:image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo1_ac27e5d5-6873-4339-ad21-f5827ad9f587.png?v=1794251192</g:additional_image_link>
@@ -18800,18 +19762,18 @@ Características:
       <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg3105.mg-sizes{ display</g:attribute_name><g:attribute_value>flex; flex-wrap:wrap; gap:10px; margin:18px 0</g:attribute_value></g:product_detail>
       <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg3105.mg-size</g:attribute_name><g:attribute_value>disabled{ opacity:.4; text-decoration:line-through; cursor:not-allowed</g:attribute_value></g:product_detail>
       <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg3105.mg-choice{ min-height</g:attribute_name><g:attribute_value>25px; font-size:14px</g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg3105.mg-table-wrap{ overflow-x</g:attribute_name><g:attribute_value>auto; margin-top:20px; border:1px solid #dcebe3; border-radius:12px</g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg3105 table{ border-collapse</g:attribute_name><g:attribute_value>collapse; width:100%; min-width:420px; margin:0; font-size:14px</g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg3105 th{ background</g:attribute_name><g:attribute_value>var(--g); color:#fff; padding:13px 10px; text-align:center; font-weight:700</g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg3105 td{ padding</g:attribute_name><g:attribute_value>13px 10px; text-align:center; border-bottom:1px solid #dcebe3; color:var(--ink)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg3105.mg-table-wrap</g:attribute_name><g:attribute_value>focus-visible{ outline:2px solid var(--g); outline-offset:3px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg3105 tbody th{ background</g:attribute_name><g:attribute_value>#fff; color:var(--g); font-weight:750; border-bottom:1px solid #dcebe3</g:attribute_value></g:product_detail>
       <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg3105 tbody tr</g:attribute_name><g:attribute_value>nth-child(even){ background:var(--soft)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg3105 table tr &gt;</g:attribute_name><g:attribute_value>first-child{ position:sticky; left:0; z-index:1; border-right:1px solid #dcebe3</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg3105.mg-table-unit{ font-size</g:attribute_name><g:attribute_value>.9em; font-weight:500</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg3105.mg-scroll-hint svg{ width</g:attribute_name><g:attribute_value>16px; height:16px; color:var(--g)</g:attribute_value></g:product_detail>
       <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg3105.mg-measure{ margin-top</g:attribute_name><g:attribute_value>18px; padding:17px; background:var(--soft); border-radius:12px; font-size:14px</g:attribute_value></g:product_detail>
       <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg3105.mg-measure p{ margin</g:attribute_name><g:attribute_value>7px 0 0</g:attribute_value></g:product_detail>
       <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg3105.mg-note{ margin-top</g:attribute_name><g:attribute_value>10px; font-size:12px; color:#5c7167</g:attribute_value></g:product_detail>
       <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg3105.mg-buy</g:attribute_name><g:attribute_value>hover{ background:#07885b</g:attribute_value></g:product_detail>
       <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg3105.mg-buy svg{ width</g:attribute_name><g:attribute_value>23px; height:23px; flex-shrink:0</g:attribute_value></g:product_detail>
       <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg3105.mg-buy span{ flex</g:attribute_name><g:attribute_value>1</g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg3105 button</g:attribute_name><g:attribute_value>focus-visible</g:attribute_value></g:product_detail>
     </item>
     <item>
       <g:id>3104-0</g:id>
@@ -28230,7 +29192,7 @@ Características:
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/5_5_11zon_e9447dcd-b6bf-4d99-a433-1201f9b45177.webp?v=1766509060</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/mainimage5Escobilla-de-Lavado-de-ventanas-limpiaparabrisas-magn-tico-de-gran-succi-n-doble-cara-limpieza-c.webp?v=1766509060</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/H723e29cebfdc4572a5e1b1f75d68d276F.webp?v=1766509060</g:additional_image_link>
-      <g:availability>out_of_stock</g:availability>
+      <g:availability>in_stock</g:availability>
       <g:price>1190.00 UYU</g:price>
       <g:sale_price>970.00 UYU</g:sale_price>
       <g:brand>Mil Genial Uruguay</g:brand>
@@ -35659,7 +36621,7 @@ Ganchos desmontables incluidos. Instalación súper fácil. Tu hogar va a respir
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/lifestyle-1776102121505.jpg?v=1776102260</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/situacional-1776102164007.jpg?v=1776102260</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/beneficio-1776100382141.jpg?v=1776102260</g:additional_image_link>
-      <g:availability>out_of_stock</g:availability>
+      <g:availability>in_stock</g:availability>
       <g:price>1190.00 UYU</g:price>
       <g:sale_price>890.00 UYU</g:sale_price>
       <g:brand>MilGenial Uruguay</g:brand>
@@ -35989,7 +36951,7 @@ Características:
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo1_abee90d0-640a-4990-af9c-749585fcb292.png?v=1795272156</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo2_0de28f02-d9d5-4bd9-a1f2-3669a2a1a878.png?v=1795272182</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/detalle-soporte-510cfd35-b27a-4183-bb62-a1d8d106edf2.jpg?v=1795270585</g:additional_image_link>
-      <g:availability>out_of_stock</g:availability>
+      <g:availability>in_stock</g:availability>
       <g:price>1690.00 UYU</g:price>
       <g:sale_price>1290.00 UYU</g:sale_price>
       <g:brand>MilGenial Uruguay</g:brand>
@@ -51949,7 +52911,7 @@ Descubrí los colores e</g:description>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo3_b7e73a0f-2534-4ed6-975c-e03373816dd1.png?v=1796394068</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo2_3c2580f7-5fdd-4acb-a0c0-4cfcaae516ad.png?v=1796394067</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo4_5fb25121-ebea-47a1-8214-a230da81d977.png?v=1796394068</g:additional_image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>990.00 UYU</g:price>
       <g:sale_price>711.00 UYU</g:sale_price>
       <g:brand>MilGenial Uruguay</g:brand>
@@ -55219,7 +56181,7 @@ Elegí a tu rival y que empiece el desafío.
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo4_6b53348e-226d-4d0b-b858-eb4fb967162a.png?v=1795181994</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo3_603390f0-b3fc-4938-b9cf-115ac2ce8e7f.png?v=1795181427</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo5_bc95c462-2d10-40a1-9f50-9e98b4ce8355.png?v=1795182688</g:additional_image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>1590.00 UYU</g:price>
       <g:sale_price>1290.00 UYU</g:sale_price>
       <g:brand>MilGenial Uruguay</g:brand>
@@ -56698,7 +57660,7 @@ Guía de 3,5 m</g:description>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/estaca-en-el-cantero-122bd5a7-32d0-4b54-a1fe-d1caf5c7fcdf.jpg?v=1791219228</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/detalle-de-la-gota-d0dea5b0-9fc3-4b13-a18d-28fcc5d9da28.jpg?v=1791216688</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/before-afeter.png?v=1791220703</g:additional_image_link>
-      <g:availability>out_of_stock</g:availability>
+      <g:availability>in_stock</g:availability>
       <g:price>1199.00 UYU</g:price>
       <g:sale_price>990.00 UYU</g:sale_price>
       <g:brand>MilGenial Uruguay</g:brand>
@@ -100188,7 +101150,7 @@ OBTENER IMAGEN ORIGINAL DESDE SHOPIFY
       <g:link>https://milgenialuruguay.com/products/set-de-rollos-de-30mt-para-lapiz-3d-filamento-pla-30-colores?variant=47055956803898</g:link>
       <g:image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/mdoelo1_44776451-136d-4eb2-8774-f85d9f7d9845.png?v=1796413762</g:image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/portada_86894a35-3f47-413f-89aa-9180c24b33e5.png?v=1796413762</g:additional_image_link>
-      <g:availability>out_of_stock</g:availability>
+      <g:availability>in_stock</g:availability>
       <g:price>690.00 UYU</g:price>
       <g:sale_price>490.00 UYU</g:sale_price>
       <g:brand>MilGenial Uruguay</g:brand>
@@ -104080,7 +105042,7 @@ Características:
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo2_ac1b75b1-088f-4a1a-8c6d-da9ec6b79091.png?v=1795199764</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo3_1170dc54-21ea-4eb2-baba-ebaafaf11e2e.png?v=1795199764</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo4_8629d6a9-2099-4a01-823d-c5210e89b350.png?v=1795200483</g:additional_image_link>
-      <g:availability>out_of_stock</g:availability>
+      <g:availability>in_stock</g:availability>
       <g:price>1790.00 UYU</g:price>
       <g:sale_price>1190.00 UYU</g:sale_price>
       <g:brand>MilGenial Uruguay</g:brand>
@@ -134003,7 +134965,7 @@ Características:
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/urban-3.jpg?v=1731104978</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/urban-1.jpg?v=1731104981</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/urban-2.jpg?v=1731104984</g:additional_image_link>
-      <g:availability>out_of_stock</g:availability>
+      <g:availability>in_stock</g:availability>
       <g:price>1100.00 UYU</g:price>
       <g:sale_price>890.00 UYU</g:sale_price>
       <g:brand>MilGenial Uruguay</g:brand>
@@ -165133,7 +166095,7 @@ Características:
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/3_44f9cccf-b7de-454f-80e8-a8455388eecf.jpg?v=1731352768</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/som-1.jpg?v=1731087905</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/4_4d6812ea-78a6-403a-8bf6-70984adf0b0d.jpg?v=1731353100</g:additional_image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>1390.00 UYU</g:price>
       <g:sale_price>990.00 UYU</g:sale_price>
       <g:brand>MilGenial Uruguay</g:brand>
@@ -178526,7 +179488,7 @@ La suciedad acumulada en los rieles de las ventanas es difícil de alcanzar y pu
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/H95f869d4913847748db584ec546625eeL.webp?v=1731079474</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/Hbdf21456b95b44d19e611de802c3bda8Z.webp?v=1731079477</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/H29ad2653ab124ec4b1bb5e3157ed09432.webp?v=1731079480</g:additional_image_link>
-      <g:availability>out_of_stock</g:availability>
+      <g:availability>in_stock</g:availability>
       <g:price>490.00 UYU</g:price>
       <g:sale_price>129.00 UYU</g:sale_price>
       <g:brand>Mil Genial Uruguay</g:brand>
