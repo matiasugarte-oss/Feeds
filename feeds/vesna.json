@@ -1,7 +1,7 @@
 {
  "tienda": "Vesna",
  "url": "https://vesna.com.ar",
- "generado": "2026-12-25T02:51:31+00:00",
+ "generado": "2026-12-25T10:49:34+00:00",
  "total": 248,
  "productos": [
   {
@@ -1926,7 +1926,6 @@
     {
      "sku": "S27CAGIG#CRU#L",
      "opciones": {
-      "Color": "CRUDO",
       "Talle": "L"
      },
      "precio": 185000.0,
@@ -1939,7 +1938,6 @@
     {
      "sku": "S27CAGIG#CRU#M",
      "opciones": {
-      "Color": "CRUDO",
       "Talle": "M"
      },
      "precio": 185000.0,
@@ -1952,7 +1950,6 @@
     {
      "sku": "S27CAGIG#CRU#S",
      "opciones": {
-      "Color": "CRUDO",
       "Talle": "S"
      },
      "precio": 185000.0,
@@ -6946,7 +6943,6 @@
     {
      "sku": "S27CNLAR#NA#U",
      "opciones": {
-      "Color": "NATURAL",
       "Talle": "U"
      },
      "precio": 70000.0,
@@ -6959,7 +6955,6 @@
     {
      "sku": "S27CNLAR#SU#U",
      "opciones": {
-      "Color": "SUELA",
       "Talle": "U"
      },
      "precio": 70000.0,
@@ -9174,7 +9169,7 @@
     {
      "sku": "ZV167I##0",
      "opciones": {
-      "Color": "TALLE UNICO"
+      "Talle": "TALLE UNICO"
      },
      "precio": 229000.0,
      "precio_anterior": null,
@@ -9905,9 +9900,9 @@
      },
      "precio": 85000.0,
      "precio_anterior": null,
-     "disponible": true,
+     "disponible": false,
      "preorden": false,
-     "stock": 1,
+     "stock": 0,
      "url": "https://vesna.com.ar/productos/musculosa-itzel/?variant=1594926420"
     },
     {
@@ -17097,7 +17092,7 @@
     {
      "sku": "D222W##L",
      "opciones": {
-      "Talle": "L"
+      "Color": "L"
      },
      "precio": 45000.0,
      "precio_anterior": 60000.0,
@@ -17633,6 +17628,7 @@
     {
      "sku": "S27ACTWI#VE#TU",
      "opciones": {
+      "Color": "VERDE",
       "Talle": "TALLE UNICO"
      },
      "precio": 30000.0,
@@ -17645,6 +17641,7 @@
     {
      "sku": "S27ACTWI#AZ#TU",
      "opciones": {
+      "Color": "AZUL",
       "Talle": "TALLE UNICO"
      },
      "precio": 30000.0,
@@ -19194,7 +19191,6 @@
     {
      "sku": "S27CRSED#CH#TU",
      "opciones": {
-      "Color": "CHOCOLATE",
       "Talle": "TALLE UNICO"
      },
      "precio": 240000.0,

@@ -1,8 +1,8 @@
 {
  "tienda": "Diamond Computacion",
  "url": "https://www.diamondcomputacion.com.ar",
- "generado": "2026-12-25T02:46:18+00:00",
- "total": 1480,
+ "generado": "2026-12-25T10:44:40+00:00",
+ "total": 1487,
  "productos": [
   {
    "titulo": "Memoria MicroSD Hiksemi Neo Con Adaptador",
@@ -19331,7 +19331,7 @@
    "caracteristicas": {
     "IVA": "21%"
    },
-   "precio_desde": 26400.0,
+   "precio_desde": 24800.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -19358,7 +19358,7 @@
       "Color": "Oro Rosado",
       "stockensucursal": "0"
      },
-     "precio": 26400.0,
+     "precio": 24800.0,
      "precio_anterior": null,
      "disponible": false,
      "preorden": false,
@@ -19511,7 +19511,7 @@
       "Color": "Amarillo",
       "stockensucursal": "0"
      },
-     "precio": 27600.0,
+     "precio": 25900.0,
      "precio_anterior": null,
      "disponible": false,
      "preorden": false,
@@ -30115,6 +30115,52 @@
    ]
   },
   {
+   "titulo": "Escritorio Gamer Raptor Glow Station SE RGB",
+   "url": "https://www.diamondcomputacion.com.ar/escritorio-gamer-raptor-glow-station-se-rgb/p",
+   "marca": "Raptor",
+   "categorias": [
+    "Sillas y Escritorios",
+    "Escritorios"
+   ],
+   "descripcion": "Escritorio Gamer Raptor Glow Station SE RGB. La superficie o estructura usa madera mdf. Mide 120 x 60 x 75 cm.\n\nMarca Raptor\n\nMedidas 120 x 60 x 75 cm\n\nMaterial de la tapa Madera MDF\n\nMaterial de la estructura Metal\n\nPasacables Sí\n\nRegulación de altura No\n\nSoporte para monitor No",
+   "caracteristicas": {
+    "Tipo de escritorio": "Gamer",
+    "Material de la tapa": "Madera MDF",
+    "Material de la estructura": "Metal",
+    "Color": "Negro",
+    "Medidas": "120 x 60 x 75 cm",
+    "Peso": "15 kg",
+    "IVA": "21%",
+    "Pasacables": "Sí",
+    "Soporte para monitor": "No",
+    "Soporte para CPU": "No",
+    "Gancho para auriculares": "Sí",
+    "Iluminación RGB": "Sí",
+    "Regulación de altura": "No",
+    "stockensucursal": "0"
+   },
+   "precio_desde": 158900.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167076/0000000000418176000351252RAP-ESC-SE-RGB-005---1-.jpg?v=639172308177670000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167077/0000000000418176000251252RAP-ESC-SE-RGB-005---2-.jpg?v=639172308178030000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167078/0000000000418176000151251RAP-ESC-SE-RGB-005---3-.jpg?v=639172308178070000"
+   ],
+   "variantes": [
+    {
+     "sku": "418176",
+     "opciones": {},
+     "precio": 158900.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 10,
+     "url": "https://www.diamondcomputacion.com.ar/escritorio-gamer-raptor-glow-station-se-rgb/p?skuId=2812"
+    }
+   ]
+  },
+  {
    "titulo": "Placa de video MSI GeForce RTX 5050 Ventus 2X OC 8GB",
    "url": "https://www.diamondcomputacion.com.ar/placa-de-video-msi-rtx-5050-ventus-2x-oc-8g/p",
    "marca": "MSI",
@@ -30155,6 +30201,51 @@
      "preorden": false,
      "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/placa-de-video-msi-rtx-5050-ventus-2x-oc-8g/p?skuId=2810"
+    }
+   ]
+  },
+  {
+   "titulo": "Placa de video MSI GeForce RTX 5060 Ti Gaming Trio OC 8GB White",
+   "url": "https://www.diamondcomputacion.com.ar/placa-de-video-msi-rtx-5060ti-gaming-trio-oc-8g-wh/p",
+   "marca": "MSI",
+   "categorias": [
+    "Componentes de PC",
+    "Placas de Video",
+    "Nvidia"
+   ],
+   "descripcion": "Sumá gráficos dedicados a tu PC con la MSI GeForce RTX 5060 Ti Gaming Trio OC. Tiene 8 GB de memoria de video para juegos y aplicaciones compatibles.\n\nMSI GeForce RTX 5060 Ti Gaming Trio OC lleva 8 GB GDDR7 de memoria de video para el procesamiento gráfico.\n\nLa alimentación de la placa usa 1 x 16 pines.\n\nMarca MSI\n\nModelo GeForce RTX 5060 Ti Gaming Trio OC\n\nMemoria de video 8 GB\n\nTipo de memoria GDDR7\n\nConectores de alimentación 1 x 16 pines\n\nFuente recomendada 600 W\n\nHDMI 1\n\nDisplayPort 3",
+   "caracteristicas": {
+    "Modelo": "RTX 5060TI GAMING TRIO OC 8G WH",
+    "Memoria de video": "8GB",
+    "Tipo de memoria": "GDDR7",
+    "Velocidad de memoria": "28 Gbps",
+    "Interfaz de memoria": "PCI Express® Gen 5",
+    "IVA": "10.5%",
+    "Resolución máxima": "7680 x 4320",
+    "Fuente recomendada": "600 W",
+    "Conectores de alimentación": "1 x 16 pines",
+    "CUDA Cores": "4608",
+    "HDMI": "1",
+    "Displayport": "3"
+   },
+   "precio_desde": 1307200.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167109/418096_1.png?v=639098863252200000"
+   ],
+   "variantes": [
+    {
+     "sku": "418096",
+     "opciones": {
+      "stockensucursal": "0"
+     },
+     "precio": 1307200.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 1,
+     "url": "https://www.diamondcomputacion.com.ar/placa-de-video-msi-rtx-5060ti-gaming-trio-oc-8g-wh/p?skuId=2808"
     }
    ]
   },
@@ -30280,6 +30371,52 @@
      "preorden": false,
      "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/placa-de-video-msi-gt1030-4g-lp-ddr4-oc/p?skuId=2804"
+    }
+   ]
+  },
+  {
+   "titulo": "Escritorio Gamer Raptor Glow Station RGB",
+   "url": "https://www.diamondcomputacion.com.ar/escritorio-gamer-raptor-glow-station-rgb/p",
+   "marca": "Raptor",
+   "categorias": [
+    "Sillas y Escritorios",
+    "Escritorios"
+   ],
+   "descripcion": "Escritorio Gamer Raptor Glow Station RGB. La superficie o estructura usa madera mdf. Mide 120 x 60 x 75 cm.\n\nMarca Raptor\n\nMedidas 120 x 60 x 75 cm\n\nMaterial de la tapa Madera MDF\n\nMaterial de la estructura Metal\n\nPasacables Sí\n\nRegulación de altura No\n\nSoporte para monitor No",
+   "caracteristicas": {
+    "Tipo de escritorio": "Gamer",
+    "Material de la tapa": "Madera MDF",
+    "Material de la estructura": "Metal",
+    "Color": "Negro",
+    "Medidas": "120 x 60 x 75 cm",
+    "Peso": "15 kg",
+    "IVA": "21%",
+    "Pasacables": "Sí",
+    "Soporte para monitor": "No",
+    "Soporte para CPU": "No",
+    "Gancho para auriculares": "Sí",
+    "Iluminación RGB": "Sí",
+    "Regulación de altura": "No",
+    "stockensucursal": "0"
+   },
+   "precio_desde": 425500.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167079/000000000041817753015RAP-ESC-SE-RGB-005---1-.jpg?v=639172309276970000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167080/0000000000418177000253100RAP-ESC-SE-RGB-005---3-.jpg?v=639172309276970000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167081/0000000000418177000353100RAP-ESC-SE-RGB-005---2-.jpg?v=639172309276970000"
+   ],
+   "variantes": [
+    {
+     "sku": "418177",
+     "opciones": {},
+     "precio": 425500.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 10,
+     "url": "https://www.diamondcomputacion.com.ar/escritorio-gamer-raptor-glow-station-rgb/p?skuId=2803"
     }
    ]
   },
@@ -31993,7 +32130,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/raton-inalmbrico-redragon-king-pro-m916-pro/p?skuId=2693"
     },
     {
@@ -33388,6 +33525,48 @@
      "preorden": false,
      "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/cable-4-en-1-tipo-cusblightning-netmak-nm-123/p?skuId=2632"
+    }
+   ]
+  },
+  {
+   "titulo": "Cargador Auto Netmak NM-UCC14 48W USB-C USB con Cable",
+   "url": "https://www.diamondcomputacion.com.ar/cargador-pauto-netmak-usbc-48w-nm-ucc14-ccable/p",
+   "marca": "Netmak",
+   "categorias": [
+    "Accesorios Celulares",
+    "Cargadores",
+    "Cargadores p",
+    " Auto"
+   ],
+   "descripcion": "Cargador Auto Netmak NM-UCC14 48W USB-C USB con Cable. Los datos eléctricos de esta versión son 48. Conector de salida: USB-C / USB.\n\nMarca Netmak\n\nPotencia total (W) 48\n\nPotencia por puerto (W) USB-C: 30 USB (QC 3.0): 18\n\nProtocolos de carga USB Power Delivery, Qualcomm Quick Charge\n\nTensión de entrada (V) 12 - 24 V DC\n\nCable incluido Sí\n\nPotencia 48 W\n\nConexión USB-C / USB\n\nPotencia 48W",
+   "caracteristicas": {
+    "Cable incluido": "Sí",
+    "Cantidad por tipo de salida": "USB-C: 1\nUSB: 1",
+    "Potencia por puerto (W)": "USB-C: 30\nUSB (QC 3.0): 18",
+    "Potencia total (W)": "48",
+    "Protocolos de carga": "USB Power Delivery, Qualcomm Quick Charge",
+    "Tensión de entrada (V)": "12 - 24 V DC",
+    "stockensucursal": "0",
+    "IVA": "21%"
+   },
+   "precio_desde": 6900.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/166326/55481414_1.png?v=639046991273270000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/166327/55481414_2.png?v=639046991273600000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/166328/55481414_3.png?v=639046991273600000"
+   ],
+   "variantes": [
+    {
+     "sku": "55481414",
+     "opciones": {},
+     "precio": 6900.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 100,
+     "url": "https://www.diamondcomputacion.com.ar/cargador-pauto-netmak-usbc-48w-nm-ucc14-ccable/p?skuId=2630"
     }
    ]
   },
@@ -35995,7 +36174,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/mouse-gamer-raptor-storm-grip-inalambrico-rgb/p?skuId=2499"
     },
     {
@@ -37653,7 +37832,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/camara-ip-cloud-tp-link-tapo-c500-wifi-full-hd/p?skuId=2436"
     }
    ]
@@ -37977,6 +38156,52 @@
      "preorden": false,
      "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/memoria-microsd-adata/p?skuId=3619"
+    }
+   ]
+  },
+  {
+   "titulo": "Micrófono Netmak NM-MC7 Dinámico Black",
+   "url": "https://www.diamondcomputacion.com.ar/microfono-netmak-dinamico-black-nm-mc7/p",
+   "marca": "Netmak",
+   "categorias": [
+    "Perifericos",
+    "Micrófono"
+   ],
+   "descripcion": "Netmak NM-MC7. Su patrón de captación es unidireccional. Se conecta mediante USB.\n\nMarca Netmak\n\nModelo NM-MC7\n\nTipo de conexión USB\n\nPatrón polar Unidireccional\n\nLargo del cable 2.5 m",
+   "caracteristicas": {
+    "Marca": "Netmak",
+    "Modelo": "NM-MC7",
+    "Garantía": "6 meses",
+    "IVA": "21%",
+    "Frecuencia": "100 Hz - 12 kHz",
+    "Impedancia": "600 Ω",
+    "Sensibilidad": "-56 ± 3 dB",
+    "RMS": "Dinámico (salida 6.3 mm + adaptador 3.5 mm)",
+    "Patron Polar": "Unidireccional",
+    "stockensucursal": "0",
+    "Peso": "No especificado",
+    "Largo del cable": "2.5 m",
+    "Tipo de conexión": "USB",
+    "Bluetooth": "No",
+    "RGB": "No"
+   },
+   "precio_desde": 7600.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/165667/754540210_1.png?v=639035723155670000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/165668/754540210_2.png?v=639035723155830000"
+   ],
+   "variantes": [
+    {
+     "sku": "754540210",
+     "opciones": {},
+     "precio": 7600.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 100,
+     "url": "https://www.diamondcomputacion.com.ar/microfono-netmak-dinamico-black-nm-mc7/p?skuId=2418"
     }
    ]
   },
@@ -41943,6 +42168,52 @@
      "preorden": false,
      "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/cooler-evolabs-pack-cryofan-12-argb/p?skuId=2231"
+    }
+   ]
+  },
+  {
+   "titulo": "Gabinete Evolabs Duality EVO-205A C/FAN",
+   "url": "https://www.diamondcomputacion.com.ar/gabinete-evolabs-duality-evo-205a-cfan/p",
+   "marca": "Evolabs",
+   "categorias": [
+    "Componentes de PC",
+    "Gabinetes"
+   ],
+   "descripcion": "Armá tu PC en el Evolabs Duality EVO-205A C/FAN. El gabinete admite placas madre ATX / Micro-ATX / Mini-ITX.\n\nAdmite placas de video de hasta 345 mm y disipadores de hasta 160 mm. El gabinete incluye puertos 1× USB 3.0 + 2× USB 2.0 + HD Audio.\n\nMarca Evolabs\n\nModelo Duality EVO-205A C/FAN\n\nFormato de placa madre admitido ATX / Micro-ATX / Mini-ITX\n\nLargo máximo de placa de video 345 mm\n\nAltura máxima de disipador 160 mm\n\nPuertos del gabinete 1× USB 3.0 + 2× USB 2.0 + HD Audio\n\nRadiadores compatibles 120/240/360\n\nFuente incluida No",
+   "caracteristicas": {
+    "Color": "Negro",
+    "Puertos de expansión": "7",
+    "Material": "Acero / Vidrio templado",
+    "Dimensiones": "330 × 200 × 435 mm",
+    "IVA": "10.5",
+    "Tamaño de mother": "ATX / Micro-ATX / Mini-ITX",
+    "Espacio de GPU": "345 mm",
+    "Espacio de CPU": "160 mm",
+    "Cooler de aire": "4 × 120 mm ARGB",
+    "Refrigeración Liquida": "120/240/360",
+    "Fuente": "No",
+    "Puertos I/O": "1× USB 3.0 + 2× USB 2.0 + HD Audio"
+   },
+   "precio_desde": 80900.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/165018/1--2-.png?v=639159126186230000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/165019/2--1-.png?v=639159126186300000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/165020/3--1-.png?v=639159126186370000"
+   ],
+   "variantes": [
+    {
+     "sku": "2051545205",
+     "opciones": {
+      "stockensucursal": "0"
+     },
+     "precio": 80900.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 1,
+     "url": "https://www.diamondcomputacion.com.ar/gabinete-evolabs-duality-evo-205a-cfan/p?skuId=2229"
     }
    ]
   },
@@ -46302,6 +46573,55 @@
    ]
   },
   {
+   "titulo": "Gabinete Thermaltake View 270 TG ARGB SNOW",
+   "url": "https://www.diamondcomputacion.com.ar/gabinete-thermaltake-view-270-tg-argb-snow/p",
+   "marca": "Thermaltake",
+   "categorias": [
+    "Componentes de PC",
+    "Gabinetes"
+   ],
+   "descripcion": "Armá tu PC en el Thermaltake View 270 TG ARGB SNOW. El gabinete admite placas madre E-ATX (hasta 12 x 13 pulgadas) / ATX / Micro ATX / Mini ITX.\n\nAdmite placas de video de hasta 420 mm y disipadores de hasta 180 mm. El gabinete incluye puertos 1× USB 3.2 Gen2 Tipo C, 2× USB 3.0, HD Audio.\n\nMarca Thermaltake\n\nModelo View 270 TG ARGB SNOW\n\nFormato de placa madre admitido E-ATX (hasta 12 x 13 pulgadas) / ATX / Micro ATX / Mini ITX\n\nLargo máximo de placa de video 420 mm\n\nAltura máxima de disipador 180 mm\n\nPuertos del gabinete 1× USB 3.2 Gen2 Tipo C, 2× USB 3.0, HD Audio\n\nVentiladores admitidos Frontal: 3 x 120 mm / 2 x 140 mm / Superior: 2 x 120 mm / 2 x 140 mm / Trasero: 1 x 120 mm\n\nRadiadores compatibles Frontal: hasta 360 mm, Superior: hasta 280 mm, Trasera: 120 mm\n\nFuente incluida No",
+   "caracteristicas": {
+    "Ventiladores admitidos": "Frontal: 3 x 120 mm / 2 x 140 mm / Superior: 2 x 120 mm / 2 x 140 mm / Trasero: 1 x 120 mm",
+    "Color": "Blanco",
+    "Puertos de expansión": "7",
+    "Material": "Acero / Vidrio templado",
+    "Dimensiones": "456 x 230 x 454 mm",
+    "IVA": "10.5",
+    "Tamaño de mother": "E-ATX (hasta 12 x 13 pulgadas) / ATX / Micro ATX / Mini ITX",
+    "Espacio de GPU": "420 mm",
+    "Espacio de CPU": "180 mm",
+    "Cooler de aire": "Frontal: 3×120 mm / 2×140 mm , Superior: 2×120 mm / 2×140 mm , Trasero: 1×120 mm",
+    "Refrigeración Liquida": "Frontal: hasta 360 mm , Superior: hasta 280 mm , Trasera: 120 mm",
+    "Fuente": "No",
+    "Bahía 3.5\"": "2",
+    "Bahía 2.5\"": "2",
+    "Puertos I/O": "1× USB 3.2 Gen2 Tipo C, 2× USB 3.0, HD Audio"
+   },
+   "precio_desde": 136800.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/164134/view_270_tg_argb_mid_tower_chassis_1-w.jpg?v=638930207371200000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/164135/view_270_tg_argb_mid_tower_chassis_5-w.jpg?v=638930207371370000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/164136/view_270_tg_argb_mid_tower_chassis_3-w.jpg?v=638930207371500000"
+   ],
+   "variantes": [
+    {
+     "sku": "3651122445",
+     "opciones": {
+      "stockensucursal": "0"
+     },
+     "precio": 136800.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 10,
+     "url": "https://www.diamondcomputacion.com.ar/gabinete-thermaltake-view-270-tg-argb-snow/p?skuId=1993"
+    }
+   ]
+  },
+  {
    "titulo": "Gabinete Formula V Crystal Z8 FLOE",
    "url": "https://www.diamondcomputacion.com.ar/gabinete-formula-v-crystal-z8-floe/p",
    "marca": "Formula  V",
@@ -48048,7 +48368,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/mouse-genius-nx-7000-inalambrico/p?skuId=1913"
     },
     {
@@ -51184,6 +51504,59 @@
    ]
   },
   {
+   "titulo": "Motherboard Gigabyte H610M-K LGA1700",
+   "url": "https://www.diamondcomputacion.com.ar/motherboard-gigabyte-h610m-k-lga1700/p",
+   "marca": "Gigabyte",
+   "categorias": [
+    "Componentes de PC",
+    "Motherboards",
+    "Intel"
+   ],
+   "descripcion": "Armá tu PC con la Gigabyte H610 M-K. Admite procesadores para zócalo LGA1700 y memoria DDR5.\n\nGigabyte H610M-K combina el chipset H610 con zócalo LGA1700.\n\nTiene 2 ranuras para memoria DDR5.\n\nMarca Gigabyte\n\nModelo H610M-K\n\nZócalo LGA1700\n\nRAM DDR5\n\nSlots RAM 2\n\nVariantes\n\nDDR5\n\nDDR4",
+   "caracteristicas": {
+    "RAM": "DDR5",
+    "Zocalo": "LGA1700",
+    "Slots RAM": "2",
+    "IVA": "10.5%"
+   },
+   "precio_desde": 142800.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/162661/6104457744_1.jpg.jpg?v=638812034171400000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/162662/6104457744_2.png.png?v=638812034171730000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/162663/6104457744_3.jpg.jpg?v=638812034171900000"
+   ],
+   "variantes": [
+    {
+     "sku": "6104457744",
+     "opciones": {
+      "Tipo de memoria": "DDR4",
+      "stockensucursal": "0"
+     },
+     "precio": 145800.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 1,
+     "url": "https://www.diamondcomputacion.com.ar/motherboard-gigabyte-h610m-k-lga1700/p?skuId=1637"
+    },
+    {
+     "sku": "61021550",
+     "opciones": {
+      "Tipo de memoria": "DDR5",
+      "stockensucursal": "0"
+     },
+     "precio": 142800.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 1,
+     "url": "https://www.diamondcomputacion.com.ar/motherboard-gigabyte-h610m-k-lga1700/p?skuId=1308"
+    }
+   ]
+  },
+  {
    "titulo": "Motherboard Asrock A620M-HDV/M.2+ DDR5 AM5",
    "url": "https://www.diamondcomputacion.com.ar/mother-asrock-a620m-hdv/p",
    "marca": "Asrock",
@@ -53147,7 +53520,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 99999,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/pendrive-hiksemi-classic-m200/p?skuId=1536"
     },
     {
@@ -55798,6 +56171,44 @@
      "preorden": false,
      "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/kit-teclado-y-mouse-intco-bluetooth-rdkm-908-blanco/p?skuId=1322"
+    }
+   ]
+  },
+  {
+   "titulo": "Kit Genius KM-8101 Teclado y Mouse USB Black",
+   "url": "https://www.diamondcomputacion.com.ar/kit-teclado-y-mouse-genius-km-8101-black-sp/p",
+   "marca": "Genius",
+   "categorias": [
+    "Perifericos",
+    "Kits"
+   ],
+   "descripcion": "Dejá el escritorio más despejado con el Genius KM-8101. El combo trae teclado y mouse con conexión inalámbrica.\n\nGenius KM-8101 combina teclado y mouse inalámbricos de 2,4 GHz. El conector USB corresponde al receptor que se enchufa a la computadora.\n\nEl teclado incorpora atajos de acceso y el mouse usa sensor óptico.\n\nMarca Genius\n\nModelo KM-8101\n\nConexión Inalámbrica de 2,4 GHz por receptor USB\n\nComponentes Teclado y mouse óptico",
+   "caracteristicas": {
+    "Componentes incluidos y cantidad": "Teclado: 1\nMouse: 1",
+    "Conexión de cada componente": "Teclado: RF 2,4 GHz\nMouse: RF 2,4 GHz",
+    "Mouse / Resolución (DPI)": "1200",
+    "Receptor compartido": "Sí",
+    "IVA": "10.5%",
+    "stockensucursal": "0"
+   },
+   "precio_desde": 27400.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/161398/81012026_1.jpg?v=638659077518600000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/161399/81012026_2.jpg?v=639172967940530000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/161400/81012026_3.jpg?v=639172967940700000"
+   ],
+   "variantes": [
+    {
+     "sku": "81012026",
+     "opciones": {},
+     "precio": 27400.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 100,
+     "url": "https://www.diamondcomputacion.com.ar/kit-teclado-y-mouse-genius-km-8101-black-sp/p?skuId=1319"
     }
    ]
   },
@@ -59756,6 +60167,51 @@
      "preorden": false,
      "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/fuente-para-pc-noga-650w/p?skuId=958"
+    }
+   ]
+  },
+  {
+   "titulo": "SSD 120GB Netac SA500",
+   "url": "https://www.diamondcomputacion.com.ar/disco-solido-ssd-netac-sa500-120gb/p",
+   "marca": "Netac",
+   "categorias": [
+    "Componentes de PC",
+    "Discos Rígidos",
+    "Sólidos"
+   ],
+   "descripcion": "Renová tu PC o notebook con el Netac SA500. Este SSD se instala en una bahía de 2,5 pulgadas y usa una conexión SATA III.\n\nNetac SA500 es un SSD interno en formato 2.5 pulgadas con interfaz SATA III de 120 GB.\n\nAlcanza hasta 500 MB/s en lectura y 400 MB/s en escritura. Puede alojar el sistema, programas o archivos.\n\nMarca Netac\n\nModelo SA500\n\nInterfaz SATA III\n\nFactor de forma 2.5 pulgadas\n\nCapacidad 120 GB\n\nMáxima velocidad de lectura 500 MB/s\n\nMáxima velocidad de escritura 400 MB/s\n\nDimensiones 100 x 69.85 x 7 mm",
+   "caracteristicas": {
+    "Marca": "Netac",
+    "Interfaz": "SATA III",
+    "Garantía": "3 años",
+    "IVA": "10.5",
+    "Dimensiones": "100 x 69.85 x 7 mm",
+    "Factor de forma": "2.5 pulgadas",
+    "Máxima velocidad de lectura": "500MB/s",
+    "Máxima velocidad de escritura": "400MB/s",
+    "MTTF": "1.500.000 horas"
+   },
+   "precio_desde": 56300.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/159587/50025120_1.jpg?v=638300437533130000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/159588/50025120_2.jpg?v=639294073957600000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/159589/50025120_3.jpg?v=639294073957670000"
+   ],
+   "variantes": [
+    {
+     "sku": "81101",
+     "opciones": {
+      "Capacidad": "120GB",
+      "stockensucursal": "0"
+     },
+     "precio": 56300.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 100,
+     "url": "https://www.diamondcomputacion.com.ar/disco-solido-ssd-netac-sa500-120gb/p?skuId=953"
     }
    ]
   },
@@ -64983,146 +65439,6 @@
    ]
   },
   {
-   "titulo": "Gabinete DS AGS 10",
-   "url": "https://www.diamondcomputacion.com.ar/gabinete-ds-ags-10-con-fuente-600w/p",
-   "marca": "DS",
-   "categorias": [
-    "Componentes de PC",
-    "Gabinetes"
-   ],
-   "descripcion": "Empezá el armado con el gabinete DS AGS-10 y su fuente de 600 W.\n\nLa fuente incluida depende de la opción que elijas.\n\nMarca DS\n\nModelo AGS-10\n\nFuente incluida 600 W\n\nVariantes\n\nGabinete DS AGS 10 con fuente 600W\n\nGABINETE DS AGS-10 CON FUENTE 600W MODULAR",
-   "caracteristicas": {
-    "Puertos de expansión": "7",
-    "Material": "Acero",
-    "IVA": "10.5",
-    "Tamaño de mother": "ATX / Micro ATX / Mini ITX",
-    "Espacio de GPU": "320 mm",
-    "Espacio de CPU": "160 mm",
-    "Refrigeración Liquida": "Hasta 240 mm (según configuración)",
-    "Fuente": "Si",
-    "Bahía 3.5\"": "2",
-    "Bahía 2.5\"": "2",
-    "Puertos I/O": "USB 3.0 x1, USB 2.0 x2, Audio HD"
-   },
-   "precio_desde": 98000.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/157144/150298044_1.jpg?v=638069062832630000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/157145/150298044_2.jpg?v=638854206143830000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/157146/150298044_3.jpg?v=638854206143830000"
-   ],
-   "variantes": [
-    {
-     "sku": "150298044",
-     "opciones": {
-      "stockensucursal": "0"
-     },
-     "precio": 100500.0,
-     "precio_anterior": null,
-     "disponible": false,
-     "preorden": false,
-     "stock": 0,
-     "url": "https://www.diamondcomputacion.com.ar/gabinete-ds-ags-10-con-fuente-600w/p?skuId=414"
-    },
-    {
-     "sku": "43782",
-     "opciones": {
-      "stockensucursal": "0"
-     },
-     "precio": 98000.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://www.diamondcomputacion.com.ar/gabinete-ds-ags-10-con-fuente-600w/p?skuId=614"
-    }
-   ]
-  },
-  {
-   "titulo": "Fuente Redragon 800W GC-PS011 80+ Bronze",
-   "url": "https://www.diamondcomputacion.com.ar/fuente-redragon-gc-ps011-800w-80-plus-bronce/p",
-   "marca": "Redragon",
-   "categorias": [
-    "Componentes de PC",
-    "Fuentes"
-   ],
-   "descripcion": "Alimentá tu PC con la Redragon GC-PS011 80+ Bronze de 800 W. Cuenta con certificación 80 PLUS Bronze.\n\nRedragon GC-PS011 80+ Bronze es una fuente de alimentación de 800 W para PC de escritorio.\n\nSus conectores incluyen x1 24P(20+4), x3 Molex, x6 SATA, x4 PCI-E 8P(6+2) y x2 CPU 8P(4+4).\n\nMarca Redragon\n\nModelo GC-PS011 80+ Bronze\n\nPotencia 800 W\n\nCertificación 80 PLUS Bronze\n\nVersión ATX ATX 12V 2.30\n\nConectores x1 24P(20+4), x3 Molex, x6 SATA, x4 PCI-E 8P(6+2) y x2 CPU 8P(4+4)\n\nTamaño del ventilador 140 mm",
-   "caracteristicas": {
-    "Watts": "800 W",
-    "Certificación": "80 PLUS Bronze",
-    "Color": "Negro",
-    "Atx Versión": "ATX 12V 2.30",
-    "Dimensiones": "160 x 150 x 86 mm",
-    "IVA": "21",
-    "Tamaño del ventilador": "140 mm",
-    "Conectores": "x1 24P(20+4), x3 Molex, x6 SATA, x4 PCI-E 8P(6+2) y x2 CPU 8P(4+4)"
-   },
-   "precio_desde": 142600.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/157076/6950376705433_1.jpg?v=638069062442930000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/157077/6950376705433_2.jpg?v=639168700668830000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/157078/6950376705433_3.jpg?v=639168700669000000"
-   ],
-   "variantes": [
-    {
-     "sku": "6950376705433",
-     "opciones": {
-      "stockensucursal": "0"
-     },
-     "precio": 142600.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://www.diamondcomputacion.com.ar/fuente-redragon-gc-ps011-800w-80-plus-bronce/p?skuId=405"
-    }
-   ]
-  },
-  {
-   "titulo": "Fuente Gigabyte 1000W GP-P1000GM 80+ Gold",
-   "url": "https://www.diamondcomputacion.com.ar/fuente-gigabyte-gp-p1000gm-1000w-80-plus-gold/p",
-   "marca": "Gigabyte",
-   "categorias": [
-    "Componentes de PC",
-    "Fuentes"
-   ],
-   "descripcion": "Alimentá tu PC con la Gigabyte GP-P1000GM 80+ Gold de 1000 W. Cuenta con certificación 80 PLUS Gold.\n\nGigabyte GP-P1000GM 80+ Gold es una fuente de 1000 W con certificación 80 PLUS Gold.\n\nMarca Gigabyte\n\nModelo GP-P1000GM 80+ Gold\n\nPotencia 1000 W\n\nCertificación 80 PLUS Gold\n\nProtecciones OVP/OPP/SCP/UVP/OCP/OTP\n\nTamaño del ventilador 120 mm",
-   "caracteristicas": {
-    "Watts": "1000 W",
-    "Certificación": "80 PLUS Gold",
-    "Color": "Negro",
-    "Dimensiones": "150 x 140 x 86 mm",
-    "IVA": "21",
-    "Tamaño del ventilador": "120 mm",
-    "Protecciones": "OVP/OPP/SCP/UVP/OCP/OTP"
-   },
-   "precio_desde": 233900.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/157040/231323212000_1.jpg?v=638069062247500000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/157041/231323212000_2.jpg?v=639168700909900000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/157042/231323212000_3.jpg?v=639168700910200000"
-   ],
-   "variantes": [
-    {
-     "sku": "231323212000",
-     "opciones": {
-      "stockensucursal": "0"
-     },
-     "precio": 233900.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://www.diamondcomputacion.com.ar/fuente-gigabyte-gp-p1000gm-1000w-80-plus-gold/p?skuId=400"
-    }
-   ]
-  },
-  {
    "titulo": "Fuente Noga 550W ATX-550 P4 24 Pines",
    "url": "https://www.diamondcomputacion.com.ar/fuente-noga-atx-550-p4-550w-24-pines/p",
    "marca": "Noga",
@@ -66443,7 +66759,7 @@
     "Cooler Stock": "Si",
     "IVA": "10.5%",
     "Graficos Integrados": "No",
-    "stockensucursal": "0",
+    "stockensucursal": "1",
     "Caché": "8MB",
     "TDP": "65 W",
     "Zocalo": "AM4"
