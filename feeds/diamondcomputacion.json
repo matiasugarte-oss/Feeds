@@ -1,8 +1,8 @@
 {
  "tienda": "Diamond Computacion",
  "url": "https://www.diamondcomputacion.com.ar",
- "generado": "2026-12-24T22:08:25+00:00",
- "total": 1487,
+ "generado": "2026-12-25T02:46:18+00:00",
+ "total": 1480,
  "productos": [
   {
    "titulo": "Memoria MicroSD Hiksemi Neo Con Adaptador",
@@ -732,6 +732,100 @@
    ]
   },
   {
+   "titulo": "PC Armada AMD Ryzen 7 5700G",
+   "url": "https://www.diamondcomputacion.com.ar/pc-armada-amd-ryzen-7-5700g/p",
+   "marca": "DS",
+   "categorias": [
+    "PCs Armadas",
+    "AMD"
+   ],
+   "descripcion": "Trabajá, estudiá y disfrutá de tus juegos favoritos en la misma PC. El AMD Ryzen 7 5700G, con 8 núcleos y 16 hilos, te da margen para combinar videollamadas, planillas y varias pestañas abiertas. Sus gráficos Radeon Vega 8 integrados permiten jugar títulos livianos y competitivos con ajustes moderados, sin sumar una placa de video dedicada.\n\nElegí 16 GB de RAM para el trabajo diario o 32 GB si usás varias aplicaciones exigentes a la vez. Todas las versiones usan SSD para agilizar el arranque y la apertura de programas. La capacidad cambia según la opción que elijas.\n\nMarca DS\n\nModelo PC armada Ryzen 7 5700G\n\nProcesador AMD Ryzen 7 5700G, 8 núcleos y 16 hilos\n\nGráficos integrados AMD Radeon Vega 8\n\nMemoria RAM 16 o 32 GB según la variante\n\nTipo de memoria DDR4\n\nAlmacenamiento SSD 480 GB, 960 GB o 1 TB NVMe según la variante\n\nSistema operativo Windows 11\n\nPotencia de la fuente 500 W\n\nVariantes\n\n16 GB de RAM · SSD de 480 GB\n\n16 GB de RAM · SSD de 960 GB\n\n32 GB de RAM · SSD de 960 GB\n\n16 GB de RAM · SSD NVMe de 1 TB",
+   "caracteristicas": {
+    "IVA": "10.5",
+    "Tipo": "DDR4",
+    "Marca": "AMD",
+    "Integrados": "Sí",
+    "HDMI": "1",
+    "Ethernet": "Sí",
+    "Jack 3.5mm": "Sí",
+    "USB Tipo A": "5",
+    "VGA": "1",
+    "Sistema Operativo": "Windows 11",
+    "Wifi": "No",
+    "Capacidad": "500 W"
+   },
+   "precio_desde": 957900.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167403/ChatGPT-Image-7-may-2026-01_44_28-p.m..png?v=639155655852500000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167496/ChatGPT-Image-27-may-2026-12_50_34-p.m.--2-.png?v=639156661771930000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167497/6454513215_2.jpg?v=639154941563070000"
+   ],
+   "variantes": [
+    {
+     "sku": "480161644",
+     "opciones": {
+      "Procesador": "Ryzen 7 5700G",
+      "Memoria RAM": "16GB",
+      "stockensucursal": "0",
+      "SSD": "480GB"
+     },
+     "precio": 957900.0,
+     "precio_anterior": null,
+     "disponible": false,
+     "preorden": false,
+     "stock": 0,
+     "url": "https://www.diamondcomputacion.com.ar/pc-armada-amd-ryzen-7-5700g/p?skuId=2386"
+    },
+    {
+     "sku": "6454513215",
+     "opciones": {
+      "Procesador": "Ryzen 7 5700G",
+      "Memoria RAM": "16GB",
+      "stockensucursal": "0",
+      "SSD": "960GB"
+     },
+     "precio": 1024700.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 99999,
+     "url": "https://www.diamondcomputacion.com.ar/pc-armada-amd-ryzen-7-5700g/p?skuId=1644"
+    },
+    {
+     "sku": "5566233",
+     "opciones": {
+      "Procesador": "Ryzen 7 5700G",
+      "Memoria RAM": "32GB",
+      "stockensucursal": "0",
+      "SSD": "960GB"
+     },
+     "precio": 1347700.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 10,
+     "url": "https://www.diamondcomputacion.com.ar/pc-armada-amd-ryzen-7-5700g/p?skuId=1646"
+    },
+    {
+     "sku": "57001632001000",
+     "opciones": {
+      "Procesador": "Ryzen 7 5700G",
+      "Memoria RAM": "16GB",
+      "stockensucursal": "0",
+      "SSD": "1TB NVMe"
+     },
+     "precio": 1509200.0,
+     "precio_anterior": null,
+     "disponible": false,
+     "preorden": false,
+     "stock": 0,
+     "url": "https://www.diamondcomputacion.com.ar/pc-armada-amd-ryzen-7-5700g/p?skuId=3341"
+    }
+   ]
+  },
+  {
    "titulo": "Auricular JBL Quantum 360P",
    "url": "https://www.diamondcomputacion.com.ar/auricular-jbl-quantum-360p/p",
    "marca": "JBL",
@@ -1076,82 +1170,6 @@
    ]
   },
   {
-   "titulo": "Tinta Alternativa Epson T544 / T504",
-   "url": "https://www.diamondcomputacion.com.ar/tinta-alternativa-epson-t544-t504/p",
-   "marca": "Genérico",
-   "categorias": [
-    "Insumos Alternativos",
-    "Tintas Alternativas"
-   ],
-   "descripcion": "Tinta Alternativa Epson T544 / T504. Recargá la tinta de tu impresora compatible. Es compatible con la línea de impresoras Epson que usa esta referencia.\n\nCompatible con Epson\n\nVariantes\n\nColores · Cian, Amarillo, Negro, Magenta",
-   "caracteristicas": {
-    "IVA": "10.5",
-    "Compatible con": "Epson"
-   },
-   "precio_desde": 2600.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/168787/07_tinta_cian_transparente.png?v=639204125984900000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/168790/05_tinta_amarilla_transparente.png?v=639204126757730000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/168789/06_tinta_negra_transparente.png?v=639204126482770000"
-   ],
-   "variantes": [
-    {
-     "sku": "6986000057265",
-     "opciones": {
-      "Color": "Cian",
-      "stockensucursal": "0"
-     },
-     "precio": 2600.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 10,
-     "url": "https://www.diamondcomputacion.com.ar/tinta-alternativa-epson-t544-t504/p?skuId=3085"
-    },
-    {
-     "sku": "6986000057289",
-     "opciones": {
-      "Color": "Amarillo",
-      "stockensucursal": "0"
-     },
-     "precio": 2600.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://www.diamondcomputacion.com.ar/tinta-alternativa-epson-t544-t504/p?skuId=3131"
-    },
-    {
-     "sku": "6986000057258",
-     "opciones": {
-      "Color": "Negro",
-      "stockensucursal": "0"
-     },
-     "precio": 2600.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 10,
-     "url": "https://www.diamondcomputacion.com.ar/tinta-alternativa-epson-t544-t504/p?skuId=3137"
-    },
-    {
-     "sku": "6986000057272",
-     "opciones": {
-      "Color": "Magenta",
-      "stockensucursal": "0"
-     },
-     "precio": 2600.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 100,
-     "url": "https://www.diamondcomputacion.com.ar/tinta-alternativa-epson-t544-t504/p?skuId=3174"
-    }
-   ]
-  },
-  {
    "titulo": "Filamento Elegoo PLA 1.75mm 1kg",
    "url": "https://www.diamondcomputacion.com.ar/filamento-elegoo-pla-1-75mm-1kg/p",
    "marca": "Elegoo",
@@ -1455,156 +1473,6 @@
      "preorden": false,
      "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/placa-de-red-tp-link-tl-t4e-pci-e-ac1200/p?skuId=2957"
-    }
-   ]
-  },
-  {
-   "titulo": "PC Armada AMD Ryzen 7 5700G",
-   "url": "https://www.diamondcomputacion.com.ar/pc-armada-amd-ryzen-7-5700g/p",
-   "marca": "DS",
-   "categorias": [
-    "PCs Armadas",
-    "AMD"
-   ],
-   "descripcion": "Trabajá, estudiá y disfrutá de tus juegos favoritos en la misma PC. El AMD Ryzen 7 5700G, con 8 núcleos y 16 hilos, te da margen para combinar videollamadas, planillas y varias pestañas abiertas. Sus gráficos Radeon Vega 8 integrados permiten jugar títulos livianos y competitivos con ajustes moderados, sin sumar una placa de video dedicada.\n\nElegí 16 GB de RAM para el trabajo diario o 32 GB si usás varias aplicaciones exigentes a la vez. Todas las versiones usan SSD para agilizar el arranque y la apertura de programas. La capacidad cambia según la opción que elijas.\n\nMarca DS\n\nModelo PC armada Ryzen 7 5700G\n\nProcesador AMD Ryzen 7 5700G, 8 núcleos y 16 hilos\n\nGráficos integrados AMD Radeon Vega 8\n\nMemoria RAM 16 o 32 GB según la variante\n\nTipo de memoria DDR4\n\nAlmacenamiento SSD 480 GB, 960 GB o 1 TB NVMe según la variante\n\nSistema operativo Windows 11\n\nPotencia de la fuente 500 W\n\nVariantes\n\n16 GB de RAM · SSD de 480 GB\n\n16 GB de RAM · SSD de 960 GB\n\n32 GB de RAM · SSD de 960 GB\n\n16 GB de RAM · SSD NVMe de 1 TB",
-   "caracteristicas": {
-    "IVA": "10.5",
-    "Tipo": "DDR4",
-    "Marca": "AMD",
-    "Integrados": "Sí",
-    "HDMI": "1",
-    "Ethernet": "Sí",
-    "Jack 3.5mm": "Sí",
-    "USB Tipo A": "5",
-    "VGA": "1",
-    "Sistema Operativo": "Windows 11",
-    "Wifi": "No",
-    "Capacidad": "500 W"
-   },
-   "precio_desde": 957900.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167403/ChatGPT-Image-7-may-2026-01_44_28-p.m..png?v=639155655852500000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167496/ChatGPT-Image-27-may-2026-12_50_34-p.m.--2-.png?v=639156661771930000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167497/6454513215_2.jpg?v=639154941563070000"
-   ],
-   "variantes": [
-    {
-     "sku": "480161644",
-     "opciones": {
-      "Procesador": "Ryzen 7 5700G",
-      "Memoria RAM": "16GB",
-      "stockensucursal": "0",
-      "SSD": "480GB"
-     },
-     "precio": 957900.0,
-     "precio_anterior": null,
-     "disponible": false,
-     "preorden": false,
-     "stock": 0,
-     "url": "https://www.diamondcomputacion.com.ar/pc-armada-amd-ryzen-7-5700g/p?skuId=2386"
-    },
-    {
-     "sku": "6454513215",
-     "opciones": {
-      "Procesador": "Ryzen 7 5700G",
-      "Memoria RAM": "16GB",
-      "stockensucursal": "0",
-      "SSD": "960GB"
-     },
-     "precio": 1024700.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 99999,
-     "url": "https://www.diamondcomputacion.com.ar/pc-armada-amd-ryzen-7-5700g/p?skuId=1644"
-    },
-    {
-     "sku": "5566233",
-     "opciones": {
-      "Procesador": "Ryzen 7 5700G",
-      "Memoria RAM": "32GB",
-      "stockensucursal": "0",
-      "SSD": "960GB"
-     },
-     "precio": 1347700.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 10,
-     "url": "https://www.diamondcomputacion.com.ar/pc-armada-amd-ryzen-7-5700g/p?skuId=1646"
-    },
-    {
-     "sku": "57001632001000",
-     "opciones": {
-      "Procesador": "Ryzen 7 5700G",
-      "Memoria RAM": "16GB",
-      "stockensucursal": "0",
-      "SSD": "1TB NVMe"
-     },
-     "precio": 1509200.0,
-     "precio_anterior": null,
-     "disponible": false,
-     "preorden": false,
-     "stock": 0,
-     "url": "https://www.diamondcomputacion.com.ar/pc-armada-amd-ryzen-7-5700g/p?skuId=3341"
-    }
-   ]
-  },
-  {
-   "titulo": "Mouse Gamer Redragon M607 Griffin",
-   "url": "https://www.diamondcomputacion.com.ar/mouse-gamer-redragon-m607-griffin/p",
-   "marca": "Redragon",
-   "categorias": [
-    "Perifericos",
-    "Mouse"
-   ],
-   "descripcion": "Redragon M607 Griffin usa un sensor pixart p3212 óptico.\n\nMarca Redragon\n\nModelo M607 Griffin\n\nTipo de mouse Gamer\n\nSensor Pixart P3212 óptico\n\nInalámbrico No\n\nLongitud del cable 1.8 m\n\nVariantes\n\nColores · Blanco, Negro",
-   "caracteristicas": {
-    "Tipo de mouse": "Gamer",
-    "Inalámbrico": "No",
-    "Sensor": "Pixart P3212 óptico",
-    "Tasa de sondeo": "125 Hz / 1000 Hz",
-    "Longitud del cable": "1.8 m",
-    "IVA": "10.5",
-    "Tamaño": "12.7 x 8.1 x 4.1 cm",
-    "Peso": "0,107 kg"
-   },
-   "precio_desde": 24900.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/165909/1698937906_m607w1-3a55007692708cd04716323284312107-640-0.jpg?v=639039230516700000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/165910/1002_1988409546.jpg?v=639039230517170000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/165911/24066.jpg?v=639039230517330000"
-   ],
-   "variantes": [
-    {
-     "sku": "48775996",
-     "opciones": {
-      "Color": "Blanco",
-      "stockensucursal": "1"
-     },
-     "precio": 27700.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://www.diamondcomputacion.com.ar/mouse-gamer-redragon-m607-griffin/p?skuId=2507"
-    },
-    {
-     "sku": "21312",
-     "opciones": {
-      "Color": "Negro",
-      "stockensucursal": "0"
-     },
-     "precio": 24900.0,
-     "precio_anterior": null,
-     "disponible": false,
-     "preorden": false,
-     "stock": 0,
-     "url": "https://www.diamondcomputacion.com.ar/mouse-gamer-redragon-m607-griffin/p?skuId=2894"
     }
    ]
   },
@@ -2460,52 +2328,6 @@
      "preorden": false,
      "stock": 99999,
      "url": "https://www.diamondcomputacion.com.ar/cable-de-datos-sata/p?skuId=763"
-    }
-   ]
-  },
-  {
-   "titulo": "Monitor DS MF240A 24\"",
-   "url": "https://www.diamondcomputacion.com.ar/monitor-ds-24-mf240a/p",
-   "marca": "DS",
-   "categorias": [
-    "Monitores",
-    "Monitores Gamer"
-   ],
-   "descripcion": "Trabajá con documentos y mirá videos en el MF240A. Tiene una pantalla VA de 24 pulgadas con resolución Full HD.\n\nDS MF240A combina una pantalla VA de 24 pulgadas con resolución Full HD.\n\nLa frecuencia de actualización es de 75 Hz.\n\nMarca DS\n\nModelo MF240A\n\nPulgadas 24 pulgadas\n\nResolución Full HD\n\nPanel VA\n\nTasa de refresco 75 Hz\n\nTiempo de respuesta 5 ms\n\nHDMI 1\n\nMontaje VESA 100 x 100 mm (M4 x 10 mm)",
-   "caracteristicas": {
-    "Tipo": "Plano",
-    "Relación de aspecto": "16:9",
-    "Panel": "VA",
-    "Tiempo de respuesta": "5 ms",
-    "Resolución": "Full HD",
-    "Tasa de refresco": "75 Hz",
-    "Parlantes": "No",
-    "IVA": "21%",
-    "Pulgadas": "24 pulgadas",
-    "HDMI": "1",
-    "VGA": "1",
-    "Montaje VESA": "100 x 100 mm (M4 x 10 mm)"
-   },
-   "precio_desde": 144300.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/165412/1.jpg?v=639032337975200000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/165413/2.jpg?v=639032337975530000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/165414/3.jpg?v=639032337975670000"
-   ],
-   "variantes": [
-    {
-     "sku": "6970462901242",
-     "opciones": {
-      "stockensucursal": "0"
-     },
-     "precio": 144300.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 100,
-     "url": "https://www.diamondcomputacion.com.ar/monitor-ds-24-mf240a/p?skuId=710"
     }
    ]
   },
@@ -3443,6 +3265,45 @@
    ]
   },
   {
+   "titulo": "Memoria RAM SODIMM Patriot 8GB DDR5 5600MHz",
+   "url": "https://www.diamondcomputacion.com.ar/memoria-ram-sodimm-patriot-8gb-ddr5-5600mhz/p",
+   "marca": "Patriot",
+   "categorias": [
+    "Componentes de PC",
+    "Memorias Ram",
+    "Notebook"
+   ],
+   "descripcion": "Dale más espacio a tus aplicaciones con la Memoria RAM SODIMM Patriot 8GB DDR5 5600MHz. Suma 8 GB DDR5 a tu notebook compatible y trabaja a 5600 MHz.\n\nMemoria RAM SODIMM Patriot 8GB DDR5 5600MHz es un módulo DDR5 de 8 GB SO-DIMM para notebook.\n\nMarca Patriot\n\nTipo de memoria DDR5\n\nCapacidad 8 GB\n\nVelocidad 5600 MHz",
+   "caracteristicas": {
+    "Marca": "Patriot",
+    "Capacidad": "8GB",
+    "IVA": "10.5%",
+    "Tipo": "DDR5",
+    "Velocidad": "5600MHz",
+    "RGB": "No"
+   },
+   "precio_desde": 196800.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/168559/4711378422221_1.png?v=639186076465000000"
+   ],
+   "variantes": [
+    {
+     "sku": "4711378422221",
+     "opciones": {
+      "stockensucursal": "0"
+     },
+     "precio": 196800.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 1,
+     "url": "https://www.diamondcomputacion.com.ar/memoria-ram-sodimm-patriot-8gb-ddr5-5600mhz/p?skuId=3120"
+    }
+   ]
+  },
+  {
    "titulo": "Impresora 3D Bambu Lab A1 Mini Combo",
    "url": "https://www.diamondcomputacion.com.ar/impresora-3d-bambu-lab-a1-mini-combo/p",
    "marca": "Bambu Lab",
@@ -3480,6 +3341,62 @@
      "preorden": false,
      "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/impresora-3d-bambu-lab-a1-mini-combo/p?skuId=2916"
+    }
+   ]
+  },
+  {
+   "titulo": "Mouse Gamer Redragon M607 Griffin",
+   "url": "https://www.diamondcomputacion.com.ar/mouse-gamer-redragon-m607-griffin/p",
+   "marca": "Redragon",
+   "categorias": [
+    "Perifericos",
+    "Mouse"
+   ],
+   "descripcion": "Redragon M607 Griffin usa un sensor pixart p3212 óptico.\n\nMarca Redragon\n\nModelo M607 Griffin\n\nTipo de mouse Gamer\n\nSensor Pixart P3212 óptico\n\nInalámbrico No\n\nLongitud del cable 1.8 m\n\nVariantes\n\nColores · Blanco, Negro",
+   "caracteristicas": {
+    "Tipo de mouse": "Gamer",
+    "Inalámbrico": "No",
+    "Sensor": "Pixart P3212 óptico",
+    "Tasa de sondeo": "125 Hz / 1000 Hz",
+    "Longitud del cable": "1.8 m",
+    "IVA": "10.5",
+    "Tamaño": "12.7 x 8.1 x 4.1 cm",
+    "Peso": "0,107 kg"
+   },
+   "precio_desde": 24900.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/165909/1698937906_m607w1-3a55007692708cd04716323284312107-640-0.jpg?v=639039230516700000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/165910/1002_1988409546.jpg?v=639039230517170000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/165911/24066.jpg?v=639039230517330000"
+   ],
+   "variantes": [
+    {
+     "sku": "48775996",
+     "opciones": {
+      "Color": "Blanco",
+      "stockensucursal": "1"
+     },
+     "precio": 27700.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 1,
+     "url": "https://www.diamondcomputacion.com.ar/mouse-gamer-redragon-m607-griffin/p?skuId=2507"
+    },
+    {
+     "sku": "21312",
+     "opciones": {
+      "Color": "Negro",
+      "stockensucursal": "0"
+     },
+     "precio": 24900.0,
+     "precio_anterior": null,
+     "disponible": false,
+     "preorden": false,
+     "stock": 0,
+     "url": "https://www.diamondcomputacion.com.ar/mouse-gamer-redragon-m607-griffin/p?skuId=2894"
     }
    ]
   },
@@ -3733,6 +3650,72 @@
    ]
   },
   {
+   "titulo": "Gabinete Thermaltake S200 TG ARGB",
+   "url": "https://www.diamondcomputacion.com.ar/gabinete-thermaltake-s200-tg-argb/p",
+   "marca": "Thermaltake",
+   "categorias": [
+    "Componentes de PC",
+    "Gabinetes"
+   ],
+   "descripcion": "Armá tu PC en el Thermaltake S200 TG ARGB. El gabinete admite placas madre ATX, Micro ATX, Mini ITX.\n\nAdmite placas de video de hasta 320 mm y disipadores de hasta 160 mm. El gabinete incluye puertos 1× USB 3.0, 2× USB 2.0, HD Audio. Incluye ventiladores Frontal: 3 x 120 mm.\n\nMarca Thermaltake\n\nModelo S200 TG ARGB\n\nFormato de placa madre admitido ATX, Micro ATX, Mini ITX\n\nLargo máximo de placa de video 320 mm\n\nAltura máxima de disipador 160 mm\n\nPuertos del gabinete 1× USB 3.0, 2× USB 2.0, HD Audio\n\nFuente incluida No\n\nVariantes\n\nColores · Blanco, Negro",
+   "caracteristicas": {
+    "Ventiladores incluidos Frontal": "3 x 120 mm",
+    "Ventiladores admitidos Frontal": "3 x 120 mm / Superior: 2 x 120 mm / Trasero: 1 x 120 mm",
+    "Radiadores compatibles Frontal": "hasta 240 mm - Trasera: 120 mm",
+    "Ventiladores incluidos": "Frontal: 3 x 120 mm",
+    "Ventiladores admitidos": "Frontal: 3 x 120 mm / Superior: 2 x 120 mm / Trasero: 1 x 120 mm",
+    "Puertos de expansión": "7",
+    "Material": "Acero / Vidrio templado",
+    "Dimensiones": "460 x 210 x 395.3 mm",
+    "IVA": "10.5",
+    "Tamaño de mother": "ATX, Micro ATX, Mini ITX",
+    "Espacio de GPU": "320 mm",
+    "Espacio de CPU": "160 mm",
+    "Cooler de aire": "Frontal: 3×120 mm (3 incluidos) -  Superior: 2×120 mm - Trasero: 1×120 mm",
+    "Refrigeración Liquida": "Frontal: hasta 240 mm - Trasera: 120 mm",
+    "Fuente": "No",
+    "Bahía 3.5\"": "2",
+    "Bahía 2.5\"": "2",
+    "Puertos I/O": "1× USB 3.0, 2× USB 2.0, HD Audio"
+   },
+   "precio_desde": 98100.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/164389/ca-1x2-00m1wn-00_w01.jpg?v=638931946084500000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/164390/ca-1x2-00m1wn-00_w03.jpg?v=638931946084670000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/164391/ca-1x2-00m1wn-00_w02.jpg?v=638931946084670000"
+   ],
+   "variantes": [
+    {
+     "sku": "200620120",
+     "opciones": {
+      "Color": "Blanco",
+      "stockensucursal": "0"
+     },
+     "precio": 98100.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 100,
+     "url": "https://www.diamondcomputacion.com.ar/gabinete-thermaltake-s200-tg-argb/p?skuId=2037"
+    },
+    {
+     "sku": "935220012",
+     "opciones": {
+      "Color": "Negro",
+      "stockensucursal": "0"
+     },
+     "precio": 122000.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 10,
+     "url": "https://www.diamondcomputacion.com.ar/gabinete-thermaltake-s200-tg-argb/p?skuId=2038"
+    }
+   ]
+  },
+  {
    "titulo": "Gabinete Sentey H30 GS-6130SF",
    "url": "https://www.diamondcomputacion.com.ar/gabinete-sentey-h30-gs-6130sf/p",
    "marca": "Sentey",
@@ -3843,6 +3826,50 @@
      "preorden": false,
      "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/mouse-raptor-storm-grip-4-botones-3600dpi/p?skuId=1984"
+    }
+   ]
+  },
+  {
+   "titulo": "Joystick Redragon G818 JUNO BT",
+   "url": "https://www.diamondcomputacion.com.ar/joystick-redragon-g818-juno-bt/p",
+   "marca": "Redragon",
+   "categorias": [
+    "Perifericos",
+    "Joystick"
+   ],
+   "descripcion": "Redragon G818 Juno BT es un joystick compatible con Windows, PS4, PS3, Nintendo Switch.\n\nLa conexión es Bluetooth. El mando incorpora vibración.\n\nMarca Redragon\n\nModelo G818 Juno BT\n\nInalámbrico Sí\n\nTipo de alimentación Batería integrada\n\nCompatible con Windows Sí\n\nCompatible con PS5 No\n\nCompatible con PS4 Sí\n\nCompatible con PS3 Sí\n\nCompatible con Nintendo Switch Sí\n\nCon vibración Sí\n\nConexión Bluetooth",
+   "caracteristicas": {
+    "Modelo": "G818 Juno BT",
+    "Inalámbrico": "Sí",
+    "Tipo de alimentación": "Batería integrada",
+    "Compatible con Windows": "Sí",
+    "IVA": "21%",
+    "stockensucursal": "0",
+    "Con sensor de movimiento": "Sí",
+    "Con vibración": "Sí",
+    "Compatible con PS3": "Sí",
+    "Compatible con PS4": "Sí",
+    "Compatible con PS5": "No",
+    "Compatible con Nintendo Switch": "Sí"
+   },
+   "precio_desde": 63400.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/163560/compragamer_Imganen_general_39138_Joystick_Redragon_Juno_G818_Bluetooth_Wireless_PC_PS4_USB-C_162a6450-grn.jpg?v=638848164632830000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/163561/compragamer_Imganen_general_39139_Joystick_Redragon_Juno_G818_Bluetooth_Wireless_PC_PS4_USB-C_15c6f2e2-grn.jpg?v=638848164633170000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/163562/compragamer_Imganen_general_39140_Joystick_Redragon_Juno_G818_Bluetooth_Wireless_PC_PS4_USB-C_c07ff1e9-grn.jpg?v=638848164633170000"
+   ],
+   "variantes": [
+    {
+     "sku": "6950376721914",
+     "opciones": {},
+     "precio": 63400.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 100,
+     "url": "https://www.diamondcomputacion.com.ar/joystick-redragon-g818-juno-bt/p?skuId=1849"
     }
    ]
   },
@@ -4510,36 +4537,48 @@
    ]
   },
   {
-   "titulo": "Toner Alternativo Pantum PD219",
-   "url": "https://www.diamondcomputacion.com.ar/toner-alternativo-pantum-pd219/p",
-   "marca": "Genérico",
+   "titulo": "Monitor DS MF240A 24\"",
+   "url": "https://www.diamondcomputacion.com.ar/monitor-ds-24-mf240a/p",
+   "marca": "DS",
    "categorias": [
-    "Insumos Alternativos",
-    "Toners Alternativos"
+    "Monitores",
+    "Monitores Gamer"
    ],
-   "descripcion": "Retomá tus impresiones con el tóner PD219 para impresoras compatibles de Pantum.\n\nEs un repuesto alternativo.\n\nCompatible con Pantum\n\nReferencia PD219\n\nModelo PD219",
+   "descripcion": "Trabajá con documentos y mirá videos en el MF240A. Tiene una pantalla VA de 24 pulgadas con resolución Full HD.\n\nDS MF240A combina una pantalla VA de 24 pulgadas con resolución Full HD.\n\nLa frecuencia de actualización es de 75 Hz.\n\nMarca DS\n\nModelo MF240A\n\nPulgadas 24 pulgadas\n\nResolución Full HD\n\nPanel VA\n\nTasa de refresco 75 Hz\n\nTiempo de respuesta 5 ms\n\nHDMI 1\n\nMontaje VESA 100 x 100 mm (M4 x 10 mm)",
    "caracteristicas": {
+    "Tipo": "Plano",
+    "Relación de aspecto": "16:9",
+    "Panel": "VA",
+    "Tiempo de respuesta": "5 ms",
+    "Resolución": "Full HD",
+    "Tasa de refresco": "75 Hz",
+    "Parlantes": "No",
     "IVA": "21%",
-    "Compatible con": "Pantum"
+    "Pulgadas": "24 pulgadas",
+    "HDMI": "1",
+    "VGA": "1",
+    "Montaje VESA": "100 x 100 mm (M4 x 10 mm)"
    },
-   "precio_desde": 16300.0,
+   "precio_desde": 144300.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/168841/toner_alternativo_fondo_transparente.png?v=639204133391100000"
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/165412/1.jpg?v=639032337975200000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/165413/2.jpg?v=639032337975530000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/165414/3.jpg?v=639032337975670000"
    ],
    "variantes": [
     {
-     "sku": "6971491739400",
+     "sku": "6970462901242",
      "opciones": {
       "stockensucursal": "0"
      },
-     "precio": 16300.0,
+     "precio": 144300.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
      "stock": 100,
-     "url": "https://www.diamondcomputacion.com.ar/toner-alternativo-pantum-pd219/p?skuId=934"
+     "url": "https://www.diamondcomputacion.com.ar/monitor-ds-24-mf240a/p?skuId=710"
     }
    ]
   },
@@ -19292,7 +19331,7 @@
    "caracteristicas": {
     "IVA": "21%"
    },
-   "precio_desde": 24800.0,
+   "precio_desde": 26400.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -19319,7 +19358,7 @@
       "Color": "Oro Rosado",
       "stockensucursal": "0"
      },
-     "precio": 24800.0,
+     "precio": 26400.0,
      "precio_anterior": null,
      "disponible": false,
      "preorden": false,
@@ -19472,7 +19511,7 @@
       "Color": "Amarillo",
       "stockensucursal": "0"
      },
-     "precio": 25900.0,
+     "precio": 27600.0,
      "precio_anterior": null,
      "disponible": false,
      "preorden": false,
@@ -22469,7 +22508,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/fuente-thermaltake-smart-bm2-80-plus-bronze/p?skuId=3195"
     },
     {
@@ -23730,6 +23769,82 @@
    ]
   },
   {
+   "titulo": "Tinta Alternativa Epson T544 / T504",
+   "url": "https://www.diamondcomputacion.com.ar/tinta-alternativa-epson-t544-t504/p",
+   "marca": "Genérico",
+   "categorias": [
+    "Insumos Alternativos",
+    "Tintas Alternativas"
+   ],
+   "descripcion": "Tinta Alternativa Epson T544 / T504. Recargá la tinta de tu impresora compatible. Es compatible con la línea de impresoras Epson que usa esta referencia.\n\nCompatible con Epson\n\nVariantes\n\nColores · Cian, Amarillo, Negro, Magenta",
+   "caracteristicas": {
+    "IVA": "10.5",
+    "Compatible con": "Epson"
+   },
+   "precio_desde": 2600.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/168787/07_tinta_cian_transparente.png?v=639204125984900000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/168790/05_tinta_amarilla_transparente.png?v=639204126757730000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/168789/06_tinta_negra_transparente.png?v=639204126482770000"
+   ],
+   "variantes": [
+    {
+     "sku": "6986000057265",
+     "opciones": {
+      "Color": "Cian",
+      "stockensucursal": "0"
+     },
+     "precio": 2600.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 10,
+     "url": "https://www.diamondcomputacion.com.ar/tinta-alternativa-epson-t544-t504/p?skuId=3085"
+    },
+    {
+     "sku": "6986000057289",
+     "opciones": {
+      "Color": "Amarillo",
+      "stockensucursal": "0"
+     },
+     "precio": 2600.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 1,
+     "url": "https://www.diamondcomputacion.com.ar/tinta-alternativa-epson-t544-t504/p?skuId=3131"
+    },
+    {
+     "sku": "6986000057258",
+     "opciones": {
+      "Color": "Negro",
+      "stockensucursal": "0"
+     },
+     "precio": 2600.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 10,
+     "url": "https://www.diamondcomputacion.com.ar/tinta-alternativa-epson-t544-t504/p?skuId=3137"
+    },
+    {
+     "sku": "6986000057272",
+     "opciones": {
+      "Color": "Magenta",
+      "stockensucursal": "0"
+     },
+     "precio": 2600.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 100,
+     "url": "https://www.diamondcomputacion.com.ar/tinta-alternativa-epson-t544-t504/p?skuId=3174"
+    }
+   ]
+  },
+  {
    "titulo": "Pila recargable AAA 1300mAh Noga x2",
    "url": "https://www.diamondcomputacion.com.ar/pila-recargable-aaa-1300mah-noga-x2/p",
    "marca": "Noga",
@@ -23942,45 +24057,6 @@
      "preorden": false,
      "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/placa-de-video-zotac-geforce-rtx-3050-twin-edge-oc-6gb/p?skuId=3121"
-    }
-   ]
-  },
-  {
-   "titulo": "Memoria RAM SODIMM Patriot 8GB DDR5 5600MHz",
-   "url": "https://www.diamondcomputacion.com.ar/memoria-ram-sodimm-patriot-8gb-ddr5-5600mhz/p",
-   "marca": "Patriot",
-   "categorias": [
-    "Componentes de PC",
-    "Memorias Ram",
-    "Notebook"
-   ],
-   "descripcion": "Dale más espacio a tus aplicaciones con la Memoria RAM SODIMM Patriot 8GB DDR5 5600MHz. Suma 8 GB DDR5 a tu notebook compatible y trabaja a 5600 MHz.\n\nMemoria RAM SODIMM Patriot 8GB DDR5 5600MHz es un módulo DDR5 de 8 GB SO-DIMM para notebook.\n\nMarca Patriot\n\nTipo de memoria DDR5\n\nCapacidad 8 GB\n\nVelocidad 5600 MHz",
-   "caracteristicas": {
-    "Marca": "Patriot",
-    "Capacidad": "8GB",
-    "IVA": "10.5%",
-    "Tipo": "DDR5",
-    "Velocidad": "5600MHz",
-    "RGB": "No"
-   },
-   "precio_desde": 196800.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/168559/4711378422221_1.png?v=639186076465000000"
-   ],
-   "variantes": [
-    {
-     "sku": "4711378422221",
-     "opciones": {
-      "stockensucursal": "0"
-     },
-     "precio": 196800.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://www.diamondcomputacion.com.ar/memoria-ram-sodimm-patriot-8gb-ddr5-5600mhz/p?skuId=3120"
     }
    ]
   },
@@ -30083,51 +30159,6 @@
    ]
   },
   {
-   "titulo": "Placa de video MSI GeForce RTX 5060 Ti Gaming Trio OC 8GB White",
-   "url": "https://www.diamondcomputacion.com.ar/placa-de-video-msi-rtx-5060ti-gaming-trio-oc-8g-wh/p",
-   "marca": "MSI",
-   "categorias": [
-    "Componentes de PC",
-    "Placas de Video",
-    "Nvidia"
-   ],
-   "descripcion": "Sumá gráficos dedicados a tu PC con la MSI GeForce RTX 5060 Ti Gaming Trio OC. Tiene 8 GB de memoria de video para juegos y aplicaciones compatibles.\n\nMSI GeForce RTX 5060 Ti Gaming Trio OC lleva 8 GB GDDR7 de memoria de video para el procesamiento gráfico.\n\nLa alimentación de la placa usa 1 x 16 pines.\n\nMarca MSI\n\nModelo GeForce RTX 5060 Ti Gaming Trio OC\n\nMemoria de video 8 GB\n\nTipo de memoria GDDR7\n\nConectores de alimentación 1 x 16 pines\n\nFuente recomendada 600 W\n\nHDMI 1\n\nDisplayPort 3",
-   "caracteristicas": {
-    "Modelo": "RTX 5060TI GAMING TRIO OC 8G WH",
-    "Memoria de video": "8GB",
-    "Tipo de memoria": "GDDR7",
-    "Velocidad de memoria": "28 Gbps",
-    "Interfaz de memoria": "PCI Express® Gen 5",
-    "IVA": "10.5%",
-    "Resolución máxima": "7680 x 4320",
-    "Fuente recomendada": "600 W",
-    "Conectores de alimentación": "1 x 16 pines",
-    "CUDA Cores": "4608",
-    "HDMI": "1",
-    "Displayport": "3"
-   },
-   "precio_desde": 1307200.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167109/418096_1.png?v=639098863252200000"
-   ],
-   "variantes": [
-    {
-     "sku": "418096",
-     "opciones": {
-      "stockensucursal": "0"
-     },
-     "precio": 1307200.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://www.diamondcomputacion.com.ar/placa-de-video-msi-rtx-5060ti-gaming-trio-oc-8g-wh/p?skuId=2808"
-    }
-   ]
-  },
-  {
    "titulo": "Placa de video MSI GeForce RTX 5050 Gaming OC 8GB",
    "url": "https://www.diamondcomputacion.com.ar/placa-de-video-msi-rtx-5050-gaming-oc-8g/p",
    "marca": "MSI",
@@ -31962,7 +31993,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/raton-inalmbrico-redragon-king-pro-m916-pro/p?skuId=2693"
     },
     {
@@ -33357,48 +33388,6 @@
      "preorden": false,
      "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/cable-4-en-1-tipo-cusblightning-netmak-nm-123/p?skuId=2632"
-    }
-   ]
-  },
-  {
-   "titulo": "Cargador Auto Netmak NM-UCC14 48W USB-C USB con Cable",
-   "url": "https://www.diamondcomputacion.com.ar/cargador-pauto-netmak-usbc-48w-nm-ucc14-ccable/p",
-   "marca": "Netmak",
-   "categorias": [
-    "Accesorios Celulares",
-    "Cargadores",
-    "Cargadores p",
-    " Auto"
-   ],
-   "descripcion": "Cargador Auto Netmak NM-UCC14 48W USB-C USB con Cable. Los datos eléctricos de esta versión son 48. Conector de salida: USB-C / USB.\n\nMarca Netmak\n\nPotencia total (W) 48\n\nPotencia por puerto (W) USB-C: 30 USB (QC 3.0): 18\n\nProtocolos de carga USB Power Delivery, Qualcomm Quick Charge\n\nTensión de entrada (V) 12 - 24 V DC\n\nCable incluido Sí\n\nPotencia 48 W\n\nConexión USB-C / USB\n\nPotencia 48W",
-   "caracteristicas": {
-    "Cable incluido": "Sí",
-    "Cantidad por tipo de salida": "USB-C: 1\nUSB: 1",
-    "Potencia por puerto (W)": "USB-C: 30\nUSB (QC 3.0): 18",
-    "Potencia total (W)": "48",
-    "Protocolos de carga": "USB Power Delivery, Qualcomm Quick Charge",
-    "Tensión de entrada (V)": "12 - 24 V DC",
-    "stockensucursal": "0",
-    "IVA": "21%"
-   },
-   "precio_desde": 6900.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/166326/55481414_1.png?v=639046991273270000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/166327/55481414_2.png?v=639046991273600000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/166328/55481414_3.png?v=639046991273600000"
-   ],
-   "variantes": [
-    {
-     "sku": "55481414",
-     "opciones": {},
-     "precio": 6900.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 100,
-     "url": "https://www.diamondcomputacion.com.ar/cargador-pauto-netmak-usbc-48w-nm-ucc14-ccable/p?skuId=2630"
     }
    ]
   },
@@ -35840,7 +35829,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/mouse-logitech-m280-wireless/p?skuId=2512"
     }
    ]
@@ -37988,52 +37977,6 @@
      "preorden": false,
      "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/memoria-microsd-adata/p?skuId=3619"
-    }
-   ]
-  },
-  {
-   "titulo": "Micrófono Netmak NM-MC7 Dinámico Black",
-   "url": "https://www.diamondcomputacion.com.ar/microfono-netmak-dinamico-black-nm-mc7/p",
-   "marca": "Netmak",
-   "categorias": [
-    "Perifericos",
-    "Micrófono"
-   ],
-   "descripcion": "Netmak NM-MC7. Su patrón de captación es unidireccional. Se conecta mediante USB.\n\nMarca Netmak\n\nModelo NM-MC7\n\nTipo de conexión USB\n\nPatrón polar Unidireccional\n\nLargo del cable 2.5 m",
-   "caracteristicas": {
-    "Marca": "Netmak",
-    "Modelo": "NM-MC7",
-    "Garantía": "6 meses",
-    "IVA": "21%",
-    "Frecuencia": "100 Hz - 12 kHz",
-    "Impedancia": "600 Ω",
-    "Sensibilidad": "-56 ± 3 dB",
-    "RMS": "Dinámico (salida 6.3 mm + adaptador 3.5 mm)",
-    "Patron Polar": "Unidireccional",
-    "stockensucursal": "0",
-    "Peso": "No especificado",
-    "Largo del cable": "2.5 m",
-    "Tipo de conexión": "USB",
-    "Bluetooth": "No",
-    "RGB": "No"
-   },
-   "precio_desde": 7600.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/165667/754540210_1.png?v=639035723155670000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/165668/754540210_2.png?v=639035723155830000"
-   ],
-   "variantes": [
-    {
-     "sku": "754540210",
-     "opciones": {},
-     "precio": 7600.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 100,
-     "url": "https://www.diamondcomputacion.com.ar/microfono-netmak-dinamico-black-nm-mc7/p?skuId=2418"
     }
    ]
   },
@@ -42004,52 +41947,6 @@
    ]
   },
   {
-   "titulo": "Gabinete Evolabs Duality EVO-205A C/FAN",
-   "url": "https://www.diamondcomputacion.com.ar/gabinete-evolabs-duality-evo-205a-cfan/p",
-   "marca": "Evolabs",
-   "categorias": [
-    "Componentes de PC",
-    "Gabinetes"
-   ],
-   "descripcion": "Armá tu PC en el Evolabs Duality EVO-205A C/FAN. El gabinete admite placas madre ATX / Micro-ATX / Mini-ITX.\n\nAdmite placas de video de hasta 345 mm y disipadores de hasta 160 mm. El gabinete incluye puertos 1× USB 3.0 + 2× USB 2.0 + HD Audio.\n\nMarca Evolabs\n\nModelo Duality EVO-205A C/FAN\n\nFormato de placa madre admitido ATX / Micro-ATX / Mini-ITX\n\nLargo máximo de placa de video 345 mm\n\nAltura máxima de disipador 160 mm\n\nPuertos del gabinete 1× USB 3.0 + 2× USB 2.0 + HD Audio\n\nRadiadores compatibles 120/240/360\n\nFuente incluida No",
-   "caracteristicas": {
-    "Color": "Negro",
-    "Puertos de expansión": "7",
-    "Material": "Acero / Vidrio templado",
-    "Dimensiones": "330 × 200 × 435 mm",
-    "IVA": "10.5",
-    "Tamaño de mother": "ATX / Micro-ATX / Mini-ITX",
-    "Espacio de GPU": "345 mm",
-    "Espacio de CPU": "160 mm",
-    "Cooler de aire": "4 × 120 mm ARGB",
-    "Refrigeración Liquida": "120/240/360",
-    "Fuente": "No",
-    "Puertos I/O": "1× USB 3.0 + 2× USB 2.0 + HD Audio"
-   },
-   "precio_desde": 80900.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/165018/1--2-.png?v=639159126186230000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/165019/2--1-.png?v=639159126186300000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/165020/3--1-.png?v=639159126186370000"
-   ],
-   "variantes": [
-    {
-     "sku": "2051545205",
-     "opciones": {
-      "stockensucursal": "0"
-     },
-     "precio": 80900.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://www.diamondcomputacion.com.ar/gabinete-evolabs-duality-evo-205a-cfan/p?skuId=2229"
-    }
-   ]
-  },
-  {
    "titulo": "Fuente Evolabs Supreme Series 80+ BRONZE",
    "url": "https://www.diamondcomputacion.com.ar/fuente-evolabs-supreme-series-80-bronze/p",
    "marca": "Evolabs",
@@ -45273,72 +45170,6 @@
    ]
   },
   {
-   "titulo": "Gabinete Thermaltake S200 TG ARGB",
-   "url": "https://www.diamondcomputacion.com.ar/gabinete-thermaltake-s200-tg-argb/p",
-   "marca": "Thermaltake",
-   "categorias": [
-    "Componentes de PC",
-    "Gabinetes"
-   ],
-   "descripcion": "Armá tu PC en el Thermaltake S200 TG ARGB. El gabinete admite placas madre ATX, Micro ATX, Mini ITX.\n\nAdmite placas de video de hasta 320 mm y disipadores de hasta 160 mm. El gabinete incluye puertos 1× USB 3.0, 2× USB 2.0, HD Audio. Incluye ventiladores Frontal: 3 x 120 mm.\n\nMarca Thermaltake\n\nModelo S200 TG ARGB\n\nFormato de placa madre admitido ATX, Micro ATX, Mini ITX\n\nLargo máximo de placa de video 320 mm\n\nAltura máxima de disipador 160 mm\n\nPuertos del gabinete 1× USB 3.0, 2× USB 2.0, HD Audio\n\nFuente incluida No\n\nVariantes\n\nColores · Blanco, Negro",
-   "caracteristicas": {
-    "Ventiladores incluidos Frontal": "3 x 120 mm",
-    "Ventiladores admitidos Frontal": "3 x 120 mm / Superior: 2 x 120 mm / Trasero: 1 x 120 mm",
-    "Radiadores compatibles Frontal": "hasta 240 mm - Trasera: 120 mm",
-    "Ventiladores incluidos": "Frontal: 3 x 120 mm",
-    "Ventiladores admitidos": "Frontal: 3 x 120 mm / Superior: 2 x 120 mm / Trasero: 1 x 120 mm",
-    "Puertos de expansión": "7",
-    "Material": "Acero / Vidrio templado",
-    "Dimensiones": "460 x 210 x 395.3 mm",
-    "IVA": "10.5",
-    "Tamaño de mother": "ATX, Micro ATX, Mini ITX",
-    "Espacio de GPU": "320 mm",
-    "Espacio de CPU": "160 mm",
-    "Cooler de aire": "Frontal: 3×120 mm (3 incluidos) -  Superior: 2×120 mm - Trasero: 1×120 mm",
-    "Refrigeración Liquida": "Frontal: hasta 240 mm - Trasera: 120 mm",
-    "Fuente": "No",
-    "Bahía 3.5\"": "2",
-    "Bahía 2.5\"": "2",
-    "Puertos I/O": "1× USB 3.0, 2× USB 2.0, HD Audio"
-   },
-   "precio_desde": 98100.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/164389/ca-1x2-00m1wn-00_w01.jpg?v=638931946084500000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/164390/ca-1x2-00m1wn-00_w03.jpg?v=638931946084670000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/164391/ca-1x2-00m1wn-00_w02.jpg?v=638931946084670000"
-   ],
-   "variantes": [
-    {
-     "sku": "200620120",
-     "opciones": {
-      "Color": "Blanco",
-      "stockensucursal": "0"
-     },
-     "precio": 98100.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 100,
-     "url": "https://www.diamondcomputacion.com.ar/gabinete-thermaltake-s200-tg-argb/p?skuId=2037"
-    },
-    {
-     "sku": "935220012",
-     "opciones": {
-      "Color": "Negro",
-      "stockensucursal": "0"
-     },
-     "precio": 122000.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 10,
-     "url": "https://www.diamondcomputacion.com.ar/gabinete-thermaltake-s200-tg-argb/p?skuId=2038"
-    }
-   ]
-  },
-  {
    "titulo": "Monitor Teros TE-1915S 20\" HD 75Hz TN",
    "url": "https://www.diamondcomputacion.com.ar/monitor-20-teros-te-1915s-tn-hd-75hz-5ms/p",
    "marca": "Teros",
@@ -46467,55 +46298,6 @@
      "preorden": false,
      "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/gabinete-formula-v-timberline-t2-white/p?skuId=1996"
-    }
-   ]
-  },
-  {
-   "titulo": "Gabinete Thermaltake View 270 TG ARGB SNOW",
-   "url": "https://www.diamondcomputacion.com.ar/gabinete-thermaltake-view-270-tg-argb-snow/p",
-   "marca": "Thermaltake",
-   "categorias": [
-    "Componentes de PC",
-    "Gabinetes"
-   ],
-   "descripcion": "Armá tu PC en el Thermaltake View 270 TG ARGB SNOW. El gabinete admite placas madre E-ATX (hasta 12 x 13 pulgadas) / ATX / Micro ATX / Mini ITX.\n\nAdmite placas de video de hasta 420 mm y disipadores de hasta 180 mm. El gabinete incluye puertos 1× USB 3.2 Gen2 Tipo C, 2× USB 3.0, HD Audio.\n\nMarca Thermaltake\n\nModelo View 270 TG ARGB SNOW\n\nFormato de placa madre admitido E-ATX (hasta 12 x 13 pulgadas) / ATX / Micro ATX / Mini ITX\n\nLargo máximo de placa de video 420 mm\n\nAltura máxima de disipador 180 mm\n\nPuertos del gabinete 1× USB 3.2 Gen2 Tipo C, 2× USB 3.0, HD Audio\n\nVentiladores admitidos Frontal: 3 x 120 mm / 2 x 140 mm / Superior: 2 x 120 mm / 2 x 140 mm / Trasero: 1 x 120 mm\n\nRadiadores compatibles Frontal: hasta 360 mm, Superior: hasta 280 mm, Trasera: 120 mm\n\nFuente incluida No",
-   "caracteristicas": {
-    "Ventiladores admitidos": "Frontal: 3 x 120 mm / 2 x 140 mm / Superior: 2 x 120 mm / 2 x 140 mm / Trasero: 1 x 120 mm",
-    "Color": "Blanco",
-    "Puertos de expansión": "7",
-    "Material": "Acero / Vidrio templado",
-    "Dimensiones": "456 x 230 x 454 mm",
-    "IVA": "10.5",
-    "Tamaño de mother": "E-ATX (hasta 12 x 13 pulgadas) / ATX / Micro ATX / Mini ITX",
-    "Espacio de GPU": "420 mm",
-    "Espacio de CPU": "180 mm",
-    "Cooler de aire": "Frontal: 3×120 mm / 2×140 mm , Superior: 2×120 mm / 2×140 mm , Trasero: 1×120 mm",
-    "Refrigeración Liquida": "Frontal: hasta 360 mm , Superior: hasta 280 mm , Trasera: 120 mm",
-    "Fuente": "No",
-    "Bahía 3.5\"": "2",
-    "Bahía 2.5\"": "2",
-    "Puertos I/O": "1× USB 3.2 Gen2 Tipo C, 2× USB 3.0, HD Audio"
-   },
-   "precio_desde": 136800.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/164134/view_270_tg_argb_mid_tower_chassis_1-w.jpg?v=638930207371200000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/164135/view_270_tg_argb_mid_tower_chassis_5-w.jpg?v=638930207371370000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/164136/view_270_tg_argb_mid_tower_chassis_3-w.jpg?v=638930207371500000"
-   ],
-   "variantes": [
-    {
-     "sku": "3651122445",
-     "opciones": {
-      "stockensucursal": "0"
-     },
-     "precio": 136800.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 10,
-     "url": "https://www.diamondcomputacion.com.ar/gabinete-thermaltake-view-270-tg-argb-snow/p?skuId=1993"
     }
    ]
   },
@@ -48697,50 +48479,6 @@
      "preorden": false,
      "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/silla-de-oficina-onebox-ergonomica-ob-so10/p?skuId=1851"
-    }
-   ]
-  },
-  {
-   "titulo": "Joystick Redragon G818 JUNO BT",
-   "url": "https://www.diamondcomputacion.com.ar/joystick-redragon-g818-juno-bt/p",
-   "marca": "Redragon",
-   "categorias": [
-    "Perifericos",
-    "Joystick"
-   ],
-   "descripcion": "Redragon G818 Juno BT es un joystick compatible con Windows, PS4, PS3, Nintendo Switch.\n\nLa conexión es Bluetooth. El mando incorpora vibración.\n\nMarca Redragon\n\nModelo G818 Juno BT\n\nInalámbrico Sí\n\nTipo de alimentación Batería integrada\n\nCompatible con Windows Sí\n\nCompatible con PS5 No\n\nCompatible con PS4 Sí\n\nCompatible con PS3 Sí\n\nCompatible con Nintendo Switch Sí\n\nCon vibración Sí\n\nConexión Bluetooth",
-   "caracteristicas": {
-    "Modelo": "G818 Juno BT",
-    "Inalámbrico": "Sí",
-    "Tipo de alimentación": "Batería integrada",
-    "Compatible con Windows": "Sí",
-    "IVA": "21%",
-    "stockensucursal": "0",
-    "Con sensor de movimiento": "Sí",
-    "Con vibración": "Sí",
-    "Compatible con PS3": "Sí",
-    "Compatible con PS4": "Sí",
-    "Compatible con PS5": "No",
-    "Compatible con Nintendo Switch": "Sí"
-   },
-   "precio_desde": 63400.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/163560/compragamer_Imganen_general_39138_Joystick_Redragon_Juno_G818_Bluetooth_Wireless_PC_PS4_USB-C_162a6450-grn.jpg?v=638848164632830000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/163561/compragamer_Imganen_general_39139_Joystick_Redragon_Juno_G818_Bluetooth_Wireless_PC_PS4_USB-C_15c6f2e2-grn.jpg?v=638848164633170000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/163562/compragamer_Imganen_general_39140_Joystick_Redragon_Juno_G818_Bluetooth_Wireless_PC_PS4_USB-C_c07ff1e9-grn.jpg?v=638848164633170000"
-   ],
-   "variantes": [
-    {
-     "sku": "6950376721914",
-     "opciones": {},
-     "precio": 63400.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 100,
-     "url": "https://www.diamondcomputacion.com.ar/joystick-redragon-g818-juno-bt/p?skuId=1849"
     }
    ]
   },
@@ -51442,59 +51180,6 @@
      "preorden": false,
      "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/motherboard-asus-prime-h610m-k-lga1700/p?skuId=3010"
-    }
-   ]
-  },
-  {
-   "titulo": "Motherboard Gigabyte H610M-K LGA1700",
-   "url": "https://www.diamondcomputacion.com.ar/motherboard-gigabyte-h610m-k-lga1700/p",
-   "marca": "Gigabyte",
-   "categorias": [
-    "Componentes de PC",
-    "Motherboards",
-    "Intel"
-   ],
-   "descripcion": "Armá tu PC con la Gigabyte H610 M-K. Admite procesadores para zócalo LGA1700 y memoria DDR5.\n\nGigabyte H610M-K combina el chipset H610 con zócalo LGA1700.\n\nTiene 2 ranuras para memoria DDR5.\n\nMarca Gigabyte\n\nModelo H610M-K\n\nZócalo LGA1700\n\nRAM DDR5\n\nSlots RAM 2\n\nVariantes\n\nDDR5\n\nDDR4",
-   "caracteristicas": {
-    "RAM": "DDR5",
-    "Zocalo": "LGA1700",
-    "Slots RAM": "2",
-    "IVA": "10.5%"
-   },
-   "precio_desde": 142800.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/162661/6104457744_1.jpg.jpg?v=638812034171400000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/162662/6104457744_2.png.png?v=638812034171730000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/162663/6104457744_3.jpg.jpg?v=638812034171900000"
-   ],
-   "variantes": [
-    {
-     "sku": "6104457744",
-     "opciones": {
-      "Tipo de memoria": "DDR4",
-      "stockensucursal": "0"
-     },
-     "precio": 145800.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://www.diamondcomputacion.com.ar/motherboard-gigabyte-h610m-k-lga1700/p?skuId=1637"
-    },
-    {
-     "sku": "61021550",
-     "opciones": {
-      "Tipo de memoria": "DDR5",
-      "stockensucursal": "0"
-     },
-     "precio": 142800.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://www.diamondcomputacion.com.ar/motherboard-gigabyte-h610m-k-lga1700/p?skuId=1308"
     }
    ]
   },
@@ -56117,44 +55802,6 @@
    ]
   },
   {
-   "titulo": "Kit Genius KM-8101 Teclado y Mouse USB Black",
-   "url": "https://www.diamondcomputacion.com.ar/kit-teclado-y-mouse-genius-km-8101-black-sp/p",
-   "marca": "Genius",
-   "categorias": [
-    "Perifericos",
-    "Kits"
-   ],
-   "descripcion": "Dejá el escritorio más despejado con el Genius KM-8101. El combo trae teclado y mouse con conexión inalámbrica.\n\nGenius KM-8101 combina teclado y mouse inalámbricos de 2,4 GHz. El conector USB corresponde al receptor que se enchufa a la computadora.\n\nEl teclado incorpora atajos de acceso y el mouse usa sensor óptico.\n\nMarca Genius\n\nModelo KM-8101\n\nConexión Inalámbrica de 2,4 GHz por receptor USB\n\nComponentes Teclado y mouse óptico",
-   "caracteristicas": {
-    "Componentes incluidos y cantidad": "Teclado: 1\nMouse: 1",
-    "Conexión de cada componente": "Teclado: RF 2,4 GHz\nMouse: RF 2,4 GHz",
-    "Mouse / Resolución (DPI)": "1200",
-    "Receptor compartido": "Sí",
-    "IVA": "10.5%",
-    "stockensucursal": "0"
-   },
-   "precio_desde": 27400.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/161398/81012026_1.jpg?v=638659077518600000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/161399/81012026_2.jpg?v=639172967940530000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/161400/81012026_3.jpg?v=639172967940700000"
-   ],
-   "variantes": [
-    {
-     "sku": "81012026",
-     "opciones": {},
-     "precio": 27400.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 100,
-     "url": "https://www.diamondcomputacion.com.ar/kit-teclado-y-mouse-genius-km-8101-black-sp/p?skuId=1319"
-    }
-   ]
-  },
-  {
    "titulo": "Motherboard Gigabyte A520M-K V2 DDR4 AM4",
    "url": "https://www.diamondcomputacion.com.ar/mother-gigabyte-a520m-k-v2/p",
    "marca": "Gigabyte",
@@ -60150,6 +59797,40 @@
      "preorden": false,
      "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/router-wifi-tp-link-archer-c80/p?skuId=945"
+    }
+   ]
+  },
+  {
+   "titulo": "Toner Alternativo Pantum PD219",
+   "url": "https://www.diamondcomputacion.com.ar/toner-alternativo-pantum-pd219/p",
+   "marca": "Genérico",
+   "categorias": [
+    "Insumos Alternativos",
+    "Toners Alternativos"
+   ],
+   "descripcion": "Retomá tus impresiones con el tóner PD219 para impresoras compatibles de Pantum.\n\nEs un repuesto alternativo.\n\nCompatible con Pantum\n\nReferencia PD219\n\nModelo PD219",
+   "caracteristicas": {
+    "IVA": "21%",
+    "Compatible con": "Pantum"
+   },
+   "precio_desde": 16300.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/168841/toner_alternativo_fondo_transparente.png?v=639204133391100000"
+   ],
+   "variantes": [
+    {
+     "sku": "6971491739400",
+     "opciones": {
+      "stockensucursal": "0"
+     },
+     "precio": 16300.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 100,
+     "url": "https://www.diamondcomputacion.com.ar/toner-alternativo-pantum-pd219/p?skuId=934"
     }
    ]
   },
@@ -66762,7 +66443,7 @@
     "Cooler Stock": "Si",
     "IVA": "10.5%",
     "Graficos Integrados": "No",
-    "stockensucursal": "1",
+    "stockensucursal": "0",
     "Caché": "8MB",
     "TDP": "65 W",
     "Zocalo": "AM4"
