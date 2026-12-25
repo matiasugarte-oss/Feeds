@@ -1,7 +1,7 @@
 {
  "tienda": "Vesna",
  "url": "https://vesna.com.ar",
- "generado": "2026-12-25T10:49:34+00:00",
+ "generado": "2026-12-25T18:03:04+00:00",
  "total": 248,
  "productos": [
   {
@@ -26,7 +26,6 @@
     {
      "sku": "S27PAMEM#AZ#28",
      "opciones": {
-      "Color": "AZUL",
       "Talle": "28"
      },
      "precio": 200000.0,
@@ -9169,7 +9168,7 @@
     {
      "sku": "ZV167I##0",
      "opciones": {
-      "Talle": "TALLE UNICO"
+      "Color": "TALLE UNICO"
      },
      "precio": 229000.0,
      "precio_anterior": null,
@@ -12858,7 +12857,7 @@
     {
      "sku": "ZV167A##0",
      "opciones": {
-      "Talle": "TALLE UNICO"
+      "Color": "TALLE UNICO"
      },
      "precio": 229000.0,
      "precio_anterior": null,
@@ -13095,7 +13094,6 @@
     {
      "sku": "S27BABEA#NA#L",
      "opciones": {
-      "Color": "NATURAL",
       "Talle": "L"
      },
      "precio": 165000.0,
@@ -13108,7 +13106,6 @@
     {
      "sku": "S27BABEA#NA#S",
      "opciones": {
-      "Color": "NATURAL",
       "Talle": "S"
      },
      "precio": 165000.0,
@@ -13121,7 +13118,6 @@
     {
      "sku": "S27BABEA#NA#XL",
      "opciones": {
-      "Color": "NATURAL",
       "Talle": "XL"
      },
      "precio": 165000.0,
@@ -13134,7 +13130,6 @@
     {
      "sku": "S27BABEA#SU#L",
      "opciones": {
-      "Color": "SUELA",
       "Talle": "L"
      },
      "precio": 165000.0,
@@ -13147,7 +13142,6 @@
     {
      "sku": "S27BABEA#SU#M",
      "opciones": {
-      "Color": "SUELA",
       "Talle": "M"
      },
      "precio": 165000.0,
@@ -13160,7 +13154,6 @@
     {
      "sku": "S27BABEA#SU#S",
      "opciones": {
-      "Color": "SUELA",
       "Talle": "S"
      },
      "precio": 165000.0,
@@ -13173,7 +13166,6 @@
     {
      "sku": "S27BABEA#SU#XL",
      "opciones": {
-      "Color": "SUELA",
       "Talle": "XL"
      },
      "precio": 165000.0,
@@ -16828,7 +16820,6 @@
     {
      "sku": "S27CNHAR#NE#TU",
      "opciones": {
-      "Color": "NEGRO",
       "Talle": "TALLE UNICO"
      },
      "precio": 65000.0,
@@ -19191,6 +19182,7 @@
     {
      "sku": "S27CRSED#CH#TU",
      "opciones": {
+      "Color": "CHOCOLATE",
       "Talle": "TALLE UNICO"
      },
      "precio": 240000.0,
