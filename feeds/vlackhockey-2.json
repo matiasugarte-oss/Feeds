@@ -1,7 +1,7 @@
 {
  "tienda": "Vlackhockey",
  "url": "https://www.vlackhockey.com.ar",
- "generado": "2026-12-26T10:08:10+00:00",
+ "generado": "2026-12-26T16:35:27+00:00",
  "total": 812,
  "productos": [
   {
@@ -97,8 +97,8 @@
     {
      "sku": "71E1705",
      "opciones": {
-      "Color": "12",
-      "Talle": "Naranja"
+      "Talle": "12",
+      "Color": "Naranja"
      },
      "precio": 30500.0,
      "precio_anterior": null,
@@ -110,8 +110,8 @@
     {
      "sku": "71E1705",
      "opciones": {
-      "Color": "14",
-      "Talle": "Naranja"
+      "Talle": "14",
+      "Color": "Naranja"
      },
      "precio": 30500.0,
      "precio_anterior": null,
@@ -307,8 +307,8 @@
     {
      "sku": "71E1705",
      "opciones": {
-      "Color": "12",
-      "Talle": "Arena"
+      "Talle": "12",
+      "Color": "Arena"
      },
      "precio": 30500.0,
      "precio_anterior": null,
@@ -320,8 +320,8 @@
     {
      "sku": "71E1705",
      "opciones": {
-      "Color": "14",
-      "Talle": "Arena"
+      "Talle": "14",
+      "Color": "Arena"
      },
      "precio": 30500.0,
      "precio_anterior": null,
@@ -823,7 +823,8 @@
     {
      "sku": "73E1700   076",
      "opciones": {
-      "Color": "6"
+      "Color": "Arena",
+      "Talle": "6"
      },
      "precio": 23500.0,
      "precio_anterior": null,
@@ -835,7 +836,8 @@
     {
      "sku": "73E1700   078",
      "opciones": {
-      "Color": "8"
+      "Color": "Arena",
+      "Talle": "8"
      },
      "precio": 23500.0,
      "precio_anterior": null,
@@ -847,7 +849,8 @@
     {
      "sku": "73E1700   0710",
      "opciones": {
-      "Color": "10"
+      "Color": "Arena",
+      "Talle": "10"
      },
      "precio": 23500.0,
      "precio_anterior": null,
@@ -859,7 +862,8 @@
     {
      "sku": "73E1700   0712",
      "opciones": {
-      "Color": "12"
+      "Color": "Arena",
+      "Talle": "12"
      },
      "precio": 23500.0,
      "precio_anterior": null,
@@ -871,7 +875,8 @@
     {
      "sku": "73E1700   0714",
      "opciones": {
-      "Color": "14"
+      "Color": "Arena",
+      "Talle": "14"
      },
      "precio": 23500.0,
      "precio_anterior": null,
@@ -1140,8 +1145,7 @@
     {
      "sku": "71E1705   12",
      "opciones": {
-      "Color": "12",
-      "Talle": "Negro"
+      "Color": "Negro"
      },
      "precio": 30500.0,
      "precio_anterior": null,
@@ -1153,8 +1157,7 @@
     {
      "sku": "71E1705",
      "opciones": {
-      "Color": "14",
-      "Talle": "Negro"
+      "Color": "Negro"
      },
      "precio": 30500.0,
      "precio_anterior": null,
@@ -1363,8 +1366,8 @@
     {
      "sku": "13B1703   2G6",
      "opciones": {
-      "Color": "6",
-      "Talle": "Azul francia"
+      "Talle": "6",
+      "Color": "Azul francia"
      },
      "precio": 35500.0,
      "precio_anterior": null,
@@ -1376,8 +1379,8 @@
     {
      "sku": "13B1703   2G8",
      "opciones": {
-      "Color": "8",
-      "Talle": "Azul francia"
+      "Talle": "8",
+      "Color": "Azul francia"
      },
      "precio": 35500.0,
      "precio_anterior": null,
@@ -1389,8 +1392,8 @@
     {
      "sku": "13B1703   2G10",
      "opciones": {
-      "Color": "10",
-      "Talle": "Azul francia"
+      "Talle": "10",
+      "Color": "Azul francia"
      },
      "precio": 35500.0,
      "precio_anterior": null,
@@ -1402,8 +1405,8 @@
     {
      "sku": "13B1703   2G12",
      "opciones": {
-      "Color": "12",
-      "Talle": "Azul francia"
+      "Talle": "12",
+      "Color": "Azul francia"
      },
      "precio": 35500.0,
      "precio_anterior": null,
@@ -1415,8 +1418,8 @@
     {
      "sku": "13B1703   2G14",
      "opciones": {
-      "Color": "14",
-      "Talle": "Azul francia"
+      "Talle": "14",
+      "Color": "Azul francia"
      },
      "precio": 35500.0,
      "precio_anterior": null,
@@ -1447,8 +1450,8 @@
     {
      "sku": "73E1700   016",
      "opciones": {
-      "Talle": "Blanco",
-      "Color": "6"
+      "Color": "Blanco",
+      "Talle": "6"
      },
      "precio": 23500.0,
      "precio_anterior": null,
@@ -1460,8 +1463,8 @@
     {
      "sku": "73E1700   018",
      "opciones": {
-      "Talle": "Blanco",
-      "Color": "8"
+      "Color": "Blanco",
+      "Talle": "8"
      },
      "precio": 23500.0,
      "precio_anterior": null,
@@ -1473,8 +1476,8 @@
     {
      "sku": "73E1700   0110",
      "opciones": {
-      "Talle": "Blanco",
-      "Color": "10"
+      "Color": "Blanco",
+      "Talle": "10"
      },
      "precio": 23500.0,
      "precio_anterior": null,
@@ -1486,8 +1489,8 @@
     {
      "sku": "73E1700   0112",
      "opciones": {
-      "Talle": "Blanco",
-      "Color": "12"
+      "Color": "Blanco",
+      "Talle": "12"
      },
      "precio": 23500.0,
      "precio_anterior": null,
@@ -1499,8 +1502,8 @@
     {
      "sku": "73E1700   0114",
      "opciones": {
-      "Talle": "Blanco",
-      "Color": "14"
+      "Color": "Blanco",
+      "Talle": "14"
      },
      "precio": 23500.0,
      "precio_anterior": null,
@@ -15282,7 +15285,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 9,
      "url": "https://www.vlackhockey.com.ar/productos/funda-hockey-compact-rhino6/"
     }
    ]
@@ -16113,21 +16116,21 @@
     {
      "sku": "26P0916   3A36",
      "opciones": {
-      "Color": "Aqua",
-      "Talle": "36\""
+      "Talle": "Aqua",
+      "Color": "36\""
      },
      "precio": 225000.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 6,
+     "stock": 5,
      "url": "https://www.vlackhockey.com.ar/productos/sabah-10-90-20262/?variant=1397193919"
     },
     {
      "sku": "26P0916   3A37",
      "opciones": {
-      "Color": "Aqua",
-      "Talle": "37\""
+      "Talle": "Aqua",
+      "Color": "37\""
      },
      "precio": 225000.0,
      "precio_anterior": null,
@@ -16139,8 +16142,8 @@
     {
      "sku": "26P0916   3A375",
      "opciones": {
-      "Color": "Aqua",
-      "Talle": "37.5\""
+      "Talle": "Aqua",
+      "Color": "37.5\""
      },
      "precio": 225000.0,
      "precio_anterior": null,
@@ -23892,6 +23895,7 @@
     {
      "sku": "53B1206   108",
      "opciones": {
+      "Talle": "8",
       "Color": "Negro"
      },
      "precio": 31000.0,
@@ -23904,6 +23908,7 @@
     {
      "sku": "53B1206   1010",
      "opciones": {
+      "Talle": "10",
       "Color": "Negro"
      },
      "precio": 31000.0,
@@ -23916,6 +23921,7 @@
     {
      "sku": "53B1206   1012",
      "opciones": {
+      "Talle": "12",
       "Color": "Negro"
      },
      "precio": 31000.0,
@@ -23928,6 +23934,7 @@
     {
      "sku": "53B1206   1014",
      "opciones": {
+      "Talle": "14",
       "Color": "Negro"
      },
      "precio": 31000.0,
@@ -23940,6 +23947,7 @@
     {
      "sku": "53B1206   1016",
      "opciones": {
+      "Talle": "16",
       "Color": "Negro"
      },
      "precio": 31000.0,
@@ -26380,8 +26388,8 @@
     {
      "sku": "51E1702   2G10",
      "opciones": {
-      "Talle": "10",
-      "Color": "Azul francia"
+      "Color": "10",
+      "Talle": "Azul francia"
      },
      "precio": 24100.0,
      "precio_anterior": null,
@@ -26393,8 +26401,8 @@
     {
      "sku": "51E1702   2G12",
      "opciones": {
-      "Talle": "12",
-      "Color": "Azul francia"
+      "Color": "12",
+      "Talle": "Azul francia"
      },
      "precio": 24100.0,
      "precio_anterior": null,
@@ -26406,8 +26414,8 @@
     {
      "sku": "51E1702   2G14",
      "opciones": {
-      "Talle": "14",
-      "Color": "Azul francia"
+      "Color": "14",
+      "Talle": "Azul francia"
      },
      "precio": 24100.0,
      "precio_anterior": null,
@@ -30173,7 +30181,7 @@
     {
      "sku": "26B0900   1035",
      "opciones": {
-      "Monto": "35",
+      "Talle": "35",
       "Color": "Negro"
      },
      "precio": 175000.0,
@@ -30186,7 +30194,7 @@
     {
      "sku": "26B0900   1036",
      "opciones": {
-      "Monto": "36",
+      "Talle": "36",
       "Color": "Negro"
      },
      "precio": 175000.0,
@@ -30199,7 +30207,7 @@
     {
      "sku": "26B0900   1037",
      "opciones": {
-      "Monto": "37",
+      "Talle": "37",
       "Color": "Negro"
      },
      "precio": 175000.0,
@@ -30212,7 +30220,7 @@
     {
      "sku": "26B0900   1038",
      "opciones": {
-      "Monto": "38",
+      "Talle": "38",
       "Color": "Negro"
      },
      "precio": 175000.0,
@@ -30225,7 +30233,7 @@
     {
      "sku": "26B0900   1039",
      "opciones": {
-      "Monto": "39",
+      "Talle": "39",
       "Color": "Negro"
      },
      "precio": 175000.0,
@@ -30238,7 +30246,7 @@
     {
      "sku": "26B0900   1040",
      "opciones": {
-      "Monto": "40",
+      "Talle": "40",
       "Color": "Negro"
      },
      "precio": 175000.0,
@@ -30251,7 +30259,7 @@
     {
      "sku": "26B0900   1041",
      "opciones": {
-      "Monto": "41",
+      "Talle": "41",
       "Color": "Negro"
      },
      "precio": 175000.0,
@@ -30264,7 +30272,7 @@
     {
      "sku": "26B0900   1042",
      "opciones": {
-      "Monto": "42",
+      "Talle": "42",
       "Color": "Negro"
      },
      "precio": 175000.0,
@@ -30277,7 +30285,7 @@
     {
      "sku": "26B0900   1043",
      "opciones": {
-      "Monto": "43",
+      "Talle": "43",
       "Color": "Negro"
      },
      "precio": 175000.0,
@@ -30290,7 +30298,7 @@
     {
      "sku": "26B0900   1044",
      "opciones": {
-      "Monto": "44",
+      "Talle": "44",
       "Color": "Negro"
      },
      "precio": 175000.0,
@@ -34848,8 +34856,7 @@
     {
      "sku": "26P0909   69375",
      "opciones": {
-      "Color": "Bordó",
-      "Talle": "37.5\""
+      "Color": "37.5\""
      },
      "precio": 475000.0,
      "precio_anterior": null,
@@ -36731,7 +36738,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 4,
+     "stock": 3,
      "url": "https://www.vlackhockey.com.ar/productos/security-glove-lh-1p1gd/?variant=1548058188"
     },
     {

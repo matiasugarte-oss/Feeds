@@ -1,7 +1,7 @@
 {
  "tienda": "Vesna",
  "url": "https://vesna.com.ar",
- "generado": "2026-12-26T10:13:22+00:00",
+ "generado": "2026-12-26T16:41:15+00:00",
  "total": 248,
  "productos": [
   {
@@ -80,7 +80,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 2,
+     "stock": 1,
      "url": "https://vesna.com.ar/productos/cinto-navajo/?variant=1592501983"
     }
    ]
@@ -4048,6 +4048,7 @@
     {
      "sku": "S27CAGIA#BE#L",
      "opciones": {
+      "Color": "BEIGE",
       "Talle": "L"
      },
      "precio": 220000.0,
@@ -4060,6 +4061,7 @@
     {
      "sku": "S27CAGIA#BE#M",
      "opciones": {
+      "Color": "BEIGE",
       "Talle": "M"
      },
      "precio": 220000.0,
@@ -4072,6 +4074,7 @@
     {
      "sku": "S27CAGIA#BE#S",
      "opciones": {
+      "Color": "BEIGE",
       "Talle": "S"
      },
      "precio": 220000.0,
@@ -4084,6 +4087,7 @@
     {
      "sku": "S27CAGIA#CEL#M",
      "opciones": {
+      "Color": "CELESTE",
       "Talle": "M"
      },
      "precio": 220000.0,
@@ -4096,6 +4100,7 @@
     {
      "sku": "S27CAGIA#NE#L",
      "opciones": {
+      "Color": "NEGRO",
       "Talle": "L"
      },
      "precio": 220000.0,
@@ -4108,6 +4113,7 @@
     {
      "sku": "S27CAGIA#NE#M",
      "opciones": {
+      "Color": "NEGRO",
       "Talle": "M"
      },
      "precio": 220000.0,
@@ -4120,6 +4126,7 @@
     {
      "sku": "S27CAGIA#NE#S",
      "opciones": {
+      "Color": "NEGRO",
       "Talle": "S"
      },
      "precio": 220000.0,
@@ -4132,6 +4139,7 @@
     {
      "sku": "S27CAGIA#VE#L",
      "opciones": {
+      "Color": "VERDE",
       "Talle": "L"
      },
      "precio": 220000.0,
@@ -4144,6 +4152,7 @@
     {
      "sku": "S27CAGIA#VE#M",
      "opciones": {
+      "Color": "VERDE",
       "Talle": "M"
      },
      "precio": 220000.0,
@@ -4156,6 +4165,7 @@
     {
      "sku": "S27CAGIA#VE#S",
      "opciones": {
+      "Color": "VERDE",
       "Talle": "S"
      },
      "precio": 220000.0,
@@ -4698,19 +4708,6 @@
      "preorden": false,
      "stock": 1,
      "url": "https://vesna.com.ar/productos/falda-vish-1xqkh/?variant=1631864284"
-    },
-    {
-     "sku": "S27FAVIS#BL#M",
-     "opciones": {
-      "Color": "BLANCO",
-      "Talle": "M"
-     },
-     "precio": 150000.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://vesna.com.ar/productos/falda-vish-1xqkh/?variant=1631864338"
     },
     {
      "sku": "S27FAVIS#BL#S",
@@ -8232,7 +8229,7 @@
     {
      "sku": "H232HC##0",
      "opciones": {
-      "Talle": "TALLE UNICO"
+      "Color": "TALLE UNICO"
      },
      "precio": 56000.0,
      "precio_anterior": null,
@@ -8789,20 +8786,7 @@
      "disponible": true,
      "preorden": false,
      "stock": 4,
-     "url": "https://vesna.com.ar/productos/panuelo-desert-1lmzv/?variant=1657639724"
-    },
-    {
-     "sku": "S27ACDES#MR#TU",
-     "opciones": {
-      "Color": "MARRON",
-      "Talle": "TALLE UNICO"
-     },
-     "precio": 30000.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://vesna.com.ar/productos/panuelo-desert-1lmzv/?variant=1665620117"
+     "url": "https://vesna.com.ar/productos/panuelo-desert-1lmzv/"
     }
    ]
   },
@@ -11136,19 +11120,6 @@
    ],
    "variantes": [
     {
-     "sku": "S27SHWOO#AZ#26",
-     "opciones": {
-      "Color": "AZUL",
-      "Talle": "26"
-     },
-     "precio": 145000.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://vesna.com.ar/productos/short-woodstock-hsc9h/?variant=1632951608"
-    },
-    {
      "sku": "S27SHWOO#AZ#28",
      "opciones": {
       "Color": "AZUL",
@@ -12825,7 +12796,7 @@
     {
      "sku": "ZV167A##0",
      "opciones": {
-      "Color": "TALLE UNICO"
+      "Talle": "TALLE UNICO"
      },
      "precio": 229000.0,
      "precio_anterior": null,
@@ -16343,6 +16314,7 @@
     {
      "sku": "S27PADIX#CRU#L",
      "opciones": {
+      "Color": "CRUDO",
       "Talle": "L"
      },
      "precio": 190000.0,
@@ -16355,6 +16327,7 @@
     {
      "sku": "S27PADIX#CRU#M",
      "opciones": {
+      "Color": "CRUDO",
       "Talle": "M"
      },
      "precio": 190000.0,
@@ -16367,6 +16340,7 @@
     {
      "sku": "S27PADIX#CRU#S",
      "opciones": {
+      "Color": "CRUDO",
       "Talle": "S"
      },
      "precio": 190000.0,
@@ -16379,6 +16353,7 @@
     {
      "sku": "S27PADIX#NE#M",
      "opciones": {
+      "Color": "NEGRO",
       "Talle": "M"
      },
      "precio": 190000.0,
@@ -16391,6 +16366,7 @@
     {
      "sku": "S27PADIX#NE#S",
      "opciones": {
+      "Color": "NEGRO",
       "Talle": "S"
      },
      "precio": 190000.0,
@@ -16403,6 +16379,7 @@
     {
      "sku": "S27PADIX#NE#XL",
      "opciones": {
+      "Color": "NEGRO",
       "Talle": "XL"
      },
      "precio": 190000.0,
@@ -16942,7 +16919,7 @@
     {
      "sku": "ZV163A##0",
      "opciones": {
-      "Talle": "TALLE UNICO (0)"
+      "Color": "TALLE UNICO (0)"
      },
      "precio": 280000.0,
      "precio_anterior": null,
@@ -16954,7 +16931,7 @@
     {
      "sku": "ZV163A##TU",
      "opciones": {
-      "Talle": "TALLE UNICO (TU)"
+      "Color": "TALLE UNICO (TU)"
      },
      "precio": 280000.0,
      "precio_anterior": null,
@@ -18791,7 +18768,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 2,
+     "stock": 1,
      "url": "https://vesna.com.ar/productos/blusa-padma-1g0qe/?variant=1632349404"
     },
     {
@@ -19471,7 +19448,7 @@
     {
      "sku": "H237MC##0",
      "opciones": {
-      "Talle": "TALLE UNICO"
+      "Color": "TALLE UNICO"
      },
      "precio": 60000.0,
      "precio_anterior": null,
