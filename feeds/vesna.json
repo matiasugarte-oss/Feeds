@@ -1,7 +1,7 @@
 {
  "tienda": "Vesna",
  "url": "https://vesna.com.ar",
- "generado": "2026-12-27T14:53:34+00:00",
+ "generado": "2026-12-27T20:02:12+00:00",
  "total": 247,
  "productos": [
   {
@@ -26,7 +26,6 @@
     {
      "sku": "S27CNNAV#MR#TU",
      "opciones": {
-      "Color": "MARRON",
       "Talle": "TALLE UNICO"
      },
      "precio": 65000.0,
@@ -39,7 +38,6 @@
     {
      "sku": "S27CNNAV#SU#TU",
      "opciones": {
-      "Color": "SUELA",
       "Talle": "TALLE UNICO"
      },
      "precio": 65000.0,
@@ -8167,7 +8165,7 @@
     {
      "sku": "H232HC##0",
      "opciones": {
-      "Talle": "TALLE UNICO"
+      "Color": "TALLE UNICO"
      },
      "precio": 56000.0,
      "precio_anterior": null,
@@ -9045,7 +9043,7 @@
     {
      "sku": "ZV167I##0",
      "opciones": {
-      "Talle": "TALLE UNICO"
+      "Color": "TALLE UNICO"
      },
      "precio": 229000.0,
      "precio_anterior": null,
@@ -12721,7 +12719,7 @@
     {
      "sku": "ZV167A##0",
      "opciones": {
-      "Talle": "TALLE UNICO"
+      "Color": "TALLE UNICO"
      },
      "precio": 229000.0,
      "precio_anterior": null,
@@ -13545,7 +13543,7 @@
     {
      "sku": "D676P##24",
      "opciones": {
-      "Talle": "24"
+      "Color": "24"
      },
      "precio": 190000.0,
      "precio_anterior": null,
@@ -13557,7 +13555,7 @@
     {
      "sku": "D676P##26",
      "opciones": {
-      "Talle": "26"
+      "Color": "26"
      },
      "precio": 190000.0,
      "precio_anterior": null,
@@ -13569,7 +13567,7 @@
     {
      "sku": "D676P##28",
      "opciones": {
-      "Talle": "28"
+      "Color": "28"
      },
      "precio": 190000.0,
      "precio_anterior": null,
@@ -13581,7 +13579,7 @@
     {
      "sku": "D676P##30",
      "opciones": {
-      "Talle": "30"
+      "Color": "30"
      },
      "precio": 190000.0,
      "precio_anterior": null,
@@ -13593,7 +13591,7 @@
     {
      "sku": "D676P##32",
      "opciones": {
-      "Talle": "32"
+      "Color": "32"
      },
      "precio": 190000.0,
      "precio_anterior": null,
@@ -16239,7 +16237,6 @@
     {
      "sku": "S27PADIX#CRU#L",
      "opciones": {
-      "Color": "CRUDO",
       "Talle": "L"
      },
      "precio": 190000.0,
@@ -16252,7 +16249,6 @@
     {
      "sku": "S27PADIX#CRU#M",
      "opciones": {
-      "Color": "CRUDO",
       "Talle": "M"
      },
      "precio": 190000.0,
@@ -16265,7 +16261,6 @@
     {
      "sku": "S27PADIX#CRU#S",
      "opciones": {
-      "Color": "CRUDO",
       "Talle": "S"
      },
      "precio": 190000.0,
@@ -16278,7 +16273,6 @@
     {
      "sku": "S27PADIX#NE#M",
      "opciones": {
-      "Color": "NEGRO",
       "Talle": "M"
      },
      "precio": 190000.0,
@@ -16291,7 +16285,6 @@
     {
      "sku": "S27PADIX#NE#S",
      "opciones": {
-      "Color": "NEGRO",
       "Talle": "S"
      },
      "precio": 190000.0,
@@ -16304,7 +16297,6 @@
     {
      "sku": "S27PADIX#NE#XL",
      "opciones": {
-      "Color": "NEGRO",
       "Talle": "XL"
      },
      "precio": 190000.0,
@@ -16955,7 +16947,7 @@
     {
      "sku": "D222W##L",
      "opciones": {
-      "Color": "L"
+      "Talle": "L"
      },
      "precio": 45000.0,
      "precio_anterior": 60000.0,
@@ -17491,6 +17483,7 @@
     {
      "sku": "S27ACTWI#VE#TU",
      "opciones": {
+      "Color": "VERDE",
       "Talle": "TALLE UNICO"
      },
      "precio": 30000.0,
@@ -17503,6 +17496,7 @@
     {
      "sku": "S27ACTWI#AZ#TU",
      "opciones": {
+      "Color": "AZUL",
       "Talle": "TALLE UNICO"
      },
      "precio": 30000.0,
@@ -19361,7 +19355,7 @@
     {
      "sku": "H237MC##0",
      "opciones": {
-      "Talle": "TALLE UNICO"
+      "Color": "TALLE UNICO"
      },
      "precio": 60000.0,
      "precio_anterior": null,
