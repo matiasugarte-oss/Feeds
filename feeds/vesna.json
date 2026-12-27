@@ -1,43 +1,9 @@
 {
  "tienda": "Vesna",
  "url": "https://vesna.com.ar",
- "generado": "2026-12-27T01:05:57+00:00",
- "total": 248,
+ "generado": "2026-12-27T07:33:09+00:00",
+ "total": 247,
  "productos": [
-  {
-   "titulo": "Pantalon Memphis",
-   "url": "https://vesna.com.ar/productos/pantalon-memphis-1uk2c/",
-   "marca": "Vesna",
-   "categorias": [
-    "Verano 2026/2027",
-    "Pantalones y Jeans"
-   ],
-   "descripcion": "El Pantalón Memphis está confeccionado en denim tencel.\n\nEs de corte palazzo con recortes laterales y tiro medio con ruedo alto.\n\nPresenta bolsillo escondido en los laterales y tipo ojal en la espalda.\n\nSe accede por cierre reforzado y botón.\n\nComposición\n\n100% Tencel",
-   "caracteristicas": {},
-   "precio_desde": 200000.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://acdn-us.mitiendanube.com/stores/006/867/643/products/c20039fa-95bd-4651-be4b-4e0270e7485d-4dede086bfae638ca517978717584226-3840-3840.webp",
-    "https://acdn-us.mitiendanube.com/stores/006/867/643/products/d490a715-dc20-42c7-8cfd-10b4ea0d6c2f-5962a1b32f7879386e17978717606504-3840-3840.webp",
-    "https://acdn-us.mitiendanube.com/stores/006/867/643/products/d87e7136-e9d7-426c-881c-91d45c43ac39-e237ceca2148ebaa4417978717630745-3840-3840.webp"
-   ],
-   "variantes": [
-    {
-     "sku": "S27PAMEM#AZ#28",
-     "opciones": {
-      "Color": "AZUL",
-      "Talle": "28"
-     },
-     "precio": 200000.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://vesna.com.ar/productos/pantalon-memphis-1uk2c/"
-    }
-   ]
-  },
   {
    "titulo": "Cinto Navajo",
    "url": "https://vesna.com.ar/productos/cinto-navajo/",
@@ -1926,6 +1892,7 @@
     {
      "sku": "S27CAGIG#CRU#L",
      "opciones": {
+      "Color": "CRUDO",
       "Talle": "L"
      },
      "precio": 185000.0,
@@ -1938,6 +1905,7 @@
     {
      "sku": "S27CAGIG#CRU#M",
      "opciones": {
+      "Color": "CRUDO",
       "Talle": "M"
      },
      "precio": 185000.0,
@@ -1950,6 +1918,7 @@
     {
      "sku": "S27CAGIG#CRU#S",
      "opciones": {
+      "Color": "CRUDO",
       "Talle": "S"
      },
      "precio": 185000.0,
@@ -2667,7 +2636,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 2,
+     "stock": 1,
      "url": "https://vesna.com.ar/productos/vestido-kavi-1nsv9/?variant=1629953620"
     },
     {
@@ -2760,19 +2729,6 @@
      "preorden": false,
      "stock": 2,
      "url": "https://vesna.com.ar/productos/vestido-kavi-1nsv9/?variant=1629953661"
-    },
-    {
-     "sku": "S27VEKAV#VI#L",
-     "opciones": {
-      "Color": "VISON",
-      "Talle": "L"
-     },
-     "precio": 220000.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://vesna.com.ar/productos/vestido-kavi-1nsv9/?variant=1629953667"
     },
     {
      "sku": "S27VEKAV#VI#M",
@@ -4406,7 +4362,6 @@
     {
      "sku": "S27CAZON#BE#L",
      "opciones": {
-      "Color": "BEIGE",
       "Talle": "L"
      },
      "precio": 175000.0,
@@ -4419,7 +4374,6 @@
     {
      "sku": "S27CAZON#BE#XL",
      "opciones": {
-      "Color": "BEIGE",
       "Talle": "XL"
      },
      "precio": 175000.0,
@@ -4432,7 +4386,6 @@
     {
      "sku": "S27CAZON#VI#L",
      "opciones": {
-      "Color": "VISON",
       "Talle": "L"
      },
      "precio": 175000.0,
@@ -4445,7 +4398,6 @@
     {
      "sku": "S27CAZON#VI#XL",
      "opciones": {
-      "Color": "VISON",
       "Talle": "XL"
      },
      "precio": 175000.0,
@@ -6343,6 +6295,7 @@
     {
      "sku": "S27CADIY#AZ#L",
      "opciones": {
+      "Color": "AZUL",
       "Talle": "L"
      },
      "precio": 195000.0,
@@ -6355,6 +6308,7 @@
     {
      "sku": "S27CADIY#AZ#M",
      "opciones": {
+      "Color": "AZUL",
       "Talle": "M"
      },
      "precio": 195000.0,
@@ -6367,6 +6321,7 @@
     {
      "sku": "S27CADIY#MA#L",
      "opciones": {
+      "Color": "MATIZADO",
       "Talle": "L"
      },
      "precio": 195000.0,
@@ -6379,6 +6334,7 @@
     {
      "sku": "S27CADIY#MA#M",
      "opciones": {
+      "Color": "MATIZADO",
       "Talle": "M"
      },
      "precio": 195000.0,
@@ -6391,6 +6347,7 @@
     {
      "sku": "S27CADIY#MA#S",
      "opciones": {
+      "Color": "MATIZADO",
       "Talle": "S"
      },
      "precio": 195000.0,
@@ -6403,6 +6360,7 @@
     {
      "sku": "S27CADIY#MA#XL",
      "opciones": {
+      "Color": "MATIZADO",
       "Talle": "XL"
      },
      "precio": 195000.0,
@@ -6415,6 +6373,7 @@
     {
      "sku": "S27CADIY#AZ#XL",
      "opciones": {
+      "Color": "AZUL",
       "Talle": "XL"
      },
      "precio": 195000.0,
@@ -8208,7 +8167,7 @@
     {
      "sku": "H232HC##0",
      "opciones": {
-      "Color": "TALLE UNICO"
+      "Talle": "TALLE UNICO"
      },
      "precio": 56000.0,
      "precio_anterior": null,
@@ -8655,19 +8614,6 @@
     "https://acdn-us.mitiendanube.com/stores/006/867/643/products/13f59527-9b15-432a-8d0b-1b1669be9749-95e856c15480ae81dd17925132757611-1024-1024.webp"
    ],
    "variantes": [
-    {
-     "sku": "S27FAVER#BE#M",
-     "opciones": {
-      "Color": "BEIGE",
-      "Talle": "M"
-     },
-     "precio": 170000.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://vesna.com.ar/productos/falda-verus/?variant=1618859639"
-    },
     {
      "sku": "S27FAVER#CH#S",
      "opciones": {
@@ -12775,7 +12721,7 @@
     {
      "sku": "ZV167A##0",
      "opciones": {
-      "Color": "TALLE UNICO"
+      "Talle": "TALLE UNICO"
      },
      "precio": 229000.0,
      "precio_anterior": null,
@@ -13599,7 +13545,7 @@
     {
      "sku": "D676P##24",
      "opciones": {
-      "Color": "24"
+      "Talle": "24"
      },
      "precio": 190000.0,
      "precio_anterior": null,
@@ -13611,7 +13557,7 @@
     {
      "sku": "D676P##26",
      "opciones": {
-      "Color": "26"
+      "Talle": "26"
      },
      "precio": 190000.0,
      "precio_anterior": null,
@@ -13623,7 +13569,7 @@
     {
      "sku": "D676P##28",
      "opciones": {
-      "Color": "28"
+      "Talle": "28"
      },
      "precio": 190000.0,
      "precio_anterior": null,
@@ -13635,7 +13581,7 @@
     {
      "sku": "D676P##30",
      "opciones": {
-      "Color": "30"
+      "Talle": "30"
      },
      "precio": 190000.0,
      "precio_anterior": null,
@@ -13647,7 +13593,7 @@
     {
      "sku": "D676P##32",
      "opciones": {
-      "Color": "32"
+      "Talle": "32"
      },
      "precio": 190000.0,
      "precio_anterior": null,
@@ -16633,7 +16579,7 @@
     {
      "sku": "ZV168F##0",
      "opciones": {
-      "Talle": "TALLE UNICO (0)"
+      "Color": "TALLE UNICO (0)"
      },
      "precio": 192000.0,
      "precio_anterior": null,
@@ -16645,7 +16591,7 @@
     {
      "sku": "ZV168F##TU",
      "opciones": {
-      "Talle": "TALLE UNICO (TU)"
+      "Color": "TALLE UNICO (TU)"
      },
      "precio": 192000.0,
      "precio_anterior": null,
@@ -16678,7 +16624,7 @@
     {
      "sku": "H273PF##0",
      "opciones": {
-      "Talle": "TALLE UNICO"
+      "Color": "TALLE UNICO"
      },
      "precio": 45000.0,
      "precio_anterior": null,
@@ -17009,7 +16955,7 @@
     {
      "sku": "D222W##L",
      "opciones": {
-      "Talle": "L"
+      "Color": "L"
      },
      "precio": 45000.0,
      "precio_anterior": 60000.0,
@@ -17545,7 +17491,6 @@
     {
      "sku": "S27ACTWI#VE#TU",
      "opciones": {
-      "Color": "VERDE",
       "Talle": "TALLE UNICO"
      },
      "precio": 30000.0,
@@ -17558,7 +17503,6 @@
     {
      "sku": "S27ACTWI#AZ#TU",
      "opciones": {
-      "Color": "AZUL",
       "Talle": "TALLE UNICO"
      },
      "precio": 30000.0,
@@ -18645,7 +18589,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 3,
+     "stock": 2,
      "url": "https://vesna.com.ar/productos/blusa-vayu-1bg54/?variant=1632953509"
     },
     {
@@ -19108,6 +19052,7 @@
     {
      "sku": "S27CRSED#CH#TU",
      "opciones": {
+      "Color": "CHOCOLATE",
       "Talle": "TALLE UNICO"
      },
      "precio": 240000.0,
@@ -19429,7 +19374,7 @@
     {
      "sku": "H237MC##0",
      "opciones": {
-      "Color": "TALLE UNICO"
+      "Talle": "TALLE UNICO"
      },
      "precio": 60000.0,
      "precio_anterior": null,
