@@ -1,7 +1,7 @@
 {
  "tienda": "Vesna",
  "url": "https://vesna.com.ar",
- "generado": "2026-12-26T21:09:37+00:00",
+ "generado": "2026-12-27T01:05:57+00:00",
  "total": 248,
  "productos": [
   {
@@ -1043,7 +1043,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 2,
+     "stock": 1,
      "url": "https://vesna.com.ar/productos/musculosa-amani-14bt3/?variant=1634424841"
     },
     {
@@ -1926,7 +1926,6 @@
     {
      "sku": "S27CAGIG#CRU#L",
      "opciones": {
-      "Color": "CRUDO",
       "Talle": "L"
      },
      "precio": 185000.0,
@@ -1939,7 +1938,6 @@
     {
      "sku": "S27CAGIG#CRU#M",
      "opciones": {
-      "Color": "CRUDO",
       "Talle": "M"
      },
      "precio": 185000.0,
@@ -1952,7 +1950,6 @@
     {
      "sku": "S27CAGIG#CRU#S",
      "opciones": {
-      "Color": "CRUDO",
       "Talle": "S"
      },
      "precio": 185000.0,
@@ -4760,6 +4757,19 @@
      "preorden": false,
      "stock": 1,
      "url": "https://vesna.com.ar/productos/falda-vish-1xqkh/?variant=1635938611"
+    },
+    {
+     "sku": "S27FAVIS#BL#M",
+     "opciones": {
+      "Color": "BLANCO",
+      "Talle": "M"
+     },
+     "precio": 150000.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 1,
+     "url": "https://vesna.com.ar/productos/falda-vish-1xqkh/?variant=1666566073"
     }
    ]
   },
@@ -6333,7 +6343,6 @@
     {
      "sku": "S27CADIY#AZ#L",
      "opciones": {
-      "Color": "AZUL",
       "Talle": "L"
      },
      "precio": 195000.0,
@@ -6346,7 +6355,6 @@
     {
      "sku": "S27CADIY#AZ#M",
      "opciones": {
-      "Color": "AZUL",
       "Talle": "M"
      },
      "precio": 195000.0,
@@ -6359,7 +6367,6 @@
     {
      "sku": "S27CADIY#MA#L",
      "opciones": {
-      "Color": "MATIZADO",
       "Talle": "L"
      },
      "precio": 195000.0,
@@ -6372,7 +6379,6 @@
     {
      "sku": "S27CADIY#MA#M",
      "opciones": {
-      "Color": "MATIZADO",
       "Talle": "M"
      },
      "precio": 195000.0,
@@ -6385,7 +6391,6 @@
     {
      "sku": "S27CADIY#MA#S",
      "opciones": {
-      "Color": "MATIZADO",
       "Talle": "S"
      },
      "precio": 195000.0,
@@ -6398,7 +6403,6 @@
     {
      "sku": "S27CADIY#MA#XL",
      "opciones": {
-      "Color": "MATIZADO",
       "Talle": "XL"
      },
      "precio": 195000.0,
@@ -6411,7 +6415,6 @@
     {
      "sku": "S27CADIY#AZ#XL",
      "opciones": {
-      "Color": "AZUL",
       "Talle": "XL"
      },
      "precio": 195000.0,
@@ -6894,6 +6897,7 @@
     {
      "sku": "S27CNLAR#NA#U",
      "opciones": {
+      "Color": "NATURAL",
       "Talle": "U"
      },
      "precio": 70000.0,
@@ -6906,6 +6910,7 @@
     {
      "sku": "S27CNLAR#SU#U",
      "opciones": {
+      "Color": "SUELA",
       "Talle": "U"
      },
      "precio": 70000.0,
@@ -9094,7 +9099,7 @@
     {
      "sku": "ZV167I##0",
      "opciones": {
-      "Color": "TALLE UNICO"
+      "Talle": "TALLE UNICO"
      },
      "precio": 229000.0,
      "precio_anterior": null,
@@ -12770,7 +12775,7 @@
     {
      "sku": "ZV167A##0",
      "opciones": {
-      "Talle": "TALLE UNICO"
+      "Color": "TALLE UNICO"
      },
      "precio": 229000.0,
      "precio_anterior": null,
@@ -16628,7 +16633,7 @@
     {
      "sku": "ZV168F##0",
      "opciones": {
-      "Color": "TALLE UNICO (0)"
+      "Talle": "TALLE UNICO (0)"
      },
      "precio": 192000.0,
      "precio_anterior": null,
@@ -16640,7 +16645,7 @@
     {
      "sku": "ZV168F##TU",
      "opciones": {
-      "Color": "TALLE UNICO (TU)"
+      "Talle": "TALLE UNICO (TU)"
      },
      "precio": 192000.0,
      "precio_anterior": null,
@@ -16673,7 +16678,7 @@
     {
      "sku": "H273PF##0",
      "opciones": {
-      "Color": "TALLE UNICO"
+      "Talle": "TALLE UNICO"
      },
      "precio": 45000.0,
      "precio_anterior": null,
@@ -17004,7 +17009,7 @@
     {
      "sku": "D222W##L",
      "opciones": {
-      "Color": "L"
+      "Talle": "L"
      },
      "precio": 45000.0,
      "precio_anterior": 60000.0,
@@ -17540,6 +17545,7 @@
     {
      "sku": "S27ACTWI#VE#TU",
      "opciones": {
+      "Color": "VERDE",
       "Talle": "TALLE UNICO"
      },
      "precio": 30000.0,
@@ -17552,6 +17558,7 @@
     {
      "sku": "S27ACTWI#AZ#TU",
      "opciones": {
+      "Color": "AZUL",
       "Talle": "TALLE UNICO"
      },
      "precio": 30000.0,
