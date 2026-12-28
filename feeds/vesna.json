@@ -1,7 +1,7 @@
 {
  "tienda": "Vesna",
  "url": "https://vesna.com.ar",
- "generado": "2026-12-28T06:51:28+00:00",
+ "generado": "2026-12-28T18:08:07+00:00",
  "total": 247,
  "productos": [
   {
@@ -26,6 +26,7 @@
     {
      "sku": "S27CNNAV#MR#TU",
      "opciones": {
+      "Color": "MARRON",
       "Talle": "TALLE UNICO"
      },
      "precio": 65000.0,
@@ -38,6 +39,7 @@
     {
      "sku": "S27CNNAV#SU#TU",
      "opciones": {
+      "Color": "SUELA",
       "Talle": "TALLE UNICO"
      },
      "precio": 65000.0,
@@ -119,19 +121,6 @@
      "preorden": false,
      "stock": 1,
      "url": "https://vesna.com.ar/productos/musculosa-main/?variant=1597318183"
-    },
-    {
-     "sku": "S27MUMAI#NE#L",
-     "opciones": {
-      "Color": "NEGRO",
-      "Talle": "L"
-     },
-     "precio": 100000.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://vesna.com.ar/productos/musculosa-main/?variant=1597318195"
     },
     {
      "sku": "S27MUMAI#NE#M",
@@ -4358,20 +4347,9 @@
    ],
    "variantes": [
     {
-     "sku": "S27CAZON#BE#L",
-     "opciones": {
-      "Talle": "L"
-     },
-     "precio": 175000.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://vesna.com.ar/productos/camisa-zonde/?variant=1587480468"
-    },
-    {
      "sku": "S27CAZON#BE#XL",
      "opciones": {
+      "Color": "BEIGE",
       "Talle": "XL"
      },
      "precio": 175000.0,
@@ -4384,6 +4362,7 @@
     {
      "sku": "S27CAZON#VI#L",
      "opciones": {
+      "Color": "VISON",
       "Talle": "L"
      },
      "precio": 175000.0,
@@ -4396,6 +4375,7 @@
     {
      "sku": "S27CAZON#VI#XL",
      "opciones": {
+      "Color": "VISON",
       "Talle": "XL"
      },
      "precio": 175000.0,
@@ -6293,7 +6273,6 @@
     {
      "sku": "S27CADIY#AZ#L",
      "opciones": {
-      "Color": "AZUL",
       "Talle": "L"
      },
      "precio": 195000.0,
@@ -6306,7 +6285,6 @@
     {
      "sku": "S27CADIY#AZ#M",
      "opciones": {
-      "Color": "AZUL",
       "Talle": "M"
      },
      "precio": 195000.0,
@@ -6319,7 +6297,6 @@
     {
      "sku": "S27CADIY#MA#L",
      "opciones": {
-      "Color": "MATIZADO",
       "Talle": "L"
      },
      "precio": 195000.0,
@@ -6332,7 +6309,6 @@
     {
      "sku": "S27CADIY#MA#M",
      "opciones": {
-      "Color": "MATIZADO",
       "Talle": "M"
      },
      "precio": 195000.0,
@@ -6345,7 +6321,6 @@
     {
      "sku": "S27CADIY#MA#S",
      "opciones": {
-      "Color": "MATIZADO",
       "Talle": "S"
      },
      "precio": 195000.0,
@@ -6358,7 +6333,6 @@
     {
      "sku": "S27CADIY#MA#XL",
      "opciones": {
-      "Color": "MATIZADO",
       "Talle": "XL"
      },
      "precio": 195000.0,
@@ -6371,7 +6345,6 @@
     {
      "sku": "S27CADIY#AZ#XL",
      "opciones": {
-      "Color": "AZUL",
       "Talle": "XL"
      },
      "precio": 195000.0,
@@ -6854,7 +6827,6 @@
     {
      "sku": "S27CNLAR#NA#U",
      "opciones": {
-      "Color": "NATURAL",
       "Talle": "U"
      },
      "precio": 70000.0,
@@ -6867,7 +6839,6 @@
     {
      "sku": "S27CNLAR#SU#U",
      "opciones": {
-      "Color": "SUELA",
       "Talle": "U"
      },
      "precio": 70000.0,
@@ -8607,9 +8578,9 @@
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
-    "https://acdn-us.mitiendanube.com/stores/006/867/643/products/f4b2243f-6e55-43e4-bfe8-9ca261067c35-4b58e2ca4f024306fb17925132719167-1024-1024.webp",
-    "https://acdn-us.mitiendanube.com/stores/006/867/643/products/6aa932d2-e832-4114-bf27-be6771fe40ef-fa35fb6a219d11d7f417925132738522-1024-1024.webp",
-    "https://acdn-us.mitiendanube.com/stores/006/867/643/products/13f59527-9b15-432a-8d0b-1b1669be9749-95e856c15480ae81dd17925132757611-1024-1024.webp"
+    "https://acdn-us.mitiendanube.com/stores/006/867/643/products/c552659f-651a-4333-85b0-3fe51bfecb1e-9c39bb30fe75e59d3d17925132838536-1024-1024.webp",
+    "https://acdn-us.mitiendanube.com/stores/006/867/643/products/3f08176b-183e-4ce5-adf7-6f72881a4f7d-4b4392ef3519f5c23e17925132815266-1024-1024.webp",
+    "https://acdn-us.mitiendanube.com/stores/006/867/643/products/090da991-5460-4a6a-b760-05adae517d9c-c8acf6a35d6370505e17925132856705-1024-1024.webp"
    ],
    "variantes": [
     {
@@ -10321,19 +10292,6 @@
      "preorden": false,
      "stock": 1,
      "url": "https://vesna.com.ar/productos/camisa-cilla-1hybh/?variant=1643351033"
-    },
-    {
-     "sku": "S27CACIL#CRU#S",
-     "opciones": {
-      "Color": "CRUDO",
-      "Talle": "S"
-     },
-     "precio": 175000.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://vesna.com.ar/productos/camisa-cilla-1hybh/?variant=1643351049"
     },
     {
      "sku": "S27CACIL#RS#L",
@@ -12458,7 +12416,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 4,
+     "stock": 3,
      "url": "https://vesna.com.ar/productos/falda-mimi-twtzz/?variant=1643348649"
     },
     {
@@ -12484,7 +12442,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 2,
+     "stock": 1,
      "url": "https://vesna.com.ar/productos/falda-mimi-twtzz/?variant=1643348670"
     },
     {
@@ -12497,7 +12455,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 4,
+     "stock": 3,
      "url": "https://vesna.com.ar/productos/falda-mimi-twtzz/?variant=1643348681"
     },
     {
@@ -12510,7 +12468,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 2,
+     "stock": 1,
      "url": "https://vesna.com.ar/productos/falda-mimi-twtzz/?variant=1643348698"
     },
     {
@@ -12655,19 +12613,6 @@
      "preorden": false,
      "stock": 1,
      "url": "https://vesna.com.ar/productos/jean-yoko/?variant=1614634974"
-    },
-    {
-     "sku": "S27JEYOK#NE#30",
-     "opciones": {
-      "Color": "NEGRO",
-      "Talle": "30"
-     },
-     "precio": 165000.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://vesna.com.ar/productos/jean-yoko/?variant=1614634980"
     },
     {
      "sku": "S27JEYOK#NE#32",
@@ -12956,7 +12901,6 @@
     {
      "sku": "S27BABEA#NA#L",
      "opciones": {
-      "Color": "NATURAL",
       "Talle": "L"
      },
      "precio": 165000.0,
@@ -12969,7 +12913,6 @@
     {
      "sku": "S27BABEA#NA#S",
      "opciones": {
-      "Color": "NATURAL",
       "Talle": "S"
      },
      "precio": 165000.0,
@@ -12982,7 +12925,6 @@
     {
      "sku": "S27BABEA#NA#XL",
      "opciones": {
-      "Color": "NATURAL",
       "Talle": "XL"
      },
      "precio": 165000.0,
@@ -12995,7 +12937,6 @@
     {
      "sku": "S27BABEA#SU#L",
      "opciones": {
-      "Color": "SUELA",
       "Talle": "L"
      },
      "precio": 165000.0,
@@ -13008,7 +12949,6 @@
     {
      "sku": "S27BABEA#SU#M",
      "opciones": {
-      "Color": "SUELA",
       "Talle": "M"
      },
      "precio": 165000.0,
@@ -13021,7 +12961,6 @@
     {
      "sku": "S27BABEA#SU#S",
      "opciones": {
-      "Color": "SUELA",
       "Talle": "S"
      },
      "precio": 165000.0,
@@ -13034,7 +12973,6 @@
     {
      "sku": "S27BABEA#SU#XL",
      "opciones": {
-      "Color": "SUELA",
       "Talle": "XL"
      },
      "precio": 165000.0,
@@ -15531,7 +15469,7 @@
     {
      "sku": "H285HI##0",
      "opciones": {
-      "Color": "TALLE UNICO"
+      "Talle": "TALLE UNICO"
      },
      "precio": 81000.0,
      "precio_anterior": null,
@@ -16237,6 +16175,7 @@
     {
      "sku": "S27PADIX#CRU#L",
      "opciones": {
+      "Color": "CRUDO",
       "Talle": "L"
      },
      "precio": 190000.0,
@@ -16249,6 +16188,7 @@
     {
      "sku": "S27PADIX#CRU#M",
      "opciones": {
+      "Color": "CRUDO",
       "Talle": "M"
      },
      "precio": 190000.0,
@@ -16261,6 +16201,7 @@
     {
      "sku": "S27PADIX#CRU#S",
      "opciones": {
+      "Color": "CRUDO",
       "Talle": "S"
      },
      "precio": 190000.0,
@@ -16273,6 +16214,7 @@
     {
      "sku": "S27PADIX#NE#M",
      "opciones": {
+      "Color": "NEGRO",
       "Talle": "M"
      },
      "precio": 190000.0,
@@ -16285,6 +16227,7 @@
     {
      "sku": "S27PADIX#NE#S",
      "opciones": {
+      "Color": "NEGRO",
       "Talle": "S"
      },
      "precio": 190000.0,
@@ -16297,6 +16240,7 @@
     {
      "sku": "S27PADIX#NE#XL",
      "opciones": {
+      "Color": "NEGRO",
       "Talle": "XL"
      },
      "precio": 190000.0,
@@ -16616,7 +16560,7 @@
     {
      "sku": "H273PF##0",
      "opciones": {
-      "Color": "TALLE UNICO"
+      "Talle": "TALLE UNICO"
      },
      "precio": 45000.0,
      "precio_anterior": null,
@@ -16836,7 +16780,7 @@
     {
      "sku": "ZV163A##0",
      "opciones": {
-      "Color": "TALLE UNICO (0)"
+      "Talle": "TALLE UNICO (0)"
      },
      "precio": 280000.0,
      "precio_anterior": null,
@@ -16848,7 +16792,7 @@
     {
      "sku": "ZV163A##TU",
      "opciones": {
-      "Color": "TALLE UNICO (TU)"
+      "Talle": "TALLE UNICO (TU)"
      },
      "precio": 280000.0,
      "precio_anterior": null,
@@ -17397,7 +17341,6 @@
     {
      "sku": "S27JEFAR#MA#24",
      "opciones": {
-      "Color": "MATIZADO",
       "Talle": "24"
      },
      "precio": 175000.0,
@@ -17410,7 +17353,6 @@
     {
      "sku": "S27JEFAR#MA#26",
      "opciones": {
-      "Color": "MATIZADO",
       "Talle": "26"
      },
      "precio": 175000.0,
@@ -17423,7 +17365,6 @@
     {
      "sku": "S27JEFAR#MA#28",
      "opciones": {
-      "Color": "MATIZADO",
       "Talle": "28"
      },
      "precio": 175000.0,
@@ -17436,7 +17377,6 @@
     {
      "sku": "S27JEFAR#MA#30",
      "opciones": {
-      "Color": "MATIZADO",
       "Talle": "30"
      },
      "precio": 175000.0,
@@ -17449,7 +17389,6 @@
     {
      "sku": "S27JEFAR#MA#32",
      "opciones": {
-      "Color": "MATIZADO",
       "Talle": "32"
      },
      "precio": 175000.0,
@@ -18659,9 +18598,9 @@
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
-    "https://acdn-us.mitiendanube.com/stores/006/867/643/products/4bb1d6eb-c5cd-45cc-ae75-6a63268a053c-5d0fb0f20488343d6d17937338902154-1024-1024.webp",
-    "https://acdn-us.mitiendanube.com/stores/006/867/643/products/020b4143-438a-4878-9a74-3f86d12b86d1-c269522a088e56c1d617937338883550-1024-1024.webp",
-    "https://acdn-us.mitiendanube.com/stores/006/867/643/products/b21b0da3-5664-433a-82ff-2a3d0eb3899a-0276771e1e14a28cd117937338920668-1024-1024.webp"
+    "https://acdn-us.mitiendanube.com/stores/006/867/643/products/bee5efc1-0c5e-443e-a467-d9e0457cd152-db2a39f2a4c824e35717937339078285-1024-1024.webp",
+    "https://acdn-us.mitiendanube.com/stores/006/867/643/products/3ed54e00-3603-42ae-8124-123cb677adce-1e09b88d6a337daad917937339097455-1024-1024.webp",
+    "https://acdn-us.mitiendanube.com/stores/006/867/643/products/e92f3618-94b7-4399-9f34-3a05da9e6dbd-f05a35967ac58947ea17937339117438-1024-1024.webp"
    ],
    "variantes": [
     {
@@ -19033,7 +18972,6 @@
     {
      "sku": "S27CRSED#CH#TU",
      "opciones": {
-      "Color": "CHOCOLATE",
       "Talle": "TALLE UNICO"
      },
      "precio": 240000.0,
