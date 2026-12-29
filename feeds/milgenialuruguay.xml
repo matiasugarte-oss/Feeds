@@ -5,6 +5,423 @@
     <link>https://milgenialuruguay.com</link>
     <description>Catalogo completo de productos</description>
     <item>
+      <g:id>2931-0</g:id>
+      <g:title>Espátula Facial Ultrasónica Limpieza Profunda Portátil</g:title>
+      <g:description>#mg2931 {
+
+--green: #0D8B48;
+
+--ink: #222222;
+
+--muted: #626862;
+
+--border: #E3E9E5;
+
+--soft: #F4F8F5; max-width: 880px; margin: 24px auto; font-family: "Nunito", sans-serif; color: var(--ink); line-height: 1.6;
+
+}
+
+#mg2931 h2,
+
+#mg2931 h3,
+
+#mg2931 h2 { font-size: clamp(24px, 4vw, 32px); font-weight: 600; line-height: 1.25; letter-spacing: -0.5px;
+
+/* INTRODUCCIÓN */
+
+/* VIDEO PRINCIPAL */
+
+#mg2931.mg-video { position: relative; width: 100%; max-width: 280px; margin: 0 auto; aspect-ratio: 9 / 16; overflow: hidden; border-radius: 12px; background: transparent;
+
+#mg2931.mg-video video { display: block; width: 100%; height: 100%; max-width: none; object-fit: cover; object-position: center;
+
+/* BENEFICIO PRINCIPAL */
+
+/* BENEFICIOS */
+
+#mg2931.mg-benefits { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; padding: 22px; background: var(--soft); border-radius: 12px;
+
+/* CARACTERÍSTICAS */
+
+#mg2931.mg-specs { width: 100%; margin-top: 16px; border-collapse: collapse; font-size: 15px; text-align: left;
+
+#mg2931.mg-specs th,
+
+/* PREGUNTAS FRECUENTES */
+
+#mg2931.mg-faq-button { display: flex; align-items: center; justify-content: space-between; gap: 16px; width: 100%; padding: 17px 0; border: 0; background: transparent; color: var(--ink); font-family: inherit; font-size: 15px; font-weight: 600; line-height: 1.45; text-align: left; cursor: pointer; transition: color 200ms ease;
+
+#mg2931.mg-faq-icon::after { content: ""; position: absolute; top: 50%; left: 50%; width: 12px; height: 1.5px; border-radius: 2px; background: var(--green); transition: transform 250ms ease;
+
+#mg2931.mg-faq-button[aria-expanded="true"] { color: var(--green);
+
+#mg2931.mg-faq-button[aria-expanded="true"]
+
+#mg2931.mg-faq-panel { display: grid; grid-template-rows: 0fr; opacity: 0; transition grid-template-rows 300ms ease, opacity 250ms ease;
+
+#mg2931.mg-faq-panel.is-open { grid-template-rows: 1fr; opacity: 1;
+
+/* RESPONSIVE */
+
+#mg2931.mg-benefits { grid-template-columns: 1fr; gap: 0; padding: 6px 18px;
+
+#mg2931 *,
+
+Llevá tu limpieza facial un paso más allá.
+
+Complementá tu rutina de cuidado facial y disfrutá de una piel con una sensación más limpia, suave y fresca.
+
+Una limpieza más completa.
+
+Sus vibraciones ultrasónicas ayudan a desprender impurezas superficiales y exceso de grasa, complementando tu limpieza facial habitual.
+
+Mayor precisión
+
+Su cabezal tipo espátula facilita recorrer zonas como la nariz, el mentón y la frente.
+
+Sin cables durante el uso
+
+Su diseño recargable te permite utilizarla con mayor libertad de movimiento.
+
+Siempre a mano
+
+Su tamaño compacto permite guardarla fácilmente junto a tus productos de cuidado facial.
+
+Tecnología
+
+Vibración ultrasónica
+
+Alimentación
+
+Recargable
+
+Dimensiones
+
+17 × 4 × 1,3 cm
+
+Preguntas frecuentes
+
+¿Reemplaza mi limpieza facial habitual?
+
+No. Está diseñada para complementar tu rutina de limpieza y cuidado facial.
+
+¿Puedo utilizarla si tengo la piel sensible?
+
+Depende de la sensibilidad de tu piel.
+
+Evitá utilizarla sobre zonas irritadas, lesionadas o inflamadas. Ante cualquier duda, consultá con un dermatólogo.
+
+(() =&gt; { const root = document.getElementById('mg2931'); if (!root || root.dataset.initialized === 'true') { return;
+
+} root.dataset.initialized = 'true';
+
+/* PREGUNTAS FRECUENTES */ const buttons = [
+
+...root.querySelectorAll('.mg-faq-button')
+
+]; const setExpanded = (button, expanded) =&gt; { const id = button.getAttribute('aria-controls'); const panel = document.getElementById(id); if (!panel ||!root.contains(panel)) return; button.setAttribute(
+
+'aria-expanded',
+
+String(expanded)
+
+); panel.setAttribute(
+
+'aria-hidden',
+
+String(!expanded)
+
+); panel.classList.toggle('is-open', expanded);
+
+}; root.addEventListener('click', (event) =&gt; { const button = event.target.closest('.mg-faq-button'); if (!button ||!root.contains(button)) return; const shouldOpen = button.getAttribute('aria-expanded')!== 'true'; buttons.forEach((item) =&gt; { setExpanded(item, false);
+
+}); if (shouldOpen) { setExpanded(button, true);
+
+});
+
+/* REPRODUCCIÓN DEL VIDEO */ const video = root.querySelector('.mg-video video'); if (!video) return; video.muted = true; video.defaultMuted = true; const reducedMotion = window.matchMedia(
+
+); const playVideo = () =&gt; { if (reducedMotion.matches) return; video.play().catch(() =&gt; {});
+
+}; const syncMotionPreference = () =&gt; { if (reducedMotion.matches) { video.autoplay = false; video.pause(); video.controls = true;
+
+} else { video.controls = false; video.autoplay = true; playVideo();
+
+}; syncMotionPreference(); reducedMotion.addEventListener(
+
+'change', syncMotionPreference
+
+); if ('IntersectionObserver' in window) { const observer = new IntersectionObserver(
+
+(entries) =&gt; { entries.forEach((entry) =&gt; { if (reducedMotion.matches) return; if (entry.isIntersecting) { playVideo();
+
+} else { video.pause();
+
+},
+
+); observer.observe(video);
+
+})();
+
+Características:
+- #mg2931 * { box-sizing: border-box
+- #mg2931 p { margin: 0
+- #mg2931 h3 { font-size: 17px; font-weigh</g:description>
+      <g:link>https://milgenialuruguay.com/products/espatula-facial-ultrasonica-limpieza-profunda-portatil?variant=52959571181882</g:link>
+      <g:image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/portada_44e7c5c2-b6a0-459a-9ec8-3b8ab4c15730.png?v=1798565094</g:image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo3_c4f888ab-b8e1-48b6-ab62-2eecb5790c57.png?v=1798565094</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo1_c1df4588-6091-4070-9590-fed050860578.png?v=1798565094</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo2_23df920d-19aa-4bf0-843b-33f7efb9645c.png?v=1798565094</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo4_700a961a-4df5-4cc4-a1c5-995001c99ce1.png?v=1798565094</g:additional_image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>1690.00 UYU</g:price>
+      <g:sale_price>1490.00 UYU</g:sale_price>
+      <g:brand>MilGenial Uruguay</g:brand>
+      <g:mpn>2931-0</g:mpn>
+      <g:condition>new</g:condition>
+      <g:product_type>Gravado Tasa Básica</g:product_type>
+      <g:color>var(--green)</g:color>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg2931 * { box-sizing</g:attribute_name><g:attribute_value>border-box</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg2931 p { margin</g:attribute_name><g:attribute_value>0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg2931 h3 { font-size</g:attribute_name><g:attribute_value>17px; font-weight: 600; line-height: 1.4</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg2931 p { font-size</g:attribute_name><g:attribute_value>16px; color: var(--muted)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg2931.mg-green { color</g:attribute_name><g:attribute_value>var(--green)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg2931.mg-section { margin-top</g:attribute_name><g:attribute_value>32px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg2931.mg-intro { max-width</g:attribute_name><g:attribute_value>650px; margin: 0 auto 22px; text-align: center</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg2931.mg-intro p { max-width</g:attribute_name><g:attribute_value>580px; margin: 14px auto 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg2931.mg-description { max-width</g:attribute_name><g:attribute_value>650px; margin: 24px auto 0; text-align: center</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg2931.mg-description p { margin-top</g:attribute_name><g:attribute_value>12px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg2931.mg-benefit { display</g:attribute_name><g:attribute_value>flex; flex-direction: column; gap: 7px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg2931.mg-benefit h3 { color</g:attribute_name><g:attribute_value>var(--green)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg2931.mg-benefit p { font-size</g:attribute_name><g:attribute_value>14px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg2931.mg-specs td { padding</g:attribute_name><g:attribute_value>13px 10px; border: 0; border-bottom: 1px solid var(--border)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg2931.mg-specs th { width</g:attribute_name><g:attribute_value>42%; font-weight: 600</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg2931.mg-specs td { color</g:attribute_name><g:attribute_value>var(--muted)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg2931.mg-specs tr</g:attribute_name><g:attribute_value>last-child th</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg2931.mg-faq { margin-top</g:attribute_name><g:attribute_value>16px; border-top: 1px solid var(--border)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg2931.mg-faq-item { border-bottom</g:attribute_name><g:attribute_value>1px solid var(--border)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg2931.mg-faq-button</g:attribute_name><g:attribute_value>focus-visible { outline: 2px solid var(--green); outline-offset: 4px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg2931.mg-faq-icon { position</g:attribute_name><g:attribute_value>relative; width: 16px; height: 16px; flex-shrink: 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg2931.mg-faq-icon</g:attribute_name><g:attribute_value>:before</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-faq-icon</g:attribute_name><g:attribute_value>:after { transform: translate(-50%, -50%) rotate(0)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg2931.mg-faq-inner { min-height</g:attribute_name><g:attribute_value>0; overflow: hidden</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg2931.mg-faq-inner p { padding</g:attribute_name><g:attribute_value>0 24px 17px 0; font-size: 15px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>@media (max-width</g:attribute_name><g:attribute_value>600px) {</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg2931 { margin</g:attribute_name><g:attribute_value>16px auto</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg2931.mg-intro { margin-bottom</g:attribute_name><g:attribute_value>18px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg2931.mg-intro h2 { font-size</g:attribute_name><g:attribute_value>26px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg2931.mg-video { max-width</g:attribute_name><g:attribute_value>280px; border-radius: 12px</g:attribute_value></g:product_detail>
+    </item>
+    <item>
+      <g:id>3604-0</g:id>
+      <g:title>Sombrilla para Playa y Jardín + Tirabuzon 1.80m</g:title>
+      <g:description>#mg3604 {
+
+--mg-green: #0D8B48;
+
+--mg-soft: #F1F8F4;
+
+--mg-ink: #222222;
+
+--mg-muted: #626862;
+
+--mg-border: #E2E8E4; max-width: 880px; margin: 24px auto; font-family: inherit; color: var(--mg-ink); line-height: 1.65;
+
+}
+
+#mg3604 h2,
+
+#mg3604 h3,
+
+#mg3604 h2 { font-size: clamp(26px, 4.5vw, 38px); font-weight: 600; line-height: 1.2; letter-spacing: -0.7px;
+
+/* INTRODUCCIÓN */
+
+#mg3604.mg-eyebrow { display: block; margin-bottom: 14px; color: var(--mg-green); font-size: 12px; font-weight: 600; letter-spacing: 1.5px; text-transform: uppercase;
+
+#mg3604.mg-hero p + p { margin-top: 12px;
+
+/* SISTEMA DE ANCLAJE */
+
+#mg3604.mg-anchor-note { display: flex; align-items: center; gap: 12px; margin-top: 22px; padding: 16px; background: var(--mg-soft); border-radius: 10px; color: var(--mg-green); font-size: 15px; font-weight: 600;
+
+/* ESPACIOS DE USO */
+
+#mg3604.mg-use-card { display: flex; flex-direction: column; align-items: flex-start; gap: 12px; padding: 22px; border: 1px solid var(--mg-border); border-radius: 14px; transition border-color 250ms ease, transform 250ms ease;
+
+/* ESPECIFICACIONES */
+
+#mg3604.mg-specs th,
+
+#mg3604.mg-specs td { padding: 16px 14px; border: 0; border-bottom: 1px solid var(--mg-border); vertical-align: middle;
+
+/* PREGUNTAS FRECUENTES */
+
+#mg3604.mg-faq-button { display: flex; align-items: center; justify-content: space-between; gap: 16px; width: 100%; padding: 19px 0; background: transparent; border: 0; color: var(--mg-ink); font-family: inherit; font-size: 16px; font-weight: 600; line-height: 1.45; text-align: left; cursor: pointer;
+
+#mg3604.mg-faq-button:focus-visible { outline: 2px solid var(--mg-green); outline-offset: 4px; border-radius: 4px;
+
+#mg3604.mg-faq-icon::after { content: ""; position: absolute; top: 50%; left: 50%; width: 13px; height: 1.5px; background: var(--mg-green); border-radius: 2px; transition: transform 250ms ease;
+
+#mg3604.mg-faq-button[aria-expanded="true"]
+
+#mg3604.mg-faq-button[aria-expanded="true"] { color: var(--mg-green);
+
+#mg3604.mg-faq-panel { display: grid; grid-template-rows: 0fr; opacity: 0; transition grid-template-rows 300ms ease, opacity 250ms ease;
+
+#mg3604.mg-faq-panel.is-open { grid-template-rows: 1fr; opacity: 1;
+
+/* RESPONSIVE */
+
+#mg3604.mg-use-grid { grid-template-columns: 1fr; gap: 12px;
+
+#mg3604 *,
+
+Disfrutá el verano
+
+Que el sol no decida cuánto dura tu día.
+
+Disfrutá de una tarde de playa, unos mates en el jardín o un momento de descanso al aire libre sin tener que buscar constantemente un lugar con sombra.
+
+Con la sombrilla de 1,80 m y su tirabuzón incluido, prepará tu propio espacio para disfrutar del verano.
+
+Menos tiempo instalando, más tiempo disfrutando.
+
+Su sistema de anclaje mediante tirabuzón facilita la colocación en la arena y ayuda a conseguir una fijación más firme.
+
+Una alternativa práctica para preparar tu espacio de sombra sin complicaciones.
+
+Tirabuzón de anclaje incluido.
+
+Tu lugar de descanso, donde lo necesites.
+
+En la playa
+
+Disfrutá de tus momentos de descanso entre cada baño sin permanecer constantemente bajo el sol.
+
+En el jardín
+
+Convertí un espacio al aire libre en tu rincón favorito para tomar unos mates, leer o simplemente relajarte.
+
+En tus escapadas
+
+Llevá tu propio espacio de sombra a tus próximas salidas al aire libre.
+
+Producto
+
+Sombrilla para exteriores
+
+Medida
+
+1,80 m
+
+Anclaje
+
+Tirabuzón incluido
+
+Uso recomendado
+
+Playa y jardín
+
+Contenido
+
+1 sombrilla + 1 tirabuzón
+
+Preguntas frecuentes
+
+¿Incluye el tirabuzón?
+
+Sí. Incluye el tirabuzón de anclaje para facilitar la colocación de la sombrilla.
+
+¿Se puede utilizar en el jardín?
+
+Sí. Puede utilizarse en jardines con terrenos adecuados para introducir y asegurar el anclaje.
+
+¿Se puede utilizar cuando hay mucho viento?
+
+No se recomienda utilizarla durante vientos fuertes o ráfagas.
+
+Ante estas condiciones, cerrá y guardá la sombrilla para evitar accidentes.
+
+¿Cómo se limpia la sombrilla?
+
+Como cuidado general, retirá los restos de arena con un paño suave y dejá secar completamente la sombrilla antes de guardarla.
+
+Evitá productos abrasivos.
+
+(() =&gt; { const root = document.getElementById('mg3604'); if (!root || root.dataset.initialized === 'true') { return;
+
+} root.dataset.initialized = 'true'; const buttons = Array.from( root.querySelectorAll('.mg-faq-button')
+
+); const setExpanded = (button, expanded) =&gt; { const panelId = button.getAttribute('aria-controls'); const panel = document.getElementById(panelId); if (!panel ||!root.contains(panel)) return; button.setAttribute(
+
+'aria-expanded',
+
+String(expanded)
+
+); panel.setAttribute(
+
+'aria-hidden',
+
+String(!expanded)
+
+); panel.classList.toggle('is-open', expanded);
+
+}; root.addEventListener('click', (event) =&gt; { const button = event.target.closest('.mg-faq-button'); if (!button ||!root.contains(button)) return; const shouldOpen = button.getAttribute('aria-expanded')!== 'true'; buttons.forEach((item) =&gt; { setExpanded(item, false);
+
+}); if (shouldOpen) { setExpanded(button, true);
+
+});
+
+})();
+
+Características:
+- #mg</g:description>
+      <g:link>https://milgenialuruguay.com/products/sombrilla-para-playa-y-jardin-tirabuzon-1-80m?variant=68513364508986</g:link>
+      <g:image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/portada_f1eaf043-e033-4124-a7bf-5e8fde1bf980.png?v=1798560050</g:image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo2_48130da9-e59b-4290-b205-781b134198fc.png?v=1798560050</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo1_1b011c24-d88b-4e80-a45b-73b63be6c106.png?v=1798560050</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo3_4f00cb0b-c98d-4afe-aecf-bd8bb50702af.png?v=1798560050</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo4_4edbd240-5759-4d26-8bd9-411c9f3f7420.png?v=1798560050</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo5_dd7c897a-cff1-41c7-9b6b-30009441c7b3.png?v=1798560050</g:additional_image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>1290.00 UYU</g:price>
+      <g:brand>MilGenial Uruguay</g:brand>
+      <g:mpn>3604-0</g:mpn>
+      <g:condition>new</g:condition>
+      <g:color>var(--mg-green)</g:color>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg3604 * { box-sizing</g:attribute_name><g:attribute_value>border-box</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg3604 p { margin</g:attribute_name><g:attribute_value>0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg3604 h3 { font-size</g:attribute_name><g:attribute_value>19px; font-weight: 600; line-height: 1.35</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg3604 p { font-size</g:attribute_name><g:attribute_value>16px; color: var(--mg-muted)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg3604.mg-highlight { color</g:attribute_name><g:attribute_value>var(--mg-green)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg3604.mg-section { margin-top</g:attribute_name><g:attribute_value>44px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg3604.mg-heading { margin-bottom</g:attribute_name><g:attribute_value>22px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg3604.mg-heading p { margin-top</g:attribute_name><g:attribute_value>12px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg3604.mg-hero { background</g:attribute_name><g:attribute_value>var(--mg-soft); padding: clamp(24px, 5vw, 44px); border-radius: 18px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg3604.mg-hero p { margin-top</g:attribute_name><g:attribute_value>18px; max-width: 680px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg3604.mg-anchor { padding</g:attribute_name><g:attribute_value>28px; border: 1px solid var(--mg-border); border-radius: 16px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg3604.mg-anchor p { margin-top</g:attribute_name><g:attribute_value>14px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg3604.mg-anchor-note svg { width</g:attribute_name><g:attribute_value>23px; height: 23px; flex-shrink: 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg3604.mg-use-grid { display</g:attribute_name><g:attribute_value>grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg3604.mg-use-card svg { width</g:attribute_name><g:attribute_value>30px; height: 30px; color: var(--mg-green); stroke-width: 1.5</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg3604.mg-use-card p { font-size</g:attribute_name><g:attribute_value>15px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>@media (hover</g:attribute_name><g:attribute_value>hover) {</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg3604.mg-use-card</g:attribute_name><g:attribute_value>hover { transform: translateY(-3px); border-color: var(--mg-green)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg3604.mg-specs { width</g:attribute_name><g:attribute_value>100%; border-collapse: collapse; font-size: 15px; text-align: left</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg3604.mg-specs th { width</g:attribute_name><g:attribute_value>40%; font-weight: 600; color: var(--mg-ink)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg3604.mg-specs td { color</g:attribute_name><g:attribute_value>var(--mg-muted)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg3604.mg-specs tr</g:attribute_name><g:attribute_value>last-child th</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg3604.mg-faq { border-top</g:attribute_name><g:attribute_value>1px solid var(--mg-border)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg3604.mg-faq-item { border-bottom</g:attribute_name><g:attribute_value>1px solid var(--mg-border)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg3604.mg-faq-icon { position</g:attribute_name><g:attribute_value>relative; width: 18px; height: 18px; flex-shrink: 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg3604.mg-faq-icon</g:attribute_name><g:attribute_value>:before</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-faq-icon</g:attribute_name><g:attribute_value>:after { transform: translate(-50%, -50%) rotate(0)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg3604.mg-faq-inner { overflow</g:attribute_name><g:attribute_value>hidden; min-height: 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg3604.mg-faq-inner p { padding</g:attribute_name><g:attribute_value>0 28px 20px 0; font-size: 15px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>@media (max-width</g:attribute_name><g:attribute_value>600px) {</g:attribute_value></g:product_detail>
+    </item>
+    <item>
       <g:id>2961-0</g:id>
       <g:title>Tiras de Blanqueamiento Dental +V34 con PAP+ Luminex</g:title>
       <g:description>/* ========================================
@@ -37010,7 +37427,7 @@ Fabricado en acero inoxidable resistente a la corrosión, este sistema magnétic
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/detalle-close-up-1775644832458.jpg?v=1775645426</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/medidas_49d9cbfa-c8e0-44a8-9bba-0aff00f4d669.jpg?v=1782428046</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/01_79f6692d-4160-4aa3-ab14-3be692e9a67b.jpg?v=1775645426</g:additional_image_link>
-      <g:availability>out_of_stock</g:availability>
+      <g:availability>in_stock</g:availability>
       <g:price>990.00 UYU</g:price>
       <g:sale_price>790.00 UYU</g:sale_price>
       <g:brand>MilGenial Uruguay</g:brand>
@@ -50008,7 +50425,7 @@ Características:
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo3_b3b4267f-0b35-4e1b-b62e-cbd6e37d7a80.png?v=1795443009</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/antes-y-despu-s-del-desorden-97ecd85f-526d-4a8e-b8b7-4d812ddffbaf.jpg?v=1795440085</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/medidas_994e25ac-fb1e-4f39-850a-1b4fe033f3e3.png?v=1795443202</g:additional_image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>1090.00 UYU</g:price>
       <g:sale_price>490.00 UYU</g:sale_price>
       <g:brand>MilGenial Uruguay</g:brand>
@@ -75678,7 +76095,7 @@ Una partida en familia o con amigos puede convertirse en una competencia llena d
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/mesa-de-abuelos-6b73e901-d528-4b3f-a9ff-4c23a808afe7.jpg?v=1795180117</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo1_47ae8265-c0fa-42f1-bff7-a37b2d8a2354.png?v=1795182834</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/medidas_df9ab968-ce91-4bbd-b48b-9da441eebd20.png?v=1795182240</g:additional_image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>1290.00 UYU</g:price>
       <g:brand>MilGenial Uruguay</g:brand>
       <g:gtin>6970216998504</g:gtin>
@@ -76262,7 +76679,7 @@ String(color === button)
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/en-acci-n-en-el-patio-10ac5d68-9fbc-48fc-9692-fe6402021f18.jpg?v=1795012595</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo2_1b62b535-9a5d-422e-9df3-f9f90ec3ed6a.png?v=1795024191</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo3_ae4d79d4-e2da-4283-990c-74df0ea2a38b.png?v=1795025542</g:additional_image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>1390.00 UYU</g:price>
       <g:sale_price>990.00 UYU</g:sale_price>
       <g:brand>MilGenial Uruguay</g:brand>
@@ -92649,7 +93066,7 @@ Sumergite en una competencia votada a la astucia: enfrentá a otros jugadores el
       <g:image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/grand-prix-grand-prix_1.webp?v=1754585954</g:image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/grand-prix-grand-prix_2.webp?v=1754585954</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/grand-prix-grand-prix.webp?v=1754585954</g:additional_image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>490.00 UYU</g:price>
       <g:sale_price>290.00 UYU</g:sale_price>
       <g:brand>MilGenial Uruguay</g:brand>
@@ -95895,7 +96312,7 @@ Risas, tensión y adrenalina… con cada movimiento la torre tiembla, ¿quién s
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/img1_2a3f4e0a-e1c6-4423-b4d7-0d91af4ccf7b.jpg?v=1753194345</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/0173140_fdf78d60657224dcbe79bd2c857e3982381372eacbcc45e06e18971d27a37efd_600.jpg?v=1753194345</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/0173142_7d00dae9b2b415ce052dfa95d9f67a0c13d55b800813d7ae5fb8d2a6c9f24a1b_600.jpg?v=1753194345</g:additional_image_link>
-      <g:availability>out_of_stock</g:availability>
+      <g:availability>in_stock</g:availability>
       <g:price>1290.00 UYU</g:price>
       <g:sale_price>990.00 UYU</g:sale_price>
       <g:brand>MilGenial Uruguay</g:brand>
@@ -105042,7 +105459,7 @@ Características:
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo2_ac1b75b1-088f-4a1a-8c6d-da9ec6b79091.png?v=1795199764</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo3_1170dc54-21ea-4eb2-baba-ebaafaf11e2e.png?v=1795199764</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo4_8629d6a9-2099-4a01-823d-c5210e89b350.png?v=1795200483</g:additional_image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>1790.00 UYU</g:price>
       <g:sale_price>1190.00 UYU</g:sale_price>
       <g:brand>MilGenial Uruguay</g:brand>

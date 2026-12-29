@@ -1,7 +1,7 @@
 {
  "tienda": "Vesna",
  "url": "https://vesna.com.ar",
- "generado": "2026-12-29T09:55:17+00:00",
+ "generado": "2026-12-29T18:28:34+00:00",
  "total": 247,
  "productos": [
   {
@@ -929,7 +929,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 2,
+     "stock": 1,
      "url": "https://vesna.com.ar/productos/musculosa-amani-14bt3/?variant=1634424757"
     },
     {
@@ -7655,7 +7655,6 @@
     {
      "sku": "S27CAARC#CA#M",
      "opciones": {
-      "Color": "CAMEL",
       "Talle": "M"
      },
      "precio": 225000.0,
@@ -7668,7 +7667,6 @@
     {
      "sku": "S27CAARC#CA#S",
      "opciones": {
-      "Color": "CAMEL",
       "Talle": "S"
      },
      "precio": 225000.0,
@@ -7681,7 +7679,6 @@
     {
      "sku": "S27CAARC#CRU#M",
      "opciones": {
-      "Color": "CRUDO",
       "Talle": "M"
      },
      "precio": 225000.0,
@@ -7694,7 +7691,6 @@
     {
      "sku": "S27CAARC#CRU#S",
      "opciones": {
-      "Color": "CRUDO",
       "Talle": "S"
      },
      "precio": 225000.0,
@@ -7707,7 +7703,6 @@
     {
      "sku": "S27CAARC#NE#M",
      "opciones": {
-      "Color": "NEGRO",
       "Talle": "M"
      },
      "precio": 225000.0,
@@ -7720,7 +7715,6 @@
     {
      "sku": "S27CAARC#NE#S",
      "opciones": {
-      "Color": "NEGRO",
       "Talle": "S"
      },
      "precio": 225000.0,
@@ -7733,7 +7727,6 @@
     {
      "sku": "S27CAARC#VE#M",
      "opciones": {
-      "Color": "VERDE",
       "Talle": "M"
      },
      "precio": 225000.0,
@@ -7746,7 +7739,6 @@
     {
      "sku": "S27CAARC#VE#S",
      "opciones": {
-      "Color": "VERDE",
       "Talle": "S"
      },
      "precio": 225000.0,
@@ -8143,7 +8135,7 @@
     {
      "sku": "H232HC##0",
      "opciones": {
-      "Talle": "TALLE UNICO"
+      "Color": "TALLE UNICO"
      },
      "precio": 56000.0,
      "precio_anterior": null,
@@ -8654,6 +8646,19 @@
      "preorden": false,
      "stock": 1,
      "url": "https://vesna.com.ar/productos/falda-verus/?variant=1618859747"
+    },
+    {
+     "sku": "S27FAVER#CH#M",
+     "opciones": {
+      "Color": "CHOCOLATE",
+      "Talle": "M"
+     },
+     "precio": 170000.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 1,
+     "url": "https://vesna.com.ar/productos/falda-verus/?variant=1668027142"
     }
    ]
   },
@@ -9021,7 +9026,7 @@
     {
      "sku": "ZV167I##0",
      "opciones": {
-      "Color": "TALLE UNICO"
+      "Talle": "TALLE UNICO"
      },
      "precio": 229000.0,
      "precio_anterior": null,
@@ -9767,7 +9772,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 2,
      "url": "https://vesna.com.ar/productos/musculosa-itzel/?variant=1594926431"
     },
     {
@@ -10056,7 +10061,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 1,
+     "stock": 2,
      "url": "https://vesna.com.ar/productos/jean-yeruti/?variant=1613074312"
     },
     {
@@ -12908,6 +12913,7 @@
     {
      "sku": "S27BABEA#NA#L",
      "opciones": {
+      "Color": "NATURAL",
       "Talle": "L"
      },
      "precio": 165000.0,
@@ -12920,6 +12926,7 @@
     {
      "sku": "S27BABEA#NA#S",
      "opciones": {
+      "Color": "NATURAL",
       "Talle": "S"
      },
      "precio": 165000.0,
@@ -12932,6 +12939,7 @@
     {
      "sku": "S27BABEA#NA#XL",
      "opciones": {
+      "Color": "NATURAL",
       "Talle": "XL"
      },
      "precio": 165000.0,
@@ -12944,6 +12952,7 @@
     {
      "sku": "S27BABEA#SU#L",
      "opciones": {
+      "Color": "SUELA",
       "Talle": "L"
      },
      "precio": 165000.0,
@@ -12956,6 +12965,7 @@
     {
      "sku": "S27BABEA#SU#M",
      "opciones": {
+      "Color": "SUELA",
       "Talle": "M"
      },
      "precio": 165000.0,
@@ -12968,6 +12978,7 @@
     {
      "sku": "S27BABEA#SU#S",
      "opciones": {
+      "Color": "SUELA",
       "Talle": "S"
      },
      "precio": 165000.0,
@@ -12980,6 +12991,7 @@
     {
      "sku": "S27BABEA#SU#XL",
      "opciones": {
+      "Color": "SUELA",
       "Talle": "XL"
      },
      "precio": 165000.0,
@@ -16567,7 +16579,7 @@
     {
      "sku": "H273PF##0",
      "opciones": {
-      "Color": "TALLE UNICO"
+      "Talle": "TALLE UNICO"
      },
      "precio": 45000.0,
      "precio_anterior": null,
@@ -16698,19 +16710,6 @@
     "https://acdn-us.mitiendanube.com/stores/006/867/643/products/af552997-8743-4c42-a282-358ed1af4aed-954e46584da4bd06eb17933829068508-1024-1024.webp"
    ],
    "variantes": [
-    {
-     "sku": "S27VEARY#AZ#M",
-     "opciones": {
-      "Color": "AZUL",
-      "Talle": "M"
-     },
-     "precio": 175000.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://vesna.com.ar/productos/vestido-arya-tfots/?variant=1629953540"
-    },
     {
      "sku": "S27VEARY#AZ#S",
      "opciones": {
@@ -16898,7 +16897,7 @@
     {
      "sku": "D222W##L",
      "opciones": {
-      "Talle": "L"
+      "Color": "L"
      },
      "precio": 45000.0,
      "precio_anterior": 60000.0,
@@ -17057,19 +17056,6 @@
     "https://acdn-us.mitiendanube.com/stores/006/867/643/products/23ed9e65-dade-439f-9cb1-cd18274e9718-549f062d2bee27e13817963181727767-3840-3840.webp"
    ],
    "variantes": [
-    {
-     "sku": "ZV171#MR#TU",
-     "opciones": {
-      "Color": "MARRON",
-      "Talle": "TALLE UNICO"
-     },
-     "precio": 285000.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://vesna.com.ar/productos/cartera-pai-x94dp/?variant=1653064231"
-    },
     {
      "sku": "ZV171#NE#TU",
      "opciones": {
@@ -17348,6 +17334,7 @@
     {
      "sku": "S27JEFAR#MA#24",
      "opciones": {
+      "Color": "MATIZADO",
       "Talle": "24"
      },
      "precio": 175000.0,
@@ -17360,6 +17347,7 @@
     {
      "sku": "S27JEFAR#MA#26",
      "opciones": {
+      "Color": "MATIZADO",
       "Talle": "26"
      },
      "precio": 175000.0,
@@ -17372,6 +17360,7 @@
     {
      "sku": "S27JEFAR#MA#28",
      "opciones": {
+      "Color": "MATIZADO",
       "Talle": "28"
      },
      "precio": 175000.0,
@@ -17384,6 +17373,7 @@
     {
      "sku": "S27JEFAR#MA#30",
      "opciones": {
+      "Color": "MATIZADO",
       "Talle": "30"
      },
      "precio": 175000.0,
@@ -17396,6 +17386,7 @@
     {
      "sku": "S27JEFAR#MA#32",
      "opciones": {
+      "Color": "MATIZADO",
       "Talle": "32"
      },
      "precio": 175000.0,
@@ -17429,7 +17420,6 @@
     {
      "sku": "S27ACTWI#VE#TU",
      "opciones": {
-      "Color": "VERDE",
       "Talle": "TALLE UNICO"
      },
      "precio": 30000.0,
@@ -17442,7 +17432,6 @@
     {
      "sku": "S27ACTWI#AZ#TU",
      "opciones": {
-      "Color": "AZUL",
       "Talle": "TALLE UNICO"
      },
      "precio": 30000.0,
@@ -18966,7 +18955,6 @@
     {
      "sku": "S27CRSED#CH#TU",
      "opciones": {
-      "Color": "CHOCOLATE",
       "Talle": "TALLE UNICO"
      },
      "precio": 240000.0,
@@ -19917,6 +19905,19 @@
      "preorden": false,
      "stock": 1,
      "url": "https://vesna.com.ar/productos/remera-asha/?variant=1594927589"
+    },
+    {
+     "sku": "S27REASH#UV#S",
+     "opciones": {
+      "Color": "UVA",
+      "Talle": "S"
+     },
+     "precio": 105000.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 1,
+     "url": "https://vesna.com.ar/productos/remera-asha/?variant=1667885439"
     }
    ]
   },
