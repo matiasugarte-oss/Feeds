@@ -52416,40 +52416,111 @@ Una forma simple de mantener tu baño más limpio, ordenado y práctico.
     <item>
       <g:id>2974-0</g:id>
       <g:title>Soplador de Mano Portatil Recargable 2 Baterias</g:title>
-      <g:description>💨 Limpieza potente en segundos
+      <g:description>#mg-soplador {
 
-El polvo, las migas o la suciedad siempre terminan acumulándose en los lugares más difíciles.
+--mg-green: #0D8B48;
 
-Con el Soplador de Mano Portátil Recargable, podés eliminar polvo y suciedad rápidamente con un chorro de aire potente, ideal para limpiar espacios donde una escoba o aspiradora no llegan.
+--mg-dark: #222222;
 
-Compacto, práctico y siempre listo para usar
+--mg-gray: #626762;
 
-🔋 Incluye 2 baterías recargables
+--mg-soft: #f2f8f4;
 
-El kit incluye dos baterías, lo que te permite tener mayor autonomía y continuar limpiando mientras una batería se recarga.
+--mg-border: #e4e9e5;
 
-Más tiempo de uso y mayor comodidad.
+--mg-white: #ffffff; max-width: 880px; margin: 28px auto; font-family: "Nunito", sans-serif; color: var(--mg-dark); line-height: 1.6; overflow: hidden;
 
-✔ Beneficios principales
+}
 
-✅ Potente flujo de aire para remover polvo y suciedad ✅ Diseño portátil y liviano fácil de manejar ✅ Recargable y sin cables para mayor comodidad ✅ Incluye 2 baterías para mayor autonomía ✅ Ideal para limpieza de precisión
+#mg-soplador *,
 
-Uso inalámbrico
+#mg-soplador h2,
 
-Una herramienta práctica para mantener tus espacios limpios en segundos y sin esfuerzo.
+#mg-soplador h3,
 
-🚚 Envíos rápidos a todo Uruguay (24 a 72 horas) 🔁 Garantía de devolución del 100%
+#mg-soplador p,
 
-Características:
-- Batería: Recargable 6000 mAh
-- Incluye: 2 baterías
-- Voltaje: 21V
-- Color: Negro</g:description>
+#mg-soplador h3 { color: var(--mg-dark); font-family: inherit; font-weight: 600; letter-spacing: -0.5px; line-height: 1.22;
+
+/* PRESENTACIÓN */
+
+/* VIDEO PRINCIPAL */
+
+#mg-soplador.mg-video-wrap { width: min(100%, 325px); margin: 25px auto 0; border-radius: 20px; overflow: hidden; position: relative; isolation: isolate; aspect-ratio: 540 / 954; background: #f0f2f0; box-shadow: 0 12px 32px rgba(22, 40, 29, 0.09);
+
+#mg-soplador.mg-video-wrap video { display: block; width: 100%; height: 100%; margin: 0; padding: 0; border: none; object-fit: cover; object-position: center; border-radius: inherit; background: transparent;
+
+#mg-soplador.mg-video-progress { position: absolute; left: 16px; right: 16px; bottom: 13px; height: 3px; border-radius: 10px; background: rgba(255, 255, 255, 0.35); overflow: hidden; pointer-events: none;
+
+#mg-soplador.mg-video-progress span { display: block; width: 100%; height: 100%; background: #ffffff; border-radius: inherit; transform: scaleX(0); transform-origin: left;
+
+#mg-soplador.mg-play { position: absolute; inset: 0; margin: auto; width: 60px; height: 60px; display: grid; place-items: center; border: 0; border-radius: 50%; background: rgba(255, 255, 255, 0.94); color: var(--mg-green); cursor: pointer; padding: 0;
+
+/* BENEFICIOS RÁPIDOS */
+
+#mg-soplador.mg-highlights { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); max-width: 620px; margin: 28px auto 0; align-items: stretch;
+
+#mg-soplador.mg-highlight { display: flex; align-items: center; justify-content: flex-start; flex-direction: column; gap: 9px; text-align: center; padding: 4px 10px;
+
+#mg-soplador.mg-highlight +.mg-highlight { border-left: 1px solid var(--mg-border);
+
+#mg-soplador.mg-highlight span { font-size: 14px; font-weight: 600; line-height: 1.35; color: var(--mg-dark);
+
+/* APLICACIONES */
+
+#mg-soplador.mg-use { padding: 23px; border: 1px solid var(--mg-border); border-radius: 17px; background: var(--mg-white); transition transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+
+#mg-soplador.mg-icon { width: 44px; height: 44px; display: grid; place-items: center; border-radius: 13px; background: var(--mg-soft); color: var(--mg-green); margin-bottom: 17px;
+
+#mg-soplador.mg-use:hover { transform: translateY(-3px); border-color: #c7dfd0; box-shadow: 0 8px 22px rgba(28, 70, 43, 0.05);
+
+/* DOBLE BATERÍA */
+
+#mg-soplador.mg-battery-visual { display: flex; justify-content: center; align-items: center; gap: 19px; margin: 0 auto 23px;
+
+#mg-soplador.mg-battery-unit { width: 77px; height: 39px; padding: 5px; border: 2px solid var(--mg-green); border-radius: 8px; position: relative; display: flex; gap: 4px;
+
+#mg-soplador.mg-battery-unit::after { content: ""; position: absolute; top: 50%; right: -6px; transform: translateY(-50%); width: 4px; height: 13px; border-radius: 0 3px 3px 0; background: var(--mg-green);
+
+#mg-soplador.mg-battery-unit.mg-charging i { animation: mgSopladorCharge 3s ease-in-out infinite;
+
+#mg-soplador.mg-battery-unit.mg-charging i:nth-child(2) { animation-delay: 0.3s;
+
+#mg-soplador.mg-battery-unit.mg-charging i:nth-child(3) { animation-delay: 0.6s;
+
+#mg-soplador.mg-battery-unit.mg-charging i:nth-child(4) { animation-delay: 0.9s;
+
+@keyframes mgSopladorCharge {
+
+/* LIBERTAD DE MOVIMIENTO */
+
+#mg-soplador.mg-wireless-icon { display: grid; place-items: center; width: 88px; height: 88px; border-radius: 24px; flex-shrink: 0; background: var(--mg-soft); color: var(--mg-green);
+
+#mg-soplador.mg-wireless-icon svg { width: 43px; height: 43px;
+
+/* CARACTERÍSTICAS */
+
+#mg-soplador.mg-specs { width: 100%; border-collapse: collapse; border-spacing: 0; border: 0; box-shadow: none; margin: 0; table-layout: fixed; background: transparent;
+
+#mg-soplador.mg-specs th,
+
+#mg-soplador.mg-specs td { text-align: left; padding: 15px 8px; font-family: inherit; font-size: 15px; line-height: 1.5; border: 0; background: transparent; vertical-align: middle; overflow-wrap: anywhere;
+
+/* PREGUNTAS FRECUENTES */
+
+#mg-soplador.mg-faq details { margin: 0; padding: 0; border: 0; border-bottom: 1px solid var(--mg-border); background: transparent;
+
+#mg-soplador.mg-faq summary { display: flex; align-items: center; justify-content: space-between; gap: 18px; padding: 19px 4px; cursor: pointer; list-style: none; color: var(--mg-dark); font-family: inherit; font-size: 16px; font-weight: 600; line-height: 1.45;
+
+#mg-soplador.mg-plus::after { content: ""; position: absolute; top: 50%; left: 50%; width: 15px; height: 2px; background: var(--mg-green); border-radius: 10px; transform: translate(-50%, -50%); transition: transform 0.25s ease;
+
+#mg-soplador details[open] summary { color: var(-</g:description>
       <g:link>https://milgenialuruguay.com/products/soplador-de-mano-portatil-recargable-2-baterias?variant=53141833351482</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/soplador-inalambrico-de-mano-portatil-ledstar-md-8368-sopladora-de-mano-portatil-md-8368-ledst_1.webp?v=1773252780</g:image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/Generated_Image_March_11_2026_-_3_14PM.jpg?v=1773252894</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/soplador-inalambrico-de-mano-portatil-ledstar-md-8368-sopladora-de-mano-portatil-md-8368-ledst.webp?v=1773252894</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/D_NQ_NP_2X_750359-MLA99885914713_112025-F.webp?v=1773252894</g:additional_image_link>
+      <g:image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/portada_c26ce358-9c06-4cef-a9bf-eb93cf0251b4.png?v=1798577658</g:image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo1_c614e17f-a170-416c-9238-7c51d6e91164.png?v=1798577658</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo2_0edcef37-eda3-44fd-bb14-4e9348aaaff0.png?v=1798577658</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo3_bf703098-1bfe-45a7-b002-b34862a5f686.png?v=1798577659</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo4_0177be3b-b1ca-44fd-b253-6579820f6ed0.png?v=1798577658</g:additional_image_link>
       <g:availability>in_stock</g:availability>
       <g:price>2890.00 UYU</g:price>
       <g:sale_price>2490.00 UYU</g:sale_price>
@@ -52458,11 +52529,37 @@ Características:
       <g:mpn>2974-0</g:mpn>
       <g:condition>new</g:condition>
       <g:product_type>Gravado Tasa Básica</g:product_type>
-      <g:color>Negro</g:color>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>Batería</g:attribute_name><g:attribute_value>Recargable 6000 mAh</g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>Incluye</g:attribute_name><g:attribute_value>2 baterías</g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>Voltaje</g:attribute_name><g:attribute_value>21V</g:attribute_value></g:product_detail>
-      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>Color</g:attribute_name><g:attribute_value>Negro</g:attribute_value></g:product_detail>
+      <g:color>var(--mg-green)</g:color>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-soplador *</g:attribute_name><g:attribute_value>:before</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-soplador figure { margin</g:attribute_name><g:attribute_value>0; padding: 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-soplador h2 { font-size</g:attribute_name><g:attribute_value>clamp(25px, 4vw, 34px)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-soplador h3 { font-size</g:attribute_name><g:attribute_value>19px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-soplador p { font-size</g:attribute_name><g:attribute_value>16px; font-weight: 400; line-height: 1.65; color: var(--mg-gray)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-soplador strong { font-weight</g:attribute_name><g:attribute_value>600; color: var(--mg-dark)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-soplador.mg-green { color</g:attribute_name><g:attribute_value>var(--mg-green)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-soplador.mg-section { margin-top</g:attribute_name><g:attribute_value>44px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-soplador.mg-heading { margin-bottom</g:attribute_name><g:attribute_value>22px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-soplador.mg-heading p { margin-top</g:attribute_name><g:attribute_value>10px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-soplador.mg-hero { text-align</g:attribute_name><g:attribute_value>center; padding: 12px 18px 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-soplador.mg-hero h2 { font-size</g:attribute_name><g:attribute_value>clamp(29px, 5vw, 42px); max-width: 670px; margin: 0 auto; letter-spacing: -1px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-soplador.mg-hero p { max-width</g:attribute_name><g:attribute_value>570px; margin: 15px auto 0; font-size: 17px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-soplador.mg-video-wrap video</g:attribute_name><g:attribute_value>:-webkit-media-controls { display: none!important</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-soplador.mg-play[hidden] { display</g:attribute_name><g:attribute_value>none</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-soplador.mg-play svg { width</g:attribute_name><g:attribute_value>25px; height: 25px; margin-left: 3px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-soplador.mg-highlight svg { width</g:attribute_name><g:attribute_value>28px; height: 28px; color: var(--mg-green); flex-shrink: 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-soplador.mg-uses { display</g:attribute_name><g:attribute_value>grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-soplador.mg-icon svg { width</g:attribute_name><g:attribute_value>24px; height: 24px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-soplador.mg-use h3 { margin-bottom</g:attribute_name><g:attribute_value>8px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-soplador.mg-use p { font-size</g:attribute_name><g:attribute_value>15px; line-height: 1.55</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>@media (hover</g:attribute_name><g:attribute_value>hover) {</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-soplador.mg-battery { padding</g:attribute_name><g:attribute_value>34px 27px; border-radius: 22px; background: var(--mg-soft); text-align: center</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-soplador.mg-battery h2 { max-width</g:attribute_name><g:attribute_value>580px; margin: 0 auto</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-soplador.mg-battery p { max-width</g:attribute_name><g:attribute_value>510px; margin: 13px auto 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-soplador.mg-battery-unit i { display</g:attribute_name><g:attribute_value>block; flex: 1; height: 100%; background: var(--mg-green); border-radius: 3px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-soplador.mg-switch { width</g:attribute_name><g:attribute_value>26px; height: 26px; color: var(--mg-green)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>0%, 15% { opacity</g:attribute_name><g:attribute_value>0.15</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>35%, 80% { opacity</g:attribute_name><g:attribute_value>1</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>100% { opacity</g:attribute_name><g:attribute_value>0.15</g:attribute_value></g:product_detail>
     </item>
     <item>
       <g:id>2967-0</g:id>
@@ -70220,7 +70317,8 @@ hasta </g:description>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo2_a1e2da07-0edc-4b3e-93d2-94e21e19b5f0.png?v=1795194207</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo3_00295049-670b-4214-bf98-936b475df7cd.png?v=1795194513</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>990.00 UYU</g:price>
+      <g:price>1290.00 UYU</g:price>
+      <g:sale_price>990.00 UYU</g:sale_price>
       <g:brand>MilGenial Uruguay</g:brand>
       <g:gtin>6357995210032</g:gtin>
       <g:mpn>2332-0</g:mpn>
@@ -98336,7 +98434,7 @@ Características:
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/2_ab43a154-768f-475d-85bd-53811c9cf34d.jpg?v=1781696678</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/3_545a10d5-d97b-45a7-86d1-c27fa5aa489a.jpg?v=1781697534</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/4_5746420c-7fa3-409d-af07-be94fe2c5c23.jpg?v=1781697534</g:additional_image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>1390.00 UYU</g:price>
       <g:sale_price>990.00 UYU</g:sale_price>
       <g:brand>MilGenial Uruguay</g:brand>
@@ -101953,7 +102051,7 @@ Características:
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/qu-incluye-f0d078c3-8e3f-4150-a5b0-2a203675ddb7.jpg?v=1792679466</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo1_8b39c741-27e2-432f-8133-9c5cfc43607d.png?v=1792680728</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo3_91949ba4-b46a-4f8b-b3ff-19d8d0724c83.png?v=1792680728</g:additional_image_link>
-      <g:availability>out_of_stock</g:availability>
+      <g:availability>in_stock</g:availability>
       <g:price>790.00 UYU</g:price>
       <g:sale_price>490.00 UYU</g:sale_price>
       <g:brand>MilGenial Uruguay</g:brand>
@@ -116491,7 +116589,7 @@ Vos elegís qué </g:description>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo4_d8b902e7-e733-47ab-9245-144568295d12.png?v=1792763544</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo2_07cf7720-ebdc-4c5b-9fef-82517553f46c.png?v=1792762708</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo3_24751e45-edde-49de-9297-a1e22be5e6d3.png?v=1792763249</g:additional_image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>990.00 UYU</g:price>
       <g:sale_price>790.00 UYU</g:sale_price>
       <g:brand>MilGenial Uruguay</g:brand>
@@ -132549,7 +132647,7 @@ Características:
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo2_548b9bfb-091d-4c93-add4-f0151da1cef4.png?v=1796484569</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo3_2c763449-3529-4402-b96e-b5679c5946e1.png?v=1796484569</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo4_c7d1ef85-d250-4d0e-b769-e8aa06c9f863.png?v=1796484569</g:additional_image_link>
-      <g:availability>out_of_stock</g:availability>
+      <g:availability>in_stock</g:availability>
       <g:price>3290.00 UYU</g:price>
       <g:sale_price>1490.00 UYU</g:sale_price>
       <g:brand>MilGenial Uruguay</g:brand>
@@ -138207,7 +138305,7 @@ Características:
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/Mopa-2_c92e8b3f-1c34-4994-9833-05f8651647f2.jpg?v=1750775057</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/mopa-5_e2453057-f188-433c-9f42-46557f61269d.jpg?v=1750775057</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/image_d39c9480-b80c-4873-b45a-611d0c5a3ba8.png?v=1752092247</g:additional_image_link>
-      <g:availability>out_of_stock</g:availability>
+      <g:availability>in_stock</g:availability>
       <g:price>1990.00 UYU</g:price>
       <g:sale_price>1790.00 UYU</g:sale_price>
       <g:brand>MilGenial Uruguay</g:brand>
@@ -156447,7 +156545,7 @@ Medidas:.
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/EX-2.jpg?v=1731093632</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/ex-3.jpg?v=1731093636</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/ex_39317e4c-e30c-4f89-8761-5df4a0784604.jpg?v=1731093639</g:additional_image_link>
-      <g:availability>out_of_stock</g:availability>
+      <g:availability>in_stock</g:availability>
       <g:price>269.00 UYU</g:price>
       <g:sale_price>169.00 UYU</g:sale_price>
       <g:brand>MilGenial Uruguay</g:brand>
@@ -175154,25 +175252,169 @@ Características:
     <item>
       <g:id>1421-0</g:id>
       <g:title>Estante de Metal para microondas con largo ajustable</g:title>
-      <g:description>🧺 Liberá espacio y ordená tu cocina en minutos.
+      <g:description>#mg-estante {
 
-✅ Hacé espacio en tu cocina sin esfuerzo ni reformas. 👉 Con el Estante de Metal Ajustable, ganás un segundo nivel de apoyo, colgás utensilios y organizás sin hacer agujeros. Se adapta al tamaño que necesitás.
+--green: #0D8B48;
 
-¿Por qué elegirlo?.
+--ink: #222222;
 
-✅ Ganchos incorporados para colgar repasadores o utensilios
+--muted: #656B67;
 
-✅ Fácil de armar, sin necesidad de herramientas
+--soft: #F1F7F3;
 
-✅ Materiales duraderos y diseño moderno</g:description>
+--border: #E2E8E4; max-width: 880px; margin: 24px auto; font-family: "Nunito", sans-serif; color: var(--ink); line-height: 1.6;
+
+}
+
+#mg-estante h2,
+
+#mg-estante h3,
+
+#mg-estante h2 { font-size: clamp(25px, 4vw, 34px); font-weight: 600; line-height: 1.2; letter-spacing: -0.7px;
+
+/* INTRODUCCIÓN */
+
+/* ANCHO AJUSTABLE */
+
+#mg-estante.mg-adjustable &gt; p { max-width: 560px; margin: 12px auto 0;
+
+/* DEMOSTRACIÓN ANIMADA */
+
+#mg-estante.mg-demo { width: 100%; max-width: 420px; margin: 22px auto 0; overflow: hidden; border-radius: 12px;
+
+#mg-estante.mg-demo img { display: block; width: 100%; max-width: 100%; height: auto; margin: 0; border: 0; object-fit: contain;
+
+/* BENEFICIOS */
+
+#mg-estante.mg-benefit { display: grid; grid-template-columns: 44px 1fr; align-items: start; gap: 16px; padding: 22px 0; border-bottom: 1px solid var(--border);
+
+#mg-estante.mg-benefit-icon { display: grid; place-items: center; width: 44px; height: 44px; border-radius: 10px; background: var(--soft); color: var(--green);
+
+#mg-estante.mg-benefit-icon svg { width: 23px; height: 23px; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round;
+
+/* MENSAJE FINAL */
+
+/* CARACTERÍSTICAS */
+
+#mg-estante.mg-specs { width: 100%; margin-top: 16px; border-collapse: collapse; text-align: left; font-size: 15px;
+
+#mg-estante.mg-specs th,
+
+#mg-estante.mg-specs td { padding: 13px 10px; border: 0; border-bottom: 1px solid var(--border); vertical-align: middle;
+
+/* PREGUNTAS FRECUENTES */
+
+#mg-estante.mg-faq summary { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 17px 0; color: var(--ink); font-size: 15px; font-weight: 600; cursor: pointer; list-style: none; transition: color 200ms ease;
+
+#mg-estante.mg-faq-icon::after { content: ""; position: absolute; top: 50%; left: 50%; width: 12px; height: 1.5px; background: var(--green); border-radius: 2px; transition: transform 250ms ease;
+
+#mg-estante.mg-faq details[open] summary { color: var(--green);
+
+#mg-estante.mg-faq details[open]
+
+/* RESPONSIVE */
+
+#mg-estante.mg-benefit { grid-template-columns: 38px 1fr; gap: 12px; padding: 18px 0;
+
+#mg-estante *,
+
+Más espacio para cocinar, menos desorden.
+
+Aprovechá el espacio sobre tu microondas y recuperá lugar en la mesada sin tener que cambiar los muebles de tu cocina.
+
+Se adapta a tu cocina, no al revés.
+
+Ajustá el ancho del estante según el espacio disponible y organizá tu cocina a tu manera.
+
+Recuperá espacio en la mesada
+
+Aprovechá el nivel superior para organizar especias, recipientes y accesorios sin ocupar el espacio que necesitás para cocinar.
+
+Tus utensilios, siempre a mano
+
+Utilizá los ganchos laterales para colgar los accesorios que más usás y encontrarlos fácilmente mientras cocinás.
+
+Una superficie extra de apoyo
+
+Su estructura metálica te permite incorporar un nivel adicional de organización sin instalar otro mueble.
+
+Más orden, sin reformas.
+
+Una solución práctica para aprovechar mejor tu cocina, sin perforar paredes ni modificar los muebles.
+
+Material
+
+Metal
+
+Ancho
+
+Ajustable
+
+Accesorios
+
+Ganchos laterales
+
+Colocación
+
+Sobre la mesada
+
+Instalación
+
+Sin perforaciones
+
+Preguntas frecuentes
+
+¿Sirve para cualquier microondas?
+
+Su ancho es ajustable, pero la compatibilidad depende de las dimensiones de tu microondas.
+
+También debés respetar el espacio de ventilación indicado en el manual del electrodoméstico.
+
+¿Necesito perforar la pared?
+
+No. El estante se apoya directamente sobre una superficie plana y firme, sin necesidad de fijarlo a la pared.
+
+¿Puedo utilizarlo sin un microondas?
+
+Sí. También podés utilizarlo como organizador para aprovechar el espacio vertical de otras zonas de tu cocina.
+
+¿El estante se apoya sobre el microondas?
+
+No. Su estructura cuenta con soportes propios que descansan sobre la mesada.
+
+Dejá libre el espacio necesario para la ventilación del microondas.
+
+(() =&gt; { const root = document.getElementById('mg-estante'); if (!root || root.dataset.initialized === 'true') { return;
+
+} root.dataset.initialized = 'true';
+
+/* PREGUNTAS FRECUENTES */ const faqItems = [
+
+...root.querySelectorAll('.mg-faq details')
+
+]; faqItems.forEach((item) =&gt; { item.addEventListener('toggle', () =&gt; { if (!item.open) return; faqItems.forEach((other) =&gt; { if (other!== item &amp;&amp; other.open) { other.open = false;
+
+});
+
+})();
+
+Características:
+- #mg-estante * { box-sizing: border-box
+- #mg-estante p { margin: 0
+- #mg-estante h3 { font-size: 18px; font-weight: 600; line-height: 1.4
+- #mg-estante p { font-size: 16px; color: var(--muted)
+- #mg-estante.mg-green { color: var(--green)
+- #mg-estante.mg-section { margin-top: 32px
+- #mg-estante.mg-hero { padding: 32px 24px; background: var(--soft); border-radius: 16px; text-align: center
+- #mg-estante.mg-hero h2 { max-width: 560px; margin: 0 auto
+- #mg-estante.mg-hero p { max-width: 540px; margin: 14px auto 0
+- #mg-estante.mg-adjustable { text-align: center
+</g:description>
       <g:link>https://milgenialuruguay.com/products/estante-de-metal-para-microondas-con-largo-ajustable?variant=45455451226426</g:link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/porte-1_e05a653a-ea03-4dda-b566-dccb6758680b.jpg?v=1752165150</g:image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/estantes02.jpg?v=1750678619</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/estantes04.jpg?v=1750678619</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/2_2_11zon_50162f33-8c58-47ea-a816-e221c8ee77b9.webp?v=1752165150</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/3_3_11zon_bad3284a-2bc4-4af3-8dc0-1b7cc173db45.webp?v=1752165150</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/5_5_11zon_7cf83d82-c563-4aef-bcd4-9369c6da0243.webp?v=1752165150</g:additional_image_link>
-      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/1_1_11zon_49d82492-e4b5-4a23-baa6-e0c8dd131cb0.webp?v=1752174387</g:additional_image_link>
+      <g:image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/portada_b783ff1e-19fa-409b-a4be-08f216391c11.png?v=1798574419</g:image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo1_24251b37-c706-4109-b0fa-54b8eecf8d89.png?v=1798574419</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo2_8f694b14-57a4-473d-8d2e-f1987f11aee2.png?v=1798574419</g:additional_image_link>
+      <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/modelo3_8adfa64b-1f27-4377-b60c-3ab2d00ed2f9.png?v=1798574419</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/medidasEstante.png?v=1798293362</g:additional_image_link>
       <g:availability>in_stock</g:availability>
       <g:price>1690.00 UYU</g:price>
@@ -175182,6 +175424,37 @@ Características:
       <g:mpn>1421-0</g:mpn>
       <g:condition>new</g:condition>
       <g:product_type>Organizadores (Cocina)</g:product_type>
+      <g:color>var(--green)</g:color>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-estante * { box-sizing</g:attribute_name><g:attribute_value>border-box</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-estante p { margin</g:attribute_name><g:attribute_value>0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-estante h3 { font-size</g:attribute_name><g:attribute_value>18px; font-weight: 600; line-height: 1.4</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-estante p { font-size</g:attribute_name><g:attribute_value>16px; color: var(--muted)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-estante.mg-green { color</g:attribute_name><g:attribute_value>var(--green)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-estante.mg-section { margin-top</g:attribute_name><g:attribute_value>32px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-estante.mg-hero { padding</g:attribute_name><g:attribute_value>32px 24px; background: var(--soft); border-radius: 16px; text-align: center</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-estante.mg-hero h2 { max-width</g:attribute_name><g:attribute_value>560px; margin: 0 auto</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-estante.mg-hero p { max-width</g:attribute_name><g:attribute_value>540px; margin: 14px auto 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-estante.mg-adjustable { text-align</g:attribute_name><g:attribute_value>center</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-estante.mg-benefits { border-top</g:attribute_name><g:attribute_value>1px solid var(--border)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-estante.mg-benefit p { margin-top</g:attribute_name><g:attribute_value>6px; font-size: 15px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-estante.mg-highlight { padding</g:attribute_name><g:attribute_value>26px 22px; background: var(--soft); border-radius: 14px; text-align: center</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-estante.mg-highlight h2 { font-size</g:attribute_name><g:attribute_value>clamp(23px, 3.5vw, 29px)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-estante.mg-highlight p { max-width</g:attribute_name><g:attribute_value>520px; margin: 10px auto 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-estante.mg-specs th { width</g:attribute_name><g:attribute_value>42%; font-weight: 600</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-estante.mg-specs td { color</g:attribute_name><g:attribute_value>var(--muted)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-estante.mg-specs tr</g:attribute_name><g:attribute_value>last-child th</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-estante.mg-faq { margin-top</g:attribute_name><g:attribute_value>16px; border-top: 1px solid var(--border)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-estante.mg-faq details { margin</g:attribute_name><g:attribute_value>0; border-bottom: 1px solid var(--border)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-estante.mg-faq summary</g:attribute_name><g:attribute_value>:-webkit-details-marker { display: none</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-estante.mg-faq-icon { position</g:attribute_name><g:attribute_value>relative; width: 16px; height: 16px; flex-shrink: 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-estante.mg-faq-icon</g:attribute_name><g:attribute_value>:before</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>.mg-faq-icon</g:attribute_name><g:attribute_value>:after { transform: translate(-50%, -50%) rotate(0)</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-estante.mg-faq-answer { padding</g:attribute_name><g:attribute_value>0 24px 18px 0</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-estante.mg-faq-answer p { font-size</g:attribute_name><g:attribute_value>15px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>@media (max-width</g:attribute_name><g:attribute_value>600px) {</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-estante { margin</g:attribute_name><g:attribute_value>16px auto</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-estante.mg-demo { max-width</g:attribute_name><g:attribute_value>360px; margin-top: 18px; border-radius: 10px</g:attribute_value></g:product_detail>
+      <g:product_detail><g:section_name>Características</g:section_name><g:attribute_name>#mg-estante.mg-benefit-icon { width</g:attribute_name><g:attribute_value>38px; height: 38px</g:attribute_value></g:product_detail>
     </item>
     <item>
       <g:id>1418-0</g:id>
@@ -178795,7 +179068,7 @@ Transformá tus viajes en experiencias cómodas. Tu espalda te lo va a agradecer
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/img4_201fc9e9-0e08-4ac6-8b1f-94b05c2f09d9.webp?v=1749825258</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/nueva_1.jpg?v=1780495995</g:additional_image_link>
       <g:additional_image_link>https://cdn.shopify.com/s/files/1/0758/3698/1562/files/nueva_2.jpg?v=1780495995</g:additional_image_link>
-      <g:availability>out_of_stock</g:availability>
+      <g:availability>in_stock</g:availability>
       <g:price>1390.00 UYU</g:price>
       <g:sale_price>490.00 UYU</g:sale_price>
       <g:brand>Mil Genial Uruguay</g:brand>

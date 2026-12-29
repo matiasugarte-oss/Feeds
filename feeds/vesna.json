@@ -1,7 +1,7 @@
 {
  "tienda": "Vesna",
  "url": "https://vesna.com.ar",
- "generado": "2026-12-29T18:28:34+00:00",
+ "generado": "2026-12-29T23:54:46+00:00",
  "total": 247,
  "productos": [
   {
@@ -3219,7 +3219,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 2,
+     "stock": 1,
      "url": "https://vesna.com.ar/productos/remera-sayen-1pkdt/?variant=1646780830"
     },
     {
@@ -3258,7 +3258,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 2,
+     "stock": 1,
      "url": "https://vesna.com.ar/productos/remera-sayen-1pkdt/?variant=1646780963"
     },
     {
@@ -7655,6 +7655,7 @@
     {
      "sku": "S27CAARC#CA#M",
      "opciones": {
+      "Color": "CAMEL",
       "Talle": "M"
      },
      "precio": 225000.0,
@@ -7667,6 +7668,7 @@
     {
      "sku": "S27CAARC#CA#S",
      "opciones": {
+      "Color": "CAMEL",
       "Talle": "S"
      },
      "precio": 225000.0,
@@ -7679,6 +7681,7 @@
     {
      "sku": "S27CAARC#CRU#M",
      "opciones": {
+      "Color": "CRUDO",
       "Talle": "M"
      },
      "precio": 225000.0,
@@ -7691,6 +7694,7 @@
     {
      "sku": "S27CAARC#CRU#S",
      "opciones": {
+      "Color": "CRUDO",
       "Talle": "S"
      },
      "precio": 225000.0,
@@ -7703,6 +7707,7 @@
     {
      "sku": "S27CAARC#NE#M",
      "opciones": {
+      "Color": "NEGRO",
       "Talle": "M"
      },
      "precio": 225000.0,
@@ -7715,6 +7720,7 @@
     {
      "sku": "S27CAARC#NE#S",
      "opciones": {
+      "Color": "NEGRO",
       "Talle": "S"
      },
      "precio": 225000.0,
@@ -7727,6 +7733,7 @@
     {
      "sku": "S27CAARC#VE#M",
      "opciones": {
+      "Color": "VERDE",
       "Talle": "M"
      },
      "precio": 225000.0,
@@ -7739,6 +7746,7 @@
     {
      "sku": "S27CAARC#VE#S",
      "opciones": {
+      "Color": "VERDE",
       "Talle": "S"
      },
      "precio": 225000.0,
@@ -16194,7 +16202,6 @@
     {
      "sku": "S27PADIX#CRU#L",
      "opciones": {
-      "Color": "CRUDO",
       "Talle": "L"
      },
      "precio": 190000.0,
@@ -16207,7 +16214,6 @@
     {
      "sku": "S27PADIX#CRU#M",
      "opciones": {
-      "Color": "CRUDO",
       "Talle": "M"
      },
      "precio": 190000.0,
@@ -16220,7 +16226,6 @@
     {
      "sku": "S27PADIX#CRU#S",
      "opciones": {
-      "Color": "CRUDO",
       "Talle": "S"
      },
      "precio": 190000.0,
@@ -16233,7 +16238,6 @@
     {
      "sku": "S27PADIX#NE#M",
      "opciones": {
-      "Color": "NEGRO",
       "Talle": "M"
      },
      "precio": 190000.0,
@@ -16246,7 +16250,6 @@
     {
      "sku": "S27PADIX#NE#S",
      "opciones": {
-      "Color": "NEGRO",
       "Talle": "S"
      },
      "precio": 190000.0,
@@ -16259,7 +16262,6 @@
     {
      "sku": "S27PADIX#NE#XL",
      "opciones": {
-      "Color": "NEGRO",
       "Talle": "XL"
      },
      "precio": 190000.0,
@@ -16534,7 +16536,7 @@
     {
      "sku": "ZV168F##0",
      "opciones": {
-      "Color": "TALLE UNICO (0)"
+      "Talle": "TALLE UNICO (0)"
      },
      "precio": 192000.0,
      "precio_anterior": null,
@@ -16546,7 +16548,7 @@
     {
      "sku": "ZV168F##TU",
      "opciones": {
-      "Color": "TALLE UNICO (TU)"
+      "Talle": "TALLE UNICO (TU)"
      },
      "precio": 192000.0,
      "precio_anterior": null,
@@ -16579,7 +16581,7 @@
     {
      "sku": "H273PF##0",
      "opciones": {
-      "Talle": "TALLE UNICO"
+      "Color": "TALLE UNICO"
      },
      "precio": 45000.0,
      "precio_anterior": null,
@@ -16786,7 +16788,7 @@
     {
      "sku": "ZV163A##0",
      "opciones": {
-      "Color": "TALLE UNICO (0)"
+      "Talle": "TALLE UNICO (0)"
      },
      "precio": 280000.0,
      "precio_anterior": null,
@@ -16798,7 +16800,7 @@
     {
      "sku": "ZV163A##TU",
      "opciones": {
-      "Color": "TALLE UNICO (TU)"
+      "Talle": "TALLE UNICO (TU)"
      },
      "precio": 280000.0,
      "precio_anterior": null,
@@ -16897,7 +16899,7 @@
     {
      "sku": "D222W##L",
      "opciones": {
-      "Color": "L"
+      "Talle": "L"
      },
      "precio": 45000.0,
      "precio_anterior": 60000.0,
@@ -17420,6 +17422,7 @@
     {
      "sku": "S27ACTWI#VE#TU",
      "opciones": {
+      "Color": "VERDE",
       "Talle": "TALLE UNICO"
      },
      "precio": 30000.0,
@@ -17432,6 +17435,7 @@
     {
      "sku": "S27ACTWI#AZ#TU",
      "opciones": {
+      "Color": "AZUL",
       "Talle": "TALLE UNICO"
      },
      "precio": 30000.0,
