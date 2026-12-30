@@ -1,7 +1,7 @@
 {
  "tienda": "Shaka Cmmnty",
  "url": "https://sh-aka.com.ar",
- "generado": "2026-12-30T15:15:32+00:00",
+ "generado": "2026-12-30T21:28:15+00:00",
  "total": 550,
  "productos": [
   {
@@ -1592,7 +1592,9 @@
    "variantes": [
     {
      "sku": "654",
-     "opciones": {},
+     "opciones": {
+      "Talle": "TALLE UNICO"
+     },
      "precio": 12000.0,
      "precio_anterior": null,
      "disponible": false,
@@ -1789,7 +1791,7 @@
      "precio_anterior": 95000.0,
      "disponible": true,
      "preorden": false,
-     "stock": 28,
+     "stock": 27,
      "url": "https://sh-aka.com.ar/productos/vntg-polo-manteca-pixta/?variant=1631288912"
     },
     {
@@ -1817,7 +1819,7 @@
    "caracteristicas": {},
    "precio_desde": 54000.0,
    "moneda": "ARS",
-   "disponible": true,
+   "disponible": false,
    "imagenes": [
     "https://acdn-us.mitiendanube.com/stores/001/708/518/products/artboard-4-f28cd59da45a7c5cd317915047995342-1024-1024.webp",
     "https://acdn-us.mitiendanube.com/stores/001/708/518/products/artboard-34-bc26f7024a662cc5e117915031350196-1024-1024.webp",
@@ -1831,9 +1833,9 @@
      },
      "precio": 54000.0,
      "precio_anterior": 60000.0,
-     "disponible": true,
+     "disponible": false,
      "preorden": false,
-     "stock": 14,
+     "stock": 0,
      "url": "https://sh-aka.com.ar/productos/vntg-belt-amarillo-3-1tj7b/"
     }
    ]
@@ -3501,7 +3503,7 @@
    "caracteristicas": {},
    "precio_desde": 100000.0,
    "moneda": "ARS",
-   "disponible": true,
+   "disponible": false,
    "imagenes": [
     "https://acdn-us.mitiendanube.com/stores/001/708/518/products/boardshort-cuadros-rosa-hombre-1-1da18943a645063dd817955607275865-1024-1024.webp",
     "https://acdn-us.mitiendanube.com/stores/001/708/518/products/boardshort-cuadros-rosa-hombre-detalle-972a5e299baa05d56b17955607275862-1024-1024.webp",
@@ -3515,9 +3517,9 @@
      },
      "precio": 100000.0,
      "precio_anterior": null,
-     "disponible": true,
+     "disponible": false,
      "preorden": false,
-     "stock": 9,
+     "stock": 0,
      "url": "https://sh-aka.com.ar/productos/squared-boardshort-1q5h0/?variant=1645758140"
     },
     {
@@ -3527,9 +3529,9 @@
      },
      "precio": 100000.0,
      "precio_anterior": null,
-     "disponible": true,
+     "disponible": false,
      "preorden": false,
-     "stock": 37,
+     "stock": 0,
      "url": "https://sh-aka.com.ar/productos/squared-boardshort-1q5h0/?variant=1645758143"
     },
     {
@@ -3539,9 +3541,9 @@
      },
      "precio": 100000.0,
      "precio_anterior": null,
-     "disponible": true,
+     "disponible": false,
      "preorden": false,
-     "stock": 38,
+     "stock": 0,
      "url": "https://sh-aka.com.ar/productos/squared-boardshort-1q5h0/?variant=1645758144"
     },
     {
@@ -3551,9 +3553,9 @@
      },
      "precio": 100000.0,
      "precio_anterior": null,
-     "disponible": true,
+     "disponible": false,
      "preorden": false,
-     "stock": 26,
+     "stock": 0,
      "url": "https://sh-aka.com.ar/productos/squared-boardshort-1q5h0/?variant=1645758145"
     }
    ]
@@ -5829,7 +5831,7 @@
      "precio_anterior": 70000.0,
      "disponible": true,
      "preorden": false,
-     "stock": 3,
+     "stock": 2,
      "url": "https://sh-aka.com.ar/productos/ranch-tee-claro-n5cxe/?variant=1602830149"
     }
    ]
@@ -5953,9 +5955,7 @@
    "variantes": [
     {
      "sku": "",
-     "opciones": {
-      "Talle": "S"
-     },
+     "opciones": {},
      "precio": 17500.0,
      "precio_anterior": 35000.0,
      "disponible": false,
@@ -5965,9 +5965,7 @@
     },
     {
      "sku": "371",
-     "opciones": {
-      "Talle": "M"
-     },
+     "opciones": {},
      "precio": 17500.0,
      "precio_anterior": 35000.0,
      "disponible": false,
@@ -5977,9 +5975,7 @@
     },
     {
      "sku": "372",
-     "opciones": {
-      "Talle": "L"
-     },
+     "opciones": {},
      "precio": 17500.0,
      "precio_anterior": 35000.0,
      "disponible": false,
@@ -7803,7 +7799,7 @@
    "caracteristicas": {},
    "precio_desde": 90000.0,
    "moneda": "ARS",
-   "disponible": false,
+   "disponible": true,
    "imagenes": [
     "https://acdn-us.mitiendanube.com/stores/001/708/518/products/artboard-39-72d0d4b9c508d9369517901152089664-1024-1024.webp",
     "https://acdn-us.mitiendanube.com/stores/001/708/518/products/artboard-40-f34ea63bd8269ca05817901152091463-1024-1024.webp",
@@ -7817,9 +7813,9 @@
      },
      "precio": 90000.0,
      "precio_anterior": 180000.0,
-     "disponible": false,
+     "disponible": true,
      "preorden": false,
-     "stock": 0,
+     "stock": 1,
      "url": "https://sh-aka.com.ar/productos/shk-institucional-zip-crudo-1wcwd/?variant=1602846687"
     },
     {
@@ -8707,9 +8703,7 @@
    "variantes": [
     {
      "sku": "",
-     "opciones": {
-      "Talle": "S"
-     },
+     "opciones": {},
      "precio": 36000.0,
      "precio_anterior": 45000.0,
      "disponible": false,
@@ -8719,9 +8713,7 @@
     },
     {
      "sku": "368",
-     "opciones": {
-      "Talle": "M"
-     },
+     "opciones": {},
      "precio": 36000.0,
      "precio_anterior": 45000.0,
      "disponible": false,
@@ -8731,9 +8723,7 @@
     },
     {
      "sku": "369",
-     "opciones": {
-      "Talle": "L"
-     },
+     "opciones": {},
      "precio": 36000.0,
      "precio_anterior": 45000.0,
      "disponible": false,
@@ -9258,7 +9248,7 @@
      "precio_anterior": 95000.0,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 9,
      "url": "https://sh-aka.com.ar/productos/fun-towel-polo-1xrri/?variant=1555351711"
     },
     {
@@ -10353,7 +10343,7 @@
      "precio_anterior": 120000.0,
      "disponible": true,
      "preorden": false,
-     "stock": 8,
+     "stock": 7,
      "url": "https://sh-aka.com.ar/productos/tailored-smmr-jort-crudo-8r6p6/?variant=1615128384"
     },
     {
@@ -10979,7 +10969,9 @@
    "variantes": [
     {
      "sku": "",
-     "opciones": {},
+     "opciones": {
+      "Talle": "1"
+     },
      "precio": 54000.0,
      "precio_anterior": 60000.0,
      "disponible": false,
@@ -15147,7 +15139,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 2,
+     "stock": 1,
      "url": "https://sh-aka.com.ar/productos/3-squared-longsleeve-shirt-1vxry/?variant=1645756386"
     },
     {
@@ -16111,7 +16103,7 @@
      "precio_anterior": 70000.0,
      "disponible": true,
      "preorden": false,
-     "stock": 7,
+     "stock": 6,
      "url": "https://sh-aka.com.ar/productos/shk-washed-tee-vison-2ftnh/?variant=1496192865"
     },
     {
@@ -16496,7 +16488,9 @@
    "variantes": [
     {
      "sku": "",
-     "opciones": {},
+     "opciones": {
+      "Talle": "S"
+     },
      "precio": 17500.0,
      "precio_anterior": 35000.0,
      "disponible": false,
@@ -16506,7 +16500,9 @@
     },
     {
      "sku": "371",
-     "opciones": {},
+     "opciones": {
+      "Talle": "M"
+     },
      "precio": 17500.0,
      "precio_anterior": 35000.0,
      "disponible": false,
@@ -16516,7 +16512,9 @@
     },
     {
      "sku": "372",
-     "opciones": {},
+     "opciones": {
+      "Talle": "L"
+     },
      "precio": 17500.0,
      "precio_anterior": 35000.0,
      "disponible": false,
@@ -17701,7 +17699,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 11,
+     "stock": 6,
      "url": "https://sh-aka.com.ar/productos/the-shk-denim/?variant=980322177"
     }
    ]
@@ -19626,7 +19624,7 @@
      "precio_anterior": 75000.0,
      "disponible": true,
      "preorden": false,
-     "stock": 2,
+     "stock": 1,
      "url": "https://sh-aka.com.ar/productos/3-waffle-tee-beige-1rmtq/?variant=1602867925"
     }
    ]
@@ -20383,7 +20381,9 @@
    "variantes": [
     {
      "sku": "299",
-     "opciones": {},
+     "opciones": {
+      "Talle": "S"
+     },
      "precio": 15000.0,
      "precio_anterior": 30000.0,
      "disponible": false,
@@ -20393,7 +20393,9 @@
     },
     {
      "sku": "300",
-     "opciones": {},
+     "opciones": {
+      "Talle": "M"
+     },
      "precio": 15000.0,
      "precio_anterior": 30000.0,
      "disponible": false,
@@ -20403,7 +20405,9 @@
     },
     {
      "sku": "301",
-     "opciones": {},
+     "opciones": {
+      "Talle": "L"
+     },
      "precio": 15000.0,
      "precio_anterior": 30000.0,
      "disponible": false,
@@ -23278,7 +23282,7 @@
    "caracteristicas": {},
    "precio_desde": 100000.0,
    "moneda": "ARS",
-   "disponible": true,
+   "disponible": false,
    "imagenes": [
     "https://acdn-us.mitiendanube.com/stores/001/708/518/products/boardshort-sunset-hombre-1-5fea7cc99e0fb6f76917955606863470-1024-1024.webp",
     "https://acdn-us.mitiendanube.com/stores/001/708/518/products/boardshort-sunset-mujer-detalle-a9f5f1d3ea364cf55517955606860651-1024-1024.webp",
@@ -23292,9 +23296,9 @@
      },
      "precio": 100000.0,
      "precio_anterior": null,
-     "disponible": true,
+     "disponible": false,
      "preorden": false,
-     "stock": 32,
+     "stock": 0,
      "url": "https://sh-aka.com.ar/productos/surfer-boardshort-1sacb/?variant=1645758171"
     },
     {
@@ -23304,9 +23308,9 @@
      },
      "precio": 100000.0,
      "precio_anterior": null,
-     "disponible": true,
+     "disponible": false,
      "preorden": false,
-     "stock": 80,
+     "stock": 0,
      "url": "https://sh-aka.com.ar/productos/surfer-boardshort-1sacb/?variant=1645758175"
     },
     {
@@ -23316,9 +23320,9 @@
      },
      "precio": 100000.0,
      "precio_anterior": null,
-     "disponible": true,
+     "disponible": false,
      "preorden": false,
-     "stock": 79,
+     "stock": 0,
      "url": "https://sh-aka.com.ar/productos/surfer-boardshort-1sacb/?variant=1645758179"
     },
     {
@@ -23328,9 +23332,9 @@
      },
      "precio": 100000.0,
      "precio_anterior": null,
-     "disponible": true,
+     "disponible": false,
      "preorden": false,
-     "stock": 27,
+     "stock": 0,
      "url": "https://sh-aka.com.ar/productos/surfer-boardshort-1sacb/?variant=1645758181"
     }
    ]
@@ -26565,9 +26569,7 @@
    "variantes": [
     {
      "sku": "821",
-     "opciones": {
-      "Talle": "14"
-     },
+     "opciones": {},
      "precio": 120000.0,
      "precio_anterior": null,
      "disponible": false,
@@ -26577,9 +26579,7 @@
     },
     {
      "sku": "821",
-     "opciones": {
-      "Talle": "17"
-     },
+     "opciones": {},
      "precio": 120000.0,
      "precio_anterior": null,
      "disponible": false,
@@ -26589,9 +26589,7 @@
     },
     {
      "sku": "821",
-     "opciones": {
-      "Talle": "20"
-     },
+     "opciones": {},
      "precio": 120000.0,
      "precio_anterior": null,
      "disponible": false,
@@ -26601,9 +26599,7 @@
     },
     {
      "sku": "821",
-     "opciones": {
-      "Talle": "23"
-     },
+     "opciones": {},
      "precio": 120000.0,
      "precio_anterior": null,
      "disponible": false,
@@ -26613,9 +26609,7 @@
     },
     {
      "sku": "821",
-     "opciones": {
-      "Talle": "26"
-     },
+     "opciones": {},
      "precio": 120000.0,
      "precio_anterior": null,
      "disponible": false,
@@ -27264,7 +27258,7 @@
    "caracteristicas": {},
    "precio_desde": 100000.0,
    "moneda": "ARS",
-   "disponible": true,
+   "disponible": false,
    "imagenes": [
     "https://acdn-us.mitiendanube.com/stores/001/708/518/products/boardshort-blanco-hombre-1-9ec2bdbc029d216d0817955608652708-1024-1024.webp",
     "https://acdn-us.mitiendanube.com/stores/001/708/518/products/boardshort-blanco-hombre-3-483395c6516ecd81a017955608656419-1024-1024.webp",
@@ -27314,9 +27308,9 @@
      },
      "precio": 100000.0,
      "precio_anterior": null,
-     "disponible": true,
+     "disponible": false,
      "preorden": false,
-     "stock": 6,
+     "stock": 0,
      "url": "https://sh-aka.com.ar/productos/90s-boardshort-blanco-1yclz/?variant=1645758043"
     }
    ]
@@ -28557,7 +28551,9 @@
    "variantes": [
     {
      "sku": "",
-     "opciones": {},
+     "opciones": {
+      "Talle": "1"
+     },
      "precio": 90000.0,
      "precio_anterior": null,
      "disponible": true,
@@ -28567,7 +28563,9 @@
     },
     {
      "sku": "",
-     "opciones": {},
+     "opciones": {
+      "Talle": "2"
+     },
      "precio": 90000.0,
      "precio_anterior": null,
      "disponible": false,
@@ -28820,7 +28818,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 14,
+     "stock": 13,
      "url": "https://sh-aka.com.ar/productos/flame-jort-gris-ux3p0/?variant=1645757303"
     },
     {
@@ -29867,9 +29865,7 @@
    "variantes": [
     {
      "sku": "747",
-     "opciones": {
-      "Talle": "S"
-     },
+     "opciones": {},
      "precio": 15000.0,
      "precio_anterior": 30000.0,
      "disponible": false,
@@ -29879,9 +29875,7 @@
     },
     {
      "sku": "748",
-     "opciones": {
-      "Talle": "M"
-     },
+     "opciones": {},
      "precio": 15000.0,
      "precio_anterior": 30000.0,
      "disponible": false,
@@ -29891,9 +29885,7 @@
     },
     {
      "sku": "749",
-     "opciones": {
-      "Talle": "L"
-     },
+     "opciones": {},
      "precio": 15000.0,
      "precio_anterior": 30000.0,
      "disponible": false,
@@ -30296,9 +30288,9 @@
      },
      "precio": 105000.0,
      "precio_anterior": null,
-     "disponible": true,
+     "disponible": false,
      "preorden": false,
-     "stock": 1,
+     "stock": 0,
      "url": "https://sh-aka.com.ar/productos/3-jort-gris-melange-18swx/?variant=1631289725"
     }
    ]
@@ -34199,9 +34191,7 @@
    "variantes": [
     {
      "sku": "",
-     "opciones": {
-      "Talle": "35-36"
-     },
+     "opciones": {},
      "precio": 45000.0,
      "precio_anterior": null,
      "disponible": false,
@@ -34211,9 +34201,7 @@
     },
     {
      "sku": "",
-     "opciones": {
-      "Talle": "37-38"
-     },
+     "opciones": {},
      "precio": 45000.0,
      "precio_anterior": null,
      "disponible": false,
@@ -34223,9 +34211,7 @@
     },
     {
      "sku": "",
-     "opciones": {
-      "Talle": "39-40"
-     },
+     "opciones": {},
      "precio": 45000.0,
      "precio_anterior": null,
      "disponible": false,
@@ -34235,9 +34221,7 @@
     },
     {
      "sku": "",
-     "opciones": {
-      "Talle": "41-42"
-     },
+     "opciones": {},
      "precio": 45000.0,
      "precio_anterior": null,
      "disponible": false,
@@ -34247,9 +34231,7 @@
     },
     {
      "sku": "",
-     "opciones": {
-      "Talle": "43-44"
-     },
+     "opciones": {},
      "precio": 45000.0,
      "precio_anterior": null,
      "disponible": false,
@@ -34259,9 +34241,7 @@
     },
     {
      "sku": "",
-     "opciones": {
-      "Talle": "45-46"
-     },
+     "opciones": {},
      "precio": 45000.0,
      "precio_anterior": null,
      "disponible": false,

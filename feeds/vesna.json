@@ -1,7 +1,7 @@
 {
  "tienda": "Vesna",
  "url": "https://vesna.com.ar",
- "generado": "2026-12-30T15:31:25+00:00",
+ "generado": "2026-12-30T21:43:29+00:00",
  "total": 247,
  "productos": [
   {
@@ -26,7 +26,6 @@
     {
      "sku": "S27CNNAV#MR#TU",
      "opciones": {
-      "Color": "MARRON",
       "Talle": "TALLE UNICO"
      },
      "precio": 65000.0,
@@ -39,7 +38,6 @@
     {
      "sku": "S27CNNAV#SU#TU",
      "opciones": {
-      "Color": "SUELA",
       "Talle": "TALLE UNICO"
      },
      "precio": 65000.0,
@@ -4349,7 +4347,6 @@
     {
      "sku": "S27CAZON#BE#XL",
      "opciones": {
-      "Color": "BEIGE",
       "Talle": "XL"
      },
      "precio": 175000.0,
@@ -4360,22 +4357,8 @@
      "url": "https://vesna.com.ar/productos/camisa-zonde/?variant=1587480478"
     },
     {
-     "sku": "S27CAZON#VI#L",
-     "opciones": {
-      "Color": "VISON",
-      "Talle": "L"
-     },
-     "precio": 175000.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://vesna.com.ar/productos/camisa-zonde/?variant=1587480487"
-    },
-    {
      "sku": "S27CAZON#VI#XL",
      "opciones": {
-      "Color": "VISON",
       "Talle": "XL"
      },
      "precio": 175000.0,
@@ -6821,6 +6804,7 @@
     {
      "sku": "S27CNLAR#NA#U",
      "opciones": {
+      "Color": "NATURAL",
       "Talle": "U"
      },
      "precio": 70000.0,
@@ -6833,6 +6817,7 @@
     {
      "sku": "S27CNLAR#SU#U",
      "opciones": {
+      "Color": "SUELA",
       "Talle": "U"
      },
      "precio": 70000.0,
@@ -7642,6 +7627,7 @@
     {
      "sku": "S27CAARC#CA#M",
      "opciones": {
+      "Color": "CAMEL",
       "Talle": "M"
      },
      "precio": 225000.0,
@@ -7654,6 +7640,7 @@
     {
      "sku": "S27CAARC#CA#S",
      "opciones": {
+      "Color": "CAMEL",
       "Talle": "S"
      },
      "precio": 225000.0,
@@ -7666,6 +7653,7 @@
     {
      "sku": "S27CAARC#CRU#M",
      "opciones": {
+      "Color": "CRUDO",
       "Talle": "M"
      },
      "precio": 225000.0,
@@ -7678,6 +7666,7 @@
     {
      "sku": "S27CAARC#CRU#S",
      "opciones": {
+      "Color": "CRUDO",
       "Talle": "S"
      },
      "precio": 225000.0,
@@ -7690,6 +7679,7 @@
     {
      "sku": "S27CAARC#NE#M",
      "opciones": {
+      "Color": "NEGRO",
       "Talle": "M"
      },
      "precio": 225000.0,
@@ -7702,6 +7692,7 @@
     {
      "sku": "S27CAARC#NE#S",
      "opciones": {
+      "Color": "NEGRO",
       "Talle": "S"
      },
      "precio": 225000.0,
@@ -7714,6 +7705,7 @@
     {
      "sku": "S27CAARC#VE#M",
      "opciones": {
+      "Color": "VERDE",
       "Talle": "M"
      },
      "precio": 225000.0,
@@ -7726,6 +7718,7 @@
     {
      "sku": "S27CAARC#VE#S",
      "opciones": {
+      "Color": "VERDE",
       "Talle": "S"
      },
      "precio": 225000.0,
@@ -8122,7 +8115,7 @@
     {
      "sku": "H232HC##0",
      "opciones": {
-      "Color": "TALLE UNICO"
+      "Talle": "TALLE UNICO"
      },
      "precio": 56000.0,
      "precio_anterior": null,
@@ -8605,7 +8598,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 2,
+     "stock": 1,
      "url": "https://vesna.com.ar/productos/falda-verus/?variant=1618859737"
     },
     {
@@ -8633,6 +8626,32 @@
      "preorden": false,
      "stock": 1,
      "url": "https://vesna.com.ar/productos/falda-verus/?variant=1668027142"
+    },
+    {
+     "sku": "S27FAVER#BE#M",
+     "opciones": {
+      "Color": "BEIGE",
+      "Talle": "M"
+     },
+     "precio": 170000.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 1,
+     "url": "https://vesna.com.ar/productos/falda-verus/?variant=1668583972"
+    },
+    {
+     "sku": "S27FAVER#CRU#L",
+     "opciones": {
+      "Color": "CRUDO",
+      "Talle": "L"
+     },
+     "precio": 170000.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 1,
+     "url": "https://vesna.com.ar/productos/falda-verus/?variant=1668583992"
     }
    ]
   },
@@ -12562,19 +12581,6 @@
      "url": "https://vesna.com.ar/productos/jean-yoko/?variant=1614634937"
     },
     {
-     "sku": "S27JEYOK#NE#24",
-     "opciones": {
-      "Color": "NEGRO",
-      "Talle": "24"
-     },
-     "precio": 165000.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://vesna.com.ar/productos/jean-yoko/?variant=1614634969"
-    },
-    {
      "sku": "S27JEYOK#NE#26",
      "opciones": {
       "Color": "NEGRO",
@@ -12650,7 +12656,7 @@
     {
      "sku": "ZV167A##0",
      "opciones": {
-      "Talle": "TALLE UNICO"
+      "Color": "TALLE UNICO"
      },
      "precio": 229000.0,
      "precio_anterior": null,
@@ -12805,19 +12811,6 @@
      "url": "https://vesna.com.ar/productos/musculosa-isha/?variant=1608780267"
     },
     {
-     "sku": "S27MUISH#NE#S",
-     "opciones": {
-      "Color": "NEGRO",
-      "Talle": "S"
-     },
-     "precio": 120000.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://vesna.com.ar/productos/musculosa-isha/?variant=1608780313"
-    },
-    {
      "sku": "S27MUISH#VI#L",
      "opciones": {
       "Color": "VISON",
@@ -12887,7 +12880,6 @@
     {
      "sku": "S27BABEA#NA#L",
      "opciones": {
-      "Color": "NATURAL",
       "Talle": "L"
      },
      "precio": 165000.0,
@@ -12900,7 +12892,6 @@
     {
      "sku": "S27BABEA#NA#S",
      "opciones": {
-      "Color": "NATURAL",
       "Talle": "S"
      },
      "precio": 165000.0,
@@ -12913,7 +12904,6 @@
     {
      "sku": "S27BABEA#NA#XL",
      "opciones": {
-      "Color": "NATURAL",
       "Talle": "XL"
      },
      "precio": 165000.0,
@@ -12926,7 +12916,6 @@
     {
      "sku": "S27BABEA#SU#L",
      "opciones": {
-      "Color": "SUELA",
       "Talle": "L"
      },
      "precio": 165000.0,
@@ -12939,7 +12928,6 @@
     {
      "sku": "S27BABEA#SU#M",
      "opciones": {
-      "Color": "SUELA",
       "Talle": "M"
      },
      "precio": 165000.0,
@@ -12952,7 +12940,6 @@
     {
      "sku": "S27BABEA#SU#S",
      "opciones": {
-      "Color": "SUELA",
       "Talle": "S"
      },
      "precio": 165000.0,
@@ -12965,7 +12952,6 @@
     {
      "sku": "S27BABEA#SU#XL",
      "opciones": {
-      "Color": "SUELA",
       "Talle": "XL"
      },
      "precio": 165000.0,
@@ -13213,7 +13199,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 2,
+     "stock": 1,
      "url": "https://vesna.com.ar/productos/chaleco-dharma/?variant=1571427099"
     },
     {
@@ -17739,7 +17725,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 2,
+     "stock": 1,
      "url": "https://vesna.com.ar/productos/musculosa-jallu/?variant=1665712426"
     },
     {
@@ -18700,7 +18686,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 3,
+     "stock": 2,
      "url": "https://vesna.com.ar/productos/blusa-padma-1g0qe/?variant=1632349473"
     }
    ]
