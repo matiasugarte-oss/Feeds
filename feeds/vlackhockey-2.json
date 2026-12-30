@@ -1,7 +1,7 @@
 {
  "tienda": "Vlackhockey",
  "url": "https://www.vlackhockey.com.ar",
- "generado": "2026-12-30T06:38:23+00:00",
+ "generado": "2026-12-30T15:23:00+00:00",
  "total": 812,
  "productos": [
   {
@@ -3729,7 +3729,7 @@
     {
      "sku": "26F0906   10",
      "opciones": {
-      "Talle": "Negro"
+      "Color": "Negro"
      },
      "precio": 290000.0,
      "precio_anterior": null,
@@ -6310,7 +6310,7 @@
     {
      "sku": "46H5619   20",
      "opciones": {
-      "Color": "Azul marino"
+      "Talle": "Azul marino"
      },
      "precio": 11600.0,
      "precio_anterior": null,
@@ -6414,8 +6414,8 @@
     {
      "sku": "54A1701   32XS",
      "opciones": {
-      "Color": "XS",
-      "Talle": "Verde Claro"
+      "Talle": "XS",
+      "Color": "Verde Claro"
      },
      "precio": 42000.0,
      "precio_anterior": null,
@@ -6427,8 +6427,8 @@
     {
      "sku": "54A1701   32S",
      "opciones": {
-      "Color": "S",
-      "Talle": "Verde Claro"
+      "Talle": "S",
+      "Color": "Verde Claro"
      },
      "precio": 42000.0,
      "precio_anterior": null,
@@ -6440,8 +6440,8 @@
     {
      "sku": "54A1701   32M",
      "opciones": {
-      "Color": "M",
-      "Talle": "Verde Claro"
+      "Talle": "M",
+      "Color": "Verde Claro"
      },
      "precio": 42000.0,
      "precio_anterior": null,
@@ -6453,8 +6453,8 @@
     {
      "sku": "54A1701   32L",
      "opciones": {
-      "Color": "L",
-      "Talle": "Verde Claro"
+      "Talle": "L",
+      "Color": "Verde Claro"
      },
      "precio": 42000.0,
      "precio_anterior": null,
@@ -6869,7 +6869,8 @@
     {
      "sku": "61D1702   20XS",
      "opciones": {
-      "Color": "Azul"
+      "Color": "XS",
+      "Talle": "Azul"
      },
      "precio": 30100.0,
      "precio_anterior": null,
@@ -6881,7 +6882,8 @@
     {
      "sku": "61D1702   20S",
      "opciones": {
-      "Color": "Azul"
+      "Color": "S",
+      "Talle": "Azul"
      },
      "precio": 30100.0,
      "precio_anterior": null,
@@ -6893,7 +6895,8 @@
     {
      "sku": "61D1702   20M",
      "opciones": {
-      "Color": "Azul"
+      "Color": "M",
+      "Talle": "Azul"
      },
      "precio": 30100.0,
      "precio_anterior": null,
@@ -6905,7 +6908,8 @@
     {
      "sku": "61D1702   20L",
      "opciones": {
-      "Color": "Azul"
+      "Color": "L",
+      "Talle": "Azul"
      },
      "precio": 30100.0,
      "precio_anterior": null,
@@ -6917,7 +6921,8 @@
     {
      "sku": "61D1702   20XL",
      "opciones": {
-      "Color": "Azul"
+      "Color": "XL",
+      "Talle": "Azul"
      },
      "precio": 30100.0,
      "precio_anterior": null,
@@ -7061,7 +7066,6 @@
     {
      "sku": "53A0501   268",
      "opciones": {
-      "Talle": "8",
       "Color": "Petroleo"
      },
      "precio": 47250.0,
@@ -7074,7 +7078,6 @@
     {
      "sku": "53A0501   2610",
      "opciones": {
-      "Talle": "10",
       "Color": "Petroleo"
      },
      "precio": 47250.0,
@@ -7087,7 +7090,6 @@
     {
      "sku": "53A0501   2612",
      "opciones": {
-      "Talle": "12",
       "Color": "Petroleo"
      },
      "precio": 47250.0,
@@ -7100,7 +7102,6 @@
     {
      "sku": "53A0501   2614",
      "opciones": {
-      "Talle": "14",
       "Color": "Petroleo"
      },
      "precio": 47250.0,
@@ -7903,7 +7904,7 @@
     {
      "sku": "26F0902   20",
      "opciones": {
-      "Talle": "Azul"
+      "Color": "Azul"
      },
      "precio": 210000.0,
      "precio_anterior": null,
@@ -7943,7 +7944,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 2,
+     "stock": 1,
      "url": "https://www.vlackhockey.com.ar/productos/musculosa-cumin1/?variant=569192515"
     },
     {
@@ -8674,7 +8675,7 @@
      "precio_anterior": 175000.0,
      "disponible": true,
      "preorden": false,
-     "stock": 8,
+     "stock": 9,
      "url": "https://www.vlackhockey.com.ar/productos/botines-rh01-aqua/?variant=711032055"
     },
     {
@@ -9439,8 +9440,8 @@
     {
      "sku": "63C0601   208",
      "opciones": {
-      "Talle": "Azul",
-      "Color": "8"
+      "Color": "Azul",
+      "Talle": "8"
      },
      "precio": 44000.0,
      "precio_anterior": null,
@@ -9452,8 +9453,8 @@
     {
      "sku": "63C0601   2010",
      "opciones": {
-      "Talle": "Azul",
-      "Color": "10"
+      "Color": "Azul",
+      "Talle": "10"
      },
      "precio": 44000.0,
      "precio_anterior": null,
@@ -9465,8 +9466,8 @@
     {
      "sku": "63C0601   2012",
      "opciones": {
-      "Talle": "Azul",
-      "Color": "12"
+      "Color": "Azul",
+      "Talle": "12"
      },
      "precio": 44000.0,
      "precio_anterior": null,
@@ -9478,8 +9479,8 @@
     {
      "sku": "63C0601   2014",
      "opciones": {
-      "Talle": "Azul",
-      "Color": "14"
+      "Color": "Azul",
+      "Talle": "14"
      },
      "precio": 44000.0,
      "precio_anterior": null,
@@ -9813,8 +9814,8 @@
     {
      "sku": "61B2600   10XS",
      "opciones": {
-      "Color": "Negro",
-      "Talle": "XS"
+      "Talle": "Negro",
+      "Color": "XS"
      },
      "precio": 26800.0,
      "precio_anterior": null,
@@ -9826,8 +9827,8 @@
     {
      "sku": "61B2600   10S",
      "opciones": {
-      "Color": "Negro",
-      "Talle": "S"
+      "Talle": "Negro",
+      "Color": "S"
      },
      "precio": 26800.0,
      "precio_anterior": null,
@@ -9839,8 +9840,8 @@
     {
      "sku": "61B2600   10M",
      "opciones": {
-      "Color": "Negro",
-      "Talle": "M"
+      "Talle": "Negro",
+      "Color": "M"
      },
      "precio": 26800.0,
      "precio_anterior": null,
@@ -9852,8 +9853,8 @@
     {
      "sku": "61B2600   10L",
      "opciones": {
-      "Color": "Negro",
-      "Talle": "L"
+      "Talle": "Negro",
+      "Color": "L"
      },
      "precio": 26800.0,
      "precio_anterior": null,
@@ -10316,8 +10317,8 @@
     {
      "sku": "51E1702   SR10",
      "opciones": {
-      "Talle": "10",
-      "Color": "Salmon Rosado"
+      "Color": "10",
+      "Talle": "Salmon Rosado"
      },
      "precio": 24100.0,
      "precio_anterior": null,
@@ -10329,8 +10330,8 @@
     {
      "sku": "51E1702   SR12",
      "opciones": {
-      "Talle": "12",
-      "Color": "Salmon Rosado"
+      "Color": "12",
+      "Talle": "Salmon Rosado"
      },
      "precio": 24100.0,
      "precio_anterior": null,
@@ -10342,8 +10343,8 @@
     {
      "sku": "51E1702   SR14",
      "opciones": {
-      "Talle": "14",
-      "Color": "Salmon Rosado"
+      "Color": "14",
+      "Talle": "Salmon Rosado"
      },
      "precio": 24100.0,
      "precio_anterior": null,
@@ -10376,7 +10377,6 @@
     {
      "sku": "62C0200   2AXS",
      "opciones": {
-      "Talle": "XS",
       "Color": "Azul Noche"
      },
      "precio": 77500.0,
@@ -10389,7 +10389,6 @@
     {
      "sku": "62C0200   2AS",
      "opciones": {
-      "Talle": "S",
       "Color": "Azul Noche"
      },
      "precio": 77500.0,
@@ -10402,7 +10401,6 @@
     {
      "sku": "62C0200   2AM",
      "opciones": {
-      "Talle": "M",
       "Color": "Azul Noche"
      },
      "precio": 77500.0,
@@ -10415,7 +10413,6 @@
     {
      "sku": "62C0200   2AL",
      "opciones": {
-      "Talle": "L",
       "Color": "Azul Noche"
      },
      "precio": 77500.0,
@@ -10428,7 +10425,6 @@
     {
      "sku": "62C0200   2AXL",
      "opciones": {
-      "Talle": "XL",
       "Color": "Azul Noche"
      },
      "precio": 77500.0,
@@ -10441,7 +10437,6 @@
     {
      "sku": "62C0200   2AXXL",
      "opciones": {
-      "Talle": "XXL",
       "Color": "Azul Noche"
      },
      "precio": 77500.0,
@@ -11153,7 +11148,7 @@
     {
      "sku": "76H5610   FR",
      "opciones": {
-      "Talle": "Frutilla"
+      "Color": "Frutilla"
      },
      "precio": 16000.0,
      "precio_anterior": null,
@@ -11756,7 +11751,7 @@
     {
      "sku": "46H5604   30",
      "opciones": {
-      "Talle": "Verde"
+      "Color": "Verde"
      },
      "precio": 25000.0,
      "precio_anterior": null,
@@ -11888,8 +11883,8 @@
     {
      "sku": "64C0402   08S",
      "opciones": {
-      "Color": "S",
-      "Talle": "Crudo"
+      "Talle": "S",
+      "Color": "Crudo"
      },
      "precio": 89500.0,
      "precio_anterior": null,
@@ -11901,8 +11896,8 @@
     {
      "sku": "64C0402   08M",
      "opciones": {
-      "Color": "M",
-      "Talle": "Crudo"
+      "Talle": "M",
+      "Color": "Crudo"
      },
      "precio": 89500.0,
      "precio_anterior": null,
@@ -11914,8 +11909,8 @@
     {
      "sku": "64C0402   08L",
      "opciones": {
-      "Color": "L",
-      "Talle": "Crudo"
+      "Talle": "L",
+      "Color": "Crudo"
      },
      "precio": 89500.0,
      "precio_anterior": null,
@@ -11927,8 +11922,8 @@
     {
      "sku": "64C0402   08XL",
      "opciones": {
-      "Color": "XL",
-      "Talle": "Crudo"
+      "Talle": "XL",
+      "Color": "Crudo"
      },
      "precio": 89500.0,
      "precio_anterior": null,
@@ -12046,7 +12041,7 @@
     {
      "sku": "64C0500   30S",
      "opciones": {
-      "Talle": "S"
+      "Color": "S"
      },
      "precio": 78100.0,
      "precio_anterior": null,
@@ -12058,7 +12053,7 @@
     {
      "sku": "64C0500   30M",
      "opciones": {
-      "Talle": "M"
+      "Color": "M"
      },
      "precio": 78100.0,
      "precio_anterior": null,
@@ -12070,7 +12065,7 @@
     {
      "sku": "64C0500   30L",
      "opciones": {
-      "Talle": "L"
+      "Color": "L"
      },
      "precio": 78100.0,
      "precio_anterior": null,
@@ -12082,7 +12077,7 @@
     {
      "sku": "64C0500   30XL",
      "opciones": {
-      "Talle": "XL"
+      "Color": "XL"
      },
      "precio": 78100.0,
      "precio_anterior": null,
@@ -13067,8 +13062,8 @@
     {
      "sku": "26A0906   10",
      "opciones": {
-      "Color": "Negro",
-      "Talle": "Único"
+      "Talle": "Negro",
+      "Color": "Único"
      },
      "precio": 65000.0,
      "precio_anterior": null,
@@ -13906,7 +13901,7 @@
      "precio_anterior": 275000.0,
      "disponible": true,
      "preorden": false,
-     "stock": 2,
+     "stock": 5,
      "url": "https://www.vlackhockey.com.ar/productos/funda-hockey-classic-rhino1/"
     }
    ]
@@ -14328,8 +14323,8 @@
     {
      "sku": "63D0703   278",
      "opciones": {
-      "Talle": "8",
-      "Color": "Turquesa"
+      "Color": "8",
+      "Talle": "Turquesa"
      },
      "precio": 21600.0,
      "precio_anterior": null,
@@ -14341,8 +14336,8 @@
     {
      "sku": "63D0703   2710",
      "opciones": {
-      "Talle": "10",
-      "Color": "Turquesa"
+      "Color": "10",
+      "Talle": "Turquesa"
      },
      "precio": 21600.0,
      "precio_anterior": null,
@@ -14354,8 +14349,8 @@
     {
      "sku": "63D0703   2712",
      "opciones": {
-      "Talle": "12",
-      "Color": "Turquesa"
+      "Color": "12",
+      "Talle": "Turquesa"
      },
      "precio": 21600.0,
      "precio_anterior": null,
@@ -14367,8 +14362,8 @@
     {
      "sku": "63D0703   2714",
      "opciones": {
-      "Talle": "14",
-      "Color": "Turquesa"
+      "Color": "14",
+      "Talle": "Turquesa"
      },
      "precio": 21600.0,
      "precio_anterior": null,
@@ -14401,8 +14396,8 @@
     {
      "sku": "71E0701   55XS",
      "opciones": {
-      "Talle": "XS",
-      "Color": "Naranja"
+      "Color": "XS",
+      "Talle": "Naranja"
      },
      "precio": 26000.0,
      "precio_anterior": null,
@@ -14414,8 +14409,8 @@
     {
      "sku": "71E0701   55S",
      "opciones": {
-      "Talle": "S",
-      "Color": "Naranja"
+      "Color": "S",
+      "Talle": "Naranja"
      },
      "precio": 26000.0,
      "precio_anterior": null,
@@ -14427,8 +14422,8 @@
     {
      "sku": "71E0701   55M",
      "opciones": {
-      "Talle": "M",
-      "Color": "Naranja"
+      "Color": "M",
+      "Talle": "Naranja"
      },
      "precio": 26000.0,
      "precio_anterior": null,
@@ -14440,8 +14435,8 @@
     {
      "sku": "71E0701   55L",
      "opciones": {
-      "Talle": "L",
-      "Color": "Naranja"
+      "Color": "L",
+      "Talle": "Naranja"
      },
      "precio": 26000.0,
      "precio_anterior": null,
@@ -15331,8 +15326,8 @@
     {
      "sku": "71A1703   49XS",
      "opciones": {
-      "Talle": "XS",
-      "Color": "Fucsia"
+      "Color": "XS",
+      "Talle": "Fucsia"
      },
      "precio": 30000.0,
      "precio_anterior": null,
@@ -15344,8 +15339,8 @@
     {
      "sku": "71A1703   49S",
      "opciones": {
-      "Talle": "S",
-      "Color": "Fucsia"
+      "Color": "S",
+      "Talle": "Fucsia"
      },
      "precio": 30000.0,
      "precio_anterior": null,
@@ -15357,8 +15352,8 @@
     {
      "sku": "71A1703   49M",
      "opciones": {
-      "Talle": "M",
-      "Color": "Fucsia"
+      "Color": "M",
+      "Talle": "Fucsia"
      },
      "precio": 30000.0,
      "precio_anterior": null,
@@ -15370,8 +15365,8 @@
     {
      "sku": "71A1703   49L",
      "opciones": {
-      "Talle": "L",
-      "Color": "Fucsia"
+      "Color": "L",
+      "Talle": "Fucsia"
      },
      "precio": 30000.0,
      "precio_anterior": null,
@@ -15533,7 +15528,7 @@
     {
      "sku": "46H5604   49",
      "opciones": {
-      "Talle": "Fucsia"
+      "Color": "Fucsia"
      },
      "precio": 25000.0,
      "precio_anterior": null,
@@ -16139,8 +16134,8 @@
     {
      "sku": "26P0916   3A36",
      "opciones": {
-      "Talle": "Aqua",
-      "Color": "36\""
+      "Color": "Aqua",
+      "Talle": "36\""
      },
      "precio": 225000.0,
      "precio_anterior": null,
@@ -16152,8 +16147,8 @@
     {
      "sku": "26P0916   3A37",
      "opciones": {
-      "Talle": "Aqua",
-      "Color": "37\""
+      "Color": "Aqua",
+      "Talle": "37\""
      },
      "precio": 225000.0,
      "precio_anterior": null,
@@ -16165,8 +16160,8 @@
     {
      "sku": "26P0916   3A375",
      "opciones": {
-      "Talle": "Aqua",
-      "Color": "37.5\""
+      "Color": "Aqua",
+      "Talle": "37.5\""
      },
      "precio": 225000.0,
      "precio_anterior": null,
@@ -18183,8 +18178,8 @@
     {
      "sku": "26P0905   69375",
      "opciones": {
-      "Talle": "Bordó",
-      "Color": "37.5\""
+      "Color": "Bordó",
+      "Talle": "37.5\""
      },
      "precio": 475000.0,
      "precio_anterior": null,
@@ -18217,8 +18212,8 @@
     {
      "sku": "26H5674   50SR",
      "opciones": {
-      "Talle": "Amarillo",
-      "Color": "SR"
+      "Color": "Amarillo",
+      "Talle": "SR"
      },
      "precio": 6000.0,
      "precio_anterior": null,
@@ -18230,8 +18225,8 @@
     {
      "sku": "26H5674   50JR",
      "opciones": {
-      "Talle": "Amarillo",
-      "Color": "JR"
+      "Color": "Amarillo",
+      "Talle": "JR"
      },
      "precio": 6000.0,
      "precio_anterior": null,
@@ -18413,8 +18408,8 @@
     {
      "sku": "61E0701   49XXS",
      "opciones": {
-      "Talle": "Fucsia",
-      "Color": "XXS"
+      "Color": "Fucsia",
+      "Talle": "XXS"
      },
      "precio": 20300.0,
      "precio_anterior": null,
@@ -18426,8 +18421,8 @@
     {
      "sku": "61E0701   49XS",
      "opciones": {
-      "Talle": "Fucsia",
-      "Color": "XS"
+      "Color": "Fucsia",
+      "Talle": "XS"
      },
      "precio": 20300.0,
      "precio_anterior": null,
@@ -18439,8 +18434,8 @@
     {
      "sku": "61E0701   49S",
      "opciones": {
-      "Talle": "Fucsia",
-      "Color": "S"
+      "Color": "Fucsia",
+      "Talle": "S"
      },
      "precio": 20300.0,
      "precio_anterior": null,
@@ -18452,8 +18447,8 @@
     {
      "sku": "61E0701   49M",
      "opciones": {
-      "Talle": "Fucsia",
-      "Color": "M"
+      "Color": "Fucsia",
+      "Talle": "M"
      },
      "precio": 20300.0,
      "precio_anterior": null,
@@ -18465,8 +18460,8 @@
     {
      "sku": "61E0701   49L",
      "opciones": {
-      "Talle": "Fucsia",
-      "Color": "L"
+      "Color": "Fucsia",
+      "Talle": "L"
      },
      "precio": 20300.0,
      "precio_anterior": null,
@@ -20734,6 +20729,7 @@
     {
      "sku": "42D0301   10XS",
      "opciones": {
+      "Talle": "Negro",
       "Color": "XS"
      },
      "precio": 31050.0,
@@ -20746,6 +20742,7 @@
     {
      "sku": "42D0301   10S",
      "opciones": {
+      "Talle": "Negro",
       "Color": "S"
      },
      "precio": 31050.0,
@@ -20758,6 +20755,7 @@
     {
      "sku": "42D0301   10M",
      "opciones": {
+      "Talle": "Negro",
       "Color": "M"
      },
      "precio": 31050.0,
@@ -20770,6 +20768,7 @@
     {
      "sku": "42D0301   10L",
      "opciones": {
+      "Talle": "Negro",
       "Color": "L"
      },
      "precio": 31050.0,
@@ -20782,6 +20781,7 @@
     {
      "sku": "42D0301   10XL",
      "opciones": {
+      "Talle": "Negro",
       "Color": "XL"
      },
      "precio": 31050.0,
@@ -20794,6 +20794,7 @@
     {
      "sku": "42D0301   10XXL",
      "opciones": {
+      "Talle": "Negro",
       "Color": "XXL"
      },
      "precio": 31050.0,
@@ -21053,8 +21054,8 @@
     {
      "sku": "71E0701   3AXS",
      "opciones": {
-      "Talle": "XS",
-      "Color": "Verde esmeralda"
+      "Color": "XS",
+      "Talle": "Verde esmeralda"
      },
      "precio": 26000.0,
      "precio_anterior": null,
@@ -21066,8 +21067,8 @@
     {
      "sku": "71E0701   3AS",
      "opciones": {
-      "Talle": "S",
-      "Color": "Verde esmeralda"
+      "Color": "S",
+      "Talle": "Verde esmeralda"
      },
      "precio": 26000.0,
      "precio_anterior": null,
@@ -21079,8 +21080,8 @@
     {
      "sku": "71E0701   3AM",
      "opciones": {
-      "Talle": "M",
-      "Color": "Verde esmeralda"
+      "Color": "M",
+      "Talle": "Verde esmeralda"
      },
      "precio": 26000.0,
      "precio_anterior": null,
@@ -21092,8 +21093,8 @@
     {
      "sku": "71E0701   3AL",
      "opciones": {
-      "Talle": "L",
-      "Color": "Verde esmeralda"
+      "Color": "L",
+      "Talle": "Verde esmeralda"
      },
      "precio": 26000.0,
      "precio_anterior": null,
@@ -22134,7 +22135,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 5,
+     "stock": 4,
      "url": "https://www.vlackhockey.com.ar/productos/pollera-pilmay-ninas1/?variant=458602195"
     },
     {
@@ -22259,7 +22260,7 @@
     {
      "sku": "64F1600   AQ",
      "opciones": {
-      "Talle": "Aqua"
+      "Color": "Aqua"
      },
      "precio": 12100.0,
      "precio_anterior": null,
@@ -23626,7 +23627,7 @@
     {
      "sku": "46H6400   56",
      "opciones": {
-      "Color": "Amarillo"
+      "Talle": "Amarillo"
      },
      "precio": 5000.0,
      "precio_anterior": null,
@@ -24573,8 +24574,8 @@
     {
      "sku": "13B1703   494",
      "opciones": {
-      "Color": "4",
-      "Talle": "Fucsia"
+      "Talle": "4",
+      "Color": "Fucsia"
      },
      "precio": 35500.0,
      "precio_anterior": null,
@@ -24586,8 +24587,8 @@
     {
      "sku": "13B1703   496",
      "opciones": {
-      "Color": "6",
-      "Talle": "Fucsia"
+      "Talle": "6",
+      "Color": "Fucsia"
      },
      "precio": 35500.0,
      "precio_anterior": null,
@@ -24599,8 +24600,8 @@
     {
      "sku": "13B1703   498",
      "opciones": {
-      "Color": "8",
-      "Talle": "Fucsia"
+      "Talle": "8",
+      "Color": "Fucsia"
      },
      "precio": 35500.0,
      "precio_anterior": null,
@@ -24612,8 +24613,8 @@
     {
      "sku": "13B1703   4910",
      "opciones": {
-      "Color": "10",
-      "Talle": "Fucsia"
+      "Talle": "10",
+      "Color": "Fucsia"
      },
      "precio": 35500.0,
      "precio_anterior": null,
@@ -24625,8 +24626,8 @@
     {
      "sku": "13B1703   4914",
      "opciones": {
-      "Color": "14",
-      "Talle": "Fucsia"
+      "Talle": "14",
+      "Color": "Fucsia"
      },
      "precio": 35500.0,
      "precio_anterior": null,
@@ -24638,8 +24639,8 @@
     {
      "sku": "13B1703   4912",
      "opciones": {
-      "Color": "12",
-      "Talle": "Fucsia"
+      "Talle": "12",
+      "Color": "Fucsia"
      },
      "precio": 35500.0,
      "precio_anterior": null,
@@ -25342,8 +25343,8 @@
     {
      "sku": "63A1701   216",
      "opciones": {
-      "Color": "6",
-      "Talle": "Azul marino"
+      "Talle": "6",
+      "Color": "Azul marino"
      },
      "precio": 28500.0,
      "precio_anterior": null,
@@ -25355,8 +25356,8 @@
     {
      "sku": "63A1701   218",
      "opciones": {
-      "Color": "8",
-      "Talle": "Azul marino"
+      "Talle": "8",
+      "Color": "Azul marino"
      },
      "precio": 28500.0,
      "precio_anterior": null,
@@ -25368,8 +25369,8 @@
     {
      "sku": "63A1701   2110",
      "opciones": {
-      "Color": "10",
-      "Talle": "Azul marino"
+      "Talle": "10",
+      "Color": "Azul marino"
      },
      "precio": 28500.0,
      "precio_anterior": null,
@@ -25381,8 +25382,8 @@
     {
      "sku": "63A1701   2112",
      "opciones": {
-      "Color": "12",
-      "Talle": "Azul marino"
+      "Talle": "12",
+      "Color": "Azul marino"
      },
      "precio": 28500.0,
      "precio_anterior": null,
@@ -25394,8 +25395,8 @@
     {
      "sku": "63A1701   2114",
      "opciones": {
-      "Color": "14",
-      "Talle": "Azul marino"
+      "Talle": "14",
+      "Color": "Azul marino"
      },
      "precio": 28500.0,
      "precio_anterior": null,
@@ -25928,8 +25929,8 @@
     {
      "sku": "53C0200   206",
      "opciones": {
-      "Color": "6",
-      "Talle": "Azul"
+      "Talle": "6",
+      "Color": "Azul"
      },
      "precio": 31000.0,
      "precio_anterior": 44000.0,
@@ -25941,8 +25942,8 @@
     {
      "sku": "53C0200   208",
      "opciones": {
-      "Color": "8",
-      "Talle": "Azul"
+      "Talle": "8",
+      "Color": "Azul"
      },
      "precio": 31000.0,
      "precio_anterior": 44000.0,
@@ -25954,8 +25955,8 @@
     {
      "sku": "53C0200   2010",
      "opciones": {
-      "Color": "10",
-      "Talle": "Azul"
+      "Talle": "10",
+      "Color": "Azul"
      },
      "precio": 31000.0,
      "precio_anterior": 44000.0,
@@ -25967,8 +25968,8 @@
     {
      "sku": "53C0200   2012",
      "opciones": {
-      "Color": "12",
-      "Talle": "Azul"
+      "Talle": "12",
+      "Color": "Azul"
      },
      "precio": 31000.0,
      "precio_anterior": 44000.0,
@@ -25980,8 +25981,8 @@
     {
      "sku": "53C0200   2014",
      "opciones": {
-      "Color": "14",
-      "Talle": "Azul"
+      "Talle": "14",
+      "Color": "Azul"
      },
      "precio": 31000.0,
      "precio_anterior": 44000.0,
@@ -26561,7 +26562,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 6,
+     "stock": 5,
      "url": "https://www.vlackhockey.com.ar/productos/botines-rh01-20261/?variant=1449432334"
     },
     {
@@ -26795,8 +26796,8 @@
     {
      "sku": "63B1202   218",
      "opciones": {
-      "Talle": "8",
-      "Color": "Azul"
+      "Color": "8",
+      "Talle": "Azul"
      },
      "precio": 36500.0,
      "precio_anterior": null,
@@ -26808,8 +26809,8 @@
     {
      "sku": "63B1202   2110",
      "opciones": {
-      "Talle": "10",
-      "Color": "Azul"
+      "Color": "10",
+      "Talle": "Azul"
      },
      "precio": 36500.0,
      "precio_anterior": null,
@@ -26821,8 +26822,8 @@
     {
      "sku": "63B1202   2112",
      "opciones": {
-      "Talle": "12",
-      "Color": "Azul"
+      "Color": "12",
+      "Talle": "Azul"
      },
      "precio": 36500.0,
      "precio_anterior": null,
@@ -26834,8 +26835,8 @@
     {
      "sku": "63B1202   2114",
      "opciones": {
-      "Talle": "14",
-      "Color": "Azul"
+      "Color": "14",
+      "Talle": "Azul"
      },
      "precio": 36500.0,
      "precio_anterior": null,
@@ -26847,8 +26848,8 @@
     {
      "sku": "63B1202   2116",
      "opciones": {
-      "Talle": "16",
-      "Color": "Azul"
+      "Color": "16",
+      "Talle": "Azul"
      },
      "precio": 36500.0,
      "precio_anterior": null,
@@ -27829,7 +27830,7 @@
     {
      "sku": "54F1701   47",
      "opciones": {
-      "Talle": "Coral"
+      "Color": "Coral"
      },
      "precio": 8050.0,
      "precio_anterior": null,
@@ -27862,8 +27863,8 @@
     {
      "sku": "14A0901   4CXS",
      "opciones": {
-      "Talle": "Coral flúo",
-      "Color": "XS"
+      "Color": "Coral flúo",
+      "Talle": "XS"
      },
      "precio": 27150.0,
      "precio_anterior": null,
@@ -27875,8 +27876,8 @@
     {
      "sku": "14A0901   4CS",
      "opciones": {
-      "Talle": "Coral flúo",
-      "Color": "S"
+      "Color": "Coral flúo",
+      "Talle": "S"
      },
      "precio": 27150.0,
      "precio_anterior": null,
@@ -27888,8 +27889,8 @@
     {
      "sku": "14A0901   4CM",
      "opciones": {
-      "Talle": "Coral flúo",
-      "Color": "M"
+      "Color": "Coral flúo",
+      "Talle": "M"
      },
      "precio": 27150.0,
      "precio_anterior": null,
@@ -27901,8 +27902,8 @@
     {
      "sku": "14A0901   4CL",
      "opciones": {
-      "Talle": "Coral flúo",
-      "Color": "L"
+      "Color": "Coral flúo",
+      "Talle": "L"
      },
      "precio": 27150.0,
      "precio_anterior": null,
@@ -28410,8 +28411,8 @@
     {
      "sku": "61B1202   01XS",
      "opciones": {
-      "Color": "Blanco",
-      "Talle": "XS"
+      "Talle": "Blanco",
+      "Color": "XS"
      },
      "precio": 42000.0,
      "precio_anterior": null,
@@ -28423,8 +28424,8 @@
     {
      "sku": "61B1202   01S",
      "opciones": {
-      "Color": "Blanco",
-      "Talle": "S"
+      "Talle": "Blanco",
+      "Color": "S"
      },
      "precio": 42000.0,
      "precio_anterior": null,
@@ -28436,8 +28437,8 @@
     {
      "sku": "61B1202   01M",
      "opciones": {
-      "Color": "Blanco",
-      "Talle": "M"
+      "Talle": "Blanco",
+      "Color": "M"
      },
      "precio": 42000.0,
      "precio_anterior": null,
@@ -28449,8 +28450,8 @@
     {
      "sku": "61B1202   01L",
      "opciones": {
-      "Color": "Blanco",
-      "Talle": "L"
+      "Talle": "Blanco",
+      "Color": "L"
      },
      "precio": 42000.0,
      "precio_anterior": null,
@@ -28462,8 +28463,8 @@
     {
      "sku": "61B1202   01XL",
      "opciones": {
-      "Color": "Blanco",
-      "Talle": "XL"
+      "Talle": "Blanco",
+      "Color": "XL"
      },
      "precio": 42000.0,
      "precio_anterior": null,
@@ -28475,8 +28476,8 @@
     {
      "sku": "61B1202   01XXL",
      "opciones": {
-      "Color": "Blanco",
-      "Talle": "XXL"
+      "Talle": "Blanco",
+      "Color": "XXL"
      },
      "precio": 42000.0,
      "precio_anterior": null,
@@ -29755,8 +29756,8 @@
     {
      "sku": "51D1700   10XS",
      "opciones": {
-      "Talle": "XS",
-      "Color": "Negro"
+      "Color": "XS",
+      "Talle": "Negro"
      },
      "precio": 27150.0,
      "precio_anterior": null,
@@ -29768,8 +29769,8 @@
     {
      "sku": "51D1700   10S",
      "opciones": {
-      "Talle": "S",
-      "Color": "Negro"
+      "Color": "S",
+      "Talle": "Negro"
      },
      "precio": 27150.0,
      "precio_anterior": null,
@@ -29781,8 +29782,8 @@
     {
      "sku": "51D1700   10M",
      "opciones": {
-      "Talle": "M",
-      "Color": "Negro"
+      "Color": "M",
+      "Talle": "Negro"
      },
      "precio": 27150.0,
      "precio_anterior": null,
@@ -29794,8 +29795,8 @@
     {
      "sku": "51D1700   10L",
      "opciones": {
-      "Talle": "L",
-      "Color": "Negro"
+      "Color": "L",
+      "Talle": "Negro"
      },
      "precio": 27150.0,
      "precio_anterior": null,
@@ -29807,8 +29808,8 @@
     {
      "sku": "51D1700   10XL",
      "opciones": {
-      "Talle": "XL",
-      "Color": "Negro"
+      "Color": "XL",
+      "Talle": "Negro"
      },
      "precio": 27150.0,
      "precio_anterior": null,
@@ -30622,7 +30623,7 @@
     {
      "sku": "46H5619   AQ",
      "opciones": {
-      "Talle": "Aqua"
+      "Color": "Aqua"
      },
      "precio": 11600.0,
      "precio_anterior": null,
@@ -30745,7 +30746,7 @@
     {
      "sku": "24F5405   95",
      "opciones": {
-      "Talle": "Arena"
+      "Color": "Arena"
      },
      "precio": 210000.0,
      "precio_anterior": null,
@@ -30783,7 +30784,8 @@
     {
      "sku": "26P0906   70375",
      "opciones": {
-      "Color": "37.5\""
+      "Color": "Violeta",
+      "Talle": "37.5\""
      },
      "precio": 410000.0,
      "precio_anterior": null,
@@ -30819,8 +30821,8 @@
     {
      "sku": "26A1500   50M",
      "opciones": {
-      "Talle": "Amarillo",
-      "Color": "M"
+      "Color": "Amarillo",
+      "Talle": "M"
      },
      "precio": 49000.0,
      "precio_anterior": null,
@@ -31338,8 +31340,8 @@
     {
      "sku": "62C0200   60XS",
      "opciones": {
-      "Talle": "XS",
-      "Color": "Caramelo"
+      "Color": "XS",
+      "Talle": "Caramelo"
      },
      "precio": 77500.0,
      "precio_anterior": null,
@@ -31351,8 +31353,8 @@
     {
      "sku": "62C0200   60S",
      "opciones": {
-      "Talle": "S",
-      "Color": "Caramelo"
+      "Color": "S",
+      "Talle": "Caramelo"
      },
      "precio": 77500.0,
      "precio_anterior": null,
@@ -31364,8 +31366,8 @@
     {
      "sku": "62C0200   60M",
      "opciones": {
-      "Talle": "M",
-      "Color": "Caramelo"
+      "Color": "M",
+      "Talle": "Caramelo"
      },
      "precio": 77500.0,
      "precio_anterior": null,
@@ -31377,8 +31379,8 @@
     {
      "sku": "62C0200   60L",
      "opciones": {
-      "Talle": "L",
-      "Color": "Caramelo"
+      "Color": "L",
+      "Talle": "Caramelo"
      },
      "precio": 77500.0,
      "precio_anterior": null,
@@ -31390,8 +31392,8 @@
     {
      "sku": "62C0200   60XL",
      "opciones": {
-      "Talle": "XL",
-      "Color": "Caramelo"
+      "Color": "XL",
+      "Talle": "Caramelo"
      },
      "precio": 77500.0,
      "precio_anterior": null,
@@ -31403,8 +31405,8 @@
     {
      "sku": "62C0200   60XXL",
      "opciones": {
-      "Talle": "XXL",
-      "Color": "Caramelo"
+      "Color": "XXL",
+      "Talle": "Caramelo"
      },
      "precio": 77500.0,
      "precio_anterior": null,
@@ -31887,8 +31889,8 @@
     {
      "sku": "16F1901   23",
      "opciones": {
-      "Color": "Celeste",
-      "Talle": "T. unico"
+      "Talle": "Celeste",
+      "Color": "T. unico"
      },
      "precio": 4400.0,
      "precio_anterior": null,
@@ -33174,7 +33176,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 12,
+     "stock": 11,
      "url": "https://www.vlackhockey.com.ar/productos/funda-hockey-classic-rhino-20263/"
     }
    ]
@@ -34478,6 +34480,7 @@
     {
      "sku": "46H5605   AQXXS",
      "opciones": {
+      "Talle": "Aqua",
       "Color": "2XS"
      },
      "precio": 50000.0,
@@ -34490,6 +34493,7 @@
     {
      "sku": "46H5605   AQXS",
      "opciones": {
+      "Talle": "Aqua",
       "Color": "XS"
      },
      "precio": 50000.0,
@@ -34502,6 +34506,7 @@
     {
      "sku": "46H5605   AQS",
      "opciones": {
+      "Talle": "Aqua",
       "Color": "S"
      },
      "precio": 50000.0,
@@ -34514,6 +34519,7 @@
     {
      "sku": "46H5605   AQM",
      "opciones": {
+      "Talle": "Aqua",
       "Color": "M"
      },
      "precio": 50000.0,
@@ -35947,8 +35953,8 @@
     {
      "sku": "63A0400   108",
      "opciones": {
-      "Color": "8",
-      "Talle": "Negro"
+      "Talle": "8",
+      "Color": "Negro"
      },
      "precio": 47500.0,
      "precio_anterior": null,
@@ -35960,8 +35966,8 @@
     {
      "sku": "63A0400   1010",
      "opciones": {
-      "Color": "10",
-      "Talle": "Negro"
+      "Talle": "10",
+      "Color": "Negro"
      },
      "precio": 47500.0,
      "precio_anterior": null,
@@ -35973,8 +35979,8 @@
     {
      "sku": "63A0400   1012",
      "opciones": {
-      "Color": "12",
-      "Talle": "Negro"
+      "Talle": "12",
+      "Color": "Negro"
      },
      "precio": 47500.0,
      "precio_anterior": null,
@@ -35986,8 +35992,8 @@
     {
      "sku": "63A0400   1014",
      "opciones": {
-      "Color": "14",
-      "Talle": "Negro"
+      "Talle": "14",
+      "Color": "Negro"
      },
      "precio": 47500.0,
      "precio_anterior": null,
@@ -37561,7 +37567,7 @@
     {
      "sku": "46H6400   55",
      "opciones": {
-      "Color": "Naranja"
+      "Talle": "Naranja"
      },
      "precio": 5000.0,
      "precio_anterior": null,
@@ -39020,7 +39026,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 8,
+     "stock": 2,
      "url": "https://www.vlackhockey.com.ar/productos/kifaru-05-95-20263/?variant=1633672096"
     }
    ]
@@ -41569,8 +41575,8 @@
     {
      "sku": "63D1702   106",
      "opciones": {
-      "Talle": "6",
-      "Color": "Negro"
+      "Color": "6",
+      "Talle": "Negro"
      },
      "precio": 25700.0,
      "precio_anterior": null,
@@ -41582,8 +41588,8 @@
     {
      "sku": "63D1702   108",
      "opciones": {
-      "Talle": "8",
-      "Color": "Negro"
+      "Color": "8",
+      "Talle": "Negro"
      },
      "precio": 25700.0,
      "precio_anterior": null,
@@ -41595,8 +41601,8 @@
     {
      "sku": "63D1702   1010",
      "opciones": {
-      "Talle": "10",
-      "Color": "Negro"
+      "Color": "10",
+      "Talle": "Negro"
      },
      "precio": 25700.0,
      "precio_anterior": null,
@@ -41608,8 +41614,8 @@
     {
      "sku": "63D1702   1012",
      "opciones": {
-      "Talle": "12",
-      "Color": "Negro"
+      "Color": "12",
+      "Talle": "Negro"
      },
      "precio": 25700.0,
      "precio_anterior": null,
@@ -41621,8 +41627,8 @@
     {
      "sku": "63D1702   1014",
      "opciones": {
-      "Talle": "14",
-      "Color": "Negro"
+      "Color": "14",
+      "Talle": "Negro"
      },
      "precio": 25700.0,
      "precio_anterior": null,
@@ -41840,7 +41846,6 @@
     {
      "sku": "52D0700   38XS",
      "opciones": {
-      "Talle": "XS",
       "Color": "Menta"
      },
      "precio": 23500.0,
@@ -41853,7 +41858,6 @@
     {
      "sku": "52D0700   38S",
      "opciones": {
-      "Talle": "S",
       "Color": "Menta"
      },
      "precio": 23500.0,
@@ -41866,7 +41870,6 @@
     {
      "sku": "52D0700   38M",
      "opciones": {
-      "Talle": "M",
       "Color": "Menta"
      },
      "precio": 23500.0,
@@ -41879,7 +41882,6 @@
     {
      "sku": "52D0700   38L",
      "opciones": {
-      "Talle": "L",
       "Color": "Menta"
      },
      "precio": 23500.0,
@@ -41892,7 +41894,6 @@
     {
      "sku": "52D0700   38XL",
      "opciones": {
-      "Talle": "XL",
       "Color": "Menta"
      },
      "precio": 23500.0,
@@ -41905,7 +41906,6 @@
     {
      "sku": "52D0700   38XXL",
      "opciones": {
-      "Talle": "XXL",
       "Color": "Menta"
      },
      "precio": 23500.0,
@@ -42801,7 +42801,8 @@
     {
      "sku": "41A1702   230",
      "opciones": {
-      "Color": "Celeste"
+      "Color": "T0",
+      "Talle": "Celeste"
      },
      "precio": 31450.0,
      "precio_anterior": null,
@@ -42813,7 +42814,8 @@
     {
      "sku": "41A1702   231",
      "opciones": {
-      "Color": "Celeste"
+      "Color": "T1",
+      "Talle": "Celeste"
      },
      "precio": 31450.0,
      "precio_anterior": null,
@@ -42825,7 +42827,8 @@
     {
      "sku": "41A1702   232",
      "opciones": {
-      "Color": "Celeste"
+      "Color": "T2",
+      "Talle": "Celeste"
      },
      "precio": 31450.0,
      "precio_anterior": null,
@@ -42837,7 +42840,8 @@
     {
      "sku": "41A1702   233",
      "opciones": {
-      "Color": "Celeste"
+      "Color": "T3",
+      "Talle": "Celeste"
      },
      "precio": 31450.0,
      "precio_anterior": null,
@@ -42849,7 +42853,8 @@
     {
      "sku": "41A1702   234",
      "opciones": {
-      "Color": "Celeste"
+      "Color": "T4",
+      "Talle": "Celeste"
      },
      "precio": 31450.0,
      "precio_anterior": null,
@@ -43980,7 +43985,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 4,
+     "stock": 1,
      "url": "https://www.vlackhockey.com.ar/productos/wooly-classic-95-05-2026/"
     }
    ]
@@ -45256,7 +45261,8 @@
     {
      "sku": "51E1701   3812",
      "opciones": {
-      "Color": "12"
+      "Color": "Menta",
+      "Talle": "12"
      },
      "precio": 29100.0,
      "precio_anterior": null,
@@ -45268,7 +45274,8 @@
     {
      "sku": "51E1701   3814",
      "opciones": {
-      "Color": "14"
+      "Color": "Menta",
+      "Talle": "14"
      },
      "precio": 29100.0,
      "precio_anterior": null,
@@ -45280,7 +45287,8 @@
     {
      "sku": "51E1701   38XS",
      "opciones": {
-      "Color": "XS"
+      "Color": "Menta",
+      "Talle": "XS"
      },
      "precio": 29100.0,
      "precio_anterior": null,
@@ -45292,7 +45300,8 @@
     {
      "sku": "51E1701   38S",
      "opciones": {
-      "Color": "S"
+      "Color": "Menta",
+      "Talle": "S"
      },
      "precio": 29100.0,
      "precio_anterior": null,
@@ -45304,7 +45313,8 @@
     {
      "sku": "51E1701   38M",
      "opciones": {
-      "Color": "M"
+      "Color": "Menta",
+      "Talle": "M"
      },
      "precio": 29100.0,
      "precio_anterior": null,
@@ -45316,7 +45326,8 @@
     {
      "sku": "51E1701   38L",
      "opciones": {
-      "Color": "L"
+      "Color": "Menta",
+      "Talle": "L"
      },
      "precio": 29100.0,
      "precio_anterior": null,
@@ -46379,8 +46390,8 @@
     {
      "sku": "51E1702   10XS",
      "opciones": {
-      "Talle": "Negro",
-      "Color": "XS"
+      "Color": "Negro",
+      "Talle": "XS"
      },
      "precio": 30500.0,
      "precio_anterior": null,
@@ -46392,8 +46403,8 @@
     {
      "sku": "51E1702   10S",
      "opciones": {
-      "Talle": "Negro",
-      "Color": "S"
+      "Color": "Negro",
+      "Talle": "S"
      },
      "precio": 30500.0,
      "precio_anterior": null,
@@ -46405,8 +46416,8 @@
     {
      "sku": "51E1702   10M",
      "opciones": {
-      "Talle": "Negro",
-      "Color": "M"
+      "Color": "Negro",
+      "Talle": "M"
      },
      "precio": 30500.0,
      "precio_anterior": null,
@@ -46418,8 +46429,8 @@
     {
      "sku": "51E1702   10L",
      "opciones": {
-      "Talle": "Negro",
-      "Color": "L"
+      "Color": "Negro",
+      "Talle": "L"
      },
      "precio": 30500.0,
      "precio_anterior": null,
@@ -48769,8 +48780,8 @@
     {
      "sku": "64C0401   10XS",
      "opciones": {
-      "Talle": "XS",
-      "Color": "Negro"
+      "Color": "XS",
+      "Talle": "Negro"
      },
      "precio": 98000.0,
      "precio_anterior": null,
@@ -48782,8 +48793,8 @@
     {
      "sku": "64C0401   10S",
      "opciones": {
-      "Talle": "S",
-      "Color": "Negro"
+      "Color": "S",
+      "Talle": "Negro"
      },
      "precio": 98000.0,
      "precio_anterior": null,
@@ -48795,8 +48806,8 @@
     {
      "sku": "64C0401   10M",
      "opciones": {
-      "Talle": "M",
-      "Color": "Negro"
+      "Color": "M",
+      "Talle": "Negro"
      },
      "precio": 98000.0,
      "precio_anterior": null,
@@ -48808,8 +48819,8 @@
     {
      "sku": "64C0401   10L",
      "opciones": {
-      "Talle": "L",
-      "Color": "Negro"
+      "Color": "L",
+      "Talle": "Negro"
      },
      "precio": 98000.0,
      "precio_anterior": null,
@@ -48821,8 +48832,8 @@
     {
      "sku": "64C0401   10XL",
      "opciones": {
-      "Talle": "XL",
-      "Color": "Negro"
+      "Color": "XL",
+      "Talle": "Negro"
      },
      "precio": 98000.0,
      "precio_anterior": null,
@@ -48834,8 +48845,8 @@
     {
      "sku": "64C0401   10XXL",
      "opciones": {
-      "Talle": "XXL",
-      "Color": "Negro"
+      "Color": "XXL",
+      "Talle": "Negro"
      },
      "precio": 98000.0,
      "precio_anterior": null,
@@ -51927,8 +51938,8 @@
     {
      "sku": "63D0702   106",
      "opciones": {
-      "Color": "6",
-      "Talle": "Negro"
+      "Talle": "6",
+      "Color": "Negro"
      },
      "precio": 21200.0,
      "precio_anterior": null,
@@ -51940,8 +51951,8 @@
     {
      "sku": "63D0702   108",
      "opciones": {
-      "Color": "8",
-      "Talle": "Negro"
+      "Talle": "8",
+      "Color": "Negro"
      },
      "precio": 21200.0,
      "precio_anterior": null,
@@ -51953,8 +51964,8 @@
     {
      "sku": "63D0702   1010",
      "opciones": {
-      "Color": "10",
-      "Talle": "Negro"
+      "Talle": "10",
+      "Color": "Negro"
      },
      "precio": 21200.0,
      "precio_anterior": null,
@@ -51966,8 +51977,8 @@
     {
      "sku": "63D0702   1012",
      "opciones": {
-      "Color": "12",
-      "Talle": "Negro"
+      "Talle": "12",
+      "Color": "Negro"
      },
      "precio": 21200.0,
      "precio_anterior": null,
@@ -51979,8 +51990,8 @@
     {
      "sku": "63D0702   1014",
      "opciones": {
-      "Color": "14",
-      "Talle": "Negro"
+      "Talle": "14",
+      "Color": "Negro"
      },
      "precio": 21200.0,
      "precio_anterior": null,
@@ -53145,8 +53156,8 @@
     {
      "sku": "63B0600   408",
      "opciones": {
-      "Talle": "Rojo",
-      "Color": "T8"
+      "Color": "Rojo",
+      "Talle": "T8"
      },
      "precio": 27600.0,
      "precio_anterior": null,
@@ -53158,8 +53169,8 @@
     {
      "sku": "63B0600   4010",
      "opciones": {
-      "Talle": "Rojo",
-      "Color": "T10"
+      "Color": "Rojo",
+      "Talle": "T10"
      },
      "precio": 27600.0,
      "precio_anterior": null,
@@ -53171,8 +53182,8 @@
     {
      "sku": "63B0600   4012",
      "opciones": {
-      "Talle": "Rojo",
-      "Color": "T12"
+      "Color": "Rojo",
+      "Talle": "T12"
      },
      "precio": 27600.0,
      "precio_anterior": null,
@@ -53184,8 +53195,8 @@
     {
      "sku": "63B0600   4014",
      "opciones": {
-      "Talle": "Rojo",
-      "Color": "T14"
+      "Color": "Rojo",
+      "Talle": "T14"
      },
      "precio": 27600.0,
      "precio_anterior": null,
@@ -53218,8 +53229,8 @@
     {
      "sku": "44C0402   23XS",
      "opciones": {
-      "Color": "XS",
-      "Talle": "Celeste"
+      "Talle": "XS",
+      "Color": "Celeste"
      },
      "precio": 68540.0,
      "precio_anterior": null,
@@ -53231,8 +53242,8 @@
     {
      "sku": "44C0402   23S",
      "opciones": {
-      "Color": "S",
-      "Talle": "Celeste"
+      "Talle": "S",
+      "Color": "Celeste"
      },
      "precio": 68540.0,
      "precio_anterior": null,
@@ -53244,8 +53255,8 @@
     {
      "sku": "44C0402   23M",
      "opciones": {
-      "Color": "M",
-      "Talle": "Celeste"
+      "Talle": "M",
+      "Color": "Celeste"
      },
      "precio": 68540.0,
      "precio_anterior": null,
@@ -53257,8 +53268,8 @@
     {
      "sku": "44C0402   23L",
      "opciones": {
-      "Color": "L",
-      "Talle": "Celeste"
+      "Talle": "L",
+      "Color": "Celeste"
      },
      "precio": 68540.0,
      "precio_anterior": null,
@@ -53270,8 +53281,8 @@
     {
      "sku": "44C0402   23XL",
      "opciones": {
-      "Color": "XL",
-      "Talle": "Celeste"
+      "Talle": "XL",
+      "Color": "Celeste"
      },
      "precio": 68540.0,
      "precio_anterior": null,
@@ -53283,8 +53294,8 @@
     {
      "sku": "44C0402   23XXL",
      "opciones": {
-      "Color": "XXL",
-      "Talle": "Celeste"
+      "Talle": "XXL",
+      "Color": "Celeste"
      },
      "precio": 68540.0,
      "precio_anterior": null,
@@ -53883,7 +53894,7 @@
     {
      "sku": "76H5610   20",
      "opciones": {
-      "Color": "Azul"
+      "Talle": "Azul"
      },
      "precio": 16000.0,
      "precio_anterior": null,
@@ -54245,8 +54256,8 @@
     {
      "sku": "63D0100   0112",
      "opciones": {
-      "Color": "12",
-      "Talle": "Blanco"
+      "Talle": "12",
+      "Color": "Blanco"
      },
      "precio": 20500.0,
      "precio_anterior": null,
@@ -54258,8 +54269,8 @@
     {
      "sku": "63D0100   0114",
      "opciones": {
-      "Color": "14",
-      "Talle": "Blanco"
+      "Talle": "14",
+      "Color": "Blanco"
      },
      "precio": 20500.0,
      "precio_anterior": null,
@@ -54290,7 +54301,7 @@
     {
      "sku": "46H6403   55",
      "opciones": {
-      "Color": "Naranja"
+      "Talle": "Naranja"
      },
      "precio": 5000.0,
      "precio_anterior": null,
@@ -54497,7 +54508,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 12,
+     "stock": 2,
      "url": "https://www.vlackhockey.com.ar/productos/kifaru-05-95-2026/?variant=1633680596"
     }
    ]
@@ -54603,7 +54614,7 @@
     {
      "sku": "46H6401   55",
      "opciones": {
-      "Talle": "Naranja"
+      "Color": "Naranja"
      },
      "precio": 217000.0,
      "precio_anterior": null,
@@ -54759,7 +54770,7 @@
     {
      "sku": "66H5610   10",
      "opciones": {
-      "Color": "SR"
+      "Talle": "SR"
      },
      "precio": 75000.0,
      "precio_anterior": null,
@@ -57294,7 +57305,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 7,
+     "stock": 6,
      "url": "https://www.vlackhockey.com.ar/productos/botines-rh01-20264/?variant=1449439460"
     },
     {
@@ -57416,7 +57427,6 @@
     {
      "sku": "64E0100   08XS",
      "opciones": {
-      "Talle": "XS",
       "Color": "Crudo"
      },
      "precio": 29500.0,
@@ -57429,7 +57439,6 @@
     {
      "sku": "64E0100   08S",
      "opciones": {
-      "Talle": "S",
       "Color": "Crudo"
      },
      "precio": 29500.0,
@@ -57442,7 +57451,6 @@
     {
      "sku": "64E0100   08M",
      "opciones": {
-      "Talle": "M",
       "Color": "Crudo"
      },
      "precio": 29500.0,
@@ -57455,7 +57463,6 @@
     {
      "sku": "64E0100   08L",
      "opciones": {
-      "Talle": "L",
       "Color": "Crudo"
      },
      "precio": 29500.0,
@@ -57489,8 +57496,8 @@
     {
      "sku": "13B1703   SR6",
      "opciones": {
-      "Talle": "6",
-      "Color": "Salmón Rosado"
+      "Color": "6",
+      "Talle": "Salmón Rosado"
      },
      "precio": 35500.0,
      "precio_anterior": null,
@@ -57502,8 +57509,8 @@
     {
      "sku": "13B1703   SR8",
      "opciones": {
-      "Talle": "8",
-      "Color": "Salmón Rosado"
+      "Color": "8",
+      "Talle": "Salmón Rosado"
      },
      "precio": 35500.0,
      "precio_anterior": null,
@@ -57515,8 +57522,8 @@
     {
      "sku": "13B1703   SR10",
      "opciones": {
-      "Talle": "10",
-      "Color": "Salmón Rosado"
+      "Color": "10",
+      "Talle": "Salmón Rosado"
      },
      "precio": 35500.0,
      "precio_anterior": null,
@@ -57528,8 +57535,8 @@
     {
      "sku": "13B1703   SR12",
      "opciones": {
-      "Talle": "12",
-      "Color": "Salmón Rosado"
+      "Color": "12",
+      "Talle": "Salmón Rosado"
      },
      "precio": 35500.0,
      "precio_anterior": null,
@@ -57541,8 +57548,8 @@
     {
      "sku": "13B1703   SR14",
      "opciones": {
-      "Talle": "14",
-      "Color": "Salmón Rosado"
+      "Color": "14",
+      "Talle": "Salmón Rosado"
      },
      "precio": 35500.0,
      "precio_anterior": null,
