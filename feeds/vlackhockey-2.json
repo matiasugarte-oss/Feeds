@@ -1,7 +1,7 @@
 {
  "tienda": "Vlackhockey",
  "url": "https://www.vlackhockey.com.ar",
- "generado": "2026-12-29T23:48:16+00:00",
+ "generado": "2026-12-30T06:38:23+00:00",
  "total": 812,
  "productos": [
   {
@@ -26375,7 +26375,8 @@
     {
      "sku": "26P5335   AQS",
      "opciones": {
-      "Color": "S"
+      "Color": "Aqua",
+      "Talle": "S"
      },
      "precio": 47000.0,
      "precio_anterior": null,
@@ -29754,8 +29755,8 @@
     {
      "sku": "51D1700   10XS",
      "opciones": {
-      "Color": "XS",
-      "Talle": "Negro"
+      "Talle": "XS",
+      "Color": "Negro"
      },
      "precio": 27150.0,
      "precio_anterior": null,
@@ -29767,8 +29768,8 @@
     {
      "sku": "51D1700   10S",
      "opciones": {
-      "Color": "S",
-      "Talle": "Negro"
+      "Talle": "S",
+      "Color": "Negro"
      },
      "precio": 27150.0,
      "precio_anterior": null,
@@ -29780,8 +29781,8 @@
     {
      "sku": "51D1700   10M",
      "opciones": {
-      "Color": "M",
-      "Talle": "Negro"
+      "Talle": "M",
+      "Color": "Negro"
      },
      "precio": 27150.0,
      "precio_anterior": null,
@@ -29793,8 +29794,8 @@
     {
      "sku": "51D1700   10L",
      "opciones": {
-      "Color": "L",
-      "Talle": "Negro"
+      "Talle": "L",
+      "Color": "Negro"
      },
      "precio": 27150.0,
      "precio_anterior": null,
@@ -29806,8 +29807,8 @@
     {
      "sku": "51D1700   10XL",
      "opciones": {
-      "Color": "XL",
-      "Talle": "Negro"
+      "Talle": "XL",
+      "Color": "Negro"
      },
      "precio": 27150.0,
      "precio_anterior": null,
@@ -32474,8 +32475,7 @@
     {
      "sku": "26P0900   10375",
      "opciones": {
-      "Color": "Negro",
-      "Talle": "37.5\""
+      "Color": "37.5\""
      },
      "precio": 595000.0,
      "precio_anterior": null,
@@ -35061,7 +35061,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 4,
+     "stock": 3,
      "url": "https://www.vlackhockey.com.ar/productos/guante-bufago-lh3/?variant=410451706"
     },
     {
@@ -35074,7 +35074,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 16,
+     "stock": 15,
      "url": "https://www.vlackhockey.com.ar/productos/guante-bufago-lh3/?variant=410451707"
     },
     {
@@ -37962,8 +37962,8 @@
     {
      "sku": "11A0906   94XS",
      "opciones": {
-      "Color": "XS",
-      "Talle": "Gris"
+      "Talle": "XS",
+      "Color": "Gris"
      },
      "precio": 53500.0,
      "precio_anterior": null,
@@ -37975,8 +37975,8 @@
     {
      "sku": "11A0906   94S",
      "opciones": {
-      "Color": "S",
-      "Talle": "Gris"
+      "Talle": "S",
+      "Color": "Gris"
      },
      "precio": 53500.0,
      "precio_anterior": null,
@@ -37988,8 +37988,8 @@
     {
      "sku": "11A0906   94M",
      "opciones": {
-      "Color": "M",
-      "Talle": "Gris"
+      "Talle": "M",
+      "Color": "Gris"
      },
      "precio": 53500.0,
      "precio_anterior": null,
@@ -38001,8 +38001,8 @@
     {
      "sku": "11A0906   94L",
      "opciones": {
-      "Color": "L",
-      "Talle": "Gris"
+      "Talle": "L",
+      "Color": "Gris"
      },
      "precio": 53500.0,
      "precio_anterior": null,
@@ -45144,7 +45144,7 @@
     {
      "sku": "11E0701   1000",
      "opciones": {
-      "Talle": "T00",
+      "Monto": "T00",
       "Color": "Negro"
      },
      "precio": 23450.0,
@@ -45157,7 +45157,7 @@
     {
      "sku": "11E0701   100",
      "opciones": {
-      "Talle": "T0",
+      "Monto": "T0",
       "Color": "Negro"
      },
      "precio": 23450.0,
@@ -45170,7 +45170,7 @@
     {
      "sku": "11E0701   101",
      "opciones": {
-      "Talle": "T1",
+      "Monto": "T1",
       "Color": "Negro"
      },
      "precio": 23450.0,
@@ -45183,7 +45183,7 @@
     {
      "sku": "11E0701   102",
      "opciones": {
-      "Talle": "T2",
+      "Monto": "T2",
       "Color": "Negro"
      },
      "precio": 23450.0,
@@ -45196,7 +45196,7 @@
     {
      "sku": "11E0701   103",
      "opciones": {
-      "Talle": "T3",
+      "Monto": "T3",
       "Color": "Negro"
      },
      "precio": 23450.0,
@@ -45209,7 +45209,7 @@
     {
      "sku": "11E0701   104",
      "opciones": {
-      "Talle": "T4",
+      "Monto": "T4",
       "Color": "Negro"
      },
      "precio": 23450.0,
@@ -45222,7 +45222,7 @@
     {
      "sku": "11E0701   105",
      "opciones": {
-      "Talle": "T5",
+      "Monto": "T5",
       "Color": "Negro"
      },
      "precio": 23450.0,
@@ -49125,8 +49125,8 @@
     {
      "sku": "26F0907   6934",
      "opciones": {
-      "Color": "Bordo",
-      "Talle": "34\""
+      "Talle": "Bordo",
+      "Color": "34\""
      },
      "precio": 18000.0,
      "precio_anterior": null,
@@ -57744,6 +57744,7 @@
     {
      "sku": "26P0919   3A26",
      "opciones": {
+      "Talle": "26",
       "Color": "Verde"
      },
      "precio": 65000.0,
@@ -57756,6 +57757,7 @@
     {
      "sku": "26P0919   3A28",
      "opciones": {
+      "Talle": "28",
       "Color": "Verde"
      },
      "precio": 65000.0,
@@ -57768,6 +57770,7 @@
     {
      "sku": "26P0919   3A30",
      "opciones": {
+      "Talle": "30",
       "Color": "Verde"
      },
      "precio": 65000.0,
@@ -57780,6 +57783,7 @@
     {
      "sku": "26P0919   3A32",
      "opciones": {
+      "Talle": "32",
       "Color": "Verde"
      },
      "precio": 65000.0,
@@ -57792,6 +57796,7 @@
     {
      "sku": "26P0919   3A34",
      "opciones": {
+      "Talle": "34",
       "Color": "Verde"
      },
      "precio": 65000.0,
