@@ -1,9 +1,77 @@
 {
  "tienda": "Vesna",
  "url": "https://vesna.com.ar",
- "generado": "2026-12-31T02:59:44+00:00",
- "total": 247,
+ "generado": "2026-12-31T11:13:09+00:00",
+ "total": 249,
  "productos": [
+  {
+   "titulo": "Falda Suzie",
+   "url": "https://vesna.com.ar/productos/falda-suzie-cnz6q/",
+   "marca": "Vesna",
+   "categorias": [
+    "Verano 2026/2027",
+    "Faldas y Shorts"
+   ],
+   "descripcion": "La Falda Suzie está confeccionada en denim livano.\n\nEs una falda portafolio corte campana de largo midi.\n\nCuenta con bolsillos funcionales en delantero y bolsillos plaqué en la espalda.\n\nSe caracteriza por sus recortes y el juego de remaches y botones que acompañan a los broches de acceso.\n\nComposición\n\n83% Algodón | 15% Poliéster | 2% Elastáno",
+   "caracteristicas": {},
+   "precio_desde": 175000.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://acdn-us.mitiendanube.com/stores/006/867/643/products/af7f4a71-007d-4668-aa2d-4967f2929264-b7ec67bf7091bac06a17986340171055-3840-3840.webp",
+    "https://acdn-us.mitiendanube.com/stores/006/867/643/products/a566ff61-e2dc-41c5-a470-433d422ce251-43df5db86c8a095c8a17986340195029-3840-3840.webp",
+    "https://acdn-us.mitiendanube.com/stores/006/867/643/products/38f4a4ce-9cd4-413f-ad51-09211cdac3ca-62de86ef9e0f8c8f2317986340219239-3840-3840.webp"
+   ],
+   "variantes": [
+    {
+     "sku": "S27FASUZ#CEL#S",
+     "opciones": {
+      "Color": "CELESTE",
+      "Talle": "S"
+     },
+     "precio": 175000.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 1,
+     "url": "https://vesna.com.ar/productos/falda-suzie-cnz6q/"
+    }
+   ]
+  },
+  {
+   "titulo": "Chaqueta Graceland",
+   "url": "https://vesna.com.ar/productos/chaqueta-graceland-1714w/",
+   "marca": "Vesna",
+   "categorias": [
+    "Verano 2026/2027",
+    "Chaquetas y Blazers"
+   ],
+   "descripcion": "La Chaqueta Graceland esta confeccionada en denim rígido de algodón.\n\nEs regular fit y su largo es la altura de la primera cadera.\n\nPresenta mangas bombé y cuenta con bolsillos plaqué con tapa en delantero.\n\nSe destaca por llevar volados en los puños y el péplum.\n\nSe accede por broches.\n\nComposición\n\n100% Algodón\n\nCompleta el look con el Jean Marlowe!",
+   "caracteristicas": {},
+   "precio_desde": 285000.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://acdn-us.mitiendanube.com/stores/006/867/643/products/fac56df2-c770-46b1-9bc7-3d616f9e8c63-cdc4a782b21d5cd07117986339494460-3840-3840.webp",
+    "https://acdn-us.mitiendanube.com/stores/006/867/643/products/a460530d-31f8-4393-8bff-e8a21ccf7e68-b01e3dd8d85f51d15517986339518819-3840-3840.webp",
+    "https://acdn-us.mitiendanube.com/stores/006/867/643/products/83031839-49bd-4346-acd4-a7bd43f72a56-6e9de68e88d02a73d217986339546210-3840-3840.webp"
+   ],
+   "variantes": [
+    {
+     "sku": "S27CQGRA#MA#XL",
+     "opciones": {
+      "Color": "MATIZADO",
+      "Talle": "XL"
+     },
+     "precio": 285000.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 1,
+     "url": "https://vesna.com.ar/productos/chaqueta-graceland-1714w/"
+    }
+   ]
+  },
   {
    "titulo": "Cinto Navajo",
    "url": "https://vesna.com.ar/productos/cinto-navajo/",
@@ -19726,7 +19794,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 3,
+     "stock": 2,
      "url": "https://vesna.com.ar/productos/chaqueta-serge/"
     }
    ]

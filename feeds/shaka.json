@@ -1,7 +1,7 @@
 {
  "tienda": "Shaka Cmmnty",
  "url": "https://sh-aka.com.ar",
- "generado": "2026-12-31T02:46:08+00:00",
+ "generado": "2026-12-31T10:59:50+00:00",
  "total": 550,
  "productos": [
   {
@@ -580,7 +580,9 @@
    "variantes": [
     {
      "sku": "VN000EYEBWW-35",
-     "opciones": {},
+     "opciones": {
+      "Talle": "35"
+     },
      "precio": 200000.0,
      "precio_anterior": null,
      "disponible": false,
@@ -590,7 +592,9 @@
     },
     {
      "sku": "VN000EYEBWW-36",
-     "opciones": {},
+     "opciones": {
+      "Talle": "36"
+     },
      "precio": 200000.0,
      "precio_anterior": null,
      "disponible": false,
@@ -600,7 +604,9 @@
     },
     {
      "sku": "VN000EYEBWW-36.5",
-     "opciones": {},
+     "opciones": {
+      "Talle": "36.5"
+     },
      "precio": 200000.0,
      "precio_anterior": null,
      "disponible": false,
@@ -610,7 +616,9 @@
     },
     {
      "sku": "VN000EYEBWW-37",
-     "opciones": {},
+     "opciones": {
+      "Talle": "37"
+     },
      "precio": 200000.0,
      "precio_anterior": null,
      "disponible": false,
@@ -620,7 +628,9 @@
     },
     {
      "sku": "VN000EYEBWW-38",
-     "opciones": {},
+     "opciones": {
+      "Talle": "38"
+     },
      "precio": 200000.0,
      "precio_anterior": null,
      "disponible": false,
@@ -630,7 +640,9 @@
     },
     {
      "sku": "VN000EYEBWW-38.5",
-     "opciones": {},
+     "opciones": {
+      "Talle": "38.5"
+     },
      "precio": 200000.0,
      "precio_anterior": null,
      "disponible": false,
@@ -640,7 +652,9 @@
     },
     {
      "sku": "VN000EYEBWW-39",
-     "opciones": {},
+     "opciones": {
+      "Talle": "39"
+     },
      "precio": 200000.0,
      "precio_anterior": null,
      "disponible": false,
@@ -650,7 +664,9 @@
     },
     {
      "sku": "VN000EYEBWW-40",
-     "opciones": {},
+     "opciones": {
+      "Talle": "40"
+     },
      "precio": 200000.0,
      "precio_anterior": null,
      "disponible": false,
@@ -660,7 +676,9 @@
     },
     {
      "sku": "VN000EYEBWW-40.5",
-     "opciones": {},
+     "opciones": {
+      "Talle": "40.5"
+     },
      "precio": 200000.0,
      "precio_anterior": null,
      "disponible": false,
@@ -670,7 +688,9 @@
     },
     {
      "sku": "VN000EYEBWW-41",
-     "opciones": {},
+     "opciones": {
+      "Talle": "41"
+     },
      "precio": 200000.0,
      "precio_anterior": null,
      "disponible": false,
@@ -680,7 +700,9 @@
     },
     {
      "sku": "VN000EYEBWW-42",
-     "opciones": {},
+     "opciones": {
+      "Talle": "42"
+     },
      "precio": 200000.0,
      "precio_anterior": null,
      "disponible": false,
@@ -690,7 +712,9 @@
     },
     {
      "sku": "VN000EYEBWW-42.5",
-     "opciones": {},
+     "opciones": {
+      "Talle": "42.5"
+     },
      "precio": 200000.0,
      "precio_anterior": null,
      "disponible": false,
@@ -700,7 +724,9 @@
     },
     {
      "sku": "VN000EYEBWW-43",
-     "opciones": {},
+     "opciones": {
+      "Talle": "43"
+     },
      "precio": 200000.0,
      "precio_anterior": null,
      "disponible": false,
@@ -710,7 +736,9 @@
     },
     {
      "sku": "VN000EYEBWW-44",
-     "opciones": {},
+     "opciones": {
+      "Talle": "44"
+     },
      "precio": 200000.0,
      "precio_anterior": null,
      "disponible": false,
@@ -720,7 +748,9 @@
     },
     {
      "sku": "VN000EYEBWW-44.5",
-     "opciones": {},
+     "opciones": {
+      "Talle": "44.5"
+     },
      "precio": 200000.0,
      "precio_anterior": null,
      "disponible": false,
@@ -730,7 +760,9 @@
     },
     {
      "sku": "VN000EYEBWW-45",
-     "opciones": {},
+     "opciones": {
+      "Talle": "45"
+     },
      "precio": 200000.0,
      "precio_anterior": null,
      "disponible": false,
@@ -740,7 +772,9 @@
     },
     {
      "sku": "VN000EYEBWW-46",
-     "opciones": {},
+     "opciones": {
+      "Talle": "46"
+     },
      "precio": 200000.0,
      "precio_anterior": null,
      "disponible": false,
@@ -750,7 +784,9 @@
     },
     {
      "sku": "VN000EYEBWW-46.5",
-     "opciones": {},
+     "opciones": {
+      "Talle": "46.5"
+     },
      "precio": 200000.0,
      "precio_anterior": null,
      "disponible": false,
@@ -760,7 +796,9 @@
     },
     {
      "sku": "VN000EYEBWW-47",
-     "opciones": {},
+     "opciones": {
+      "Talle": "47"
+     },
      "precio": 200000.0,
      "precio_anterior": null,
      "disponible": false,
@@ -1592,9 +1630,7 @@
    "variantes": [
     {
      "sku": "654",
-     "opciones": {
-      "Talle": "TALLE UNICO"
-     },
+     "opciones": {},
      "precio": 12000.0,
      "precio_anterior": null,
      "disponible": false,
@@ -5923,7 +5959,9 @@
    "variantes": [
     {
      "sku": "654",
-     "opciones": {},
+     "opciones": {
+      "Talle": "TALLE UNICO"
+     },
      "precio": 10000.0,
      "precio_anterior": null,
      "disponible": false,
@@ -5953,9 +5991,7 @@
    "variantes": [
     {
      "sku": "",
-     "opciones": {
-      "Talle": "S"
-     },
+     "opciones": {},
      "precio": 17500.0,
      "precio_anterior": 35000.0,
      "disponible": false,
@@ -5965,9 +6001,7 @@
     },
     {
      "sku": "371",
-     "opciones": {
-      "Talle": "M"
-     },
+     "opciones": {},
      "precio": 17500.0,
      "precio_anterior": 35000.0,
      "disponible": false,
@@ -5977,9 +6011,7 @@
     },
     {
      "sku": "372",
-     "opciones": {
-      "Talle": "L"
-     },
+     "opciones": {},
      "precio": 17500.0,
      "precio_anterior": 35000.0,
      "disponible": false,
@@ -20397,7 +20429,9 @@
    "variantes": [
     {
      "sku": "299",
-     "opciones": {},
+     "opciones": {
+      "Talle": "S"
+     },
      "precio": 15000.0,
      "precio_anterior": 30000.0,
      "disponible": false,
@@ -20407,7 +20441,9 @@
     },
     {
      "sku": "300",
-     "opciones": {},
+     "opciones": {
+      "Talle": "M"
+     },
      "precio": 15000.0,
      "precio_anterior": 30000.0,
      "disponible": false,
@@ -20417,7 +20453,9 @@
     },
     {
      "sku": "301",
-     "opciones": {},
+     "opciones": {
+      "Talle": "L"
+     },
      "precio": 15000.0,
      "precio_anterior": 30000.0,
      "disponible": false,
@@ -29829,7 +29867,9 @@
    "variantes": [
     {
      "sku": "",
-     "opciones": {},
+     "opciones": {
+      "Talle": "1"
+     },
      "precio": 90000.0,
      "precio_anterior": null,
      "disponible": true,
@@ -29839,7 +29879,9 @@
     },
     {
      "sku": "",
-     "opciones": {},
+     "opciones": {
+      "Talle": "2"
+     },
      "precio": 90000.0,
      "precio_anterior": null,
      "disponible": false,
