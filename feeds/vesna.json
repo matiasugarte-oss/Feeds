@@ -1,7 +1,7 @@
 {
  "tienda": "Vesna",
  "url": "https://vesna.com.ar",
- "generado": "2026-12-31T11:13:09+00:00",
+ "generado": "2026-12-31T19:04:54+00:00",
  "total": 249,
  "productos": [
   {
@@ -4054,7 +4054,6 @@
     {
      "sku": "S27CAGIA#BE#L",
      "opciones": {
-      "Color": "BEIGE",
       "Talle": "L"
      },
      "precio": 220000.0,
@@ -4067,7 +4066,6 @@
     {
      "sku": "S27CAGIA#BE#M",
      "opciones": {
-      "Color": "BEIGE",
       "Talle": "M"
      },
      "precio": 220000.0,
@@ -4080,7 +4078,6 @@
     {
      "sku": "S27CAGIA#BE#S",
      "opciones": {
-      "Color": "BEIGE",
       "Talle": "S"
      },
      "precio": 220000.0,
@@ -4093,7 +4090,6 @@
     {
      "sku": "S27CAGIA#CEL#M",
      "opciones": {
-      "Color": "CELESTE",
       "Talle": "M"
      },
      "precio": 220000.0,
@@ -4106,7 +4102,6 @@
     {
      "sku": "S27CAGIA#NE#L",
      "opciones": {
-      "Color": "NEGRO",
       "Talle": "L"
      },
      "precio": 220000.0,
@@ -4119,7 +4114,6 @@
     {
      "sku": "S27CAGIA#NE#M",
      "opciones": {
-      "Color": "NEGRO",
       "Talle": "M"
      },
      "precio": 220000.0,
@@ -4132,7 +4126,6 @@
     {
      "sku": "S27CAGIA#NE#S",
      "opciones": {
-      "Color": "NEGRO",
       "Talle": "S"
      },
      "precio": 220000.0,
@@ -4145,7 +4138,6 @@
     {
      "sku": "S27CAGIA#VE#L",
      "opciones": {
-      "Color": "VERDE",
       "Talle": "L"
      },
      "precio": 220000.0,
@@ -4158,7 +4150,6 @@
     {
      "sku": "S27CAGIA#VE#M",
      "opciones": {
-      "Color": "VERDE",
       "Talle": "M"
      },
      "precio": 220000.0,
@@ -4171,7 +4162,6 @@
     {
      "sku": "S27CAGIA#VE#S",
      "opciones": {
-      "Color": "VERDE",
       "Talle": "S"
      },
      "precio": 220000.0,
@@ -4415,6 +4405,7 @@
     {
      "sku": "S27CAZON#BE#XL",
      "opciones": {
+      "Color": "BEIGE",
       "Talle": "XL"
      },
      "precio": 175000.0,
@@ -4427,6 +4418,7 @@
     {
      "sku": "S27CAZON#VI#XL",
      "opciones": {
+      "Color": "VISON",
       "Talle": "XL"
      },
      "precio": 175000.0,
@@ -4435,6 +4427,45 @@
      "preorden": false,
      "stock": 1,
      "url": "https://vesna.com.ar/productos/camisa-zonde/?variant=1608913846"
+    },
+    {
+     "sku": "S27CAZON#BE#L",
+     "opciones": {
+      "Color": "BEIGE",
+      "Talle": "L"
+     },
+     "precio": 175000.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 1,
+     "url": "https://vesna.com.ar/productos/camisa-zonde/?variant=1669124895"
+    },
+    {
+     "sku": "S27CAZON#BE#M",
+     "opciones": {
+      "Color": "BEIGE",
+      "Talle": "M"
+     },
+     "precio": 175000.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 1,
+     "url": "https://vesna.com.ar/productos/camisa-zonde/?variant=1669124897"
+    },
+    {
+     "sku": "S27CAZON#VI#M",
+     "opciones": {
+      "Color": "VISON",
+      "Talle": "M"
+     },
+     "precio": 175000.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 1,
+     "url": "https://vesna.com.ar/productos/camisa-zonde/?variant=1669124902"
     }
    ]
   },
@@ -6872,7 +6903,6 @@
     {
      "sku": "S27CNLAR#NA#U",
      "opciones": {
-      "Color": "NATURAL",
       "Talle": "U"
      },
      "precio": 70000.0,
@@ -6885,7 +6915,6 @@
     {
      "sku": "S27CNLAR#SU#U",
      "opciones": {
-      "Color": "SUELA",
       "Talle": "U"
      },
      "precio": 70000.0,
@@ -8183,7 +8212,7 @@
     {
      "sku": "H232HC##0",
      "opciones": {
-      "Talle": "TALLE UNICO"
+      "Color": "TALLE UNICO"
      },
      "precio": 56000.0,
      "precio_anterior": null,
@@ -8720,6 +8749,19 @@
      "preorden": false,
      "stock": 1,
      "url": "https://vesna.com.ar/productos/falda-verus/?variant=1668583992"
+    },
+    {
+     "sku": "S27FAVER#CH#L",
+     "opciones": {
+      "Color": "CHOCOLATE",
+      "Talle": "L"
+     },
+     "precio": 170000.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 1,
+     "url": "https://vesna.com.ar/productos/falda-verus/?variant=1669124560"
     }
    ]
   },
@@ -12569,19 +12611,6 @@
      "preorden": false,
      "stock": 4,
      "url": "https://vesna.com.ar/productos/falda-mimi-twtzz/?variant=1643348740"
-    },
-    {
-     "sku": "S27FAMIM#NE#S",
-     "opciones": {
-      "Color": "NEGRO",
-      "Talle": "S"
-     },
-     "precio": 160000.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://vesna.com.ar/productos/falda-mimi-twtzz/?variant=1643348761"
     }
    ]
   },
@@ -12724,7 +12753,7 @@
     {
      "sku": "ZV167A##0",
      "opciones": {
-      "Color": "TALLE UNICO"
+      "Talle": "TALLE UNICO"
      },
      "precio": 229000.0,
      "precio_anterior": null,
@@ -12948,6 +12977,7 @@
     {
      "sku": "S27BABEA#NA#L",
      "opciones": {
+      "Color": "NATURAL",
       "Talle": "L"
      },
      "precio": 165000.0,
@@ -12960,6 +12990,7 @@
     {
      "sku": "S27BABEA#NA#S",
      "opciones": {
+      "Color": "NATURAL",
       "Talle": "S"
      },
      "precio": 165000.0,
@@ -12972,6 +13003,7 @@
     {
      "sku": "S27BABEA#NA#XL",
      "opciones": {
+      "Color": "NATURAL",
       "Talle": "XL"
      },
      "precio": 165000.0,
@@ -12984,6 +13016,7 @@
     {
      "sku": "S27BABEA#SU#L",
      "opciones": {
+      "Color": "SUELA",
       "Talle": "L"
      },
      "precio": 165000.0,
@@ -12996,6 +13029,7 @@
     {
      "sku": "S27BABEA#SU#M",
      "opciones": {
+      "Color": "SUELA",
       "Talle": "M"
      },
      "precio": 165000.0,
@@ -13008,6 +13042,7 @@
     {
      "sku": "S27BABEA#SU#S",
      "opciones": {
+      "Color": "SUELA",
       "Talle": "S"
      },
      "precio": 165000.0,
@@ -13020,6 +13055,7 @@
     {
      "sku": "S27BABEA#SU#XL",
      "opciones": {
+      "Color": "SUELA",
       "Talle": "XL"
      },
      "precio": 165000.0,
@@ -15320,19 +15356,6 @@
      "url": "https://vesna.com.ar/productos/jean-inti/?variant=1592718729"
     },
     {
-     "sku": "S27JEINT#MA#26",
-     "opciones": {
-      "Color": "MATIZADO",
-      "Talle": "26"
-     },
-     "precio": 170000.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://vesna.com.ar/productos/jean-inti/?variant=1592718732"
-    },
-    {
      "sku": "S27JEINT#MA#28",
      "opciones": {
       "Color": "MATIZADO",
@@ -16222,7 +16245,6 @@
     {
      "sku": "S27PADIX#CRU#L",
      "opciones": {
-      "Color": "CRUDO",
       "Talle": "L"
      },
      "precio": 190000.0,
@@ -16235,7 +16257,6 @@
     {
      "sku": "S27PADIX#CRU#M",
      "opciones": {
-      "Color": "CRUDO",
       "Talle": "M"
      },
      "precio": 190000.0,
@@ -16248,7 +16269,6 @@
     {
      "sku": "S27PADIX#CRU#S",
      "opciones": {
-      "Color": "CRUDO",
       "Talle": "S"
      },
      "precio": 190000.0,
@@ -16261,7 +16281,6 @@
     {
      "sku": "S27PADIX#NE#M",
      "opciones": {
-      "Color": "NEGRO",
       "Talle": "M"
      },
      "precio": 190000.0,
@@ -16274,7 +16293,6 @@
     {
      "sku": "S27PADIX#NE#S",
      "opciones": {
-      "Color": "NEGRO",
       "Talle": "S"
      },
      "precio": 190000.0,
@@ -16287,7 +16305,6 @@
     {
      "sku": "S27PADIX#NE#XL",
      "opciones": {
-      "Color": "NEGRO",
       "Talle": "XL"
      },
      "precio": 190000.0,
@@ -16562,7 +16579,7 @@
     {
      "sku": "ZV168F##0",
      "opciones": {
-      "Talle": "TALLE UNICO (0)"
+      "Color": "TALLE UNICO (0)"
      },
      "precio": 192000.0,
      "precio_anterior": null,
@@ -16574,7 +16591,7 @@
     {
      "sku": "ZV168F##TU",
      "opciones": {
-      "Talle": "TALLE UNICO (TU)"
+      "Color": "TALLE UNICO (TU)"
      },
      "precio": 192000.0,
      "precio_anterior": null,
@@ -16814,7 +16831,7 @@
     {
      "sku": "ZV163A##0",
      "opciones": {
-      "Talle": "TALLE UNICO (0)"
+      "Color": "TALLE UNICO (0)"
      },
      "precio": 280000.0,
      "precio_anterior": null,
@@ -16826,7 +16843,7 @@
     {
      "sku": "ZV163A##TU",
      "opciones": {
-      "Talle": "TALLE UNICO (TU)"
+      "Color": "TALLE UNICO (TU)"
      },
      "precio": 280000.0,
      "precio_anterior": null,
@@ -17448,6 +17465,7 @@
     {
      "sku": "S27ACTWI#VE#TU",
      "opciones": {
+      "Color": "VERDE",
       "Talle": "TALLE UNICO"
      },
      "precio": 30000.0,
@@ -17460,6 +17478,7 @@
     {
      "sku": "S27ACTWI#AZ#TU",
      "opciones": {
+      "Color": "AZUL",
       "Talle": "TALLE UNICO"
      },
      "precio": 30000.0,
@@ -19009,7 +19028,6 @@
     {
      "sku": "S27CRSED#CH#TU",
      "opciones": {
-      "Color": "CHOCOLATE",
       "Talle": "TALLE UNICO"
      },
      "precio": 240000.0,
@@ -19331,7 +19349,7 @@
     {
      "sku": "H237MC##0",
      "opciones": {
-      "Color": "TALLE UNICO"
+      "Talle": "TALLE UNICO"
      },
      "precio": 60000.0,
      "precio_anterior": null,
