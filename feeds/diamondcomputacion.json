@@ -1,8 +1,8 @@
 {
  "tienda": "Diamond Computacion",
  "url": "https://www.diamondcomputacion.com.ar",
- "generado": "2027-01-01T17:35:42+00:00",
- "total": 1511,
+ "generado": "2027-01-01T23:49:00+00:00",
+ "total": 1507,
  "productos": [
   {
    "titulo": "Memoria MicroSD Hiksemi Neo Con Adaptador",
@@ -434,7 +434,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/tinta-epson-544/p?skuId=796"
     },
     {
@@ -749,7 +749,7 @@
     "Wifi": "No",
     "Capacidad": "500 W"
    },
-   "precio_desde": 1159700.0,
+   "precio_desde": 957900.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -766,7 +766,7 @@
       "Monitor": "Sin monitor",
       "SSD": "480GB"
      },
-     "precio": 1159700.0,
+     "precio": 957900.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
@@ -811,7 +811,7 @@
       "Monitor": "Sin monitor",
       "SSD": "960GB"
      },
-     "precio": 1265400.0,
+     "precio": 1024700.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
@@ -856,7 +856,7 @@
       "Monitor": "Sin monitor",
       "SSD": "960GB"
      },
-     "precio": 1543100.0,
+     "precio": 1347700.0,
      "precio_anterior": null,
      "disponible": false,
      "preorden": false,
@@ -1318,7 +1318,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/teclado-aula-f75-wireless-rgb/p?skuId=3426"
     },
     {
@@ -2878,7 +2878,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/mouse-pad-raptor-ultra-impermeable-l/p?skuId=3460"
     }
    ]
@@ -11106,7 +11106,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/parlante-netmak-nm-bora-usb-2-0-madera-19cm/p?skuId=3767"
     }
    ]
@@ -35758,116 +35758,6 @@
    ]
   },
   {
-   "titulo": "Auricular Noga NG-918 BT",
-   "url": "https://www.diamondcomputacion.com.ar/auricular-noga-ng-918-bt-vincha-azul/p",
-   "marca": "Noga",
-   "categorias": [
-    "Accesorios Celulares",
-    "Auriculares"
-   ],
-   "descripcion": "El Noga NG-918 BT es un auricular de vincha ajustable para música y llamadas. Se conecta por Bluetooth o mediante un cable estéreo de 3,5 mm. Tiene micrófono integrado y controles para ajustar la reproducción y el volumen.",
-   "caracteristicas": {
-    "IVA": "21%",
-    "Inalámbrico": "Sí"
-   },
-   "precio_desde": 15600.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/166187/91845456_1.png?v=639044317539970000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/170726/sku3846foto01.png?v=639324197393530000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/170759/sku3856foto01.png?v=639324199923200000"
-   ],
-   "variantes": [
-    {
-     "sku": "91845456",
-     "opciones": {
-      "stockensucursal": "0"
-     },
-     "precio": 15600.0,
-     "precio_anterior": null,
-     "disponible": false,
-     "preorden": false,
-     "stock": 0,
-     "url": "https://www.diamondcomputacion.com.ar/auricular-noga-ng-918-bt-vincha-azul/p?skuId=2582"
-    },
-    {
-     "sku": "918487833",
-     "opciones": {
-      "Color": "Rosa"
-     },
-     "precio": 15600.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://www.diamondcomputacion.com.ar/auricular-noga-ng-918-bt-vincha-azul/p?skuId=3846"
-    },
-    {
-     "sku": "918115487",
-     "opciones": {
-      "Color": "Blanco"
-     },
-     "precio": 15600.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://www.diamondcomputacion.com.ar/auricular-noga-ng-918-bt-vincha-azul/p?skuId=3856"
-    }
-   ]
-  },
-  {
-   "titulo": "Auricular Netmak NM-LIVE Plegable BT",
-   "url": "https://www.diamondcomputacion.com.ar/auricular-netmak-nm-live-plegable-bt/p",
-   "marca": "Netmak",
-   "categorias": [
-    "Accesorios Celulares",
-    "Auriculares"
-   ],
-   "descripcion": "Netmak NM-LIVE Plegable se pliega para ocupar menos lugar al guardarlo y recibe audio por Bluetooth.\n\nMarca Netmak\n\nModelo NM-LIVE Plegable\n\nInalámbrico Sí\n\nDiseño Plegable\n\nVariantes\n\nColores · Blanco, Negro",
-   "caracteristicas": {
-    "IVA": "21%",
-    "Inalámbrico": "Sí"
-   },
-   "precio_desde": 15600.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/166188/30545486546_1.png?v=639044319730400000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/166189/30545486546_2.png?v=639044319730530000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/166184/30124487_1.png?v=639044315233500000"
-   ],
-   "variantes": [
-    {
-     "sku": "30545486546",
-     "opciones": {
-      "Color": "Blanco",
-      "stockensucursal": "1"
-     },
-     "precio": 15600.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://www.diamondcomputacion.com.ar/auricular-netmak-nm-live-plegable-bt/p?skuId=2581"
-    },
-    {
-     "sku": "30124487",
-     "opciones": {
-      "Color": "Negro",
-      "stockensucursal": "1"
-     },
-     "precio": 18200.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://www.diamondcomputacion.com.ar/auricular-netmak-nm-live-plegable-bt/p?skuId=2583"
-    }
-   ]
-  },
-  {
    "titulo": "Auricular Netmak NM-VOLT Dual BT",
    "url": "https://www.diamondcomputacion.com.ar/auricular-netmak-nm-volt-dual-bt/p",
    "marca": "Netmak",
@@ -37333,7 +37223,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/mouse-gamer-raptor-storm-grip-inalambrico-rgb/p?skuId=2499"
     },
     {
@@ -44531,7 +44421,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/placa-de-red-inal-usb-tp-link-ac1300-t3u-mu-mimo/p?skuId=2187"
     }
    ]
@@ -46479,6 +46369,108 @@
      "preorden": false,
      "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/mouse-hyperx-pulsefire-haste-2-mini-white-wireless/p?skuId=2049"
+    }
+   ]
+  },
+  {
+   "titulo": "Auricular HyperX Cloud Flight PS4/PS5 Wireless",
+   "url": "https://www.diamondcomputacion.com.ar/auricular-hyperx-cloud-flight-inal-ps5ps4/p",
+   "marca": "HyperX",
+   "categorias": [
+    "Perifericos",
+    "Auriculares"
+   ],
+   "descripcion": "HyperX Cloud Flight lleva parlantes de Dinámico, 50 mm con imanes de neodimio y se conecta por una conexión inalámbrica.\n\nEl diseño de los auriculares incorpora over-ear.\n\nMarca HyperX\n\nModelo Cloud Flight\n\nInalámbrico Sí\n\nBluetooth No\n\nDriver Dinámico, 50 mm con imanes de neodimio\n\nForma Over-ear\n\nAlmohadillas Espuma viscoelástica / cuero sintético\n\nLargo del Cable 1.3 m\n\nCompatibilidad PS5, PS4",
+   "caracteristicas": {
+    "Marca": "HyperX",
+    "Modelo": "Cloud Flight",
+    "Color": "Negro",
+    "Garantía": "2 Años",
+    "Driver": "Dinámico, 50 mm con imanes de neodimio",
+    "Forma": "Over-ear",
+    "Frecuencia": "20 Hz - 20 kHz",
+    "Sensibilidad": "106 dB SPL/mW a 1 kHz",
+    "T.H.D": "<2%",
+    "Marco": "Acero y plástico resistente",
+    "Almohadillas": "Espuma viscoelástica / cuero sintético",
+    "Impedancia": "32 Ω",
+    "IVA": "21",
+    "Inalámbrico": "Sí",
+    "Bluetooth": "No",
+    "Autonomía": "Hasta 30 h",
+    "Peso": "0,315 kg",
+    "Largo del Cable": "1.3 m",
+    "Compatibilidad": "PS5, PS4",
+    "Batería": "Recargable, integrada",
+    "Elemento": "Condensador electret",
+    "Patron Polar": "Unidireccional, cancelación de ruido"
+   },
+   "precio_desde": 278500.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/164255/000000000041444687610414446---1-.jpg?v=639172323706570000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/164256/0000000000414446000202139414446---2-.jpg?v=639172323706570000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/164257/0000000000414446000102139414446---3-.jpg?v=639172323706570000"
+   ],
+   "variantes": [
+    {
+     "sku": "355465131444",
+     "opciones": {
+      "stockensucursal": "0"
+     },
+     "precio": 278500.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 1,
+     "url": "https://www.diamondcomputacion.com.ar/auricular-hyperx-cloud-flight-inal-ps5ps4/p?skuId=2044"
+    }
+   ]
+  },
+  {
+   "titulo": "Gabinete Melody KIT MKG550-7 C/FUENTE",
+   "url": "https://www.diamondcomputacion.com.ar/gabinete-melody-kit-mkg550-7-cfuente/p",
+   "marca": "Melody",
+   "categorias": [
+    "Componentes de PC",
+    "Gabinetes"
+   ],
+   "descripcion": "Armá tu PC en el Melody KIT MKG550-7 C/FUENTE. El gabinete admite placas madre ATX, Micro ATX.\n\nAdmite placas de video de hasta 270 mm y disipadores de hasta 150 mm. El gabinete incluye puertos 2× USB 2.0, 1× USB 3.0, HD Audio.\n\nMarca Melody\n\nModelo KIT MKG550-7 C/FUENTE\n\nFormato de placa madre admitido ATX, Micro ATX\n\nLargo máximo de placa de video 270 mm\n\nAltura máxima de disipador 150 mm\n\nPuertos del gabinete 2× USB 2.0, 1× USB 3.0, HD Audio\n\nVentiladores admitidos Frontal: 2 x 120 mm / Trasero: 1 x 120 mm\n\nFuente incluida Si",
+   "caracteristicas": {
+    "Ventiladores admitidos": "Frontal: 2 x 120 mm / Trasero: 1 x 120 mm",
+    "Color": "Negro",
+    "Puertos de expansión": "7",
+    "Material": "Acero / Plástico",
+    "Dimensiones": "420 × 180 × 410 mm",
+    "IVA": "10.5",
+    "Tamaño de mother": "ATX, Micro ATX",
+    "Espacio de GPU": "270 mm",
+    "Espacio de CPU": "150 mm",
+    "Cooler de aire": "Frontal: 2×120 mm - Trasero: 1×120 mm",
+    "Fuente": "Si",
+    "Bahía 3.5\"": "2",
+    "Bahía 2.5\"": "2",
+    "Puertos I/O": "2× USB 2.0, 1× USB 3.0, HD Audio"
+   },
+   "precio_desde": 49100.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/164408/D_NQ_NP_2X_636845-MLA69363094934_052023-F.jpg?v=638931960521530000"
+   ],
+   "variantes": [
+    {
+     "sku": "55075507",
+     "opciones": {
+      "stockensucursal": "0"
+     },
+     "precio": 49100.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 1,
+     "url": "https://www.diamondcomputacion.com.ar/gabinete-melody-kit-mkg550-7-cfuente/p?skuId=2041"
     }
    ]
   },
@@ -51467,106 +51459,6 @@
    ]
   },
   {
-   "titulo": "Motherboard MSI B650M-B Pro DDR5 AM5",
-   "url": "https://www.diamondcomputacion.com.ar/mother-msi-b650m-b-pro-ddr5-am5/p",
-   "marca": "MSI",
-   "categorias": [
-    "Componentes de PC",
-    "Motherboards",
-    "AMD"
-   ],
-   "descripcion": "Armá tu PC sobre la MSI B650 M-B Pro. Usa zócalo AM5 y tiene 4 ranuras DDR5 para distribuir la memoria del equipo.\n\nMSI B650M-B Pro combina el zócalo AM5 y el chipset AMD B650 en la placa madre.\n\nTiene 4 ranuras para memorias DDR5.\n\nMarca MSI\n\nModelo B650M-B Pro\n\nZócalo AM5\n\nChipset AMD B650\n\nDiseño Micro-ATX\n\nRAM DDR5\n\nSlots RAM 4\n\nInterfaz de almacenamiento 2x M.2, 4x SATA\n\nPuertos de expansión 1 x PCIe 4.0 x16, 1 x PCIe 3.0 x1\n\nLAN Realtek 2.5G LAN",
-   "caracteristicas": {
-    "Procesador": "AMD Ryzen Serie 7000",
-    "Chipset": "AMD B650",
-    "RAM": "DDR5",
-    "Audio": "Realtek ALC897 / 7.1 canales",
-    "LAN": "Realtek 2.5G LAN",
-    "Wireless": "No",
-    "BIOS": "AMI UEFI",
-    "Diseño": "Micro-ATX",
-    "Zocalo": "AM5",
-    "Slots RAM": "4",
-    "IVA": "10.5%",
-    "Puertos de expansión": "1 x PCIe 4.0 x16, 1 x PCIe 3.0 x1",
-    "Interfaz de almacenamiento": "2x M.2, 4x SATA",
-    "Conectores internos E/S": "1 x USB 3.2 Gen1, 2 x USB 2.0",
-    "Conectores del panel trasero": "1 x HDMI 2.1, 1 x DisplayPort, 2 x USB 3.2 Gen2, 2 x USB 2.0, 1 x RJ-45, 3 x audio"
-   },
-   "precio_desde": 184700.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/163109/1024--23-.png?v=638842159277670000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/163110/1024--22-.png?v=638842159278130000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/163111/1024--24-.png?v=638842159278130000"
-   ],
-   "variantes": [
-    {
-     "sku": "4711377144797",
-     "opciones": {
-      "stockensucursal": "0"
-     },
-     "precio": 184700.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://www.diamondcomputacion.com.ar/mother-msi-b650m-b-pro-ddr5-am5/p?skuId=1745"
-    }
-   ]
-  },
-  {
-   "titulo": "Motherboard MSI B550M-A Pro DDR4 AM4",
-   "url": "https://www.diamondcomputacion.com.ar/mother-msi-b550m-a-pro-ddr4/p",
-   "marca": "MSI",
-   "categorias": [
-    "Componentes de PC",
-    "Motherboards",
-    "AMD"
-   ],
-   "descripcion": "Armá tu PC con la MSI B550 M-A Pro. Admite procesadores para zócalo AM4 y memoria DDR4.\n\nMSI B550M-A Pro combina el zócalo AM4 y el chipset AMD B550 en la placa madre.\n\nTiene 2 ranuras para memorias DDR4.\n\nMarca MSI\n\nModelo B550M-A Pro\n\nZócalo AM4\n\nChipset AMD B550\n\nDiseño Micro-ATX\n\nRAM DDR4\n\nSlots RAM 2\n\nInterfaz de almacenamiento 2x M.2, 4x SATA\n\nPuertos de expansión 1 x PCIe 4.0/3.0 x16, 2 x PCIe 3.0 x1\n\nLAN Realtek Gigabit LAN (10/100/1000 Mbps)",
-   "caracteristicas": {
-    "Procesador": "AMD Ryzen 3000 / 4000 G / 5000 Series",
-    "Chipset": "AMD B550",
-    "RAM": "DDR4",
-    "Audio": "Realtek ALC892 / 7.1 canales",
-    "LAN": "Realtek Gigabit LAN (10/100/1000 Mbps)",
-    "Wireless": "No",
-    "BIOS": "AMI UEFI",
-    "Diseño": "Micro-ATX",
-    "Zocalo": "AM4",
-    "Slots RAM": "2",
-    "IVA": "10.5%",
-    "Puertos de expansión": "1 x PCIe 4.0/3.0 x16, 2 x PCIe 3.0 x1",
-    "Interfaz de almacenamiento": "2x M.2, 4x SATA",
-    "Conectores internos E/S": "USB 3.2 Gen1, USB 2.0",
-    "Conectores del panel trasero": "1 x HDMI 2.1, 1 x DVI-D, 2 x USB 3.2 Gen1, 2 x USB 2.0, 1 x RJ-45, 3 x audio Diseño\tMicro-ATX"
-   },
-   "precio_desde": 147000.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/163119/1024--33-.png?v=638842165637970000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/163120/1024--32-.png?v=638842165638600000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/163121/1024--34-.png?v=638842165638830000"
-   ],
-   "variantes": [
-    {
-     "sku": "413327",
-     "opciones": {
-      "stockensucursal": "0"
-     },
-     "precio": 147000.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 100,
-     "url": "https://www.diamondcomputacion.com.ar/mother-msi-b550m-a-pro-ddr4/p?skuId=1743"
-    }
-   ]
-  },
-  {
    "titulo": "Motherboard BIOSTAR A520MHP DDR4 AM4",
    "url": "https://www.diamondcomputacion.com.ar/mother-biostar-a520mhp/p",
    "marca": "Biostar",
@@ -56129,90 +56021,6 @@
      "preorden": false,
      "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/memoria-ram-ddr4-3200mhz-hiksemi-hiker/p?skuId=1424"
-    }
-   ]
-  },
-  {
-   "titulo": "Memoria RAM 16GB DDR4 3600MHz Kingston Fury Beast",
-   "url": "https://www.diamondcomputacion.com.ar/ram-16gb-ddr4-3600mhz-kingston-fury-beast/p",
-   "marca": "Kingston",
-   "categorias": [
-    "Componentes de PC",
-    "Memorias Ram",
-    "PC"
-   ],
-   "descripcion": "Dale más espacio a tus aplicaciones con la Kingston FURY Beast. Suma 16 GB DDR4 a tu PC compatible y trabaja a 3600 MT/s.\n\nKingston FURY Beast es una memoria DDR4 con disipador de perfil bajo para PCs de escritorio.\n\nIncluye 16 GB y una velocidad nominal de 3600 MT/s.\n\nMarca Kingston\n\nModelo FURY Beast\n\nTipo de memoria DDR4\n\nCapacidad 16 GB\n\nVelocidad 3600 MT/s\n\nRGB No",
-   "caracteristicas": {
-    "Marca": "Kingston",
-    "Modelo": "Fury beast",
-    "Capacidad": "16GB",
-    "IVA": "10.5",
-    "Tipo": "DDR4",
-    "Velocidad": "3600MHZ",
-    "RGB": "No"
-   },
-   "precio_desde": 540500.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/162532/ktc-product-memory-beast-ddr4-single-1-zm-lg.jpg.jpg?v=638811819563670000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/162533/1649876996_1626978698_cp-kingston-kf426c16bb8-2.jpg.jpg?v=638811819564130000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/162534/D_NQ_NP_629613-MLU74821970418_032024-O.webp.webp?v=638811819564300000"
-   ],
-   "variantes": [
-    {
-     "sku": "4361816165",
-     "opciones": {
-      "stockensucursal": "0"
-     },
-     "precio": 540500.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://www.diamondcomputacion.com.ar/ram-16gb-ddr4-3600mhz-kingston-fury-beast/p?skuId=1422"
-    }
-   ]
-  },
-  {
-   "titulo": "Memoria RAM 16GB DDR5 5600MHz Hiksemi Hiker",
-   "url": "https://www.diamondcomputacion.com.ar/ram-16gb-ddr5-5600mhz-hiksemi-hiker/p",
-   "marca": "Hiksemi",
-   "categorias": [
-    "Componentes de PC",
-    "Memorias Ram",
-    "PC"
-   ],
-   "descripcion": "Dale más espacio a tus aplicaciones con la Hiksemi Hiker. Suma 16 GB DDR5 a tu PC compatible y trabaja a 5600 MT/s.\n\nHiksemi Hiker es memoria DDR5 de 16 GB para ranuras de escritorio, con una velocidad nominal de 5600 MT/s.\n\nMarca Hiksemi\n\nModelo Hiker\n\nTipo de memoria DDR5\n\nCapacidad 16 GB\n\nVelocidad 5600 MT/s\n\nRGB No\n\nFormato UDIMM",
-   "caracteristicas": {
-    "Marca": "Hiksemi",
-    "Modelo": "Hiker",
-    "Capacidad": "16GB",
-    "IVA": "10.5",
-    "Tipo": "DDR5",
-    "Velocidad": "5600MHZ",
-    "RGB": "No"
-   },
-   "precio_desde": 561500.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/163948/ram3_1000.jpg?v=638911209206570000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/163949/ram4_1000.jpg?v=638911209206730000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/163950/ram2_1000.jpg?v=638911209206900000"
-   ],
-   "variantes": [
-    {
-     "sku": "415862",
-     "opciones": {
-      "stockensucursal": "0"
-     },
-     "precio": 561500.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://www.diamondcomputacion.com.ar/ram-16gb-ddr5-5600mhz-hiksemi-hiker/p?skuId=1420"
     }
    ]
   },
@@ -63348,51 +63156,6 @@
    ]
   },
   {
-   "titulo": "SSD 120GB Netac SA500",
-   "url": "https://www.diamondcomputacion.com.ar/disco-solido-ssd-netac-sa500-120gb/p",
-   "marca": "Netac",
-   "categorias": [
-    "Componentes de PC",
-    "Discos Rígidos",
-    "Sólidos"
-   ],
-   "descripcion": "Renová tu PC o notebook con el Netac SA500. Este SSD se instala en una bahía de 2,5 pulgadas y usa una conexión SATA III.\n\nNetac SA500 es un SSD interno en formato 2.5 pulgadas con interfaz SATA III de 120 GB.\n\nAlcanza hasta 500 MB/s en lectura y 400 MB/s en escritura. Puede alojar el sistema, programas o archivos.\n\nMarca Netac\n\nModelo SA500\n\nInterfaz SATA III\n\nFactor de forma 2.5 pulgadas\n\nCapacidad 120 GB\n\nMáxima velocidad de lectura 500 MB/s\n\nMáxima velocidad de escritura 400 MB/s\n\nDimensiones 100 x 69.85 x 7 mm",
-   "caracteristicas": {
-    "Marca": "Netac",
-    "Interfaz": "SATA III",
-    "Garantía": "3 años",
-    "IVA": "10.5",
-    "Dimensiones": "100 x 69.85 x 7 mm",
-    "Factor de forma": "2.5 pulgadas",
-    "Máxima velocidad de lectura": "500MB/s",
-    "Máxima velocidad de escritura": "400MB/s",
-    "MTTF": "1.500.000 horas"
-   },
-   "precio_desde": 42000.0,
-   "moneda": "ARS",
-   "disponible": false,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/159587/50025120_1.jpg?v=638300437533130000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/159588/50025120_2.jpg?v=639294073957600000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/159589/50025120_3.jpg?v=639294073957670000"
-   ],
-   "variantes": [
-    {
-     "sku": "81101",
-     "opciones": {
-      "Capacidad": "120GB",
-      "stockensucursal": "0"
-     },
-     "precio": 42000.0,
-     "precio_anterior": null,
-     "disponible": false,
-     "preorden": false,
-     "stock": 0,
-     "url": "https://www.diamondcomputacion.com.ar/disco-solido-ssd-netac-sa500-120gb/p?skuId=953"
-    }
-   ]
-  },
-  {
    "titulo": "Cable Alimentación 220V",
    "url": "https://www.diamondcomputacion.com.ar/cable-de-alimentacion-220v/p",
    "marca": "Genérico",
@@ -64655,7 +64418,7 @@
       "Capacidad": "64GB Verde neón",
       "stockensucursal": "0"
      },
-     "precio": 11300.0,
+     "precio": 10400.0,
      "precio_anterior": null,
      "disponible": false,
      "preorden": false,
@@ -68026,6 +67789,51 @@
    ]
   },
   {
+   "titulo": "Procesador AMD Ryzen 7 5700X 4.6 Ghz",
+   "url": "https://www.diamondcomputacion.com.ar/procesador-amd-ryzen-7-5700x-46-ghz/p",
+   "marca": "AMD",
+   "categorias": [
+    "Componentes de PC",
+    "Procesadores",
+    "AMD"
+   ],
+   "descripcion": "Armá una PC para alternar entre aplicaciones exigentes con el AMD Ryzen 7 5700X. Tiene 8 núcleos y 16 hilos para aprovechar el trabajo en paralelo.\n\nUsa el zócalo AM4 y alcanza hasta 4.6 GHz.\n\nMarca AMD\n\nModelo Ryzen 7 5700X\n\nZócalo AM4\n\nCantidad de núcleos 8\n\nCantidad de subprocesos 16\n\nVelocidad máxima 4.6 GHz\n\nGráficos integrados No\n\nCooler incluido No\n\nTDP 65 W",
+   "caracteristicas": {
+    "Modelo": "Ryzen 7 5700X",
+    "Velocidad mínima": "3.4 GHz",
+    "Velocidad máxima": "4.6 GHz",
+    "Cantidad de núcleos": "8",
+    "Cantidad de subprocesos": "16",
+    "Cooler Stock": "No",
+    "IVA": "10.5%",
+    "Graficos Integrados": "No",
+    "stockensucursal": "0",
+    "Caché": "32MB",
+    "TDP": "65 W",
+    "Zocalo": "AM4"
+   },
+   "precio_desde": 461000.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/155975/57005770_3.jpg?v=638013505194400000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/155976/57005770_4.jpg?v=639159150912370000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/155977/57005770_5.jpg?v=639159150912670000"
+   ],
+   "variantes": [
+    {
+     "sku": "57005770",
+     "opciones": {},
+     "precio": 461000.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 1,
+     "url": "https://www.diamondcomputacion.com.ar/procesador-amd-ryzen-7-5700x-46-ghz/p?skuId=189"
+    }
+   ]
+  },
+  {
    "titulo": "Procesador AMD Ryzen 7 5700G 4.6 Ghz",
    "url": "https://www.diamondcomputacion.com.ar/procesador-amd-ryzen-7-5700g/p",
    "marca": "AMD",
@@ -68132,7 +67940,7 @@
     "Cooler Stock": "Si",
     "IVA": "10.5%",
     "Graficos Integrados": "No",
-    "stockensucursal": "0",
+    "stockensucursal": "1",
     "Caché": "8MB",
     "TDP": "65 W",
     "Zocalo": "AM4"
