@@ -1,39 +1,9 @@
 {
  "tienda": "Vesna",
  "url": "https://vesna.com.ar",
- "generado": "2027-01-01T00:53:43+00:00",
- "total": 249,
+ "generado": "2027-01-01T08:46:45+00:00",
+ "total": 247,
  "productos": [
-  {
-   "titulo": "Neceser Drimia Animal Print",
-   "url": "https://vesna.com.ar/productos/neceser-drimia-animal-print-pzij3/",
-   "marca": "Vesna",
-   "categorias": [],
-   "descripcion": "Neceser Drimia con estampa animal print de Vesna. Ideal para regalar o completar tus accesorios. Comprá online con envío a todo el país.",
-   "caracteristicas": {},
-   "precio_desde": 55000.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://acdn-us.mitiendanube.com/stores/006/867/643/products/08aac9a8-9414-429e-9de0-70f3ea45eeaa-a50c867d667b3d4b3f17951138365933-1024-1024.webp",
-    "https://acdn-us.mitiendanube.com/stores/006/867/643/products/b27fa199-592a-41a2-951f-1efeec832d5d-e8725d8c7814ffe1be17951138386538-1024-1024.webp",
-    "https://acdn-us.mitiendanube.com/stores/006/867/643/products/bb857737-f3b4-4c05-900f-79b850dd0929-8d0328c8d56019d31517951138405751-1024-1024.webp"
-   ],
-   "variantes": [
-    {
-     "sku": "AC1601##TU",
-     "opciones": {
-      "Talle": "TALLE UNICO"
-     },
-     "precio": 55000.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 12,
-     "url": "https://vesna.com.ar/productos/neceser-drimia-animal-print-pzij3/"
-    }
-   ]
-  },
   {
    "titulo": "Falda Suzie",
    "url": "https://vesna.com.ar/productos/falda-suzie-cnz6q/",
@@ -6903,6 +6873,7 @@
     {
      "sku": "S27CNLAR#NA#U",
      "opciones": {
+      "Color": "NATURAL",
       "Talle": "U"
      },
      "precio": 70000.0,
@@ -6910,19 +6881,7 @@
      "disponible": true,
      "preorden": false,
      "stock": 1,
-     "url": "https://vesna.com.ar/productos/cinto-laramie/?variant=1592501629"
-    },
-    {
-     "sku": "S27CNLAR#SU#U",
-     "opciones": {
-      "Talle": "U"
-     },
-     "precio": 70000.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://vesna.com.ar/productos/cinto-laramie/?variant=1592501655"
+     "url": "https://vesna.com.ar/productos/cinto-laramie/"
     }
    ]
   },
@@ -8421,40 +8380,6 @@
      "preorden": false,
      "stock": 8,
      "url": "https://vesna.com.ar/productos/buzo-nogot-ndpx9/?variant=1632913361"
-    }
-   ]
-  },
-  {
-   "titulo": "Pantalon Glasto",
-   "url": "https://vesna.com.ar/productos/pantalon-glasto/",
-   "marca": "Vesna",
-   "categorias": [
-    "Verano 2026/2027",
-    "Pantalones y Jeans"
-   ],
-   "descripcion": "El Pantalón Glasto está confeccionado en denim elastizado de algodón.\n\nEs de corte barrel y tiro medio.\n\nPresenta bolsillo italiano al frente y plaqué en la espalda.\n\nSe accede por cierre reforzado y botón metálico.\n\nComposición\n\n100% Algodón",
-   "caracteristicas": {},
-   "precio_desde": 170000.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://acdn-us.mitiendanube.com/stores/006/867/643/products/bcdc2ddf-3b0b-4d79-b3ef-8704123b7881-a0b4235c50f633bd4917885412741712-1024-1024.webp",
-    "https://acdn-us.mitiendanube.com/stores/006/867/643/products/adc0c18f-9029-4304-8fdf-708a72cbe593-8bca5044c93ff1fe6517885412759366-1024-1024.webp",
-    "https://acdn-us.mitiendanube.com/stores/006/867/643/products/9d0b3544-6d0b-47f9-b9d5-babb9e4b803f-d5dcd6b70fb685749717885412779060-1024-1024.webp"
-   ],
-   "variantes": [
-    {
-     "sku": "S27PAGLA#CRU#32",
-     "opciones": {
-      "Color": "CRUDO",
-      "Talle": "32"
-     },
-     "precio": 170000.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://vesna.com.ar/productos/pantalon-glasto/"
     }
    ]
   },
