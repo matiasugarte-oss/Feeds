@@ -1,7 +1,7 @@
 {
  "tienda": "Vesna",
  "url": "https://vesna.com.ar",
- "generado": "2027-01-02T14:46:19+00:00",
+ "generado": "2027-01-02T20:18:01+00:00",
  "total": 247,
  "productos": [
   {
@@ -94,7 +94,6 @@
     {
      "sku": "S27CNNAV#MR#TU",
      "opciones": {
-      "Color": "MARRON",
       "Talle": "TALLE UNICO"
      },
      "precio": 65000.0,
@@ -107,7 +106,6 @@
     {
      "sku": "S27CNNAV#SU#TU",
      "opciones": {
-      "Color": "SUELA",
       "Talle": "TALLE UNICO"
      },
      "precio": 65000.0,
@@ -2659,9 +2657,9 @@
      },
      "precio": 220000.0,
      "precio_anterior": null,
-     "disponible": true,
+     "disponible": false,
      "preorden": false,
-     "stock": 1,
+     "stock": 0,
      "url": "https://vesna.com.ar/productos/vestido-kavi-1nsv9/?variant=1629953620"
     },
     {
@@ -3675,19 +3673,6 @@
    ],
    "variantes": [
     {
-     "sku": "S27MUBIS#CRU#M",
-     "opciones": {
-      "Color": "CRUDO",
-      "Talle": "M"
-     },
-     "precio": 76000.0,
-     "precio_anterior": 95000.0,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://vesna.com.ar/productos/musculosa-bisbe/?variant=1577897497"
-    },
-    {
      "sku": "S27MUBIS#NE#L",
      "opciones": {
       "Color": "NEGRO",
@@ -4026,7 +4011,6 @@
     {
      "sku": "S27CAGIA#BE#L",
      "opciones": {
-      "Color": "BEIGE",
       "Talle": "L"
      },
      "precio": 220000.0,
@@ -4039,7 +4023,6 @@
     {
      "sku": "S27CAGIA#BE#M",
      "opciones": {
-      "Color": "BEIGE",
       "Talle": "M"
      },
      "precio": 220000.0,
@@ -4052,7 +4035,6 @@
     {
      "sku": "S27CAGIA#BE#S",
      "opciones": {
-      "Color": "BEIGE",
       "Talle": "S"
      },
      "precio": 220000.0,
@@ -4065,7 +4047,6 @@
     {
      "sku": "S27CAGIA#CEL#M",
      "opciones": {
-      "Color": "CELESTE",
       "Talle": "M"
      },
      "precio": 220000.0,
@@ -4078,7 +4059,6 @@
     {
      "sku": "S27CAGIA#NE#L",
      "opciones": {
-      "Color": "NEGRO",
       "Talle": "L"
      },
      "precio": 220000.0,
@@ -4091,7 +4071,6 @@
     {
      "sku": "S27CAGIA#NE#M",
      "opciones": {
-      "Color": "NEGRO",
       "Talle": "M"
      },
      "precio": 220000.0,
@@ -4104,7 +4083,6 @@
     {
      "sku": "S27CAGIA#NE#S",
      "opciones": {
-      "Color": "NEGRO",
       "Talle": "S"
      },
      "precio": 220000.0,
@@ -4117,7 +4095,6 @@
     {
      "sku": "S27CAGIA#VE#L",
      "opciones": {
-      "Color": "VERDE",
       "Talle": "L"
      },
      "precio": 220000.0,
@@ -4130,7 +4107,6 @@
     {
      "sku": "S27CAGIA#VE#M",
      "opciones": {
-      "Color": "VERDE",
       "Talle": "M"
      },
      "precio": 220000.0,
@@ -4143,7 +4119,6 @@
     {
      "sku": "S27CAGIA#VE#S",
      "opciones": {
-      "Color": "VERDE",
       "Talle": "S"
      },
      "precio": 220000.0,
@@ -6885,6 +6860,7 @@
     {
      "sku": "S27CNLAR#NA#U",
      "opciones": {
+      "Color": "NATURAL",
       "Talle": "U"
      },
      "precio": 70000.0,
@@ -9330,19 +9306,6 @@
      "url": "https://vesna.com.ar/productos/campera-alida/?variant=1643272074"
     },
     {
-     "sku": "S27CMALI#MA#L",
-     "opciones": {
-      "Color": "MATIZADO",
-      "Talle": "L"
-     },
-     "precio": 217500.0,
-     "precio_anterior": 290000.0,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://vesna.com.ar/productos/campera-alida/?variant=1643272097"
-    },
-    {
      "sku": "S27CMALI#NE#L",
      "opciones": {
       "Color": "NEGRO",
@@ -11599,18 +11562,6 @@
      "url": "https://vesna.com.ar/productos/camisa-valeriana-azul-denim/?variant=1519850984"
     },
     {
-     "sku": "D626P##S",
-     "opciones": {
-      "Talle": "S"
-     },
-     "precio": 245000.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://vesna.com.ar/productos/camisa-valeriana-azul-denim/?variant=1519850985"
-    },
-    {
      "sku": "D626P##XL",
      "opciones": {
       "Talle": "XL"
@@ -12298,19 +12249,6 @@
      "preorden": false,
      "stock": 1,
      "url": "https://vesna.com.ar/productos/jean-gani-15kei/?variant=1629957028"
-    },
-    {
-     "sku": "S27JEGAN#CEL#32",
-     "opciones": {
-      "Color": "CELESTE",
-      "Talle": "32"
-     },
-     "precio": 175000.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://vesna.com.ar/productos/jean-gani-15kei/?variant=1629957112"
     }
    ]
   },
@@ -13487,7 +13425,7 @@
     {
      "sku": "D676P##24",
      "opciones": {
-      "Color": "24"
+      "Talle": "24"
      },
      "precio": 190000.0,
      "precio_anterior": null,
@@ -13499,7 +13437,7 @@
     {
      "sku": "D676P##26",
      "opciones": {
-      "Color": "26"
+      "Talle": "26"
      },
      "precio": 190000.0,
      "precio_anterior": null,
@@ -13511,7 +13449,7 @@
     {
      "sku": "D676P##28",
      "opciones": {
-      "Color": "28"
+      "Talle": "28"
      },
      "precio": 190000.0,
      "precio_anterior": null,
@@ -13523,7 +13461,7 @@
     {
      "sku": "D676P##30",
      "opciones": {
-      "Color": "30"
+      "Talle": "30"
      },
      "precio": 190000.0,
      "precio_anterior": null,
@@ -13535,7 +13473,7 @@
     {
      "sku": "D676P##32",
      "opciones": {
-      "Color": "32"
+      "Talle": "32"
      },
      "precio": 190000.0,
      "precio_anterior": null,
@@ -14389,19 +14327,6 @@
      "preorden": false,
      "stock": 1,
      "url": "https://vesna.com.ar/productos/chaqueta-stevie/?variant=1612581999"
-    },
-    {
-     "sku": "S27CQSTE#BE#S",
-     "opciones": {
-      "Color": "BEIGE",
-      "Talle": "S"
-     },
-     "precio": 147000.0,
-     "precio_anterior": 245000.0,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://vesna.com.ar/productos/chaqueta-stevie/?variant=1621954753"
     },
     {
      "sku": "S27CQSTE#BE#XL",
@@ -16155,7 +16080,6 @@
     {
      "sku": "S27PADIX#CRU#L",
      "opciones": {
-      "Color": "CRUDO",
       "Talle": "L"
      },
      "precio": 190000.0,
@@ -16168,7 +16092,6 @@
     {
      "sku": "S27PADIX#CRU#M",
      "opciones": {
-      "Color": "CRUDO",
       "Talle": "M"
      },
      "precio": 190000.0,
@@ -16181,7 +16104,6 @@
     {
      "sku": "S27PADIX#CRU#S",
      "opciones": {
-      "Color": "CRUDO",
       "Talle": "S"
      },
      "precio": 190000.0,
@@ -16194,7 +16116,6 @@
     {
      "sku": "S27PADIX#NE#M",
      "opciones": {
-      "Color": "NEGRO",
       "Talle": "M"
      },
      "precio": 190000.0,
@@ -16207,7 +16128,6 @@
     {
      "sku": "S27PADIX#NE#S",
      "opciones": {
-      "Color": "NEGRO",
       "Talle": "S"
      },
      "precio": 190000.0,
@@ -16216,19 +16136,6 @@
      "preorden": false,
      "stock": 1,
      "url": "https://vesna.com.ar/productos/pantalon-dixie/?variant=1604838241"
-    },
-    {
-     "sku": "S27PADIX#NE#XL",
-     "opciones": {
-      "Color": "NEGRO",
-      "Talle": "XL"
-     },
-     "precio": 190000.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://vesna.com.ar/productos/pantalon-dixie/?variant=1665194633"
     }
    ]
   },
@@ -16495,7 +16402,7 @@
     {
      "sku": "ZV168F##0",
      "opciones": {
-      "Color": "TALLE UNICO (0)"
+      "Talle": "TALLE UNICO (0)"
      },
      "precio": 192000.0,
      "precio_anterior": null,
@@ -16507,7 +16414,7 @@
     {
      "sku": "ZV168F##TU",
      "opciones": {
-      "Color": "TALLE UNICO (TU)"
+      "Talle": "TALLE UNICO (TU)"
      },
      "precio": 192000.0,
      "precio_anterior": null,
@@ -16683,19 +16590,6 @@
      "preorden": false,
      "stock": 1,
      "url": "https://vesna.com.ar/productos/vestido-arya-tfots/?variant=1629953551"
-    },
-    {
-     "sku": "S27VEARY#CEL#L",
-     "opciones": {
-      "Color": "CELESTE",
-      "Talle": "L"
-     },
-     "precio": 175000.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://vesna.com.ar/productos/vestido-arya-tfots/?variant=1629953575"
     },
     {
      "sku": "S27VEARY#CEL#M",

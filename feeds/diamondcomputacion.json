@@ -1,8 +1,8 @@
 {
  "tienda": "Diamond Computacion",
  "url": "https://www.diamondcomputacion.com.ar",
- "generado": "2027-01-02T14:40:18+00:00",
- "total": 1505,
+ "generado": "2027-01-02T20:11:47+00:00",
+ "total": 1511,
  "productos": [
   {
    "titulo": "Memoria MicroSD Hiksemi Neo Con Adaptador",
@@ -62,7 +62,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/memoria-microsd-hiksemi-neo/p?skuId=1554"
     },
     {
@@ -856,7 +856,7 @@
       "Monitor": "Sin monitor",
       "SSD": "960GB"
      },
-     "precio": 1347700.0,
+     "precio": 1543100.0,
      "precio_anterior": null,
      "disponible": false,
      "preorden": false,
@@ -1368,6 +1368,52 @@
    ]
   },
   {
+   "titulo": "Auricular Redragon Cragblade H541 3.5mm",
+   "url": "https://www.diamondcomputacion.com.ar/auricular-redragon-cragblade-h541/p",
+   "marca": "Redragon",
+   "categorias": [
+    "Perifericos",
+    "Auriculares"
+   ],
+   "descripcion": "Redragon Cragblade H541. Escuchá el juego y hablá con tu equipo con un auricular estéreo de parlantes de 53 mm y micrófono desmontable.\n\nAjustá el volumen o silenciá el micrófono desde el control del cable. Conectalo a una entrada combinada de 3,5 mm o usá el divisor incluido si tu PC tiene entradas separadas.\n\nMarca Redragon\n\nModelo Cragblade H541\n\nConexión 3,5 mm\n\nParlantes 53 mm\n\nCable 2 m\n\nIncluye Divisor en Y para audio y micrófono",
+   "caracteristicas": {
+    "Marca": "Redragon",
+    "Modelo": "H541 Cragblade",
+    "Color": "Negro",
+    "Driver": "53 mm",
+    "Marco": "ABS",
+    "Almohadillas": "Felpa",
+    "IVA": "21%",
+    "Inalámbrico": "No",
+    "Peso": "0,276 ± 0,01 kg",
+    "Largo del Cable": "2 m",
+    "Compatibilidad": "PC / Mac / Celulares / Nintendo Switch / PlayStation / Xbox",
+    "Patron Polar": "Omnidireccional"
+   },
+   "precio_desde": 65800.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169537/6950376731395_1.png?v=639276901693330000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/170314/sku3456foto02.jpg?v=639313855576700000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/170315/sku3456foto03.jpg?v=639313855577330000"
+   ],
+   "variantes": [
+    {
+     "sku": "6950376731395",
+     "opciones": {
+      "stockensucursal": "0"
+     },
+     "precio": 65800.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 1,
+     "url": "https://www.diamondcomputacion.com.ar/auricular-redragon-cragblade-h541/p?skuId=3456"
+    }
+   ]
+  },
+  {
    "titulo": "Teclado AULA F75 Wireless RGB",
    "url": "https://www.diamondcomputacion.com.ar/teclado-aula-f75-wireless-rgb/p",
    "marca": "AULA",
@@ -1406,7 +1452,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/teclado-aula-f75-wireless-rgb/p?skuId=3426"
     },
     {
@@ -2922,51 +2968,6 @@
      "preorden": false,
      "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/memoria-ram-8gb-ddr4-3200mhz-aimerican-telekinesis/p?skuId=3646"
-    }
-   ]
-  },
-  {
-   "titulo": "Procesador AMD Ryzen 5 5600GE",
-   "url": "https://www.diamondcomputacion.com.ar/procesador-amd-ryzen-5-5600ge/p",
-   "marca": "AMD",
-   "categorias": [
-    "Componentes de PC",
-    "Procesadores",
-    "AMD"
-   ],
-   "descripcion": "Armá tu PC con el AMD Ryzen 5 5600GE y sus 6 núcleos y 12 hilos. Es una base para navegar, trabajar con documentos y alternar entre aplicaciones.\n\nUsa el zócalo AM4 y alcanza hasta 4.4 GHz. Integra gráficos en el procesador.\n\nMarca AMD\n\nModelo Ryzen 5 5600GE\n\nZócalo AM4\n\nCantidad de núcleos 6\n\nCantidad de subprocesos 12\n\nFrecuencia Base 1900 MHz\n\nVelocidad máxima Hasta 4.4 GHz\n\nGráficos integrados Si\n\nCooler incluido Si\n\nTDP 35 W",
-   "caracteristicas": {
-    "Modelo": "Ryzen 5 5600GE",
-    "Velocidad mínima": "3.4 GHz",
-    "Velocidad máxima": "Hasta 4.4 GHz",
-    "Cantidad de núcleos": "6",
-    "Cantidad de subprocesos": "12",
-    "Cooler Stock": "Si",
-    "IVA": "10.5%",
-    "Graficos Integrados": "Si",
-    "Frecuencia Base": "1900 MHz",
-    "Bloques": "7",
-    "stockensucursal": "0",
-    "Caché": "L2: 3 MB\nL3: 16 MB",
-    "TDP": "35 W",
-    "Zocalo": "AM4"
-   },
-   "precio_desde": 332800.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169539/730143313742_1.png?v=639276908873230000"
-   ],
-   "variantes": [
-    {
-     "sku": "730143313742",
-     "opciones": {},
-     "precio": 332800.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://www.diamondcomputacion.com.ar/procesador-amd-ryzen-5-5600ge/p?skuId=3436"
     }
    ]
   },
@@ -5443,85 +5444,6 @@
      "preorden": false,
      "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/kit-netmak-nm-gc479-gamer-4-en-1/p?skuId=4059"
-    }
-   ]
-  },
-  {
-   "titulo": "Gabinete MSI PAG Pano M110A sin Fuente",
-   "url": "https://www.diamondcomputacion.com.ar/gabinete-msi-pag-pano-m110a-sin-fuente/p",
-   "marca": "MSI",
-   "categorias": [
-    "Componentes de PC",
-    "Gabinetes"
-   ],
-   "descripcion": "El MSI PAG Pano M110A es un gabinete para PC que se entrega sin fuente de alimentación para que puedas elegirla según tu configuración.\n\nAdmite placas Micro ATX y Mini ITX. Tiene dos ventiladores de 120 mm en la parte superior y uno en la parte trasera.",
-   "caracteristicas": {
-    "Ventiladores incluidos": "Superior: 2 x 120 mm auto-RGB / Trasero: 1 x 120 mm auto-RGB",
-    "Ventiladores admitidos": "Superior: 2 x 120 mm o 2 x 140 mm / Trasero: 1 x 120 mm / Lateral: 2 x 120 mm / Inferior: 2 x 120 mm",
-    "Puertos de expansión": "5",
-    "Dimensiones": "448 x 210 x 369 mm",
-    "IVA": "10.5%",
-    "stockensucursal": "0",
-    "Tamaño de mother": "Micro ATX / Mini ITX",
-    "Espacio de GPU": "330 mm",
-    "Espacio de CPU": "160 mm",
-    "Refrigeración Liquida": "Superior: 120 / 240 mm; trasero: 120 mm",
-    "Fuente": "No",
-    "Bahía 3.5\"": "2 x 3.5 pulgadas",
-    "Bahía 2.5\"": "1 x 2.5 pulgadas"
-   },
-   "precio_desde": 84800.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/171075/sku4058foto01.png?v=639340834942870000"
-   ],
-   "variantes": [
-    {
-     "sku": "4723456760738",
-     "opciones": {},
-     "precio": 84800.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://www.diamondcomputacion.com.ar/gabinete-msi-pag-pano-m110a-sin-fuente/p?skuId=4058"
-    }
-   ]
-  },
-  {
-   "titulo": "Cooler Gabinete Sentey F70 120mm RGB OEM Bulk",
-   "url": "https://www.diamondcomputacion.com.ar/cooler-gabinete-sentey-f70-120mm-rgb/p",
-   "marca": "Sentey",
-   "categorias": [
-    "Componentes de PC",
-    "Coolers",
-    "Gabinete"
-   ],
-   "descripcion": "Ventilador Sentey F70 de 120 mm con iluminación RGB fija para sumar circulación de aire en un gabinete de PC compatible.\n\nSe ofrece en presentación OEM Bulk. Para planificar el montaje, identificá una posición libre de 120 mm y definí si necesitás entrada o extracción de aire.",
-   "caracteristicas": {
-    "Dimensión del ventilador": "120 mm",
-    "IVA": "21%",
-    "stockensucursal": "0",
-    "Conexión": "Molex",
-    "Iluminación": "RGB fijo"
-   },
-   "precio_desde": 5300.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/171178/sku4057foto01.png?v=639341571213600000"
-   ],
-   "variantes": [
-    {
-     "sku": "251201010",
-     "opciones": {},
-     "precio": 5300.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 100,
-     "url": "https://www.diamondcomputacion.com.ar/cooler-gabinete-sentey-f70-120mm-rgb/p?skuId=4057"
     }
    ]
   },
@@ -8241,6 +8163,43 @@
      "preorden": false,
      "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/netmak-nm-ca102/p?skuId=3883"
+    }
+   ]
+  },
+  {
+   "titulo": "Parlante Portátil Fenda PA300 con Bluetooth y Ruedas",
+   "url": "https://www.diamondcomputacion.com.ar/fenda-pa300/p",
+   "marca": "Genérico",
+   "categorias": [
+    "Accesorios Celulares",
+    "Parlantes"
+   ],
+   "descripcion": "Parlante Fenda PA300 con Bluetooth, entrada auxiliar, USB y radio FM. El formato tipo valija incluye ruedas y manija para facilitar el traslado.\n\nDos parlantes de 7 pulgadas, dos tweeters de 2 pulgadas y luces multicolor.\n\nReproduce desde Bluetooth, entrada auxiliar o USB y cuenta con radio FM.\n\nCarro con ruedas y manija de transporte.",
+   "caracteristicas": {
+    "Entradas de audio": "Jack 3,5 mm, USB",
+    "Forma de conexión inalámbrica": "Bluetooth",
+    "Iluminación LED": "RGB",
+    "Portátil": "Sí",
+    "stockensucursal": "1",
+    "IVA": "21%"
+   },
+   "precio_desde": 694900.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/170818/sku3882foto01.png?v=639324213847800000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/170820/sku3882foto02.png?v=639324213878330000"
+   ],
+   "variantes": [
+    {
+     "sku": "6924053406906",
+     "opciones": {},
+     "precio": 694900.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 1,
+     "url": "https://www.diamondcomputacion.com.ar/fenda-pa300/p?skuId=3882"
     }
    ]
   },
@@ -13988,7 +13947,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/fuente-asus-prime-650w-80-plus-650b-bronce-black/p?skuId=3644"
     }
    ]
@@ -19515,7 +19474,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/fuente-sentey-mbp850-vm-850w-80-bronze/p?skuId=3377"
     }
    ]
@@ -21190,6 +21149,138 @@
      "preorden": false,
      "stock": 0,
      "url": "https://www.diamondcomputacion.com.ar/filamento-elegoo-pla-plus-rapido-1-75mm-1kg/p?skuId=3323"
+    }
+   ]
+  },
+  {
+   "titulo": "Filamento Elegoo PLA+ 1.75mm 1kg",
+   "url": "https://www.diamondcomputacion.com.ar/filamento-elegoo-pla-plus-1-75mm-1kg/p",
+   "marca": "Elegoo",
+   "categorias": [
+    "Insumos Impresión 3D",
+    "Filamentos"
+   ],
+   "descripcion": "Imprimí tus piezas con el filamento Elegoo PLA+ 1.75 mm 1kg. Es para impresoras compatibles con filamento de 1.75 mm.\n\nElegoo PLA+ 1.75mm 1kg es un filamento de PLA+ para impresión 3D.\n\nEl filamento mide 1,75 mm de diámetro y viene en una bobina de 1 kg.\n\nMarca Elegoo\n\nModelo PLA+ 1.75mm 1kg\n\nMaterial PLA+\n\nDiámetro (mm) 1.75\n\nPeso neto (kg) 1\n\nTemperatura de extrusión recomendada 200 - 230 °C (recomendado 215 °C)\n\nTemperatura de cama recomendada 35 - 65 °C\n\nDiámetro 1.75 mm\n\nPeso neto 1kg\n\nVariantes\n\nColores · Beige, Natural, Rosa, Space Grey, Marrón, Púrpura, Verde Claro, Verde Marino",
+   "caracteristicas": {
+    "Material": "PLA+",
+    "Diámetro (mm)": "1.75",
+    "Peso neto (kg)": "1",
+    "Temperatura de extrusión recomendada": "200 - 230 °C (recomendado 215 °C)",
+    "Temperatura de cama recomendada": "35 - 65 °C",
+    "IVA": "21%"
+   },
+   "precio_desde": 25900.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/170016/sku3573foto01.png?v=639306074969330000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/170004/sku3570foto01.png?v=639306074954900000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169218/502030518_1.png?v=639251810232970000"
+   ],
+   "variantes": [
+    {
+     "sku": "502030071",
+     "opciones": {
+      "Color": "Verde Claro",
+      "stockensucursal": "0"
+     },
+     "precio": 26000.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 10,
+     "url": "https://www.diamondcomputacion.com.ar/filamento-elegoo-pla-plus-1-75mm-1kg/p?skuId=3573"
+    },
+    {
+     "sku": "502030163",
+     "opciones": {
+      "Color": "Gris Espacial",
+      "stockensucursal": "0"
+     },
+     "precio": 26000.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 10,
+     "url": "https://www.diamondcomputacion.com.ar/filamento-elegoo-pla-plus-1-75mm-1kg/p?skuId=3570"
+    },
+    {
+     "sku": "502030518",
+     "opciones": {
+      "Color": "Natural",
+      "stockensucursal": "0"
+     },
+     "precio": 27700.0,
+     "precio_anterior": null,
+     "disponible": false,
+     "preorden": false,
+     "stock": 0,
+     "url": "https://www.diamondcomputacion.com.ar/filamento-elegoo-pla-plus-1-75mm-1kg/p?skuId=3309"
+    },
+    {
+     "sku": "502030313",
+     "opciones": {
+      "Color": "Marrón",
+      "stockensucursal": "0"
+     },
+     "precio": 25900.0,
+     "precio_anterior": null,
+     "disponible": false,
+     "preorden": false,
+     "stock": 0,
+     "url": "https://www.diamondcomputacion.com.ar/filamento-elegoo-pla-plus-1-75mm-1kg/p?skuId=3571"
+    },
+    {
+     "sku": "502030233",
+     "opciones": {
+      "Color": "Rosa",
+      "stockensucursal": "0"
+     },
+     "precio": 25900.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 100,
+     "url": "https://www.diamondcomputacion.com.ar/filamento-elegoo-pla-plus-1-75mm-1kg/p?skuId=3448"
+    },
+    {
+     "sku": "502030234",
+     "opciones": {
+      "Color": "Púrpura",
+      "stockensucursal": "0"
+     },
+     "precio": 26000.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 100,
+     "url": "https://www.diamondcomputacion.com.ar/filamento-elegoo-pla-plus-1-75mm-1kg/p?skuId=3572"
+    },
+    {
+     "sku": "502030162",
+     "opciones": {
+      "Color": "Verde Marino",
+      "stockensucursal": "0"
+     },
+     "precio": 26000.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 10,
+     "url": "https://www.diamondcomputacion.com.ar/filamento-elegoo-pla-plus-1-75mm-1kg/p?skuId=3574"
+    },
+    {
+     "sku": "502030235",
+     "opciones": {
+      "Color": "Beige",
+      "stockensucursal": "0"
+     },
+     "precio": 26100.0,
+     "precio_anterior": null,
+     "disponible": false,
+     "preorden": false,
+     "stock": 0,
+     "url": "https://www.diamondcomputacion.com.ar/filamento-elegoo-pla-plus-1-75mm-1kg/p?skuId=3308"
     }
    ]
   },
@@ -24434,7 +24525,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/micr-fono-inal-mbrico-profesional-netmak-nm-mc16/p?skuId=3168"
     }
    ]
@@ -27121,7 +27212,7 @@
     "Tecnología de conectividad": "Wi-Fi 6 / AX3000 Dual Band",
     "Tasa de transferencia de datos": "Hasta 2402 Mbps en 5 GHz + hasta 574 Mbps en 2.4 GHz",
     "Interfaz": "USB",
-    "stockensucursal": "0",
+    "stockensucursal": "1",
     "IVA": "10.5"
    },
    "precio_desde": 64700.0,
@@ -31184,6 +31275,52 @@
    ]
   },
   {
+   "titulo": "Escritorio Gamer Raptor Glow Station SE RGB",
+   "url": "https://www.diamondcomputacion.com.ar/escritorio-gamer-raptor-glow-station-se-rgb/p",
+   "marca": "Raptor",
+   "categorias": [
+    "Sillas y Escritorios",
+    "Escritorios"
+   ],
+   "descripcion": "Escritorio Gamer Raptor Glow Station SE RGB. La superficie o estructura usa madera mdf. Mide 120 x 60 x 75 cm.\n\nMarca Raptor\n\nMedidas 120 x 60 x 75 cm\n\nMaterial de la tapa Madera MDF\n\nMaterial de la estructura Metal\n\nPasacables Sí\n\nRegulación de altura No\n\nSoporte para monitor No",
+   "caracteristicas": {
+    "Tipo de escritorio": "Gamer",
+    "Material de la tapa": "Madera MDF",
+    "Material de la estructura": "Metal",
+    "Color": "Negro",
+    "Medidas": "120 x 60 x 75 cm",
+    "Peso": "15 kg",
+    "IVA": "21%",
+    "Pasacables": "Sí",
+    "Soporte para monitor": "No",
+    "Soporte para CPU": "No",
+    "Gancho para auriculares": "Sí",
+    "Iluminación RGB": "Sí",
+    "Regulación de altura": "No",
+    "stockensucursal": "0"
+   },
+   "precio_desde": 158900.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167076/0000000000418176000351252RAP-ESC-SE-RGB-005---1-.jpg?v=639172308177670000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167077/0000000000418176000251252RAP-ESC-SE-RGB-005---2-.jpg?v=639172308178030000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167078/0000000000418176000151251RAP-ESC-SE-RGB-005---3-.jpg?v=639172308178070000"
+   ],
+   "variantes": [
+    {
+     "sku": "418176",
+     "opciones": {},
+     "precio": 158900.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 10,
+     "url": "https://www.diamondcomputacion.com.ar/escritorio-gamer-raptor-glow-station-se-rgb/p?skuId=2812"
+    }
+   ]
+  },
+  {
    "titulo": "Placa de video MSI GeForce RTX 5050 Ventus 2X OC 8GB",
    "url": "https://www.diamondcomputacion.com.ar/placa-de-video-msi-rtx-5050-ventus-2x-oc-8g/p",
    "marca": "MSI",
@@ -31349,6 +31486,52 @@
      "preorden": false,
      "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/placa-de-video-msi-gt1030-4g-lp-ddr4-oc/p?skuId=2804"
+    }
+   ]
+  },
+  {
+   "titulo": "Escritorio Gamer Raptor Glow Station RGB",
+   "url": "https://www.diamondcomputacion.com.ar/escritorio-gamer-raptor-glow-station-rgb/p",
+   "marca": "Raptor",
+   "categorias": [
+    "Sillas y Escritorios",
+    "Escritorios"
+   ],
+   "descripcion": "Escritorio Gamer Raptor Glow Station RGB. La superficie o estructura usa madera mdf. Mide 120 x 60 x 75 cm.\n\nMarca Raptor\n\nMedidas 120 x 60 x 75 cm\n\nMaterial de la tapa Madera MDF\n\nMaterial de la estructura Metal\n\nPasacables Sí\n\nRegulación de altura No\n\nSoporte para monitor No",
+   "caracteristicas": {
+    "Tipo de escritorio": "Gamer",
+    "Material de la tapa": "Madera MDF",
+    "Material de la estructura": "Metal",
+    "Color": "Negro",
+    "Medidas": "120 x 60 x 75 cm",
+    "Peso": "15 kg",
+    "IVA": "21%",
+    "Pasacables": "Sí",
+    "Soporte para monitor": "No",
+    "Soporte para CPU": "No",
+    "Gancho para auriculares": "Sí",
+    "Iluminación RGB": "Sí",
+    "Regulación de altura": "No",
+    "stockensucursal": "0"
+   },
+   "precio_desde": 425500.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167079/000000000041817753015RAP-ESC-SE-RGB-005---1-.jpg?v=639172309276970000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167080/0000000000418177000253100RAP-ESC-SE-RGB-005---3-.jpg?v=639172309276970000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/167081/0000000000418177000353100RAP-ESC-SE-RGB-005---2-.jpg?v=639172309276970000"
+   ],
+   "variantes": [
+    {
+     "sku": "418177",
+     "opciones": {},
+     "precio": 425500.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 10,
+     "url": "https://www.diamondcomputacion.com.ar/escritorio-gamer-raptor-glow-station-rgb/p?skuId=2803"
     }
    ]
   },
@@ -33213,7 +33396,7 @@
      "sku": "6950376721983",
      "opciones": {
       "Color": "Negro",
-      "stockensucursal": "0"
+      "stockensucursal": "1"
      },
      "precio": 28000.0,
      "precio_anterior": null,
@@ -33686,6 +33869,38 @@
      "preorden": false,
      "stock": 99999,
      "url": "https://www.diamondcomputacion.com.ar/hub-usb-20-7-puertos-cswitch-individual/p?skuId=2665"
+    }
+   ]
+  },
+  {
+   "titulo": "Hub Tipo C a 3 puertos USB 2.0 + 1 USB 3.0 NM-AC09",
+   "url": "https://www.diamondcomputacion.com.ar/hub-tipo-c-a-3-puertos-usb-20-1-usb-30-nm-ac09/p",
+   "marca": "Genérico",
+   "categorias": [
+    "Conectividad",
+    "Hubs USB"
+   ],
+   "descripcion": "Hub Tipo C a 3 puertos USB 2.0 + 1 USB 3.0 NM-AC09 permite conectar accesorios USB desde el puerto USB -C del equipo.\n\nConexión USB",
+   "caracteristicas": {
+    "IVA": "21%",
+    "stockensucursal": "0"
+   },
+   "precio_desde": 6300.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/166562/Netmak-HUB-Tipo-C-a-3x-USB-2-1x-USB-3NM-AC09--1-.jpg?v=639179895912800000"
+   ],
+   "variantes": [
+    {
+     "sku": "904549033",
+     "opciones": {},
+     "precio": 6300.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 10,
+     "url": "https://www.diamondcomputacion.com.ar/hub-tipo-c-a-3-puertos-usb-20-1-usb-30-nm-ac09/p?skuId=2664"
     }
    ]
   },
@@ -35284,7 +35499,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/auricular-netmak-nm-melow-touch-bt/p?skuId=2592"
     }
    ]
@@ -39032,7 +39247,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 99999,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/memoria-microsd-adata/p?skuId=2616"
     },
     {
@@ -39669,7 +39884,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/soporte-netmak-celular-para-auto-universal-nm-hc16/p?skuId=2399"
     }
    ]
@@ -39918,7 +40133,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/cargador-dell-19-5v-3-34a-original-4-5x3mm/p?skuId=2391"
     }
    ]
@@ -41239,7 +41454,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/adaptador-vga-h-a-hdmi-h-entrada-audio-y-fuente/p?skuId=2313"
     }
    ]
@@ -46371,7 +46586,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/gabinete-thermaltake-s200-tg-argb/p?skuId=2037"
     },
     {
@@ -48845,6 +49060,70 @@
      "preorden": false,
      "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/mouse-intco-gamer-7d-rgb-rdl-403/p?skuId=1935"
+    }
+   ]
+  },
+  {
+   "titulo": "Mouse Gamer HyperX Pulsefire Haste 2 Core Wireless",
+   "url": "https://www.diamondcomputacion.com.ar/mouse-gamer-hyperx-pulsefire-haste-2-core-wireless/p",
+   "marca": "HyperX",
+   "categorias": [
+    "Perifericos",
+    "Mouse"
+   ],
+   "descripcion": "Tené más controles al alcance de la mano con el HyperX Pulsefire Haste 2 Core. Tiene 6 botones. El sensor ofrece una resolución de 12000 DPI.\n\nSe conecta por Bluetooth.\n\nMarca HyperX\n\nModelo Pulsefire Haste 2 Core\n\nTipo de mouse Gamer\n\nSensor HyperX Core\n\nResolución 12000 DPI\n\nInalámbrico Sí\n\nBluetooth Sí\n\nCantidad de botones 6\n\nVariantes\n\nColores · Negro, Blanco",
+   "caracteristicas": {
+    "Tipo de mouse": "Gamer",
+    "Inalámbrico": "Sí",
+    "Bluetooth": "Sí",
+    "Iluminación": "No",
+    "Garantía": "2 años con el fabricante",
+    "Sensor": "HyperX Core",
+    "Resolución": "12000 DPI",
+    "Velocidad": "300 IPS",
+    "Aceleracion": "35 G",
+    "Tasa de sondeo": "1 000 Hz",
+    "IVA": "10.5",
+    "Tamaño": "124.3 x 66.8 x 38.2 mm",
+    "Grosor": "38.2 mm",
+    "Cantidad de botones": "6",
+    "Peso": "0,07 kg",
+    "Durabilidad": "20 millones de clics"
+   },
+   "precio_desde": 66700.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/162584/hyperx_pulsefire_haste_2_core_wireless_black_8r2e6aa_main_1_900x.webp.webp?v=638811870863370000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/162585/hyperx_pulsefire_haste_2_core_wireless_black_8r2e6aa_angle_2_900x.webp.webp?v=638811870864470000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/162586/hyperx_pulsefire_haste_2_core_wireless_black_8r2e6aa_angle_4_900x.webp.webp?v=638811870864470000"
+   ],
+   "variantes": [
+    {
+     "sku": "45546213213",
+     "opciones": {
+      "Color": "Negro",
+      "stockensucursal": "0"
+     },
+     "precio": 66700.0,
+     "precio_anterior": null,
+     "disponible": false,
+     "preorden": false,
+     "stock": 0,
+     "url": "https://www.diamondcomputacion.com.ar/mouse-gamer-hyperx-pulsefire-haste-2-core-wireless/p?skuId=1619"
+    },
+    {
+     "sku": "197498115399",
+     "opciones": {
+      "Color": "Blanco",
+      "stockensucursal": "0"
+     },
+     "precio": 76900.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 100,
+     "url": "https://www.diamondcomputacion.com.ar/mouse-gamer-hyperx-pulsefire-haste-2-core-wireless/p?skuId=1934"
     }
    ]
   },
@@ -53557,9 +53836,9 @@
      },
      "precio": 100200.0,
      "precio_anterior": null,
-     "disponible": true,
+     "disponible": false,
      "preorden": false,
-     "stock": 1,
+     "stock": 0,
      "url": "https://www.diamondcomputacion.com.ar/teclado-redragon-horus-k622-tkl-mecanico-rgb/p?skuId=1291"
     },
     {
@@ -54125,7 +54404,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/pendrive-hiksemi-m200r/p?skuId=3362"
     },
     {
@@ -55582,53 +55861,6 @@
      "preorden": false,
      "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/gabinete-msi-mag-forge-m100a-fan-rgb/p?skuId=1440"
-    }
-   ]
-  },
-  {
-   "titulo": "Gabinete Redragon Wheeljack RGB GC-606B+PS002",
-   "url": "https://www.diamondcomputacion.com.ar/gabinete-redragon-wheeljack-rgb-600w/p",
-   "marca": "Redragon",
-   "categorias": [
-    "Componentes de PC",
-    "Gabinetes"
-   ],
-   "descripcion": "Armá tu PC en el Redragon Wheeljack RGB GC-606B+PS002. El gabinete admite placas madre Mini-ITX, Micro-ATX, ATX.\n\nAdmite placas de video de hasta 310 mm y disipadores de hasta 170 mm. El gabinete incluye puertos 2 x USB 3.0, 1 x USB 2.0, 1 x conector combinado de audio/micrófono, Botones de encendido, reinicio y control de modo RGB.​.\n\nMarca Redragon\n\nModelo Wheeljack RGB GC-606B+PS002\n\nFormato de placa madre admitido Mini-ITX, Micro-ATX, ATX\n\nLargo máximo de placa de video 310 mm\n\nAltura máxima de disipador 170 mm\n\nPuertos del gabinete 2 x USB 3.0, 1 x USB 2.0, 1 x conector combinado de audio/micrófono, Botones de encendido, reinicio y control de modo RGB.​\n\nRadiadores compatibles Frontal: hasta 240 mm; Trasero: 120 mm\n\nFuente incluida Si",
-   "caracteristicas": {
-    "Color": "Negro",
-    "Puertos de expansión": "7",
-    "Material": "Acero / Vidrio templado",
-    "Dimensiones": "450mm x 210 mm x 430 mm",
-    "IVA": "10.5",
-    "Tamaño de mother": "Mini-ITX, Micro-ATX, ATX",
-    "Espacio de GPU": "310 mm",
-    "Espacio de CPU": "170 mm",
-    "Cooler de aire": "170 mm",
-    "Refrigeración Liquida": "Frontal: hasta 240 mm; Trasero: 120 mm",
-    "Fuente": "Si",
-    "Bahía 3.5\"": "2",
-    "Bahía 2.5\"": "2",
-    "Puertos I/O": "2 x USB 3.0, 1 x USB 2.0, 1 x conector combinado de audio/micrófono, Botones de encendido, reinicio y control de modo RGB.​"
-   },
-   "precio_desde": 200500.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/161906/WHEELJACK-B-C.png.png?v=638803260930600000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/161907/WHEELJACK-B.png.png?v=638803260930900000"
-   ],
-   "variantes": [
-    {
-     "sku": "6950376717801",
-     "opciones": {
-      "stockensucursal": "0"
-     },
-     "precio": 200500.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://www.diamondcomputacion.com.ar/gabinete-redragon-wheeljack-rgb-600w/p?skuId=1436"
     }
    ]
   },
@@ -58998,7 +59230,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/memoria-ram-ddr4-3200mhz-hiksemi-armor/p?skuId=1066"
     },
     {
@@ -60358,7 +60590,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/procesador-amd-ryzen-7-8700g/p?skuId=1059"
     }
    ]
@@ -60448,6 +60680,117 @@
      "preorden": false,
      "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/placa-de-video-asus-rtx-3050-dual-6gb-oc/p?skuId=1056"
+    }
+   ]
+  },
+  {
+   "titulo": "Memoria RAM DDR3 1600MHz Hiksemi Hiker",
+   "url": "https://www.diamondcomputacion.com.ar/memoria-ram-ddr3-1600mhz-hiksemi-hiker/p",
+   "marca": "Hiksemi",
+   "categorias": [
+    "Componentes de PC",
+    "Memorias Ram",
+    "PC"
+   ],
+   "descripcion": "Hiksemi Hiker es un módulo DDR3 para una PC de escritorio.\n\nFunciona a 1600 MHz.\n\nMarca Hiksemi\n\nModelo Hiker\n\nTipo de memoria DDR3\n\nVelocidad 1600 MHz\n\nRGB No\n\nVariantes\n\n8 GB\n\n4 GB",
+   "caracteristicas": {
+    "Marca": "Hiksemi",
+    "Modelo": "Hiker",
+    "IVA": "10.5",
+    "Tipo": "DDR3",
+    "Velocidad": "1600MHz",
+    "RGB": "No"
+   },
+   "precio_desde": 26900.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/163604/D_NQ_NP_815747-MLA83086680389_032025-O.webp?v=638848267035670000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/163605/D_NQ_NP_710450-MLA83086603801_032025-O.webp?v=638848267036000000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/163606/memoria-4gb-ddr3-1600-hikvision--hiksemi-0.jpg?v=638848267036130000"
+   ],
+   "variantes": [
+    {
+     "sku": "213094",
+     "opciones": {
+      "Capacidad": "4GB",
+      "stockensucursal": "0"
+     },
+     "precio": 26900.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 10,
+     "url": "https://www.diamondcomputacion.com.ar/memoria-ram-ddr3-1600mhz-hiksemi-hiker/p?skuId=1908"
+    },
+    {
+     "sku": "213095",
+     "opciones": {
+      "Capacidad": "8GB",
+      "stockensucursal": "0"
+     },
+     "precio": 58800.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 100,
+     "url": "https://www.diamondcomputacion.com.ar/memoria-ram-ddr3-1600mhz-hiksemi-hiker/p?skuId=1055"
+    }
+   ]
+  },
+  {
+   "titulo": "Teclado HyperX Alloy Origins PBT Mecánico RGB",
+   "url": "https://www.diamondcomputacion.com.ar/teclado-hyperx-alloy-origins-pbt-merco-blue/p",
+   "marca": "HyperX",
+   "categorias": [
+    "Perifericos",
+    "Teclados"
+   ],
+   "descripcion": "Cargá números y trabajá con planillas con el HyperX Alloy Origins PBT Mecánico RGB. Tiene formato completo y conserva el teclado numérico. Usa switches HyperX Blue.\n\nTiene formato 100%, distribución en español, conexión USB.\n\nMarca HyperX\n\nModelo Alloy Origins PBT Mecánico RGB\n\nTipo de teclado Mecánico\n\nTamaño 100%\n\nIdioma Español\n\nTipo de switch HyperX Blue\n\nTipo de conector USB\n\nInalámbrico No\n\nColor de la retroiluminación RGB\n\nCompatibilidad PC, PS5, PS4, Xbox Series X|S, Xbox One",
+   "caracteristicas": {
+    "Garantía": "2 Años",
+    "Compatibilidad": "PC, PS5, PS4, Xbox Series X|S, Xbox One",
+    "Tipo de switch": "HyperX Blue",
+    "Operación": "Clicky",
+    "Fuerza": "50 g",
+    "Punto de acción": "1.8 mm",
+    "Distancia total": "3.8 mm",
+    "IVA": "10.5%",
+    "Inalámbrico": "No",
+    "Color del teclado": "Negro",
+    "Color de la retroiluminación": "RGB",
+    "Tipo de conector": "USB",
+    "Peso": "1,075 kg",
+    "Dimensiones": "442.5 x 132.5 x 36.39 mm",
+    "Largo del Cable": "1.8 m",
+    "Tipo de teclado": "Mecánico",
+    "Idioma": "Español",
+    "Tamaño": "100%",
+    "Reposa muñecas": "No",
+    "Resistente a salpicaduras": "Sí",
+    "Antighosting": "Sí",
+    "Rollover": "N-key rollover"
+   },
+   "precio_desde": 133700.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/160145/196548258284_1.jpg?v=638506931201100000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/160146/196548258284_2.jpg?v=638757405095130000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/160147/196548258284_3.jpg?v=638757405095130000"
+   ],
+   "variantes": [
+    {
+     "sku": "196548258284",
+     "opciones": {
+      "stockensucursal": "0"
+     },
+     "precio": 133700.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 1,
+     "url": "https://www.diamondcomputacion.com.ar/teclado-hyperx-alloy-origins-pbt-merco-blue/p?skuId=1047"
     }
    ]
   },
@@ -61068,6 +61411,51 @@
      "preorden": false,
      "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/fuente-para-pc-noga-650w/p?skuId=958"
+    }
+   ]
+  },
+  {
+   "titulo": "SSD 120GB Netac SA500",
+   "url": "https://www.diamondcomputacion.com.ar/disco-solido-ssd-netac-sa500-120gb/p",
+   "marca": "Netac",
+   "categorias": [
+    "Componentes de PC",
+    "Discos Rígidos",
+    "Sólidos"
+   ],
+   "descripcion": "Renová tu PC o notebook con el Netac SA500. Este SSD se instala en una bahía de 2,5 pulgadas y usa una conexión SATA III.\n\nNetac SA500 es un SSD interno en formato 2.5 pulgadas con interfaz SATA III de 120 GB.\n\nAlcanza hasta 500 MB/s en lectura y 400 MB/s en escritura. Puede alojar el sistema, programas o archivos.\n\nMarca Netac\n\nModelo SA500\n\nInterfaz SATA III\n\nFactor de forma 2.5 pulgadas\n\nCapacidad 120 GB\n\nMáxima velocidad de lectura 500 MB/s\n\nMáxima velocidad de escritura 400 MB/s\n\nDimensiones 100 x 69.85 x 7 mm",
+   "caracteristicas": {
+    "Marca": "Netac",
+    "Interfaz": "SATA III",
+    "Garantía": "3 años",
+    "IVA": "10.5",
+    "Dimensiones": "100 x 69.85 x 7 mm",
+    "Factor de forma": "2.5 pulgadas",
+    "Máxima velocidad de lectura": "500MB/s",
+    "Máxima velocidad de escritura": "400MB/s",
+    "MTTF": "1.500.000 horas"
+   },
+   "precio_desde": 47400.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/159587/50025120_1.jpg?v=638300437533130000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/159588/50025120_2.jpg?v=639294073957600000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/159589/50025120_3.jpg?v=639294073957670000"
+   ],
+   "variantes": [
+    {
+     "sku": "81101",
+     "opciones": {
+      "Capacidad": "120GB",
+      "stockensucursal": "0"
+     },
+     "precio": 47400.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 100,
+     "url": "https://www.diamondcomputacion.com.ar/disco-solido-ssd-netac-sa500-120gb/p?skuId=953"
     }
    ]
   },
@@ -63036,102 +63424,6 @@
    ]
   },
   {
-   "titulo": "SSD 120GB Netac SA500",
-   "url": "https://www.diamondcomputacion.com.ar/disco-solido-ssd-netac-sa500-120gb/p",
-   "marca": "Netac",
-   "categorias": [
-    "Componentes de PC",
-    "Discos Rígidos",
-    "Sólidos"
-   ],
-   "descripcion": "Renová tu PC o notebook con el Netac SA500. Este SSD se instala en una bahía de 2,5 pulgadas y usa una conexión SATA III.\n\nNetac SA500 es un SSD interno en formato 2.5 pulgadas con interfaz SATA III de 120 GB.\n\nAlcanza hasta 500 MB/s en lectura y 400 MB/s en escritura. Puede alojar el sistema, programas o archivos.\n\nMarca Netac\n\nModelo SA500\n\nInterfaz SATA III\n\nFactor de forma 2.5 pulgadas\n\nCapacidad 120 GB\n\nMáxima velocidad de lectura 500 MB/s\n\nMáxima velocidad de escritura 400 MB/s\n\nDimensiones 100 x 69.85 x 7 mm",
-   "caracteristicas": {
-    "Marca": "Netac",
-    "Interfaz": "SATA III",
-    "Garantía": "3 años",
-    "IVA": "10.5",
-    "Dimensiones": "100 x 69.85 x 7 mm",
-    "Factor de forma": "2.5 pulgadas",
-    "Máxima velocidad de lectura": "500MB/s",
-    "Máxima velocidad de escritura": "400MB/s",
-    "MTTF": "1.500.000 horas"
-   },
-   "precio_desde": 42000.0,
-   "moneda": "ARS",
-   "disponible": false,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/159587/50025120_1.jpg?v=638300437533130000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/159588/50025120_2.jpg?v=639294073957600000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/159589/50025120_3.jpg?v=639294073957670000"
-   ],
-   "variantes": [
-    {
-     "sku": "81101",
-     "opciones": {
-      "Capacidad": "120GB",
-      "stockensucursal": "0"
-     },
-     "precio": 42000.0,
-     "precio_anterior": null,
-     "disponible": false,
-     "preorden": false,
-     "stock": 0,
-     "url": "https://www.diamondcomputacion.com.ar/disco-solido-ssd-netac-sa500-120gb/p?skuId=953"
-    }
-   ]
-  },
-  {
-   "titulo": "Motherboard ASUS TUF B550M-PLUS WiFi DDR4 AM4",
-   "url": "https://www.diamondcomputacion.com.ar/mother-asus-tuf-b550m-plus/p",
-   "marca": "ASUS",
-   "categorias": [
-    "Componentes de PC",
-    "Motherboards",
-    "AMD"
-   ],
-   "descripcion": "Armá tu PC sobre la ASUS TUF B550 M-PLUS WiFi. Usa zócalo AM4 y tiene 4 ranuras DDR4 para distribuir la memoria del equipo.\n\nASUS TUF B550M-PLUS WiFi combina el chipset AMD B550 con zócalo AM4.\n\nPara almacenamiento ofrece 2x M.2, 4x SATA.\n\nMarca ASUS\n\nModelo TUF B550M-PLUS WiFi\n\nZócalo AM4\n\nChipset AMD B550\n\nDiseño Micro-ATX\n\nRAM DDR4\n\nSlots RAM 4\n\nInterfaz de almacenamiento 2x M.2, 4x SATA\n\nLAN Realtek RTL8125B 2.5 Gb Ethernet TUF LANGuard",
-   "caracteristicas": {
-    "Procesador": "Zócalo AMD AM4 para procesadores de escritorio AMD Ryzen™ 5000 Series/ 5000 G-Series/ 4000 G-Series/ 3000 Series",
-    "Chipset": "AMD B550",
-    "RAM": "DDR4",
-    "Audio": "Realtek ALC S1200A / 7.1 canales / S/PDIF",
-    "LAN": "Realtek RTL8125B 2.5Gb Ethernet TUF LANGuard",
-    "Wireless": "Intel® Wi-Fi 6 AX200 2x2 Wi-Fi 6 (802.11 a/b/g/n/ac/ax) admite 1024QAM/OFDMA/MU-MIMO Admite una velocidad de datos máxima de hasta 2,4 Gbps Admite frecuencia de doble banda 2,4/5 GHz Admite ancho de banda de canal: HT20/HT40/HT80/HT160 Admite interfaz PCIe",
-    "BIOS": "AMI UEFI",
-    "Diseño": "Micro-ATX",
-    "Zocalo": "AM4",
-    "Slots RAM": "4",
-    "IVA": "10.5%",
-    "Puertos de expansión": "Procesadores de escritorio AMD Ryzen™ 5000 Series/ 3000 Series 1 x PCIe 4.0 x16 (modo x16) Procesadores de escritorio AMD Ryzen™ 5000 G-Series/ 4000 G-Series 1 x PCIe 3.0 x16 (modo x16) Chipset AMD B550 1 x PCIe 3.0 x16 (modo x4) * 1 1 x PCIe 3.0 x1 * 1 * Compatibilidad con la bifurcación de PCIe para la función RAID en la CPU.",
-    "Interfaz de almacenamiento": "2x M.2, 4x SATA",
-    "USB": "Puerto USB trasero ( Total 8 ) 2 x puerto(s) USB 3.2 Gen 2(1 x Tipo-A +1 x USB Type-C ® ) 4 x puerto(s) USB 3.2 Gen 1(4 x Tipo-A) 2 x puerto(s) USB 2.0(2 x Tipo-A) Puerto USB frontal (6 en total) 2 x puerto(s) USB 3.2 Gen 1(2 x Tipo-A) 4 x puerto(s) USB 2.0(4 x Tipo -A)",
-    "Conectores internos E/S": "1 x conector(es) de ventilador de CPU 1 x conector(es) de ventilador OPT de CPU 2 x conector(es) de ventilador de chasis 2 x cabezales de tira Aura RGB 1 x cabezal(es) direccionable(s) Gen 2 1 x USB 3.2 Gen 1 (hasta 5 Gbps ) conector(es) compatible(s) adicional(es) 2 USB 3.2 Gen 1 puerto(s) 2 x USB 2.0 conector(es) compatible(s) adicional(es) 4 USB 2.0 puerto(s) 1 x M.2 Socket 3 con tecla M, compatibilidad con dispositivos de almacenamiento tipo 2242/2260/2280 (modo SATA y modo X4 PCIE) 1 x M.2 Socket 3 con tecla M, compatibilidad con dispositivos de almacenamiento tipo 2242/2260/2280/22110 (modo SATA y modo X4 PCIE) 1 x SPI Encabezado TPM 4 x conector(es) SATA 6Gb/s 1 x conector(es) de alimentación EATX de 24 pines 1 x conector(es) de alimentación EATX 12V de 8 pines 1 x conector(es) de audio del panel frontal (AAFP) 1 puente(s) CMOS transparente(s) 1 conector del panel del sistema 1 cabezal de puerto COM 1 conector de altavoz",
-    "Conectores del panel trasero": "1 x puerto(s) combo de teclado/mouse PS/2 1 x DisplayPort 1 x HDMI 1 x puerto(s) LAN (2.5G) 2 x USB 3.2 Gen 2 (azul verdoso) (1 x Type-A+1 x USB Type-C ® ) 2 x USB 2.0 4 x USB 3.2 Gen 1 (azul) (un puerto se puede cambiar a USB BIOS FlashBack ™ ) 1 x salida S/PDIF óptica 5 x conector(es) de audio 1 x botón BIOS FlashBack ™ (s) 1 módulo Wi-Fi de ASUS"
-   },
-   "precio_desde": 339800.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/158857/384441_1.jpg?v=638169092729570000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/158858/384441_2.jpg?v=639155827349000000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/158859/384441_3.jpg?v=639155827349300000"
-   ],
-   "variantes": [
-    {
-     "sku": "384441",
-     "opciones": {
-      "stockensucursal": "0"
-     },
-     "precio": 339800.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://www.diamondcomputacion.com.ar/mother-asus-tuf-b550m-plus/p?skuId=751"
-    }
-   ]
-  },
-  {
    "titulo": "Parlante Netmak NM-9025 2.0",
    "url": "https://www.diamondcomputacion.com.ar/parlante-netmak-nm-9025/p",
    "marca": "Netmak",
@@ -63803,6 +64095,43 @@
    ]
   },
   {
+   "titulo": "Placa de red TP-Link T2UB USB AC600 Nano WiFi BT",
+   "url": "https://www.diamondcomputacion.com.ar/placa-de-red-wifi-usb-tplink-ac600-nanobt/p",
+   "marca": "TP Link",
+   "categorias": [
+    "Conectividad",
+    "Placas de red"
+   ],
+   "descripcion": "Sumá una conexión de red wlan a tu computadora con el TP Link T2UB.\n\nSe conecta por USB y ofrece una tasa de transferencia de 600 Mbps.\n\nMarca TP Link\n\nModelo T2UB\n\nTecnología de conectividad WLAN\n\nInterfaz USB\n\nTasa de transferencia de datos 600 Mbps",
+   "caracteristicas": {
+    "Tecnología de conectividad": "WLAN",
+    "Tasa de transferencia de datos": "600 Mbps",
+    "Interfaz": "USB",
+    "stockensucursal": "0",
+    "IVA": "21%"
+   },
+   "precio_desde": 22600.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/158589/6935364006686_1.jpg?v=638163222643430000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/158590/6935364006686_2.jpg?v=638163222748030000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/158591/6935364006686_3.jpg?v=638163222858130000"
+   ],
+   "variantes": [
+    {
+     "sku": "6935364006686",
+     "opciones": {},
+     "precio": 22600.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 1,
+     "url": "https://www.diamondcomputacion.com.ar/placa-de-red-wifi-usb-tplink-ac600-nanobt/p?skuId=695"
+    }
+   ]
+  },
+  {
    "titulo": "Placa de red TP-Link T2U USB AC600 WiFi",
    "url": "https://www.diamondcomputacion.com.ar/placa-de-red-wifi-usb-tplink-ac600/p",
    "marca": "TP Link",
@@ -63871,7 +64200,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/placa-de-red-wifi-usb-tplink-ac1300-plus/p?skuId=693"
     }
    ]
@@ -67724,6 +68053,50 @@
    ]
   },
   {
+   "titulo": "Procesador AMD Ryzen 7 5700G 4.6 Ghz",
+   "url": "https://www.diamondcomputacion.com.ar/procesador-amd-ryzen-7-5700g/p",
+   "marca": "AMD",
+   "categorias": [
+    "Componentes de PC",
+    "Procesadores",
+    "AMD"
+   ],
+   "descripcion": "Armá una PC para alternar entre aplicaciones exigentes con el AMD Ryzen 7 5700G. Tiene 8 núcleos y 16 hilos para aprovechar el trabajo en paralelo.\n\nUsa el zócalo AM4 y alcanza hasta 4.6 GHz. Integra gráficos en el procesador.\n\nMarca AMD\n\nModelo Ryzen 7 5700G\n\nZócalo AM4\n\nCantidad de núcleos 8\n\nCantidad de subprocesos 16\n\nFrecuencia Base 2000 MHz\n\nVelocidad máxima 4.6 GHz\n\nGráficos integrados Si\n\nCooler incluido Si\n\nTDP 45 - 65 W",
+   "caracteristicas": {
+    "Modelo": "Ryzen 7 5700G",
+    "Velocidad mínima": "3.8 GHz",
+    "Velocidad máxima": "4.6 GHz",
+    "Cantidad de núcleos": "8",
+    "Cantidad de subprocesos": "16",
+    "Cooler Stock": "Si",
+    "IVA": "10.5%",
+    "Graficos Integrados": "Si",
+    "Frecuencia Base": "2000 MHz",
+    "stockensucursal": "0",
+    "Caché": "16MB",
+    "TDP": "45 - 65 W",
+    "Zocalo": "AM4"
+   },
+   "precio_desde": 472600.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/155972/57007_1.jpg?v=638013505179900000"
+   ],
+   "variantes": [
+    {
+     "sku": "57007",
+     "opciones": {},
+     "precio": 472600.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 1,
+     "url": "https://www.diamondcomputacion.com.ar/procesador-amd-ryzen-7-5700g/p?skuId=188"
+    }
+   ]
+  },
+  {
    "titulo": "Procesador AMD Ryzen 5 5500 4.2 Ghz",
    "url": "https://www.diamondcomputacion.com.ar/procesador-amd-ryzen-5-5500-42-ghz/p",
    "marca": "AMD",
@@ -67786,7 +68159,7 @@
     "Cooler Stock": "Si",
     "IVA": "10.5%",
     "Graficos Integrados": "No",
-    "stockensucursal": "0",
+    "stockensucursal": "1",
     "Caché": "8MB",
     "TDP": "65 W",
     "Zocalo": "AM4"
