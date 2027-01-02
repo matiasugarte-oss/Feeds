@@ -1,8 +1,8 @@
 {
  "tienda": "Diamond Computacion",
  "url": "https://www.diamondcomputacion.com.ar",
- "generado": "2027-01-02T06:29:46+00:00",
- "total": 1511,
+ "generado": "2027-01-02T14:40:18+00:00",
+ "total": 1505,
  "productos": [
   {
    "titulo": "Memoria MicroSD Hiksemi Neo Con Adaptador",
@@ -82,7 +82,7 @@
      "sku": "415871",
      "opciones": {
       "Capacidad": "256GB",
-      "stockensucursal": "0"
+      "stockensucursal": "1"
      },
      "precio": 88000.0,
      "precio_anterior": null,
@@ -749,7 +749,7 @@
     "Wifi": "No",
     "Capacidad": "500 W"
    },
-   "precio_desde": 957900.0,
+   "precio_desde": 1159700.0,
    "moneda": "ARS",
    "disponible": true,
    "imagenes": [
@@ -766,7 +766,7 @@
       "Monitor": "Sin monitor",
       "SSD": "480GB"
      },
-     "precio": 957900.0,
+     "precio": 1159700.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
@@ -811,7 +811,7 @@
       "Monitor": "Sin monitor",
       "SSD": "960GB"
      },
-     "precio": 1024700.0,
+     "precio": 1265400.0,
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
@@ -2135,40 +2135,6 @@
      "preorden": false,
      "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/impresora-hp-m111a/p?skuId=2150"
-    }
-   ]
-  },
-  {
-   "titulo": "Pasta térmica Raptor Ice",
-   "url": "https://www.diamondcomputacion.com.ar/pasta-termica-raptor-ice-conductividad-8-3wm-k/p",
-   "marca": "Raptor",
-   "categorias": [
-    "Mantenimiento",
-    "Pastas Termicas"
-   ],
-   "descripcion": "Raptor Ice es un compuesto térmico para reducir la resistencia térmica entre el chip y la base del disipador.\n\nEl fabricante especifica para esta pasta una impedancia térmica inferior a 0,0014 °C·in²/W.\n\nMarca Raptor\n\nModelo Ice\n\nTipo Pasta térmica\n\nImpedancia térmica Menor a 0,0014 °C·in²/W",
-   "caracteristicas": {
-    "stockensucursal": "0",
-    "IVA": "21%"
-   },
-   "precio_desde": 10400.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/164105/0000000000417305000322689417305---3-.png?v=639148862062830000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/164106/0000000000417305000222689417305---4-.png?v=639148862062830000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/164107/000000000041730558298417305---1-.png?v=639148862063130000"
-   ],
-   "variantes": [
-    {
-     "sku": "417305",
-     "opciones": {},
-     "precio": 10400.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 10,
-     "url": "https://www.diamondcomputacion.com.ar/pasta-termica-raptor-ice-conductividad-8-3wm-k/p?skuId=1983"
     }
    ]
   },
@@ -8279,43 +8245,6 @@
    ]
   },
   {
-   "titulo": "Parlante Portátil Fenda PA300 con Bluetooth y Ruedas",
-   "url": "https://www.diamondcomputacion.com.ar/fenda-pa300/p",
-   "marca": "Genérico",
-   "categorias": [
-    "Accesorios Celulares",
-    "Parlantes"
-   ],
-   "descripcion": "Parlante Fenda PA300 con Bluetooth, entrada auxiliar, USB y radio FM. El formato tipo valija incluye ruedas y manija para facilitar el traslado.\n\nDos parlantes de 7 pulgadas, dos tweeters de 2 pulgadas y luces multicolor.\n\nReproduce desde Bluetooth, entrada auxiliar o USB y cuenta con radio FM.\n\nCarro con ruedas y manija de transporte.",
-   "caracteristicas": {
-    "Entradas de audio": "Jack 3,5 mm, USB",
-    "Forma de conexión inalámbrica": "Bluetooth",
-    "Iluminación LED": "RGB",
-    "Portátil": "Sí",
-    "stockensucursal": "1",
-    "IVA": "21%"
-   },
-   "precio_desde": 694900.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/170818/sku3882foto01.png?v=639324213847800000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/170820/sku3882foto02.png?v=639324213878330000"
-   ],
-   "variantes": [
-    {
-     "sku": "6924053406906",
-     "opciones": {},
-     "precio": 694900.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://www.diamondcomputacion.com.ar/fenda-pa300/p?skuId=3882"
-    }
-   ]
-  },
-  {
    "titulo": "Teclado USB Klip Xtreme Stylus KKS-050S Español",
    "url": "https://www.diamondcomputacion.com.ar/klip-xtreme-kks-050s/p",
    "marca": "Klipxtreme",
@@ -11119,7 +11048,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/parlante-netmak-nm-bora-usb-2-0-madera-19cm/p?skuId=3767"
     }
    ]
@@ -14250,7 +14179,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/teclado-genius-numerico-125-usb-c-black/p?skuId=3635"
     }
    ]
@@ -17042,7 +16971,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/simulador-raptor-overdrive/p?skuId=3468"
     }
    ]
@@ -18873,13 +18802,13 @@
      "sku": "215585",
      "opciones": {
       "Capacidad": "240GB",
-      "stockensucursal": "0"
+      "stockensucursal": "1"
      },
      "precio": 72300.0,
      "precio_anterior": null,
-     "disponible": false,
+     "disponible": true,
      "preorden": false,
-     "stock": 0,
+     "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/ssd-memox-sata-2-5/p?skuId=2829"
     }
    ]
@@ -19736,7 +19665,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/ssd-raptor-legacy-m-2-nvme/p?skuId=3393"
     },
     {
@@ -20953,7 +20882,7 @@
       "Color": "Amarillo",
       "stockensucursal": "0"
      },
-     "precio": 27600.0,
+     "precio": 25900.0,
      "precio_anterior": null,
      "disponible": false,
      "preorden": false,
@@ -21261,138 +21190,6 @@
      "preorden": false,
      "stock": 0,
      "url": "https://www.diamondcomputacion.com.ar/filamento-elegoo-pla-plus-rapido-1-75mm-1kg/p?skuId=3323"
-    }
-   ]
-  },
-  {
-   "titulo": "Filamento Elegoo PLA+ 1.75mm 1kg",
-   "url": "https://www.diamondcomputacion.com.ar/filamento-elegoo-pla-plus-1-75mm-1kg/p",
-   "marca": "Elegoo",
-   "categorias": [
-    "Insumos Impresión 3D",
-    "Filamentos"
-   ],
-   "descripcion": "Imprimí tus piezas con el filamento Elegoo PLA+ 1.75 mm 1kg. Es para impresoras compatibles con filamento de 1.75 mm.\n\nElegoo PLA+ 1.75mm 1kg es un filamento de PLA+ para impresión 3D.\n\nEl filamento mide 1,75 mm de diámetro y viene en una bobina de 1 kg.\n\nMarca Elegoo\n\nModelo PLA+ 1.75mm 1kg\n\nMaterial PLA+\n\nDiámetro (mm) 1.75\n\nPeso neto (kg) 1\n\nTemperatura de extrusión recomendada 200 - 230 °C (recomendado 215 °C)\n\nTemperatura de cama recomendada 35 - 65 °C\n\nDiámetro 1.75 mm\n\nPeso neto 1kg\n\nVariantes\n\nColores · Beige, Natural, Rosa, Space Grey, Marrón, Púrpura, Verde Claro, Verde Marino",
-   "caracteristicas": {
-    "Material": "PLA+",
-    "Diámetro (mm)": "1.75",
-    "Peso neto (kg)": "1",
-    "Temperatura de extrusión recomendada": "200 - 230 °C (recomendado 215 °C)",
-    "Temperatura de cama recomendada": "35 - 65 °C",
-    "IVA": "21%"
-   },
-   "precio_desde": 25900.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/170016/sku3573foto01.png?v=639306074969330000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/170004/sku3570foto01.png?v=639306074954900000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/169218/502030518_1.png?v=639251810232970000"
-   ],
-   "variantes": [
-    {
-     "sku": "502030071",
-     "opciones": {
-      "Color": "Verde Claro",
-      "stockensucursal": "0"
-     },
-     "precio": 26000.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 10,
-     "url": "https://www.diamondcomputacion.com.ar/filamento-elegoo-pla-plus-1-75mm-1kg/p?skuId=3573"
-    },
-    {
-     "sku": "502030163",
-     "opciones": {
-      "Color": "Gris Espacial",
-      "stockensucursal": "0"
-     },
-     "precio": 26000.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 10,
-     "url": "https://www.diamondcomputacion.com.ar/filamento-elegoo-pla-plus-1-75mm-1kg/p?skuId=3570"
-    },
-    {
-     "sku": "502030518",
-     "opciones": {
-      "Color": "Natural",
-      "stockensucursal": "0"
-     },
-     "precio": 27700.0,
-     "precio_anterior": null,
-     "disponible": false,
-     "preorden": false,
-     "stock": 0,
-     "url": "https://www.diamondcomputacion.com.ar/filamento-elegoo-pla-plus-1-75mm-1kg/p?skuId=3309"
-    },
-    {
-     "sku": "502030313",
-     "opciones": {
-      "Color": "Marrón",
-      "stockensucursal": "0"
-     },
-     "precio": 25900.0,
-     "precio_anterior": null,
-     "disponible": false,
-     "preorden": false,
-     "stock": 0,
-     "url": "https://www.diamondcomputacion.com.ar/filamento-elegoo-pla-plus-1-75mm-1kg/p?skuId=3571"
-    },
-    {
-     "sku": "502030233",
-     "opciones": {
-      "Color": "Rosa",
-      "stockensucursal": "0"
-     },
-     "precio": 25900.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 100,
-     "url": "https://www.diamondcomputacion.com.ar/filamento-elegoo-pla-plus-1-75mm-1kg/p?skuId=3448"
-    },
-    {
-     "sku": "502030234",
-     "opciones": {
-      "Color": "Púrpura",
-      "stockensucursal": "0"
-     },
-     "precio": 26000.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 100,
-     "url": "https://www.diamondcomputacion.com.ar/filamento-elegoo-pla-plus-1-75mm-1kg/p?skuId=3572"
-    },
-    {
-     "sku": "502030162",
-     "opciones": {
-      "Color": "Verde Marino",
-      "stockensucursal": "0"
-     },
-     "precio": 26000.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 10,
-     "url": "https://www.diamondcomputacion.com.ar/filamento-elegoo-pla-plus-1-75mm-1kg/p?skuId=3574"
-    },
-    {
-     "sku": "502030235",
-     "opciones": {
-      "Color": "Beige",
-      "stockensucursal": "0"
-     },
-     "precio": 26100.0,
-     "precio_anterior": null,
-     "disponible": false,
-     "preorden": false,
-     "stock": 0,
-     "url": "https://www.diamondcomputacion.com.ar/filamento-elegoo-pla-plus-1-75mm-1kg/p?skuId=3308"
     }
    ]
   },
@@ -26091,7 +25888,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/cable-hdmi-2-1-8k-2-metros-certificado/p?skuId=3084"
     }
    ]
@@ -33893,38 +33690,6 @@
    ]
   },
   {
-   "titulo": "Hub Tipo C a 3 puertos USB 2.0 + 1 USB 3.0 NM-AC09",
-   "url": "https://www.diamondcomputacion.com.ar/hub-tipo-c-a-3-puertos-usb-20-1-usb-30-nm-ac09/p",
-   "marca": "Genérico",
-   "categorias": [
-    "Conectividad",
-    "Hubs USB"
-   ],
-   "descripcion": "Hub Tipo C a 3 puertos USB 2.0 + 1 USB 3.0 NM-AC09 permite conectar accesorios USB desde el puerto USB -C del equipo.\n\nConexión USB",
-   "caracteristicas": {
-    "IVA": "21%",
-    "stockensucursal": "0"
-   },
-   "precio_desde": 6300.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/166562/Netmak-HUB-Tipo-C-a-3x-USB-2-1x-USB-3NM-AC09--1-.jpg?v=639179895912800000"
-   ],
-   "variantes": [
-    {
-     "sku": "904549033",
-     "opciones": {},
-     "precio": 6300.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 10,
-     "url": "https://www.diamondcomputacion.com.ar/hub-tipo-c-a-3-puertos-usb-20-1-usb-30-nm-ac09/p?skuId=2664"
-    }
-   ]
-  },
-  {
    "titulo": "Resma A4",
    "url": "https://www.diamondcomputacion.com.ar/resma-a4/p",
    "marca": "Genérico",
@@ -34869,7 +34634,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/cargador-celular-netmak-usb-c-con-cable/p?skuId=2629"
     },
     {
@@ -39004,7 +38769,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/camara-ip-cloud-tp-link-tapo-c200-wifi-full-hd/p?skuId=2434"
     }
    ]
@@ -39595,7 +39360,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/cooler-netmak-12cm-nm-ring-con-led-azul/p?skuId=2411"
     }
    ]
@@ -39904,7 +39669,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/soporte-netmak-celular-para-auto-universal-nm-hc16/p?skuId=2399"
     }
    ]
@@ -42191,6 +41956,73 @@
      "preorden": false,
      "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/cable-displayport-4k/p?skuId=2427"
+    }
+   ]
+  },
+  {
+   "titulo": "Cable Óptico Digital Toslink 2m",
+   "url": "https://www.diamondcomputacion.com.ar/cable-optico-digital-toslink-2mts/p",
+   "marca": "Genérico",
+   "categorias": [
+    "Conectividad",
+    "Cables"
+   ],
+   "descripcion": "Cable Óptico Digital Toslink 2m es un cable óptico Toslink de 2m para conectar equipos con audio digital óptico.\n\nLongitud 2m",
+   "caracteristicas": {
+    "IVA": "21%"
+   },
+   "precio_desde": 4300.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/165177/8855_1.jpg?v=639003801788730000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/165178/8855_2.jpg?v=639003801789030000"
+   ],
+   "variantes": [
+    {
+     "sku": "211012101",
+     "opciones": {
+      "stockensucursal": "0"
+     },
+     "precio": 4300.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 100,
+     "url": "https://www.diamondcomputacion.com.ar/cable-optico-digital-toslink-2mts/p?skuId=2280"
+    }
+   ]
+  },
+  {
+   "titulo": "Cable DisplayPort a HDMI 1.80m",
+   "url": "https://www.diamondcomputacion.com.ar/cable-displayport-a-hdmi-180/p",
+   "marca": "Genérico",
+   "categorias": [
+    "Conectividad",
+    "Cables"
+   ],
+   "descripcion": "Con Displayport A Hdmi 1.80 podés conectar equipos por DisplayPort / HDMI.\n\nEl cable tiene un largo de 1.80m.\n\nModelo Displayport A Hdmi 1.80\n\nLongitud 1.80m\n\nConexión DisplayPort / HDMI",
+   "caracteristicas": {
+    "IVA": "21%"
+   },
+   "precio_desde": 6200.0,
+   "moneda": "ARS",
+   "disponible": true,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/165176/Puresonic Cable Display Port a HDMI M13646 1 -1-.jpg?v=639003801344230000"
+   ],
+   "variantes": [
+    {
+     "sku": "45433222",
+     "opciones": {
+      "stockensucursal": "0"
+     },
+     "precio": 6200.0,
+     "precio_anterior": null,
+     "disponible": true,
+     "preorden": false,
+     "stock": 1,
+     "url": "https://www.diamondcomputacion.com.ar/cable-displayport-a-hdmi-180/p?skuId=2279"
     }
    ]
   },
@@ -45984,7 +45816,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 100,
      "url": "https://www.diamondcomputacion.com.ar/ups-lyonn-ctb/p?skuId=1378"
     }
    ]
@@ -49013,70 +48845,6 @@
      "preorden": false,
      "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/mouse-intco-gamer-7d-rgb-rdl-403/p?skuId=1935"
-    }
-   ]
-  },
-  {
-   "titulo": "Mouse Gamer HyperX Pulsefire Haste 2 Core Wireless",
-   "url": "https://www.diamondcomputacion.com.ar/mouse-gamer-hyperx-pulsefire-haste-2-core-wireless/p",
-   "marca": "HyperX",
-   "categorias": [
-    "Perifericos",
-    "Mouse"
-   ],
-   "descripcion": "Tené más controles al alcance de la mano con el HyperX Pulsefire Haste 2 Core. Tiene 6 botones. El sensor ofrece una resolución de 12000 DPI.\n\nSe conecta por Bluetooth.\n\nMarca HyperX\n\nModelo Pulsefire Haste 2 Core\n\nTipo de mouse Gamer\n\nSensor HyperX Core\n\nResolución 12000 DPI\n\nInalámbrico Sí\n\nBluetooth Sí\n\nCantidad de botones 6\n\nVariantes\n\nColores · Negro, Blanco",
-   "caracteristicas": {
-    "Tipo de mouse": "Gamer",
-    "Inalámbrico": "Sí",
-    "Bluetooth": "Sí",
-    "Iluminación": "No",
-    "Garantía": "2 años con el fabricante",
-    "Sensor": "HyperX Core",
-    "Resolución": "12000 DPI",
-    "Velocidad": "300 IPS",
-    "Aceleracion": "35 G",
-    "Tasa de sondeo": "1 000 Hz",
-    "IVA": "10.5",
-    "Tamaño": "124.3 x 66.8 x 38.2 mm",
-    "Grosor": "38.2 mm",
-    "Cantidad de botones": "6",
-    "Peso": "0,07 kg",
-    "Durabilidad": "20 millones de clics"
-   },
-   "precio_desde": 66700.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/162584/hyperx_pulsefire_haste_2_core_wireless_black_8r2e6aa_main_1_900x.webp.webp?v=638811870863370000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/162585/hyperx_pulsefire_haste_2_core_wireless_black_8r2e6aa_angle_2_900x.webp.webp?v=638811870864470000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/162586/hyperx_pulsefire_haste_2_core_wireless_black_8r2e6aa_angle_4_900x.webp.webp?v=638811870864470000"
-   ],
-   "variantes": [
-    {
-     "sku": "45546213213",
-     "opciones": {
-      "Color": "Negro",
-      "stockensucursal": "0"
-     },
-     "precio": 66700.0,
-     "precio_anterior": null,
-     "disponible": false,
-     "preorden": false,
-     "stock": 0,
-     "url": "https://www.diamondcomputacion.com.ar/mouse-gamer-hyperx-pulsefire-haste-2-core-wireless/p?skuId=1619"
-    },
-    {
-     "sku": "197498115399",
-     "opciones": {
-      "Color": "Blanco",
-      "stockensucursal": "0"
-     },
-     "precio": 76900.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 100,
-     "url": "https://www.diamondcomputacion.com.ar/mouse-gamer-hyperx-pulsefire-haste-2-core-wireless/p?skuId=1934"
     }
    ]
   },
@@ -53343,7 +53111,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/router-inal-tp-link-tl-wr840n/p?skuId=1608"
     }
    ]
@@ -53665,7 +53433,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/teclado-y-mouse-intco-inal-rdkm-700/p?skuId=1594"
     }
    ]
@@ -55252,7 +55020,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/gabinete-raptor-sentinel-tg-mt-rgb/p?skuId=1456"
     }
    ]
@@ -56428,7 +56196,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/fuente-thermaltake-smart-80-plus-white/p?skuId=2175"
     }
    ]
@@ -60684,156 +60452,6 @@
    ]
   },
   {
-   "titulo": "Memoria RAM DDR3 1600MHz Hiksemi Hiker",
-   "url": "https://www.diamondcomputacion.com.ar/memoria-ram-ddr3-1600mhz-hiksemi-hiker/p",
-   "marca": "Hiksemi",
-   "categorias": [
-    "Componentes de PC",
-    "Memorias Ram",
-    "PC"
-   ],
-   "descripcion": "Hiksemi Hiker es un módulo DDR3 para una PC de escritorio.\n\nFunciona a 1600 MHz.\n\nMarca Hiksemi\n\nModelo Hiker\n\nTipo de memoria DDR3\n\nVelocidad 1600 MHz\n\nRGB No\n\nVariantes\n\n8 GB\n\n4 GB",
-   "caracteristicas": {
-    "Marca": "Hiksemi",
-    "Modelo": "Hiker",
-    "IVA": "10.5",
-    "Tipo": "DDR3",
-    "Velocidad": "1600MHz",
-    "RGB": "No"
-   },
-   "precio_desde": 26900.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/163604/D_NQ_NP_815747-MLA83086680389_032025-O.webp?v=638848267035670000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/163605/D_NQ_NP_710450-MLA83086603801_032025-O.webp?v=638848267036000000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/163606/memoria-4gb-ddr3-1600-hikvision--hiksemi-0.jpg?v=638848267036130000"
-   ],
-   "variantes": [
-    {
-     "sku": "213094",
-     "opciones": {
-      "Capacidad": "4GB",
-      "stockensucursal": "0"
-     },
-     "precio": 26900.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 10,
-     "url": "https://www.diamondcomputacion.com.ar/memoria-ram-ddr3-1600mhz-hiksemi-hiker/p?skuId=1908"
-    },
-    {
-     "sku": "213095",
-     "opciones": {
-      "Capacidad": "8GB",
-      "stockensucursal": "0"
-     },
-     "precio": 58800.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 100,
-     "url": "https://www.diamondcomputacion.com.ar/memoria-ram-ddr3-1600mhz-hiksemi-hiker/p?skuId=1055"
-    }
-   ]
-  },
-  {
-   "titulo": "Webcam HyperX Vision S 4K",
-   "url": "https://www.diamondcomputacion.com.ar/webcam-hyperx-vision-s-4k-30-fps-1080p-60/p",
-   "marca": "HyperX",
-   "categorias": [
-    "Perifericos",
-    "Webcam"
-   ],
-   "descripcion": "Sumá video a tus reuniones con la HyperX Vision S. Captura en 4k 30fps.\n\nHyperX Vision S registra video en resolución 4k 30fps.\n\nSe conecta mediante USB.\n\nMarca HyperX\n\nModelo Vision S\n\nResolución máxima de video 4k 30fps\n\nTipo de conexión USB\n\nCon micrófono No",
-   "caracteristicas": {
-    "Marca": "HyperX",
-    "Modelo": "Vision S",
-    "Resolución máxima de video": "4k 30fps",
-    "IVA": "21%",
-    "stockensucursal": "0",
-    "Con micrófono": "No",
-    "Tipo de conexión": "USB"
-   },
-   "precio_desde": 95800.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/160165/197029365996_1.jpg?v=638506987642600000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/160166/197029365996_2.jpg?v=639250836648270000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/160167/197029365996_3.jpg?v=639250836648730000"
-   ],
-   "variantes": [
-    {
-     "sku": "197029365996",
-     "opciones": {},
-     "precio": 95800.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://www.diamondcomputacion.com.ar/webcam-hyperx-vision-s-4k-30-fps-1080p-60/p?skuId=1050"
-    }
-   ]
-  },
-  {
-   "titulo": "Teclado HyperX Alloy Origins PBT Mecánico RGB",
-   "url": "https://www.diamondcomputacion.com.ar/teclado-hyperx-alloy-origins-pbt-merco-blue/p",
-   "marca": "HyperX",
-   "categorias": [
-    "Perifericos",
-    "Teclados"
-   ],
-   "descripcion": "Cargá números y trabajá con planillas con el HyperX Alloy Origins PBT Mecánico RGB. Tiene formato completo y conserva el teclado numérico. Usa switches HyperX Blue.\n\nTiene formato 100%, distribución en español, conexión USB.\n\nMarca HyperX\n\nModelo Alloy Origins PBT Mecánico RGB\n\nTipo de teclado Mecánico\n\nTamaño 100%\n\nIdioma Español\n\nTipo de switch HyperX Blue\n\nTipo de conector USB\n\nInalámbrico No\n\nColor de la retroiluminación RGB\n\nCompatibilidad PC, PS5, PS4, Xbox Series X|S, Xbox One",
-   "caracteristicas": {
-    "Garantía": "2 Años",
-    "Compatibilidad": "PC, PS5, PS4, Xbox Series X|S, Xbox One",
-    "Tipo de switch": "HyperX Blue",
-    "Operación": "Clicky",
-    "Fuerza": "50 g",
-    "Punto de acción": "1.8 mm",
-    "Distancia total": "3.8 mm",
-    "IVA": "10.5%",
-    "Inalámbrico": "No",
-    "Color del teclado": "Negro",
-    "Color de la retroiluminación": "RGB",
-    "Tipo de conector": "USB",
-    "Peso": "1,075 kg",
-    "Dimensiones": "442.5 x 132.5 x 36.39 mm",
-    "Largo del Cable": "1.8 m",
-    "Tipo de teclado": "Mecánico",
-    "Idioma": "Español",
-    "Tamaño": "100%",
-    "Reposa muñecas": "No",
-    "Resistente a salpicaduras": "Sí",
-    "Antighosting": "Sí",
-    "Rollover": "N-key rollover"
-   },
-   "precio_desde": 133700.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/160145/196548258284_1.jpg?v=638506931201100000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/160146/196548258284_2.jpg?v=638757405095130000",
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/160147/196548258284_3.jpg?v=638757405095130000"
-   ],
-   "variantes": [
-    {
-     "sku": "196548258284",
-     "opciones": {
-      "stockensucursal": "0"
-     },
-     "precio": 133700.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://www.diamondcomputacion.com.ar/teclado-hyperx-alloy-origins-pbt-merco-blue/p?skuId=1047"
-    }
-   ]
-  },
-  {
    "titulo": "Toner Alternativo HP LaserJet P1005 P1006 P1505 1210MFP M1132",
    "url": "https://www.diamondcomputacion.com.ar/toner-alternativo-hp-cb435a-436a-ce285a/p",
    "marca": "Genérico",
@@ -63418,6 +63036,51 @@
    ]
   },
   {
+   "titulo": "SSD 120GB Netac SA500",
+   "url": "https://www.diamondcomputacion.com.ar/disco-solido-ssd-netac-sa500-120gb/p",
+   "marca": "Netac",
+   "categorias": [
+    "Componentes de PC",
+    "Discos Rígidos",
+    "Sólidos"
+   ],
+   "descripcion": "Renová tu PC o notebook con el Netac SA500. Este SSD se instala en una bahía de 2,5 pulgadas y usa una conexión SATA III.\n\nNetac SA500 es un SSD interno en formato 2.5 pulgadas con interfaz SATA III de 120 GB.\n\nAlcanza hasta 500 MB/s en lectura y 400 MB/s en escritura. Puede alojar el sistema, programas o archivos.\n\nMarca Netac\n\nModelo SA500\n\nInterfaz SATA III\n\nFactor de forma 2.5 pulgadas\n\nCapacidad 120 GB\n\nMáxima velocidad de lectura 500 MB/s\n\nMáxima velocidad de escritura 400 MB/s\n\nDimensiones 100 x 69.85 x 7 mm",
+   "caracteristicas": {
+    "Marca": "Netac",
+    "Interfaz": "SATA III",
+    "Garantía": "3 años",
+    "IVA": "10.5",
+    "Dimensiones": "100 x 69.85 x 7 mm",
+    "Factor de forma": "2.5 pulgadas",
+    "Máxima velocidad de lectura": "500MB/s",
+    "Máxima velocidad de escritura": "400MB/s",
+    "MTTF": "1.500.000 horas"
+   },
+   "precio_desde": 42000.0,
+   "moneda": "ARS",
+   "disponible": false,
+   "imagenes": [
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/159587/50025120_1.jpg?v=638300437533130000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/159588/50025120_2.jpg?v=639294073957600000",
+    "https://diamondsystemar.vteximg.com.br/arquivos/ids/159589/50025120_3.jpg?v=639294073957670000"
+   ],
+   "variantes": [
+    {
+     "sku": "81101",
+     "opciones": {
+      "Capacidad": "120GB",
+      "stockensucursal": "0"
+     },
+     "precio": 42000.0,
+     "precio_anterior": null,
+     "disponible": false,
+     "preorden": false,
+     "stock": 0,
+     "url": "https://www.diamondcomputacion.com.ar/disco-solido-ssd-netac-sa500-120gb/p?skuId=953"
+    }
+   ]
+  },
+  {
    "titulo": "Motherboard ASUS TUF B550M-PLUS WiFi DDR4 AM4",
    "url": "https://www.diamondcomputacion.com.ar/mother-asus-tuf-b550m-plus/p",
    "marca": "ASUS",
@@ -63702,7 +63365,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 10,
      "url": "https://www.diamondcomputacion.com.ar/motherboard-asus-prime-a520/p?skuId=722"
     }
    ]
@@ -66359,7 +66022,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 10,
+     "stock": 1,
      "url": "https://www.diamondcomputacion.com.ar/impresora-laser-brother-hl1212w-wifi-monocromatica/p?skuId=463"
     }
    ]
@@ -66835,7 +66498,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 100,
+     "stock": 99999,
      "url": "https://www.diamondcomputacion.com.ar/fuente-noga-atx-550-p4-550w-24-pines/p?skuId=395"
     }
    ]
@@ -68061,50 +67724,6 @@
    ]
   },
   {
-   "titulo": "Procesador AMD Ryzen 7 5700G 4.6 Ghz",
-   "url": "https://www.diamondcomputacion.com.ar/procesador-amd-ryzen-7-5700g/p",
-   "marca": "AMD",
-   "categorias": [
-    "Componentes de PC",
-    "Procesadores",
-    "AMD"
-   ],
-   "descripcion": "Armá una PC para alternar entre aplicaciones exigentes con el AMD Ryzen 7 5700G. Tiene 8 núcleos y 16 hilos para aprovechar el trabajo en paralelo.\n\nUsa el zócalo AM4 y alcanza hasta 4.6 GHz. Integra gráficos en el procesador.\n\nMarca AMD\n\nModelo Ryzen 7 5700G\n\nZócalo AM4\n\nCantidad de núcleos 8\n\nCantidad de subprocesos 16\n\nFrecuencia Base 2000 MHz\n\nVelocidad máxima 4.6 GHz\n\nGráficos integrados Si\n\nCooler incluido Si\n\nTDP 45 - 65 W",
-   "caracteristicas": {
-    "Modelo": "Ryzen 7 5700G",
-    "Velocidad mínima": "3.8 GHz",
-    "Velocidad máxima": "4.6 GHz",
-    "Cantidad de núcleos": "8",
-    "Cantidad de subprocesos": "16",
-    "Cooler Stock": "Si",
-    "IVA": "10.5%",
-    "Graficos Integrados": "Si",
-    "Frecuencia Base": "2000 MHz",
-    "stockensucursal": "0",
-    "Caché": "16MB",
-    "TDP": "45 - 65 W",
-    "Zocalo": "AM4"
-   },
-   "precio_desde": 472600.0,
-   "moneda": "ARS",
-   "disponible": true,
-   "imagenes": [
-    "https://diamondsystemar.vteximg.com.br/arquivos/ids/155972/57007_1.jpg?v=638013505179900000"
-   ],
-   "variantes": [
-    {
-     "sku": "57007",
-     "opciones": {},
-     "precio": 472600.0,
-     "precio_anterior": null,
-     "disponible": true,
-     "preorden": false,
-     "stock": 1,
-     "url": "https://www.diamondcomputacion.com.ar/procesador-amd-ryzen-7-5700g/p?skuId=188"
-    }
-   ]
-  },
-  {
    "titulo": "Procesador AMD Ryzen 5 5500 4.2 Ghz",
    "url": "https://www.diamondcomputacion.com.ar/procesador-amd-ryzen-5-5500-42-ghz/p",
    "marca": "AMD",
@@ -68167,7 +67786,7 @@
     "Cooler Stock": "Si",
     "IVA": "10.5%",
     "Graficos Integrados": "No",
-    "stockensucursal": "1",
+    "stockensucursal": "0",
     "Caché": "8MB",
     "TDP": "65 W",
     "Zocalo": "AM4"

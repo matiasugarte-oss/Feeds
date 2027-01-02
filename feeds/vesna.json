@@ -1,7 +1,7 @@
 {
  "tienda": "Vesna",
  "url": "https://vesna.com.ar",
- "generado": "2027-01-02T06:35:56+00:00",
+ "generado": "2027-01-02T14:46:19+00:00",
  "total": 247,
  "productos": [
   {
@@ -94,6 +94,7 @@
     {
      "sku": "S27CNNAV#MR#TU",
      "opciones": {
+      "Color": "MARRON",
       "Talle": "TALLE UNICO"
      },
      "precio": 65000.0,
@@ -106,6 +107,7 @@
     {
      "sku": "S27CNNAV#SU#TU",
      "opciones": {
+      "Color": "SUELA",
       "Talle": "TALLE UNICO"
      },
      "precio": 65000.0,
@@ -4208,7 +4210,7 @@
      "precio_anterior": 175000.0,
      "disponible": true,
      "preorden": false,
-     "stock": 2,
+     "stock": 1,
      "url": "https://vesna.com.ar/productos/vestido-ringo-1yxzd/?variant=1629953732"
     },
     {
@@ -6883,7 +6885,6 @@
     {
      "sku": "S27CNLAR#NA#U",
      "opciones": {
-      "Color": "NATURAL",
       "Talle": "U"
      },
      "precio": 70000.0,
@@ -7693,6 +7694,7 @@
     {
      "sku": "S27CAARC#CA#M",
      "opciones": {
+      "Color": "CAMEL",
       "Talle": "M"
      },
      "precio": 135000.0,
@@ -7705,6 +7707,7 @@
     {
      "sku": "S27CAARC#CA#S",
      "opciones": {
+      "Color": "CAMEL",
       "Talle": "S"
      },
      "precio": 135000.0,
@@ -7717,6 +7720,7 @@
     {
      "sku": "S27CAARC#CRU#M",
      "opciones": {
+      "Color": "CRUDO",
       "Talle": "M"
      },
      "precio": 135000.0,
@@ -7729,6 +7733,7 @@
     {
      "sku": "S27CAARC#CRU#S",
      "opciones": {
+      "Color": "CRUDO",
       "Talle": "S"
      },
      "precio": 135000.0,
@@ -7741,6 +7746,7 @@
     {
      "sku": "S27CAARC#NE#M",
      "opciones": {
+      "Color": "NEGRO",
       "Talle": "M"
      },
      "precio": 135000.0,
@@ -7753,6 +7759,7 @@
     {
      "sku": "S27CAARC#NE#S",
      "opciones": {
+      "Color": "NEGRO",
       "Talle": "S"
      },
      "precio": 135000.0,
@@ -7765,6 +7772,7 @@
     {
      "sku": "S27CAARC#VE#M",
      "opciones": {
+      "Color": "VERDE",
       "Talle": "M"
      },
      "precio": 135000.0,
@@ -7777,6 +7785,7 @@
     {
      "sku": "S27CAARC#VE#S",
      "opciones": {
+      "Color": "VERDE",
       "Talle": "S"
      },
      "precio": 135000.0,
@@ -12667,7 +12676,7 @@
     {
      "sku": "ZV167A##0",
      "opciones": {
-      "Color": "TALLE UNICO"
+      "Talle": "TALLE UNICO"
      },
      "precio": 229000.0,
      "precio_anterior": null,
@@ -15453,7 +15462,7 @@
     {
      "sku": "H285HI##0",
      "opciones": {
-      "Talle": "TALLE UNICO"
+      "Color": "TALLE UNICO"
      },
      "precio": 81000.0,
      "precio_anterior": null,
@@ -16486,7 +16495,7 @@
     {
      "sku": "ZV168F##0",
      "opciones": {
-      "Talle": "TALLE UNICO (0)"
+      "Color": "TALLE UNICO (0)"
      },
      "precio": 192000.0,
      "precio_anterior": null,
@@ -16498,7 +16507,7 @@
     {
      "sku": "ZV168F##TU",
      "opciones": {
-      "Talle": "TALLE UNICO (TU)"
+      "Color": "TALLE UNICO (TU)"
      },
      "precio": 192000.0,
      "precio_anterior": null,
@@ -16738,7 +16747,7 @@
     {
      "sku": "ZV163A##0",
      "opciones": {
-      "Color": "TALLE UNICO (0)"
+      "Talle": "TALLE UNICO (0)"
      },
      "precio": 280000.0,
      "precio_anterior": null,
@@ -16750,7 +16759,7 @@
     {
      "sku": "ZV163A##TU",
      "opciones": {
-      "Color": "TALLE UNICO (TU)"
+      "Talle": "TALLE UNICO (TU)"
      },
      "precio": 280000.0,
      "precio_anterior": null,
@@ -17372,6 +17381,7 @@
     {
      "sku": "S27ACTWI#VE#TU",
      "opciones": {
+      "Color": "VERDE",
       "Talle": "TALLE UNICO"
      },
      "precio": 30000.0,
@@ -17384,6 +17394,7 @@
     {
      "sku": "S27ACTWI#AZ#TU",
      "opciones": {
+      "Color": "AZUL",
       "Talle": "TALLE UNICO"
      },
      "precio": 30000.0,
@@ -18828,7 +18839,7 @@
      "precio_anterior": 275000.0,
      "disponible": true,
      "preorden": false,
-     "stock": 2,
+     "stock": 1,
      "url": "https://vesna.com.ar/productos/campera-sierra/?variant=1572184009"
     },
     {
@@ -19254,7 +19265,7 @@
     {
      "sku": "H237MC##0",
      "opciones": {
-      "Talle": "TALLE UNICO"
+      "Color": "TALLE UNICO"
      },
      "precio": 60000.0,
      "precio_anterior": null,
@@ -19717,7 +19728,7 @@
      "precio_anterior": null,
      "disponible": true,
      "preorden": false,
-     "stock": 2,
+     "stock": 3,
      "url": "https://vesna.com.ar/productos/chaqueta-serge/"
     }
    ]
